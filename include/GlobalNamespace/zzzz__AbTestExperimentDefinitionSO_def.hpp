@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/AbTestExperimentDefinitionSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__PersistentScriptableObject_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -119,18 +119,18 @@ public:
 
   __declspec(property(get = get_test2GroupSize)) float_t test2GroupSize;
 
-  /// @brief Method AbSplit, addr 0x5d2d9a4, size 0x20c, virtual false, abstract: false, final false
+  /// @brief Method AbSplit, addr 0x5d15264, size 0x20c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::AbTestExperimentDefinitionSO_Group AbSplit(::StringW userId);
 
-  /// @brief Method ComputeCurrentUserTreatment, addr 0x5d2d98c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method ComputeCurrentUserTreatment, addr 0x5d1524c, size 0x18, virtual false, abstract: false, final false
   inline void ComputeCurrentUserTreatment(::StringW userId);
 
-  /// @brief Method ForceSetTreatmentGroup, addr 0x5d2dbb0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ForceSetTreatmentGroup, addr 0x5d15470, size 0x8, virtual false, abstract: false, final false
   inline void ForceSetTreatmentGroup(::GlobalNamespace::AbTestExperimentDefinitionSO_Group group);
 
   static inline ::GlobalNamespace::AbTestExperimentDefinitionSO* New_ctor();
 
-  /// @brief Method OnValidate, addr 0x5d2d958, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method OnValidate, addr 0x5d15218, size 0x34, virtual false, abstract: false, final false
   inline void OnValidate();
 
   constexpr float_t const& __cordl_internal_get__controlGroupSize() const;
@@ -169,19 +169,19 @@ public:
 
   constexpr void __cordl_internal_set__test2GroupSize(float_t value);
 
-  /// @brief Method .ctor, addr 0x5d2dbb8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d15478, size 0x18, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_currentUserTreatmentGroup, addr 0x5d2d950, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_currentUserTreatmentGroup, addr 0x5d15210, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::AbTestExperimentDefinitionSO_Group get_currentUserTreatmentGroup();
 
-  /// @brief Method get_experimentName, addr 0x5d2d948, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_experimentName, addr 0x5d15208, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_experimentName();
 
-  /// @brief Method get_test1GroupSize, addr 0x5d2d938, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_test1GroupSize, addr 0x5d151f8, size 0x8, virtual false, abstract: false, final false
   inline float_t get_test1GroupSize();
 
-  /// @brief Method get_test2GroupSize, addr 0x5d2d940, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_test2GroupSize, addr 0x5d15200, size 0x8, virtual false, abstract: false, final false
   inline float_t get_test2GroupSize();
 
 protected:

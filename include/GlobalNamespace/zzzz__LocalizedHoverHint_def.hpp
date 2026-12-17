@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LocalizedHoverHint.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BGLib/Polyglot/zzzz__LocalizedTextComponent_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(LocalizedHoverHint)
 namespace BGLib::Polyglot {
 struct LanguageDirection;
@@ -28,13 +28,13 @@ public:
   // Declarations
   static inline ::GlobalNamespace::LocalizedHoverHint* New_ctor();
 
-  /// @brief Method SetText, addr 0x5e69374, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method SetText, addr 0x5e505e0, size 0x14, virtual true, abstract: false, final false
   inline void SetText(::HMUI::HoverHint* hoverHint, ::StringW value);
 
-  /// @brief Method UpdateAlignment, addr 0x5e69388, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method UpdateAlignment, addr 0x5e505f4, size 0x4, virtual true, abstract: false, final false
   inline void UpdateAlignment(::HMUI::HoverHint* hoverHint, ::BGLib::Polyglot::LanguageDirection direction);
 
-  /// @brief Method .ctor, addr 0x5e6938c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e505f8, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

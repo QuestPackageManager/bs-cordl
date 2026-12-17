@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Net/NetworkInformation/MacOsIPInterfaceProperties.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/NetworkInformation/zzzz__UnixIPInterfaceProperties_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MacOsIPInterfaceProperties)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -38,13 +38,13 @@ public:
   static inline ::System::Net::NetworkInformation::MacOsIPInterfaceProperties* New_ctor(::System::Net::NetworkInformation::MacOsNetworkInterface* iface,
                                                                                         ::System::Collections::Generic::List_1<::System::Net::IPAddress*>* addresses);
 
-  /// @brief Method ParseRouteInfo_icall, addr 0x67bb098, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method ParseRouteInfo_icall, addr 0x67a2310, size 0x94, virtual false, abstract: false, final false
   static inline bool ParseRouteInfo_icall(::StringW iface, ::by_ref<::ArrayW<::StringW>> gw_addr_list);
 
-  /// @brief Method .ctor, addr 0x67bb030, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67a22a8, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::System::Net::NetworkInformation::MacOsNetworkInterface* iface, ::System::Collections::Generic::List_1<::System::Net::IPAddress*>* addresses);
 
-  /// @brief Method get_GatewayAddresses, addr 0x67bb098, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method get_GatewayAddresses, addr 0x67a2310, size 0x94, virtual true, abstract: false, final false
   inline ::System::Net::NetworkInformation::GatewayIPAddressInformationCollection* get_GatewayAddresses();
 
 protected:
@@ -62,7 +62,7 @@ public:
   MacOsIPInterfaceProperties(MacOsIPInterfaceProperties const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12643 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12641 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

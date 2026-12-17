@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/Internal/MainLightShadowCasterPass.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -12,8 +12,8 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Matrix4x4_def.hpp"
 #include "UnityEngine/zzzz__RenderTextureDescriptor_def.hpp"
 #include "UnityEngine/zzzz__Vector4_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(MainLightShadowCasterPass)
@@ -205,7 +205,7 @@ public:
   MainLightShadowCasterPass_MainLightShadowConstantBuffer(MainLightShadowCasterPass_MainLightShadowConstantBuffer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13341 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13339 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -314,7 +314,7 @@ public:
 
   constexpr void __cordl_internal_set_shadowmapTexture(::UnityEngine::Rendering::RenderGraphModule::TextureHandle value);
 
-  /// @brief Method .ctor, addr 0x6d6c998, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d53c10, size 0x80, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -332,7 +332,7 @@ public:
   MainLightShadowCasterPass_PassData(MainLightShadowCasterPass_PassData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13342 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13340 };
 
   /// @brief Field emptyShadowmap, offset: 0x10, size: 0x1, def value: None
   bool ___emptyShadowmap;
@@ -408,10 +408,10 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::Internal::MainLightShadowCasterPass___c* New_ctor();
 
-  /// @brief Method <Render>b__35_0, addr 0x6d6ca70, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method <Render>b__35_0, addr 0x6d53ce8, size 0xd8, virtual false, abstract: false, final false
   inline void _Render_b__35_0(::UnityEngine::Rendering::Universal::Internal::MainLightShadowCasterPass_PassData* data, ::UnityEngine::Rendering::RenderGraphModule::RasterGraphContext context);
 
-  /// @brief Method .ctor, addr 0x6d6ca6c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d53ce4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Rendering::Universal::Internal::MainLightShadowCasterPass___c* getStaticF___9();
@@ -440,7 +440,7 @@ public:
   MainLightShadowCasterPass___c(MainLightShadowCasterPass___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13343 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13341 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -507,57 +507,57 @@ public:
   /// @brief Field s_EmptyShadowmapSize, offset 0xffffffff, size 0x10
   __declspec(property(get = getStaticF_s_EmptyShadowmapSize, put = setStaticF_s_EmptyShadowmapSize)) ::UnityEngine::Vector4 s_EmptyShadowmapSize;
 
-  /// @brief Method Clear, addr 0x6d6ab2c, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x6d51da4, size 0x148, virtual false, abstract: false, final false
   inline void Clear();
 
   /// [Obsolete("This rendering path is for Compatibility Mode only which has been deprecated and hidden behind URP_COMPATIBILITY_MODE define. This will do nothing.")]
-  /// @brief Method Configure, addr 0x6d6a344, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Configure, addr 0x6d515bc, size 0x4, virtual true, abstract: false, final false
   inline void Configure(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::RenderTextureDescriptor cameraTextureDescriptor);
 
-  /// @brief Method Dispose, addr 0x6d6a4a0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x6d51718, size 0x14, virtual false, abstract: false, final false
   inline void Dispose();
 
   /// [Obsolete("This rendering path is for Compatibility Mode only which has been deprecated and hidden behind URP_COMPATIBILITY_MODE define. This will do nothing.")]
-  /// @brief Method Execute, addr 0x6d6a348, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Execute, addr 0x6d515c0, size 0x4, virtual true, abstract: false, final false
   inline void Execute(::UnityEngine::Rendering::ScriptableRenderContext context, ::by_ref<::UnityEngine::Rendering::Universal::RenderingData> renderingData);
 
-  /// @brief Method InitPassData, addr 0x6d6bb84, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method InitPassData, addr 0x6d52dfc, size 0x54, virtual false, abstract: false, final false
   inline void InitPassData(::by_ref<::UnityEngine::Rendering::Universal::Internal::MainLightShadowCasterPass_PassData*> passData,
                            ::UnityEngine::Rendering::Universal::UniversalRenderingData* renderingData, ::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData,
                            ::UnityEngine::Rendering::Universal::UniversalLightData* lightData, ::UnityEngine::Rendering::Universal::UniversalShadowData* shadowData);
 
-  /// @brief Method InitRendererLists, addr 0x6d6bbd8, size 0x220, virtual false, abstract: false, final false
+  /// @brief Method InitRendererLists, addr 0x6d52e50, size 0x220, virtual false, abstract: false, final false
   inline void InitRendererLists(::by_ref<::UnityEngine::Rendering::Universal::Internal::MainLightShadowCasterPass_PassData*> passData, ::UnityEngine::Rendering::ScriptableRenderContext context,
                                 ::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph, bool useRenderGraph);
 
   static inline ::UnityEngine::Rendering::Universal::Internal::MainLightShadowCasterPass* New_ctor(::UnityEngine::Rendering::Universal::RenderPassEvent evt);
 
-  /// @brief Method Render, addr 0x6d6bdf8, size 0x8c4, virtual false, abstract: false, final false
+  /// @brief Method Render, addr 0x6d53070, size 0x8c4, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::TextureHandle Render(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* graph, ::UnityEngine::Rendering::ContextContainer* frameData);
 
-  /// @brief Method RenderMainLightCascadeShadowmap, addr 0x6d6affc, size 0x60c, virtual false, abstract: false, final false
+  /// @brief Method RenderMainLightCascadeShadowmap, addr 0x6d52274, size 0x60c, virtual false, abstract: false, final false
   inline void RenderMainLightCascadeShadowmap(::UnityEngine::Rendering::RasterCommandBuffer* cmd, ::by_ref<::UnityEngine::Rendering::Universal::Internal::MainLightShadowCasterPass_PassData*> data,
                                               bool isRenderGraph);
 
-  /// @brief Method SetShadowParamsForEmptyShadowmap, addr 0x6d6af14, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method SetShadowParamsForEmptyShadowmap, addr 0x6d5218c, size 0xe8, virtual false, abstract: false, final false
   static inline void SetShadowParamsForEmptyShadowmap(::UnityEngine::Rendering::RasterCommandBuffer* rasterCommandBuffer);
 
-  /// @brief Method Setup, addr 0x6d6a5a8, size 0x584, virtual false, abstract: false, final false
+  /// @brief Method Setup, addr 0x6d51820, size 0x584, virtual false, abstract: false, final false
   inline bool Setup(::UnityEngine::Rendering::Universal::UniversalRenderingData* renderingData, ::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData,
                     ::UnityEngine::Rendering::Universal::UniversalLightData* lightData, ::UnityEngine::Rendering::Universal::UniversalShadowData* shadowData);
 
-  /// @brief Method Setup, addr 0x6d6a4b4, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method Setup, addr 0x6d5172c, size 0xf4, virtual false, abstract: false, final false
   inline bool Setup(::by_ref<::UnityEngine::Rendering::Universal::RenderingData> renderingData);
 
-  /// @brief Method SetupForEmptyRendering, addr 0x6d6ac74, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method SetupForEmptyRendering, addr 0x6d51eec, size 0x1f4, virtual false, abstract: false, final false
   inline bool SetupForEmptyRendering(bool stripShadowsOffVariants, bool shadowsEnabled, ::UnityEngine::Light* light, ::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData,
                                      ::UnityEngine::Rendering::Universal::UniversalShadowData* shadowData);
 
-  /// @brief Method SetupMainLightShadowReceiverConstants, addr 0x6d6b608, size 0x57c, virtual false, abstract: false, final false
+  /// @brief Method SetupMainLightShadowReceiverConstants, addr 0x6d52880, size 0x57c, virtual false, abstract: false, final false
   inline void SetupMainLightShadowReceiverConstants(::UnityEngine::Rendering::RasterCommandBuffer* cmd, ::by_ref<::UnityEngine::Rendering::VisibleLight> shadowLight,
                                                     ::UnityEngine::Rendering::Universal::UniversalShadowData* shadowData);
 
-  /// @brief Method UpdateTextureDescriptorIfNeeded, addr 0x6d6ae68, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method UpdateTextureDescriptorIfNeeded, addr 0x6d520e0, size 0xac, virtual false, abstract: false, final false
   inline void UpdateTextureDescriptorIfNeeded();
 
   constexpr float_t const& __cordl_internal_get_m_CascadeBorder() const;
@@ -638,7 +638,7 @@ public:
 
   constexpr void __cordl_internal_set_m_ShadowCasterCascadesCount(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6d6a34c, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d515c4, size 0x154, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::Universal::RenderPassEvent evt);
 
   static inline ::UnityEngine::Vector4 getStaticF_s_EmptyShadowParams();
@@ -664,7 +664,7 @@ public:
   MainLightShadowCasterPass(MainLightShadowCasterPass const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13344 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13342 };
 
   /// @brief Field k_EmptyShadowMapDimensions offset 0xffffffff size 0x4
   static constexpr int32_t k_EmptyShadowMapDimensions{ static_cast<int32_t>(0x1) };

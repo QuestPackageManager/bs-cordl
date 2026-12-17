@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerOutroAnimationController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__PropertyName_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MultiplayerOutroAnimationController)
 namespace GlobalNamespace {
 class GameplayCoreSceneSetupData;
@@ -125,28 +125,28 @@ public:
   /// @brief Field _songPreviewTrackName, offset 0x78, size 0x8
   __declspec(property(get = __cordl_internal_get__songPreviewTrackName, put = __cordl_internal_set__songPreviewTrackName)) ::StringW _songPreviewTrackName;
 
-  /// @brief Method AnimateOutro, addr 0x5e2d9e8, size 0x1c8, virtual false, abstract: false, final false
+  /// @brief Method AnimateOutro, addr 0x5e14b58, size 0x1c8, virtual false, abstract: false, final false
   inline void AnimateOutro(::GlobalNamespace::MultiplayerResultsData* multiplayerResultsData, ::System::Action* onCompleted);
 
-  /// @brief Method BindOutroTimeline, addr 0x5e398b8, size 0x67c, virtual false, abstract: false, final false
+  /// @brief Method BindOutroTimeline, addr 0x5e20a28, size 0x67c, virtual false, abstract: false, final false
   inline void BindOutroTimeline();
 
-  /// @brief Method BindRingsAndAudio, addr 0x5e39f34, size 0x6f0, virtual false, abstract: false, final false
+  /// @brief Method BindRingsAndAudio, addr 0x5e210a4, size 0x6f0, virtual false, abstract: false, final false
   inline void BindRingsAndAudio(::ArrayW<::UnityEngine::GameObject*> rings, bool isMock, bool isDuel, ::UnityEngine::GameObject* resultsMocks);
 
   /// [UsedImplicitly]
-  /// @brief Method Completed, addr 0x5e3a624, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Completed, addr 0x5e21794, size 0x20, virtual false, abstract: false, final false
   inline void Completed();
 
-  /// @brief Method HandlePlayerSpawningDidFinish, addr 0x5e3962c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method HandlePlayerSpawningDidFinish, addr 0x5e2079c, size 0x28, virtual false, abstract: false, final false
   inline void HandlePlayerSpawningDidFinish();
 
   static inline ::GlobalNamespace::MultiplayerOutroAnimationController* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e39700, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5e20870, size 0x10c, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x5e39554, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e206c4, size 0xd8, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::UnityW<::UnityEngine::Transform> const& __cordl_internal_get__badgeMidTransform() const;
@@ -269,7 +269,7 @@ public:
 
   constexpr void __cordl_internal_set__songPreviewTrackName(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5e3a644, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e217b4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Resources/NeutralResourcesLanguageAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Resources/zzzz__UltimateResourceFallbackLocation_def.hpp"
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(NeutralResourcesLanguageAttribute)
 namespace System::Resources {
 struct UltimateResourceFallbackLocation;
@@ -50,15 +50,15 @@ public:
 
   constexpr void __cordl_internal_set__Location_k__BackingField(::System::Resources::UltimateResourceFallbackLocation value);
 
-  /// @brief Method .ctor, addr 0x5fc7bb4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5faee20, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor(::StringW cultureName);
 
   /// [CompilerGenerated]
-  /// @brief Method get_CultureName, addr 0x5fc7c10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CultureName, addr 0x5faee7c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_CultureName();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Location, addr 0x5fc7c18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Location, addr 0x5faee84, size 0x8, virtual false, abstract: false, final false
   inline ::System::Resources::UltimateResourceFallbackLocation get_Location();
 
 protected:

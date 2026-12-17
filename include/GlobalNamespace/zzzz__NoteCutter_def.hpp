@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/NoteCutter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Collider_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(NoteCutter)
@@ -81,7 +81,7 @@ public:
 
   constexpr void __cordl_internal_set_pos(::UnityEngine::Vector3 value);
 
-  /// @brief Method .ctor, addr 0x5e4853c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e2f6ac, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -132,12 +132,12 @@ public:
   /// @brief Convert operator to "::System::Collections::IComparer"
   constexpr operator ::System::Collections::IComparer*() noexcept;
 
-  /// @brief Method Compare, addr 0x5e48540, size 0x12c, virtual true, abstract: false, final true
+  /// @brief Method Compare, addr 0x5e2f6b0, size 0x12c, virtual true, abstract: false, final true
   inline int32_t Compare(::System::Object* p0, ::System::Object* p1);
 
   static inline ::GlobalNamespace::NoteCutter_CuttableBySaberSortParamsComparer* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5e48538, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e2f6a8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::System::Collections::IComparer"
@@ -187,7 +187,7 @@ public:
   __declspec(property(get = __cordl_internal_get__cuttableBySaberSortParams, put = __cordl_internal_set__cuttableBySaberSortParams)) ::ArrayW<::GlobalNamespace::NoteCutter_CuttableBySaberSortParams*>
       _cuttableBySaberSortParams;
 
-  /// @brief Method Cut, addr 0x5e47d8c, size 0x584, virtual false, abstract: false, final false
+  /// @brief Method Cut, addr 0x5e2eefc, size 0x584, virtual false, abstract: false, final false
   inline void Cut(::GlobalNamespace::Saber* saber);
 
   static inline ::GlobalNamespace::NoteCutter* New_ctor();
@@ -210,7 +210,7 @@ public:
 
   constexpr void __cordl_internal_set__cuttableBySaberSortParams(::ArrayW<::GlobalNamespace::NoteCutter_CuttableBySaberSortParams*> value);
 
-  /// @brief Method .ctor, addr 0x5e4840c, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e2f57c, size 0x12c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

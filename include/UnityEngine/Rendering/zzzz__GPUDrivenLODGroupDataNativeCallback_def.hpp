@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/GPUDrivenLODGroupDataNativeCallback.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
@@ -31,12 +31,12 @@ namespace UnityEngine::Rendering {
 class CORDL_TYPE GPUDrivenLODGroupDataNativeCallback : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method Invoke, addr 0x6fc6d38, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x6fadfbc, size 0x14, virtual true, abstract: false, final false
   inline void Invoke(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::GPUDrivenLODGroupDataNative const> lodGroupDataNative, ::UnityEngine::Rendering::GPUDrivenLODGroupDataCallback* callback);
 
   static inline ::UnityEngine::Rendering::GPUDrivenLODGroupDataNativeCallback* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x6fc6cb8, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fadf3c, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -54,7 +54,7 @@ public:
   GPUDrivenLODGroupDataNativeCallback(GPUDrivenLODGroupDataNativeCallback const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10488 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10486 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

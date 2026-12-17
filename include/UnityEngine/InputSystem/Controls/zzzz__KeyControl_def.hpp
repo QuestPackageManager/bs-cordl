@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Controls/KeyControl.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/Controls/zzzz__ButtonControl_def.hpp"
@@ -36,7 +36,7 @@ public:
 
   static inline ::UnityEngine::InputSystem::Controls::KeyControl* New_ctor();
 
-  /// @brief Method RefreshConfiguration, addr 0x6962be4, size 0x178, virtual true, abstract: false, final false
+  /// @brief Method RefreshConfiguration, addr 0x6949e5c, size 0x178, virtual true, abstract: false, final false
   inline void RefreshConfiguration();
 
   constexpr ::UnityEngine::InputSystem::Key const& __cordl_internal_get__keyCode_k__BackingField() const;
@@ -51,18 +51,18 @@ public:
 
   constexpr void __cordl_internal_set_m_ScanCode(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6962d5c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6949fd4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_keyCode, addr 0x6962b98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_keyCode, addr 0x6949e10, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Key get_keyCode();
 
-  /// @brief Method get_scanCode, addr 0x6962ba8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_scanCode, addr 0x6949e20, size 0x3c, virtual false, abstract: false, final false
   inline int32_t get_scanCode();
 
   /// [CompilerGenerated]
-  /// @brief Method set_keyCode, addr 0x6962ba0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_keyCode, addr 0x6949e18, size 0x8, virtual false, abstract: false, final false
   inline void set_keyCode(::UnityEngine::InputSystem::Key value);
 
 protected:
@@ -80,7 +80,7 @@ public:
   KeyControl(KeyControl const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11104 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11102 };
 
   /// [CompilerGenerated]
   /// @brief Field <keyCode>k__BackingField, offset: 0x140, size: 0x4, def value: None

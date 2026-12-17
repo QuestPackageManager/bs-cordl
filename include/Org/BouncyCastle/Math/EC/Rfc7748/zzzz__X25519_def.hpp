@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Math/EC/Rfc7748/X25519.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X25519)
 namespace Org::BouncyCastle::Security {
@@ -24,36 +24,36 @@ namespace Org::BouncyCastle::Math::EC::Rfc7748 {
 class CORDL_TYPE X25519 : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method CalculateAgreement, addr 0x37c25d4, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method CalculateAgreement, addr 0x37acdec, size 0xb8, virtual false, abstract: false, final false
   static inline bool CalculateAgreement(::ArrayW<uint8_t> k, int32_t kOff, ::ArrayW<uint8_t> u, int32_t uOff, ::ArrayW<uint8_t> r, int32_t rOff);
 
-  /// @brief Method Decode32, addr 0x37c29b0, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method Decode32, addr 0x37ad1c8, size 0x68, virtual false, abstract: false, final false
   static inline uint32_t Decode32(::ArrayW<uint8_t> bs, int32_t off);
 
-  /// @brief Method DecodeScalar, addr 0x37c2a18, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method DecodeScalar, addr 0x37ad230, size 0x90, virtual false, abstract: false, final false
   static inline void DecodeScalar(::ArrayW<uint8_t> k, int32_t kOff, ::ArrayW<uint32_t> n);
 
-  /// @brief Method GeneratePrivateKey, addr 0x37c2aa8, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method GeneratePrivateKey, addr 0x37ad2c0, size 0x58, virtual false, abstract: false, final false
   static inline void GeneratePrivateKey(::Org::BouncyCastle::Security::SecureRandom* random, ::ArrayW<uint8_t> k);
 
-  /// @brief Method GeneratePublicKey, addr 0x37c2b00, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GeneratePublicKey, addr 0x37ad318, size 0x4, virtual false, abstract: false, final false
   static inline void GeneratePublicKey(::ArrayW<uint8_t> k, int32_t kOff, ::ArrayW<uint8_t> r, int32_t rOff);
 
   static inline ::Org::BouncyCastle::Math::EC::Rfc7748::X25519* New_ctor();
 
-  /// @brief Method PointDouble, addr 0x37c2c08, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method PointDouble, addr 0x37ad420, size 0xec, virtual false, abstract: false, final false
   static inline void PointDouble(::ArrayW<int32_t> x, ::ArrayW<int32_t> z);
 
-  /// @brief Method Precompute, addr 0x37c3838, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method Precompute, addr 0x37ae050, size 0x50, virtual false, abstract: false, final false
   static inline void Precompute();
 
-  /// @brief Method ScalarMult, addr 0x37c268c, size 0x324, virtual false, abstract: false, final false
+  /// @brief Method ScalarMult, addr 0x37acea4, size 0x324, virtual false, abstract: false, final false
   static inline void ScalarMult(::ArrayW<uint8_t> k, int32_t kOff, ::ArrayW<uint8_t> u, int32_t uOff, ::ArrayW<uint8_t> r, int32_t rOff);
 
-  /// @brief Method ScalarMultBase, addr 0x37c2b04, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method ScalarMultBase, addr 0x37ad31c, size 0x104, virtual false, abstract: false, final false
   static inline void ScalarMultBase(::ArrayW<uint8_t> k, int32_t kOff, ::ArrayW<uint8_t> r, int32_t rOff);
 
-  /// @brief Method .ctor, addr 0x37c4528, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37aed40, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Prng/ThreadedSeedGenerator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ThreadedSeedGenerator)
 namespace Org::BouncyCastle::Crypto::Prng {
@@ -38,15 +38,15 @@ public:
   /// @brief Field stop, offset 0x14, size 0x1
   __declspec(property(get = __cordl_internal_get_stop, put = __cordl_internal_set_stop)) bool stop;
 
-  /// @brief Method DoGenerateSeed, addr 0x36d0aa0, size 0x208, virtual false, abstract: false, final false
+  /// @brief Method DoGenerateSeed, addr 0x36bb2b8, size 0x208, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> DoGenerateSeed(int32_t numBytes, bool fast);
 
-  /// @brief Method GenerateSeed, addr 0x36d094c, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method GenerateSeed, addr 0x36bb164, size 0x124, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GenerateSeed(int32_t numBytes, bool fast);
 
   static inline ::Org::BouncyCastle::Crypto::Prng::ThreadedSeedGenerator_SeedGenerator* New_ctor();
 
-  /// @brief Method Run, addr 0x36d0a74, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method Run, addr 0x36bb28c, size 0x2c, virtual false, abstract: false, final false
   inline void Run(::System::Object* ignored);
 
   constexpr int32_t const& __cordl_internal_get_counter() const;
@@ -61,7 +61,7 @@ public:
 
   constexpr void __cordl_internal_set_stop(bool value);
 
-  /// @brief Method .ctor, addr 0x36d0938, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36bb150, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -106,12 +106,12 @@ public:
   // Declarations
   using SeedGenerator = ::Org::BouncyCastle::Crypto::Prng::ThreadedSeedGenerator_SeedGenerator;
 
-  /// @brief Method GenerateSeed, addr 0x36d08c8, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method GenerateSeed, addr 0x36bb0e0, size 0x70, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GenerateSeed(int32_t numBytes, bool fast);
 
   static inline ::Org::BouncyCastle::Crypto::Prng::ThreadedSeedGenerator* New_ctor();
 
-  /// @brief Method .ctor, addr 0x36d0a70, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36bb288, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

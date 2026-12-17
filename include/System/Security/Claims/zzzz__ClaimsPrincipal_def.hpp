@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Claims/ClaimsPrincipal.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ClaimsPrincipal)
 namespace System::Collections::Generic {
 template <typename T> class IEnumerable_1;
@@ -66,10 +66,10 @@ public:
   /// @brief Convert operator to "::System::Security::Principal::IPrincipal"
   constexpr operator ::System::Security::Principal::IPrincipal*() noexcept;
 
-  /// @brief Method Deserialize, addr 0x5f6ff48, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method Deserialize, addr 0x5f571b4, size 0x160, virtual false, abstract: false, final false
   inline void Deserialize(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method DeserializeIdentities, addr 0x5f70a9c, size 0x630, virtual false, abstract: false, final false
+  /// @brief Method DeserializeIdentities, addr 0x5f57d08, size 0x630, virtual false, abstract: false, final false
   inline void DeserializeIdentities(::StringW identities);
 
   static inline ::System::Security::Claims::ClaimsPrincipal* New_ctor();
@@ -77,17 +77,17 @@ public:
   static inline ::System::Security::Claims::ClaimsPrincipal* New_ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
   /// [OnDeserialized]
-  /// @brief Method OnDeserializedMethod, addr 0x5f70a38, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method OnDeserializedMethod, addr 0x5f57ca4, size 0x64, virtual false, abstract: false, final false
   inline void OnDeserializedMethod(::System::Runtime::Serialization::StreamingContext context);
 
   /// [OnSerializing]
-  /// @brief Method OnSerializingMethod, addr 0x5f700a8, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method OnSerializingMethod, addr 0x5f57314, size 0x60, virtual false, abstract: false, final false
   inline void OnSerializingMethod(::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method SelectPrimaryIdentity, addr 0x5f6fa9c, size 0x35c, virtual false, abstract: false, final false
+  /// @brief Method SelectPrimaryIdentity, addr 0x5f56d08, size 0x35c, virtual false, abstract: false, final false
   static inline ::System::Security::Claims::ClaimsIdentity* SelectPrimaryIdentity(::System::Collections::Generic::IEnumerable_1<::System::Security::Claims::ClaimsIdentity*>* identities);
 
-  /// @brief Method SerializeIdentities, addr 0x5f70108, size 0x930, virtual false, abstract: false, final false
+  /// @brief Method SerializeIdentities, addr 0x5f57374, size 0x930, virtual false, abstract: false, final false
   inline ::StringW SerializeIdentities();
 
   constexpr ::System::Collections::Generic::List_1<::System::Security::Claims::ClaimsIdentity*>* const& __cordl_internal_get_m_identities() const;
@@ -108,10 +108,10 @@ public:
 
   constexpr void __cordl_internal_set_m_version(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5f68154, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f4f3c0, size 0x94, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5f6fe54, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f570c0, size 0xf4, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
   static inline ::System::Func_2<::System::Collections::Generic::IEnumerable_1<::System::Security::Claims::ClaimsIdentity*>*, ::System::Security::Claims::ClaimsIdentity*>*
@@ -119,7 +119,7 @@ public:
 
   static inline ::System::Func_1<::System::Security::Claims::ClaimsPrincipal*>* getStaticF_s_principalSelector();
 
-  /// @brief Method get_ClaimsPrincipalSelector, addr 0x5f6fdf8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_ClaimsPrincipalSelector, addr 0x5f57064, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::Func_1<::System::Security::Claims::ClaimsPrincipal*>* get_ClaimsPrincipalSelector();
 
   /// @brief Convert to "::System::Security::Principal::IPrincipal"

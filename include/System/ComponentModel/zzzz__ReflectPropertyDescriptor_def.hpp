@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "System/ComponentModel/ReflectPropertyDescriptor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/Specialized/zzzz__BitVector32_def.hpp"
 #include "System/ComponentModel/zzzz__PropertyDescriptor_def.hpp"
 #include "System/zzzz__Type_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ReflectPropertyDescriptor)
 namespace System::Collections {
@@ -155,34 +155,34 @@ public:
   /// @brief Field type, offset 0x90, size 0x8
   __declspec(property(get = __cordl_internal_get_type, put = __cordl_internal_set_type)) ::System::Type* type;
 
-  /// @brief Method CanResetValue, addr 0x6837d84, size 0x28c, virtual true, abstract: false, final false
+  /// @brief Method CanResetValue, addr 0x681effc, size 0x28c, virtual true, abstract: false, final false
   inline bool CanResetValue(::System::Object* component);
 
-  /// @brief Method ExtenderCanResetValue, addr 0x6836bc8, size 0x2a0, virtual false, abstract: false, final false
+  /// @brief Method ExtenderCanResetValue, addr 0x681de40, size 0x2a0, virtual false, abstract: false, final false
   inline bool ExtenderCanResetValue(::System::ComponentModel::IExtenderProvider* provider, ::System::Object* component);
 
-  /// @brief Method ExtenderGetReceiverType, addr 0x6836fb4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ExtenderGetReceiverType, addr 0x681e22c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* ExtenderGetReceiverType();
 
-  /// @brief Method ExtenderGetType, addr 0x6836fbc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method ExtenderGetType, addr 0x681e234, size 0x10, virtual false, abstract: false, final false
   inline ::System::Type* ExtenderGetType(::System::ComponentModel::IExtenderProvider* provider);
 
-  /// @brief Method ExtenderGetValue, addr 0x6836e68, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method ExtenderGetValue, addr 0x681e0e0, size 0x14c, virtual false, abstract: false, final false
   inline ::System::Object* ExtenderGetValue(::System::ComponentModel::IExtenderProvider* provider, ::System::Object* component);
 
-  /// @brief Method ExtenderResetValue, addr 0x6836fcc, size 0x4c8, virtual false, abstract: false, final false
+  /// @brief Method ExtenderResetValue, addr 0x681e244, size 0x4c8, virtual false, abstract: false, final false
   inline void ExtenderResetValue(::System::ComponentModel::IExtenderProvider* provider, ::System::Object* component, ::System::ComponentModel::PropertyDescriptor* notifyDesc);
 
-  /// @brief Method ExtenderSetValue, addr 0x6837494, size 0x478, virtual false, abstract: false, final false
+  /// @brief Method ExtenderSetValue, addr 0x681e70c, size 0x478, virtual false, abstract: false, final false
   inline void ExtenderSetValue(::System::ComponentModel::IExtenderProvider* provider, ::System::Object* component, ::System::Object* value, ::System::ComponentModel::PropertyDescriptor* notifyDesc);
 
-  /// @brief Method ExtenderShouldSerializeValue, addr 0x683790c, size 0x478, virtual false, abstract: false, final false
+  /// @brief Method ExtenderShouldSerializeValue, addr 0x681eb84, size 0x478, virtual false, abstract: false, final false
   inline bool ExtenderShouldSerializeValue(::System::ComponentModel::IExtenderProvider* provider, ::System::Object* component);
 
-  /// @brief Method FillAttributes, addr 0x6838010, size 0xa2c, virtual true, abstract: false, final false
+  /// @brief Method FillAttributes, addr 0x681f288, size 0xa2c, virtual true, abstract: false, final false
   inline void FillAttributes(::System::Collections::IList* attributes);
 
-  /// @brief Method GetValue, addr 0x6838fb4, size 0x2f8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x682022c, size 0x2f8, virtual true, abstract: false, final false
   inline ::System::Object* GetValue(::System::Object* component);
 
   static inline ::System::ComponentModel::ReflectPropertyDescriptor* New_ctor(::System::Type* componentClass, ::StringW name, ::System::Type* type, ::ArrayW<::System::Attribute*> attributes);
@@ -195,16 +195,16 @@ public:
                                                                               ::System::Reflection::MethodInfo* getMethod, ::System::Reflection::MethodInfo* setMethod,
                                                                               ::ArrayW<::System::Attribute*> attrs);
 
-  /// @brief Method OnValueChanged, addr 0x68392ac, size 0xa4, virtual true, abstract: false, final false
+  /// @brief Method OnValueChanged, addr 0x6820524, size 0xa4, virtual true, abstract: false, final false
   inline void OnValueChanged(::System::Object* component, ::System::EventArgs* e);
 
-  /// @brief Method ResetValue, addr 0x6839350, size 0x3fc, virtual true, abstract: false, final false
+  /// @brief Method ResetValue, addr 0x68205c8, size 0x3fc, virtual true, abstract: false, final false
   inline void ResetValue(::System::Object* component);
 
-  /// @brief Method SetValue, addr 0x683974c, size 0x5fc, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x68209c4, size 0x5fc, virtual true, abstract: false, final false
   inline void SetValue(::System::Object* component, ::System::Object* value);
 
-  /// @brief Method ShouldSerializeValue, addr 0x6839d48, size 0x340, virtual true, abstract: false, final false
+  /// @brief Method ShouldSerializeValue, addr 0x6820fc0, size 0x340, virtual true, abstract: false, final false
   inline bool ShouldSerializeValue(::System::Object* component);
 
   constexpr ::System::Object* const& __cordl_internal_get_ambientValue() const;
@@ -279,14 +279,14 @@ public:
 
   constexpr void __cordl_internal_set_type(::System::Type* value);
 
-  /// @brief Method .ctor, addr 0x68356c4, size 0x290, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x681c93c, size 0x290, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* componentClass, ::StringW name, ::System::Type* type, ::ArrayW<::System::Attribute*> attributes);
 
-  /// @brief Method .ctor, addr 0x6835954, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x681cbcc, size 0xf4, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* componentClass, ::StringW name, ::System::Type* type, ::System::Reflection::PropertyInfo* propInfo, ::System::Reflection::MethodInfo* getMethod,
                     ::System::Reflection::MethodInfo* setMethod, ::ArrayW<::System::Attribute*> attrs);
 
-  /// @brief Method .ctor, addr 0x6835a48, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x681ccc0, size 0xcc, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* componentClass, ::StringW name, ::System::Type* type, ::System::Type* receiverType, ::System::Reflection::MethodInfo* getMethod,
                     ::System::Reflection::MethodInfo* setMethod, ::ArrayW<::System::Attribute*> attrs);
 
@@ -318,34 +318,34 @@ public:
 
   static inline ::System::Object* getStaticF_noValue();
 
-  /// @brief Method get_AmbientValue, addr 0x6835b14, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method get_AmbientValue, addr 0x681cd8c, size 0x168, virtual false, abstract: false, final false
   inline ::System::Object* get_AmbientValue();
 
-  /// @brief Method get_ComponentType, addr 0x6835c7c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ComponentType, addr 0x681cef4, size 0x8, virtual true, abstract: false, final false
   inline ::System::Type* get_ComponentType();
 
-  /// @brief Method get_DefaultValue, addr 0x6835c84, size 0x260, virtual false, abstract: false, final false
+  /// @brief Method get_DefaultValue, addr 0x681cefc, size 0x260, virtual false, abstract: false, final false
   inline ::System::Object* get_DefaultValue();
 
-  /// @brief Method get_GetMethodValue, addr 0x6835ee4, size 0x3d8, virtual false, abstract: false, final false
+  /// @brief Method get_GetMethodValue, addr 0x681d15c, size 0x3d8, virtual false, abstract: false, final false
   inline ::System::Reflection::MethodInfo* get_GetMethodValue();
 
-  /// @brief Method get_IsExtender, addr 0x68362bc, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method get_IsExtender, addr 0x681d534, size 0x30, virtual false, abstract: false, final false
   inline bool get_IsExtender();
 
-  /// @brief Method get_IsReadOnly, addr 0x68362ec, size 0xec, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x681d564, size 0xec, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_PropertyType, addr 0x6836818, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_PropertyType, addr 0x681da90, size 0x8, virtual true, abstract: false, final false
   inline ::System::Type* get_PropertyType();
 
-  /// @brief Method get_ResetMethodValue, addr 0x6836820, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method get_ResetMethodValue, addr 0x681da98, size 0x1d4, virtual false, abstract: false, final false
   inline ::System::Reflection::MethodInfo* get_ResetMethodValue();
 
-  /// @brief Method get_SetMethodValue, addr 0x68363d8, size 0x440, virtual false, abstract: false, final false
+  /// @brief Method get_SetMethodValue, addr 0x681d650, size 0x440, virtual false, abstract: false, final false
   inline ::System::Reflection::MethodInfo* get_SetMethodValue();
 
-  /// @brief Method get_ShouldSerializeMethodValue, addr 0x68369f4, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method get_ShouldSerializeMethodValue, addr 0x681dc6c, size 0x1d4, virtual false, abstract: false, final false
   inline ::System::Reflection::MethodInfo* get_ShouldSerializeMethodValue();
 
   static inline void setStaticF_BitAmbientValueQueried(int32_t value);
@@ -391,7 +391,7 @@ public:
   ReflectPropertyDescriptor(ReflectPropertyDescriptor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12265 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12263 };
 
   /// @brief Field state, offset: 0x84, size: 0x4, def value: None
   ::System::Collections::Specialized::BitVector32 ___state;

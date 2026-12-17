@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/AssetBundleUnloadOperation.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -31,10 +31,10 @@ namespace UnityEngine {
 class CORDL_TYPE AssetBundleUnloadOperation_BindingsMarshaller : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method ConvertToManaged, addr 0x6ed8308, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method ConvertToManaged, addr 0x6ebf580, size 0x88, virtual false, abstract: false, final false
   static inline ::UnityEngine::AssetBundleUnloadOperation* ConvertToManaged(::System::IntPtr ptr);
 
-  /// @brief Method ConvertToNative, addr 0x6ed8b98, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method ConvertToNative, addr 0x6ebfe10, size 0x14, virtual false, abstract: false, final false
   static inline ::System::IntPtr ConvertToNative(::UnityEngine::AssetBundleUnloadOperation* assetBundleUnloadOperation);
 
 protected:
@@ -52,7 +52,7 @@ public:
   AssetBundleUnloadOperation_BindingsMarshaller(AssetBundleUnloadOperation_BindingsMarshaller const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23653 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23569 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -74,13 +74,13 @@ public:
   static inline ::UnityEngine::AssetBundleUnloadOperation* New_ctor(::System::IntPtr ptr);
 
   /// [NativeMethod("WaitForCompletion")]
-  /// @brief Method WaitForCompletion, addr 0x6ed8abc, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method WaitForCompletion, addr 0x6ebfd34, size 0x50, virtual false, abstract: false, final false
   inline void WaitForCompletion();
 
-  /// @brief Method WaitForCompletion_Injected, addr 0x6ed8b0c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method WaitForCompletion_Injected, addr 0x6ebfd84, size 0x3c, virtual false, abstract: false, final false
   static inline void WaitForCompletion_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method .ctor, addr 0x6ed8b48, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ebfdc0, size 0x50, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr ptr);
 
 protected:
@@ -98,7 +98,7 @@ public:
   AssetBundleUnloadOperation(AssetBundleUnloadOperation const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23654 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23570 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

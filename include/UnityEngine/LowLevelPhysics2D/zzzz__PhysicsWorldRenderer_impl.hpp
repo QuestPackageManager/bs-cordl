@@ -24,7 +24,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::UnityEngine::Mesh> (::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_BaseDrawer::*)()>(
     &::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_BaseDrawer::GetMesh)> {
   constexpr static std::size_t size = 0x39c;
-  constexpr static std::size_t addrs = 0x70193fc;
+  constexpr static std::size_t addrs = 0x7000680;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -38,7 +38,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_BaseDrawer::*)()>(
     &::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_BaseDrawer::Dispose)> {
   constexpr static std::size_t size = 0x11c;
-  constexpr static std::size_t addrs = 0x70192e0;
+  constexpr static std::size_t addrs = 0x7000564;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -67,7 +67,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_BaseDrawer::*)()>(
     &::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_BaseDrawer::_ctor)> {
   constexpr static std::size_t size = 0x204;
-  constexpr static std::size_t addrs = 0x7019798;
+  constexpr static std::size_t addrs = 0x7000a1c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -262,7 +262,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_PolygonGeometryDrawer::*)()>(
     &::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_PolygonGeometryDrawer::_ctor)> {
   constexpr static std::size_t size = 0xc8;
-  constexpr static std::size_t addrs = 0x7018ef8;
+  constexpr static std::size_t addrs = 0x700017c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -277,7 +277,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::LowL
     ::UnityEngine::Rendering::CommandBuffer*, ::by_ref<::UnityEngine::LowLevelPhysics2D::PhysicsWorld_DrawResults>, float_t, float_t, ::UnityEngine::LowLevelPhysics2D::PhysicsWorld_TransformPlane,
     int32_t)>(&::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_PolygonGeometryDrawer::Draw)> {
   constexpr static std::size_t size = 0x204;
-  constexpr static std::size_t addrs = 0x701999c;
+  constexpr static std::size_t addrs = 0x7000c20;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -312,7 +312,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_CircleGeometryDrawer::*)()>(
     &::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_CircleGeometryDrawer::_ctor)> {
   constexpr static std::size_t size = 0xc8;
-  constexpr static std::size_t addrs = 0x7018fc0;
+  constexpr static std::size_t addrs = 0x7000244;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -327,7 +327,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::LowL
     ::UnityEngine::Rendering::CommandBuffer*, ::by_ref<::UnityEngine::LowLevelPhysics2D::PhysicsWorld_DrawResults>, float_t, float_t, ::UnityEngine::LowLevelPhysics2D::PhysicsWorld_TransformPlane,
     int32_t)>(&::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_CircleGeometryDrawer::Draw)> {
   constexpr static std::size_t size = 0x204;
-  constexpr static std::size_t addrs = 0x7019ba0;
+  constexpr static std::size_t addrs = 0x7000e24;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -361,7 +361,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_CapsuleGeometryDrawer::*)()>(
     &::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_CapsuleGeometryDrawer::_ctor)> {
   constexpr static std::size_t size = 0xc8;
-  constexpr static std::size_t addrs = 0x7019088;
+  constexpr static std::size_t addrs = 0x700030c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -376,7 +376,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::LowL
     ::UnityEngine::Rendering::CommandBuffer*, ::by_ref<::UnityEngine::LowLevelPhysics2D::PhysicsWorld_DrawResults>, float_t, float_t, ::UnityEngine::LowLevelPhysics2D::PhysicsWorld_TransformPlane,
     int32_t)>(&::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_CapsuleGeometryDrawer::Draw)> {
   constexpr static std::size_t size = 0x204;
-  constexpr static std::size_t addrs = 0x7019da4;
+  constexpr static std::size_t addrs = 0x7001028;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -411,7 +411,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_LineDrawer::*)()>(
     &::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_LineDrawer::_ctor)> {
   constexpr static std::size_t size = 0xc8;
-  constexpr static std::size_t addrs = 0x7019150;
+  constexpr static std::size_t addrs = 0x70003d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -426,7 +426,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::LowL
     ::UnityEngine::Rendering::CommandBuffer*, ::by_ref<::UnityEngine::LowLevelPhysics2D::PhysicsWorld_DrawResults>, float_t, float_t, ::UnityEngine::LowLevelPhysics2D::PhysicsWorld_TransformPlane,
     int32_t)>(&::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_LineDrawer::Draw)> {
   constexpr static std::size_t size = 0x1ec;
-  constexpr static std::size_t addrs = 0x7019fa8;
+  constexpr static std::size_t addrs = 0x700122c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_LineDrawer*>(),
@@ -458,7 +458,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_PointDrawer::*)()>(
     &::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_PointDrawer::_ctor)> {
   constexpr static std::size_t size = 0xc8;
-  constexpr static std::size_t addrs = 0x7019218;
+  constexpr static std::size_t addrs = 0x700049c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -473,7 +473,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::LowL
     ::UnityEngine::Rendering::CommandBuffer*, ::by_ref<::UnityEngine::LowLevelPhysics2D::PhysicsWorld_DrawResults>, float_t, float_t, ::UnityEngine::LowLevelPhysics2D::PhysicsWorld_TransformPlane,
     int32_t)>(&::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_PointDrawer::Draw)> {
   constexpr static std::size_t size = 0xa78;
-  constexpr static std::size_t addrs = 0x701a194;
+  constexpr static std::size_t addrs = 0x7001418;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::LowLevelPhysics2D::DrawerGroup_PhysicsWorldRenderer_PointDrawer*>(),
@@ -506,7 +506,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::LowLevelPhysics2D::PhysicsWorldRenderer_DrawerGroup::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsWorldRenderer_DrawerGroup::get_isValid)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x7018ee8;
+  constexpr static std::size_t addrs = 0x700016c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -520,7 +520,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::LowLevelPhysics2D::PhysicsWorldRenderer_DrawerGroup::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsWorldRenderer_DrawerGroup::_ctor)> {
   constexpr static std::size_t size = 0x208;
-  constexpr static std::size_t addrs = 0x7018c40;
+  constexpr static std::size_t addrs = 0x6fffec4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -535,7 +535,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::LowL
     ::UnityEngine::Rendering::CommandBuffer*, ::by_ref<::UnityEngine::LowLevelPhysics2D::PhysicsWorld_DrawResults>, float_t, float_t, ::UnityEngine::LowLevelPhysics2D::PhysicsWorld_TransformPlane,
     int32_t)>(&::UnityEngine::LowLevelPhysics2D::PhysicsWorldRenderer_DrawerGroup::Draw)> {
   constexpr static std::size_t size = 0xa0;
-  constexpr static std::size_t addrs = 0x7018e48;
+  constexpr static std::size_t addrs = 0x70000cc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -554,7 +554,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::LowLevelPhysics2D::PhysicsWorldRenderer_DrawerGroup::*)()>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsWorldRenderer_DrawerGroup::Dispose)> {
   constexpr static std::size_t size = 0x70;
-  constexpr static std::size_t addrs = 0x7018520;
+  constexpr static std::size_t addrs = 0x6fff7a4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -621,7 +621,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::UnityEngine::LowLevelPhysics2D::PhysicsWorldRenderer::InitializeRendering)> {
   constexpr static std::size_t size = 0x238;
-  constexpr static std::size_t addrs = 0x70180f4;
+  constexpr static std::size_t addrs = 0x6fff378;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -634,7 +634,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::UnityEngine::LowLevelPhysics2D::PhysicsWorldRenderer::ShutdownRendering)> {
   constexpr static std::size_t size = 0x1f4;
-  constexpr static std::size_t addrs = 0x701832c;
+  constexpr static std::size_t addrs = 0x6fff5b0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -648,7 +648,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::LowLevelPhysics2D::PhysicsAABB (*)(::UnityEngine::Camera*)>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsWorldRenderer::GetCameraViewAABB)> {
   constexpr static std::size_t size = 0x94;
-  constexpr static std::size_t addrs = 0x7018590;
+  constexpr static std::size_t addrs = 0x6fff814;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -662,7 +662,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::UnityEngine::Camera*)>(&::UnityEngine::LowLevelPhysics2D::PhysicsWorldRenderer::IsCameraTypeValid)> {
   constexpr static std::size_t size = 0x24;
-  constexpr static std::size_t addrs = 0x7018624;
+  constexpr static std::size_t addrs = 0x6fff8a8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -676,7 +676,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::Camera*)>(&::UnityEngine::LowLevelPhysics2D::PhysicsWorldRenderer::BIRP_RenderAllWorlds)> {
   constexpr static std::size_t size = 0x230;
-  constexpr static std::size_t addrs = 0x7018648;
+  constexpr static std::size_t addrs = 0x6fff8cc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -691,7 +691,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::Rendering::ScriptableRenderContext, ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::Camera>>*)>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsWorldRenderer::SRP_RenderAllWorlds)> {
   constexpr static std::size_t size = 0x238;
-  constexpr static std::size_t addrs = 0x7018878;
+  constexpr static std::size_t addrs = 0x6fffafc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -710,7 +710,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::L
                                                                 ::UnityEngine::LowLevelPhysics2D::PhysicsWorld_TransformPlane, float_t, float_t, int32_t)>(
     &::UnityEngine::LowLevelPhysics2D::PhysicsWorldRenderer::SendDrawResultsToCommandBuffer)> {
   constexpr static std::size_t size = 0x190;
-  constexpr static std::size_t addrs = 0x7018ab0;
+  constexpr static std::size_t addrs = 0x6fffd34;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(

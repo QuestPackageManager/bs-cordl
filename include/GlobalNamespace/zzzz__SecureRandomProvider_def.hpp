@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SecureRandomProvider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SecureRandomProvider)
 namespace GlobalNamespace {
@@ -44,13 +44,13 @@ public:
   /// @brief Field _randomBuffer1, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get__randomBuffer1, put = __cordl_internal_set__randomBuffer1)) ::ArrayW<uint8_t> _randomBuffer1;
 
-  /// @brief Method FillBuffer, addr 0x35f0ccc, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method FillBuffer, addr 0x35db4e4, size 0x104, virtual false, abstract: false, final false
   inline void FillBuffer();
 
-  /// @brief Method GetByte, addr 0x35f0acc, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method GetByte, addr 0x35db2e4, size 0x94, virtual false, abstract: false, final false
   inline uint8_t GetByte();
 
-  /// @brief Method GetBytes, addr 0x35f09b8, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method GetBytes, addr 0x35db1d0, size 0xb0, virtual false, abstract: false, final false
   inline void GetBytes(::ArrayW<uint8_t> buffer, int32_t offset, int32_t length);
 
   static inline ::GlobalNamespace::SecureRandomProvider_SecureRandomState* New_ctor();
@@ -79,7 +79,7 @@ public:
 
   constexpr void __cordl_internal_set__randomBuffer1(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x35f0c4c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35db464, size 0x80, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -97,7 +97,7 @@ public:
   SecureRandomProvider_SecureRandomState(SecureRandomProvider_SecureRandomState const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18856 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18854 };
 
   /// @brief Field kBufferSize offset 0xffffffff size 0x4
   static constexpr int32_t kBufferSize{ static_cast<int32_t>(0x4000) };
@@ -140,16 +140,16 @@ public:
   /// @brief Field _secureRandomState, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF__secureRandomState, put = setStaticF__secureRandomState)) ::GlobalNamespace::SecureRandomProvider_SecureRandomState* _secureRandomState;
 
-  /// @brief Method GetByte, addr 0x35f0a68, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method GetByte, addr 0x35db280, size 0x64, virtual false, abstract: false, final false
   static inline uint8_t GetByte();
 
-  /// @brief Method GetBytes, addr 0x35f0910, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method GetBytes, addr 0x35db128, size 0xa8, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> GetBytes(int32_t length);
 
-  /// @brief Method GetBytes, addr 0x35f0b60, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method GetBytes, addr 0x35db378, size 0x78, virtual false, abstract: false, final false
   static inline void GetBytes(::ArrayW<uint8_t> buffer);
 
-  /// @brief Method GetBytes, addr 0x35e0d68, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method GetBytes, addr 0x35cb580, size 0x84, virtual false, abstract: false, final false
   static inline void GetBytes(::ArrayW<uint8_t> buffer, int32_t offset, int32_t length);
 
   static inline ::GlobalNamespace::SecureRandomProvider_SecureRandomState* getStaticF__secureRandomState();
@@ -171,7 +171,7 @@ public:
   SecureRandomProvider(SecureRandomProvider const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18857 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18855 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

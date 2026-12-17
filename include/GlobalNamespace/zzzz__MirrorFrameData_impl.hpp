@@ -12,7 +12,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::MirrorFrameData::*)(::UnityEngine::Experimental::Rendering::XRPass*, ::UnityEngine::Rendering::RasterCommandBuffer*)>(
     &::GlobalNamespace::MirrorFrameData::SetupPass)> {
   constexpr static std::size_t size = 0x20c;
-  constexpr static std::size_t addrs = 0x639fd2c;
+  constexpr static std::size_t addrs = 0x6386fa4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -28,7 +28,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::MirrorFrameData::*)(::UnityEngine::Experimental::Rendering::XRPass*, ::UnityEngine::Rendering::RasterCommandBuffer*)>(
     &::GlobalNamespace::MirrorFrameData::CleanupPass)> {
   constexpr static std::size_t size = 0x20c;
-  constexpr static std::size_t addrs = 0x639ff38;
+  constexpr static std::size_t addrs = 0x63871b0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -44,7 +44,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::MirrorFrameData::*)(::UnityEngine::Experimental::Rendering::XRPass*, ::UnityEngine::Rendering::CommandBuffer*)>(
     &::GlobalNamespace::MirrorFrameData::SetupPass)> {
   constexpr static std::size_t size = 0xc4;
-  constexpr static std::size_t addrs = 0x63a0144;
+  constexpr static std::size_t addrs = 0x63873bc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -60,7 +60,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::MirrorFrameData::*)(::UnityEngine::Experimental::Rendering::XRPass*, ::UnityEngine::Rendering::CommandBuffer*)>(
     &::GlobalNamespace::MirrorFrameData::CleanupPass)> {
   constexpr static std::size_t size = 0xc4;
-  constexpr static std::size_t addrs = 0x63a0208;
+  constexpr static std::size_t addrs = 0x6387480;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -75,7 +75,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::MirrorFrameData::*)()>(&::GlobalNamespace::MirrorFrameData::Reset)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x63a02cc;
+  constexpr static std::size_t addrs = 0x6387544;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -88,7 +88,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::MirrorFrameData::*)()>(&::GlobalNamespace::MirrorFrameData::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x63a02dc;
+  constexpr static std::size_t addrs = 0x6387554;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::MirrorFrameData*>(), { ".ctor", {}, {} })));

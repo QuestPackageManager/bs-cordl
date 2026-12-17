@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Oculus/Platform/Models/PaidOffer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Oculus/Platform/zzzz__OfferTerm_def.hpp"
@@ -46,7 +46,7 @@ public:
 
   constexpr void __cordl_internal_set_SubscriptionTerm(::Oculus::Platform::OfferTerm value);
 
-  /// @brief Method .ctor, addr 0x62446f0, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x622b95c, size 0xb4, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr o);
 
 protected:
@@ -64,7 +64,7 @@ public:
   PaidOffer(PaidOffer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18651 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18649 };
 
   /// @brief Field Price, offset: 0x10, size: 0x8, def value: None
   ::Oculus::Platform::Models::Price* ___Price;

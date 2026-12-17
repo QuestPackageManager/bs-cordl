@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/EnumFieldHelpers.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -49,7 +49,7 @@ public:
   /// @brief Field value, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_value, put = setStaticF_value)) ::UnityEngine::UIElements::UxmlStringAttributeDescription* value;
 
-  /// @brief Method ExtractValue, addr 0x71f003c, size 0x350, virtual false, abstract: false, final false
+  /// @brief Method ExtractValue, addr 0x71d72c0, size 0x350, virtual false, abstract: false, final false
   static inline bool ExtractValue(::UnityEngine::UIElements::IUxmlAttributes* bag, ::UnityEngine::UIElements::CreationContext cc, ::by_ref<::System::Type*> resEnumType,
                                   ::by_ref<::System::Enum*> resEnumValue, ::by_ref<bool> resIncludeObsoleteValues);
 

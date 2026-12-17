@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/ObjRef.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ObjRef)
 namespace System::Runtime::Remoting {
@@ -92,13 +92,13 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*() noexcept;
 
-  /// @brief Method DeserializeInTheCurrentDomain, addr 0x5f7643c, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method DeserializeInTheCurrentDomain, addr 0x5f5d6a8, size 0x12c, virtual false, abstract: false, final false
   inline ::System::Runtime::Remoting::ObjRef* DeserializeInTheCurrentDomain(int32_t domainId, ::ArrayW<uint8_t> tInfo);
 
-  /// @brief Method GetObjectData, addr 0x5f76ca4, size 0x1d0, virtual true, abstract: false, final false
+  /// @brief Method GetObjectData, addr 0x5f5df10, size 0x1d0, virtual true, abstract: false, final false
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method GetRealObject, addr 0x5f76e74, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method GetRealObject, addr 0x5f5e0e0, size 0xb0, virtual true, abstract: false, final false
   inline ::System::Object* GetRealObject(::System::Runtime::Serialization::StreamingContext context);
 
   static inline ::System::Runtime::Remoting::ObjRef* New_ctor();
@@ -109,10 +109,10 @@ public:
 
   static inline ::System::Runtime::Remoting::ObjRef* New_ctor(::StringW uri, ::System::Runtime::Remoting::IChannelInfo* cinfo);
 
-  /// @brief Method SerializeType, addr 0x5f76568, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method SerializeType, addr 0x5f5d7d4, size 0x78, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> SerializeType();
 
-  /// @brief Method UpdateChannelInfo, addr 0x5f763dc, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method UpdateChannelInfo, addr 0x5f5d648, size 0x58, virtual false, abstract: false, final false
   inline void UpdateChannelInfo();
 
   constexpr ::System::Type* const& __cordl_internal_get__serverType() const;
@@ -151,16 +151,16 @@ public:
 
   constexpr void __cordl_internal_set_uri(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5f763d8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f5d644, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5f766d4, size 0x52c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f5d940, size 0x52c, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x5f765e0, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f5d84c, size 0xf4, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* type, ::StringW url, ::System::Object* remoteChannelData);
 
-  /// @brief Method .ctor, addr 0x5f76434, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f5d6a0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW uri, ::System::Runtime::Remoting::IChannelInfo* cinfo);
 
   static inline int32_t getStaticF_MarshalledObjectRef();
@@ -168,22 +168,22 @@ public:
   static inline int32_t getStaticF_WellKnowObjectRef();
 
   /// [ReliabilityContract((System.Runtime.ConstrainedExecution.Consistency)3, (System.Runtime.ConstrainedExecution.Cer)2)]
-  /// @brief Method get_ChannelInfo, addr 0x5f76c6c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ChannelInfo, addr 0x5f5ded8, size 0x8, virtual true, abstract: false, final false
   inline ::System::Runtime::Remoting::IChannelInfo* get_ChannelInfo();
 
-  /// @brief Method get_EnvoyInfo, addr 0x5f76c74, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_EnvoyInfo, addr 0x5f5dee0, size 0x8, virtual true, abstract: false, final false
   inline ::System::Runtime::Remoting::IEnvoyInfo* get_EnvoyInfo();
 
-  /// @brief Method get_IsReferenceToWellKnow, addr 0x5f76c00, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method get_IsReferenceToWellKnow, addr 0x5f5de6c, size 0x6c, virtual false, abstract: false, final false
   inline bool get_IsReferenceToWellKnow();
 
-  /// @brief Method get_ServerType, addr 0x5f76f24, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method get_ServerType, addr 0x5f5e190, size 0x12c, virtual false, abstract: false, final false
   inline ::System::Type* get_ServerType();
 
-  /// @brief Method get_TypeInfo, addr 0x5f76c84, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_TypeInfo, addr 0x5f5def0, size 0x8, virtual true, abstract: false, final false
   inline ::System::Runtime::Remoting::IRemotingTypeInfo* get_TypeInfo();
 
-  /// @brief Method get_URI, addr 0x5f76c94, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_URI, addr 0x5f5df00, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_URI();
 
   /// @brief Convert to "::System::Runtime::Serialization::IObjectReference"
@@ -196,13 +196,13 @@ public:
 
   static inline void setStaticF_WellKnowObjectRef(int32_t value);
 
-  /// @brief Method set_EnvoyInfo, addr 0x5f76c7c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_EnvoyInfo, addr 0x5f5dee8, size 0x8, virtual true, abstract: false, final false
   inline void set_EnvoyInfo(::System::Runtime::Remoting::IEnvoyInfo* value);
 
-  /// @brief Method set_TypeInfo, addr 0x5f76c8c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_TypeInfo, addr 0x5f5def8, size 0x8, virtual true, abstract: false, final false
   inline void set_TypeInfo(::System::Runtime::Remoting::IRemotingTypeInfo* value);
 
-  /// @brief Method set_URI, addr 0x5f76c9c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_URI, addr 0x5f5df08, size 0x8, virtual true, abstract: false, final false
   inline void set_URI(::StringW value);
 
 protected:

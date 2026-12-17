@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Data/DataTablePropertyDescriptor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/ComponentModel/zzzz__PropertyDescriptor_def.hpp"
@@ -39,19 +39,19 @@ public:
   /// @brief Field <Table>k__BackingField, offset 0x88, size 0x8
   __declspec(property(get = __cordl_internal_get__Table_k__BackingField, put = __cordl_internal_set__Table_k__BackingField)) ::System::Data::DataTable* _Table_k__BackingField;
 
-  /// @brief Method CanResetValue, addr 0x648a680, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method CanResetValue, addr 0x64718f8, size 0x8, virtual true, abstract: false, final false
   inline bool CanResetValue(::System::Object* component);
 
-  /// @brief Method GetValue, addr 0x648a688, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x6471900, size 0x78, virtual true, abstract: false, final false
   inline ::System::Object* GetValue(::System::Object* component);
 
-  /// @brief Method ResetValue, addr 0x648a77c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method ResetValue, addr 0x64719f4, size 0x4, virtual true, abstract: false, final false
   inline void ResetValue(::System::Object* component);
 
-  /// @brief Method SetValue, addr 0x648a780, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x64719f8, size 0x4, virtual true, abstract: false, final false
   inline void SetValue(::System::Object* component, ::System::Object* value);
 
-  /// @brief Method ShouldSerializeValue, addr 0x648a784, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method ShouldSerializeValue, addr 0x64719fc, size 0x8, virtual true, abstract: false, final false
   inline bool ShouldSerializeValue(::System::Object* component);
 
   constexpr ::System::Data::DataTable* const& __cordl_internal_get__Table_k__BackingField() const;
@@ -60,17 +60,17 @@ public:
 
   constexpr void __cordl_internal_set__Table_k__BackingField(::System::Data::DataTable* value);
 
-  /// @brief Method get_ComponentType, addr 0x648a5b8, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method get_ComponentType, addr 0x6471830, size 0x60, virtual true, abstract: false, final false
   inline ::System::Type* get_ComponentType();
 
-  /// @brief Method get_IsReadOnly, addr 0x648a618, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x6471890, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_PropertyType, addr 0x648a620, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method get_PropertyType, addr 0x6471898, size 0x60, virtual true, abstract: false, final false
   inline ::System::Type* get_PropertyType();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Table, addr 0x648a5b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Table, addr 0x6471828, size 0x8, virtual false, abstract: false, final false
   inline ::System::Data::DataTable* get_Table();
 
 protected:
@@ -88,7 +88,7 @@ public:
   DataTablePropertyDescriptor(DataTablePropertyDescriptor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14042 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14040 };
 
   /// [CompilerGenerated]
   /// @brief Field <Table>k__BackingField, offset: 0x88, size: 0x8, def value: None

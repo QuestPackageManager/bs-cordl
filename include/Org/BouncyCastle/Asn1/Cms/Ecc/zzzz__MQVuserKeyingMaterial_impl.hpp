@@ -14,7 +14,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Org::BouncyCastle::Asn1::Cms::Ecc::MQVuserKeyingMaterial::*)(
     ::Org::BouncyCastle::Asn1::Cms::OriginatorPublicKey*, ::Org::BouncyCastle::Asn1::Asn1OctetString*)>(&::Org::BouncyCastle::Asn1::Cms::Ecc::MQVuserKeyingMaterial::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x360200c;
+  constexpr static std::size_t addrs = 0x35ec824;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -30,7 +30,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Org::BouncyCastle::Asn1::Cms::Ecc::MQVuserKeyingMaterial::*)(::Org::BouncyCastle::Asn1::Asn1Sequence*)>(
     &::Org::BouncyCastle::Asn1::Cms::Ecc::MQVuserKeyingMaterial::_ctor)> {
   constexpr static std::size_t size = 0xe8;
-  constexpr static std::size_t addrs = 0x3602014;
+  constexpr static std::size_t addrs = 0x35ec82c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Org::BouncyCastle::Asn1::Cms::Ecc::MQVuserKeyingMaterial*>(),
@@ -44,7 +44,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::Org::BouncyCastle::Asn1::Cms::Ecc::MQVuserKeyingMaterial* (*)(::Org::BouncyCastle::Asn1::Asn1TaggedObject*, bool)>(
     &::Org::BouncyCastle::Asn1::Cms::Ecc::MQVuserKeyingMaterial::GetInstance)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x360224c;
+  constexpr static std::size_t addrs = 0x35eca64;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -59,7 +59,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::Org::BouncyCastle::Asn1::Cms::Ecc::MQVuserKeyingMaterial* (*)(::System::Object*)>(
     &::Org::BouncyCastle::Asn1::Cms::Ecc::MQVuserKeyingMaterial::GetInstance)> {
   constexpr static std::size_t size = 0x170;
-  constexpr static std::size_t addrs = 0x3602260;
+  constexpr static std::size_t addrs = 0x35eca78;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -73,7 +73,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::Org::BouncyCastle::Asn1::Cms::OriginatorPublicKey* (::Org::BouncyCastle::Asn1::Cms::Ecc::MQVuserKeyingMaterial::*)()>(
     &::Org::BouncyCastle::Asn1::Cms::Ecc::MQVuserKeyingMaterial::get_EphemeralPublicKey)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x36023d0;
+  constexpr static std::size_t addrs = 0x35ecbe8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -87,7 +87,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::Org::BouncyCastle::Asn1::Asn1OctetString* (::Org::BouncyCastle::Asn1::Cms::Ecc::MQVuserKeyingMaterial::*)()>(
     &::Org::BouncyCastle::Asn1::Cms::Ecc::MQVuserKeyingMaterial::get_AddedUkm)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x36023d8;
+  constexpr static std::size_t addrs = 0x35ecbf0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -101,7 +101,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::Org::BouncyCastle::Asn1::Asn1Object* (::Org::BouncyCastle::Asn1::Cms::Ecc::MQVuserKeyingMaterial::*)()>(
     &::Org::BouncyCastle::Asn1::Cms::Ecc::MQVuserKeyingMaterial::ToAsn1Object)> {
   constexpr static std::size_t size = 0x118;
-  constexpr static std::size_t addrs = 0x36023e0;
+  constexpr static std::size_t addrs = 0x35ecbf8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::Org::BouncyCastle::Asn1::Cms::Ecc::MQVuserKeyingMaterial*>(),

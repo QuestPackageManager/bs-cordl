@@ -9,7 +9,7 @@ inline T* Unity::Collections::LowLevel::Unsafe::NativeListUnsafeUtility::GetUnsa
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::NativeListUnsafeUtility*>(),
                                                            { "GetUnsafePtr", { ::i2c::class_of<T>() }, { ::i2c::type_of<::Unity::Collections::NativeList_1<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T*>(nullptr, ___internal_method, list);
 }
 template <typename T>
@@ -18,7 +18,7 @@ inline T* Unity::Collections::LowLevel::Unsafe::NativeListUnsafeUtility::GetUnsa
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::NativeListUnsafeUtility*>(),
                                                            { "GetUnsafeReadOnlyPtr", { ::i2c::class_of<T>() }, { ::i2c::type_of<::Unity::Collections::NativeList_1<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T*>(nullptr, ___internal_method, list);
 }
 template <typename T>
@@ -27,7 +27,7 @@ inline void* Unity::Collections::LowLevel::Unsafe::NativeListUnsafeUtility::GetI
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::NativeListUnsafeUtility*>(),
                                                            { "GetInternalListDataPtrUnchecked", { ::i2c::class_of<T>() }, { ::i2c::type_of<::by_ref<::Unity::Collections::NativeList_1<T>>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void*>(nullptr, ___internal_method, list);
 }
 // Ctor Parameters []

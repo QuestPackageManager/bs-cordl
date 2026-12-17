@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerConnectedPlayerBeatmapObjectEventManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__IPoolableSerializable_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -70,7 +70,7 @@ namespace GlobalNamespace {
 struct CORDL_TYPE MultiplayerConnectedPlayerBeatmapObjectEventManager_TimestampedBeatmapObjectEventData {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x5e1172c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5df889c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(float_t time, ::GlobalNamespace::IPoolableSerializable* beatmapObjectEventData);
 
   // Ctor Parameters []
@@ -159,24 +159,24 @@ public:
     requires(::cordl_internals::type_constraint<T, ::GlobalNamespace::IPoolableSerializable*>)
   inline void HandleBeatmapObjectEventData(::StringW userId, int64_t syncTime, float_t songTime, T beatmapObjectEventData);
 
-  /// @brief Method InvokeCallback, addr 0x5e11470, size 0x230, virtual false, abstract: false, final false
+  /// @brief Method InvokeCallback, addr 0x5df85e0, size 0x230, virtual false, abstract: false, final false
   inline void InvokeCallback(::GlobalNamespace::IPoolableSerializable* noteEventData);
 
   static inline ::GlobalNamespace::MultiplayerConnectedPlayerBeatmapObjectEventManager* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e10fc0, size 0x3e0, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5df8130, size 0x3e0, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Pause, addr 0x5e116a0, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method Pause, addr 0x5df8810, size 0xc, virtual true, abstract: false, final true
   inline void Pause();
 
-  /// @brief Method Resume, addr 0x5e116ac, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method Resume, addr 0x5df881c, size 0x8, virtual true, abstract: false, final true
   inline void Resume();
 
-  /// @brief Method Start, addr 0x5e10bf0, size 0x3d0, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5df7d60, size 0x3d0, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x5e113a0, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5df8510, size 0xd0, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::System::Collections::Generic::Queue_1<::GlobalNamespace::MultiplayerConnectedPlayerBeatmapObjectEventManager_TimestampedBeatmapObjectEventData>* const&
@@ -242,50 +242,50 @@ public:
 
   constexpr void __cordl_internal_set_connectedPlayerSliderWasSpawnedEvent(::System::Action_1<::GlobalNamespace::SliderSpawnInfoNetSerializable*>* value);
 
-  /// @brief Method .ctor, addr 0x5e116b4, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5df8824, size 0x78, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_connectedPlayerNoteWasCutEvent, addr 0x5e108f0, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_connectedPlayerNoteWasCutEvent, addr 0x5df7a60, size 0xc0, virtual true, abstract: false, final true
   inline void add_connectedPlayerNoteWasCutEvent(::System::Action_1<::GlobalNamespace::NoteCutInfoNetSerializable*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_connectedPlayerNoteWasMissedEvent, addr 0x5e10a70, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_connectedPlayerNoteWasMissedEvent, addr 0x5df7be0, size 0xc0, virtual true, abstract: false, final true
   inline void add_connectedPlayerNoteWasMissedEvent(::System::Action_1<::GlobalNamespace::NoteMissInfoNetSerializable*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_connectedPlayerNoteWasSpawnedEvent, addr 0x5e10470, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_connectedPlayerNoteWasSpawnedEvent, addr 0x5df75e0, size 0xc0, virtual true, abstract: false, final true
   inline void add_connectedPlayerNoteWasSpawnedEvent(::System::Action_1<::GlobalNamespace::NoteSpawnInfoNetSerializable*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_connectedPlayerObstacleWasSpawnedEvent, addr 0x5e105f0, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_connectedPlayerObstacleWasSpawnedEvent, addr 0x5df7760, size 0xc0, virtual true, abstract: false, final true
   inline void add_connectedPlayerObstacleWasSpawnedEvent(::System::Action_1<::GlobalNamespace::ObstacleSpawnInfoNetSerializable*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_connectedPlayerSliderWasSpawnedEvent, addr 0x5e10770, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_connectedPlayerSliderWasSpawnedEvent, addr 0x5df78e0, size 0xc0, virtual true, abstract: false, final true
   inline void add_connectedPlayerSliderWasSpawnedEvent(::System::Action_1<::GlobalNamespace::SliderSpawnInfoNetSerializable*>* value);
 
   /// @brief Convert to "::GlobalNamespace::IConnectedPlayerBeatmapObjectEventManager"
   constexpr ::GlobalNamespace::IConnectedPlayerBeatmapObjectEventManager* i___GlobalNamespace__IConnectedPlayerBeatmapObjectEventManager() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_connectedPlayerNoteWasCutEvent, addr 0x5e109b0, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_connectedPlayerNoteWasCutEvent, addr 0x5df7b20, size 0xc0, virtual true, abstract: false, final true
   inline void remove_connectedPlayerNoteWasCutEvent(::System::Action_1<::GlobalNamespace::NoteCutInfoNetSerializable*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_connectedPlayerNoteWasMissedEvent, addr 0x5e10b30, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_connectedPlayerNoteWasMissedEvent, addr 0x5df7ca0, size 0xc0, virtual true, abstract: false, final true
   inline void remove_connectedPlayerNoteWasMissedEvent(::System::Action_1<::GlobalNamespace::NoteMissInfoNetSerializable*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_connectedPlayerNoteWasSpawnedEvent, addr 0x5e10530, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_connectedPlayerNoteWasSpawnedEvent, addr 0x5df76a0, size 0xc0, virtual true, abstract: false, final true
   inline void remove_connectedPlayerNoteWasSpawnedEvent(::System::Action_1<::GlobalNamespace::NoteSpawnInfoNetSerializable*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_connectedPlayerObstacleWasSpawnedEvent, addr 0x5e106b0, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_connectedPlayerObstacleWasSpawnedEvent, addr 0x5df7820, size 0xc0, virtual true, abstract: false, final true
   inline void remove_connectedPlayerObstacleWasSpawnedEvent(::System::Action_1<::GlobalNamespace::ObstacleSpawnInfoNetSerializable*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_connectedPlayerSliderWasSpawnedEvent, addr 0x5e10830, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_connectedPlayerSliderWasSpawnedEvent, addr 0x5df79a0, size 0xc0, virtual true, abstract: false, final true
   inline void remove_connectedPlayerSliderWasSpawnedEvent(::System::Action_1<::GlobalNamespace::SliderSpawnInfoNetSerializable*>* value);
 
 protected:

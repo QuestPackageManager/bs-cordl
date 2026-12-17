@@ -102,7 +102,7 @@ template <typename TAttribute>
 inline bool Unity::Properties::Property_2<TContainer, TValue>::HasAttribute() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Properties::Property_2<TContainer, TValue>*>(), { "HasAttribute", { ::i2c::class_of<TAttribute>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TAttribute>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TAttribute>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(this, ___internal_method);
 }
 template <typename TContainer, typename TValue>
@@ -111,7 +111,7 @@ template <typename TAttribute>
 inline TAttribute Unity::Properties::Property_2<TContainer, TValue>::GetAttribute() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Properties::Property_2<TContainer, TValue>*>(), { "GetAttribute", { ::i2c::class_of<TAttribute>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TAttribute>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TAttribute>() }));
   return ::cordl_internals::RunMethodRethrow<TAttribute>(this, ___internal_method);
 }
 template <typename TContainer, typename TValue>

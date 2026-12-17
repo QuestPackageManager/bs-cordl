@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SaberClashChecker.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -46,16 +46,16 @@ public:
   /// @brief Field _sabersAreClashing, offset 0x10, size 0x1
   __declspec(property(get = __cordl_internal_get__sabersAreClashing, put = __cordl_internal_set__sabersAreClashing)) bool _sabersAreClashing;
 
-  /// @brief Method AreSabersClashing, addr 0x5e44788, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method AreSabersClashing, addr 0x5e2b8f8, size 0x198, virtual false, abstract: false, final false
   inline bool AreSabersClashing(::by_ref<::UnityEngine::Vector3> clashingPoint);
 
   /// [Inject]
-  /// @brief Method Init, addr 0x5e49310, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5e30480, size 0x18, virtual false, abstract: false, final false
   inline void Init(::GlobalNamespace::SaberManager* saberManager);
 
   static inline ::GlobalNamespace::SaberClashChecker* New_ctor();
 
-  /// @brief Method SegmentToSegmentDist, addr 0x5e49328, size 0x278, virtual false, abstract: false, final false
+  /// @brief Method SegmentToSegmentDist, addr 0x5e30498, size 0x278, virtual false, abstract: false, final false
   inline float_t SegmentToSegmentDist(::UnityEngine::Vector3 fromA, ::UnityEngine::Vector3 toA, ::UnityEngine::Vector3 fromB, ::UnityEngine::Vector3 toB,
                                       ::by_ref<::UnityEngine::Vector3> inbetweenPoint);
 
@@ -89,7 +89,7 @@ public:
 
   constexpr void __cordl_internal_set__sabersAreClashing(bool value);
 
-  /// @brief Method .ctor, addr 0x5e495a0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e30710, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/StyleSheets/StyleSheetColor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(StyleSheetColor)
 namespace System::Collections::Generic {
@@ -34,10 +34,10 @@ public:
   /// @brief Field s_NameToColor, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_NameToColor, put = setStaticF_s_NameToColor)) ::System::Collections::Generic::Dictionary_2<::StringW, ::UnityEngine::Color32>* s_NameToColor;
 
-  /// @brief Method HexToColor32, addr 0x7207158, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method HexToColor32, addr 0x71ee3dc, size 0x14, virtual false, abstract: false, final false
   static inline ::UnityEngine::Color32 HexToColor32(uint32_t color);
 
-  /// @brief Method TryGetColor, addr 0x7207070, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method TryGetColor, addr 0x71ee2f4, size 0xe8, virtual false, abstract: false, final false
   static inline bool TryGetColor(::StringW name, ::by_ref<::UnityEngine::Color> color);
 
   static inline ::System::Collections::Generic::Dictionary_2<::StringW, ::UnityEngine::Color32>* getStaticF_s_NameToColor();

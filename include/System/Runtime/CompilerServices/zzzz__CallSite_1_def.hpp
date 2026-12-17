@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/CompilerServices/CallSite_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__CallSite_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CallSite_1)
 namespace System::Linq::Expressions {
@@ -114,7 +114,7 @@ public:
   CallSite_1___c(CallSite_1___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17187 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17185 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -223,7 +223,7 @@ public:
   CallSite_1(CallSite_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17188 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17186 };
 
   /// @brief Field Target, offset: 0x20, size: 0x8, def value: None
   T ___Target;

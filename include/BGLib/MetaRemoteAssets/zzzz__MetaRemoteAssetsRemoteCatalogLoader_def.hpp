@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BGLib/MetaRemoteAssets/MetaRemoteAssetsRemoteCatalogLoader.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__AsyncTaskMethodBuilder_1_def.hpp"
@@ -67,10 +67,10 @@ public:
 
   static inline ::BGLib::MetaRemoteAssets::MetaRemoteAssetsRemoteCatalogLoader___c* New_ctor();
 
-  /// @brief Method <LoadRemoteCatalogAsync>b__0_0, addr 0x35caa00, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method <LoadRemoteCatalogAsync>b__0_0, addr 0x35b5218, size 0xe0, virtual false, abstract: false, final false
   inline bool _LoadRemoteCatalogAsync_b__0_0(::UnityEngine::AddressableAssets::ResourceLocators::IResourceLocator* locator);
 
-  /// @brief Method .ctor, addr 0x35ca9fc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35b5214, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::BGLib::MetaRemoteAssets::MetaRemoteAssetsRemoteCatalogLoader___c* getStaticF___9();
@@ -96,7 +96,7 @@ public:
   MetaRemoteAssetsRemoteCatalogLoader___c(MetaRemoteAssetsRemoteCatalogLoader___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23256 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23172 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -115,11 +115,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x35caae0, size 0x4b4, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x35b52f8, size 0x4b4, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x35caf94, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x35b57ac, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -136,7 +136,7 @@ public:
                                                                              ::System::Runtime::CompilerServices::TaskAwaiter_1<bool> __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23257 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23173 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x28 };
@@ -178,12 +178,12 @@ public:
 
   /// [NullableContext(1)]
   /// [AsyncStateMachine(typeof(BGLib.MetaRemoteAssets.MetaRemoteAssetsRemoteCatalogLoader::<LoadRemoteCatalogAsync>d__0))]
-  /// @brief Method LoadRemoteCatalogAsync, addr 0x35ca8cc, size 0xd8, virtual true, abstract: false, final true
+  /// @brief Method LoadRemoteCatalogAsync, addr 0x35b50e4, size 0xd8, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task_1<bool>* LoadRemoteCatalogAsync(::System::Threading::CancellationToken cancellationToken);
 
   static inline ::BGLib::MetaRemoteAssets::MetaRemoteAssetsRemoteCatalogLoader* New_ctor();
 
-  /// @brief Method .ctor, addr 0x35ca9a4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35b51bc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::BGLib::MetaRemoteAssets::IRemoteCatalogLoader"
@@ -204,7 +204,7 @@ public:
   MetaRemoteAssetsRemoteCatalogLoader(MetaRemoteAssetsRemoteCatalogLoader const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23258 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23174 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/NetworkInformation/UnixNoLibCIPGlobalProperties.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/NetworkInformation/zzzz__UnixIPGlobalProperties_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(UnixNoLibCIPGlobalProperties)
 // Forward declare root types
 namespace System::Net::NetworkInformation {
@@ -24,10 +24,10 @@ public:
 
   static inline ::System::Net::NetworkInformation::UnixNoLibCIPGlobalProperties* New_ctor();
 
-  /// @brief Method .ctor, addr 0x67bc088, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67a3300, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_DomainName, addr 0x67bc074, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method get_DomainName, addr 0x67a32ec, size 0x14, virtual true, abstract: false, final false
   inline ::StringW get_DomainName();
 
 protected:
@@ -45,7 +45,7 @@ public:
   UnixNoLibCIPGlobalProperties(UnixNoLibCIPGlobalProperties const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12652 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12650 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

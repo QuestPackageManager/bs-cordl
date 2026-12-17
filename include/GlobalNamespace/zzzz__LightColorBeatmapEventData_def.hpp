@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LightColorBeatmapEventData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapEventData_def.hpp"
@@ -90,23 +90,23 @@ public:
 
   __declspec(property(get = get_usePreviousValue, put = set_usePreviousValue)) bool usePreviousValue;
 
-  /// @brief Method CopyColorDataFrom, addr 0x34fa6c8, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method CopyColorDataFrom, addr 0x34eded0, size 0x38, virtual false, abstract: false, final false
   inline void CopyColorDataFrom(::GlobalNamespace::LightColorBeatmapEventData* lightColorBeatmapEventData);
 
-  /// @brief Method DisableStrobe, addr 0x34fa700, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method DisableStrobe, addr 0x34edf08, size 0x8, virtual false, abstract: false, final false
   inline void DisableStrobe();
 
-  /// @brief Method GetCopy, addr 0x34fa708, size 0xe0, virtual true, abstract: false, final false
+  /// @brief Method GetCopy, addr 0x34edf10, size 0xe0, virtual true, abstract: false, final false
   inline ::GlobalNamespace::BeatmapDataItem* GetCopy();
 
-  /// @brief Method GetDefault, addr 0x34fa7e8, size 0x164, virtual true, abstract: false, final false
+  /// @brief Method GetDefault, addr 0x34edff0, size 0x164, virtual true, abstract: false, final false
   inline ::GlobalNamespace::BeatmapEventData* GetDefault();
 
   static inline ::GlobalNamespace::LightColorBeatmapEventData* New_ctor(float_t time, int32_t groupId, int32_t elementId, bool usePreviousValue, ::GlobalNamespace::EaseType easeType,
                                                                         ::GlobalNamespace::EnvironmentColorType colorType, float_t brightness, int32_t strobeBeatFrequency, float_t strobeBrightness,
                                                                         bool strobeFade);
 
-  /// @brief Method SubtypeIdentifier, addr 0x34fa6b4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method SubtypeIdentifier, addr 0x34edebc, size 0x14, virtual false, abstract: false, final false
   static inline int32_t SubtypeIdentifier(int32_t groupId, int32_t elementId);
 
   constexpr float_t const& __cordl_internal_get__brightness_k__BackingField() const;
@@ -163,90 +163,90 @@ public:
 
   constexpr void __cordl_internal_set__usePreviousValue_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x34fa5c4, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x34eddcc, size 0xf0, virtual false, abstract: false, final false
   inline void _ctor(float_t time, int32_t groupId, int32_t elementId, bool usePreviousValue, ::GlobalNamespace::EaseType easeType, ::GlobalNamespace::EnvironmentColorType colorType,
                     float_t brightness, int32_t strobeBeatFrequency, float_t strobeBrightness, bool strobeFade);
 
   static inline ::System::Collections::Generic::Dictionary_2<int32_t, ::GlobalNamespace::LightColorBeatmapEventData*>* getStaticF__defaults();
 
   /// [CompilerGenerated]
-  /// @brief Method get_brightness, addr 0x34fa584, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_brightness, addr 0x34edd8c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_brightness();
 
   /// [CompilerGenerated]
-  /// @brief Method get_colorType, addr 0x34fa574, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_colorType, addr 0x34edd7c, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::EnvironmentColorType get_colorType();
 
   /// [CompilerGenerated]
-  /// @brief Method get_easeType, addr 0x34fa564, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_easeType, addr 0x34edd6c, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::EaseType get_easeType();
 
   /// [CompilerGenerated]
-  /// @brief Method get_elementId, addr 0x34fa544, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_elementId, addr 0x34edd4c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_elementId();
 
   /// [CompilerGenerated]
-  /// @brief Method get_groupId, addr 0x34fa534, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_groupId, addr 0x34edd3c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_groupId();
 
-  /// @brief Method get_nextSameTypeEventData, addr 0x34fa4b8, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method get_nextSameTypeEventData, addr 0x34edcc0, size 0x7c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::LightColorBeatmapEventData* get_nextSameTypeEventData();
 
-  /// @brief Method get_previousSameTypeEventData, addr 0x34fa43c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method get_previousSameTypeEventData, addr 0x34edc44, size 0x7c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::LightColorBeatmapEventData* get_previousSameTypeEventData();
 
   /// [CompilerGenerated]
-  /// @brief Method get_strobeBeatFrequency, addr 0x34fa594, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_strobeBeatFrequency, addr 0x34edd9c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_strobeBeatFrequency();
 
   /// [CompilerGenerated]
-  /// @brief Method get_strobeBrightness, addr 0x34fa5a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_strobeBrightness, addr 0x34eddac, size 0x8, virtual false, abstract: false, final false
   inline float_t get_strobeBrightness();
 
   /// [CompilerGenerated]
-  /// @brief Method get_strobeFade, addr 0x34fa5b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_strobeFade, addr 0x34eddbc, size 0x8, virtual false, abstract: false, final false
   inline bool get_strobeFade();
 
   /// [CompilerGenerated]
-  /// @brief Method get_usePreviousValue, addr 0x34fa554, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_usePreviousValue, addr 0x34edd5c, size 0x8, virtual false, abstract: false, final false
   inline bool get_usePreviousValue();
 
   static inline void setStaticF__defaults(::System::Collections::Generic::Dictionary_2<int32_t, ::GlobalNamespace::LightColorBeatmapEventData*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_brightness, addr 0x34fa58c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_brightness, addr 0x34edd94, size 0x8, virtual false, abstract: false, final false
   inline void set_brightness(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_colorType, addr 0x34fa57c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_colorType, addr 0x34edd84, size 0x8, virtual false, abstract: false, final false
   inline void set_colorType(::GlobalNamespace::EnvironmentColorType value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_easeType, addr 0x34fa56c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_easeType, addr 0x34edd74, size 0x8, virtual false, abstract: false, final false
   inline void set_easeType(::GlobalNamespace::EaseType value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_elementId, addr 0x34fa54c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_elementId, addr 0x34edd54, size 0x8, virtual false, abstract: false, final false
   inline void set_elementId(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_groupId, addr 0x34fa53c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_groupId, addr 0x34edd44, size 0x8, virtual false, abstract: false, final false
   inline void set_groupId(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_strobeBeatFrequency, addr 0x34fa59c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_strobeBeatFrequency, addr 0x34edda4, size 0x8, virtual false, abstract: false, final false
   inline void set_strobeBeatFrequency(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_strobeBrightness, addr 0x34fa5ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_strobeBrightness, addr 0x34eddb4, size 0x8, virtual false, abstract: false, final false
   inline void set_strobeBrightness(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_strobeFade, addr 0x34fa5bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_strobeFade, addr 0x34eddc4, size 0x8, virtual false, abstract: false, final false
   inline void set_strobeFade(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_usePreviousValue, addr 0x34fa55c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_usePreviousValue, addr 0x34edd64, size 0x8, virtual false, abstract: false, final false
   inline void set_usePreviousValue(bool value);
 
 protected:
@@ -264,7 +264,7 @@ public:
   LightColorBeatmapEventData(LightColorBeatmapEventData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21959 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21875 };
 
   /// [CompilerGenerated]
   /// @brief Field <groupId>k__BackingField, offset: 0x3c, size: 0x4, def value: None

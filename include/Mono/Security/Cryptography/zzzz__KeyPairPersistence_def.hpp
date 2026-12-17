@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Mono/Security/Cryptography/KeyPairPersistence.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(KeyPairPersistence)
 namespace System::Security::Cryptography {
 class CspParameters;
@@ -65,56 +65,56 @@ public:
   /// @brief Field lockobj, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_lockobj, put = setStaticF_lockobj)) ::System::Object* lockobj;
 
-  /// @brief Method CanSecure, addr 0x5f103a8, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method CanSecure, addr 0x5ef7614, size 0x84, virtual false, abstract: false, final false
   static inline bool CanSecure(::StringW path);
 
-  /// @brief Method Copy, addr 0x5f0eb80, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method Copy, addr 0x5ef5dec, size 0x98, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::CspParameters* Copy(::System::Security::Cryptography::CspParameters* p);
 
-  /// @brief Method FromXml, addr 0x5f0fb64, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method FromXml, addr 0x5ef6dd0, size 0x124, virtual false, abstract: false, final false
   inline void FromXml(::StringW xml);
 
-  /// @brief Method IsMachineProtected, addr 0x5f1030c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method IsMachineProtected, addr 0x5ef7578, size 0x74, virtual false, abstract: false, final false
   static inline bool IsMachineProtected(::StringW path);
 
-  /// @brief Method IsUserProtected, addr 0x5f10298, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method IsUserProtected, addr 0x5ef7504, size 0x74, virtual false, abstract: false, final false
   static inline bool IsUserProtected(::StringW path);
 
-  /// @brief Method Load, addr 0x5f0fa04, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method Load, addr 0x5ef6c70, size 0x160, virtual false, abstract: false, final false
   inline bool Load();
 
   static inline ::Mono::Security::Cryptography::KeyPairPersistence* New_ctor(::System::Security::Cryptography::CspParameters* parameters);
 
   static inline ::Mono::Security::Cryptography::KeyPairPersistence* New_ctor(::System::Security::Cryptography::CspParameters* parameters, ::StringW keyPair);
 
-  /// @brief Method ProtectMachine, addr 0x5f1019c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method ProtectMachine, addr 0x5ef7408, size 0x74, virtual false, abstract: false, final false
   static inline bool ProtectMachine(::StringW path);
 
-  /// @brief Method ProtectUser, addr 0x5f10210, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method ProtectUser, addr 0x5ef747c, size 0x74, virtual false, abstract: false, final false
   static inline bool ProtectUser(::StringW path);
 
-  /// @brief Method Remove, addr 0x5f10284, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Remove, addr 0x5ef74f0, size 0x14, virtual false, abstract: false, final false
   inline void Remove();
 
-  /// @brief Method Save, addr 0x5f0fc88, size 0x220, virtual false, abstract: false, final false
+  /// @brief Method Save, addr 0x5ef6ef4, size 0x220, virtual false, abstract: false, final false
   inline void Save();
 
-  /// @brief Method ToXml, addr 0x5f0fea8, size 0x2f4, virtual false, abstract: false, final false
+  /// @brief Method ToXml, addr 0x5ef7114, size 0x2f4, virtual false, abstract: false, final false
   inline ::StringW ToXml();
 
-  /// @brief Method _CanSecure, addr 0x5f10380, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method _CanSecure, addr 0x5ef75ec, size 0x8, virtual false, abstract: false, final false
   static inline bool _CanSecure(char16_t* root);
 
-  /// @brief Method _IsMachineProtected, addr 0x5f103a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method _IsMachineProtected, addr 0x5ef760c, size 0x8, virtual false, abstract: false, final false
   static inline bool _IsMachineProtected(char16_t* path);
 
-  /// @brief Method _IsUserProtected, addr 0x5f10398, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method _IsUserProtected, addr 0x5ef7604, size 0x8, virtual false, abstract: false, final false
   static inline bool _IsUserProtected(char16_t* path);
 
-  /// @brief Method _ProtectMachine, addr 0x5f10390, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method _ProtectMachine, addr 0x5ef75fc, size 0x8, virtual false, abstract: false, final false
   static inline bool _ProtectMachine(char16_t* path);
 
-  /// @brief Method _ProtectUser, addr 0x5f10388, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method _ProtectUser, addr 0x5ef75f4, size 0x8, virtual false, abstract: false, final false
   static inline bool _ProtectUser(char16_t* path);
 
   constexpr ::StringW const& __cordl_internal_get__container() const;
@@ -141,10 +141,10 @@ public:
 
   constexpr void __cordl_internal_set__params(::System::Security::Cryptography::CspParameters* value);
 
-  /// @brief Method .ctor, addr 0x5f0eb08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ef5d74, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Security::Cryptography::CspParameters* parameters);
 
-  /// @brief Method .ctor, addr 0x5f0eb10, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ef5d7c, size 0x70, virtual false, abstract: false, final false
   inline void _ctor(::System::Security::Cryptography::CspParameters* parameters, ::StringW keyPair);
 
   static inline ::StringW getStaticF__machinePath();
@@ -157,28 +157,28 @@ public:
 
   static inline ::System::Object* getStaticF_lockobj();
 
-  /// @brief Method get_CanChange, addr 0x5f0f9f4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_CanChange, addr 0x5ef6c60, size 0x10, virtual false, abstract: false, final false
   inline bool get_CanChange();
 
-  /// @brief Method get_ContainerName, addr 0x5f0edcc, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method get_ContainerName, addr 0x5ef6038, size 0x100, virtual false, abstract: false, final false
   inline ::StringW get_ContainerName();
 
-  /// @brief Method get_Filename, addr 0x5f0ec18, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method get_Filename, addr 0x5ef5e84, size 0x1b4, virtual false, abstract: false, final false
   inline ::StringW get_Filename();
 
-  /// @brief Method get_KeyValue, addr 0x5f0f9d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_KeyValue, addr 0x5ef6c44, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_KeyValue();
 
-  /// @brief Method get_MachinePath, addr 0x5f0eee8, size 0x578, virtual false, abstract: false, final false
+  /// @brief Method get_MachinePath, addr 0x5ef6154, size 0x578, virtual false, abstract: false, final false
   static inline ::StringW get_MachinePath();
 
-  /// @brief Method get_UseDefaultKeyContainer, addr 0x5f1042c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_UseDefaultKeyContainer, addr 0x5ef7698, size 0x1c, virtual false, abstract: false, final false
   inline bool get_UseDefaultKeyContainer();
 
-  /// @brief Method get_UseMachineKeyStore, addr 0x5f0eecc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_UseMachineKeyStore, addr 0x5ef6138, size 0x1c, virtual false, abstract: false, final false
   inline bool get_UseMachineKeyStore();
 
-  /// @brief Method get_UserPath, addr 0x5f0f460, size 0x578, virtual false, abstract: false, final false
+  /// @brief Method get_UserPath, addr 0x5ef66cc, size 0x578, virtual false, abstract: false, final false
   static inline ::StringW get_UserPath();
 
   static inline void setStaticF__machinePath(::StringW value);
@@ -191,7 +191,7 @@ public:
 
   static inline void setStaticF_lockobj(::System::Object* value);
 
-  /// @brief Method set_KeyValue, addr 0x5f0f9e0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method set_KeyValue, addr 0x5ef6c4c, size 0x14, virtual false, abstract: false, final false
   inline void set_KeyValue(::StringW value);
 
 protected:

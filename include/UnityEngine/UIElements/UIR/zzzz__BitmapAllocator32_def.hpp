@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIR/BitmapAllocator32.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -85,28 +85,28 @@ public:
 
   __declspec(property(get = get_entryWidth)) int32_t entryWidth;
 
-  /// @brief Method Allocate, addr 0x71c58f4, size 0x460, virtual false, abstract: false, final false
+  /// @brief Method Allocate, addr 0x71acb78, size 0x460, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::BMPAlloc Allocate(::UnityEngine::UIElements::UIR::BaseShaderInfoStorage* storage);
 
-  /// @brief Method Construct, addr 0x71c5618, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method Construct, addr 0x71ac89c, size 0x114, virtual false, abstract: false, final false
   inline void Construct(int32_t pageHeight, int32_t entryWidth, int32_t entryHeight);
 
-  /// @brief Method CountTrailingZeroes, addr 0x71c5d54, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method CountTrailingZeroes, addr 0x71acfd8, size 0x64, virtual false, abstract: false, final false
   static inline uint8_t CountTrailingZeroes(uint32_t val);
 
-  /// @brief Method ForceFirstAlloc, addr 0x71c572c, size 0x1c8, virtual false, abstract: false, final false
+  /// @brief Method ForceFirstAlloc, addr 0x71ac9b0, size 0x1c8, virtual false, abstract: false, final false
   inline void ForceFirstAlloc(uint16_t firstPageX, uint16_t firstPageY);
 
-  /// @brief Method Free, addr 0x71c5db8, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method Free, addr 0x71ad03c, size 0x150, virtual false, abstract: false, final false
   inline void Free(::UnityEngine::UIElements::UIR::BMPAlloc alloc);
 
-  /// @brief Method GetAllocPageAtlasLocation, addr 0x71c5f18, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method GetAllocPageAtlasLocation, addr 0x71ad19c, size 0x84, virtual false, abstract: false, final false
   inline void GetAllocPageAtlasLocation(int32_t page, ::by_ref<uint16_t> x, ::by_ref<uint16_t> y);
 
-  /// @brief Method get_entryHeight, addr 0x71c5f10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_entryHeight, addr 0x71ad194, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_entryHeight();
 
-  /// @brief Method get_entryWidth, addr 0x71c5f08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_entryWidth, addr 0x71ad18c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_entryWidth();
 
   // Ctor Parameters []

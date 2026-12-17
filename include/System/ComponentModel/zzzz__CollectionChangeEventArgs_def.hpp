@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/ComponentModel/CollectionChangeEventArgs.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/ComponentModel/zzzz__CollectionChangeAction_def.hpp"
@@ -50,15 +50,15 @@ public:
 
   constexpr void __cordl_internal_set__Element_k__BackingField(::System::Object* value);
 
-  /// @brief Method .ctor, addr 0x681c8e8, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6803b60, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::System::ComponentModel::CollectionChangeAction action, ::System::Object* element);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Action, addr 0x681c954, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Action, addr 0x6803bcc, size 0x8, virtual true, abstract: false, final false
   inline ::System::ComponentModel::CollectionChangeAction get_Action();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Element, addr 0x681c95c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Element, addr 0x6803bd4, size 0x8, virtual true, abstract: false, final false
   inline ::System::Object* get_Element();
 
 protected:
@@ -76,7 +76,7 @@ public:
   CollectionChangeEventArgs(CollectionChangeEventArgs const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12188 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12186 };
 
   /// [CompilerGenerated]
   /// @brief Field <Action>k__BackingField, offset: 0x10, size: 0x4, def value: None

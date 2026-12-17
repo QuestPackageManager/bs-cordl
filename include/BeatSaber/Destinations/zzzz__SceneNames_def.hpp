@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Destinations/SceneNames.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SceneNames)
 namespace System::Collections::Generic {
 template <typename T> class HashSet_1;
@@ -35,7 +35,7 @@ public:
   __declspec(property(get = getStaticF_kScenesThatShouldDisableRootObjects,
                       put = setStaticF_kScenesThatShouldDisableRootObjects)) ::System::Collections::Generic::HashSet_1<::StringW>* kScenesThatShouldDisableRootObjects;
 
-  /// @brief Method ShouldDisableRootObjects, addr 0x352b458, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method ShouldDisableRootObjects, addr 0x351ec60, size 0xc8, virtual false, abstract: false, final false
   static inline bool ShouldDisableRootObjects(::StringW sceneName);
 
   static inline ::System::Collections::Generic::IReadOnlyList_1<::StringW>* getStaticF_kAllSceneNames();
@@ -61,7 +61,7 @@ public:
   SceneNames(SceneNames const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23936 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23852 };
 
   /// @brief Field kBigMirrorEnvironmentSceneName offset 0xffffffff size 0x8
   static constexpr ::ConstString kBigMirrorEnvironmentSceneName{ u"BigMirrorEnvironment" };

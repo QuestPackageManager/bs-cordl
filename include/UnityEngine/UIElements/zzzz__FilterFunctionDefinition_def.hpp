@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/FilterFunctionDefinition.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__FilterParameterDeclaration_def.hpp"
 #include "UnityEngine/UIElements/zzzz__PostProcessingPass_def.hpp"
 #include "UnityEngine/zzzz__ScriptableObject_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(FilterFunctionDefinition)
 namespace UnityEngine::UIElements {
 struct FilterParameterDeclaration;
@@ -68,25 +68,25 @@ public:
 
   constexpr void __cordl_internal_set_m_Passes(::ArrayW<::UnityEngine::UIElements::PostProcessingPass> value);
 
-  /// @brief Method .ctor, addr 0x7273f28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x725b1ac, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_filterName, addr 0x7273ef8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_filterName, addr 0x725b17c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_filterName();
 
-  /// @brief Method get_parameters, addr 0x7273f08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_parameters, addr 0x725b18c, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::UIElements::FilterParameterDeclaration> get_parameters();
 
-  /// @brief Method get_passes, addr 0x7273f18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_passes, addr 0x725b19c, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::UIElements::PostProcessingPass> get_passes();
 
-  /// @brief Method set_filterName, addr 0x7273f00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_filterName, addr 0x725b184, size 0x8, virtual false, abstract: false, final false
   inline void set_filterName(::StringW value);
 
-  /// @brief Method set_parameters, addr 0x7273f10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_parameters, addr 0x725b194, size 0x8, virtual false, abstract: false, final false
   inline void set_parameters(::ArrayW<::UnityEngine::UIElements::FilterParameterDeclaration> value);
 
-  /// @brief Method set_passes, addr 0x7273f20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_passes, addr 0x725b1a4, size 0x8, virtual false, abstract: false, final false
   inline void set_passes(::ArrayW<::UnityEngine::UIElements::PostProcessingPass> value);
 
 protected:

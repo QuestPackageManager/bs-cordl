@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/NoInterpMinIntParameter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__VolumeParameter_1_def.hpp"
@@ -34,13 +34,13 @@ public:
 
   constexpr void __cordl_internal_set_min(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6c28744, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c0f9bc, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(int32_t value, int32_t min, bool overrideState);
 
-  /// @brief Method get_value, addr 0x6c28728, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_value, addr 0x6c0f9a0, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_value();
 
-  /// @brief Method set_value, addr 0x6c28730, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method set_value, addr 0x6c0f9a8, size 0x14, virtual true, abstract: false, final false
   inline void set_value(int32_t value);
 
 protected:
@@ -58,7 +58,7 @@ public:
   NoInterpMinIntParameter(NoInterpMinIntParameter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9228 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9226 };
 
   /// @brief Field min, offset: 0x18, size: 0x4, def value: None
   int32_t ___min;

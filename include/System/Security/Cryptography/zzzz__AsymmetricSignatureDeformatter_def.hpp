@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/AsymmetricSignatureDeformatter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(AsymmetricSignatureDeformatter)
 namespace System::Security::Cryptography {
@@ -37,7 +37,7 @@ public:
   /// @brief Method VerifySignature, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline bool VerifySignature(::ArrayW<uint8_t> rgbHash, ::ArrayW<uint8_t> rgbSignature);
 
-  /// @brief Method .ctor, addr 0x5f4dc54, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f34ec0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

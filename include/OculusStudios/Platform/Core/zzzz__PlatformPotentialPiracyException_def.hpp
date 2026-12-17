@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "OculusStudios/Platform/Core/PlatformPotentialPiracyException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Exception_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(PlatformPotentialPiracyException)
 namespace System {
 class Exception;
@@ -29,13 +29,13 @@ public:
 
   static inline ::OculusStudios::Platform::Core::PlatformPotentialPiracyException* New_ctor(::StringW message, ::System::Exception* inner);
 
-  /// @brief Method .ctor, addr 0x6386cf0, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x636df5c, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6386d48, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x636dfb4, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x6386db4, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x636e020, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::System::Exception* inner);
 
 protected:
@@ -53,7 +53,7 @@ public:
   PlatformPotentialPiracyException(PlatformPotentialPiracyException const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23312 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23228 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

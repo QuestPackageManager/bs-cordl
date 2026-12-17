@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/SubsystemsImplementation/SubsystemWithProvider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -39,7 +39,7 @@ public:
   /// @brief Convert operator to "::UnityEngine::ISubsystem"
   constexpr operator ::UnityEngine::ISubsystem*() noexcept;
 
-  /// @brief Method Destroy, addr 0x7055f54, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method Destroy, addr 0x703d1d8, size 0x80, virtual true, abstract: false, final true
   inline void Destroy();
 
   static inline ::UnityEngine::SubsystemsImplementation::SubsystemWithProvider* New_ctor();
@@ -53,10 +53,10 @@ public:
   /// @brief Method OnStop, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void OnStop();
 
-  /// @brief Method Start, addr 0x7055ee0, size 0x3c, virtual true, abstract: false, final true
+  /// @brief Method Start, addr 0x703d164, size 0x3c, virtual true, abstract: false, final true
   inline void Start();
 
-  /// @brief Method Stop, addr 0x7055f1c, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method Stop, addr 0x703d1a0, size 0x38, virtual true, abstract: false, final true
   inline void Stop();
 
   constexpr ::UnityEngine::SubsystemsImplementation::SubsystemProvider* const& __cordl_internal_get__providerBase_k__BackingField() const;
@@ -71,22 +71,22 @@ public:
 
   constexpr void __cordl_internal_set__running_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x7055fec, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x703d270, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_providerBase, addr 0x7055fe4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_providerBase, addr 0x703d268, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::SubsystemsImplementation::SubsystemProvider* get_providerBase();
 
   /// [CompilerGenerated]
-  /// @brief Method get_running, addr 0x7055fd4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_running, addr 0x703d258, size 0x8, virtual true, abstract: false, final true
   inline bool get_running();
 
   /// @brief Convert to "::UnityEngine::ISubsystem"
   constexpr ::UnityEngine::ISubsystem* i___UnityEngine__ISubsystem() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_running, addr 0x7055fdc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_running, addr 0x703d260, size 0x8, virtual false, abstract: false, final false
   inline void set_running(bool value);
 
 protected:
@@ -104,7 +104,7 @@ public:
   SubsystemWithProvider(SubsystemWithProvider const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23415 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23331 };
 
   /// [CompilerGenerated]
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]

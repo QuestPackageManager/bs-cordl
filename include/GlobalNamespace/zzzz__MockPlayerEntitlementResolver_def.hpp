@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MockPlayerEntitlementResolver.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__EntitlementStatus_def.hpp"
@@ -9,7 +9,7 @@ CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__TaskAwaiter_1_def.hpp"
 #include "System/Threading/zzzz__CancellationToken_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(MockPlayerEntitlementResolver)
@@ -64,11 +64,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5e25f64, size 0x320, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5e0d0d4, size 0x320, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5e26284, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5e0d3f4, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -153,10 +153,10 @@ public:
   constexpr operator ::GlobalNamespace::IMockPlayerEntitlementResolver*() noexcept;
 
   /// [AsyncStateMachine(typeof(MockPlayerEntitlementResolver::<GetLevelEntitlementStatusAsync>d__4))]
-  /// @brief Method GetLevelEntitlementStatusAsync, addr 0x5e25e44, size 0xf0, virtual true, abstract: false, final true
+  /// @brief Method GetLevelEntitlementStatusAsync, addr 0x5e0cfb4, size 0xf0, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task_1<::GlobalNamespace::EntitlementsStatus>* GetLevelEntitlementStatusAsync(::StringW levelId, ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method IsDlcLevel, addr 0x5e25f34, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method IsDlcLevel, addr 0x5e0d0a4, size 0x30, virtual false, abstract: false, final false
   inline bool IsDlcLevel(::StringW levelId);
 
   static inline ::GlobalNamespace::MockPlayerEntitlementResolver* New_ctor(::GlobalNamespace::MockPlayerSettings* settings, ::GlobalNamespace::BeatmapLevelsModel* beatmapLevelsModel,
@@ -180,7 +180,7 @@ public:
 
   constexpr void __cordl_internal_set__settings(::GlobalNamespace::MockPlayerSettings* value);
 
-  /// @brief Method .ctor, addr 0x5e25b4c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e0ccbc, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::MockPlayerSettings* settings, ::GlobalNamespace::BeatmapLevelsModel* beatmapLevelsModel, ::GlobalNamespace::IEntitlementModel* entitlementModel);
 
   /// @brief Convert to "::GlobalNamespace::IMockPlayerEntitlementResolver"

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/UnifiedRayTracing/ReferenceCounter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -23,10 +23,10 @@ public:
   /// @brief Field value, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_value, put = __cordl_internal_set_value)) uint64_t value;
 
-  /// @brief Method Dec, addr 0x6e4a5a0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Dec, addr 0x6e31818, size 0x10, virtual false, abstract: false, final false
   inline void Dec();
 
-  /// @brief Method Inc, addr 0x6e4a560, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Inc, addr 0x6e317d8, size 0x10, virtual false, abstract: false, final false
   inline void Inc();
 
   static inline ::UnityEngine::Rendering::UnifiedRayTracing::ReferenceCounter* New_ctor();
@@ -37,7 +37,7 @@ public:
 
   constexpr void __cordl_internal_set_value(uint64_t value);
 
-  /// @brief Method .ctor, addr 0x6e4ae78, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e320f0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -55,7 +55,7 @@ public:
   ReferenceCounter(ReferenceCounter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20561 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20559 };
 
   /// @brief Field value, offset: 0x10, size: 0x8, def value: None
   uint64_t ___value;

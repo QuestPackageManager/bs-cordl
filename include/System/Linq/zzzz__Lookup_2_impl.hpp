@@ -516,7 +516,7 @@ inline ::System::Linq::Lookup_2<TKey, TElement>* System::Linq::Lookup_2<TKey, TE
                                                 { ::i2c::class_of<TSource>() },
                                                 { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<::System::Func_2<TSource, TKey>*>(),
                                                   ::i2c::type_of<::System::Func_2<TSource, TElement>*>(), ::i2c::type_of<::System::Collections::Generic::IEqualityComparer_1<TKey>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Linq::Lookup_2<TKey, TElement>*>(nullptr, ___internal_method, source, keySelector, elementSelector, comparer);
 }
 template <typename TKey, typename TElement> inline void System::Linq::Lookup_2<TKey, TElement>::_ctor(::System::Collections::Generic::IEqualityComparer_1<TKey>* comparer) {

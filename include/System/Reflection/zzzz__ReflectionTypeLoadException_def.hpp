@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "System/Reflection/ReflectionTypeLoadException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Exception_def.hpp"
 #include "System/zzzz__SystemException_def.hpp"
 #include "System/zzzz__Type_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ReflectionTypeLoadException)
 namespace System::Runtime::Serialization {
 class ISerializable;
@@ -54,17 +54,17 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*() noexcept;
 
-  /// @brief Method CreateString, addr 0x5fd5e5c, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method CreateString, addr 0x5fbd0c8, size 0x194, virtual false, abstract: false, final false
   inline ::StringW CreateString(bool isMessage);
 
-  /// @brief Method GetObjectData, addr 0x5fd5d1c, size 0x128, virtual true, abstract: false, final false
+  /// @brief Method GetObjectData, addr 0x5fbcf88, size 0x128, virtual true, abstract: false, final false
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
   static inline ::System::Reflection::ReflectionTypeLoadException* New_ctor(::ArrayW<::System::Type*> classes, ::ArrayW<::System::Exception*> exceptions);
 
   static inline ::System::Reflection::ReflectionTypeLoadException* New_ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method ToString, addr 0x5fd5ff0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x5fbd25c, size 0x8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::ArrayW<::System::Exception*> const& __cordl_internal_get__LoaderExceptions_k__BackingField() const;
@@ -79,21 +79,21 @@ public:
 
   constexpr void __cordl_internal_set__Types_k__BackingField(::ArrayW<::System::Type*> value);
 
-  /// @brief Method .ctor, addr 0x5fd5bb8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fbce24, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::System::Type*> classes, ::ArrayW<::System::Exception*> exceptions);
 
-  /// @brief Method .ctor, addr 0x5fd5bf4, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fbce60, size 0x128, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
   /// [CompilerGenerated]
-  /// @brief Method get_LoaderExceptions, addr 0x5fd5e4c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_LoaderExceptions, addr 0x5fbd0b8, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Exception*> get_LoaderExceptions();
 
-  /// @brief Method get_Message, addr 0x5fd5e54, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Message, addr 0x5fbd0c0, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Message();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Types, addr 0x5fd5e44, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Types, addr 0x5fbd0b0, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Type*> get_Types();
 
   /// @brief Convert to "::System::Runtime::Serialization::ISerializable"

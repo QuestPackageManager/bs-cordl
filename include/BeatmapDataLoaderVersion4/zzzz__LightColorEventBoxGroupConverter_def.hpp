@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatmapDataLoaderVersion4/LightColorEventBoxGroupConverter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatmapDataLoaderVersion4/zzzz__EventBoxGroupConverter_def.hpp"
@@ -41,16 +41,16 @@ namespace BeatmapDataLoaderVersion4 {
 class CORDL_TYPE LightColorEventBoxGroupConverter : public ::BeatmapDataLoaderVersion4::EventBoxGroupConverter {
 public:
   // Declarations
-  /// @brief Method ConvertEvents, addr 0x3a1c970, size 0x21c, virtual true, abstract: false, final false
+  /// @brief Method ConvertEvents, addr 0x3a07188, size 0x21c, virtual true, abstract: false, final false
   inline ::GlobalNamespace::BeatmapEventDataBox* ConvertEvents(::BeatmapSaveDataVersion4::EventBox eventBox, ::GlobalNamespace::IndexFilter* indexFilter);
 
-  /// @brief Method GetGroupSize, addr 0x3a1c8bc, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method GetGroupSize, addr 0x3a070d4, size 0xb4, virtual true, abstract: false, final false
   inline int32_t GetGroupSize(::GlobalNamespace::ILightGroup* lightGroup, ::BeatmapSaveDataVersion4::EventBox eventBox);
 
   static inline ::BeatmapDataLoaderVersion4::LightColorEventBoxGroupConverter* New_ctor(::BeatmapSaveDataVersion4::LightshowSaveData* lightshowSaveData,
                                                                                         ::GlobalNamespace::IEnvironmentLightGroups* lightGroups, ::GlobalNamespace::IBeatmapBoxConverter* boxConverter);
 
-  /// @brief Method .ctor, addr 0x3a1beec, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a06704, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::BeatmapSaveDataVersion4::LightshowSaveData* lightshowSaveData, ::GlobalNamespace::IEnvironmentLightGroups* lightGroups, ::GlobalNamespace::IBeatmapBoxConverter* boxConverter);
 
 protected:
@@ -68,7 +68,7 @@ public:
   LightColorEventBoxGroupConverter(LightColorEventBoxGroupConverter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14927 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14925 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

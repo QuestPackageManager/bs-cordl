@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Collections/NativeArrayDisposeJob.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Collections/zzzz__NativeArrayDispose_def.hpp"
@@ -27,11 +27,11 @@ public:
   /// @brief Convert operator to "::Unity::Jobs::IJob"
   constexpr operator ::Unity::Jobs::IJob*();
 
-  /// @brief Method Execute, addr 0x6eef70c, size 0x44, virtual true, abstract: false, final true
+  /// @brief Method Execute, addr 0x6ed6984, size 0x44, virtual true, abstract: false, final true
   inline void Execute();
 
   /// [RequiredByNativeCode]
-  /// @brief Method RegisterNativeArrayDisposeJobReflectionData, addr 0x6eef750, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method RegisterNativeArrayDisposeJobReflectionData, addr 0x6ed69c8, size 0x44, virtual false, abstract: false, final false
   static inline void RegisterNativeArrayDisposeJobReflectionData();
 
   /// @brief Convert to "::Unity::Jobs::IJob"
@@ -45,7 +45,7 @@ public:
   constexpr NativeArrayDisposeJob(::Unity::Collections::NativeArrayDispose Data) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9579 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9577 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

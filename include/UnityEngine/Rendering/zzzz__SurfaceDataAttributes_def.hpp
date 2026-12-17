@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/SurfaceDataAttributes.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
 #include "UnityEngine/Rendering/zzzz__FieldPrecision_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SurfaceDataAttributes)
 namespace UnityEngine::Rendering {
 struct FieldPrecision;
@@ -86,10 +86,10 @@ public:
 
   constexpr void __cordl_internal_set_sRGBDisplay(bool value);
 
-  /// @brief Method .ctor, addr 0x6c00844, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6be7abc, size 0xbc, virtual false, abstract: false, final false
   inline void _ctor(::StringW displayName, bool isDirection, bool sRGBDisplay, ::UnityEngine::Rendering::FieldPrecision precision, bool checkIsNormalized, ::StringW preprocessor);
 
-  /// @brief Method .ctor, addr 0x6c00900, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6be7b78, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::StringW> displayNames, bool isDirection, bool sRGBDisplay, ::UnityEngine::Rendering::FieldPrecision precision, bool checkIsNormalized, ::StringW preprocessor);
 
 protected:
@@ -107,7 +107,7 @@ public:
   SurfaceDataAttributes(SurfaceDataAttributes const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9103 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9101 };
 
   /// @brief Field displayNames, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<::StringW> ___displayNames;

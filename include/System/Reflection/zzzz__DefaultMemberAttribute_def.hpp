@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Reflection/DefaultMemberAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DefaultMemberAttribute)
 // Forward declare root types
 namespace System::Reflection {
@@ -34,11 +34,11 @@ public:
 
   constexpr void __cordl_internal_set__MemberName_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5fd26f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fb9964, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW memberName);
 
   /// [CompilerGenerated]
-  /// @brief Method get_MemberName, addr 0x5fd2700, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MemberName, addr 0x5fb996c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_MemberName();
 
 protected:

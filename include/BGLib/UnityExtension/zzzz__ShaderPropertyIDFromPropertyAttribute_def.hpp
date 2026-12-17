@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BGLib/UnityExtension/ShaderPropertyIDFromPropertyAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BGLib/UnityExtension/zzzz__ShaderPropertyIDFromRendererAttribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ShaderPropertyIDFromPropertyAttribute)
 namespace BGLib::UnityExtension {
 struct ShaderPropertyAttributeFilter_PropType;
@@ -27,7 +27,7 @@ public:
   /// @brief Field nestedPropertyName, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_nestedPropertyName, put = __cordl_internal_set_nestedPropertyName)) ::StringW nestedPropertyName;
 
-  /// @brief Method GetTargetName, addr 0x35dab78, size 0xe0, virtual true, abstract: false, final false
+  /// @brief Method GetTargetName, addr 0x35c5390, size 0xe0, virtual true, abstract: false, final false
   inline ::StringW GetTargetName();
 
   static inline ::BGLib::UnityExtension::ShaderPropertyIDFromPropertyAttribute* New_ctor(::StringW propertyName, ::StringW nestedPropertyName, ::StringW nameFilter,
@@ -39,7 +39,7 @@ public:
 
   constexpr void __cordl_internal_set_nestedPropertyName(::StringW value);
 
-  /// @brief Method .ctor, addr 0x35dab48, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35c5360, size 0x30, virtual false, abstract: false, final false
   inline void _ctor(::StringW propertyName, ::StringW nestedPropertyName, ::StringW nameFilter, ::BGLib::UnityExtension::ShaderPropertyAttributeFilter_PropType filterPropType);
 
 protected:
@@ -57,7 +57,7 @@ public:
   ShaderPropertyIDFromPropertyAttribute(ShaderPropertyIDFromPropertyAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21455 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21453 };
 
   /// @brief Field nestedPropertyName, offset: 0x28, size: 0x8, def value: None
   ::StringW ___nestedPropertyName;

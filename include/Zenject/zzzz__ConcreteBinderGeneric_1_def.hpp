@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Zenject/ConcreteBinderGeneric_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Zenject/zzzz__FromBinderGeneric_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(ConcreteBinderGeneric_1)
 namespace System::Collections::Generic {
 template <typename T> class IEnumerable_1;
@@ -107,7 +107,7 @@ public:
   ConcreteBinderGeneric_1___c__DisplayClass5_0(ConcreteBinderGeneric_1___c__DisplayClass5_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15056 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15054 };
 
   /// @brief Field concreteType, offset: 0x10, size: 0x8, def value: None
   ::System::Type* ___concreteType;
@@ -173,7 +173,7 @@ public:
   ConcreteBinderGeneric_1(ConcreteBinderGeneric_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15057 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15055 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

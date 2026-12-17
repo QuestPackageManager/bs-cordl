@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "OVR/OpenVR/CVRSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "OVR/OpenVR/zzzz__IVRSettings_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(CVRSettings)
@@ -35,42 +35,42 @@ public:
   /// @brief Field FnTable, offset 0x10, size 0x60
   __declspec(property(get = __cordl_internal_get_FnTable, put = __cordl_internal_set_FnTable)) ::OVR::OpenVR::IVRSettings FnTable;
 
-  /// @brief Method GetBool, addr 0x629da4c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetBool, addr 0x6284cb8, size 0x20, virtual false, abstract: false, final false
   inline bool GetBool(::StringW pchSection, ::StringW pchSettingsKey, ::by_ref<::OVR::OpenVR::EVRSettingsError> peError);
 
-  /// @brief Method GetFloat, addr 0x629da8c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetFloat, addr 0x6284cf8, size 0x20, virtual false, abstract: false, final false
   inline float_t GetFloat(::StringW pchSection, ::StringW pchSettingsKey, ::by_ref<::OVR::OpenVR::EVRSettingsError> peError);
 
-  /// @brief Method GetInt32, addr 0x629da6c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetInt32, addr 0x6284cd8, size 0x20, virtual false, abstract: false, final false
   inline int32_t GetInt32(::StringW pchSection, ::StringW pchSettingsKey, ::by_ref<::OVR::OpenVR::EVRSettingsError> peError);
 
-  /// @brief Method GetSettingsErrorNameFromEnum, addr 0x629d918, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method GetSettingsErrorNameFromEnum, addr 0x6284b84, size 0x8c, virtual false, abstract: false, final false
   inline ::StringW GetSettingsErrorNameFromEnum(::OVR::OpenVR::EVRSettingsError eError);
 
-  /// @brief Method GetString, addr 0x629daac, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetString, addr 0x6284d18, size 0x20, virtual false, abstract: false, final false
   inline void GetString(::StringW pchSection, ::StringW pchSettingsKey, ::System::Text::StringBuilder* pchValue, uint32_t unValueLen, ::by_ref<::OVR::OpenVR::EVRSettingsError> peError);
 
   static inline ::OVR::OpenVR::CVRSettings* New_ctor(::System::IntPtr pInterface);
 
-  /// @brief Method RemoveKeyInSection, addr 0x629daec, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method RemoveKeyInSection, addr 0x6284d58, size 0x20, virtual false, abstract: false, final false
   inline void RemoveKeyInSection(::StringW pchSection, ::StringW pchSettingsKey, ::by_ref<::OVR::OpenVR::EVRSettingsError> peError);
 
-  /// @brief Method RemoveSection, addr 0x629dacc, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method RemoveSection, addr 0x6284d38, size 0x20, virtual false, abstract: false, final false
   inline void RemoveSection(::StringW pchSection, ::by_ref<::OVR::OpenVR::EVRSettingsError> peError);
 
-  /// @brief Method SetBool, addr 0x629d9c8, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method SetBool, addr 0x6284c34, size 0x24, virtual false, abstract: false, final false
   inline void SetBool(::StringW pchSection, ::StringW pchSettingsKey, bool bValue, ::by_ref<::OVR::OpenVR::EVRSettingsError> peError);
 
-  /// @brief Method SetFloat, addr 0x629da0c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method SetFloat, addr 0x6284c78, size 0x20, virtual false, abstract: false, final false
   inline void SetFloat(::StringW pchSection, ::StringW pchSettingsKey, float_t flValue, ::by_ref<::OVR::OpenVR::EVRSettingsError> peError);
 
-  /// @brief Method SetInt32, addr 0x629d9ec, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method SetInt32, addr 0x6284c58, size 0x20, virtual false, abstract: false, final false
   inline void SetInt32(::StringW pchSection, ::StringW pchSettingsKey, int32_t nValue, ::by_ref<::OVR::OpenVR::EVRSettingsError> peError);
 
-  /// @brief Method SetString, addr 0x629da2c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method SetString, addr 0x6284c98, size 0x20, virtual false, abstract: false, final false
   inline void SetString(::StringW pchSection, ::StringW pchSettingsKey, ::StringW pchValue, ::by_ref<::OVR::OpenVR::EVRSettingsError> peError);
 
-  /// @brief Method Sync, addr 0x629d9a4, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method Sync, addr 0x6284c10, size 0x24, virtual false, abstract: false, final false
   inline bool Sync(bool bForce, ::by_ref<::OVR::OpenVR::EVRSettingsError> peError);
 
   constexpr ::OVR::OpenVR::IVRSettings const& __cordl_internal_get_FnTable() const;
@@ -79,7 +79,7 @@ public:
 
   constexpr void __cordl_internal_set_FnTable(::OVR::OpenVR::IVRSettings value);
 
-  /// @brief Method .ctor, addr 0x629d818, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6284a84, size 0x100, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr pInterface);
 
 protected:
@@ -97,7 +97,7 @@ public:
   CVRSettings(CVRSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8516 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8514 };
 
   /// @brief Field FnTable, offset: 0x10, size: 0x60, def value: None
   ::OVR::OpenVR::IVRSettings ___FnTable;

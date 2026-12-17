@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/BerBitString.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__DerBitString_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BerBitString)
 namespace Org::BouncyCastle::Asn1 {
@@ -27,7 +27,7 @@ namespace Org::BouncyCastle::Asn1 {
 class CORDL_TYPE BerBitString : public ::Org::BouncyCastle::Asn1::DerBitString {
 public:
   // Declarations
-  /// @brief Method Encode, addr 0x3939328, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method Encode, addr 0x3923b40, size 0xe8, virtual true, abstract: false, final false
   inline void Encode(::Org::BouncyCastle::Asn1::DerOutputStream* derOut);
 
   static inline ::Org::BouncyCastle::Asn1::BerBitString* New_ctor(::ArrayW<uint8_t> data);
@@ -38,16 +38,16 @@ public:
 
   static inline ::Org::BouncyCastle::Asn1::BerBitString* New_ctor(::Org::BouncyCastle::Asn1::Asn1Encodable* obj);
 
-  /// @brief Method .ctor, addr 0x39391e4, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39239fc, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> data);
 
-  /// @brief Method .ctor, addr 0x3939170, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3923988, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> data, int32_t padBits);
 
-  /// @brief Method .ctor, addr 0x3939250, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3923a68, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(int32_t namedBits);
 
-  /// @brief Method .ctor, addr 0x39392bc, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3923ad4, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1Encodable* obj);
 
 protected:

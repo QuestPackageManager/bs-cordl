@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LevelStatsView.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -40,15 +40,15 @@ public:
   /// @brief Field _maxRankText, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get__maxRankText, put = __cordl_internal_set__maxRankText)) ::UnityW<::TMPro::TextMeshProUGUI> _maxRankText;
 
-  /// @brief Method Hide, addr 0x5d2b488, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method Hide, addr 0x5d130a8, size 0x24, virtual false, abstract: false, final false
   inline void Hide();
 
   static inline ::GlobalNamespace::LevelStatsView* New_ctor();
 
-  /// @brief Method ShowStats, addr 0x5d2b4ac, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method ShowStats, addr 0x5d130cc, size 0x2c, virtual false, abstract: false, final false
   inline void ShowStats(/* [IsReadOnly] */ ::by_ref<::GlobalNamespace::BeatmapKey const> beatmapKey, ::GlobalNamespace::PlayerData* playerData);
 
-  /// @brief Method ShowStats, addr 0x5d2b4d8, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method ShowStats, addr 0x5d130f8, size 0x170, virtual false, abstract: false, final false
   inline void ShowStats(::GlobalNamespace::PlayerLevelStatsData* playerLevelStats);
 
   constexpr ::UnityW<::TMPro::TextMeshProUGUI> const& __cordl_internal_get__highScoreText() const;
@@ -69,7 +69,7 @@ public:
 
   constexpr void __cordl_internal_set__maxRankText(::UnityW<::TMPro::TextMeshProUGUI> value);
 
-  /// @brief Method .ctor, addr 0x5d2b648, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d13268, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

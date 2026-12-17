@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/Manager/Watch_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Meta/XR/ImmersiveDebugger/Manager/zzzz__Watch_def.hpp"
 #include "System/zzzz__MulticastDelegate_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Watch_1)
 namespace Meta::XR::ImmersiveDebugger::Manager {
@@ -95,7 +95,7 @@ public:
   Watch_1_ToDisplayStringSignature(Watch_1_ToDisplayStringSignature const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19023 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19021 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -152,7 +152,7 @@ public:
   Watch_1___c__DisplayClass20_0(Watch_1___c__DisplayClass20_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19024 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19022 };
 
   /// @brief Field memberInfo, offset: 0x10, size: 0x8, def value: None
   ::System::Reflection::MemberInfo* ___memberInfo;
@@ -270,7 +270,7 @@ public:
   Watch_1(Watch_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19025 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19023 };
 
   /// @brief Field _getter, offset: 0x40, size: 0x8, def value: None
   ::System::Func_1<T>* ____getter;

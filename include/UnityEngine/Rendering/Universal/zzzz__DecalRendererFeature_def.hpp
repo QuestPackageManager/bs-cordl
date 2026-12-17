@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/DecalRendererFeature.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/Universal/zzzz__DecalTechnique_def.hpp"
@@ -206,51 +206,51 @@ public:
 
   __declspec(property(get = get_settings)) ::UnityEngine::Rendering::Universal::DecalSettings* settings;
 
-  /// @brief Method AddRenderPasses, addr 0x6ce4a78, size 0x1a4, virtual true, abstract: false, final false
+  /// @brief Method AddRenderPasses, addr 0x6ccbcf0, size 0x1a4, virtual true, abstract: false, final false
   inline void AddRenderPasses(::UnityEngine::Rendering::Universal::ScriptableRenderer* renderer, ::by_ref<::UnityEngine::Rendering::Universal::RenderingData> renderingData);
 
   /// [Conditional("ENABLE_ADAPTIVE_PERFORMANCE")]
-  /// @brief Method ChangeAdaptivePerformanceDrawDistances, addr 0x6ce4940, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method ChangeAdaptivePerformanceDrawDistances, addr 0x6ccbbb8, size 0xd8, virtual false, abstract: false, final false
   inline void ChangeAdaptivePerformanceDrawDistances();
 
-  /// @brief Method Create, addr 0x6ce3a40, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method Create, addr 0x6ccacb8, size 0x64, virtual true, abstract: false, final false
   inline void Create();
 
-  /// @brief Method Dispose, addr 0x6ce4c84, size 0x114, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x6ccbefc, size 0x114, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method GetDBufferSettings, addr 0x6ce3d80, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method GetDBufferSettings, addr 0x6ccaff8, size 0x70, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::DBufferSettings* GetDBufferSettings();
 
-  /// @brief Method GetScreenSpaceSettings, addr 0x6ce3df0, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method GetScreenSpaceSettings, addr 0x6ccb068, size 0x70, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::DecalScreenSpaceSettings* GetScreenSpaceSettings();
 
-  /// @brief Method GetTechnique, addr 0x6ce3b6c, size 0x214, virtual false, abstract: false, final false
+  /// @brief Method GetTechnique, addr 0x6ccade4, size 0x214, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::DecalTechnique GetTechnique(bool isDeferred, bool needsGBufferAccurateNormals, bool checkForInvalidTechniques);
 
-  /// @brief Method GetTechnique, addr 0x6ce3fa8, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method GetTechnique, addr 0x6ccb220, size 0xf4, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::DecalTechnique GetTechnique(::UnityEngine::Rendering::Universal::ScriptableRenderer* renderer);
 
-  /// @brief Method GetTechnique, addr 0x6ce3e60, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method GetTechnique, addr 0x6ccb0d8, size 0x148, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::DecalTechnique GetTechnique(::UnityEngine::Rendering::Universal::ScriptableRendererData* renderer);
 
-  /// @brief Method IsAutomaticDBuffer, addr 0x6ce40e8, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method IsAutomaticDBuffer, addr 0x6ccb360, size 0xb8, virtual false, abstract: false, final false
   inline bool IsAutomaticDBuffer();
 
   static inline ::UnityEngine::Rendering::Universal::DecalRendererFeature* New_ctor();
 
-  /// @brief Method OnCameraPreCull, addr 0x6ce47a0, size 0x140, virtual true, abstract: false, final false
+  /// @brief Method OnCameraPreCull, addr 0x6ccba18, size 0x140, virtual true, abstract: false, final false
   inline void OnCameraPreCull(::UnityEngine::Rendering::Universal::ScriptableRenderer* renderer, /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::Universal::CameraData const> cameraData);
 
-  /// @brief Method RecreateSystemsIfNeeded, addr 0x6ce41a0, size 0x600, virtual false, abstract: false, final false
+  /// @brief Method RecreateSystemsIfNeeded, addr 0x6ccb418, size 0x600, virtual false, abstract: false, final false
   inline bool RecreateSystemsIfNeeded(::UnityEngine::Rendering::Universal::ScriptableRenderer* renderer, /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::Universal::CameraData const> cameraData);
 
-  /// @brief Method RequireRenderingLayers, addr 0x6ce3aa4, size 0xc8, virtual true, abstract: false, final false
+  /// @brief Method RequireRenderingLayers, addr 0x6ccad1c, size 0xc8, virtual true, abstract: false, final false
   inline bool RequireRenderingLayers(bool isDeferred, bool needsGBufferAccurateNormals, ::by_ref<::UnityEngine::Rendering::Universal::RenderingLayerUtils_Event> atEvent,
                                      ::by_ref<::UnityEngine::Rendering::Universal::RenderingLayerUtils_MaskSize> maskSize);
 
   /// [Obsolete("This rendering path is for Compatibility Mode only which has been deprecated and hidden behind URP_COMPATIBILITY_MODE define. This will do nothing.")]
-  /// @brief Method SetupRenderPasses, addr 0x6ce3950, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method SetupRenderPasses, addr 0x6ccabc8, size 0x4, virtual true, abstract: false, final false
   inline void SetupRenderPasses(::UnityEngine::Rendering::Universal::ScriptableRenderer* renderer, /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::Universal::RenderingData const> renderingData);
 
   constexpr ::UnityEngine::Rendering::Universal::DBufferCopyDepthPass* const& __cordl_internal_get_m_CopyDepthPass() const;
@@ -397,25 +397,25 @@ public:
 
   constexpr void __cordl_internal_set_m_Technique(::UnityEngine::Rendering::Universal::DecalTechnique value);
 
-  /// @brief Method .ctor, addr 0x6ce4d98, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ccc010, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Rendering::Universal::SharedDecalEntityManager* getStaticF__sharedDecalEntityManager_k__BackingField();
 
-  /// @brief Method get_intermediateRendering, addr 0x6ce39b8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_intermediateRendering, addr 0x6ccac30, size 0x10, virtual false, abstract: false, final false
   inline bool get_intermediateRendering();
 
-  /// @brief Method get_isGLDevice, addr 0x6ce39e0, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_isGLDevice, addr 0x6ccac58, size 0x60, virtual false, abstract: false, final false
   static inline bool get_isGLDevice();
 
-  /// @brief Method get_requiresDecalLayers, addr 0x6ce39c8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_requiresDecalLayers, addr 0x6ccac40, size 0x18, virtual false, abstract: false, final false
   inline bool get_requiresDecalLayers();
 
-  /// @brief Method get_settings, addr 0x6ce39b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_settings, addr 0x6ccac28, size 0x8, virtual false, abstract: false, final false
   inline ::by_ref<::UnityEngine::Rendering::Universal::DecalSettings*> get_settings();
 
   /// [CompilerGenerated]
-  /// @brief Method get_sharedDecalEntityManager, addr 0x6ce3954, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_sharedDecalEntityManager, addr 0x6ccabcc, size 0x5c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::Universal::SharedDecalEntityManager* get_sharedDecalEntityManager();
 
   static inline void setStaticF__sharedDecalEntityManager_k__BackingField(::UnityEngine::Rendering::Universal::SharedDecalEntityManager* value);
@@ -435,7 +435,7 @@ public:
   DecalRendererFeature(DecalRendererFeature const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12975 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12973 };
 
   /// [SerializeField]
   /// @brief Field m_Settings, offset: 0x20, size: 0x8, def value: None

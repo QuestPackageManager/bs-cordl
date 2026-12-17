@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RenderTextureParameter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__VolumeParameter_1_def.hpp"
@@ -24,12 +24,12 @@ namespace UnityEngine::Rendering {
 class CORDL_TYPE RenderTextureParameter : public ::UnityEngine::Rendering::VolumeParameter_1<::UnityW<::UnityEngine::RenderTexture>> {
 public:
   // Declarations
-  /// @brief Method GetHashCode, addr 0x6c29b10, size 0x104, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6c10d88, size 0x104, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::UnityEngine::Rendering::RenderTextureParameter* New_ctor(::UnityEngine::RenderTexture* value, bool overrideState);
 
-  /// @brief Method .ctor, addr 0x6c29aac, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c10d24, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::RenderTexture* value, bool overrideState);
 
 protected:
@@ -47,7 +47,7 @@ public:
   RenderTextureParameter(RenderTextureParameter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9255 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9253 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

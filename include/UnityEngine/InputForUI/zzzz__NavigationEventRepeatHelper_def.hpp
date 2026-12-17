@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputForUI/NavigationEventRepeatHelper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -45,10 +45,10 @@ public:
 
   static inline ::UnityEngine::InputForUI::NavigationEventRepeatHelper* New_ctor();
 
-  /// @brief Method Reset, addr 0x6ffe334, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x6fe55b8, size 0x68, virtual false, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method ShouldSendMoveEvent, addr 0x6ffe39c, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method ShouldSendMoveEvent, addr 0x6fe5620, size 0x118, virtual false, abstract: false, final false
   inline bool ShouldSendMoveEvent(::Unity::IntegerTime::DiscreteTime timestamp, ::UnityEngine::InputForUI::NavigationEvent_Direction direction, bool axisButtonsWherePressedThisFrame);
 
   constexpr int32_t const& __cordl_internal_get_m_ConsecutiveMoveCount() const;
@@ -81,7 +81,7 @@ public:
 
   constexpr void __cordl_internal_set_m_PrevActionTime(::Unity::IntegerTime::DiscreteTime value);
 
-  /// @brief Method .ctor, addr 0x6ffb944, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fe2bc8, size 0x150, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -99,7 +99,7 @@ public:
   NavigationEventRepeatHelper(NavigationEventRepeatHelper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22616 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22532 };
 
   /// @brief Field m_ConsecutiveMoveCount, offset: 0x10, size: 0x4, def value: None
   int32_t ___m_ConsecutiveMoveCount;

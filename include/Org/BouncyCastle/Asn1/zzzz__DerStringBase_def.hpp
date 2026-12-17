@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/DerStringBase.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DerStringBase)
 namespace Org::BouncyCastle::Asn1 {
@@ -27,7 +27,7 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Asn1::IAsn1String"
   constexpr operator ::Org::BouncyCastle::Asn1::IAsn1String*() noexcept;
 
-  /// @brief Method Asn1GetHashCode, addr 0x35fd1e4, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method Asn1GetHashCode, addr 0x35e79fc, size 0x20, virtual true, abstract: false, final false
   inline int32_t Asn1GetHashCode();
 
   /// @brief Method GetString, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -35,10 +35,10 @@ public:
 
   static inline ::Org::BouncyCastle::Asn1::DerStringBase* New_ctor();
 
-  /// @brief Method ToString, addr 0x35fd1d8, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x35e79f0, size 0xc, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x35fd1d4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35e79ec, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::Org::BouncyCastle::Asn1::IAsn1String"

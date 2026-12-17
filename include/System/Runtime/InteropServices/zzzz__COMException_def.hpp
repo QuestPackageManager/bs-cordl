@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/InteropServices/COMException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/InteropServices/zzzz__ExternalException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(COMException)
 namespace System::Runtime::Serialization {
 class SerializationInfo;
@@ -30,13 +30,13 @@ public:
 
   static inline ::System::Runtime::InteropServices::COMException* New_ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method ToString, addr 0x5fc0ccc, size 0x1f4, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x5fa7f38, size 0x1f4, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x5fc0cc0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fa7f2c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5fc0cc4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fa7f30, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
 protected:

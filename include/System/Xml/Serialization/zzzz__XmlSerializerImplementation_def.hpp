@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Serialization/XmlSerializerImplementation.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -24,7 +24,7 @@ public:
   // Declarations
   __declspec(property(get = get_Writer)) ::System::Xml::Serialization::XmlSerializationWriter* Writer;
 
-  /// @brief Method get_Writer, addr 0x67771e4, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method get_Writer, addr 0x675e45c, size 0x38, virtual true, abstract: false, final false
   inline ::System::Xml::Serialization::XmlSerializationWriter* get_Writer();
 
 protected:
@@ -42,7 +42,7 @@ public:
   XmlSerializerImplementation(XmlSerializerImplementation const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11515 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11513 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

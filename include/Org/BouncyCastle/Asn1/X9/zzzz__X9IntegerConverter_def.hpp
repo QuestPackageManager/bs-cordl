@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/X9/X9IntegerConverter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X9IntegerConverter)
 namespace Org::BouncyCastle::Math::EC {
@@ -30,18 +30,18 @@ namespace Org::BouncyCastle::Asn1::X9 {
 class CORDL_TYPE X9IntegerConverter : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetByteLength, addr 0x392fec4, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method GetByteLength, addr 0x391a6dc, size 0x34, virtual false, abstract: false, final false
   static inline int32_t GetByteLength(::Org::BouncyCastle::Math::EC::ECCurve* c);
 
-  /// @brief Method GetByteLength, addr 0x392fb7c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method GetByteLength, addr 0x391a394, size 0x34, virtual false, abstract: false, final false
   static inline int32_t GetByteLength(::Org::BouncyCastle::Math::EC::ECFieldElement* fe);
 
-  /// @brief Method IntegerToBytes, addr 0x392fbb0, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method IntegerToBytes, addr 0x391a3c8, size 0xec, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> IntegerToBytes(::Org::BouncyCastle::Math::BigInteger* s, int32_t qLength);
 
   static inline ::Org::BouncyCastle::Asn1::X9::X9IntegerConverter* New_ctor();
 
-  /// @brief Method .ctor, addr 0x392fef8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x391a710, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/InteriorNode.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__SyntaxTreeNode_def.hpp"
@@ -38,10 +38,10 @@ public:
   /// @brief Field rightChild, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_rightChild, put = __cordl_internal_set_rightChild)) ::System::Xml::Schema::SyntaxTreeNode* rightChild;
 
-  /// @brief Method ExpandTree, addr 0x67842c8, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method ExpandTree, addr 0x676b540, size 0x64, virtual true, abstract: false, final false
   inline void ExpandTree(::System::Xml::Schema::InteriorNode* parent, ::System::Xml::Schema::SymbolsDictionary* symbols, ::System::Xml::Schema::Positions* positions);
 
-  /// @brief Method ExpandTreeNoRecursive, addr 0x67840dc, size 0x1ec, virtual false, abstract: false, final false
+  /// @brief Method ExpandTreeNoRecursive, addr 0x676b354, size 0x1ec, virtual false, abstract: false, final false
   inline void ExpandTreeNoRecursive(::System::Xml::Schema::InteriorNode* parent, ::System::Xml::Schema::SymbolsDictionary* symbols, ::System::Xml::Schema::Positions* positions);
 
   static inline ::System::Xml::Schema::InteriorNode* New_ctor();
@@ -58,19 +58,19 @@ public:
 
   constexpr void __cordl_internal_set_rightChild(::System::Xml::Schema::SyntaxTreeNode* value);
 
-  /// @brief Method .ctor, addr 0x678432c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x676b5a4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_LeftChild, addr 0x67840bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_LeftChild, addr 0x676b334, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::SyntaxTreeNode* get_LeftChild();
 
-  /// @brief Method get_RightChild, addr 0x67840cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RightChild, addr 0x676b344, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::SyntaxTreeNode* get_RightChild();
 
-  /// @brief Method set_LeftChild, addr 0x67840c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_LeftChild, addr 0x676b33c, size 0x8, virtual false, abstract: false, final false
   inline void set_LeftChild(::System::Xml::Schema::SyntaxTreeNode* value);
 
-  /// @brief Method set_RightChild, addr 0x67840d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_RightChild, addr 0x676b34c, size 0x8, virtual false, abstract: false, final false
   inline void set_RightChild(::System::Xml::Schema::SyntaxTreeNode* value);
 
 protected:
@@ -88,7 +88,7 @@ public:
   InteriorNode(InteriorNode const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11564 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11562 };
 
   /// @brief Field leftChild, offset: 0x10, size: 0x8, def value: None
   ::System::Xml::Schema::SyntaxTreeNode* ___leftChild;

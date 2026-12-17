@@ -32,7 +32,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::UnityEngine::Rendering::ProbeVolumeBakingSet> (::UnityEngine::Rendering::ProbeVolumePerSceneData::*)()>(
     &::UnityEngine::Rendering::ProbeVolumePerSceneData::get_bakingSet)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6bef834;
+  constexpr static std::size_t addrs = 0x6bd6aac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ProbeVolumePerSceneData*>(), { "get_bakingSet", {}, {} })));
@@ -44,7 +44,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::ProbeVolumePerSceneData::*)()>(&::UnityEngine::Rendering::ProbeVolumePerSceneData::Clear)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x6bef83c;
+  constexpr static std::size_t addrs = 0x6bd6ab4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ProbeVolumePerSceneData*>(), { "Clear", {}, {} })));
@@ -56,7 +56,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::ProbeVolumePerSceneData::*)()>(&::UnityEngine::Rendering::ProbeVolumePerSceneData::QueueSceneLoading)> {
   constexpr static std::size_t size = 0x100;
-  constexpr static std::size_t addrs = 0x6bef954;
+  constexpr static std::size_t addrs = 0x6bd6bcc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ProbeVolumePerSceneData*>(), { "QueueSceneLoading", {}, {} })));
@@ -68,7 +68,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::ProbeVolumePerSceneData::*)()>(&::UnityEngine::Rendering::ProbeVolumePerSceneData::QueueSceneRemoval)> {
   constexpr static std::size_t size = 0x100;
-  constexpr static std::size_t addrs = 0x6bef854;
+  constexpr static std::size_t addrs = 0x6bd6acc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ProbeVolumePerSceneData*>(), { "QueueSceneRemoval", {}, {} })));
@@ -80,7 +80,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::ProbeVolumePerSceneData::*)()>(&::UnityEngine::Rendering::ProbeVolumePerSceneData::OnEnable)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x6befa54;
+  constexpr static std::size_t addrs = 0x6bd6ccc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ProbeVolumePerSceneData*>(), { "OnEnable", {}, {} })));
@@ -92,7 +92,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::ProbeVolumePerSceneData::*)()>(&::UnityEngine::Rendering::ProbeVolumePerSceneData::OnDisable)> {
   constexpr static std::size_t size = 0xb8;
-  constexpr static std::size_t addrs = 0x6befb04;
+  constexpr static std::size_t addrs = 0x6bd6d7c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ProbeVolumePerSceneData*>(), { "OnDisable", {}, {} })));
@@ -104,7 +104,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::ProbeVolumePerSceneData::*)()>(&::UnityEngine::Rendering::ProbeVolumePerSceneData::OnValidate)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6befbbc;
+  constexpr static std::size_t addrs = 0x6bd6e34;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ProbeVolumePerSceneData*>(), { "OnValidate", {}, {} })));
@@ -116,7 +116,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::ProbeVolumePerSceneData::*)()>(&::UnityEngine::Rendering::ProbeVolumePerSceneData::Initialize)> {
   constexpr static std::size_t size = 0xc0;
-  constexpr static std::size_t addrs = 0x6befbc0;
+  constexpr static std::size_t addrs = 0x6bd6e38;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ProbeVolumePerSceneData*>(), { "Initialize", {}, {} })));
@@ -128,7 +128,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::Rendering::ProbeVolumePerSceneData::*)()>(&::UnityEngine::Rendering::ProbeVolumePerSceneData::ResolveCellData)> {
   constexpr static std::size_t size = 0xa4;
-  constexpr static std::size_t addrs = 0x6befc80;
+  constexpr static std::size_t addrs = 0x6bd6ef8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ProbeVolumePerSceneData*>(), { "ResolveCellData", {}, {} })));
@@ -140,7 +140,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::ProbeVolumePerSceneData::*)()>(&::UnityEngine::Rendering::ProbeVolumePerSceneData::_ctor)> {
   constexpr static std::size_t size = 0x98;
-  constexpr static std::size_t addrs = 0x6befd24;
+  constexpr static std::size_t addrs = 0x6bd6f9c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ProbeVolumePerSceneData*>(), { ".ctor", {}, {} })));

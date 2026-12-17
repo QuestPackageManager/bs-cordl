@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/DefaultEventSystem.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -9,7 +9,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__EventModifiers_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -302,58 +302,58 @@ public:
 
   static inline ::UnityEngine::UIElements::InputForUIProcessor_DefaultEventSystem___c* New_ctor();
 
-  /// @brief Method <ProcessKeyEvent>b__11_0, addr 0x727c8f0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method <ProcessKeyEvent>b__11_0, addr 0x7263b74, size 0x54, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::EventBase*
   _ProcessKeyEvent_b__11_0(/* [TupleElementNames(new[] { "modifiers", "keyCode" })] */ ::System::ValueTuple_2<::UnityEngine::EventModifiers, ::UnityEngine::KeyCode> t);
 
-  /// @brief Method <ProcessKeyEvent>b__11_1, addr 0x727c944, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method <ProcessKeyEvent>b__11_1, addr 0x7263bc8, size 0x54, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::EventBase*
   _ProcessKeyEvent_b__11_1(/* [TupleElementNames(new[] { "modifiers", "keyCode" })] */ ::System::ValueTuple_2<::UnityEngine::EventModifiers, ::UnityEngine::KeyCode> t);
 
-  /// @brief Method <ProcessNavigationEvent>b__10_0, addr 0x727c850, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method <ProcessNavigationEvent>b__10_0, addr 0x7263ad4, size 0x50, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::EventBase*
   _ProcessNavigationEvent_b__10_0(/* [TupleElementNames(new[] { "deviceType", "mod" })] */ ::System::ValueTuple_2<::UnityEngine::UIElements::NavigationDeviceType, ::UnityEngine::EventModifiers> t);
 
-  /// @brief Method <ProcessNavigationEvent>b__10_1, addr 0x727c8a0, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method <ProcessNavigationEvent>b__10_1, addr 0x7263b24, size 0x50, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::EventBase*
   _ProcessNavigationEvent_b__10_1(/* [TupleElementNames(new[] { "deviceType", "mod" })] */ ::System::ValueTuple_2<::UnityEngine::UIElements::NavigationDeviceType, ::UnityEngine::EventModifiers> t);
 
-  /// @brief Method <ProcessNavigationEvent>b__10_2, addr 0x727c768, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method <ProcessNavigationEvent>b__10_2, addr 0x72639ec, size 0x78, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::EventBase* _ProcessNavigationEvent_b__10_2(
       /* [TupleElementNames(new[] { "move", "deviceType", "mod" })] */ ::System::ValueTuple_3<::UnityEngine::Vector2, ::UnityEngine::UIElements::NavigationDeviceType, ::UnityEngine::EventModifiers>
           t);
 
-  /// @brief Method <ProcessNavigationEvent>b__10_3, addr 0x727c7e0, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method <ProcessNavigationEvent>b__10_3, addr 0x7263a64, size 0x70, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::EventBase* _ProcessNavigationEvent_b__10_3(
       /* [TupleElementNames(new[] { "direction", "deviceType", "mod" })] */ ::System::ValueTuple_3<::UnityEngine::UIElements::NavigationMoveEvent_Direction,
                                                                                                    ::UnityEngine::UIElements::NavigationDeviceType, ::UnityEngine::EventModifiers>
           t);
 
-  /// @brief Method <ProcessPointerEvent>b__9_0, addr 0x727c508, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method <ProcessPointerEvent>b__9_0, addr 0x726378c, size 0x98, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::EventBase*
   _ProcessPointerEvent_b__9_0(::UnityEngine::Vector3 panelPosition,
                               /* [TupleElementNames(new[] { "pointerEvent", "pointerId", "deltaTime" })] */ ::System::ValueTuple_3<::UnityEngine::InputForUI::PointerEvent, int32_t, float_t> t);
 
-  /// @brief Method <ProcessPointerEvent>b__9_1, addr 0x727c5a0, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method <ProcessPointerEvent>b__9_1, addr 0x7263824, size 0x98, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::EventBase*
   _ProcessPointerEvent_b__9_1(::UnityEngine::Vector3 panelPosition,
                               /* [TupleElementNames(new[] { "pointerEvent", "pointerId", "deltaTime" })] */ ::System::ValueTuple_3<::UnityEngine::InputForUI::PointerEvent, int32_t, float_t> t);
 
-  /// @brief Method <ProcessPointerEvent>b__9_2, addr 0x727c638, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method <ProcessPointerEvent>b__9_2, addr 0x72638bc, size 0x98, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::EventBase*
   _ProcessPointerEvent_b__9_2(::UnityEngine::Vector3 panelPosition,
                               /* [TupleElementNames(new[] { "pointerEvent", "pointerId", "deltaTime" })] */ ::System::ValueTuple_3<::UnityEngine::InputForUI::PointerEvent, int32_t, float_t> t);
 
-  /// @brief Method <ProcessPointerEvent>b__9_3, addr 0x727c6d0, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method <ProcessPointerEvent>b__9_3, addr 0x7263954, size 0x98, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::EventBase*
   _ProcessPointerEvent_b__9_3(::UnityEngine::Vector3 panelPosition,
                               /* [TupleElementNames(new[] { "pointerEvent", "pointerId", "deltaTime" })] */ ::System::ValueTuple_3<::UnityEngine::InputForUI::PointerEvent, int32_t, float_t> t);
 
-  /// @brief Method <ProcessTextInputEvent>b__12_0, addr 0x727c998, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method <ProcessTextInputEvent>b__12_0, addr 0x7263c1c, size 0x54, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::EventBase*
   _ProcessTextInputEvent_b__12_0(/* [TupleElementNames(new[] { "modifiers", "character" })] */ ::System::ValueTuple_2<::UnityEngine::EventModifiers, char16_t> t);
 
-  /// @brief Method .ctor, addr 0x727c504, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7263788, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::InputForUIProcessor_DefaultEventSystem___c* getStaticF___9();
@@ -456,7 +456,7 @@ public:
 
   static inline ::UnityEngine::UIElements::InputForUIProcessor_DefaultEventSystem___c__DisplayClass14_0* New_ctor();
 
-  /// @brief Method <ProcessIMECompositionEvent>b__0, addr 0x727c9ec, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method <ProcessIMECompositionEvent>b__0, addr 0x7263c70, size 0x60, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::EventBase* _ProcessIMECompositionEvent_b__0(int32_t _);
 
   constexpr ::UnityEngine::InputForUI::IMECompositionEvent const& __cordl_internal_get_compositionEvent() const;
@@ -465,7 +465,7 @@ public:
 
   constexpr void __cordl_internal_set_compositionEvent(::UnityEngine::InputForUI::IMECompositionEvent value);
 
-  /// @brief Method .ctor, addr 0x727c408, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x726368c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -519,40 +519,40 @@ public:
   /// @brief Field m_NextPointerTimestamp, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_m_NextPointerTimestamp, put = __cordl_internal_set_m_NextPointerTimestamp)) ::Unity::IntegerTime::DiscreteTime m_NextPointerTimestamp;
 
-  /// @brief Method GetModifiers, addr 0x727c3b4, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method GetModifiers, addr 0x7263638, size 0x54, virtual false, abstract: false, final false
   inline ::UnityEngine::EventModifiers GetModifiers(::UnityEngine::InputForUI::EventModifiers eventModifiers);
 
   static inline ::UnityEngine::UIElements::DefaultEventSystem_InputForUIProcessor* New_ctor(::UnityEngine::UIElements::DefaultEventSystem* eventSystem);
 
-  /// @brief Method OnEvent, addr 0x727a8a4, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method OnEvent, addr 0x7261b28, size 0xb8, virtual false, abstract: false, final false
   inline bool OnEvent(/* [IsReadOnly] */ ::by_ref<::UnityEngine::InputForUI::Event const> ev);
 
-  /// @brief Method ProcessCommandEvent, addr 0x727bdec, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method ProcessCommandEvent, addr 0x7263070, size 0x90, virtual false, abstract: false, final false
   inline void ProcessCommandEvent(::UnityEngine::InputForUI::CommandEvent commandEvent);
 
-  /// @brief Method ProcessIMECompositionEvent, addr 0x727bc78, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method ProcessIMECompositionEvent, addr 0x7262efc, size 0x174, virtual false, abstract: false, final false
   inline void ProcessIMECompositionEvent(::UnityEngine::InputForUI::IMECompositionEvent compositionEvent);
 
-  /// @brief Method ProcessInputForUIEvents, addr 0x727a95c, size 0x42c, virtual false, abstract: false, final false
+  /// @brief Method ProcessInputForUIEvents, addr 0x7261be0, size 0x42c, virtual false, abstract: false, final false
   inline void ProcessInputForUIEvents();
 
-  /// @brief Method ProcessKeyEvent, addr 0x727b858, size 0x294, virtual false, abstract: false, final false
+  /// @brief Method ProcessKeyEvent, addr 0x7262adc, size 0x294, virtual false, abstract: false, final false
   inline void ProcessKeyEvent(::UnityEngine::InputForUI::KeyEvent keyEvent);
 
-  /// @brief Method ProcessNavigationEvent, addr 0x727be7c, size 0x520, virtual false, abstract: false, final false
+  /// @brief Method ProcessNavigationEvent, addr 0x7263100, size 0x520, virtual false, abstract: false, final false
   inline void ProcessNavigationEvent(::UnityEngine::InputForUI::NavigationEvent navigationEvent);
 
-  /// @brief Method ProcessPointerEvent, addr 0x727ad88, size 0xad0, virtual false, abstract: false, final false
+  /// @brief Method ProcessPointerEvent, addr 0x726200c, size 0xad0, virtual false, abstract: false, final false
   inline void ProcessPointerEvent(::UnityEngine::InputForUI::PointerEvent pointerEvent);
 
-  /// @brief Method ProcessTextInputEvent, addr 0x727baec, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method ProcessTextInputEvent, addr 0x7262d70, size 0x18c, virtual false, abstract: false, final false
   inline void ProcessTextInputEvent(::UnityEngine::InputForUI::TextInputEvent textInputEvent);
 
-  /// @brief Method Reset, addr 0x727a80c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x7261a90, size 0x98, virtual false, abstract: false, final false
   inline void Reset();
 
   /// [CompilerGenerated]
-  /// @brief Method <ProcessPointerEvent>b__9_4, addr 0x727c40c, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method <ProcessPointerEvent>b__9_4, addr 0x7263690, size 0xa4, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::EventBase*
   _ProcessPointerEvent_b__9_4(::UnityEngine::Vector3 panelPosition,
                               /* [TupleElementNames(new[] { "pointerEvent", "pointerId", "deltaTime" })] */ ::System::ValueTuple_3<::UnityEngine::InputForUI::PointerEvent, int32_t, float_t> t);
@@ -581,7 +581,7 @@ public:
 
   constexpr void __cordl_internal_set_m_NextPointerTimestamp(::Unity::IntegerTime::DiscreteTime value);
 
-  /// @brief Method .ctor, addr 0x727a744, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72619c8, size 0xc8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::DefaultEventSystem* eventSystem);
 
 protected:
@@ -725,51 +725,51 @@ public:
   /// @brief Convert operator to "::UnityEngine::UIElements::LegacyInputProcessor_DefaultEventSystem_IInput"
   constexpr operator ::UnityEngine::UIElements::LegacyInputProcessor_DefaultEventSystem_IInput*() noexcept;
 
-  /// @brief Method ClearLastPenContactEvent, addr 0x727f620, size 0x28, virtual true, abstract: false, final true
+  /// @brief Method ClearLastPenContactEvent, addr 0x72668a4, size 0x28, virtual true, abstract: false, final true
   inline void ClearLastPenContactEvent();
 
-  /// @brief Method GetAxisRaw, addr 0x727f618, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method GetAxisRaw, addr 0x726689c, size 0x8, virtual true, abstract: false, final true
   inline float_t GetAxisRaw(::StringW axis);
 
-  /// @brief Method GetButtonDown, addr 0x727f610, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method GetButtonDown, addr 0x7266894, size 0x8, virtual true, abstract: false, final true
   inline bool GetButtonDown(::StringW button);
 
-  /// @brief Method GetLastPenContactEvent, addr 0x727f648, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method GetLastPenContactEvent, addr 0x72668cc, size 0x6c, virtual true, abstract: false, final true
   inline ::UnityEngine::PenData GetLastPenContactEvent();
 
-  /// @brief Method GetMouseButtonDown, addr 0x727f764, size 0x3c, virtual true, abstract: false, final true
+  /// @brief Method GetMouseButtonDown, addr 0x72669e8, size 0x3c, virtual true, abstract: false, final true
   inline bool GetMouseButtonDown(int32_t button);
 
-  /// @brief Method GetMouseButtonUp, addr 0x727f7a0, size 0x3c, virtual true, abstract: false, final true
+  /// @brief Method GetMouseButtonUp, addr 0x7266a24, size 0x3c, virtual true, abstract: false, final true
   inline bool GetMouseButtonUp(int32_t button);
 
-  /// @brief Method GetTouch, addr 0x727f6dc, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method GetTouch, addr 0x7266960, size 0x80, virtual true, abstract: false, final true
   inline ::UnityEngine::Touch GetTouch(int32_t index);
 
   static inline ::UnityEngine::UIElements::LegacyInputProcessor_DefaultEventSystem_Input* New_ctor();
 
-  /// @brief Method .ctor, addr 0x727cd70, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7263ff4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_anyKey, addr 0x727f7ec, size 0x28, virtual true, abstract: false, final true
+  /// @brief Method get_anyKey, addr 0x7266a70, size 0x28, virtual true, abstract: false, final true
   inline bool get_anyKey();
 
-  /// @brief Method get_doubleClickTime, addr 0x727f83c, size 0x3c, virtual true, abstract: false, final true
+  /// @brief Method get_doubleClickTime, addr 0x7266ac0, size 0x3c, virtual true, abstract: false, final true
   inline float_t get_doubleClickTime();
 
-  /// @brief Method get_mouseButtonCount, addr 0x727f7e4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_mouseButtonCount, addr 0x7266a68, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_mouseButtonCount();
 
-  /// @brief Method get_mousePosition, addr 0x727f7dc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_mousePosition, addr 0x7266a60, size 0x8, virtual true, abstract: false, final true
   inline ::UnityEngine::Vector3 get_mousePosition();
 
-  /// @brief Method get_mousePresent, addr 0x727f75c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_mousePresent, addr 0x72669e0, size 0x8, virtual true, abstract: false, final true
   inline bool get_mousePresent();
 
-  /// @brief Method get_touchCount, addr 0x727f6b4, size 0x28, virtual true, abstract: false, final true
+  /// @brief Method get_touchCount, addr 0x7266938, size 0x28, virtual true, abstract: false, final true
   inline int32_t get_touchCount();
 
-  /// @brief Method get_unscaledTime, addr 0x727f814, size 0x28, virtual true, abstract: false, final true
+  /// @brief Method get_unscaledTime, addr 0x7266a98, size 0x28, virtual true, abstract: false, final true
   inline float_t get_unscaledTime();
 
   /// @brief Convert to "::UnityEngine::UIElements::LegacyInputProcessor_DefaultEventSystem_IInput"
@@ -822,51 +822,51 @@ public:
   /// @brief Convert operator to "::UnityEngine::UIElements::LegacyInputProcessor_DefaultEventSystem_IInput"
   constexpr operator ::UnityEngine::UIElements::LegacyInputProcessor_DefaultEventSystem_IInput*() noexcept;
 
-  /// @brief Method ClearLastPenContactEvent, addr 0x727f8a4, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method ClearLastPenContactEvent, addr 0x7266b28, size 0x4, virtual true, abstract: false, final true
   inline void ClearLastPenContactEvent();
 
-  /// @brief Method GetAxisRaw, addr 0x727f880, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method GetAxisRaw, addr 0x7266b04, size 0x8, virtual true, abstract: false, final true
   inline float_t GetAxisRaw(::StringW axis);
 
-  /// @brief Method GetButtonDown, addr 0x727f878, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method GetButtonDown, addr 0x7266afc, size 0x8, virtual true, abstract: false, final true
   inline bool GetButtonDown(::StringW button);
 
-  /// @brief Method GetLastPenContactEvent, addr 0x727f8a8, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method GetLastPenContactEvent, addr 0x7266b2c, size 0x10, virtual true, abstract: false, final true
   inline ::UnityEngine::PenData GetLastPenContactEvent();
 
-  /// @brief Method GetMouseButtonDown, addr 0x727f8c0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method GetMouseButtonDown, addr 0x7266b44, size 0x8, virtual true, abstract: false, final true
   inline bool GetMouseButtonDown(int32_t button);
 
-  /// @brief Method GetMouseButtonUp, addr 0x727f8c8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method GetMouseButtonUp, addr 0x7266b4c, size 0x8, virtual true, abstract: false, final true
   inline bool GetMouseButtonUp(int32_t button);
 
-  /// @brief Method GetTouch, addr 0x727f890, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method GetTouch, addr 0x7266b14, size 0x14, virtual true, abstract: false, final true
   inline ::UnityEngine::Touch GetTouch(int32_t index);
 
   static inline ::UnityEngine::UIElements::LegacyInputProcessor_DefaultEventSystem_NoInput* New_ctor();
 
-  /// @brief Method .ctor, addr 0x727cd74, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7263ff8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_anyKey, addr 0x727f8e8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_anyKey, addr 0x7266b6c, size 0x8, virtual true, abstract: false, final true
   inline bool get_anyKey();
 
-  /// @brief Method get_doubleClickTime, addr 0x727f8f8, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method get_doubleClickTime, addr 0x7266b7c, size 0xc, virtual true, abstract: false, final true
   inline float_t get_doubleClickTime();
 
-  /// @brief Method get_mouseButtonCount, addr 0x727f8e0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_mouseButtonCount, addr 0x7266b64, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_mouseButtonCount();
 
-  /// @brief Method get_mousePosition, addr 0x727f8d0, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method get_mousePosition, addr 0x7266b54, size 0x10, virtual true, abstract: false, final true
   inline ::UnityEngine::Vector3 get_mousePosition();
 
-  /// @brief Method get_mousePresent, addr 0x727f8b8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_mousePresent, addr 0x7266b3c, size 0x8, virtual true, abstract: false, final true
   inline bool get_mousePresent();
 
-  /// @brief Method get_touchCount, addr 0x727f888, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_touchCount, addr 0x7266b0c, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_touchCount();
 
-  /// @brief Method get_unscaledTime, addr 0x727f8f0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_unscaledTime, addr 0x7266b74, size 0x8, virtual true, abstract: false, final true
   inline float_t get_unscaledTime();
 
   /// @brief Convert to "::UnityEngine::UIElements::LegacyInputProcessor_DefaultEventSystem_IInput"
@@ -959,56 +959,56 @@ public:
 
   static inline ::UnityEngine::UIElements::LegacyInputProcessor_DefaultEventSystem___c* New_ctor();
 
-  /// @brief Method <ProcessMouseEvents>b__29_0, addr 0x727fb04, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method <ProcessMouseEvents>b__29_0, addr 0x7266d88, size 0xbc, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::EventBase*
   _ProcessMouseEvents_b__29_0(::UnityEngine::Vector3 panelPosition, ::UnityEngine::Vector3 panelDelta,
                               /* [TupleElementNames(new[] { "modifiers", "targetDisplay" })] */ ::System::ValueTuple_2<::UnityEngine::EventModifiers, ::System::Nullable_1<int32_t>> t);
 
-  /// @brief Method <ProcessMouseEvents>b__29_1, addr 0x727fbc0, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method <ProcessMouseEvents>b__29_1, addr 0x7266e44, size 0x94, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::EventBase* _ProcessMouseEvents_b__29_1(::UnityEngine::Vector3 panelPosition, ::UnityEngine::Vector3 panelDelta,
                                                                            /* [TupleElementNames(new[] { "button", "clickCount", "modifiers", "targetDisplay" })] */
                                                                            ::System::ValueTuple_4<int32_t, int32_t, ::UnityEngine::EventModifiers, ::System::Nullable_1<int32_t>> t);
 
-  /// @brief Method <ProcessMouseEvents>b__29_2, addr 0x727fc54, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method <ProcessMouseEvents>b__29_2, addr 0x7266ed8, size 0x94, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::EventBase* _ProcessMouseEvents_b__29_2(::UnityEngine::Vector3 panelPosition, ::UnityEngine::Vector3 panelDelta,
                                                                            /* [TupleElementNames(new[] { "button", "clickCount", "modifiers", "targetDisplay" })] */
                                                                            ::System::ValueTuple_4<int32_t, int32_t, ::UnityEngine::EventModifiers, ::System::Nullable_1<int32_t>> t);
 
-  /// @brief Method <ProcessPenEvents>b__32_0, addr 0x727fff4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method <ProcessPenEvents>b__32_0, addr 0x7267278, size 0x3c, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::EventBase* _ProcessPenEvents_b__32_0(::UnityEngine::Vector3 panelPosition, ::UnityEngine::Vector3 panelDelta, ::UnityEngine::PenData _pen);
 
-  /// @brief Method <ProcessTabEvent>b__39_0, addr 0x7280030, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method <ProcessTabEvent>b__39_0, addr 0x72672b4, size 0xfc, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::EventBase* _ProcessTabEvent_b__39_0(
       /* [TupleElementNames(new[] { "direction", "modifiers", "input" })] */ ::System::ValueTuple_3<::UnityEngine::UIElements::NavigationMoveEvent_Direction, ::UnityEngine::EventModifiers,
                                                                                                     ::UnityEngine::UIElements::LegacyInputProcessor_DefaultEventSystem_IInput*>
           t);
 
-  /// @brief Method <ProcessTouchEvents>b__31_0, addr 0x727ff60, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method <ProcessTouchEvents>b__31_0, addr 0x72671e4, size 0x94, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::EventBase*
   _ProcessTouchEvents_b__31_0(::UnityEngine::Vector3 panelPosition, ::UnityEngine::Vector3 panelDelta,
                               /* [TupleElementNames(new[] { "touch", "pointerId", "targetDisplay" })] */ ::System::ValueTuple_3<::UnityEngine::Touch, int32_t, ::System::Nullable_1<int32_t>> t);
 
-  /// @brief Method <SendIMGUIEvents>b__28_0, addr 0x727f95c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method <SendIMGUIEvents>b__28_0, addr 0x7266be0, size 0x5c, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::EventBase* _SendIMGUIEvents_b__28_0(::UnityEngine::Event* e);
 
-  /// @brief Method <SendIMGUIEvents>b__28_1, addr 0x727f9b8, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method <SendIMGUIEvents>b__28_1, addr 0x7266c3c, size 0xa0, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::EventBase*
   _SendIMGUIEvents_b__28_1(::UnityEngine::Vector3 panelPosition, ::UnityEngine::Vector3 _,
                            /* [TupleElementNames(new[] { "modifiers", "scrollDelta" })] */ ::System::ValueTuple_2<::UnityEngine::EventModifiers, ::UnityEngine::Vector2> t);
 
-  /// @brief Method <SendIMGUIEvents>b__28_2, addr 0x727fa58, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method <SendIMGUIEvents>b__28_2, addr 0x7266cdc, size 0xac, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::EventBase* _SendIMGUIEvents_b__28_2(::UnityEngine::Vector3 panelPosition, ::UnityEngine::Vector3 panelDelta, ::UnityEngine::Event* evt);
 
-  /// @brief Method <SendInputEvents>b__30_0, addr 0x727fce8, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method <SendInputEvents>b__30_0, addr 0x7266f6c, size 0x98, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::EventBase* _SendInputEvents_b__30_0(::UnityEngine::UIElements::DefaultEventSystem_LegacyInputProcessor* self);
 
-  /// @brief Method <SendInputEvents>b__30_1, addr 0x727fd80, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method <SendInputEvents>b__30_1, addr 0x7267004, size 0xf0, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::EventBase* _SendInputEvents_b__30_1(::UnityEngine::UIElements::DefaultEventSystem_LegacyInputProcessor* self);
 
-  /// @brief Method <SendInputEvents>b__30_2, addr 0x727fe70, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method <SendInputEvents>b__30_2, addr 0x72670f4, size 0xf0, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::EventBase* _SendInputEvents_b__30_2(::UnityEngine::UIElements::DefaultEventSystem_LegacyInputProcessor* self);
 
-  /// @brief Method .ctor, addr 0x727f958, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7266bdc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::LegacyInputProcessor_DefaultEventSystem___c* getStaticF___9();
@@ -1178,42 +1178,42 @@ public:
   /// @brief Field m_TouchNextFingerIndex, offset 0x38, size 0x4
   __declspec(property(get = __cordl_internal_get_m_TouchNextFingerIndex, put = __cordl_internal_set_m_TouchNextFingerIndex)) int32_t m_TouchNextFingerIndex;
 
-  /// @brief Method GetDefaultInput, addr 0x727ca7c, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultInput, addr 0x7263d00, size 0x1ac, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::LegacyInputProcessor_DefaultEventSystem_IInput* GetDefaultInput();
 
-  /// @brief Method GetRawMoveVector, addr 0x727f0d8, size 0x2f8, virtual false, abstract: false, final false
+  /// @brief Method GetRawMoveVector, addr 0x726635c, size 0x2f8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 GetRawMoveVector();
 
-  /// @brief Method MakePenEvent, addr 0x727f51c, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method MakePenEvent, addr 0x72667a0, size 0xf4, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::EventBase* MakePenEvent(::UnityEngine::PenData pen, ::UnityEngine::EventModifiers modifiers, int32_t targetDisplay);
 
-  /// @brief Method MakeTouchEvent, addr 0x727f3d0, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method MakeTouchEvent, addr 0x7266654, size 0x14c, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::EventBase* MakeTouchEvent(::UnityEngine::Touch touch, int32_t pointerId, ::UnityEngine::EventModifiers modifiers, int32_t targetDisplay);
 
   static inline ::UnityEngine::UIElements::DefaultEventSystem_LegacyInputProcessor* New_ctor(::UnityEngine::UIElements::DefaultEventSystem* eventSystem);
 
-  /// @brief Method ProcessLegacyInputEvents, addr 0x727cd78, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method ProcessLegacyInputEvents, addr 0x7263ffc, size 0xec, virtual false, abstract: false, final false
   inline void ProcessLegacyInputEvents();
 
-  /// @brief Method ProcessMouseEvents, addr 0x727d698, size 0x988, virtual false, abstract: false, final false
+  /// @brief Method ProcessMouseEvents, addr 0x726491c, size 0x988, virtual false, abstract: false, final false
   inline void ProcessMouseEvents();
 
-  /// @brief Method ProcessPenEvents, addr 0x727ce64, size 0x2e0, virtual false, abstract: false, final false
+  /// @brief Method ProcessPenEvents, addr 0x72640e8, size 0x2e0, virtual false, abstract: false, final false
   inline bool ProcessPenEvents();
 
-  /// @brief Method ProcessTabEvent, addr 0x727eb1c, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method ProcessTabEvent, addr 0x7265da0, size 0x18c, virtual false, abstract: false, final false
   inline void ProcessTabEvent(::UnityEngine::Event* e, ::UnityEngine::EventModifiers modifiers);
 
-  /// @brief Method ProcessTouchEvents, addr 0x727d144, size 0x554, virtual false, abstract: false, final false
+  /// @brief Method ProcessTouchEvents, addr 0x72643c8, size 0x554, virtual false, abstract: false, final false
   inline bool ProcessTouchEvents();
 
-  /// @brief Method SendIMGUIEvents, addr 0x727e020, size 0x73c, virtual false, abstract: false, final false
+  /// @brief Method SendIMGUIEvents, addr 0x72652a4, size 0x73c, virtual false, abstract: false, final false
   inline void SendIMGUIEvents();
 
-  /// @brief Method SendInputEvents, addr 0x727e75c, size 0x3c0, virtual false, abstract: false, final false
+  /// @brief Method SendInputEvents, addr 0x72659e0, size 0x3c0, virtual false, abstract: false, final false
   inline void SendInputEvents();
 
-  /// @brief Method ShouldSendMoveFromInput, addr 0x727eca8, size 0x430, virtual false, abstract: false, final false
+  /// @brief Method ShouldSendMoveFromInput, addr 0x7265f2c, size 0x430, virtual false, abstract: false, final false
   inline bool ShouldSendMoveFromInput();
 
   constexpr int32_t const& __cordl_internal_get_m_ConsecutiveMoveCount() const;
@@ -1318,13 +1318,13 @@ public:
 
   constexpr void __cordl_internal_set_m_TouchNextFingerIndex(int32_t value);
 
-  /// @brief Method .ctor, addr 0x727cc28, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7263eac, size 0x148, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::DefaultEventSystem* eventSystem);
 
-  /// @brief Method get_input, addr 0x727ca58, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_input, addr 0x7263cdc, size 0x24, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::LegacyInputProcessor_DefaultEventSystem_IInput* get_input();
 
-  /// @brief Method get_m_CurrentPointerModifiers, addr 0x727ca4c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_m_CurrentPointerModifiers, addr 0x7263cd0, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::EventModifiers get_m_CurrentPointerModifiers();
 
 protected:
@@ -1500,10 +1500,10 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*();
 
-  /// @brief Method Dispose, addr 0x727c39c, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x7263620, size 0x18, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method .ctor, addr 0x728012c, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72673b0, size 0x48, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::DefaultEventSystem* es);
 
   /// @brief Convert to "::System::IDisposable"
@@ -1546,10 +1546,10 @@ public:
 
   static inline ::UnityEngine::UIElements::DefaultEventSystem___c* New_ctor();
 
-  /// @brief Method <.cctor>b__62_0, addr 0x72801cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__62_0, addr 0x7267450, size 0x8, virtual false, abstract: false, final false
   inline bool __cctor_b__62_0();
 
-  /// @brief Method .ctor, addr 0x72801c8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x726744c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::DefaultEventSystem___c* getStaticF___9();
@@ -1736,41 +1736,41 @@ public:
   /// @brief Field worldSpaceMaxDistance, offset 0x60, size 0x4
   __declspec(property(get = __cordl_internal_get_worldSpaceMaxDistance, put = __cordl_internal_set_worldSpaceMaxDistance)) float_t worldSpaceMaxDistance;
 
-  /// @brief Method FindTargetAtPosition, addr 0x7278854, size 0x804, virtual false, abstract: false, final false
+  /// @brief Method FindTargetAtPosition, addr 0x725fad8, size 0x804, virtual false, abstract: false, final false
   inline void FindTargetAtPosition(::UnityEngine::Vector2 mousePosition, ::UnityEngine::Vector2 delta, int32_t pointerId, ::System::Nullable_1<int32_t> targetDisplay,
                                    ::by_ref<::UnityEngine::UIElements::VisualElement*> target, ::by_ref<::UnityEngine::UIElements::RuntimePanel*> targetPanel,
                                    ::by_ref<::UnityEngine::Vector3> targetPanelPosition, ::by_ref<::UnityEngine::UIElements::VisualElement*> elementUnderPointer,
                                    ::by_ref<::UnityEngine::Camera*> camera);
 
-  /// @brief Method FindTargetAtRay, addr 0x7279134, size 0x350, virtual false, abstract: false, final false
+  /// @brief Method FindTargetAtRay, addr 0x72603b8, size 0x350, virtual false, abstract: false, final false
   inline void FindTargetAtRay(::UnityEngine::Ray worldRay, float_t maxDistance, int32_t pointerId, ::by_ref<::UnityEngine::UIElements::VisualElement*> target,
                               ::by_ref<::UnityEngine::UIElements::RuntimePanel*> targetPanel, ::by_ref<::UnityEngine::Vector3> targetPanelPosition,
                               ::by_ref<::UnityEngine::UIElements::VisualElement*> elementUnderPointer);
 
-  /// @brief Method FocusBasedEventSequence, addr 0x72787c0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method FocusBasedEventSequence, addr 0x725fa44, size 0x20, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::DefaultEventSystem_FocusBasedEventSequenceContext FocusBasedEventSequence();
 
-  /// @brief Method GetPanelPosition, addr 0x7279058, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method GetPanelPosition, addr 0x72602dc, size 0xdc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 GetPanelPosition(::UnityEngine::UIElements::VisualElement* pickedElement, ::UnityEngine::UIElements::UIDocument* document, ::UnityEngine::Ray worldRay);
 
-  /// @brief Method InitInputProcessor, addr 0x7278580, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method InitInputProcessor, addr 0x725f804, size 0x16c, virtual false, abstract: false, final false
   inline void InitInputProcessor();
 
-  /// @brief Method Log, addr 0x7279508, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method Log, addr 0x726078c, size 0xc8, virtual false, abstract: false, final false
   inline void Log(::System::Object* o);
 
-  /// @brief Method LogToGameScreen, addr 0x72795d0, size 0x3b8, virtual false, abstract: false, final false
+  /// @brief Method LogToGameScreen, addr 0x7260854, size 0x3b8, virtual false, abstract: false, final false
   inline void LogToGameScreen(::StringW s);
 
-  /// @brief Method LogWarning, addr 0x7279988, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method LogWarning, addr 0x7260c0c, size 0xd4, virtual false, abstract: false, final false
   inline void LogWarning(::System::Object* o);
 
   static inline ::UnityEngine::UIElements::DefaultEventSystem* New_ctor();
 
-  /// @brief Method OnFocusEvent, addr 0x72787e0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnFocusEvent, addr 0x725fa64, size 0x4, virtual false, abstract: false, final false
   inline void OnFocusEvent(::UnityEngine::UIElements::RuntimePanel* panel, ::UnityEngine::UIElements::FocusEvent* evt);
 
-  /// @brief Method RemoveInputProcessor, addr 0x72786ec, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method RemoveInputProcessor, addr 0x725f970, size 0xd4, virtual false, abstract: false, final false
   inline void RemoveInputProcessor();
 
   /// @brief Method SendFocusBasedEvent, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -1791,16 +1791,16 @@ public:
   inline void SendRayBasedEvent(::UnityEngine::Ray worldRay, float_t maxDistance, int32_t pointerId, ::System::Func_3<::UnityEngine::Vector3, TArg, ::UnityEngine::UIElements::EventBase*>* evtFactory,
                                 TArg arg, bool deselectIfNoTarget);
 
-  /// @brief Method ShouldIgnoreEventsOnAppNotFocused, addr 0x7277e5c, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method ShouldIgnoreEventsOnAppNotFocused, addr 0x725f0e0, size 0x38, virtual false, abstract: false, final false
   inline bool ShouldIgnoreEventsOnAppNotFocused();
 
-  /// @brief Method Update, addr 0x7277ef0, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x725f174, size 0x144, virtual false, abstract: false, final false
   inline void Update(::UnityEngine::UIElements::DefaultEventSystem_UpdateMode updateMode);
 
-  /// @brief Method UpdateFocusedPanel, addr 0x7279484, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method UpdateFocusedPanel, addr 0x7260708, size 0x84, virtual false, abstract: false, final false
   inline void UpdateFocusedPanel(::UnityEngine::UIElements::RuntimePanel* runtimePanel);
 
-  /// @brief Method UpdateWorldSpacePointers, addr 0x727810c, size 0x450, virtual false, abstract: false, final false
+  /// @brief Method UpdateWorldSpacePointers, addr 0x725f390, size 0x450, virtual false, abstract: false, final false
   inline void UpdateWorldSpacePointers();
 
   constexpr bool const& __cordl_internal_get_logToGameScreen() const;
@@ -1911,39 +1911,39 @@ public:
 
   constexpr void __cordl_internal_set_worldSpaceMaxDistance(float_t value);
 
-  /// @brief Method .ctor, addr 0x7279a5c, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7260ce0, size 0xe0, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Func_1<bool>* getStaticF_IsEditorRemoteConnected();
 
   static inline ::UnityEngine::Vector3 getStaticF_s_InvalidPanelCoordinates();
 
-  /// @brief Method get_focusedPanel, addr 0x7277e94, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_focusedPanel, addr 0x725f118, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::RuntimePanel* get_focusedPanel();
 
-  /// @brief Method get_inputForUIProcessor, addr 0x7278034, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method get_inputForUIProcessor, addr 0x725f2b8, size 0x6c, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::DefaultEventSystem_InputForUIProcessor* get_inputForUIProcessor();
 
-  /// @brief Method get_isAppFocused, addr 0x7277df0, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method get_isAppFocused, addr 0x725f074, size 0x6c, virtual false, abstract: false, final false
   inline bool get_isAppFocused();
 
-  /// @brief Method get_legacyInputProcessor, addr 0x72780a0, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method get_legacyInputProcessor, addr 0x725f324, size 0x6c, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::DefaultEventSystem_LegacyInputProcessor* get_legacyInputProcessor();
 
-  /// @brief Method get_raycaster, addr 0x72787e4, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method get_raycaster, addr 0x725fa68, size 0x68, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::IScreenRaycaster* get_raycaster();
 
   static inline void setStaticF_IsEditorRemoteConnected(::System::Func_1<bool>* value);
 
   static inline void setStaticF_s_InvalidPanelCoordinates(::UnityEngine::Vector3 value);
 
-  /// @brief Method set_focusedPanel, addr 0x7277e9c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method set_focusedPanel, addr 0x725f120, size 0x54, virtual false, abstract: false, final false
   inline void set_focusedPanel(::UnityEngine::UIElements::RuntimePanel* value);
 
-  /// @brief Method set_isInputReady, addr 0x727855c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method set_isInputReady, addr 0x725f7e0, size 0x24, virtual false, abstract: false, final false
   inline void set_isInputReady(bool value);
 
-  /// @brief Method set_raycaster, addr 0x727884c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_raycaster, addr 0x725fad0, size 0x8, virtual false, abstract: false, final false
   inline void set_raycaster(::UnityEngine::UIElements::IScreenRaycaster* value);
 
 protected:

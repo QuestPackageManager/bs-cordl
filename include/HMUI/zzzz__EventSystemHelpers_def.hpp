@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "HMUI/EventSystemHelpers.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -19,7 +19,7 @@ namespace HMUI {
 class CORDL_TYPE EventSystemHelpers : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method IsInputFieldSelected, addr 0x5cc72f8, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method IsInputFieldSelected, addr 0x5caef18, size 0x104, virtual false, abstract: false, final false
   static inline bool IsInputFieldSelected();
 
 protected:
@@ -37,7 +37,7 @@ public:
   EventSystemHelpers(EventSystemHelpers const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19636 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19634 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

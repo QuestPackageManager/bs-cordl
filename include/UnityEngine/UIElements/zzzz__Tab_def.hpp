@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Tab.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__BindingId_def.hpp"
 #include "UnityEngine/UIElements/zzzz__UxmlFactory_2_def.hpp"
 #include "UnityEngine/UIElements/zzzz__VisualElement_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Tab)
 namespace System {
@@ -97,7 +97,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::Tab_UxmlFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x7243f94, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x722b218, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -140,7 +140,7 @@ public:
   /// @brief Field m_Label, offset 0x88, size 0x8
   __declspec(property(get = __cordl_internal_get_m_Label, put = __cordl_internal_set_m_Label)) ::UnityEngine::UIElements::UxmlStringAttributeDescription* m_Label;
 
-  /// @brief Method Init, addr 0x7243ffc, size 0x180, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x722b280, size 0x180, virtual true, abstract: false, final false
   inline void Init(::UnityEngine::UIElements::VisualElement* ve, ::UnityEngine::UIElements::IUxmlAttributes* bag, ::UnityEngine::UIElements::CreationContext cc);
 
   static inline ::UnityEngine::UIElements::Tab_UxmlTraits* New_ctor();
@@ -163,7 +163,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Label(::UnityEngine::UIElements::UxmlStringAttributeDescription* value);
 
-  /// @brief Method .ctor, addr 0x724417c, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x722b400, size 0x14c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -220,10 +220,10 @@ public:
 
   static inline ::UnityEngine::UIElements::Tab___c* New_ctor();
 
-  /// @brief Method <.ctor>b__67_0, addr 0x7244320, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <.ctor>b__67_0, addr 0x722b5a4, size 0x1c, virtual false, abstract: false, final false
   inline void __ctor_b__67_0(::UnityEngine::UIElements::TooltipEvent* evt);
 
-  /// @brief Method .ctor, addr 0x724431c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x722b5a0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::Tab___c* getStaticF___9();
@@ -381,41 +381,41 @@ public:
   /// @brief Field ussClassName, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_ussClassName, put = setStaticF_ussClassName)) ::StringW ussClassName;
 
-  /// @brief Method AddCloseButton, addr 0x724392c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method AddCloseButton, addr 0x722abb0, size 0x20, virtual false, abstract: false, final false
   inline void AddCloseButton();
 
-  /// @brief Method AddDragHandles, addr 0x72438b0, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method AddDragHandles, addr 0x722ab34, size 0x24, virtual false, abstract: false, final false
   inline void AddDragHandles();
 
-  /// @brief Method EnableTabCloseButton, addr 0x7242bc8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method EnableTabCloseButton, addr 0x7229e4c, size 0xc, virtual false, abstract: false, final false
   inline void EnableTabCloseButton(bool enable);
 
-  /// @brief Method EnableTabDragHandles, addr 0x7243920, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method EnableTabDragHandles, addr 0x722aba4, size 0xc, virtual false, abstract: false, final false
   inline void EnableTabDragHandles(bool enable);
 
   static inline ::UnityEngine::UIElements::Tab* New_ctor();
 
   static inline ::UnityEngine::UIElements::Tab* New_ctor(::StringW label, ::UnityEngine::UIElements::Background iconImage);
 
-  /// @brief Method OnCloseButtonClicked, addr 0x7243a20, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method OnCloseButtonClicked, addr 0x722aca4, size 0x74, virtual false, abstract: false, final false
   inline void OnCloseButtonClicked(::UnityEngine::UIElements::PointerDownEvent* evt);
 
-  /// @brief Method OnTabClicked, addr 0x7243a00, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method OnTabClicked, addr 0x722ac84, size 0x20, virtual false, abstract: false, final false
   inline void OnTabClicked(::UnityEngine::UIElements::PointerDownEvent* _);
 
-  /// @brief Method RemoveCloseButton, addr 0x724394c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method RemoveCloseButton, addr 0x722abd0, size 0x4c, virtual false, abstract: false, final false
   inline void RemoveCloseButton();
 
-  /// @brief Method RemoveDragHandles, addr 0x72438d4, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method RemoveDragHandles, addr 0x722ab58, size 0x4c, virtual false, abstract: false, final false
   inline void RemoveDragHandles();
 
-  /// @brief Method SetActive, addr 0x7243998, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method SetActive, addr 0x722ac1c, size 0x34, virtual false, abstract: false, final false
   inline void SetActive();
 
-  /// @brief Method SetInactive, addr 0x72439cc, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method SetInactive, addr 0x722ac50, size 0x34, virtual false, abstract: false, final false
   inline void SetInactive();
 
-  /// @brief Method UpdateTooltip, addr 0x72437c8, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method UpdateTooltip, addr 0x722aa4c, size 0xe8, virtual false, abstract: false, final false
   inline void UpdateTooltip(::UnityEngine::UIElements::TooltipEvent* evt);
 
   constexpr ::UnityEngine::UIElements::TabDragger* const& __cordl_internal_get__dragger_k__BackingField() const;
@@ -502,18 +502,18 @@ public:
 
   constexpr void __cordl_internal_set_selected(::System::Action_1<::UnityEngine::UIElements::Tab*>* value);
 
-  /// @brief Method .ctor, addr 0x7242bdc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7229e60, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x7242c18, size 0xabc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7229e9c, size 0xabc, virtual false, abstract: false, final false
   inline void _ctor(::StringW label, ::UnityEngine::UIElements::Background iconImage);
 
   /// [CompilerGenerated]
-  /// @brief Method add_closed, addr 0x7242574, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_closed, addr 0x72297f8, size 0xc0, virtual false, abstract: false, final false
   inline void add_closed(::System::Action_1<::UnityEngine::UIElements::Tab*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_selected, addr 0x72423f4, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_selected, addr 0x7229678, size 0xc0, virtual false, abstract: false, final false
   inline void add_selected(::System::Action_1<::UnityEngine::UIElements::Tab*>* value);
 
   static inline ::StringW getStaticF_closeButtonUssClassName();
@@ -552,31 +552,31 @@ public:
 
   static inline ::StringW getStaticF_ussClassName();
 
-  /// @brief Method get_closeable, addr 0x7242aec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_closeable, addr 0x7229d70, size 0x8, virtual false, abstract: false, final false
   inline bool get_closeable();
 
-  /// @brief Method get_contentContainer, addr 0x7242bd4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_contentContainer, addr 0x7229e58, size 0x8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::VisualElement* get_contentContainer();
 
-  /// @brief Method get_iconImage, addr 0x7242848, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_iconImage, addr 0x7229acc, size 0x10, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::Background get_iconImage();
 
   /// [CompilerGenerated]
-  /// @brief Method get_index, addr 0x72426fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_index, addr 0x7229980, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_index();
 
-  /// @brief Method get_label, addr 0x724270c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_label, addr 0x7229990, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_label();
 
-  /// @brief Method get_tabHeader, addr 0x72426f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_tabHeader, addr 0x7229978, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::VisualElement* get_tabHeader();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_closed, addr 0x7242634, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_closed, addr 0x72298b8, size 0xc0, virtual false, abstract: false, final false
   inline void remove_closed(::System::Action_1<::UnityEngine::UIElements::Tab*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_selected, addr 0x72424b4, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_selected, addr 0x7229738, size 0xc0, virtual false, abstract: false, final false
   inline void remove_selected(::System::Action_1<::UnityEngine::UIElements::Tab*>* value);
 
   static inline void setStaticF_closeButtonUssClassName(::StringW value);
@@ -615,17 +615,17 @@ public:
 
   static inline void setStaticF_ussClassName(::StringW value);
 
-  /// @brief Method set_closeable, addr 0x7242af4, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method set_closeable, addr 0x7229d78, size 0xd4, virtual false, abstract: false, final false
   inline void set_closeable(bool value);
 
-  /// @brief Method set_iconImage, addr 0x7242858, size 0x294, virtual false, abstract: false, final false
+  /// @brief Method set_iconImage, addr 0x7229adc, size 0x294, virtual false, abstract: false, final false
   inline void set_iconImage(::UnityEngine::UIElements::Background value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_index, addr 0x7242704, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_index, addr 0x7229988, size 0x8, virtual false, abstract: false, final false
   inline void set_index(int32_t value);
 
-  /// @brief Method set_label, addr 0x7242714, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method set_label, addr 0x7229998, size 0x134, virtual false, abstract: false, final false
   inline void set_label(::StringW value);
 
 protected:

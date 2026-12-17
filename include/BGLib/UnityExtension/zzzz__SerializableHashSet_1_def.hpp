@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BGLib/UnityExtension/SerializableHashSet_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BGLib/UnityExtension/zzzz__SerializableHashSetBase_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SerializableHashSet_1)
 namespace BGLib::UnityExtension {
@@ -231,7 +231,7 @@ public:
   SerializableHashSet_1(SerializableHashSet_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21449 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21447 };
 
   /// @brief Field m_hashSet, offset: 0x10, size: 0x8, def value: None
   ::BGLib::UnityExtension::SerializableHashSetBase_HashSet_1<T>* ___m_hashSet;

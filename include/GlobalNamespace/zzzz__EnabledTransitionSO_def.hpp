@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/EnabledTransitionSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BaseTransitionSO_def.hpp"
@@ -87,25 +87,25 @@ public:
 
   constexpr void __cordl_internal_set__selectedState(bool value);
 
-  /// @brief Method .ctor, addr 0x68aaa74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6891cec, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_disabledState, addr 0x68aaa5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_disabledState, addr 0x6891cd4, size 0x8, virtual false, abstract: false, final false
   inline bool get_disabledState();
 
-  /// @brief Method get_highlightedState, addr 0x68aaa4c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_highlightedState, addr 0x6891cc4, size 0x8, virtual false, abstract: false, final false
   inline bool get_highlightedState();
 
-  /// @brief Method get_normalState, addr 0x68aaa44, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_normalState, addr 0x6891cbc, size 0x8, virtual false, abstract: false, final false
   inline bool get_normalState();
 
-  /// @brief Method get_pressedState, addr 0x68aaa54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pressedState, addr 0x6891ccc, size 0x8, virtual false, abstract: false, final false
   inline bool get_pressedState();
 
-  /// @brief Method get_selectedAndHighlightedState, addr 0x68aaa6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_selectedAndHighlightedState, addr 0x6891ce4, size 0x8, virtual false, abstract: false, final false
   inline bool get_selectedAndHighlightedState();
 
-  /// @brief Method get_selectedState, addr 0x68aaa64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_selectedState, addr 0x6891cdc, size 0x8, virtual false, abstract: false, final false
   inline bool get_selectedState();
 
 protected:
@@ -123,7 +123,7 @@ public:
   EnabledTransitionSO(EnabledTransitionSO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23193 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23109 };
 
   /// [SerializeField]
   /// @brief Field _normalState, offset: 0x20, size: 0x1, def value: None

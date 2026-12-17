@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/InteropServices/ExternalException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__SystemException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ExternalException)
 namespace System::Runtime::Serialization {
@@ -37,22 +37,22 @@ public:
 
   static inline ::System::Runtime::InteropServices::ExternalException* New_ctor(::StringW message, int32_t errorCode);
 
-  /// @brief Method ToString, addr 0x5fc028c, size 0x1f0, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x5fa74f8, size 0x1f0, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x5fc01d0, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fa743c, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5fc027c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fa74e8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x5fc0230, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fa749c, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x5fc0254, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fa74c0, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, int32_t errorCode);
 
-  /// @brief Method get_ErrorCode, addr 0x5fc0284, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ErrorCode, addr 0x5fa74f0, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_ErrorCode();
 
 protected:

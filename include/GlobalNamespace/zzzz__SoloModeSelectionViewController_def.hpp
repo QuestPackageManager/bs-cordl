@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SoloModeSelectionViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__ViewController_def.hpp"
@@ -117,28 +117,28 @@ public:
                       put = __cordl_internal_set_didFinishEvent)) ::System::Action_2<::UnityW<::GlobalNamespace::SoloModeSelectionViewController>,
                                                                                      ::GlobalNamespace::SoloModeSelectionViewController_MenuType>* didFinishEvent;
 
-  /// @brief Method DidActivate, addr 0x5e7b7b4, size 0x240, virtual true, abstract: false, final false
+  /// @brief Method DidActivate, addr 0x5e62a20, size 0x240, virtual true, abstract: false, final false
   inline void DidActivate(bool firstActivation, bool addedToHierarchy, bool screenSystemEnabling);
 
-  /// @brief Method HandleMenuButton, addr 0x5e7b9f4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method HandleMenuButton, addr 0x5e62c60, size 0x28, virtual false, abstract: false, final false
   inline void HandleMenuButton(::GlobalNamespace::SoloModeSelectionViewController_MenuType subMenuType);
 
   static inline ::GlobalNamespace::SoloModeSelectionViewController* New_ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__8_0, addr 0x5e7ba20, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__8_0, addr 0x5e62c8c, size 0x24, virtual false, abstract: false, final false
   inline void _DidActivate_b__8_0();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__8_1, addr 0x5e7ba44, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__8_1, addr 0x5e62cb0, size 0x24, virtual false, abstract: false, final false
   inline void _DidActivate_b__8_1();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__8_2, addr 0x5e7ba68, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__8_2, addr 0x5e62cd4, size 0x24, virtual false, abstract: false, final false
   inline void _DidActivate_b__8_2();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__8_3, addr 0x5e7ba8c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__8_3, addr 0x5e62cf8, size 0x24, virtual false, abstract: false, final false
   inline void _DidActivate_b__8_3();
 
   constexpr ::UnityW<::UnityEngine::UI::Button> const& __cordl_internal_get__dismissButton() const;
@@ -173,15 +173,15 @@ public:
   constexpr void
   __cordl_internal_set_didFinishEvent(::System::Action_2<::UnityW<::GlobalNamespace::SoloModeSelectionViewController>, ::GlobalNamespace::SoloModeSelectionViewController_MenuType>* value);
 
-  /// @brief Method .ctor, addr 0x5e7ba1c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e62c88, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didFinishEvent, addr 0x5e7b634, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didFinishEvent, addr 0x5e628a0, size 0xc0, virtual false, abstract: false, final false
   inline void add_didFinishEvent(::System::Action_2<::UnityW<::GlobalNamespace::SoloModeSelectionViewController>, ::GlobalNamespace::SoloModeSelectionViewController_MenuType>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didFinishEvent, addr 0x5e7b6f4, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didFinishEvent, addr 0x5e62960, size 0xc0, virtual false, abstract: false, final false
   inline void remove_didFinishEvent(::System::Action_2<::UnityW<::GlobalNamespace::SoloModeSelectionViewController>, ::GlobalNamespace::SoloModeSelectionViewController_MenuType>* value);
 
 protected:

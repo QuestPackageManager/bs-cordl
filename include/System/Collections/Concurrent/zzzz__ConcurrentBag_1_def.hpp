@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Collections/Concurrent/ConcurrentBag_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ConcurrentBag_1)
 namespace System::Collections::Concurrent {
@@ -208,7 +208,7 @@ public:
   static constexpr int32_t StartIndex{ static_cast<int32_t>(0x0) };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12329 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12327 };
 
   /// @brief Field _headIndex, offset: 0x10, size: 0x4, def value: None
   int32_t ____headIndex;
@@ -337,7 +337,7 @@ public:
   ConcurrentBag_1_Enumerator(ConcurrentBag_1_Enumerator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12330 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12328 };
 
   /// @brief Field _array, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<T> ____array;
@@ -523,7 +523,7 @@ public:
   ConcurrentBag_1(ConcurrentBag_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12331 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12329 };
 
   /// @brief Field _locals, offset: 0x10, size: 0x8, def value: None
   ::System::Threading::ThreadLocal_1<::System::Collections::Concurrent::ConcurrentBag_1_WorkStealingQueue<T>*>* ____locals;

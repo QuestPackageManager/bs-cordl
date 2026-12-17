@@ -95,7 +95,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryWriterSession_IntArray::*)(int32_t)>(&::System::Xml::XmlBinaryWriterSession_IntArray::_ctor)> {
   constexpr static std::size_t size = 0x60;
-  constexpr static std::size_t addrs = 0x657a798;
+  constexpr static std::size_t addrs = 0x6561a10;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -108,7 +108,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryWriterSession_IntArray::*)(int32_t)>(&::System::Xml::XmlBinaryWriterSession_IntArray::get_Item)> {
   constexpr static std::size_t size = 0x3c;
-  constexpr static std::size_t addrs = 0x657a51c;
+  constexpr static std::size_t addrs = 0x6561794;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -121,7 +121,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryWriterSession_IntArray::*)(int32_t, int32_t)>(&::System::Xml::XmlBinaryWriterSession_IntArray::set_Item)> {
   constexpr static std::size_t size = 0xf0;
-  constexpr static std::size_t addrs = 0x657a5d4;
+  constexpr static std::size_t addrs = 0x656184c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -167,7 +167,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Xml::XmlBinaryWriterSession::*)(::System::Xml::XmlDictionaryString*, ::by_ref<int32_t>)>(
     &::System::Xml::XmlBinaryWriterSession::TryAdd)> {
   constexpr static std::size_t size = 0x184;
-  constexpr static std::size_t addrs = 0x657a398;
+  constexpr static std::size_t addrs = 0x6561610;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -180,7 +180,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryWriterSession::*)(::StringW)>(&::System::Xml::XmlBinaryWriterSession::Add)> {
   constexpr static std::size_t size = 0x7c;
-  constexpr static std::size_t addrs = 0x657a558;
+  constexpr static std::size_t addrs = 0x65617d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Xml::XmlBinaryWriterSession*>(), { "Add", {}, { ::i2c::type_of<::StringW>() } })));
@@ -193,7 +193,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Xml::XmlBinaryWriterSession_IntArray* (::System::Xml::XmlBinaryWriterSession::*)(::System::Xml::IXmlDictionary*, int32_t)>(
     &::System::Xml::XmlBinaryWriterSession::AddKeys)> {
   constexpr static std::size_t size = 0xd4;
-  constexpr static std::size_t addrs = 0x657a6c4;
+  constexpr static std::size_t addrs = 0x656193c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Xml::XmlBinaryWriterSession*>(),
@@ -207,7 +207,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Xml::XmlBinaryWriterSession::*)(::System::Xml::XmlDictionaryString*, ::by_ref<int32_t>)>(
     &::System::Xml::XmlBinaryWriterSession::TryLookup)> {
   constexpr static std::size_t size = 0x11c;
-  constexpr static std::size_t addrs = 0x6576a7c;
+  constexpr static std::size_t addrs = 0x655dcf4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

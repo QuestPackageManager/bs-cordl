@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RenderGraphModule/RenderGraphLogger.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RenderGraphLogger)
 namespace System::Collections::Generic {
@@ -40,19 +40,19 @@ public:
   /// @brief Field m_LogMap, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_m_LogMap, put = __cordl_internal_set_m_LogMap)) ::System::Collections::Generic::Dictionary_2<::StringW, ::System::Text::StringBuilder*>* m_LogMap;
 
-  /// @brief Method DecrementIndentation, addr 0x6c408c4, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method DecrementIndentation, addr 0x6c27b3c, size 0x78, virtual false, abstract: false, final false
   inline void DecrementIndentation(int32_t value);
 
-  /// @brief Method FlushLogs, addr 0x6c32e74, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method FlushLogs, addr 0x6c1a0ec, size 0x1e0, virtual false, abstract: false, final false
   inline void FlushLogs();
 
-  /// @brief Method IncrementIndentation, addr 0x6c407e4, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method IncrementIndentation, addr 0x6c27a5c, size 0x74, virtual false, abstract: false, final false
   inline void IncrementIndentation(int32_t value);
 
-  /// @brief Method Initialize, addr 0x6c345fc, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x6c1b874, size 0x100, virtual false, abstract: false, final false
   inline void Initialize(::StringW logName);
 
-  /// @brief Method LogLine, addr 0x6c36f40, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method LogLine, addr 0x6c1e1b8, size 0x90, virtual false, abstract: false, final false
   inline void LogLine(::StringW format, /* [ParamArray] */ ::ArrayW<::System::Object*> args);
 
   static inline ::UnityEngine::Rendering::RenderGraphModule::RenderGraphLogger* New_ctor();
@@ -75,7 +75,7 @@ public:
 
   constexpr void __cordl_internal_set_m_LogMap(::System::Collections::Generic::Dictionary_2<::StringW, ::System::Text::StringBuilder*>* value);
 
-  /// @brief Method .ctor, addr 0x6c31d5c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c18fd4, size 0x98, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -93,7 +93,7 @@ public:
   RenderGraphLogger(RenderGraphLogger const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9318 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9316 };
 
   /// @brief Field m_LogMap, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::Dictionary_2<::StringW, ::System::Text::StringBuilder*>* ___m_LogMap;

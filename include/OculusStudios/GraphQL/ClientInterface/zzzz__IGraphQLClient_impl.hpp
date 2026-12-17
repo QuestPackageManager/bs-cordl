@@ -31,7 +31,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::OculusStudios::GraphQL::ClientInterface::IGraphQLClient::*)(::System::Collections::Generic::Dictionary_2<::StringW, ::StringW>*)>(
     &::OculusStudios::GraphQL::ClientInterface::IGraphQLClient::SetCustomAppHeaders)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x63842d0;
+  constexpr static std::size_t addrs = 0x636b53c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::OculusStudios::GraphQL::ClientInterface::IGraphQLClient*>(),
@@ -59,7 +59,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Threading::Tasks::Task_1<::OculusStudios::GraphQL::ClientInterface::EmptyResponseObject*>* (
     ::OculusStudios::GraphQL::ClientInterface::IGraphQLClient::*)(::OculusStudios::GraphQL::ClientInterface::IQueryRequest*)>(&::OculusStudios::GraphQL::ClientInterface::IGraphQLClient::Query)> {
   constexpr static std::size_t size = 0xc0;
-  constexpr static std::size_t addrs = 0x63842d4;
+  constexpr static std::size_t addrs = 0x636b540;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::OculusStudios::GraphQL::ClientInterface::IGraphQLClient*>(),
@@ -73,7 +73,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Threading::Tasks::Task_1<::OculusStudios::GraphQL::ClientInterface::EmptyResponseObject*>* (
     ::OculusStudios::GraphQL::ClientInterface::IGraphQLClient::*)(::OculusStudios::GraphQL::ClientInterface::IMutationRequest*)>(&::OculusStudios::GraphQL::ClientInterface::IGraphQLClient::Mutate)> {
   constexpr static std::size_t size = 0xc0;
-  constexpr static std::size_t addrs = 0x6384394;
+  constexpr static std::size_t addrs = 0x636b600;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::OculusStudios::GraphQL::ClientInterface::IGraphQLClient*>(),
@@ -208,7 +208,7 @@ template <typename TDomainModel>
 inline ::System::Threading::Tasks::Task_1<TDomainModel>* OculusStudios::GraphQL::ClientInterface::IGraphQLClient::Query(::OculusStudios::GraphQL::ClientInterface::IQueryRequest* request) {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::OculusStudios::GraphQL::ClientInterface::IGraphQLClient*>(), 4 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDomainModel>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDomainModel>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<TDomainModel>*>(this, ___internal_method, request);
 }
 template <typename TDomainModel, typename TViewModel>
@@ -217,7 +217,7 @@ template <typename TDomainModel, typename TViewModel>
 inline ::System::Threading::Tasks::Task_1<TViewModel>* OculusStudios::GraphQL::ClientInterface::IGraphQLClient::Query(::OculusStudios::GraphQL::ClientInterface::IQueryRequest* request) {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::OculusStudios::GraphQL::ClientInterface::IGraphQLClient*>(), 5 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDomainModel>(), ::i2c::class_of<TViewModel>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDomainModel>(), ::i2c::class_of<TViewModel>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<TViewModel>*>(this, ___internal_method, request);
 }
 inline ::System::Threading::Tasks::Task_1<::OculusStudios::GraphQL::ClientInterface::EmptyResponseObject*>*
@@ -231,7 +231,7 @@ template <typename TDomainModel>
 inline ::System::Threading::Tasks::Task_1<TDomainModel>* OculusStudios::GraphQL::ClientInterface::IGraphQLClient::Mutate(::OculusStudios::GraphQL::ClientInterface::IMutationRequest* request) {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::OculusStudios::GraphQL::ClientInterface::IGraphQLClient*>(), 7 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDomainModel>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDomainModel>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<TDomainModel>*>(this, ___internal_method, request);
 }
 template <typename TDomainModel, typename TViewModel>
@@ -240,7 +240,7 @@ template <typename TDomainModel, typename TViewModel>
 inline ::System::Threading::Tasks::Task_1<TViewModel>* OculusStudios::GraphQL::ClientInterface::IGraphQLClient::Mutate(::OculusStudios::GraphQL::ClientInterface::IMutationRequest* request) {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::OculusStudios::GraphQL::ClientInterface::IGraphQLClient*>(), 8 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDomainModel>(), ::i2c::class_of<TViewModel>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDomainModel>(), ::i2c::class_of<TViewModel>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<TViewModel>*>(this, ___internal_method, request);
 }
 inline ::System::Threading::Tasks::Task* OculusStudios::GraphQL::ClientInterface::IGraphQLClient::ResetRequestForUserInitiatedRetryAsync(::OculusStudios::GraphQL::ClientInterface::Request* request) {

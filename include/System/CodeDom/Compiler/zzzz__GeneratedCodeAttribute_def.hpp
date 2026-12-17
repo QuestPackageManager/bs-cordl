@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/CodeDom/Compiler/GeneratedCodeAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(GeneratedCodeAttribute)
 // Forward declare root types
 namespace System::CodeDom::Compiler {
@@ -41,7 +41,7 @@ public:
 
   constexpr void __cordl_internal_set_version(::StringW value);
 
-  /// @brief Method .ctor, addr 0x67fc270, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67e34e8, size 0x10c, virtual false, abstract: false, final false
   inline void _ctor(::StringW tool, ::StringW version);
 
 protected:
@@ -59,7 +59,7 @@ public:
   GeneratedCodeAttribute(GeneratedCodeAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12068 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12066 };
 
   /// @brief Field tool, offset: 0x10, size: 0x8, def value: None
   ::StringW ___tool;

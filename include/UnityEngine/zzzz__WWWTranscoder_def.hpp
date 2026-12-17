@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/WWWTranscoder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(WWWTranscoder)
 // Forward declare root types
@@ -49,16 +49,16 @@ public:
   /// @brief Field urlSpace, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_urlSpace, put = setStaticF_urlSpace)) ::ArrayW<uint8_t> urlSpace;
 
-  /// @brief Method ByteSubArrayEquals, addr 0x73013f0, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method ByteSubArrayEquals, addr 0x72e8674, size 0x90, virtual false, abstract: false, final false
   static inline bool ByteSubArrayEquals(::ArrayW<uint8_t> array, int32_t index, ::ArrayW<uint8_t> comperand);
 
-  /// @brief Method Decode, addr 0x7301114, size 0x2dc, virtual false, abstract: false, final false
+  /// @brief Method Decode, addr 0x72e8398, size 0x2dc, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> Decode(::ArrayW<uint8_t> input, uint8_t escapeChar, ::ArrayW<uint8_t> space);
 
-  /// @brief Method Hex2Byte, addr 0x7301058, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method Hex2Byte, addr 0x72e82dc, size 0xbc, virtual false, abstract: false, final false
   static inline uint8_t Hex2Byte(::ArrayW<uint8_t> b, int32_t offset);
 
-  /// @brief Method URLDecode, addr 0x7300cf0, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method URLDecode, addr 0x72e7f74, size 0x68, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> URLDecode(::ArrayW<uint8_t> toEncode);
 
   static inline ::ArrayW<uint8_t> getStaticF_dataSpace();
@@ -112,7 +112,7 @@ public:
   WWWTranscoder(WWWTranscoder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22839 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22755 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Diagnostics/Tracing/EventAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Diagnostics/Tracing/zzzz__EventKeywords_def.hpp"
 #include "System/Diagnostics/Tracing/zzzz__EventLevel_def.hpp"
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(EventAttribute)
 namespace System::Diagnostics::Tracing {
@@ -77,23 +77,23 @@ public:
 
   constexpr void __cordl_internal_set__Message_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6037664, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x601e8d0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t eventId);
 
   /// [CompilerGenerated]
-  /// @brief Method set_EventId, addr 0x603766c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_EventId, addr 0x601e8d8, size 0x8, virtual false, abstract: false, final false
   inline void set_EventId(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Keywords, addr 0x603767c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Keywords, addr 0x601e8e8, size 0x8, virtual false, abstract: false, final false
   inline void set_Keywords(::System::Diagnostics::Tracing::EventKeywords value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Level, addr 0x6037674, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Level, addr 0x601e8e0, size 0x8, virtual false, abstract: false, final false
   inline void set_Level(::System::Diagnostics::Tracing::EventLevel value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Message, addr 0x6037684, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Message, addr 0x601e8f0, size 0x8, virtual false, abstract: false, final false
   inline void set_Message(::StringW value);
 
 protected:

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/OperationCanceledException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Threading/zzzz__CancellationToken_def.hpp"
 #include "System/zzzz__SystemException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(OperationCanceledException)
 namespace System::Runtime::Serialization {
 class SerializationInfo;
@@ -49,22 +49,22 @@ public:
 
   constexpr void __cordl_internal_set__cancellationToken(::System::Threading::CancellationToken value);
 
-  /// @brief Method .ctor, addr 0x60adb58, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6094dc4, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x60adc7c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6094ee8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x60adc2c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6094e98, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x60adc4c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6094eb8, size 0x30, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::System::Threading::CancellationToken token);
 
-  /// @brief Method get_CancellationToken, addr 0x60adb48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CancellationToken, addr 0x6094db4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Threading::CancellationToken get_CancellationToken();
 
-  /// @brief Method set_CancellationToken, addr 0x60adb50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CancellationToken, addr 0x6094dbc, size 0x8, virtual false, abstract: false, final false
   inline void set_CancellationToken(::System::Threading::CancellationToken value);
 
 protected:

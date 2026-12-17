@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/StyleTextAutoSize.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__StyleKeyword_def.hpp"
 #include "UnityEngine/UIElements/zzzz__TextAutoSize_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(StyleTextAutoSize)
@@ -48,31 +48,31 @@ public:
   /// @brief Convert operator to "::UnityEngine::UIElements::IStyleValue_1<::UnityEngine::UIElements::TextAutoSize>"
   constexpr operator ::UnityEngine::UIElements::IStyleValue_1<::UnityEngine::UIElements::TextAutoSize>*();
 
-  /// @brief Method Equals, addr 0x71599fc, size 0xe0, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x7140c80, size 0xe0, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x7159980, size 0x7c, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x7140c04, size 0x7c, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::UIElements::StyleTextAutoSize other);
 
-  /// @brief Method GetHashCode, addr 0x7159adc, size 0x30, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x7140d60, size 0x30, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method ToString, addr 0x7159b0c, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x7140d90, size 0x84, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x71598c4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7140b48, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::StyleKeyword keyword);
 
-  /// @brief Method .ctor, addr 0x7159894, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7140b18, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::TextAutoSize v);
 
-  /// @brief Method .ctor, addr 0x71598ac, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7140b30, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::TextAutoSize v, ::UnityEngine::UIElements::StyleKeyword keyword);
 
-  /// @brief Method get_keyword, addr 0x7159884, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_keyword, addr 0x7140b08, size 0x8, virtual true, abstract: false, final true
   inline ::UnityEngine::UIElements::StyleKeyword get_keyword();
 
-  /// @brief Method get_value, addr 0x715982c, size 0x40, virtual true, abstract: false, final true
+  /// @brief Method get_value, addr 0x7140ab0, size 0x40, virtual true, abstract: false, final true
   inline ::UnityEngine::UIElements::TextAutoSize get_value();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::UIElements::StyleTextAutoSize>"
@@ -81,19 +81,19 @@ public:
   /// @brief Convert to "::UnityEngine::UIElements::IStyleValue_1<::UnityEngine::UIElements::TextAutoSize>"
   constexpr ::UnityEngine::UIElements::IStyleValue_1<::UnityEngine::UIElements::TextAutoSize>* i___UnityEngine__UIElements__IStyleValue_1___UnityEngine__UIElements__TextAutoSize_();
 
-  /// @brief Method op_Equality, addr 0x71598d8, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x7140b5c, size 0x7c, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::UIElements::StyleTextAutoSize lhs, ::UnityEngine::UIElements::StyleTextAutoSize rhs);
 
-  /// @brief Method op_Implicit, addr 0x7159954, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x7140bd8, size 0x14, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::StyleTextAutoSize op_Implicit___UnityEngine__UIElements__StyleTextAutoSize(::UnityEngine::UIElements::StyleKeyword keyword);
 
-  /// @brief Method op_Implicit, addr 0x7159968, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x7140bec, size 0x18, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::StyleTextAutoSize op_Implicit___UnityEngine__UIElements__StyleTextAutoSize(::UnityEngine::UIElements::TextAutoSize v);
 
-  /// @brief Method set_keyword, addr 0x715988c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method set_keyword, addr 0x7140b10, size 0x8, virtual true, abstract: false, final true
   inline void set_keyword(::UnityEngine::UIElements::StyleKeyword value);
 
-  /// @brief Method set_value, addr 0x715986c, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method set_value, addr 0x7140af0, size 0x18, virtual true, abstract: false, final true
   inline void set_value(::UnityEngine::UIElements::TextAutoSize value);
 
   // Ctor Parameters []

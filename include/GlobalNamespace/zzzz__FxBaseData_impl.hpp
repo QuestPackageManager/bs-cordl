@@ -7,7 +7,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::FxBaseData::*)(float_t, bool)>(&::GlobalNamespace::FxBaseData::_ctor)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x39cb47c;
+  constexpr static std::size_t addrs = 0x39b5c94;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

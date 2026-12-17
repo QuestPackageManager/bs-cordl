@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BpmController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -54,7 +54,7 @@ public:
 
   constexpr void __cordl_internal_set_startBpm(float_t value);
 
-  /// @brief Method .ctor, addr 0x5dd57b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dbc920, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(float_t startBpm);
 
 protected:
@@ -114,10 +114,10 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Dispose, addr 0x5dd577c, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x5dbc8ec, size 0x1c, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method HandleBpmChangeBeatmapEvent, addr 0x5dd5798, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method HandleBpmChangeBeatmapEvent, addr 0x5dbc908, size 0x18, virtual false, abstract: false, final false
   inline void HandleBpmChangeBeatmapEvent(::GlobalNamespace::BPMChangeBeatmapEventData* bpmChangeBeatmapEventData);
 
   /// @brief [Inject]
@@ -142,13 +142,13 @@ public:
   constexpr void __cordl_internal_set__currentBpm(float_t value);
 
   /// [Inject]
-  /// @brief Method .ctor, addr 0x5dd56b0, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dbc820, size 0xcc, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::BpmController_InitData* initData, ::GlobalNamespace::BeatmapCallbacksController* beatmapCallbacksController);
 
-  /// @brief Method get_currentBpm, addr 0x5dd5688, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_currentBpm, addr 0x5dbc7f8, size 0x8, virtual true, abstract: false, final true
   inline float_t get_currentBpm();
 
-  /// @brief Method get_oneBeatDuration, addr 0x5dd5690, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method get_oneBeatDuration, addr 0x5dbc800, size 0x20, virtual true, abstract: false, final true
   inline float_t get_oneBeatDuration();
 
   /// @brief Convert to "::GlobalNamespace::IBpmController"

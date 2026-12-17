@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Net/Http/Headers/HttpContentHeaders.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/Http/Headers/zzzz__HttpHeaders_def.hpp"
@@ -49,25 +49,25 @@ public:
 
   constexpr void __cordl_internal_set_content(::System::Net::Http::HttpContent* value);
 
-  /// @brief Method .ctor, addr 0x653696c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x651dbe4, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(::System::Net::Http::HttpContent* content);
 
-  /// @brief Method get_ContentDisposition, addr 0x653b304, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method get_ContentDisposition, addr 0x652257c, size 0x68, virtual false, abstract: false, final false
   inline ::System::Net::Http::Headers::ContentDispositionHeaderValue* get_ContentDisposition();
 
-  /// @brief Method get_ContentLength, addr 0x6533ae0, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method get_ContentLength, addr 0x651ad58, size 0x138, virtual false, abstract: false, final false
   inline ::System::Nullable_1<int64_t> get_ContentLength();
 
-  /// @brief Method get_ContentType, addr 0x6538288, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method get_ContentType, addr 0x651f500, size 0x68, virtual false, abstract: false, final false
   inline ::System::Net::Http::Headers::MediaTypeHeaderValue* get_ContentType();
 
-  /// @brief Method set_ContentDisposition, addr 0x653b4e4, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method set_ContentDisposition, addr 0x652275c, size 0x7c, virtual false, abstract: false, final false
   inline void set_ContentDisposition(::System::Net::Http::Headers::ContentDispositionHeaderValue* value);
 
-  /// @brief Method set_ContentLength, addr 0x6540774, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method set_ContentLength, addr 0x65279ec, size 0x80, virtual false, abstract: false, final false
   inline void set_ContentLength(::System::Nullable_1<int64_t> value);
 
-  /// @brief Method set_ContentType, addr 0x6534a7c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method set_ContentType, addr 0x651bcf4, size 0x7c, virtual false, abstract: false, final false
   inline void set_ContentType(::System::Net::Http::Headers::MediaTypeHeaderValue* value);
 
 protected:
@@ -85,7 +85,7 @@ public:
   HttpContentHeaders(HttpContentHeaders const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21024 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21022 };
 
   /// @brief Field content, offset: 0x20, size: 0x8, def value: None
   ::System::Net::Http::HttpContent* ___content;

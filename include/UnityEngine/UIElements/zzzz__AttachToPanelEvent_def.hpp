@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/AttachToPanelEvent.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -34,10 +34,10 @@ public:
 
   static inline ::UnityEngine::UIElements::AttachToPanelEvent___c* New_ctor();
 
-  /// @brief Method <.cctor>b__0_0, addr 0x726e188, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__0_0, addr 0x725540c, size 0x54, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::AttachToPanelEvent* __cctor_b__0_0();
 
-  /// @brief Method .ctor, addr 0x726e184, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7255408, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::AttachToPanelEvent___c* getStaticF___9();
@@ -78,7 +78,7 @@ public:
 
   static inline ::UnityEngine::UIElements::AttachToPanelEvent* New_ctor();
 
-  /// @brief Method .ctor, addr 0x726e0e4, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7255368, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

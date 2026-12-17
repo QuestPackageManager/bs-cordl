@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/RaycastHit.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -63,7 +63,7 @@ public:
 
   constexpr void __cordl_internal_set_point(::UnityEngine::Vector3 value);
 
-  /// @brief Method .ctor, addr 0x6b311d8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b18450, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(float_t distance, ::UnityEngine::Vector3 point, ::UnityEngine::Vector3 normal, int32_t face);
 
 protected:
@@ -81,7 +81,7 @@ public:
   RaycastHit(RaycastHit const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17353 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17351 };
 
   /// @brief Field distance, offset: 0x10, size: 0x4, def value: None
   float_t ___distance;

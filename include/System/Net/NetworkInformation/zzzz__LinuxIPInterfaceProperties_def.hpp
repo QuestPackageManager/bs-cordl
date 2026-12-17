@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/NetworkInformation/LinuxIPInterfaceProperties.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/NetworkInformation/zzzz__UnixIPInterfaceProperties_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(LinuxIPInterfaceProperties)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -40,13 +40,13 @@ public:
   static inline ::System::Net::NetworkInformation::LinuxIPInterfaceProperties* New_ctor(::System::Net::NetworkInformation::LinuxNetworkInterface* iface,
                                                                                         ::System::Collections::Generic::List_1<::System::Net::IPAddress*>* addresses);
 
-  /// @brief Method ParseRouteInfo, addr 0x67b986c, size 0x484, virtual false, abstract: false, final false
+  /// @brief Method ParseRouteInfo, addr 0x67a0ae4, size 0x484, virtual false, abstract: false, final false
   inline ::System::Net::NetworkInformation::IPAddressCollection* ParseRouteInfo(::StringW iface);
 
-  /// @brief Method .ctor, addr 0x67b9804, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67a0a7c, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::System::Net::NetworkInformation::LinuxNetworkInterface* iface, ::System::Collections::Generic::List_1<::System::Net::IPAddress*>* addresses);
 
-  /// @brief Method get_GatewayAddresses, addr 0x67b9cf0, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method get_GatewayAddresses, addr 0x67a0f68, size 0x3c, virtual true, abstract: false, final false
   inline ::System::Net::NetworkInformation::GatewayIPAddressInformationCollection* get_GatewayAddresses();
 
 protected:
@@ -64,7 +64,7 @@ public:
   LinuxIPInterfaceProperties(LinuxIPInterfaceProperties const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12632 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12630 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

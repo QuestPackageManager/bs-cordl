@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BGLib/Polyglot/LocalizedTextMesh.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(LocalizedTextMesh)
 namespace BGLib::Polyglot {
 class ILocalize;
@@ -50,24 +50,24 @@ public:
   /// @brief Convert operator to "::BGLib::Polyglot::ILocalize"
   constexpr operator ::BGLib::Polyglot::ILocalize*() noexcept;
 
-  /// @brief Method IsAlignmentLeft, addr 0x35cc1d8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method IsAlignmentLeft, addr 0x35b69f0, size 0xc, virtual false, abstract: false, final false
   inline bool IsAlignmentLeft(::UnityEngine::TextAlignment alignment);
 
-  /// @brief Method IsAlignmentRight, addr 0x35cc1cc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method IsAlignmentRight, addr 0x35b69e4, size 0xc, virtual false, abstract: false, final false
   inline bool IsAlignmentRight(::UnityEngine::TextAlignment alignment);
 
-  /// @brief Method IsOppositeDirection, addr 0x35cc1a4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method IsOppositeDirection, addr 0x35b69bc, size 0x28, virtual false, abstract: false, final false
   inline bool IsOppositeDirection(::UnityEngine::TextAlignment alignment, ::BGLib::Polyglot::LanguageDirection direction);
 
   static inline ::BGLib::Polyglot::LocalizedTextMesh* New_ctor();
 
-  /// @brief Method OnLocalize, addr 0x35cbcd8, size 0x1c8, virtual true, abstract: false, final true
+  /// @brief Method OnLocalize, addr 0x35b64f0, size 0x1c8, virtual true, abstract: false, final true
   inline void OnLocalize(::BGLib::Polyglot::LocalizationModel* localization);
 
-  /// @brief Method Reset, addr 0x35cbc6c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x35b6484, size 0x54, virtual false, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method Start, addr 0x35cbcc0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x35b64d8, size 0x18, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::StringW const& __cordl_internal_get_key() const;
@@ -82,10 +82,10 @@ public:
 
   constexpr void __cordl_internal_set_text(::UnityW<::UnityEngine::TextMesh> value);
 
-  /// @brief Method .ctor, addr 0x35cc1e4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35b69fc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Key, addr 0x35cbc64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Key, addr 0x35b647c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Key();
 
   /// @brief Convert to "::BGLib::Polyglot::ILocalize"
@@ -106,7 +106,7 @@ public:
   LocalizedTextMesh(LocalizedTextMesh const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23126 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23042 };
 
   /// [Tooltip("The TextMesh component to localize")]
   /// [SerializeField]

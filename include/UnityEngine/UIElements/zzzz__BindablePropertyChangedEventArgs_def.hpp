@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/BindablePropertyChangedEventArgs.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__BindingId_def.hpp"
@@ -26,10 +26,10 @@ public:
   // Declarations
   __declspec(property(get = get_propertyName)) ::UnityEngine::UIElements::BindingId propertyName;
 
-  /// @brief Method .ctor, addr 0x70cc784, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70b3a08, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(/* [IsReadOnly] */ ::by_ref<::UnityEngine::UIElements::BindingId const> propertyName);
 
-  /// @brief Method get_propertyName, addr 0x70cc78c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_propertyName, addr 0x70b3a10, size 0x10, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::BindingId get_propertyName();
 
   // Ctor Parameters []

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/XmlSqlBinaryReader.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/zzzz__BinXmlToken_def.hpp"
@@ -12,8 +12,8 @@ CORDL_MODULE_INIT
 #include "System/Xml/zzzz__XmlSpace_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "System/zzzz__Type_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -211,7 +211,7 @@ public:
   static ::System::Xml::XmlSqlBinaryReader_ScanState const XmlText;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11224 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11222 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -237,37 +237,37 @@ namespace System::Xml {
 struct CORDL_TYPE XmlSqlBinaryReader_QName {
 public:
   // Declarations
-  /// @brief Method CheckPrefixNS, addr 0x6610e84, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method CheckPrefixNS, addr 0x65f80fc, size 0xdc, virtual false, abstract: false, final false
   inline void CheckPrefixNS(::StringW prefix, ::StringW namespaceUri);
 
-  /// @brief Method Clear, addr 0x6610dd8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x65f8050, size 0x1c, virtual false, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method Equals, addr 0x661108c, size 0xa4, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x65f8304, size 0xa4, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* other);
 
-  /// @brief Method GetHashCode, addr 0x6610f60, size 0x48, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x65f81d8, size 0x48, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetNSHashCode, addr 0x6610fa8, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetNSHashCode, addr 0x65f8220, size 0x44, virtual false, abstract: false, final false
   inline int32_t GetNSHashCode(::System::Xml::SecureStringHasher* hasher);
 
-  /// @brief Method MatchNs, addr 0x6610df4, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method MatchNs, addr 0x65f806c, size 0x48, virtual false, abstract: false, final false
   inline bool MatchNs(::StringW lname, ::StringW nsUri);
 
-  /// @brief Method MatchPrefix, addr 0x6610e3c, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method MatchPrefix, addr 0x65f80b4, size 0x48, virtual false, abstract: false, final false
   inline bool MatchPrefix(::StringW prefix, ::StringW lname);
 
-  /// @brief Method Set, addr 0x6610dcc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Set, addr 0x65f8044, size 0xc, virtual false, abstract: false, final false
   inline void Set(::StringW prefix, ::StringW lname, ::StringW nsUri);
 
-  /// @brief Method ToString, addr 0x6611184, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x65f83fc, size 0x74, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x6610dc0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65f8038, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW prefix, ::StringW lname, ::StringW nsUri);
 
-  /// @brief Method op_Equality, addr 0x6611130, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x65f83a8, size 0x54, virtual false, abstract: false, final false
   static inline bool op_Equality(::System::Xml::XmlSqlBinaryReader_QName a, ::System::Xml::XmlSqlBinaryReader_QName b);
 
   // Ctor Parameters []
@@ -279,7 +279,7 @@ public:
   constexpr XmlSqlBinaryReader_QName(::StringW prefix, ::StringW localname, ::StringW namespaceUri) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11225 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11223 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -312,10 +312,10 @@ namespace System::Xml {
 struct CORDL_TYPE XmlSqlBinaryReader_ElemInfo {
 public:
   // Declarations
-  /// @brief Method Clear, addr 0x6611214, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x65f848c, size 0x10, virtual false, abstract: false, final false
   inline ::System::Xml::XmlSqlBinaryReader_NamespaceDecl* Clear();
 
-  /// @brief Method Set, addr 0x66111f8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method Set, addr 0x65f8470, size 0x1c, virtual false, abstract: false, final false
   inline void Set(::System::Xml::XmlSqlBinaryReader_QName name, bool xmlspacePreserve);
 
   // Ctor Parameters []
@@ -329,7 +329,7 @@ public:
                                         ::System::Xml::XmlSqlBinaryReader_NamespaceDecl* nsdecls) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11226 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11224 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };
@@ -372,25 +372,25 @@ namespace System::Xml {
 struct CORDL_TYPE XmlSqlBinaryReader_AttrInfo {
 public:
   // Declarations
-  /// @brief Method AdjustPosition, addr 0x66112bc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method AdjustPosition, addr 0x65f8534, size 0x14, virtual false, abstract: false, final false
   inline void AdjustPosition(int32_t adj);
 
-  /// @brief Method GetLocalnameAndNamespaceUri, addr 0x661125c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetLocalnameAndNamespaceUri, addr 0x65f84d4, size 0x14, virtual false, abstract: false, final false
   inline void GetLocalnameAndNamespaceUri(::by_ref<::StringW> localname, ::by_ref<::StringW> namespaceUri);
 
-  /// @brief Method GetLocalnameAndNamespaceUriAndHash, addr 0x6611270, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method GetLocalnameAndNamespaceUriAndHash, addr 0x65f84e8, size 0x28, virtual false, abstract: false, final false
   inline int32_t GetLocalnameAndNamespaceUriAndHash(::System::Xml::SecureStringHasher* hasher, ::by_ref<::StringW> localname, ::by_ref<::StringW> namespaceUri);
 
-  /// @brief Method MatchHashNS, addr 0x661129c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method MatchHashNS, addr 0x65f8514, size 0x20, virtual false, abstract: false, final false
   inline bool MatchHashNS(int32_t hash, ::StringW localname, ::StringW namespaceUri);
 
-  /// @brief Method MatchNS, addr 0x6611298, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method MatchNS, addr 0x65f8510, size 0x4, virtual false, abstract: false, final false
   inline bool MatchNS(::StringW localname, ::StringW namespaceUri);
 
-  /// @brief Method Set, addr 0x6611240, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method Set, addr 0x65f84b8, size 0x1c, virtual false, abstract: false, final false
   inline void Set(::System::Xml::XmlSqlBinaryReader_QName n, int32_t pos);
 
-  /// @brief Method Set, addr 0x6611224, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method Set, addr 0x65f849c, size 0x1c, virtual false, abstract: false, final false
   inline void Set(::System::Xml::XmlSqlBinaryReader_QName n, ::StringW v);
 
   // Ctor Parameters []
@@ -403,7 +403,7 @@ public:
   constexpr XmlSqlBinaryReader_AttrInfo(::System::Xml::XmlSqlBinaryReader_QName name, ::StringW val, int32_t contentPos, int32_t hashCode, int32_t prevHash) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11227 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11225 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };
@@ -503,7 +503,7 @@ public:
 
   constexpr void __cordl_internal_set_uri(::StringW value);
 
-  /// @brief Method .ctor, addr 0x66112d0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65f8548, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(::StringW prefix, ::StringW nsuri, ::System::Xml::XmlSqlBinaryReader_NamespaceDecl* nextInScope, ::System::Xml::XmlSqlBinaryReader_NamespaceDecl* prevDecl, int32_t scope,
                     bool implied);
 
@@ -522,7 +522,7 @@ public:
   XmlSqlBinaryReader_NamespaceDecl(XmlSqlBinaryReader_NamespaceDecl const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11228 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11226 };
 
   /// @brief Field prefix, offset: 0x10, size: 0x8, def value: None
   ::StringW ___prefix;
@@ -567,7 +567,7 @@ namespace System::Xml {
 struct CORDL_TYPE XmlSqlBinaryReader_SymbolTables {
 public:
   // Declarations
-  /// @brief Method Init, addr 0x66112e4, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x65f855c, size 0xb4, virtual false, abstract: false, final false
   inline void Init();
 
   // Ctor Parameters []
@@ -580,7 +580,7 @@ public:
   constexpr XmlSqlBinaryReader_SymbolTables(::ArrayW<::StringW> symtable, int32_t symCount, ::ArrayW<::System::Xml::XmlSqlBinaryReader_QName> qnametable, int32_t qnameCount) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11229 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11227 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };
@@ -648,7 +648,7 @@ public:
 
   constexpr void __cordl_internal_set_symbolTables(::System::Xml::XmlSqlBinaryReader_SymbolTables value);
 
-  /// @brief Method .ctor, addr 0x6611398, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65f8610, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::XmlSqlBinaryReader_SymbolTables symbolTables, int32_t docState, ::System::Xml::XmlSqlBinaryReader_NestedBinXml* next);
 
 protected:
@@ -666,7 +666,7 @@ public:
   XmlSqlBinaryReader_NestedBinXml(XmlSqlBinaryReader_NestedBinXml const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11230 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11228 };
 
   /// @brief Field symbolTables, offset: 0x10, size: 0x20, def value: None
   ::System::Xml::XmlSqlBinaryReader_SymbolTables ___symbolTables;
@@ -910,367 +910,367 @@ public:
   /// @brief Convert operator to "::System::Xml::IXmlNamespaceResolver"
   constexpr operator ::System::Xml::IXmlNamespaceResolver*() noexcept;
 
-  /// @brief Method AddInitNamespace, addr 0x65fbec8, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method AddInitNamespace, addr 0x65e3140, size 0xe0, virtual false, abstract: false, final false
   inline void AddInitNamespace(::StringW prefix, ::StringW uri);
 
-  /// @brief Method AddName, addr 0x6603e74, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method AddName, addr 0x65eb0ec, size 0x114, virtual false, abstract: false, final false
   inline void AddName();
 
-  /// @brief Method AddQName, addr 0x660404c, size 0x264, virtual false, abstract: false, final false
+  /// @brief Method AddQName, addr 0x65eb2c4, size 0x264, virtual false, abstract: false, final false
   inline void AddQName();
 
-  /// @brief Method CDATAValue, addr 0x65fcd68, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method CDATAValue, addr 0x65e3fe0, size 0x108, virtual false, abstract: false, final false
   inline ::StringW CDATAValue();
 
-  /// @brief Method CheckAllowContent, addr 0x6606a0c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method CheckAllowContent, addr 0x65edc84, size 0x64, virtual false, abstract: false, final false
   inline void CheckAllowContent();
 
-  /// @brief Method CheckText, addr 0x6606b18, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method CheckText, addr 0x65edd90, size 0x1b0, virtual false, abstract: false, final false
   inline ::System::Xml::XmlNodeType CheckText(bool attr);
 
-  /// @brief Method CheckTextIsWS, addr 0x6606cc8, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method CheckTextIsWS, addr 0x65edf40, size 0x9c, virtual false, abstract: false, final false
   inline ::System::Xml::XmlNodeType CheckTextIsWS();
 
-  /// @brief Method CheckValueTokenBounds, addr 0x66071f4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method CheckValueTokenBounds, addr 0x65ee46c, size 0x5c, virtual false, abstract: false, final false
   inline void CheckValueTokenBounds();
 
-  /// @brief Method ClearAttributes, addr 0x6604ecc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method ClearAttributes, addr 0x65ec144, size 0x10, virtual false, abstract: false, final false
   inline void ClearAttributes();
 
-  /// @brief Method Close, addr 0x65fe578, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method Close, addr 0x65e57f0, size 0x6c, virtual true, abstract: false, final false
   inline void Close();
 
-  /// @brief Method Fill, addr 0x660444c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method Fill, addr 0x65eb6c4, size 0x1c, virtual false, abstract: false, final false
   inline void Fill(int32_t require);
 
-  /// @brief Method FillAllowEOF, addr 0x66044ec, size 0x214, virtual false, abstract: false, final false
+  /// @brief Method FillAllowEOF, addr 0x65eb764, size 0x214, virtual false, abstract: false, final false
   inline bool FillAllowEOF();
 
-  /// @brief Method Fill_, addr 0x6604700, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method Fill_, addr 0x65eb978, size 0x78, virtual false, abstract: false, final false
   inline void Fill_(int32_t require);
 
-  /// @brief Method FinishCDATA, addr 0x6605d40, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method FinishCDATA, addr 0x65ecfb8, size 0xa0, virtual false, abstract: false, final false
   inline void FinishCDATA();
 
-  /// @brief Method FinishContentAsXXX, addr 0x65ff2d8, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method FinishContentAsXXX, addr 0x65e6550, size 0xc8, virtual false, abstract: false, final false
   inline int32_t FinishContentAsXXX(int32_t origPos);
 
-  /// @brief Method FinishEndElement, addr 0x6605de0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method FinishEndElement, addr 0x65ed058, size 0x54, virtual false, abstract: false, final false
   inline void FinishEndElement();
 
-  /// @brief Method GenerateImpliedXmlnsAttrs, addr 0x66051dc, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method GenerateImpliedXmlnsAttrs, addr 0x65ec454, size 0x108, virtual false, abstract: false, final false
   inline void GenerateImpliedXmlnsAttrs();
 
-  /// @brief Method GenerateTokenTypeMap, addr 0x65fbfa8, size 0xa1c, virtual false, abstract: false, final false
+  /// @brief Method GenerateTokenTypeMap, addr 0x65e3220, size 0xa1c, virtual false, abstract: false, final false
   inline void GenerateTokenTypeMap();
 
-  /// @brief Method GetAttribute, addr 0x65fdd04, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method GetAttribute, addr 0x65e4f7c, size 0x90, virtual true, abstract: false, final false
   inline ::StringW GetAttribute(int32_t i);
 
-  /// @brief Method GetAttribute, addr 0x65fdbb0, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method GetAttribute, addr 0x65e4e28, size 0x6c, virtual true, abstract: false, final false
   inline ::StringW GetAttribute(::StringW name);
 
-  /// @brief Method GetAttribute, addr 0x65fda58, size 0xcc, virtual true, abstract: false, final false
+  /// @brief Method GetAttribute, addr 0x65e4cd0, size 0xcc, virtual true, abstract: false, final false
   inline ::StringW GetAttribute(::StringW name, ::StringW ns);
 
-  /// @brief Method GetAttributeText, addr 0x65fd700, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method GetAttributeText, addr 0x65e4978, size 0x138, virtual false, abstract: false, final false
   inline ::StringW GetAttributeText(int32_t i);
 
-  /// @brief Method GetDouble, addr 0x6607700, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method GetDouble, addr 0x65ee978, size 0xd4, virtual false, abstract: false, final false
   inline double_t GetDouble(int32_t offset);
 
-  /// @brief Method GetInt16, addr 0x6607328, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetInt16, addr 0x65ee5a0, size 0x44, virtual false, abstract: false, final false
   inline int16_t GetInt16(int32_t pos);
 
-  /// @brief Method GetInt32, addr 0x660736c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method GetInt32, addr 0x65ee5e4, size 0x74, virtual false, abstract: false, final false
   inline int32_t GetInt32(int32_t pos);
 
-  /// @brief Method GetInt64, addr 0x66073e0, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method GetInt64, addr 0x65ee658, size 0xd0, virtual false, abstract: false, final false
   inline int64_t GetInt64(int32_t pos);
 
-  /// @brief Method GetSingle, addr 0x6607688, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method GetSingle, addr 0x65ee900, size 0x78, virtual false, abstract: false, final false
   inline float_t GetSingle(int32_t offset);
 
-  /// @brief Method GetString, addr 0x65fcc0c, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method GetString, addr 0x65e3e84, size 0x15c, virtual false, abstract: false, final false
   inline ::StringW GetString(int32_t pos, int32_t cch);
 
-  /// @brief Method GetStringAligned, addr 0x6604d8c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method GetStringAligned, addr 0x65ec004, size 0x2c, virtual false, abstract: false, final false
   inline ::StringW GetStringAligned(::ArrayW<uint8_t> data, int32_t offset, int32_t cch);
 
-  /// @brief Method GetUInt16, addr 0x66074b0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetUInt16, addr 0x65ee728, size 0x44, virtual false, abstract: false, final false
   inline uint16_t GetUInt16(int32_t pos);
 
-  /// @brief Method GetUInt32, addr 0x66074f4, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method GetUInt32, addr 0x65ee76c, size 0x74, virtual false, abstract: false, final false
   inline uint32_t GetUInt32(int32_t pos);
 
-  /// @brief Method GetUInt64, addr 0x6607568, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method GetUInt64, addr 0x65ee7e0, size 0xd0, virtual false, abstract: false, final false
   inline uint64_t GetUInt64(int32_t pos);
 
-  /// @brief Method GetValueConverter, addr 0x6607c1c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method GetValueConverter, addr 0x65eee94, size 0x6c, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlValueConverter* GetValueConverter(::System::Xml::Schema::XmlTypeCode typeCode);
 
-  /// @brief Method GetValueType, addr 0x65fe4a8, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method GetValueType, addr 0x65e5720, size 0xd0, virtual false, abstract: false, final false
   inline ::System::Type* GetValueType(::System::Xml::BinXmlToken token);
 
-  /// @brief Method GetXsdKatmaiTokenLength, addr 0x660710c, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method GetXsdKatmaiTokenLength, addr 0x65ee384, size 0xe8, virtual false, abstract: false, final false
   inline int32_t GetXsdKatmaiTokenLength(::System::Xml::BinXmlToken token);
 
-  /// @brief Method GrowAttributes, addr 0x6604e44, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method GrowAttributes, addr 0x65ec0bc, size 0x88, virtual false, abstract: false, final false
   inline void GrowAttributes();
 
-  /// @brief Method GrowElements, addr 0x6604db8, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method GrowElements, addr 0x65ec030, size 0x8c, virtual false, abstract: false, final false
   inline void GrowElements();
 
-  /// @brief Method HashCheckForDuplicateAttributes, addr 0x6605af0, size 0x250, virtual false, abstract: false, final false
+  /// @brief Method HashCheckForDuplicateAttributes, addr 0x65ecd68, size 0x250, virtual false, abstract: false, final false
   inline void HashCheckForDuplicateAttributes();
 
-  /// @brief Method ImplReadCDATA, addr 0x660643c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method ImplReadCDATA, addr 0x65ed6b4, size 0x34, virtual false, abstract: false, final false
   inline void ImplReadCDATA();
 
-  /// @brief Method ImplReadComment, addr 0x6606410, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method ImplReadComment, addr 0x65ed688, size 0x2c, virtual false, abstract: false, final false
   inline void ImplReadComment();
 
-  /// @brief Method ImplReadData, addr 0x6606894, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method ImplReadData, addr 0x65edb0c, size 0x178, virtual false, abstract: false, final false
   inline void ImplReadData(::System::Xml::BinXmlToken tokenType);
 
-  /// @brief Method ImplReadDoctype, addr 0x660614c, size 0x260, virtual false, abstract: false, final false
+  /// @brief Method ImplReadDoctype, addr 0x65ed3c4, size 0x260, virtual false, abstract: false, final false
   inline void ImplReadDoctype();
 
-  /// @brief Method ImplReadElement, addr 0x6605e34, size 0x24c, virtual false, abstract: false, final false
+  /// @brief Method ImplReadElement, addr 0x65ed0ac, size 0x24c, virtual false, abstract: false, final false
   inline void ImplReadElement();
 
-  /// @brief Method ImplReadEndElement, addr 0x6606080, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method ImplReadEndElement, addr 0x65ed2f8, size 0xcc, virtual false, abstract: false, final false
   inline void ImplReadEndElement();
 
-  /// @brief Method ImplReadEndNest, addr 0x6606500, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method ImplReadEndNest, addr 0x65ed778, size 0x2c, virtual false, abstract: false, final false
   inline void ImplReadEndNest();
 
-  /// @brief Method ImplReadNest, addr 0x6606470, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method ImplReadNest, addr 0x65ed6e8, size 0x90, virtual false, abstract: false, final false
   inline void ImplReadNest();
 
-  /// @brief Method ImplReadPI, addr 0x66063ac, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method ImplReadPI, addr 0x65ed624, size 0x64, virtual false, abstract: false, final false
   inline void ImplReadPI();
 
-  /// @brief Method ImplReadXmlText, addr 0x660652c, size 0x368, virtual false, abstract: false, final false
+  /// @brief Method ImplReadXmlText, addr 0x65ed7a4, size 0x368, virtual false, abstract: false, final false
   inline void ImplReadXmlText();
 
-  /// @brief Method LocateAttribute, addr 0x65fdc1c, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method LocateAttribute, addr 0x65e4e94, size 0xe8, virtual false, abstract: false, final false
   inline int32_t LocateAttribute(::StringW name);
 
-  /// @brief Method LocateAttribute, addr 0x65fdb24, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method LocateAttribute, addr 0x65e4d9c, size 0x8c, virtual false, abstract: false, final false
   inline int32_t LocateAttribute(::StringW name, ::StringW ns);
 
-  /// @brief Method LookupNamespace, addr 0x65fe5ec, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method LookupNamespace, addr 0x65e5864, size 0xc0, virtual true, abstract: false, final false
   inline ::StringW LookupNamespace(::StringW prefix);
 
-  /// @brief Method MoveToAttribute, addr 0x65fdf58, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method MoveToAttribute, addr 0x65e51d0, size 0x7c, virtual true, abstract: false, final false
   inline bool MoveToAttribute(::StringW name);
 
-  /// @brief Method MoveToAttribute, addr 0x65fdd94, size 0xdc, virtual true, abstract: false, final false
+  /// @brief Method MoveToAttribute, addr 0x65e500c, size 0xdc, virtual true, abstract: false, final false
   inline bool MoveToAttribute(::StringW name, ::StringW ns);
 
-  /// @brief Method MoveToAttribute, addr 0x65fdfd4, size 0xa4, virtual true, abstract: false, final false
+  /// @brief Method MoveToAttribute, addr 0x65e524c, size 0xa4, virtual true, abstract: false, final false
   inline void MoveToAttribute(int32_t i);
 
-  /// @brief Method MoveToElement, addr 0x65fe16c, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method MoveToElement, addr 0x65e53e4, size 0xbc, virtual true, abstract: false, final false
   inline bool MoveToElement();
 
-  /// @brief Method MoveToFirstAttribute, addr 0x65fe078, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method MoveToFirstAttribute, addr 0x65e52f0, size 0x70, virtual true, abstract: false, final false
   inline bool MoveToFirstAttribute();
 
-  /// @brief Method MoveToNextAttribute, addr 0x65fe0e8, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method MoveToNextAttribute, addr 0x65e5360, size 0x84, virtual true, abstract: false, final false
   inline bool MoveToNextAttribute();
 
-  /// @brief Method NameFlush, addr 0x6604334, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method NameFlush, addr 0x65eb5ac, size 0x50, virtual false, abstract: false, final false
   inline void NameFlush();
 
   static inline ::System::Xml::XmlSqlBinaryReader* New_ctor(::System::IO::Stream* stream, ::ArrayW<uint8_t> data, int32_t len, ::StringW baseUri, bool closeInput,
                                                             ::System::Xml::XmlReaderSettings* settings);
 
-  /// @brief Method NextToken, addr 0x6604c38, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method NextToken, addr 0x65ebeb0, size 0x68, virtual false, abstract: false, final false
   inline ::System::Xml::BinXmlToken NextToken();
 
-  /// @brief Method NextToken1, addr 0x6604bc0, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method NextToken1, addr 0x65ebe38, size 0x78, virtual false, abstract: false, final false
   inline ::System::Xml::BinXmlToken NextToken1();
 
-  /// @brief Method NextToken2, addr 0x6604b48, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method NextToken2, addr 0x65ebdc0, size 0x78, virtual false, abstract: false, final false
   inline ::System::Xml::BinXmlToken NextToken2(::System::Xml::BinXmlToken token);
 
-  /// @brief Method ParseMB32, addr 0x6604420, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method ParseMB32, addr 0x65eb698, size 0x2c, virtual false, abstract: false, final false
   inline int32_t ParseMB32();
 
-  /// @brief Method ParseMB32, addr 0x6604958, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method ParseMB32, addr 0x65ebbd0, size 0xec, virtual false, abstract: false, final false
   inline int32_t ParseMB32(int32_t pos);
 
-  /// @brief Method ParseMB32_, addr 0x66048c0, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method ParseMB32_, addr 0x65ebb38, size 0x98, virtual false, abstract: false, final false
   inline int32_t ParseMB32_(uint8_t b);
 
-  /// @brief Method ParseMB64, addr 0x6604a44, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method ParseMB64, addr 0x65ebcbc, size 0x2c, virtual false, abstract: false, final false
   inline int32_t ParseMB64();
 
-  /// @brief Method ParseText, addr 0x6603f88, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method ParseText, addr 0x65eb200, size 0xc4, virtual false, abstract: false, final false
   inline ::StringW ParseText();
 
-  /// @brief Method PeekNextToken, addr 0x6604ca0, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method PeekNextToken, addr 0x65ebf18, size 0x28, virtual false, abstract: false, final false
   inline ::System::Xml::BinXmlToken PeekNextToken();
 
-  /// @brief Method PeekToken, addr 0x6604a70, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method PeekToken, addr 0x65ebce8, size 0x68, virtual false, abstract: false, final false
   inline ::System::Xml::BinXmlToken PeekToken();
 
-  /// @brief Method PopNamespaces, addr 0x660511c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method PopNamespaces, addr 0x65ec394, size 0xc0, virtual false, abstract: false, final false
   inline void PopNamespaces(::System::Xml::XmlSqlBinaryReader_NamespaceDecl* firstInScopeChain);
 
-  /// @brief Method PositionOnAttribute, addr 0x65fde8c, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method PositionOnAttribute, addr 0x65e5104, size 0xcc, virtual false, abstract: false, final false
   inline void PositionOnAttribute(int32_t i);
 
-  /// @brief Method PushNamespace, addr 0x6604edc, size 0x240, virtual false, abstract: false, final false
+  /// @brief Method PushNamespace, addr 0x65ec154, size 0x240, virtual false, abstract: false, final false
   inline void PushNamespace(::StringW prefix, ::StringW ns, bool implied);
 
-  /// @brief Method ReScanOverValue, addr 0x65fe49c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method ReScanOverValue, addr 0x65e5714, size 0xc, virtual false, abstract: false, final false
   inline void ReScanOverValue(::System::Xml::BinXmlToken token);
 
-  /// @brief Method Read, addr 0x65fe768, size 0x1cc, virtual true, abstract: false, final false
+  /// @brief Method Read, addr 0x65e59e0, size 0x1cc, virtual true, abstract: false, final false
   inline bool Read();
 
-  /// @brief Method ReadAttributeValue, addr 0x65fe238, size 0x168, virtual true, abstract: false, final false
+  /// @brief Method ReadAttributeValue, addr 0x65e54b0, size 0x168, virtual true, abstract: false, final false
   inline bool ReadAttributeValue();
 
-  /// @brief Method ReadByte, addr 0x66047f0, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method ReadByte, addr 0x65eba68, size 0x5c, virtual false, abstract: false, final false
   inline uint8_t ReadByte();
 
-  /// @brief Method ReadContentAs, addr 0x6602c84, size 0x46c, virtual true, abstract: false, final false
+  /// @brief Method ReadContentAs, addr 0x65e9efc, size 0x46c, virtual true, abstract: false, final false
   inline ::System::Object* ReadContentAs(::System::Type* returnType, ::System::Xml::IXmlNamespaceResolver* namespaceResolver);
 
-  /// @brief Method ReadContentAsBoolean, addr 0x65ff420, size 0x494, virtual true, abstract: false, final false
+  /// @brief Method ReadContentAsBoolean, addr 0x65e6698, size 0x494, virtual true, abstract: false, final false
   inline bool ReadContentAsBoolean();
 
-  /// @brief Method ReadContentAsDateTime, addr 0x65ff8b4, size 0x53c, virtual true, abstract: false, final false
+  /// @brief Method ReadContentAsDateTime, addr 0x65e6b2c, size 0x53c, virtual true, abstract: false, final false
   inline ::System::DateTime ReadContentAsDateTime();
 
-  /// @brief Method ReadContentAsDecimal, addr 0x6600ce0, size 0x548, virtual true, abstract: false, final false
+  /// @brief Method ReadContentAsDecimal, addr 0x65e7f58, size 0x548, virtual true, abstract: false, final false
   inline ::System::Decimal ReadContentAsDecimal();
 
-  /// @brief Method ReadContentAsDouble, addr 0x660012c, size 0x530, virtual true, abstract: false, final false
+  /// @brief Method ReadContentAsDouble, addr 0x65e73a4, size 0x530, virtual true, abstract: false, final false
   inline double_t ReadContentAsDouble();
 
-  /// @brief Method ReadContentAsFloat, addr 0x66007b4, size 0x52c, virtual true, abstract: false, final false
+  /// @brief Method ReadContentAsFloat, addr 0x65e7a2c, size 0x52c, virtual true, abstract: false, final false
   inline float_t ReadContentAsFloat();
 
-  /// @brief Method ReadContentAsInt, addr 0x6601468, size 0x58c, virtual true, abstract: false, final false
+  /// @brief Method ReadContentAsInt, addr 0x65e86e0, size 0x58c, virtual true, abstract: false, final false
   inline int32_t ReadContentAsInt();
 
-  /// @brief Method ReadContentAsLong, addr 0x6601c34, size 0x53c, virtual true, abstract: false, final false
+  /// @brief Method ReadContentAsLong, addr 0x65e8eac, size 0x53c, virtual true, abstract: false, final false
   inline int64_t ReadContentAsLong();
 
-  /// @brief Method ReadContentAsObject, addr 0x6602170, size 0x394, virtual true, abstract: false, final false
+  /// @brief Method ReadContentAsObject, addr 0x65e93e8, size 0x394, virtual true, abstract: false, final false
   inline ::System::Object* ReadContentAsObject();
 
-  /// @brief Method ReadDoc, addr 0x65fed4c, size 0x398, virtual false, abstract: false, final false
+  /// @brief Method ReadDoc, addr 0x65e5fc4, size 0x398, virtual false, abstract: false, final false
   inline bool ReadDoc();
 
-  /// @brief Method ReadInit, addr 0x65fe934, size 0x418, virtual false, abstract: false, final false
+  /// @brief Method ReadInit, addr 0x65e5bac, size 0x418, virtual false, abstract: false, final false
   inline bool ReadInit(bool skipXmlDecl);
 
-  /// @brief Method ReadNameRef, addr 0x66042b0, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method ReadNameRef, addr 0x65eb528, size 0x84, virtual false, abstract: false, final false
   inline int32_t ReadNameRef();
 
-  /// @brief Method ReadQNameRef, addr 0x6604468, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method ReadQNameRef, addr 0x65eb6e0, size 0x84, virtual false, abstract: false, final false
   inline int32_t ReadQNameRef();
 
-  /// @brief Method ReadToken, addr 0x6604ad8, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method ReadToken, addr 0x65ebd50, size 0x70, virtual false, abstract: false, final false
   inline ::System::Xml::BinXmlToken ReadToken();
 
-  /// @brief Method ReadUShort, addr 0x660484c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method ReadUShort, addr 0x65ebac4, size 0x74, virtual false, abstract: false, final false
   inline uint16_t ReadUShort();
 
-  /// @brief Method RescanNextToken, addr 0x65fe3a0, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method RescanNextToken, addr 0x65e5618, size 0xfc, virtual false, abstract: false, final false
   inline ::System::Xml::BinXmlToken RescanNextToken();
 
-  /// @brief Method ResolveEntity, addr 0x65fe6ac, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method ResolveEntity, addr 0x65e5924, size 0x38, virtual true, abstract: false, final false
   inline void ResolveEntity();
 
-  /// @brief Method ScanAttributes, addr 0x66052e4, size 0x498, virtual false, abstract: false, final false
+  /// @brief Method ScanAttributes, addr 0x65ec55c, size 0x498, virtual false, abstract: false, final false
   inline void ScanAttributes();
 
-  /// @brief Method ScanOverAnyValue, addr 0x6606d64, size 0x3a8, virtual false, abstract: false, final false
+  /// @brief Method ScanOverAnyValue, addr 0x65edfdc, size 0x3a8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlNodeType ScanOverAnyValue(::System::Xml::BinXmlToken token, bool attr, bool checkChars);
 
-  /// @brief Method ScanOverValue, addr 0x6605850, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method ScanOverValue, addr 0x65ecac8, size 0x148, virtual false, abstract: false, final false
   inline ::System::Xml::XmlNodeType ScanOverValue(::System::Xml::BinXmlToken token, bool attr, bool checkChars);
 
-  /// @brief Method ScanText, addr 0x6604cc8, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method ScanText, addr 0x65ebf40, size 0xc4, virtual false, abstract: false, final false
   inline int32_t ScanText(::by_ref<int32_t> start);
 
-  /// @brief Method SetupContentAsXXX, addr 0x65ff0e4, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method SetupContentAsXXX, addr 0x65e635c, size 0x1f4, virtual false, abstract: false, final false
   inline bool SetupContentAsXXX(::StringW name);
 
-  /// @brief Method SimpleCheckForDuplicateAttributes, addr 0x6605998, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method SimpleCheckForDuplicateAttributes, addr 0x65ecc10, size 0x158, virtual false, abstract: false, final false
   inline void SimpleCheckForDuplicateAttributes();
 
-  /// @brief Method SkipExtn, addr 0x6604384, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method SkipExtn, addr 0x65eb5fc, size 0x9c, virtual false, abstract: false, final false
   inline void SkipExtn();
 
-  /// @brief Method System.Xml.IXmlNamespaceResolver.GetNamespacesInScope, addr 0x660389c, size 0x3b4, virtual true, abstract: false, final true
+  /// @brief Method System.Xml.IXmlNamespaceResolver.GetNamespacesInScope, addr 0x65eab14, size 0x3b4, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IDictionary_2<::StringW, ::StringW>* System_Xml_IXmlNamespaceResolver_GetNamespacesInScope(::System::Xml::XmlNamespaceScope scope);
 
-  /// @brief Method System.Xml.IXmlNamespaceResolver.LookupPrefix, addr 0x6603c50, size 0x1a4, virtual true, abstract: false, final true
+  /// @brief Method System.Xml.IXmlNamespaceResolver.LookupPrefix, addr 0x65eaec8, size 0x1a4, virtual true, abstract: false, final true
   inline ::StringW System_Xml_IXmlNamespaceResolver_LookupPrefix(::StringW namespaceName);
 
-  /// @brief Method ThrowNotSupported, addr 0x65ff3a0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method ThrowNotSupported, addr 0x65e6618, size 0x80, virtual false, abstract: false, final false
   inline ::System::Exception* ThrowNotSupported(::StringW res);
 
-  /// @brief Method ThrowUnexpectedToken, addr 0x6603e28, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method ThrowUnexpectedToken, addr 0x65eb0a0, size 0x4c, virtual false, abstract: false, final false
   inline ::System::Exception* ThrowUnexpectedToken(::System::Xml::BinXmlToken token);
 
-  /// @brief Method ThrowXmlException, addr 0x6604778, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method ThrowXmlException, addr 0x65eb9f0, size 0x78, virtual false, abstract: false, final false
   inline ::System::Exception* ThrowXmlException(::StringW res);
 
-  /// @brief Method ThrowXmlException, addr 0x660577c, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method ThrowXmlException, addr 0x65ec9f4, size 0xd4, virtual false, abstract: false, final false
   inline ::System::Exception* ThrowXmlException(::StringW res, ::StringW arg1, ::StringW arg2);
 
-  /// @brief Method UpdateFromTextReader, addr 0x65fde70, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method UpdateFromTextReader, addr 0x65e50e8, size 0x1c, virtual false, abstract: false, final false
   inline bool UpdateFromTextReader(bool needUpdate);
 
-  /// @brief Method UpdateFromTextReader, addr 0x6606a70, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method UpdateFromTextReader, addr 0x65edce8, size 0xa8, virtual false, abstract: false, final false
   inline void UpdateFromTextReader();
 
-  /// @brief Method ValueAs, addr 0x66030f0, size 0x7ac, virtual false, abstract: false, final false
+  /// @brief Method ValueAs, addr 0x65ea368, size 0x7ac, virtual false, abstract: false, final false
   inline ::System::Object* ValueAs(::System::Xml::BinXmlToken token, ::System::Type* returnType, ::System::Xml::IXmlNamespaceResolver* namespaceResolver);
 
-  /// @brief Method ValueAsDateTime, addr 0x65ffdf0, size 0x33c, virtual false, abstract: false, final false
+  /// @brief Method ValueAsDateTime, addr 0x65e7068, size 0x33c, virtual false, abstract: false, final false
   inline ::System::DateTime ValueAsDateTime();
 
-  /// @brief Method ValueAsDateTimeOffset, addr 0x66077d4, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method ValueAsDateTimeOffset, addr 0x65eea4c, size 0x10c, virtual false, abstract: false, final false
   inline ::System::DateTimeOffset ValueAsDateTimeOffset();
 
-  /// @brief Method ValueAsDateTimeString, addr 0x66078e0, size 0x33c, virtual false, abstract: false, final false
+  /// @brief Method ValueAsDateTimeString, addr 0x65eeb58, size 0x33c, virtual false, abstract: false, final false
   inline ::StringW ValueAsDateTimeString();
 
-  /// @brief Method ValueAsDecimal, addr 0x6601228, size 0x240, virtual false, abstract: false, final false
+  /// @brief Method ValueAsDecimal, addr 0x65e84a0, size 0x240, virtual false, abstract: false, final false
   inline ::System::Decimal ValueAsDecimal();
 
-  /// @brief Method ValueAsDouble, addr 0x660065c, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method ValueAsDouble, addr 0x65e78d4, size 0x158, virtual false, abstract: false, final false
   inline double_t ValueAsDouble();
 
-  /// @brief Method ValueAsLong, addr 0x66019f4, size 0x240, virtual false, abstract: false, final false
+  /// @brief Method ValueAsLong, addr 0x65e8c6c, size 0x240, virtual false, abstract: false, final false
   inline int64_t ValueAsLong();
 
-  /// @brief Method ValueAsObject, addr 0x6602504, size 0x780, virtual false, abstract: false, final false
+  /// @brief Method ValueAsObject, addr 0x65e977c, size 0x780, virtual false, abstract: false, final false
   inline ::System::Object* ValueAsObject(::System::Xml::BinXmlToken token, bool returnInternalTypes);
 
-  /// @brief Method ValueAsString, addr 0x65fcfb0, size 0x750, virtual false, abstract: false, final false
+  /// @brief Method ValueAsString, addr 0x65e4228, size 0x750, virtual false, abstract: false, final false
   inline ::StringW ValueAsString(::System::Xml::BinXmlToken token);
 
-  /// @brief Method ValueAsULong, addr 0x6607638, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method ValueAsULong, addr 0x65ee8b0, size 0x50, virtual false, abstract: false, final false
   inline uint64_t ValueAsULong();
 
-  /// @brief Method VerifyVersion, addr 0x6603df4, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method VerifyVersion, addr 0x65eb06c, size 0x34, virtual false, abstract: false, final false
   inline void VerifyVersion(int32_t requiredVersion, ::System::Xml::BinXmlToken token);
 
-  /// @brief Method XmlDeclValue, addr 0x65fce70, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method XmlDeclValue, addr 0x65e40e8, size 0x140, virtual false, abstract: false, final false
   inline ::StringW XmlDeclValue();
 
-  /// @brief Method XsdKatmaiTimeScaleToValueLength, addr 0x6607250, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method XsdKatmaiTimeScaleToValueLength, addr 0x65ee4c8, size 0xd8, virtual false, abstract: false, final false
   inline int32_t XsdKatmaiTimeScaleToValueLength(uint8_t scale);
 
   constexpr int32_t const& __cordl_internal_get_attrCount() const;
@@ -1567,7 +1567,7 @@ public:
 
   constexpr void __cordl_internal_set_xntFromSettings(bool value);
 
-  /// @brief Method .ctor, addr 0x65fba24, size 0x4a4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65e2c9c, size 0x4a4, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* stream, ::ArrayW<uint8_t> data, int32_t len, ::StringW baseUri, bool closeInput, ::System::Xml::XmlReaderSettings* settings);
 
   static inline ::ArrayW<::System::Xml::ReadState> getStaticF_ScanState2ReadState();
@@ -1580,52 +1580,52 @@ public:
 
   static inline ::ArrayW<uint8_t> getStaticF_XsdKatmaiTimeScaleToValueLengthMap();
 
-  /// @brief Method get_AttributeCount, addr 0x65fda0c, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method get_AttributeCount, addr 0x65e4c84, size 0x4c, virtual true, abstract: false, final false
   inline int32_t get_AttributeCount();
 
-  /// @brief Method get_BaseURI, addr 0x65fd8d4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_BaseURI, addr 0x65e4b4c, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_BaseURI();
 
-  /// @brief Method get_Depth, addr 0x65fd838, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method get_Depth, addr 0x65e4ab0, size 0x9c, virtual true, abstract: false, final false
   inline int32_t get_Depth();
 
-  /// @brief Method get_EOF, addr 0x65fe228, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method get_EOF, addr 0x65e54a0, size 0x10, virtual true, abstract: false, final false
   inline bool get_EOF();
 
-  /// @brief Method get_IsEmptyElement, addr 0x65fd8dc, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method get_IsEmptyElement, addr 0x65e4b54, size 0x24, virtual true, abstract: false, final false
   inline bool get_IsEmptyElement();
 
-  /// @brief Method get_LocalName, addr 0x65fcaec, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_LocalName, addr 0x65e3d64, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_LocalName();
 
-  /// @brief Method get_NameTable, addr 0x65fe5e4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_NameTable, addr 0x65e585c, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNameTable* get_NameTable();
 
-  /// @brief Method get_NamespaceURI, addr 0x65fcaf4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_NamespaceURI, addr 0x65e3d6c, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_NamespaceURI();
 
-  /// @brief Method get_NodeType, addr 0x65fcae4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_NodeType, addr 0x65e3d5c, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNodeType get_NodeType();
 
-  /// @brief Method get_Prefix, addr 0x65fcafc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Prefix, addr 0x65e3d74, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Prefix();
 
-  /// @brief Method get_ReadState, addr 0x65fe6e4, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method get_ReadState, addr 0x65e595c, size 0x84, virtual true, abstract: false, final false
   inline ::System::Xml::ReadState get_ReadState();
 
-  /// @brief Method get_Settings, addr 0x65fc9c4, size 0x120, virtual true, abstract: false, final false
+  /// @brief Method get_Settings, addr 0x65e3c3c, size 0x120, virtual true, abstract: false, final false
   inline ::System::Xml::XmlReaderSettings* get_Settings();
 
-  /// @brief Method get_Value, addr 0x65fcb04, size 0x108, virtual true, abstract: false, final false
+  /// @brief Method get_Value, addr 0x65e3d7c, size 0x108, virtual true, abstract: false, final false
   inline ::StringW get_Value();
 
-  /// @brief Method get_ValueType, addr 0x65fda04, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ValueType, addr 0x65e4c7c, size 0x8, virtual true, abstract: false, final false
   inline ::System::Type* get_ValueType();
 
-  /// @brief Method get_XmlLang, addr 0x65fd97c, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method get_XmlLang, addr 0x65e4bf4, size 0x88, virtual true, abstract: false, final false
   inline ::StringW get_XmlLang();
 
-  /// @brief Method get_XmlSpace, addr 0x65fd900, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method get_XmlSpace, addr 0x65e4b78, size 0x7c, virtual true, abstract: false, final false
   inline ::System::Xml::XmlSpace get_XmlSpace();
 
   /// @brief Convert to "::System::Xml::IXmlNamespaceResolver"
@@ -1656,7 +1656,7 @@ public:
   XmlSqlBinaryReader(XmlSqlBinaryReader const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11231 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11229 };
 
   /// @brief Field inStrm, offset: 0x10, size: 0x8, def value: None
   ::System::IO::Stream* ___inStrm;

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/UnityXRController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__VRControllerManufacturer_def.hpp"
@@ -53,7 +53,7 @@ public:
 
   __declspec(property(get = get_hapticsHandler, put = set_hapticsHandler)) ::BeatSaber::Haptics::IHapticImpulseTransmitter* hapticsHandler;
 
-  __declspec(property(get = get_isTracked)) bool isTracked;
+  __declspec(property(get = get_hasValidPosition)) bool hasValidPosition;
 
   __declspec(property(get = get_manufacturer, put = set_manufacturer)) ::GlobalNamespace::VRControllerManufacturer manufacturer;
 
@@ -76,16 +76,16 @@ public:
                                                                ::UnityEngine::InputSystem::InputAction* rotationAction, ::UnityEngine::InputSystem::InputAction* thumbstickAction,
                                                                ::UnityEngine::InputSystem::InputAction* triggerAction);
 
-  /// @brief Method ResetController, addr 0x5d72110, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method ResetController, addr 0x5d599d4, size 0xc, virtual false, abstract: false, final false
   inline void ResetController();
 
-  /// @brief Method SetupController, addr 0x5d71dd0, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method SetupController, addr 0x5d59694, size 0x38, virtual false, abstract: false, final false
   inline bool SetupController(::UnityEngine::XR::InputDevice device, ::UnityEngine::MonoBehaviour* coroutineRunner);
 
-  /// @brief Method TryToUpdateManufacturerName, addr 0x5d71e08, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method TryToUpdateManufacturerName, addr 0x5d596cc, size 0x188, virtual false, abstract: false, final false
   inline bool TryToUpdateManufacturerName(::UnityEngine::XR::InputDevice device);
 
-  /// @brief Method UpdateHapticsHandler, addr 0x5d71f90, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method UpdateHapticsHandler, addr 0x5d59854, size 0x180, virtual false, abstract: false, final false
   inline void UpdateHapticsHandler(::UnityEngine::MonoBehaviour* coroutineRunner);
 
   constexpr ::UnityEngine::XR::InputDevice const& __cordl_internal_get__device() const;
@@ -136,27 +136,27 @@ public:
 
   constexpr void __cordl_internal_set_triggerAction(::UnityEngine::InputSystem::InputAction* value);
 
-  /// @brief Method .ctor, addr 0x5d71034, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d588f4, size 0xdc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::XR::XRNode node, ::UnityEngine::InputSystem::InputAction* positionAction, ::UnityEngine::InputSystem::InputAction* rotationAction,
                     ::UnityEngine::InputSystem::InputAction* thumbstickAction, ::UnityEngine::InputSystem::InputAction* triggerAction);
 
   /// [CompilerGenerated]
-  /// @brief Method get_hapticsHandler, addr 0x5d71d0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_hapticsHandler, addr 0x5d595cc, size 0x8, virtual false, abstract: false, final false
   inline ::BeatSaber::Haptics::IHapticImpulseTransmitter* get_hapticsHandler();
 
-  /// @brief Method get_isTracked, addr 0x5d71d2c, size 0xa4, virtual false, abstract: false, final false
-  inline bool get_isTracked();
+  /// @brief Method get_hasValidPosition, addr 0x5d595ec, size 0xa8, virtual false, abstract: false, final false
+  inline bool get_hasValidPosition();
 
   /// [CompilerGenerated]
-  /// @brief Method get_manufacturer, addr 0x5d71d1c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_manufacturer, addr 0x5d595dc, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::VRControllerManufacturer get_manufacturer();
 
   /// [CompilerGenerated]
-  /// @brief Method set_hapticsHandler, addr 0x5d71d14, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_hapticsHandler, addr 0x5d595d4, size 0x8, virtual false, abstract: false, final false
   inline void set_hapticsHandler(::BeatSaber::Haptics::IHapticImpulseTransmitter* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_manufacturer, addr 0x5d71d24, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_manufacturer, addr 0x5d595e4, size 0x8, virtual false, abstract: false, final false
   inline void set_manufacturer(::GlobalNamespace::VRControllerManufacturer value);
 
 protected:

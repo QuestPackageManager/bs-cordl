@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Globalization/FormatProvider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(FormatProvider)
@@ -56,7 +56,7 @@ public:
   // Declarations
   __declspec(property(get = get_digits)) char16_t* digits;
 
-  /// @brief Method get_digits, addr 0x6556ef8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_digits, addr 0x653e170, size 0x8, virtual false, abstract: false, final false
   inline char16_t* get_digits();
 
   // Ctor Parameters []
@@ -68,7 +68,7 @@ public:
   constexpr Number_FormatProvider_NumberBuffer(int32_t precision, int32_t scale, bool sign, char16_t* overrideDigits) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22670 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22586 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -126,71 +126,71 @@ public:
   /// @brief Field s_posPercentFormats, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_posPercentFormats, put = setStaticF_s_posPercentFormats)) ::ArrayW<::StringW> s_posPercentFormats;
 
-  /// @brief Method FindSection, addr 0x6556644, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method FindSection, addr 0x653d8bc, size 0x138, virtual false, abstract: false, final false
   static inline int32_t FindSection(::System::ReadOnlySpan_1<char16_t> format, int32_t section);
 
-  /// @brief Method FormatCurrency, addr 0x6554d68, size 0x26c, virtual false, abstract: false, final false
+  /// @brief Method FormatCurrency, addr 0x653bfe0, size 0x26c, virtual false, abstract: false, final false
   static inline void FormatCurrency(::by_ref<::System::Text::ValueStringBuilder> sb, ::by_ref<::System::Globalization::Number_FormatProvider_NumberBuffer> number, int32_t nMinDigits,
                                     int32_t nMaxDigits, ::System::Globalization::NumberFormatInfo* info);
 
-  /// @brief Method FormatExponent, addr 0x6556318, size 0x32c, virtual false, abstract: false, final false
+  /// @brief Method FormatExponent, addr 0x653d590, size 0x32c, virtual false, abstract: false, final false
   static inline void FormatExponent(::by_ref<::System::Text::ValueStringBuilder> sb, ::System::Globalization::NumberFormatInfo* info, int32_t value, char16_t expChar, int32_t minDigits,
                                     bool positiveSign);
 
-  /// @brief Method FormatFixed, addr 0x6554fd4, size 0x550, virtual false, abstract: false, final false
+  /// @brief Method FormatFixed, addr 0x653c24c, size 0x550, virtual false, abstract: false, final false
   static inline void FormatFixed(::by_ref<::System::Text::ValueStringBuilder> sb, ::by_ref<::System::Globalization::Number_FormatProvider_NumberBuffer> number, int32_t nMinDigits, int32_t nMaxDigits,
                                  ::System::Globalization::NumberFormatInfo* info, ::ArrayW<int32_t> groupDigits, ::StringW sDecimal, ::StringW sGroup);
 
-  /// @brief Method FormatGeneral, addr 0x65559d0, size 0x3bc, virtual false, abstract: false, final false
+  /// @brief Method FormatGeneral, addr 0x653cc48, size 0x3bc, virtual false, abstract: false, final false
   static inline void FormatGeneral(::by_ref<::System::Text::ValueStringBuilder> sb, ::by_ref<::System::Globalization::Number_FormatProvider_NumberBuffer> number, int32_t nMinDigits,
                                    int32_t nMaxDigits, ::System::Globalization::NumberFormatInfo* info, char16_t expChar, bool bSuppressScientific);
 
-  /// @brief Method FormatNumber, addr 0x6555524, size 0x254, virtual false, abstract: false, final false
+  /// @brief Method FormatNumber, addr 0x653c79c, size 0x254, virtual false, abstract: false, final false
   static inline void FormatNumber(::by_ref<::System::Text::ValueStringBuilder> sb, ::by_ref<::System::Globalization::Number_FormatProvider_NumberBuffer> number, int32_t nMinDigits, int32_t nMaxDigits,
                                   ::System::Globalization::NumberFormatInfo* info);
 
-  /// @brief Method FormatPercent, addr 0x6555d8c, size 0x26c, virtual false, abstract: false, final false
+  /// @brief Method FormatPercent, addr 0x653d004, size 0x26c, virtual false, abstract: false, final false
   static inline void FormatPercent(::by_ref<::System::Text::ValueStringBuilder> sb, ::by_ref<::System::Globalization::Number_FormatProvider_NumberBuffer> number, int32_t nMinDigits,
                                    int32_t nMaxDigits, ::System::Globalization::NumberFormatInfo* info);
 
-  /// @brief Method FormatScientific, addr 0x6555778, size 0x258, virtual false, abstract: false, final false
+  /// @brief Method FormatScientific, addr 0x653c9f0, size 0x258, virtual false, abstract: false, final false
   static inline void FormatScientific(::by_ref<::System::Text::ValueStringBuilder> sb, ::by_ref<::System::Globalization::Number_FormatProvider_NumberBuffer> number, int32_t nMinDigits,
                                       int32_t nMaxDigits, ::System::Globalization::NumberFormatInfo* info, char16_t expChar);
 
-  /// @brief Method Int32ToDecChars, addr 0x6554c1c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Int32ToDecChars, addr 0x653be94, size 0x5c, virtual false, abstract: false, final false
   static inline void Int32ToDecChars(char16_t* buffer, ::by_ref<int32_t> index, uint32_t value, int32_t digits);
 
-  /// @brief Method IsWhite, addr 0x6554334, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method IsWhite, addr 0x653b5ac, size 0x18, virtual false, abstract: false, final false
   static inline bool IsWhite(char16_t ch);
 
-  /// @brief Method MatchChars, addr 0x655434c, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method MatchChars, addr 0x653b5c4, size 0xc4, virtual false, abstract: false, final false
   static inline char16_t* MatchChars(char16_t* p, char16_t* pEnd, ::StringW str);
 
-  /// @brief Method MatchChars, addr 0x6554410, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method MatchChars, addr 0x653b688, size 0x5c, virtual false, abstract: false, final false
   static inline char16_t* MatchChars(char16_t* p, char16_t* pEnd, char16_t* str);
 
-  /// @brief Method NumberToString, addr 0x6552b10, size 0x588, virtual false, abstract: false, final false
+  /// @brief Method NumberToString, addr 0x6539d88, size 0x588, virtual false, abstract: false, final false
   static inline void NumberToString(::by_ref<::System::Text::ValueStringBuilder> sb, ::by_ref<::System::Globalization::Number_FormatProvider_NumberBuffer> number, char16_t format, int32_t nMaxDigits,
                                     ::System::Globalization::NumberFormatInfo* info, bool isDecimal);
 
-  /// @brief Method NumberToStringFormat, addr 0x6553098, size 0x1170, virtual false, abstract: false, final false
+  /// @brief Method NumberToStringFormat, addr 0x653a310, size 0x1170, virtual false, abstract: false, final false
   static inline void NumberToStringFormat(::by_ref<::System::Text::ValueStringBuilder> sb, ::by_ref<::System::Globalization::Number_FormatProvider_NumberBuffer> number,
                                           ::System::ReadOnlySpan_1<char16_t> format, ::System::Globalization::NumberFormatInfo* info);
 
-  /// @brief Method ParseFormatSpecifier, addr 0x65529c4, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method ParseFormatSpecifier, addr 0x6539c3c, size 0x14c, virtual false, abstract: false, final false
   static inline char16_t ParseFormatSpecifier(::System::ReadOnlySpan_1<char16_t> format, ::by_ref<int32_t> digits);
 
-  /// @brief Method ParseNumber, addr 0x655446c, size 0x70c, virtual false, abstract: false, final false
+  /// @brief Method ParseNumber, addr 0x653b6e4, size 0x70c, virtual false, abstract: false, final false
   static inline bool ParseNumber(::by_ref<char16_t*> str, char16_t* strEnd, ::System::Globalization::NumberStyles options, ::by_ref<::System::Globalization::Number_FormatProvider_NumberBuffer> number,
                                  ::System::Text::StringBuilder* sb, ::System::Globalization::NumberFormatInfo* numfmt, bool parseDecimal);
 
-  /// @brief Method RoundNumber, addr 0x6554c78, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method RoundNumber, addr 0x653bef0, size 0xf0, virtual false, abstract: false, final false
   static inline void RoundNumber(::by_ref<::System::Globalization::Number_FormatProvider_NumberBuffer> number, int32_t pos);
 
-  /// @brief Method TrailingZeros, addr 0x6554b78, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method TrailingZeros, addr 0x653bdf0, size 0xa4, virtual false, abstract: false, final false
   static inline bool TrailingZeros(::System::ReadOnlySpan_1<char16_t> s, int32_t index);
 
-  /// @brief Method TryStringToNumber, addr 0x6554208, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method TryStringToNumber, addr 0x653b480, size 0x12c, virtual false, abstract: false, final false
   static inline bool TryStringToNumber(::System::ReadOnlySpan_1<char16_t> str, ::System::Globalization::NumberStyles options,
                                        ::by_ref<::System::Globalization::Number_FormatProvider_NumberBuffer> number, ::System::Text::StringBuilder* sb,
                                        ::System::Globalization::NumberFormatInfo* numfmt, bool parseDecimal);
@@ -219,7 +219,7 @@ public:
 
   static inline void setStaticF_s_posPercentFormats(::ArrayW<::StringW> value);
 
-  /// @brief Method wcslen, addr 0x6555ff8, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method wcslen, addr 0x653d270, size 0x2c, virtual false, abstract: false, final false
   static inline int32_t wcslen(char16_t* s);
 
 protected:
@@ -237,7 +237,7 @@ public:
   FormatProvider_Number(FormatProvider_Number const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22671 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22587 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -254,11 +254,11 @@ public:
   // Declarations
   using Number = ::System::Globalization::FormatProvider_Number;
 
-  /// @brief Method FormatBigInteger, addr 0x6552858, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method FormatBigInteger, addr 0x6539ad0, size 0x140, virtual false, abstract: false, final false
   static inline void FormatBigInteger(::by_ref<::System::Text::ValueStringBuilder> sb, int32_t precision, int32_t scale, bool sign, ::System::ReadOnlySpan_1<char16_t> format,
                                       ::System::Globalization::NumberFormatInfo* numberFormatInfo, ::ArrayW<char16_t> digits, int32_t startIndex);
 
-  /// @brief Method TryStringToBigInteger, addr 0x6550b24, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method TryStringToBigInteger, addr 0x6537d9c, size 0xe8, virtual false, abstract: false, final false
   static inline bool TryStringToBigInteger(::System::ReadOnlySpan_1<char16_t> s, ::System::Globalization::NumberStyles styles, ::System::Globalization::NumberFormatInfo* numberFormatInfo,
                                            ::System::Text::StringBuilder* receiver, ::by_ref<int32_t> precision, ::by_ref<int32_t> scale, ::by_ref<bool> sign);
 
@@ -277,7 +277,7 @@ public:
   FormatProvider(FormatProvider const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22672 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22588 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

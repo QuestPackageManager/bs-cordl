@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Microsoft/Win32/SafeHandles/SafePasswordHandle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/InteropServices/zzzz__SafeHandle_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SafePasswordHandle)
 namespace System {
 struct IntPtr;
@@ -25,27 +25,27 @@ public:
   // Declarations
   __declspec(property(get = get_IsInvalid)) bool IsInvalid;
 
-  /// @brief Method CreateHandle, addr 0x5f1bc18, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method CreateHandle, addr 0x5f02e84, size 0x5c, virtual false, abstract: false, final false
   inline ::System::IntPtr CreateHandle(::StringW password);
 
-  /// @brief Method Dispose, addr 0x5f1bd70, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x5f02fdc, size 0x80, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method FreeHandle, addr 0x5f1bc74, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method FreeHandle, addr 0x5f02ee0, size 0x60, virtual false, abstract: false, final false
   inline void FreeHandle();
 
-  /// @brief Method Mono_DangerousGetString, addr 0x5f1be00, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Mono_DangerousGetString, addr 0x5f0306c, size 0x5c, virtual false, abstract: false, final false
   inline ::StringW Mono_DangerousGetString();
 
   static inline ::Microsoft::Win32::SafeHandles::SafePasswordHandle* New_ctor(::StringW password);
 
-  /// @brief Method ReleaseHandle, addr 0x5f1bd44, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method ReleaseHandle, addr 0x5f02fb0, size 0x2c, virtual true, abstract: false, final false
   inline bool ReleaseHandle();
 
-  /// @brief Method .ctor, addr 0x5f1bcd4, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f02f40, size 0x70, virtual false, abstract: false, final false
   inline void _ctor(::StringW password);
 
-  /// @brief Method get_IsInvalid, addr 0x5f1bdf0, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method get_IsInvalid, addr 0x5f0305c, size 0x10, virtual true, abstract: false, final false
   inline bool get_IsInvalid();
 
 protected:

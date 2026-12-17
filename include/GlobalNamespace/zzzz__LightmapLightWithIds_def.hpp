@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LightmapLightWithIds.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ColorMixAndWeightingApproach_def.hpp"
 #include "GlobalNamespace/zzzz__LightConstants_def.hpp"
 #include "GlobalNamespace/zzzz__LightWithIds_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(LightmapLightWithIds)
@@ -77,16 +77,16 @@ public:
 
   constexpr void __cordl_internal_set__probeHighlightsIntensityMultiplier(float_t value);
 
-  /// @brief Method .ctor, addr 0x5cbc6b8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca42d8, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(int32_t lightId, int32_t groupId, int32_t elementId, float_t lightIntensity, float_t probeMultiplier);
 
-  /// @brief Method .ctor, addr 0x5cbc6a4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca42c4, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(int32_t lightId, float_t lightIntensity, float_t probeMultiplier);
 
-  /// @brief Method get_intensity, addr 0x5cbc694, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_intensity, addr 0x5ca42b4, size 0x8, virtual false, abstract: false, final false
   inline float_t get_intensity();
 
-  /// @brief Method get_probeHighlightsIntensityMultiplier, addr 0x5cbc69c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_probeHighlightsIntensityMultiplier, addr 0x5ca42bc, size 0x8, virtual false, abstract: false, final false
   inline float_t get_probeHighlightsIntensityMultiplier();
 
 protected:
@@ -104,7 +104,7 @@ public:
   LightmapLightWithIds_LightIntensitiesWithId(LightmapLightWithIds_LightIntensitiesWithId const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19936 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19934 };
 
   /// [SerializeField]
   /// @brief Field _intensity, offset: 0x40, size: 0x4, def value: None
@@ -183,27 +183,27 @@ public:
 
   __declspec(property(get = get_normalizerWeight, put = set_normalizerWeight)) float_t normalizerWeight;
 
-  /// @brief Method Awake, addr 0x5cbc0cc, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method Awake, addr 0x5ca3cec, size 0x50, virtual true, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method GetBakedLightsNormalizer, addr 0x5cbc11c, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method GetBakedLightsNormalizer, addr 0x5ca3d3c, size 0x94, virtual false, abstract: false, final false
   inline void GetBakedLightsNormalizer();
 
-  /// @brief Method GetLightWithIds, addr 0x5cbc678, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetLightWithIds, addr 0x5ca4298, size 0x8, virtual true, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::GlobalNamespace::LightWithIds_LightWithId*>* GetLightWithIds();
 
   static inline ::GlobalNamespace::LightmapLightWithIds* New_ctor();
 
-  /// @brief Method ProcessNewColorData, addr 0x5cbc280, size 0x3f8, virtual true, abstract: false, final false
+  /// @brief Method ProcessNewColorData, addr 0x5ca3ea0, size 0x3f8, virtual true, abstract: false, final false
   inline void ProcessNewColorData();
 
-  /// @brief Method SetChannelColorDirect, addr 0x5cbc278, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetChannelColorDirect, addr 0x5ca3e98, size 0x8, virtual false, abstract: false, final false
   inline void SetChannelColorDirect(::UnityEngine::Color channelColor);
 
-  /// @brief Method SetDataToShaders, addr 0x5cbc22c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method SetDataToShaders, addr 0x5ca3e4c, size 0x4c, virtual false, abstract: false, final false
   inline void SetDataToShaders(::UnityEngine::Color lightmapColor, ::UnityEngine::Color probeColor);
 
-  /// @brief Method SetShaderProperties, addr 0x5cbc1b0, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method SetShaderProperties, addr 0x5ca3dd0, size 0x7c, virtual false, abstract: false, final false
   inline void SetShaderProperties();
 
   constexpr ::GlobalNamespace::LightConstants_BakeId const& __cordl_internal_get__bakeId() const;
@@ -284,28 +284,28 @@ public:
 
   constexpr void __cordl_internal_set__probeIntensity(float_t value);
 
-  /// @brief Method .ctor, addr 0x5cbc680, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca42a0, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_bakeId, addr 0x5cbc0c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bakeId, addr 0x5ca3ce4, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::LightConstants_BakeId get_bakeId();
 
-  /// @brief Method get_calculatedColorPreNormalization, addr 0x5cbc0b8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_calculatedColorPreNormalization, addr 0x5ca3cd8, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_calculatedColorPreNormalization();
 
-  /// @brief Method get_intensity, addr 0x5cbc098, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_intensity, addr 0x5ca3cb8, size 0x8, virtual false, abstract: false, final false
   inline float_t get_intensity();
 
-  /// @brief Method get_mixType, addr 0x5cbc090, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_mixType, addr 0x5ca3cb0, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::ColorMixAndWeightingApproach get_mixType();
 
-  /// @brief Method get_normalizerWeight, addr 0x5cbc0a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_normalizerWeight, addr 0x5ca3cc8, size 0x8, virtual false, abstract: false, final false
   inline float_t get_normalizerWeight();
 
-  /// @brief Method set_intensity, addr 0x5cbc0a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_intensity, addr 0x5ca3cc0, size 0x8, virtual false, abstract: false, final false
   inline void set_intensity(float_t value);
 
-  /// @brief Method set_normalizerWeight, addr 0x5cbc0b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_normalizerWeight, addr 0x5ca3cd0, size 0x8, virtual false, abstract: false, final false
   inline void set_normalizerWeight(float_t value);
 
 protected:
@@ -323,7 +323,7 @@ public:
   LightmapLightWithIds(LightmapLightWithIds const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19937 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19935 };
 
   /// [SerializeField]
   /// @brief Field _bakeId, offset: 0x34, size: 0x4, def value: None

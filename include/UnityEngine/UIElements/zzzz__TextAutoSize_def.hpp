@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/TextAutoSize.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Properties/zzzz__ContainerPropertyBag_1_def.hpp"
 #include "Unity/Properties/zzzz__Property_2_def.hpp"
 #include "UnityEngine/UIElements/zzzz__Length_def.hpp"
 #include "UnityEngine/UIElements/zzzz__TextAutoSizeMode_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(TextAutoSize)
@@ -80,52 +80,52 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::UIElements::TextAutoSize>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::UIElements::TextAutoSize>*();
 
-  /// @brief Method Equals, addr 0x7173004, size 0xcc, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x715a288, size 0xcc, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x7172f98, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x715a21c, size 0x6c, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::UIElements::TextAutoSize other);
 
-  /// @brief Method GetHashCode, addr 0x71730d0, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x715a354, size 0x68, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method None, addr 0x7172f84, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method None, addr 0x715a208, size 0x14, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::TextAutoSize None();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_maxSize, addr 0x7172f74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_maxSize, addr 0x715a1f8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::Length get_maxSize();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_minSize, addr 0x7172f64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_minSize, addr 0x715a1e8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::Length get_minSize();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_mode, addr 0x7172f54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_mode, addr 0x715a1d8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::TextAutoSizeMode get_mode();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::UIElements::TextAutoSize>"
   constexpr ::System::IEquatable_1<::UnityEngine::UIElements::TextAutoSize>* i___System__IEquatable_1___UnityEngine__UIElements__TextAutoSize_();
 
-  /// @brief Method op_Equality, addr 0x7173138, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x715a3bc, size 0x6c, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::UIElements::TextAutoSize left, ::UnityEngine::UIElements::TextAutoSize right);
 
-  /// @brief Method op_Inequality, addr 0x71731a4, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x715a428, size 0x6c, virtual false, abstract: false, final false
   static inline bool op_Inequality(::UnityEngine::UIElements::TextAutoSize left, ::UnityEngine::UIElements::TextAutoSize right);
 
   /// [CompilerGenerated]
-  /// @brief Method set_maxSize, addr 0x7172f7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_maxSize, addr 0x715a200, size 0x8, virtual false, abstract: false, final false
   inline void set_maxSize(::UnityEngine::UIElements::Length value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_minSize, addr 0x7172f6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_minSize, addr 0x715a1f0, size 0x8, virtual false, abstract: false, final false
   inline void set_minSize(::UnityEngine::UIElements::Length value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_mode, addr 0x7172f5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_mode, addr 0x715a1e0, size 0x8, virtual false, abstract: false, final false
   inline void set_mode(::UnityEngine::UIElements::TextAutoSizeMode value);
 
   // Ctor Parameters []
@@ -188,12 +188,12 @@ public:
   /// @brief Field <Name>k__BackingField, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get__Name_k__BackingField, put = __cordl_internal_set__Name_k__BackingField)) ::StringW _Name_k__BackingField;
 
-  /// @brief Method GetValue, addr 0x717349c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x715a720, size 0x8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::TextAutoSizeMode GetValue(::by_ref<::UnityEngine::UIElements::TextAutoSize> container);
 
   static inline ::UnityEngine::UIElements::PropertyBag_TextAutoSize_ModeProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x71734a4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x715a728, size 0x8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::TextAutoSize> container, ::UnityEngine::UIElements::TextAutoSizeMode value);
 
   constexpr bool const& __cordl_internal_get__IsReadOnly_k__BackingField() const;
@@ -208,15 +208,15 @@ public:
 
   constexpr void __cordl_internal_set__Name_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x7173360, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x715a5e4, size 0x64, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_IsReadOnly, addr 0x7173494, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x715a718, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Name, addr 0x717348c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x715a710, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
 protected:
@@ -273,12 +273,12 @@ public:
   /// @brief Field <Name>k__BackingField, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get__Name_k__BackingField, put = __cordl_internal_set__Name_k__BackingField)) ::StringW _Name_k__BackingField;
 
-  /// @brief Method GetValue, addr 0x71734bc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x715a740, size 0x8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::Length GetValue(::by_ref<::UnityEngine::UIElements::TextAutoSize> container);
 
   static inline ::UnityEngine::UIElements::PropertyBag_TextAutoSize_MinSizeProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x71734c4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x715a748, size 0x8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::TextAutoSize> container, ::UnityEngine::UIElements::Length value);
 
   constexpr bool const& __cordl_internal_get__IsReadOnly_k__BackingField() const;
@@ -293,15 +293,15 @@ public:
 
   constexpr void __cordl_internal_set__Name_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x71733c4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x715a648, size 0x64, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_IsReadOnly, addr 0x71734b4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x715a738, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Name, addr 0x71734ac, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x715a730, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
 protected:
@@ -358,12 +358,12 @@ public:
   /// @brief Field <Name>k__BackingField, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get__Name_k__BackingField, put = __cordl_internal_set__Name_k__BackingField)) ::StringW _Name_k__BackingField;
 
-  /// @brief Method GetValue, addr 0x71734dc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x715a760, size 0x8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::Length GetValue(::by_ref<::UnityEngine::UIElements::TextAutoSize> container);
 
   static inline ::UnityEngine::UIElements::PropertyBag_TextAutoSize_MaxSizeProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x71734e4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x715a768, size 0x8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::TextAutoSize> container, ::UnityEngine::UIElements::Length value);
 
   constexpr bool const& __cordl_internal_get__IsReadOnly_k__BackingField() const;
@@ -378,15 +378,15 @@ public:
 
   constexpr void __cordl_internal_set__Name_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x7173428, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x715a6ac, size 0x64, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_IsReadOnly, addr 0x71734d4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x715a758, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Name, addr 0x71734cc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x715a750, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
 protected:
@@ -441,7 +441,7 @@ public:
 
   static inline ::UnityEngine::UIElements::TextAutoSize_PropertyBag* New_ctor();
 
-  /// @brief Method .ctor, addr 0x7173210, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x715a494, size 0x150, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/GameServerPlayerTableItem.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(GameServerPlayerTableItem)
 // Forward declare root types
 namespace GlobalNamespace {
@@ -58,7 +58,7 @@ public:
 
   constexpr void __cordl_internal_set_suggestedModifiers(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5d975c0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d7ebfc, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::StringW playerName, ::StringW suggestedLevel, ::StringW suggestedModifiers, bool isReady);
 
 protected:
@@ -76,7 +76,7 @@ public:
   GameServerPlayerTableItem(GameServerPlayerTableItem const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7023 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7021 };
 
   /// @brief Field playerName, offset: 0x10, size: 0x8, def value: None
   ::StringW ___playerName;

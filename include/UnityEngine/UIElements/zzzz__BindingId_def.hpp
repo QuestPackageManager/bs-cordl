@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/BindingId.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Properties/zzzz__PropertyPath_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(BindingId)
@@ -38,22 +38,22 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::UIElements::BindingId>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::UIElements::BindingId>*();
 
-  /// @brief Method Equals, addr 0x7192e38, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x717a0bc, size 0xc4, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x7192de8, size 0x50, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x717a06c, size 0x50, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::UIElements::BindingId other);
 
-  /// @brief Method GetHashCode, addr 0x7192efc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x717a180, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method ToString, addr 0x7192de0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x717a064, size 0x8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x7192c28, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7179eac, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor(::StringW path);
 
-  /// @brief Method .ctor, addr 0x7192cb4, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7179f38, size 0x34, virtual false, abstract: false, final false
   inline void _ctor(/* [IsReadOnly] */ ::by_ref<::Unity::Properties::PropertyPath const> path);
 
   static inline ::UnityEngine::UIElements::BindingId getStaticF_Invalid();
@@ -61,22 +61,22 @@ public:
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::UIElements::BindingId>"
   constexpr ::System::IEquatable_1<::UnityEngine::UIElements::BindingId>* i___System__IEquatable_1___UnityEngine__UIElements__BindingId_();
 
-  /// @brief Method op_Equality, addr 0x7192f04, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x717a188, size 0x50, virtual false, abstract: false, final false
   static inline bool op_Equality(/* [IsReadOnly] */ ::by_ref<::UnityEngine::UIElements::BindingId const> lhs, /* [IsReadOnly] */ ::by_ref<::UnityEngine::UIElements::BindingId const> rhs);
 
-  /// @brief Method op_Implicit, addr 0x7192cf8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x7179f7c, size 0x8, virtual false, abstract: false, final false
   static inline ::StringW op_Implicit___StringW(/* [IsReadOnly] */ ::by_ref<::UnityEngine::UIElements::BindingId const> vep);
 
-  /// @brief Method op_Implicit, addr 0x7192d00, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x7179f84, size 0x88, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::BindingId op_Implicit___UnityEngine__UIElements__BindingId(::StringW name);
 
-  /// @brief Method op_Implicit, addr 0x7192d88, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x717a00c, size 0x58, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::BindingId op_Implicit___UnityEngine__UIElements__BindingId(/* [IsReadOnly] */ ::by_ref<::Unity::Properties::PropertyPath const> path);
 
-  /// @brief Method op_Implicit, addr 0x7192ce8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x7179f6c, size 0x10, virtual false, abstract: false, final false
   static inline ::Unity::Properties::PropertyPath op_Implicit___Unity__Properties__PropertyPath(/* [IsReadOnly] */ ::by_ref<::UnityEngine::UIElements::BindingId const> vep);
 
-  /// @brief Method op_Inequality, addr 0x7192f54, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x717a1d8, size 0x9c, virtual false, abstract: false, final false
   static inline bool op_Inequality(/* [IsReadOnly] */ ::by_ref<::UnityEngine::UIElements::BindingId const> lhs, /* [IsReadOnly] */ ::by_ref<::UnityEngine::UIElements::BindingId const> rhs);
 
   static inline void setStaticF_Invalid(::UnityEngine::UIElements::BindingId value);

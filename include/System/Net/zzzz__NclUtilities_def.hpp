@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Net/NclUtilities.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/zzzz__IPAddress_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(NclUtilities)
 namespace System::Net {
 class IPAddress;
@@ -43,13 +43,13 @@ public:
   /// @brief Field _LocalDomainName, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF__LocalDomainName, put = setStaticF__LocalDomainName)) ::StringW _LocalDomainName;
 
-  /// @brief Method GetLocalHost, addr 0x68736b0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method GetLocalHost, addr 0x685a928, size 0x18, virtual false, abstract: false, final false
   static inline ::System::Net::IPHostEntry* GetLocalHost();
 
-  /// @brief Method IsAddressLocal, addr 0x6873174, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method IsAddressLocal, addr 0x685a3ec, size 0x8c, virtual false, abstract: false, final false
   static inline bool IsAddressLocal(::System::Net::IPAddress* ipAddress);
 
-  /// @brief Method IsFatal, addr 0x687309c, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method IsFatal, addr 0x685a314, size 0xd8, virtual false, abstract: false, final false
   static inline bool IsFatal(::System::Exception* exception);
 
   static inline ::ArrayW<::System::Net::IPAddress*> getStaticF__LocalAddresses();
@@ -58,10 +58,10 @@ public:
 
   static inline ::StringW getStaticF__LocalDomainName();
 
-  /// @brief Method get_LocalAddresses, addr 0x6873200, size 0x4b0, virtual false, abstract: false, final false
+  /// @brief Method get_LocalAddresses, addr 0x685a478, size 0x4b0, virtual false, abstract: false, final false
   static inline ::ArrayW<::System::Net::IPAddress*> get_LocalAddresses();
 
-  /// @brief Method get_LocalAddressesLock, addr 0x68736c8, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method get_LocalAddressesLock, addr 0x685a940, size 0x98, virtual false, abstract: false, final false
   static inline ::System::Object* get_LocalAddressesLock();
 
   static inline void setStaticF__LocalAddresses(::ArrayW<::System::Net::IPAddress*> value);
@@ -85,7 +85,7 @@ public:
   NclUtilities(NclUtilities const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12439 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12437 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

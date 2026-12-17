@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/OpenedHost.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -31,7 +31,7 @@ public:
 
   constexpr void __cordl_internal_set_nonCachedConnectionsCount(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6746ebc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x672e134, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -49,7 +49,7 @@ public:
   OpenedHost(OpenedHost const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11411 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11409 };
 
   /// @brief Field nonCachedConnectionsCount, offset: 0x10, size: 0x4, def value: None
   int32_t ___nonCachedConnectionsCount;

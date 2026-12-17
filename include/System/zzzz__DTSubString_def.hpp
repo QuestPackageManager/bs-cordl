@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/DTSubString.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__DTSubStringType_def.hpp"
@@ -27,7 +27,7 @@ public:
   // Declarations
   __declspec(property(get = get_Item)) char16_t Item[];
 
-  /// @brief Method get_Item, addr 0x6095f70, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x607d1dc, size 0x28, virtual false, abstract: false, final false
   inline char16_t get_Item(int32_t relativeIndex);
 
   // Ctor Parameters []

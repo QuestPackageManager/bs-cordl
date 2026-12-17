@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "OculusStudios/Platform/Core/Product.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "OculusStudios/Platform/Core/zzzz__InstallStatus_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Product)
 namespace OculusStudios::Platform::Core {
 class IProductDefinition;
@@ -59,13 +59,13 @@ public:
 
   static inline ::OculusStudios::Platform::Core::Product___c* New_ctor();
 
-  /// @brief Method .ctor, addr 0x638693c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x636dba8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method <get_owned>b__15_0, addr 0x6386940, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <get_owned>b__15_0, addr 0x636dbac, size 0x14, virtual false, abstract: false, final false
   inline bool _get_owned_b__15_0(::OculusStudios::Platform::Core::Product* x);
 
-  /// @brief Method <get_owned>b__15_1, addr 0x6386954, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <get_owned>b__15_1, addr 0x636dbc0, size 0x14, virtual false, abstract: false, final false
   inline bool _get_owned_b__15_1(::OculusStudios::Platform::Core::Product* x);
 
   static inline ::OculusStudios::Platform::Core::Product___c* getStaticF___9();
@@ -95,7 +95,7 @@ public:
   Product___c(Product___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23298 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23214 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -140,7 +140,7 @@ public:
   static inline ::OculusStudios::Platform::Core::Product* New_ctor(::OculusStudios::Platform::Core::IProductDefinition* definition, ::StringW idForVendor,
                                                                    ::OculusStudios::Platform::Core::InstallStatus dlcInstallStatus, bool selfOwned);
 
-  /// @brief Method SetChildren, addr 0x63868e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetChildren, addr 0x636db4c, size 0x8, virtual false, abstract: false, final false
   inline void SetChildren(::System::Collections::Generic::List_1<::OculusStudios::Platform::Core::Product*>* children);
 
   constexpr ::System::Collections::Generic::List_1<::OculusStudios::Platform::Core::Product*>* const& __cordl_internal_get__children() const;
@@ -173,22 +173,22 @@ public:
 
   constexpr void __cordl_internal_set_idForVendor(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6386520, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x636d78c, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(::OculusStudios::Platform::Core::IProductDefinition* definition, ::StringW idForVendor, ::OculusStudios::Platform::Core::InstallStatus dlcInstallStatus, bool selfOwned);
 
-  /// @brief Method get_children, addr 0x6386688, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_children, addr 0x636d8f4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IReadOnlyList_1<::OculusStudios::Platform::Core::Product*>* get_children();
 
-  /// @brief Method get_definition, addr 0x6386680, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_definition, addr 0x636d8ec, size 0x8, virtual false, abstract: false, final false
   inline ::OculusStudios::Platform::Core::IProductDefinition* get_definition();
 
-  /// @brief Method get_id, addr 0x6386534, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_id, addr 0x636d7a0, size 0xa4, virtual false, abstract: false, final false
   inline ::StringW get_id();
 
-  /// @brief Method get_owned, addr 0x6386690, size 0x250, virtual false, abstract: false, final false
+  /// @brief Method get_owned, addr 0x636d8fc, size 0x250, virtual false, abstract: false, final false
   inline bool get_owned();
 
-  /// @brief Method get_ownershipRequirement, addr 0x63865d8, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method get_ownershipRequirement, addr 0x636d844, size 0xa8, virtual false, abstract: false, final false
   inline ::OculusStudios::Platform::Core::OwnershipRequirement get_ownershipRequirement();
 
 protected:
@@ -206,7 +206,7 @@ public:
   Product(Product const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23299 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23215 };
 
   /// @brief Field _selfOwned, offset: 0x10, size: 0x1, def value: None
   bool ____selfOwned;

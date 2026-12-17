@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "Zenject/GameObjectCreationParameters.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Nullable_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Quaternion_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(GameObjectCreationParameters)
 namespace System {
@@ -84,19 +84,19 @@ public:
   /// @brief Field _default, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF__default, put = setStaticF__default)) ::Zenject::GameObjectCreationParameters* _default;
 
-  /// @brief Method Equals, addr 0x7325d88, size 0xe0, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x730d010, size 0xe0, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* other);
 
-  /// @brief Method Equals, addr 0x7325f00, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method Equals, addr 0x730d188, size 0x68, virtual false, abstract: false, final false
   inline bool Equals(::Zenject::GameObjectCreationParameters* that);
 
-  /// @brief Method GetHashCode, addr 0x7325b68, size 0x220, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x730cdf0, size 0x220, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::Zenject::GameObjectCreationParameters* New_ctor();
 
   /// [RuntimeInitializeOnLoadMethod((UnityEngine.RuntimeInitializeLoadType)4)]
-  /// @brief Method NoDomainReloadInit, addr 0x7325af8, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method NoDomainReloadInit, addr 0x730cd80, size 0x6c, virtual false, abstract: false, final false
   static inline void NoDomainReloadInit();
 
   constexpr ::StringW const& __cordl_internal_get__GroupName_k__BackingField() const;
@@ -135,68 +135,68 @@ public:
 
   constexpr void __cordl_internal_set__Rotation_k__BackingField(::System::Nullable_1<::UnityEngine::Quaternion> value);
 
-  /// @brief Method .ctor, addr 0x7325b64, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x730cdec, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Zenject::GameObjectCreationParameters* getStaticF__default();
 
-  /// @brief Method get_Default, addr 0x7325a9c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_Default, addr 0x730cd24, size 0x5c, virtual false, abstract: false, final false
   static inline ::Zenject::GameObjectCreationParameters* get_Default();
 
   /// [CompilerGenerated]
-  /// @brief Method get_GroupName, addr 0x7325a30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_GroupName, addr 0x730ccb8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_GroupName();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Name, addr 0x7325a20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x730cca8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Name();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ParentTransform, addr 0x7325a40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ParentTransform, addr 0x730ccc8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_ParentTransform();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ParentTransformGetter, addr 0x7325a50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ParentTransformGetter, addr 0x730ccd8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Func_2<::Zenject::InjectContext*, ::UnityW<::UnityEngine::Transform>>* get_ParentTransformGetter();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Position, addr 0x7325a60, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_Position, addr 0x730cce8, size 0xc, virtual false, abstract: false, final false
   inline ::System::Nullable_1<::UnityEngine::Vector3> get_Position();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Rotation, addr 0x7325a74, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_Rotation, addr 0x730ccfc, size 0x14, virtual false, abstract: false, final false
   inline ::System::Nullable_1<::UnityEngine::Quaternion> get_Rotation();
 
-  /// @brief Method op_Equality, addr 0x7325e68, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x730d0f0, size 0x98, virtual false, abstract: false, final false
   static inline bool op_Equality(::Zenject::GameObjectCreationParameters* left, ::Zenject::GameObjectCreationParameters* right);
 
-  /// @brief Method op_Inequality, addr 0x7325f68, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x730d1f0, size 0x20, virtual false, abstract: false, final false
   static inline bool op_Inequality(::Zenject::GameObjectCreationParameters* left, ::Zenject::GameObjectCreationParameters* right);
 
   static inline void setStaticF__default(::Zenject::GameObjectCreationParameters* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_GroupName, addr 0x7325a38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_GroupName, addr 0x730ccc0, size 0x8, virtual false, abstract: false, final false
   inline void set_GroupName(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Name, addr 0x7325a28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Name, addr 0x730ccb0, size 0x8, virtual false, abstract: false, final false
   inline void set_Name(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ParentTransform, addr 0x7325a48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ParentTransform, addr 0x730ccd0, size 0x8, virtual false, abstract: false, final false
   inline void set_ParentTransform(::UnityEngine::Transform* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ParentTransformGetter, addr 0x7325a58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ParentTransformGetter, addr 0x730cce0, size 0x8, virtual false, abstract: false, final false
   inline void set_ParentTransformGetter(::System::Func_2<::Zenject::InjectContext*, ::UnityW<::UnityEngine::Transform>>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Position, addr 0x7325a6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Position, addr 0x730ccf4, size 0x8, virtual false, abstract: false, final false
   inline void set_Position(::System::Nullable_1<::UnityEngine::Vector3> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Rotation, addr 0x7325a88, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method set_Rotation, addr 0x730cd10, size 0x14, virtual false, abstract: false, final false
   inline void set_Rotation(::System::Nullable_1<::UnityEngine::Quaternion> value);
 
 protected:
@@ -214,7 +214,7 @@ public:
   GameObjectCreationParameters(GameObjectCreationParameters const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15052 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15050 };
 
   /// [CompilerGenerated]
   /// @brief Field <Name>k__BackingField, offset: 0x10, size: 0x8, def value: None

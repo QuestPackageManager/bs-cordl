@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Serialization/XmlTypeMapMemberAnyElement.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Serialization/zzzz__XmlTypeMapMemberExpandable_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlTypeMapMemberAnyElement)
 // Forward declare root types
 namespace System::Xml::Serialization {
@@ -22,15 +22,15 @@ public:
   // Declarations
   __declspec(property(get = get_IsDefaultAny)) bool IsDefaultAny;
 
-  /// @brief Method IsElementDefined, addr 0x67755f0, size 0x320, virtual false, abstract: false, final false
+  /// @brief Method IsElementDefined, addr 0x675c868, size 0x320, virtual false, abstract: false, final false
   inline bool IsElementDefined(::StringW name, ::StringW ns);
 
   static inline ::System::Xml::Serialization::XmlTypeMapMemberAnyElement* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6778610, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x675f888, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsDefaultAny, addr 0x677833c, size 0x2d4, virtual false, abstract: false, final false
+  /// @brief Method get_IsDefaultAny, addr 0x675f5b4, size 0x2d4, virtual false, abstract: false, final false
   inline bool get_IsDefaultAny();
 
 protected:
@@ -48,7 +48,7 @@ public:
   XmlTypeMapMemberAnyElement(XmlTypeMapMemberAnyElement const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11526 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11524 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

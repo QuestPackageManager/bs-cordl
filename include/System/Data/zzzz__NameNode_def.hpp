@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Data/NameNode.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Data/zzzz__ExpressionNode_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(NameNode)
 namespace System::Collections::Generic {
@@ -54,41 +54,41 @@ public:
   /// @brief Field _name, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get__name, put = __cordl_internal_set__name)) ::StringW _name;
 
-  /// @brief Method Bind, addr 0x649cef0, size 0x248, virtual true, abstract: false, final false
+  /// @brief Method Bind, addr 0x6484168, size 0x248, virtual true, abstract: false, final false
   inline void Bind(::System::Data::DataTable* table, ::System::Collections::Generic::List_1<::System::Data::DataColumn*>* list);
 
-  /// @brief Method DependsOn, addr 0x649d2bc, size 0x48, virtual true, abstract: false, final false
+  /// @brief Method DependsOn, addr 0x6484534, size 0x48, virtual true, abstract: false, final false
   inline bool DependsOn(::System::Data::DataColumn* column);
 
-  /// @brief Method Eval, addr 0x649d138, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method Eval, addr 0x64843b0, size 0x24, virtual true, abstract: false, final false
   inline ::System::Object* Eval();
 
-  /// @brief Method Eval, addr 0x649d200, size 0x30, virtual true, abstract: false, final false
+  /// @brief Method Eval, addr 0x6484478, size 0x30, virtual true, abstract: false, final false
   inline ::System::Object* Eval(::ArrayW<int32_t> records);
 
-  /// @brief Method Eval, addr 0x649d15c, size 0xa4, virtual true, abstract: false, final false
+  /// @brief Method Eval, addr 0x64843d4, size 0xa4, virtual true, abstract: false, final false
   inline ::System::Object* Eval(::System::Data::DataRow* row, ::System::Data::DataRowVersion version);
 
-  /// @brief Method HasLocalAggregate, addr 0x649d264, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method HasLocalAggregate, addr 0x64844dc, size 0x2c, virtual true, abstract: false, final false
   inline bool HasLocalAggregate();
 
-  /// @brief Method HasRemoteAggregate, addr 0x649d290, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method HasRemoteAggregate, addr 0x6484508, size 0x2c, virtual true, abstract: false, final false
   inline bool HasRemoteAggregate();
 
-  /// @brief Method IsConstant, addr 0x649d230, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method IsConstant, addr 0x64844a8, size 0x8, virtual true, abstract: false, final false
   inline bool IsConstant();
 
-  /// @brief Method IsTableConstant, addr 0x649d238, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method IsTableConstant, addr 0x64844b0, size 0x2c, virtual true, abstract: false, final false
   inline bool IsTableConstant();
 
   static inline ::System::Data::NameNode* New_ctor(::System::Data::DataTable* table, ::StringW name);
 
   static inline ::System::Data::NameNode* New_ctor(::System::Data::DataTable* table, ::ArrayW<char16_t> text, int32_t start, int32_t pos);
 
-  /// @brief Method Optimize, addr 0x649d304, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Optimize, addr 0x648457c, size 0x4, virtual true, abstract: false, final false
   inline ::System::Data::ExpressionNode* Optimize();
 
-  /// @brief Method ParseName, addr 0x649ad60, size 0x1f0, virtual false, abstract: false, final false
+  /// @brief Method ParseName, addr 0x6481fd8, size 0x1f0, virtual false, abstract: false, final false
   static inline ::StringW ParseName(::ArrayW<char16_t> text, int32_t start, int32_t pos);
 
   constexpr ::System::Data::DataColumn* const& __cordl_internal_get__column() const;
@@ -109,13 +109,13 @@ public:
 
   constexpr void __cordl_internal_set__name(::StringW value);
 
-  /// @brief Method .ctor, addr 0x649b4e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x648275c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Data::DataTable* table, ::StringW name);
 
-  /// @brief Method .ctor, addr 0x649afe0, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6482258, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::System::Data::DataTable* table, ::ArrayW<char16_t> text, int32_t start, int32_t pos);
 
-  /// @brief Method get_IsSqlColumn, addr 0x649ced8, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_IsSqlColumn, addr 0x6484150, size 0x18, virtual true, abstract: false, final false
   inline bool get_IsSqlColumn();
 
 protected:
@@ -133,7 +133,7 @@ public:
   NameNode(NameNode const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14073 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14071 };
 
   /// @brief Field _name, offset: 0x18, size: 0x8, def value: None
   ::StringW ____name;

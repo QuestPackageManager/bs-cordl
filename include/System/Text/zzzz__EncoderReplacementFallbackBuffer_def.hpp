@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Text/EncoderReplacementFallbackBuffer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Text/zzzz__EncoderFallbackBuffer_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(EncoderReplacementFallbackBuffer)
 namespace System::Text {
@@ -35,21 +35,21 @@ public:
   /// @brief Field _strDefault, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get__strDefault, put = __cordl_internal_set__strDefault)) ::StringW _strDefault;
 
-  /// @brief Method Fallback, addr 0x5f29f5c, size 0x130, virtual true, abstract: false, final false
+  /// @brief Method Fallback, addr 0x5f111c8, size 0x130, virtual true, abstract: false, final false
   inline bool Fallback(char16_t charUnknown, int32_t index);
 
-  /// @brief Method Fallback, addr 0x5f2a08c, size 0x1d0, virtual true, abstract: false, final false
+  /// @brief Method Fallback, addr 0x5f112f8, size 0x1d0, virtual true, abstract: false, final false
   inline bool Fallback(char16_t charUnknownHigh, char16_t charUnknownLow, int32_t index);
 
-  /// @brief Method GetNextChar, addr 0x5f2a25c, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method GetNextChar, addr 0x5f114c8, size 0x7c, virtual true, abstract: false, final false
   inline char16_t GetNextChar();
 
-  /// @brief Method MovePrevious, addr 0x5f2a2d8, size 0x30, virtual true, abstract: false, final false
+  /// @brief Method MovePrevious, addr 0x5f11544, size 0x30, virtual true, abstract: false, final false
   inline bool MovePrevious();
 
   static inline ::System::Text::EncoderReplacementFallbackBuffer* New_ctor(::System::Text::EncoderReplacementFallback* fallback);
 
-  /// @brief Method Reset, addr 0x5f2a314, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x5f11580, size 0x14, virtual true, abstract: false, final false
   inline void Reset();
 
   constexpr int32_t const& __cordl_internal_get__fallbackCount() const;
@@ -70,10 +70,10 @@ public:
 
   constexpr void __cordl_internal_set__strDefault(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5f29e74, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f110e0, size 0x34, virtual false, abstract: false, final false
   inline void _ctor(::System::Text::EncoderReplacementFallback* fallback);
 
-  /// @brief Method get_Remaining, addr 0x5f2a308, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method get_Remaining, addr 0x5f11574, size 0xc, virtual true, abstract: false, final false
   inline int32_t get_Remaining();
 
 protected:

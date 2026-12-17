@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/EventSystems/OVRPointerEventData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/EventSystems/zzzz__PointerEventData_def.hpp"
 #include "UnityEngine/zzzz__Ray_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(OVRPointerEventData)
 namespace UnityEngine::EventSystems {
 class EventSystem;
@@ -34,7 +34,7 @@ public:
 
   static inline ::UnityEngine::EventSystems::OVRPointerEventData* New_ctor(::UnityEngine::EventSystems::EventSystem* eventSystem);
 
-  /// @brief Method ToString, addr 0x62a5994, size 0x3f4, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x628cc00, size 0x3f4, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::UnityEngine::Vector2 const& __cordl_internal_get_swipeStart() const;
@@ -49,7 +49,7 @@ public:
 
   constexpr void __cordl_internal_set_worldSpaceRay(::UnityEngine::Ray value);
 
-  /// @brief Method .ctor, addr 0x62a598c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x628cbf8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::EventSystems::EventSystem* eventSystem);
 
 protected:
@@ -67,7 +67,7 @@ public:
   OVRPointerEventData(OVRPointerEventData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8684 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8682 };
 
   /// @brief Field worldSpaceRay, offset: 0x1c0, size: 0x18, def value: None
   ::UnityEngine::Ray ___worldSpaceRay;

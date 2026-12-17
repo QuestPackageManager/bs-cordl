@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ModifiableContactPatch.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__ModifiableMassProperties_def.hpp"
@@ -75,7 +75,7 @@ public:
   static ::UnityEngine::ModifiableContactPatch_Flags const RegeneratePatches;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19100 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19098 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -115,7 +115,7 @@ public:
                                    uint8_t startContactIndex, uint8_t contactCount, uint8_t materialFlags, uint8_t internalFlags, uint16_t materialIndex, uint16_t otherMaterialIndex) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19101 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19099 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };

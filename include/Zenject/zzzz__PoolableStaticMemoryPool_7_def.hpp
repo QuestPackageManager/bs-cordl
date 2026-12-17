@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Zenject/PoolableStaticMemoryPool_7.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__StaticMemoryPool_7_def.hpp"
@@ -47,7 +47,7 @@ public:
   PoolableStaticMemoryPool_7(PoolableStaticMemoryPool_7 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15459 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15457 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

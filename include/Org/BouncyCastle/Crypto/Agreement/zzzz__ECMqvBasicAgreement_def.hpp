@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Agreement/ECMqvBasicAgreement.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -50,19 +50,19 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::IBasicAgreement"
   constexpr operator ::Org::BouncyCastle::Crypto::IBasicAgreement*() noexcept;
 
-  /// @brief Method CalculateAgreement, addr 0x3994ae8, size 0x204, virtual true, abstract: false, final false
+  /// @brief Method CalculateAgreement, addr 0x397f300, size 0x204, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* CalculateAgreement(::Org::BouncyCastle::Crypto::ICipherParameters* pubKey);
 
-  /// @brief Method CalculateMqvAgreement, addr 0x3994cec, size 0x258, virtual false, abstract: false, final false
+  /// @brief Method CalculateMqvAgreement, addr 0x397f504, size 0x258, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Math::EC::ECPoint*
   CalculateMqvAgreement(::Org::BouncyCastle::Crypto::Parameters::ECDomainParameters* parameters, ::Org::BouncyCastle::Crypto::Parameters::ECPrivateKeyParameters* d1U,
                         ::Org::BouncyCastle::Crypto::Parameters::ECPrivateKeyParameters* d2U, ::Org::BouncyCastle::Crypto::Parameters::ECPublicKeyParameters* Q2U,
                         ::Org::BouncyCastle::Crypto::Parameters::ECPublicKeyParameters* Q1V, ::Org::BouncyCastle::Crypto::Parameters::ECPublicKeyParameters* Q2V);
 
-  /// @brief Method GetFieldSize, addr 0x3994a90, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method GetFieldSize, addr 0x397f2a8, size 0x58, virtual true, abstract: false, final false
   inline int32_t GetFieldSize();
 
-  /// @brief Method Init, addr 0x3994990, size 0x100, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x397f1a8, size 0x100, virtual true, abstract: false, final false
   inline void Init(::Org::BouncyCastle::Crypto::ICipherParameters* parameters);
 
   static inline ::Org::BouncyCastle::Crypto::Agreement::ECMqvBasicAgreement* New_ctor();
@@ -73,7 +73,7 @@ public:
 
   constexpr void __cordl_internal_set_privParams(::Org::BouncyCastle::Crypto::Parameters::MqvPrivateParameters* value);
 
-  /// @brief Method .ctor, addr 0x3994f44, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x397f75c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::IBasicAgreement"

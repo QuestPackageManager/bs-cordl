@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/StyleSelector.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/UIElements/zzzz__StyleSelectorPart_def.hpp"
 #include "UnityEngine/UIElements/zzzz__StyleSelectorRelationship_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(StyleSelector)
 namespace System {
@@ -50,10 +50,10 @@ public:
 
   static inline ::UnityEngine::UIElements::StyleSelector___c* New_ctor();
 
-  /// @brief Method <ToString>b__11_0, addr 0x7153b24, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <ToString>b__11_0, addr 0x713ada8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW _ToString_b__11_0(::UnityEngine::UIElements::StyleSelectorPart p);
 
-  /// @brief Method .ctor, addr 0x7153b20, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x713ada4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::StyleSelector___c* getStaticF___9();
@@ -116,7 +116,7 @@ public:
 
   static inline ::UnityEngine::UIElements::StyleSelector* New_ctor();
 
-  /// @brief Method ToString, addr 0x715397c, size 0x150, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x713ac00, size 0x150, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::ArrayW<::UnityEngine::UIElements::StyleSelectorPart> const& __cordl_internal_get_m_Parts() const;
@@ -143,21 +143,21 @@ public:
 
   constexpr void __cordl_internal_set_pseudoStateMask(int32_t value);
 
-  /// @brief Method .ctor, addr 0x7151670, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71388f4, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_parts, addr 0x7151d9c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_parts, addr 0x7139020, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::UIElements::StyleSelectorPart> get_parts();
 
-  /// @brief Method get_previousRelationship, addr 0x7153974, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_previousRelationship, addr 0x713abf8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleSelectorRelationship get_previousRelationship();
 
   /// [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule" })]
-  /// @brief Method set_parts, addr 0x715167c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_parts, addr 0x7138900, size 0x8, virtual false, abstract: false, final false
   inline void set_parts(::ArrayW<::UnityEngine::UIElements::StyleSelectorPart> value);
 
   /// [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule" })]
-  /// @brief Method set_previousRelationship, addr 0x7151684, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_previousRelationship, addr 0x7138908, size 0x8, virtual false, abstract: false, final false
   inline void set_previousRelationship(::UnityEngine::UIElements::StyleSelectorRelationship value);
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Utilities/StringReferenceExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(StringReferenceExtensions)
 namespace Newtonsoft::Json::Utilities {
@@ -28,15 +28,15 @@ class CORDL_TYPE StringReferenceExtensions : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method EndsWith, addr 0x618a278, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method EndsWith, addr 0x61714e4, size 0xa4, virtual false, abstract: false, final false
   static inline bool EndsWith(::Newtonsoft::Json::Utilities::StringReference s, ::StringW text);
 
   /// [Extension]
-  /// @brief Method IndexOf, addr 0x618a150, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method IndexOf, addr 0x61713bc, size 0x88, virtual false, abstract: false, final false
   static inline int32_t IndexOf(::Newtonsoft::Json::Utilities::StringReference s, char16_t c, int32_t startIndex, int32_t length);
 
   /// [Extension]
-  /// @brief Method StartsWith, addr 0x618a1d8, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method StartsWith, addr 0x6171444, size 0xa0, virtual false, abstract: false, final false
   static inline bool StartsWith(::Newtonsoft::Json::Utilities::StringReference s, ::StringW text);
 
 protected:
@@ -54,7 +54,7 @@ public:
   StringReferenceExtensions(StringReferenceExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13707 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13705 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

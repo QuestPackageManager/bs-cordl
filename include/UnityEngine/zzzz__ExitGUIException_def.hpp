@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ExitGUIException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Exception_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ExitGUIException)
 // Forward declare root types
 namespace UnityEngine {
@@ -24,10 +24,10 @@ public:
 
   static inline ::UnityEngine::ExitGUIException* New_ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x6fe8948, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fcfbcc, size 0xcc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6fe23a8, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fc962c, size 0xdc, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
 protected:
@@ -45,7 +45,7 @@ public:
   ExitGUIException(ExitGUIException const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20219 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20217 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

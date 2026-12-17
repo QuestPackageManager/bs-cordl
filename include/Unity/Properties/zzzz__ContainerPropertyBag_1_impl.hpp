@@ -58,7 +58,7 @@ inline void Unity::Properties::ContainerPropertyBag_1<TContainer>::AddProperty(:
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Properties::ContainerPropertyBag_1<TContainer>*>(),
                                                            { "AddProperty", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::Unity::Properties::Property_2<TContainer, TValue>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, property);
 }
 template <typename TContainer> inline ::Unity::Properties::PropertyCollection_1<TContainer> Unity::Properties::ContainerPropertyBag_1<TContainer>::GetProperties() {

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ColorGamutUtility.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -32,15 +32,15 @@ class CORDL_TYPE ColorGamutUtility : public ::System::Object {
 public:
   // Declarations
   /// [FreeFunction(IsThreadSafe = true)]
-  /// @brief Method GetColorPrimaries, addr 0x6f1e2c4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetColorPrimaries, addr 0x6f0553c, size 0x3c, virtual false, abstract: false, final false
   static inline ::UnityEngine::ColorPrimaries GetColorPrimaries(::UnityEngine::ColorGamut gamut);
 
   /// [FreeFunction(IsThreadSafe = true)]
-  /// @brief Method GetTransferFunction, addr 0x6f1e33c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetTransferFunction, addr 0x6f055b4, size 0x3c, virtual false, abstract: false, final false
   static inline ::UnityEngine::TransferFunction GetTransferFunction(::UnityEngine::ColorGamut gamut);
 
   /// [FreeFunction(IsThreadSafe = true)]
-  /// @brief Method GetWhitePoint, addr 0x6f1e300, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetWhitePoint, addr 0x6f05578, size 0x3c, virtual false, abstract: false, final false
   static inline ::UnityEngine::WhitePoint GetWhitePoint(::UnityEngine::ColorGamut gamut);
 
 protected:
@@ -58,7 +58,7 @@ public:
   ColorGamutUtility(ColorGamutUtility const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9737 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9735 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

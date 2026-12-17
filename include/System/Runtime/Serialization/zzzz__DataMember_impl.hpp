@@ -15,7 +15,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::Serialization::DataMember_CriticalHelper::*)(::System::Reflection::MemberInfo*)>(
     &::System::Runtime::Serialization::DataMember_CriticalHelper::_ctor)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x65afb50;
+  constexpr static std::size_t addrs = 0x6596dc8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -30,7 +30,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Reflection::MemberInfo* (::System::Runtime::Serialization::DataMember_CriticalHelper::*)()>(
     &::System::Runtime::Serialization::DataMember_CriticalHelper::get_MemberInfo)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x65b00b0;
+  constexpr static std::size_t addrs = 0x6597328;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -44,7 +44,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::System::Runtime::Serialization::DataMember_CriticalHelper::*)()>(
     &::System::Runtime::Serialization::DataMember_CriticalHelper::get_Name)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x65b00b8;
+  constexpr static std::size_t addrs = 0x6597330;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::DataMember_CriticalHelper*>(), { "get_Name", {}, {} })));
@@ -57,7 +57,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::Serialization::DataMember_CriticalHelper::*)(::StringW)>(
     &::System::Runtime::Serialization::DataMember_CriticalHelper::set_Name)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x65b00c0;
+  constexpr static std::size_t addrs = 0x6597338;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -71,7 +71,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Runtime::Serialization::DataMember_CriticalHelper::*)()>(
     &::System::Runtime::Serialization::DataMember_CriticalHelper::get_Order)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x65b00c8;
+  constexpr static std::size_t addrs = 0x6597340;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::DataMember_CriticalHelper*>(), { "get_Order", {}, {} })));
@@ -84,7 +84,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::Serialization::DataMember_CriticalHelper::*)(int32_t)>(
     &::System::Runtime::Serialization::DataMember_CriticalHelper::set_Order)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x65b00d0;
+  constexpr static std::size_t addrs = 0x6597348;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -98,7 +98,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Runtime::Serialization::DataMember_CriticalHelper::*)()>(
     &::System::Runtime::Serialization::DataMember_CriticalHelper::get_IsRequired)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x65b00d8;
+  constexpr static std::size_t addrs = 0x6597350;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -112,7 +112,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::Serialization::DataMember_CriticalHelper::*)(bool)>(
     &::System::Runtime::Serialization::DataMember_CriticalHelper::set_IsRequired)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x65b00e0;
+  constexpr static std::size_t addrs = 0x6597358;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -126,7 +126,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Runtime::Serialization::DataMember_CriticalHelper::*)()>(
     &::System::Runtime::Serialization::DataMember_CriticalHelper::get_EmitDefaultValue)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x65b00e8;
+  constexpr static std::size_t addrs = 0x6597360;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -140,7 +140,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::Serialization::DataMember_CriticalHelper::*)(bool)>(
     &::System::Runtime::Serialization::DataMember_CriticalHelper::set_EmitDefaultValue)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x65b00f0;
+  constexpr static std::size_t addrs = 0x6597368;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -154,7 +154,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Runtime::Serialization::DataMember_CriticalHelper::*)()>(
     &::System::Runtime::Serialization::DataMember_CriticalHelper::get_IsNullable)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x65b00f8;
+  constexpr static std::size_t addrs = 0x6597370;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -168,7 +168,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::Serialization::DataMember_CriticalHelper::*)(bool)>(
     &::System::Runtime::Serialization::DataMember_CriticalHelper::set_IsNullable)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x65b0100;
+  constexpr static std::size_t addrs = 0x6597378;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -182,7 +182,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Runtime::Serialization::DataMember_CriticalHelper::*)()>(
     &::System::Runtime::Serialization::DataMember_CriticalHelper::get_IsGetOnlyCollection)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x65b0108;
+  constexpr static std::size_t addrs = 0x6597380;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -196,7 +196,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::Serialization::DataMember_CriticalHelper::*)(bool)>(
     &::System::Runtime::Serialization::DataMember_CriticalHelper::set_IsGetOnlyCollection)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x65b0110;
+  constexpr static std::size_t addrs = 0x6597388;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -210,7 +210,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Type* (::System::Runtime::Serialization::DataMember_CriticalHelper::*)()>(
     &::System::Runtime::Serialization::DataMember_CriticalHelper::get_MemberType)> {
   constexpr static std::size_t size = 0xd8;
-  constexpr static std::size_t addrs = 0x65afcbc;
+  constexpr static std::size_t addrs = 0x6596f34;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -224,7 +224,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Runtime::Serialization::DataContract* (::System::Runtime::Serialization::DataMember_CriticalHelper::*)()>(
     &::System::Runtime::Serialization::DataMember_CriticalHelper::get_MemberTypeContract)> {
   constexpr static std::size_t size = 0xbc;
-  constexpr static std::size_t addrs = 0x65afda8;
+  constexpr static std::size_t addrs = 0x6597020;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -238,7 +238,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Runtime::Serialization::DataMember_CriticalHelper::*)()>(
     &::System::Runtime::Serialization::DataMember_CriticalHelper::get_HasConflictingNameAndType)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x65b0118;
+  constexpr static std::size_t addrs = 0x6597390;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -252,7 +252,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::Serialization::DataMember_CriticalHelper::*)(bool)>(
     &::System::Runtime::Serialization::DataMember_CriticalHelper::set_HasConflictingNameAndType)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x65b0120;
+  constexpr static std::size_t addrs = 0x6597398;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -266,7 +266,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Runtime::Serialization::DataMember* (::System::Runtime::Serialization::DataMember_CriticalHelper::*)()>(
     &::System::Runtime::Serialization::DataMember_CriticalHelper::get_ConflictingMember)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x65b0128;
+  constexpr static std::size_t addrs = 0x65973a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -280,7 +280,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::Serialization::DataMember_CriticalHelper::*)(::System::Runtime::Serialization::DataMember*)>(
     &::System::Runtime::Serialization::DataMember_CriticalHelper::set_ConflictingMember)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x65b0130;
+  constexpr static std::size_t addrs = 0x65973a8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::DataMember_CriticalHelper*>(),
@@ -518,7 +518,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::Serialization::DataMember::*)(::System::Reflection::MemberInfo*)>(
     &::System::Runtime::Serialization::DataMember::_ctor)> {
   constexpr static std::size_t size = 0x68;
-  constexpr static std::size_t addrs = 0x65afae8;
+  constexpr static std::size_t addrs = 0x6596d60;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -532,7 +532,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Reflection::MemberInfo* (::System::Runtime::Serialization::DataMember::*)()>(
     &::System::Runtime::Serialization::DataMember::get_MemberInfo)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x65afb60;
+  constexpr static std::size_t addrs = 0x6596dd8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::DataMember*>(), { "get_MemberInfo", {}, {} })));
@@ -544,7 +544,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::System::Runtime::Serialization::DataMember::*)()>(&::System::Runtime::Serialization::DataMember::get_Name)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x65afb78;
+  constexpr static std::size_t addrs = 0x6596df0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::DataMember*>(), { "get_Name", {}, {} })));
@@ -556,7 +556,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::Serialization::DataMember::*)(::StringW)>(&::System::Runtime::Serialization::DataMember::set_Name)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x65afb90;
+  constexpr static std::size_t addrs = 0x6596e08;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -569,7 +569,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Runtime::Serialization::DataMember::*)()>(&::System::Runtime::Serialization::DataMember::get_Order)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x65afba8;
+  constexpr static std::size_t addrs = 0x6596e20;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::DataMember*>(), { "get_Order", {}, {} })));
@@ -581,7 +581,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::Serialization::DataMember::*)(int32_t)>(&::System::Runtime::Serialization::DataMember::set_Order)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x65afbc0;
+  constexpr static std::size_t addrs = 0x6596e38;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -594,7 +594,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Runtime::Serialization::DataMember::*)()>(&::System::Runtime::Serialization::DataMember::get_IsRequired)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x65afbd8;
+  constexpr static std::size_t addrs = 0x6596e50;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::DataMember*>(), { "get_IsRequired", {}, {} })));
@@ -606,7 +606,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::Serialization::DataMember::*)(bool)>(&::System::Runtime::Serialization::DataMember::set_IsRequired)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x65afbf0;
+  constexpr static std::size_t addrs = 0x6596e68;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -619,7 +619,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Runtime::Serialization::DataMember::*)()>(&::System::Runtime::Serialization::DataMember::get_EmitDefaultValue)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x65afc0c;
+  constexpr static std::size_t addrs = 0x6596e84;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::DataMember*>(), { "get_EmitDefaultValue", {}, {} })));
@@ -631,7 +631,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::Serialization::DataMember::*)(bool)>(&::System::Runtime::Serialization::DataMember::set_EmitDefaultValue)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x65afc24;
+  constexpr static std::size_t addrs = 0x6596e9c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -644,7 +644,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Runtime::Serialization::DataMember::*)()>(&::System::Runtime::Serialization::DataMember::get_IsNullable)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x65afc40;
+  constexpr static std::size_t addrs = 0x6596eb8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::DataMember*>(), { "get_IsNullable", {}, {} })));
@@ -656,7 +656,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::Serialization::DataMember::*)(bool)>(&::System::Runtime::Serialization::DataMember::set_IsNullable)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x65afc58;
+  constexpr static std::size_t addrs = 0x6596ed0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -669,7 +669,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Runtime::Serialization::DataMember::*)()>(&::System::Runtime::Serialization::DataMember::get_IsGetOnlyCollection)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x65afc74;
+  constexpr static std::size_t addrs = 0x6596eec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::DataMember*>(), { "get_IsGetOnlyCollection", {}, {} })));
@@ -681,7 +681,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::Serialization::DataMember::*)(bool)>(&::System::Runtime::Serialization::DataMember::set_IsGetOnlyCollection)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x65afc8c;
+  constexpr static std::size_t addrs = 0x6596f04;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -694,7 +694,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Type* (::System::Runtime::Serialization::DataMember::*)()>(&::System::Runtime::Serialization::DataMember::get_MemberType)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x65afca8;
+  constexpr static std::size_t addrs = 0x6596f20;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::DataMember*>(), { "get_MemberType", {}, {} })));
@@ -707,7 +707,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Runtime::Serialization::DataContract* (::System::Runtime::Serialization::DataMember::*)()>(
     &::System::Runtime::Serialization::DataMember::get_MemberTypeContract)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x65afd94;
+  constexpr static std::size_t addrs = 0x659700c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::DataMember*>(), { "get_MemberTypeContract", {}, {} })));
@@ -719,7 +719,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Runtime::Serialization::DataMember::*)()>(&::System::Runtime::Serialization::DataMember::get_HasConflictingNameAndType)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x65afe64;
+  constexpr static std::size_t addrs = 0x65970dc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -732,7 +732,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::Serialization::DataMember::*)(bool)>(&::System::Runtime::Serialization::DataMember::set_HasConflictingNameAndType)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x65afe7c;
+  constexpr static std::size_t addrs = 0x65970f4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -746,7 +746,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Runtime::Serialization::DataMember* (::System::Runtime::Serialization::DataMember::*)()>(
     &::System::Runtime::Serialization::DataMember::get_ConflictingMember)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x65afe98;
+  constexpr static std::size_t addrs = 0x6597110;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::DataMember*>(), { "get_ConflictingMember", {}, {} })));
@@ -759,7 +759,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::Serialization::DataMember::*)(::System::Runtime::Serialization::DataMember*)>(
     &::System::Runtime::Serialization::DataMember::set_ConflictingMember)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x65afeb0;
+  constexpr static std::size_t addrs = 0x6597128;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::Serialization::DataMember*>(),
@@ -774,7 +774,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Runtime::
     ::System::Object*, ::System::Collections::Generic::Dictionary_2<::System::Runtime::Serialization::DataContractPairKey*, ::System::Object*>*)>(
     &::System::Runtime::Serialization::DataMember::Equals)> {
   constexpr static std::size_t size = 0x1d4;
-  constexpr static std::size_t addrs = 0x65afec8;
+  constexpr static std::size_t addrs = 0x6597140;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -791,7 +791,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Runtime::Serialization::DataMember::*)()>(&::System::Runtime::Serialization::DataMember::GetHashCode)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x65b009c;
+  constexpr static std::size_t addrs = 0x6597314;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

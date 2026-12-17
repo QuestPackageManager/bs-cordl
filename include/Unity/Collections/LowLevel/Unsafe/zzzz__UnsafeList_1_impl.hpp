@@ -234,7 +234,7 @@ inline ::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>* Unity::Collectio
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>>(),
                           { "Create", { ::i2c::class_of<U>() }, { ::i2c::type_of<int32_t>(), ::i2c::type_of<::by_ref<U>>(), ::i2c::type_of<::Unity::Collections::NativeArrayOptions>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>*>(nullptr, ___internal_method, initialCapacity, allocator, options);
 }
 template <typename T>
@@ -245,7 +245,7 @@ inline void Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>::Destroy(::Uni
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>>(),
                                               { "Destroy", { ::i2c::class_of<U>() }, { ::i2c::type_of<::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>*>(), ::i2c::type_of<::by_ref<U>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, listData, allocator);
 }
 template <typename T>
@@ -279,7 +279,7 @@ template <typename U>
 inline void Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>::Dispose(::by_ref<U> allocator) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>>(), { "Dispose", { ::i2c::class_of<U>() }, { ::i2c::type_of<::by_ref<U>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method, allocator);
 }
 template <typename T> inline void Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>::Dispose() {
@@ -308,7 +308,7 @@ inline void Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>::ResizeExact(:
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>>(),
                                                            { "ResizeExact", { ::i2c::class_of<U>() }, { ::i2c::type_of<::by_ref<U>>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method, allocator, newCapacity);
 }
 template <typename T> inline void Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>::ResizeExact(int32_t capacity) {
@@ -324,7 +324,7 @@ inline void Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>::SetCapacity(:
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>>(),
                                                            { "SetCapacity", { ::i2c::class_of<U>() }, { ::i2c::type_of<::by_ref<U>>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method, allocator, capacity);
 }
 template <typename T> inline void Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>::SetCapacity(int32_t capacity) {

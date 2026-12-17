@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Data/DataViewManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/ComponentModel/zzzz__MarshalByValueComponent_def.hpp"
@@ -53,7 +53,7 @@ public:
 
   static inline ::System::NotSupportedException* getStaticF_s_notSupported();
 
-  /// @brief Method get_DataViewSettings, addr 0x648eeb8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DataViewSettings, addr 0x6476130, size 0x8, virtual false, abstract: false, final false
   inline ::System::Data::DataViewSettingCollection* get_DataViewSettings();
 
   static inline void setStaticF_s_notSupported(::System::NotSupportedException* value);
@@ -73,7 +73,7 @@ public:
   DataViewManager(DataViewManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14047 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14045 };
 
   /// @brief Field _dataViewSettingsCollection, offset: 0x20, size: 0x8, def value: None
   ::System::Data::DataViewSettingCollection* ____dataViewSettingsCollection;

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/PipelineHelpURLAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__HelpURLAttribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(PipelineHelpURLAttribute)
 // Forward declare root types
 namespace UnityEngine::Rendering {
@@ -59,22 +59,22 @@ public:
 
   constexpr void __cordl_internal_set__pipelineName_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6be05ec, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6bc7864, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(::StringW pipelineName, ::StringW pageName, ::StringW pageHash);
 
-  /// @brief Method get_URL, addr 0x6be0660, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method get_URL, addr 0x6bc78d8, size 0x14, virtual true, abstract: false, final false
   inline ::StringW get_URL();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pageHash, addr 0x6be05e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pageHash, addr 0x6bc785c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_pageHash();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pageName, addr 0x6be05dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pageName, addr 0x6bc7854, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_pageName();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pipelineName, addr 0x6be05d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pipelineName, addr 0x6bc784c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_pipelineName();
 
 protected:
@@ -92,7 +92,7 @@ public:
   PipelineHelpURLAttribute(PipelineHelpURLAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8946 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8944 };
 
   /// [CompilerGenerated]
   /// @brief Field <pipelineName>k__BackingField, offset: 0x28, size: 0x8, def value: None

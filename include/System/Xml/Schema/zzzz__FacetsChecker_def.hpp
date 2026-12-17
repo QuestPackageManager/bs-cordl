@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/FacetsChecker.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__RestrictionFlags_def.hpp"
 #include "System/Xml/Schema/zzzz__XmlTypeCode_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -93,7 +93,7 @@ namespace System::Xml::Schema {
 struct CORDL_TYPE FacetsCompiler_FacetsChecker_Map {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x6636f08, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x661e180, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(char16_t m, ::StringW r);
 
   // Ctor Parameters []
@@ -105,7 +105,7 @@ public:
   constexpr FacetsCompiler_FacetsChecker_Map(char16_t match, ::StringW replacement) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11650 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11648 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -138,74 +138,74 @@ public:
   /// @brief Field c_map, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_c_map, put = setStaticF_c_map)) ::ArrayW<::System::Xml::Schema::FacetsCompiler_FacetsChecker_Map> c_map;
 
-  /// @brief Method CheckDupFlag, addr 0x6636070, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method CheckDupFlag, addr 0x661d2e8, size 0x70, virtual false, abstract: false, final false
   inline void CheckDupFlag(::System::Xml::Schema::XmlSchemaFacet* facet, ::System::Xml::Schema::RestrictionFlags flag, ::StringW errorCode);
 
-  /// @brief Method CheckProhibitedFlag, addr 0x6635ff0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method CheckProhibitedFlag, addr 0x661d268, size 0x80, virtual false, abstract: false, final false
   inline void CheckProhibitedFlag(::System::Xml::Schema::XmlSchemaFacet* facet, ::System::Xml::Schema::RestrictionFlags flag, ::StringW errorCode);
 
-  /// @brief Method CheckValue, addr 0x6636268, size 0x470, virtual false, abstract: false, final false
+  /// @brief Method CheckValue, addr 0x661d4e0, size 0x470, virtual false, abstract: false, final false
   inline void CheckValue(::System::Object* value, ::System::Xml::Schema::XmlSchemaFacet* facet);
 
-  /// @brief Method CompileEnumerationFacet, addr 0x6634608, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method CompileEnumerationFacet, addr 0x661b880, size 0x158, virtual false, abstract: false, final false
   inline void CompileEnumerationFacet(::System::Xml::Schema::XmlSchemaFacet* facet, ::System::Xml::IXmlNamespaceResolver* nsmgr, ::System::Xml::XmlNameTable* nameTable);
 
-  /// @brief Method CompileFacetCombinations, addr 0x6635b54, size 0x3bc, virtual false, abstract: false, final false
+  /// @brief Method CompileFacetCombinations, addr 0x661cdcc, size 0x3bc, virtual false, abstract: false, final false
   inline void CompileFacetCombinations();
 
-  /// @brief Method CompileFractionDigitsFacet, addr 0x663551c, size 0x2b0, virtual false, abstract: false, final false
+  /// @brief Method CompileFractionDigitsFacet, addr 0x661c794, size 0x2b0, virtual false, abstract: false, final false
   inline void CompileFractionDigitsFacet(::System::Xml::Schema::XmlSchemaFacet* facet);
 
-  /// @brief Method CompileLengthFacet, addr 0x6633b0c, size 0x354, virtual false, abstract: false, final false
+  /// @brief Method CompileLengthFacet, addr 0x661ad84, size 0x354, virtual false, abstract: false, final false
   inline void CompileLengthFacet(::System::Xml::Schema::XmlSchemaFacet* facet);
 
-  /// @brief Method CompileMaxExclusiveFacet, addr 0x6635038, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method CompileMaxExclusiveFacet, addr 0x661c2b0, size 0x1cc, virtual false, abstract: false, final false
   inline void CompileMaxExclusiveFacet(::System::Xml::Schema::XmlSchemaFacet* facet);
 
-  /// @brief Method CompileMaxInclusiveFacet, addr 0x6634e6c, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method CompileMaxInclusiveFacet, addr 0x661c0e4, size 0x1cc, virtual false, abstract: false, final false
   inline void CompileMaxInclusiveFacet(::System::Xml::Schema::XmlSchemaFacet* facet);
 
-  /// @brief Method CompileMaxLengthFacet, addr 0x6634178, size 0x318, virtual false, abstract: false, final false
+  /// @brief Method CompileMaxLengthFacet, addr 0x661b3f0, size 0x318, virtual false, abstract: false, final false
   inline void CompileMaxLengthFacet(::System::Xml::Schema::XmlSchemaFacet* facet);
 
-  /// @brief Method CompileMinExclusiveFacet, addr 0x6634ca0, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method CompileMinExclusiveFacet, addr 0x661bf18, size 0x1cc, virtual false, abstract: false, final false
   inline void CompileMinExclusiveFacet(::System::Xml::Schema::XmlSchemaFacet* facet);
 
-  /// @brief Method CompileMinInclusiveFacet, addr 0x6634ad4, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method CompileMinInclusiveFacet, addr 0x661bd4c, size 0x1cc, virtual false, abstract: false, final false
   inline void CompileMinInclusiveFacet(::System::Xml::Schema::XmlSchemaFacet* facet);
 
-  /// @brief Method CompileMinLengthFacet, addr 0x6633e60, size 0x318, virtual false, abstract: false, final false
+  /// @brief Method CompileMinLengthFacet, addr 0x661b0d8, size 0x318, virtual false, abstract: false, final false
   inline void CompileMinLengthFacet(::System::Xml::Schema::XmlSchemaFacet* facet);
 
-  /// @brief Method CompilePatternFacet, addr 0x6634490, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method CompilePatternFacet, addr 0x661b708, size 0x178, virtual false, abstract: false, final false
   inline void CompilePatternFacet(::System::Xml::Schema::XmlSchemaPatternFacet* facet);
 
-  /// @brief Method CompileTotalDigitsFacet, addr 0x6635204, size 0x318, virtual false, abstract: false, final false
+  /// @brief Method CompileTotalDigitsFacet, addr 0x661c47c, size 0x318, virtual false, abstract: false, final false
   inline void CompileTotalDigitsFacet(::System::Xml::Schema::XmlSchemaFacet* facet);
 
-  /// @brief Method CompileWhitespaceFacet, addr 0x6634760, size 0x374, virtual false, abstract: false, final false
+  /// @brief Method CompileWhitespaceFacet, addr 0x661b9d8, size 0x374, virtual false, abstract: false, final false
   inline void CompileWhitespaceFacet(::System::Xml::Schema::XmlSchemaFacet* facet);
 
-  /// @brief Method CopyFacetsFromBaseType, addr 0x6636940, size 0x3b4, virtual false, abstract: false, final false
+  /// @brief Method CopyFacetsFromBaseType, addr 0x661dbb8, size 0x3b4, virtual false, abstract: false, final false
   inline void CopyFacetsFromBaseType();
 
-  /// @brief Method FinishFacetCompile, addr 0x66357cc, size 0x388, virtual false, abstract: false, final false
+  /// @brief Method FinishFacetCompile, addr 0x661ca44, size 0x388, virtual false, abstract: false, final false
   inline void FinishFacetCompile();
 
-  /// @brief Method ParseFacetValue, addr 0x66360e0, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method ParseFacetValue, addr 0x661d358, size 0x120, virtual false, abstract: false, final false
   inline ::System::Object* ParseFacetValue(::System::Xml::Schema::XmlSchemaDatatype* datatype, ::System::Xml::Schema::XmlSchemaFacet* facet, ::StringW code,
                                            ::System::Xml::IXmlNamespaceResolver* nsmgr, ::System::Xml::XmlNameTable* nameTable);
 
-  /// @brief Method Preprocess, addr 0x66366d8, size 0x268, virtual false, abstract: false, final false
+  /// @brief Method Preprocess, addr 0x661d950, size 0x268, virtual false, abstract: false, final false
   static inline ::StringW Preprocess(::StringW pattern);
 
-  /// @brief Method SetFlag, addr 0x6636200, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method SetFlag, addr 0x661d478, size 0x68, virtual false, abstract: false, final false
   inline void SetFlag(::System::Xml::Schema::XmlSchemaFacet* facet, ::System::Xml::Schema::RestrictionFlags flag);
 
-  /// @brief Method SetFlag, addr 0x6636cf4, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method SetFlag, addr 0x661df6c, size 0x38, virtual false, abstract: false, final false
   inline void SetFlag(::System::Xml::Schema::RestrictionFlags flag);
 
-  /// @brief Method .ctor, addr 0x66338f8, size 0x214, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x661ab70, size 0x214, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Schema::DatatypeImplementation* baseDatatype, ::System::Xml::Schema::RestrictionFacets* restriction);
 
   static inline ::ArrayW<::System::Xml::Schema::FacetsCompiler_FacetsChecker_Map> getStaticF_c_map();
@@ -231,7 +231,7 @@ public:
                                          ::System::Text::StringBuilder* regStr, ::System::Xml::Schema::XmlSchemaPatternFacet* pattern_facet) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11651 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11649 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x48 };
@@ -306,64 +306,64 @@ public:
   // Declarations
   using FacetsCompiler = ::System::Xml::Schema::FacetsChecker_FacetsCompiler;
 
-  /// @brief Method CheckLexicalFacets, addr 0x6633194, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method CheckLexicalFacets, addr 0x661a40c, size 0x44, virtual true, abstract: false, final false
   inline ::System::Exception* CheckLexicalFacets(::by_ref<::StringW> parseString, ::System::Xml::Schema::XmlSchemaDatatype* datatype);
 
-  /// @brief Method CheckPatternFacets, addr 0x66332c0, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method CheckPatternFacets, addr 0x661a538, size 0x158, virtual false, abstract: false, final false
   inline ::System::Exception* CheckPatternFacets(::System::Xml::Schema::RestrictionFacets* restriction, ::StringW value);
 
-  /// @brief Method CheckValueFacets, addr 0x6633460, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method CheckValueFacets, addr 0x661a6d8, size 0x8, virtual true, abstract: false, final false
   inline ::System::Exception* CheckValueFacets(::ArrayW<uint8_t> value, ::System::Xml::Schema::XmlSchemaDatatype* datatype);
 
-  /// @brief Method CheckValueFacets, addr 0x6633458, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method CheckValueFacets, addr 0x661a6d0, size 0x8, virtual true, abstract: false, final false
   inline ::System::Exception* CheckValueFacets(::StringW value, ::System::Xml::Schema::XmlSchemaDatatype* datatype);
 
-  /// @brief Method CheckValueFacets, addr 0x6633440, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method CheckValueFacets, addr 0x661a6b8, size 0x8, virtual true, abstract: false, final false
   inline ::System::Exception* CheckValueFacets(::System::DateTime value, ::System::Xml::Schema::XmlSchemaDatatype* datatype);
 
-  /// @brief Method CheckValueFacets, addr 0x6633420, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method CheckValueFacets, addr 0x661a698, size 0x8, virtual true, abstract: false, final false
   inline ::System::Exception* CheckValueFacets(::System::Decimal value, ::System::Xml::Schema::XmlSchemaDatatype* datatype);
 
-  /// @brief Method CheckValueFacets, addr 0x6633418, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method CheckValueFacets, addr 0x661a690, size 0x8, virtual true, abstract: false, final false
   inline ::System::Exception* CheckValueFacets(::System::Object* value, ::System::Xml::Schema::XmlSchemaDatatype* datatype);
 
-  /// @brief Method CheckValueFacets, addr 0x6633468, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method CheckValueFacets, addr 0x661a6e0, size 0x8, virtual true, abstract: false, final false
   inline ::System::Exception* CheckValueFacets(::System::TimeSpan value, ::System::Xml::Schema::XmlSchemaDatatype* datatype);
 
-  /// @brief Method CheckValueFacets, addr 0x6633470, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method CheckValueFacets, addr 0x661a6e8, size 0x8, virtual true, abstract: false, final false
   inline ::System::Exception* CheckValueFacets(::System::Xml::XmlQualifiedName* value, ::System::Xml::Schema::XmlSchemaDatatype* datatype);
 
-  /// @brief Method CheckValueFacets, addr 0x6633448, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method CheckValueFacets, addr 0x661a6c0, size 0x8, virtual true, abstract: false, final false
   inline ::System::Exception* CheckValueFacets(double_t value, ::System::Xml::Schema::XmlSchemaDatatype* datatype);
 
-  /// @brief Method CheckValueFacets, addr 0x6633450, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method CheckValueFacets, addr 0x661a6c8, size 0x8, virtual true, abstract: false, final false
   inline ::System::Exception* CheckValueFacets(float_t value, ::System::Xml::Schema::XmlSchemaDatatype* datatype);
 
-  /// @brief Method CheckValueFacets, addr 0x6633438, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method CheckValueFacets, addr 0x661a6b0, size 0x8, virtual true, abstract: false, final false
   inline ::System::Exception* CheckValueFacets(int16_t value, ::System::Xml::Schema::XmlSchemaDatatype* datatype);
 
-  /// @brief Method CheckValueFacets, addr 0x6633430, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method CheckValueFacets, addr 0x661a6a8, size 0x8, virtual true, abstract: false, final false
   inline ::System::Exception* CheckValueFacets(int32_t value, ::System::Xml::Schema::XmlSchemaDatatype* datatype);
 
-  /// @brief Method CheckValueFacets, addr 0x6633428, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method CheckValueFacets, addr 0x661a6a0, size 0x8, virtual true, abstract: false, final false
   inline ::System::Exception* CheckValueFacets(int64_t value, ::System::Xml::Schema::XmlSchemaDatatype* datatype);
 
-  /// @brief Method CheckWhitespaceFacets, addr 0x66331d8, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method CheckWhitespaceFacets, addr 0x661a450, size 0xe8, virtual false, abstract: false, final false
   inline void CheckWhitespaceFacets(::by_ref<::StringW> s, ::System::Xml::Schema::XmlSchemaDatatype* datatype);
 
-  /// @brief Method ConstructRestriction, addr 0x6633480, size 0x478, virtual true, abstract: false, final false
+  /// @brief Method ConstructRestriction, addr 0x661a6f8, size 0x478, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::RestrictionFacets* ConstructRestriction(::System::Xml::Schema::DatatypeImplementation* datatype, ::System::Xml::Schema::XmlSchemaObjectCollection* facets,
                                                                         ::System::Xml::XmlNameTable* nameTable);
 
-  /// @brief Method MatchEnumeration, addr 0x6633478, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method MatchEnumeration, addr 0x661a6f0, size 0x8, virtual true, abstract: false, final false
   inline bool MatchEnumeration(::System::Object* value, ::System::Collections::ArrayList* enumeration, ::System::Xml::Schema::XmlSchemaDatatype* datatype);
 
   static inline ::System::Xml::Schema::FacetsChecker* New_ctor();
 
-  /// @brief Method Power, addr 0x6635f10, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method Power, addr 0x661d188, size 0xdc, virtual false, abstract: false, final false
   static inline ::System::Decimal Power(int32_t x, int32_t y);
 
-  /// @brief Method .ctor, addr 0x6635fec, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x661d264, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -381,7 +381,7 @@ public:
   FacetsChecker(FacetsChecker const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11652 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11650 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

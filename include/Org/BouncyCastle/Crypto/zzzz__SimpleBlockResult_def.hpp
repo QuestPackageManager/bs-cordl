@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/SimpleBlockResult.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SimpleBlockResult)
 namespace Org::BouncyCastle::Crypto {
@@ -32,10 +32,10 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::IBlockResult"
   constexpr operator ::Org::BouncyCastle::Crypto::IBlockResult*() noexcept;
 
-  /// @brief Method Collect, addr 0x374f7fc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method Collect, addr 0x373a014, size 0x8, virtual true, abstract: false, final true
   inline ::ArrayW<uint8_t> Collect();
 
-  /// @brief Method Collect, addr 0x374f804, size 0x40, virtual true, abstract: false, final true
+  /// @brief Method Collect, addr 0x373a01c, size 0x40, virtual true, abstract: false, final true
   inline int32_t Collect(::ArrayW<uint8_t> destination, int32_t offset);
 
   static inline ::Org::BouncyCastle::Crypto::SimpleBlockResult* New_ctor(::ArrayW<uint8_t> result);
@@ -46,10 +46,10 @@ public:
 
   constexpr void __cordl_internal_set_result(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x374f7dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3739ff4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> result);
 
-  /// @brief Method get_Length, addr 0x374f7e4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_Length, addr 0x3739ffc, size 0x18, virtual false, abstract: false, final false
   inline int32_t get_Length();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::IBlockResult"

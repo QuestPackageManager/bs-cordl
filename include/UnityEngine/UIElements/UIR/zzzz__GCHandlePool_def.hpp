@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIR/GCHandlePool.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -52,21 +52,21 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Dispose, addr 0x719e050, size 0x68, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x71852d4, size 0x68, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x719e0b8, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x718533c, size 0x130, virtual false, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method Get, addr 0x719dd78, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x7184ffc, size 0x1e0, virtual false, abstract: false, final false
   inline ::System::Runtime::InteropServices::GCHandle Get(::System::Object* target);
 
-  /// @brief Method GetIntPtr, addr 0x719df58, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method GetIntPtr, addr 0x71851dc, size 0x10, virtual false, abstract: false, final false
   inline ::System::IntPtr GetIntPtr(::System::Object* target);
 
   static inline ::UnityEngine::UIElements::UIR::GCHandlePool* New_ctor(int32_t capacity, int32_t allocBatchSize);
 
-  /// @brief Method ReturnAll, addr 0x719df68, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method ReturnAll, addr 0x71851ec, size 0xd8, virtual false, abstract: false, final false
   inline void ReturnAll();
 
   constexpr bool const& __cordl_internal_get__disposed_k__BackingField() const;
@@ -93,18 +93,18 @@ public:
 
   constexpr void __cordl_internal_set_m_UsedHandlesCount(int32_t value);
 
-  /// @brief Method .ctor, addr 0x719dcec, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7184f70, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor(int32_t capacity, int32_t allocBatchSize);
 
   /// [CompilerGenerated]
-  /// @brief Method get_disposed, addr 0x719e040, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_disposed, addr 0x71852c4, size 0x8, virtual false, abstract: false, final false
   inline bool get_disposed();
 
   /// @brief Convert to "::System::IDisposable"
   constexpr ::System::IDisposable* i___System__IDisposable() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_disposed, addr 0x719e048, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_disposed, addr 0x71852cc, size 0x8, virtual false, abstract: false, final false
   inline void set_disposed(bool value);
 
 protected:

@@ -201,7 +201,7 @@ inline void UnityEngine::ResourceManagement::AsyncOperations::IGenericProviderOp
 template <typename TDepObject> inline TDepObject UnityEngine::ResourceManagement::AsyncOperations::IGenericProviderOperation::GetDependency(int32_t index) {
   auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::UnityEngine::ResourceManagement::AsyncOperations::IGenericProviderOperation*>(), 6 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDepObject>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDepObject>() }));
   return ::cordl_internals::RunMethodRethrow<TDepObject>(this, ___internal_method, index);
 }
 inline void UnityEngine::ResourceManagement::AsyncOperations::IGenericProviderOperation::SetProgressCallback(::System::Func_1<float_t>* callback) {
@@ -212,7 +212,7 @@ inline void UnityEngine::ResourceManagement::AsyncOperations::IGenericProviderOp
 template <typename T> inline void UnityEngine::ResourceManagement::AsyncOperations::IGenericProviderOperation::ProviderCompleted(T result, bool status, ::System::Exception* e) {
   auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::UnityEngine::ResourceManagement::AsyncOperations::IGenericProviderOperation*>(), 8 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, result, status, e);
 }
 inline ::System::Type* UnityEngine::ResourceManagement::AsyncOperations::IGenericProviderOperation::get_RequestedType() {

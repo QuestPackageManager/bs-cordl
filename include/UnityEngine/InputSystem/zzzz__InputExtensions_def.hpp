@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/InputExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -30,23 +30,23 @@ class CORDL_TYPE InputExtensions : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method IsActive, addr 0x69d1fdc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method IsActive, addr 0x69b9254, size 0x14, virtual false, abstract: false, final false
   static inline bool IsActive(::UnityEngine::InputSystem::TouchPhase phase);
 
   /// [Extension]
-  /// @brief Method IsEndedOrCanceled, addr 0x69d2804, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method IsEndedOrCanceled, addr 0x69b9a7c, size 0x10, virtual false, abstract: false, final false
   static inline bool IsEndedOrCanceled(::UnityEngine::InputSystem::TouchPhase phase);
 
   /// [Extension]
-  /// @brief Method IsInProgress, addr 0x69d27f4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method IsInProgress, addr 0x69b9a6c, size 0x10, virtual false, abstract: false, final false
   static inline bool IsInProgress(::UnityEngine::InputSystem::InputActionPhase phase);
 
   /// [Extension]
-  /// @brief Method IsModifierKey, addr 0x69d2814, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method IsModifierKey, addr 0x69b9a8c, size 0x10, virtual false, abstract: false, final false
   static inline bool IsModifierKey(::UnityEngine::InputSystem::Key key);
 
   /// [Extension]
-  /// @brief Method IsTextInputKey, addr 0x69d2824, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method IsTextInputKey, addr 0x69b9a9c, size 0x34, virtual false, abstract: false, final false
   static inline bool IsTextInputKey(::UnityEngine::InputSystem::Key key);
 
 protected:
@@ -64,7 +64,7 @@ public:
   InputExtensions(InputExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10745 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10743 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

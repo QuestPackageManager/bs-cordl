@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/NativeTypes/XrFuturePollInfoEXT.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/XR/OpenXR/NativeTypes/zzzz__XrStructureType_def.hpp"
@@ -31,22 +31,22 @@ public:
 
   __declspec(property(get = get_type)) ::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType type;
 
-  /// @brief Method .ctor, addr 0x6e7c744, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e639bc, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(uint64_t future);
 
-  /// @brief Method .ctor, addr 0x6e7f38c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e66604, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(void* next, uint64_t future);
 
   /// [CompilerGenerated]
-  /// @brief Method get_future, addr 0x6e7f384, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_future, addr 0x6e665fc, size 0x8, virtual false, abstract: false, final false
   inline uint64_t get_future();
 
   /// [CompilerGenerated]
-  /// @brief Method get_next, addr 0x6e7f37c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_next, addr 0x6e665f4, size 0x8, virtual false, abstract: false, final false
   inline void* get_next();
 
   /// [CompilerGenerated]
-  /// @brief Method get_type, addr 0x6e7f374, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_type, addr 0x6e665ec, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType get_type();
 
   // Ctor Parameters []
@@ -58,7 +58,7 @@ public:
   constexpr XrFuturePollInfoEXT(::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType _type_k__BackingField, void* _next_k__BackingField, uint64_t _future_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17574 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17572 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };

@@ -12,7 +12,7 @@ inline bool UnityEngine::Rendering::SwapCollectionExtensions::TrySwap(/* [Disall
                                                                                                 { ::i2c::class_of<TValue>() },
                                                                                                 { ::i2c::type_of<::System::Collections::Generic::IList_1<TValue>*>(), ::i2c::type_of<int32_t>(),
                                                                                                   ::i2c::type_of<int32_t>(), ::i2c::type_of<::by_ref<::System::Exception*>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, list, from, to, error);
 }
 // Ctor Parameters []

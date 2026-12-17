@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/VideoProjectionDataModelSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__PersistentScriptableObject_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(VideoProjectionDataModelSO)
 namespace GlobalNamespace {
@@ -57,13 +57,13 @@ public:
 
   constexpr void __cordl_internal_set__videoAssetReference(::UnityEngine::AddressableAssets::AssetReference* value);
 
-  /// @brief Method .ctor, addr 0x5dfc1b0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5de3320, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_id, addr 0x5dfc1a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_id, addr 0x5de3310, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_id();
 
-  /// @brief Method get_videoAssetReference, addr 0x5dfc1a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_videoAssetReference, addr 0x5de3318, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::AddressableAssets::AssetReference* get_videoAssetReference();
 
 protected:
@@ -124,10 +124,10 @@ public:
 
   constexpr void __cordl_internal_set__videoClipsWithId(::ArrayW<::GlobalNamespace::VideoProjectionDataModelSO_VideoClipWithId*> value);
 
-  /// @brief Method .ctor, addr 0x5dfc198, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5de3308, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_videoClipWithIds, addr 0x5dfc190, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_videoClipWithIds, addr 0x5de3300, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::GlobalNamespace::VideoProjectionDataModelSO_VideoClipWithId*> get_videoClipWithIds();
 
 protected:

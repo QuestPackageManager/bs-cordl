@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlSchemaKey.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__XmlSchemaIdentityConstraint_def.hpp"
@@ -21,7 +21,7 @@ public:
   // Declarations
   static inline ::System::Xml::Schema::XmlSchemaKey* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6696890, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x667db08, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -39,7 +39,7 @@ public:
   XmlSchemaKey(XmlSchemaKey const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11762 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11760 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

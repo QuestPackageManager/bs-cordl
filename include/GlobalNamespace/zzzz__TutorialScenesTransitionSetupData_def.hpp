@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/TutorialScenesTransitionSetupData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ScenesTransitionSetupData_def.hpp"
@@ -104,10 +104,10 @@ public:
                       put = __cordl_internal_set_didFinishEvent)) ::System::Action_2<::GlobalNamespace::TutorialScenesTransitionSetupData*,
                                                                                      ::GlobalNamespace::TutorialScenesTransitionSetupData_TutorialEndStateType>* didFinishEvent;
 
-  /// @brief Method Finish, addr 0x5d66d90, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Finish, addr 0x5d4e650, size 0x28, virtual false, abstract: false, final false
   inline void Finish(::GlobalNamespace::TutorialScenesTransitionSetupData_TutorialEndStateType endState);
 
-  /// @brief Method Init, addr 0x5d654c0, size 0x258, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5d4cd80, size 0x258, virtual false, abstract: false, final false
   inline void Init(::GlobalNamespace::PlayerSpecificSettings* playerSpecificSettings, ::GlobalNamespace::GameplayAdditionalInformation* gameplayAdditionalInformation);
 
   static inline ::GlobalNamespace::TutorialScenesTransitionSetupData* New_ctor();
@@ -121,15 +121,15 @@ public:
   constexpr void
   __cordl_internal_set_didFinishEvent(::System::Action_2<::GlobalNamespace::TutorialScenesTransitionSetupData*, ::GlobalNamespace::TutorialScenesTransitionSetupData_TutorialEndStateType>* value);
 
-  /// @brief Method .ctor, addr 0x5d66db8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d4e678, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didFinishEvent, addr 0x5d65400, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didFinishEvent, addr 0x5d4ccc0, size 0xc0, virtual false, abstract: false, final false
   inline void add_didFinishEvent(::System::Action_2<::GlobalNamespace::TutorialScenesTransitionSetupData*, ::GlobalNamespace::TutorialScenesTransitionSetupData_TutorialEndStateType>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didFinishEvent, addr 0x5d6388c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didFinishEvent, addr 0x5d4b14c, size 0xc0, virtual false, abstract: false, final false
   inline void remove_didFinishEvent(::System::Action_2<::GlobalNamespace::TutorialScenesTransitionSetupData*, ::GlobalNamespace::TutorialScenesTransitionSetupData_TutorialEndStateType>* value);
 
 protected:

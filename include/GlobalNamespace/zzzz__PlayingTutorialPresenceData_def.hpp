@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PlayingTutorialPresenceData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(PlayingTutorialPresenceData)
 namespace GlobalNamespace {
 class IRichPresenceData;
@@ -41,13 +41,13 @@ public:
 
   constexpr void __cordl_internal_set__localizedDescription(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5d53b68, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d3b428, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_apiName, addr 0x5d53ac8, size 0x44, virtual true, abstract: false, final true
+  /// @brief Method get_apiName, addr 0x5d3b388, size 0x44, virtual true, abstract: false, final true
   inline ::StringW get_apiName();
 
-  /// @brief Method get_localizedDescription, addr 0x5d53b0c, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method get_localizedDescription, addr 0x5d3b3cc, size 0x5c, virtual true, abstract: false, final true
   inline ::StringW get_localizedDescription();
 
   /// @brief Convert to "::GlobalNamespace::IRichPresenceData"

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/NativeTypes/XrSpatialComponentDataQueryConditionEXT.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/XR/OpenXR/NativeTypes/zzzz__XrStructureType_def.hpp"
@@ -39,32 +39,32 @@ public:
 
   __declspec(property(get = get_type)) ::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType type;
 
-  /// @brief Method .ctor, addr 0x6e80bf0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e67e68, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(uint32_t componentTypeCount, ::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialComponentTypeEXT* componentTypes);
 
-  /// @brief Method .ctor, addr 0x6e80c80, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e67ef8, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Collections::NativeArray_1<::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialComponentTypeEXT> componentTypes);
 
-  /// @brief Method .ctor, addr 0x6e80bd4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e67e4c, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(void* next, uint32_t componentTypeCount, ::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialComponentTypeEXT* componentTypes);
 
-  /// @brief Method .ctor, addr 0x6e80c0c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e67e84, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(void* next, ::Unity::Collections::NativeArray_1<::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialComponentTypeEXT> componentTypes);
 
   /// [CompilerGenerated]
-  /// @brief Method get_componentTypeCount, addr 0x6e80bc4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_componentTypeCount, addr 0x6e67e3c, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_componentTypeCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_componentTypes, addr 0x6e80bcc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_componentTypes, addr 0x6e67e44, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialComponentTypeEXT* get_componentTypes();
 
   /// [CompilerGenerated]
-  /// @brief Method get_next, addr 0x6e80bbc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_next, addr 0x6e67e34, size 0x8, virtual false, abstract: false, final false
   inline void* get_next();
 
   /// [CompilerGenerated]
-  /// @brief Method get_type, addr 0x6e80bb4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_type, addr 0x6e67e2c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType get_type();
 
   // Ctor Parameters []
@@ -79,7 +79,7 @@ public:
                                                     ::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialComponentTypeEXT* _componentTypes_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17599 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17597 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };

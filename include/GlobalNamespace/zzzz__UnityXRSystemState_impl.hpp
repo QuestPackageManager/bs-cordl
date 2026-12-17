@@ -12,7 +12,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::UnityXRSystemState::*)(::System::Action_1<::GlobalNamespace::XRSystemEventType>*)>(
     &::GlobalNamespace::UnityXRSystemState::add__onChangeStateEvent)> {
   constexpr static std::size_t size = 0xc0;
-  constexpr static std::size_t addrs = 0x5e53978;
+  constexpr static std::size_t addrs = 0x5e3abe4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -27,7 +27,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::UnityXRSystemState::*)(::System::Action_1<::GlobalNamespace::XRSystemEventType>*)>(
     &::GlobalNamespace::UnityXRSystemState::remove__onChangeStateEvent)> {
   constexpr static std::size_t size = 0xc0;
-  constexpr static std::size_t addrs = 0x5e53a38;
+  constexpr static std::size_t addrs = 0x5e3aca4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -41,7 +41,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::GlobalNamespace::UnityXRSystemState::*)()>(&::GlobalNamespace::UnityXRSystemState::get_hasInputFocus)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5e53af8;
+  constexpr static std::size_t addrs = 0x5e3ad64;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::UnityXRSystemState*>(), { "get_hasInputFocus", {}, {} })));
@@ -53,7 +53,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::GlobalNamespace::UnityXRSystemState::*)()>(&::GlobalNamespace::UnityXRSystemState::get_hasVrFocus)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5e53b00;
+  constexpr static std::size_t addrs = 0x5e3ad6c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::UnityXRSystemState*>(), { "get_hasVrFocus", {}, {} })));
@@ -65,7 +65,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::UnityXRSystemState::*)(bool)>(&::GlobalNamespace::UnityXRSystemState::set_hasVrFocus)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5e53b08;
+  constexpr static std::size_t addrs = 0x5e3ad74;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -78,7 +78,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::GlobalNamespace::UnityXRSystemState::*)()>(&::GlobalNamespace::UnityXRSystemState::get_hasHmdMounted)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5e53b10;
+  constexpr static std::size_t addrs = 0x5e3ad7c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::UnityXRSystemState*>(), { "get_hasHmdMounted", {}, {} })));
@@ -91,7 +91,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::UnityXRSystemState::*)(
     ::System::Action_1<::GlobalNamespace::XRSystemEventType>*, ::ArrayW<::GlobalNamespace::XRSystemEventType>)>(&::GlobalNamespace::UnityXRSystemState::AddListener)> {
   constexpr static std::size_t size = 0x9c;
-  constexpr static std::size_t addrs = 0x5e53b18;
+  constexpr static std::size_t addrs = 0x5e3ad84;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -107,7 +107,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::UnityXRSystemState::*)(::System::Action_1<::GlobalNamespace::XRSystemEventType>*)>(
     &::GlobalNamespace::UnityXRSystemState::RemoveListener)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x5e53c4c;
+  constexpr static std::size_t addrs = 0x5e3aeb8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::UnityXRSystemState*>(),
@@ -120,7 +120,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::UnityXRSystemState::*)()>(&::GlobalNamespace::UnityXRSystemState::RefreshControllersReference)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x5e53c50;
+  constexpr static std::size_t addrs = 0x5e3aebc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::UnityXRSystemState*>(), { "RefreshControllersReference", {}, {} })));
@@ -132,7 +132,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::GlobalNamespace::UnityXRSystemState::*)()>(&::GlobalNamespace::UnityXRSystemState::IsAppFocusCurrentlyLost)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x5e53c70;
+  constexpr static std::size_t addrs = 0x5e3aedc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::UnityXRSystemState*>(), { "IsAppFocusCurrentlyLost", {}, {} })));
@@ -144,7 +144,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::UnityXRSystemState::*)()>(&::GlobalNamespace::UnityXRSystemState::Awake)> {
   constexpr static std::size_t size = 0x80;
-  constexpr static std::size_t addrs = 0x5e53c90;
+  constexpr static std::size_t addrs = 0x5e3aefc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::UnityXRSystemState*>(), { "Awake", {}, {} })));
@@ -156,7 +156,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::UnityXRSystemState::*)()>(&::GlobalNamespace::UnityXRSystemState::Start)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x5e53d10;
+  constexpr static std::size_t addrs = 0x5e3af7c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::UnityXRSystemState*>(), { "Start", {}, {} })));
@@ -168,7 +168,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::UnityXRSystemState::*)()>(&::GlobalNamespace::UnityXRSystemState::Update)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x5e53df4;
+  constexpr static std::size_t addrs = 0x5e3b060;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::UnityXRSystemState*>(), { "Update", {}, {} })));
@@ -180,7 +180,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::UnityXRSystemState::*)(bool)>(&::GlobalNamespace::UnityXRSystemState::OnApplicationPause)> {
   constexpr static std::size_t size = 0x30;
-  constexpr static std::size_t addrs = 0x5e53df8;
+  constexpr static std::size_t addrs = 0x5e3b064;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -193,7 +193,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::UnityXRSystemState::*)(bool)>(&::GlobalNamespace::UnityXRSystemState::SetInputFocus)> {
   constexpr static std::size_t size = 0x34;
-  constexpr static std::size_t addrs = 0x5e53e28;
+  constexpr static std::size_t addrs = 0x5e3b094;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -206,7 +206,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::UnityXRSystemState::*)(bool)>(&::GlobalNamespace::UnityXRSystemState::SetUserPresence)> {
   constexpr static std::size_t size = 0x3c;
-  constexpr static std::size_t addrs = 0x5e53e5c;
+  constexpr static std::size_t addrs = 0x5e3b0c8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -219,7 +219,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::UnityXRSystemState::*)()>(&::GlobalNamespace::UnityXRSystemState::UpdateUserPresence)> {
   constexpr static std::size_t size = 0xd8;
-  constexpr static std::size_t addrs = 0x5e53d1c;
+  constexpr static std::size_t addrs = 0x5e3af88;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::UnityXRSystemState*>(), { "UpdateUserPresence", {}, {} })));
@@ -231,7 +231,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::UnityXRSystemState::*)(::UnityEngine::XR::XRNodeState)>(&::GlobalNamespace::UnityXRSystemState::HandleRemovedXRNode)> {
   constexpr static std::size_t size = 0x30;
-  constexpr static std::size_t addrs = 0x5e53e98;
+  constexpr static std::size_t addrs = 0x5e3b104;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -245,7 +245,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::GlobalNamespace::UnityXRSystemState::*)(::GlobalNamespace::XRSystemEventType)>(
     &::GlobalNamespace::UnityXRSystemState::IsCurrentStateMatchingEvent)> {
   constexpr static std::size_t size = 0x7c;
-  constexpr static std::size_t addrs = 0x5e53bb4;
+  constexpr static std::size_t addrs = 0x5e3ae20;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::UnityXRSystemState*>(),
@@ -259,7 +259,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::System::Action_1<::GlobalNamespace::XRSystemEventType>*, ::GlobalNamespace::XRSystemEventType)>(
     &::GlobalNamespace::UnityXRSystemState::InvokeStateChangeEventIfFocusEventsAreEnabled)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x5e53c30;
+  constexpr static std::size_t addrs = 0x5e3ae9c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -275,7 +275,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::UnityXRSystemState::*)()>(&::GlobalNamespace::UnityXRSystemState::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x5e53ec8;
+  constexpr static std::size_t addrs = 0x5e3b134;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::UnityXRSystemState*>(), { ".ctor", {}, {} })));

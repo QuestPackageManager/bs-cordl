@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/Contexts/ContextCallbackObject.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__ContextBoundObject_def.hpp"
@@ -22,12 +22,12 @@ namespace System::Runtime::Remoting::Contexts {
 class CORDL_TYPE ContextCallbackObject : public ::System::ContextBoundObject {
 public:
   // Declarations
-  /// @brief Method DoCallBack, addr 0x5f8cd50, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method DoCallBack, addr 0x5f73fbc, size 0x4, virtual false, abstract: false, final false
   inline void DoCallBack(::System::Runtime::Remoting::Contexts::CrossContextDelegate* deleg);
 
   static inline ::System::Runtime::Remoting::Contexts::ContextCallbackObject* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5f8cd4c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f73fb8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LocalizedAudioClipSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BGLib/Polyglot/zzzz__LocalizationLanguage_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__ScriptableObject_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(LocalizedAudioClipSO)
 namespace GlobalNamespace {
 class LocalizedAudioClipSO_LocalizedAudioClipInfo;
@@ -61,7 +61,7 @@ public:
 
   constexpr void __cordl_internal_set_localizedAudioClip(::UnityW<::UnityEngine::AudioClip> value);
 
-  /// @brief Method .ctor, addr 0x5d382ec, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d1fbac, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -116,10 +116,10 @@ public:
 
   constexpr void __cordl_internal_set_language(::BGLib::Polyglot::LocalizationLanguage value);
 
-  /// @brief Method .ctor, addr 0x5d382e0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d1fba0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method <get_localizedAudioClip>b__0, addr 0x5d382f0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <get_localizedAudioClip>b__0, addr 0x5d1fbb0, size 0x20, virtual false, abstract: false, final false
   inline bool _get_localizedAudioClip_b__0(::GlobalNamespace::LocalizedAudioClipSO_LocalizedAudioClipInfo* t);
 
 protected:
@@ -185,10 +185,10 @@ public:
 
   constexpr void __cordl_internal_set__localizedAudioClipInfo(::ArrayW<::GlobalNamespace::LocalizedAudioClipSO_LocalizedAudioClipInfo*> value);
 
-  /// @brief Method .ctor, addr 0x5d382e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d1fba4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_localizedAudioClip, addr 0x5d381cc, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method get_localizedAudioClip, addr 0x5d1fa8c, size 0x114, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::AudioClip> get_localizedAudioClip();
 
 protected:

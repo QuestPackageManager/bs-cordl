@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Analytics/Gameplay/Events/SpaceshipSegmentEvent.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatSaber/Analytics/Gameplay/Events/zzzz__SpaceshipUserEventBase_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SpaceshipSegmentEvent)
 namespace BeatSaber::Analytics::Gameplay::Events {
@@ -48,7 +48,7 @@ public:
   __declspec(property(get = __cordl_internal_get_settings, put = __cordl_internal_set_settings)) ::BeatSaber::Analytics::Gameplay::Events::SpaceshipSegmentEventSettingsField* settings;
 
   /// [NullableContext(1)]
-  /// @brief Method ApplyBasicFields, addr 0x3504f10, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method ApplyBasicFields, addr 0x34f8718, size 0x1c, virtual true, abstract: false, final false
   inline void ApplyBasicFields(::OSCE::Analytics::AnalyticsManager* manager);
 
   static inline ::BeatSaber::Analytics::Gameplay::Events::SpaceshipSegmentEvent* New_ctor();
@@ -89,7 +89,7 @@ public:
 
   constexpr void __cordl_internal_set_settings(::BeatSaber::Analytics::Gameplay::Events::SpaceshipSegmentEventSettingsField* value);
 
-  /// @brief Method .ctor, addr 0x3502230, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x34f5a38, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -107,7 +107,7 @@ public:
   SpaceshipSegmentEvent(SpaceshipSegmentEvent const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22908 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22824 };
 
   /// @brief Field build_version, offset: 0x68, size: 0x8, def value: None
   ::StringW ___build_version;

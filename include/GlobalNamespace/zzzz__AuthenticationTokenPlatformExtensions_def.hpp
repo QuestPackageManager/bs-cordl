@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/AuthenticationTokenPlatformExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -27,7 +27,7 @@ class CORDL_TYPE AuthenticationTokenPlatformExtensions : public ::System::Object
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method ToAuthenticationTokenPlatform, addr 0x6399018, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method ToAuthenticationTokenPlatform, addr 0x6380290, size 0x20, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::AuthenticationToken_PlatformType ToAuthenticationTokenPlatform(::GlobalNamespace::UserInfo_Platform platform);
 
 protected:
@@ -45,7 +45,7 @@ public:
   AuthenticationTokenPlatformExtensions(AuthenticationTokenPlatformExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24415 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24331 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

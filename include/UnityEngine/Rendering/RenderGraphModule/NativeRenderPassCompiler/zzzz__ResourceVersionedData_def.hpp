@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RenderGraphModule/NativeRenderPassCompiler/ResourceVersionedData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -24,13 +24,13 @@ namespace UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler {
 struct CORDL_TYPE ResourceVersionedData {
 public:
   // Declarations
-  /// @brief Method RegisterReadingPass, addr 0x6c69590, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method RegisterReadingPass, addr 0x6c50808, size 0x150, virtual false, abstract: false, final false
   inline void RegisterReadingPass(Il2CppObject* ctx, /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::ResourceHandle const> h, int32_t passId, int32_t index);
 
-  /// @brief Method RemoveReadingPass, addr 0x6c696e0, size 0x278, virtual false, abstract: false, final false
+  /// @brief Method RemoveReadingPass, addr 0x6c50958, size 0x278, virtual false, abstract: false, final false
   inline void RemoveReadingPass(Il2CppObject* ctx, /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::ResourceHandle const> h, int32_t passId);
 
-  /// @brief Method SetWritingPass, addr 0x6c69580, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method SetWritingPass, addr 0x6c507f8, size 0x10, virtual false, abstract: false, final false
   inline void SetWritingPass(Il2CppObject* ctx, /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::ResourceHandle const> h, int32_t passId);
 
   // Ctor Parameters []
@@ -42,7 +42,7 @@ public:
   constexpr ResourceVersionedData(bool written, int32_t writePassId, int32_t numReaders) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9426 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9424 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xc };

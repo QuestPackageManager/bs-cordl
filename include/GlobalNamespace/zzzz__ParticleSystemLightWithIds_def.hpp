@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ParticleSystemLightWithIds.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__RuntimeLightWithIds_def.hpp"
 #include "UnityEngine/zzzz__ParticleSystem_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(ParticleSystemLightWithIds)
 namespace UnityEngine {
@@ -47,10 +47,10 @@ public:
   /// @brief Field _setOnlyOnce, offset 0x58, size 0x1
   __declspec(property(get = __cordl_internal_get__setOnlyOnce, put = __cordl_internal_set__setOnlyOnce)) bool _setOnlyOnce;
 
-  /// @brief Method Awake, addr 0x5cbd52c, size 0xa0, virtual true, abstract: false, final false
+  /// @brief Method Awake, addr 0x5ca514c, size 0xa0, virtual true, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method ColorWasSet, addr 0x5cbd5cc, size 0x17c, virtual true, abstract: false, final false
+  /// @brief Method ColorWasSet, addr 0x5ca51ec, size 0x17c, virtual true, abstract: false, final false
   inline void ColorWasSet(::UnityEngine::Color color);
 
   static inline ::GlobalNamespace::ParticleSystemLightWithIds* New_ctor();
@@ -91,7 +91,7 @@ public:
 
   constexpr void __cordl_internal_set__setOnlyOnce(bool value);
 
-  /// @brief Method .ctor, addr 0x5cbd748, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca5368, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -109,7 +109,7 @@ public:
   ParticleSystemLightWithIds(ParticleSystemLightWithIds const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19947 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19945 };
 
   /// [SerializeField]
   /// @brief Field _particleSystem, offset: 0x50, size: 0x8, def value: None

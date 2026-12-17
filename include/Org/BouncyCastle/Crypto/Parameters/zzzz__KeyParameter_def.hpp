@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Parameters/KeyParameter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(KeyParameter)
 namespace Org::BouncyCastle::Crypto {
@@ -30,7 +30,7 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::ICipherParameters"
   constexpr operator ::Org::BouncyCastle::Crypto::ICipherParameters*() noexcept;
 
-  /// @brief Method GetKey, addr 0x36ac114, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method GetKey, addr 0x369692c, size 0x78, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetKey();
 
   static inline ::Org::BouncyCastle::Crypto::Parameters::KeyParameter* New_ctor(::ArrayW<uint8_t> key);
@@ -43,10 +43,10 @@ public:
 
   constexpr void __cordl_internal_set_key(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x36b5948, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36a0160, size 0xe4, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> key);
 
-  /// @brief Method .ctor, addr 0x36bcb4c, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36a7364, size 0x144, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> key, int32_t keyOff, int32_t keyLen);
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::ICipherParameters"

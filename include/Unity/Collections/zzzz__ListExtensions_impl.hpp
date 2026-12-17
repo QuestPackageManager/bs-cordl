@@ -11,7 +11,7 @@ template <typename T> inline bool Unity::Collections::ListExtensions::RemoveSwap
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::ListExtensions*>(),
                                                            { "RemoveSwapBack", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Collections::Generic::List_1<T>*>(), ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, list, value);
 }
 template <typename T> inline bool Unity::Collections::ListExtensions::RemoveSwapBack(::System::Collections::Generic::List_1<T>* list, ::System::Predicate_1<T>* matcher) {
@@ -19,14 +19,14 @@ template <typename T> inline bool Unity::Collections::ListExtensions::RemoveSwap
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::Unity::Collections::ListExtensions*>(),
                                        { "RemoveSwapBack", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Collections::Generic::List_1<T>*>(), ::i2c::type_of<::System::Predicate_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, list, matcher);
 }
 template <typename T> inline void Unity::Collections::ListExtensions::RemoveAtSwapBack(::System::Collections::Generic::List_1<T>* list, int32_t index) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::ListExtensions*>(),
                                               { "RemoveAtSwapBack", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Collections::Generic::List_1<T>*>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, list, index);
 }
 template <typename T>
@@ -38,7 +38,7 @@ inline ::Unity::Collections::NativeList_1<T> Unity::Collections::ListExtensions:
       (::i2c::find_method(
           ::i2c::class_of<::Unity::Collections::ListExtensions*>(),
           { "ToNativeList", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Collections::Generic::List_1<T>*>(), ::i2c::type_of<::Unity::Collections::AllocatorManager_AllocatorHandle>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::Unity::Collections::NativeList_1<T>>(nullptr, ___internal_method, list, allocator);
 }
 template <typename T>
@@ -50,7 +50,7 @@ inline ::Unity::Collections::NativeArray_1<T> Unity::Collections::ListExtensions
       (::i2c::find_method(
           ::i2c::class_of<::Unity::Collections::ListExtensions*>(),
           { "ToNativeArray", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Collections::Generic::List_1<T>*>(), ::i2c::type_of<::Unity::Collections::AllocatorManager_AllocatorHandle>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::Unity::Collections::NativeArray_1<T>>(nullptr, ___internal_method, list, allocator);
 }
 // Ctor Parameters []

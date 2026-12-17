@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Drawing/KnownColorTable.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(KnownColorTable)
 namespace System::Drawing {
@@ -31,25 +31,25 @@ public:
   /// @brief Field s_colorTable, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_colorTable, put = setStaticF_s_colorTable)) ::ArrayW<int32_t> s_colorTable;
 
-  /// @brief Method EnsureColorNameTable, addr 0x652c9f8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method EnsureColorNameTable, addr 0x6513c70, size 0x5c, virtual false, abstract: false, final false
   static inline void EnsureColorNameTable();
 
-  /// @brief Method EnsureColorTable, addr 0x652bdb0, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method EnsureColorTable, addr 0x6513028, size 0x5c, virtual false, abstract: false, final false
   static inline void EnsureColorTable();
 
-  /// @brief Method InitColorNameTable, addr 0x652ca54, size 0x18ec, virtual false, abstract: false, final false
+  /// @brief Method InitColorNameTable, addr 0x6513ccc, size 0x18ec, virtual false, abstract: false, final false
   static inline void InitColorNameTable();
 
-  /// @brief Method InitColorTable, addr 0x652be0c, size 0xab8, virtual false, abstract: false, final false
+  /// @brief Method InitColorTable, addr 0x6513084, size 0xab8, virtual false, abstract: false, final false
   static inline void InitColorTable();
 
-  /// @brief Method KnownColorToArgb, addr 0x652e340, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method KnownColorToArgb, addr 0x65155b8, size 0x74, virtual false, abstract: false, final false
   static inline int32_t KnownColorToArgb(::System::Drawing::KnownColor color);
 
-  /// @brief Method KnownColorToName, addr 0x652e3b4, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method KnownColorToName, addr 0x651562c, size 0x74, virtual false, abstract: false, final false
   static inline ::StringW KnownColorToName(::System::Drawing::KnownColor color);
 
-  /// @brief Method UpdateSystemColors, addr 0x652c8c4, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method UpdateSystemColors, addr 0x6513b3c, size 0x134, virtual false, abstract: false, final false
   static inline void UpdateSystemColors(::ArrayW<int32_t> colorTable);
 
   static inline ::ArrayW<::StringW> getStaticF_s_colorNameTable();
@@ -75,7 +75,7 @@ public:
   KnownColorTable(KnownColorTable const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22399 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22315 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CustomLevelPathHelper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(CustomLevelPathHelper)
 namespace System::IO {
 class DirectoryInfo;
@@ -23,12 +23,12 @@ namespace GlobalNamespace {
 class CORDL_TYPE CustomLevelPathHelper : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method IsHiddenDirectory, addr 0x39b9c34, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method IsHiddenDirectory, addr 0x39a444c, size 0xbc, virtual false, abstract: false, final false
   static inline bool IsHiddenDirectory(::System::IO::DirectoryInfo* beatmapDirectory);
 
   static inline ::GlobalNamespace::CustomLevelPathHelper* New_ctor();
 
-  /// @brief Method .ctor, addr 0x39b9cf0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39a4508, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -46,7 +46,7 @@ public:
   CustomLevelPathHelper(CustomLevelPathHelper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14270 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14268 };
 
   /// @brief Field kStandardLevelInfoFilename offset 0xffffffff size 0x8
   static constexpr ::ConstString kStandardLevelInfoFilename{ u"Info.dat" };

@@ -13,7 +13,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplayStats::*)()>(
     &::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplayStats::EnableProfilingRecorders)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x6cc90d0;
+  constexpr static std::size_t addrs = 0x6cb0348;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplayStats*>(),
@@ -27,7 +27,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplayStats::*)()>(
     &::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplayStats::DisableProfilingRecorders)> {
   constexpr static std::size_t size = 0x12c;
-  constexpr static std::size_t addrs = 0x6cc9124;
+  constexpr static std::size_t addrs = 0x6cb039c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplayStats*>(),
@@ -41,7 +41,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplayStats::*)(
     ::System::Collections::Generic::List_1<::UnityEngine::Rendering::DebugUI_Widget*>*)>(&::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplayStats::RegisterDebugUI)> {
   constexpr static std::size_t size = 0x580;
-  constexpr static std::size_t addrs = 0x6cc9250;
+  constexpr static std::size_t addrs = 0x6cb04c8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplayStats*>(),
@@ -55,7 +55,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplayStats::*)()>(
     &::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplayStats::Update)> {
   constexpr static std::size_t size = 0x64;
-  constexpr static std::size_t addrs = 0x6cc97d0;
+  constexpr static std::size_t addrs = 0x6cb0a48;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplayStats*>(),
@@ -69,7 +69,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplayStats::*)()>(
     &::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplayStats::_ctor)> {
   constexpr static std::size_t size = 0xec;
-  constexpr static std::size_t addrs = 0x6cc8ee0;
+  constexpr static std::size_t addrs = 0x6cb0158;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -83,7 +83,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplayStats::*)()>(
     &::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplayStats::_RegisterDebugUI_b__4_0)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6cc9834;
+  constexpr static std::size_t addrs = 0x6cb0aac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -97,7 +97,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplayStats::*)(bool)>(
     &::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplayStats::_RegisterDebugUI_b__4_1)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6cc983c;
+  constexpr static std::size_t addrs = 0x6cb0ab4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplayStats*>(),
@@ -111,7 +111,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplayStats::*)()>(
     &::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplayStats::_RegisterDebugUI_b__4_2)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6cc9844;
+  constexpr static std::size_t addrs = 0x6cb0abc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -125,7 +125,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplayStats::*)(bool)>(
     &::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplayStats::_RegisterDebugUI_b__4_3)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6cc984c;
+  constexpr static std::size_t addrs = 0x6cb0ac4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplayStats*>(),

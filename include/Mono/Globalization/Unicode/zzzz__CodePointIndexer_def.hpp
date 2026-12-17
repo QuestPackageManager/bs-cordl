@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Mono/Globalization/Unicode/CodePointIndexer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(CodePointIndexer)
@@ -30,7 +30,7 @@ namespace Mono::Globalization::Unicode {
 struct CORDL_TYPE CodePointIndexer_TableRange {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x5f05100, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5eec36c, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(int32_t start, int32_t end, int32_t indexStart);
 
   // Ctor Parameters []
@@ -102,7 +102,7 @@ public:
 
   static inline ::Mono::Globalization::Unicode::CodePointIndexer* New_ctor(::ArrayW<int32_t> starts, ::ArrayW<int32_t> ends, int32_t defaultIndex, int32_t defaultCP);
 
-  /// @brief Method ToIndex, addr 0x5f05118, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method ToIndex, addr 0x5eec384, size 0x64, virtual false, abstract: false, final false
   inline int32_t ToIndex(int32_t cp);
 
   constexpr int32_t const& __cordl_internal_get_TotalCount() const;
@@ -129,7 +129,7 @@ public:
 
   constexpr void __cordl_internal_set_ranges(::ArrayW<::Mono::Globalization::Unicode::CodePointIndexer_TableRange> value);
 
-  /// @brief Method .ctor, addr 0x5f04fb8, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5eec224, size 0x148, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<int32_t> starts, ::ArrayW<int32_t> ends, int32_t defaultIndex, int32_t defaultCP);
 
 protected:

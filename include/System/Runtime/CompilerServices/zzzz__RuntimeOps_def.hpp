@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/CompilerServices/RuntimeOps.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RuntimeOps)
 namespace System::Dynamic {
@@ -31,27 +31,27 @@ public:
   // Declarations
   /// [Obsolete("do not use this method", true)]
   /// [EditorBrowsable((System.ComponentModel.EditorBrowsableState)1)]
-  /// @brief Method ExpandoCheckVersion, addr 0x641a728, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method ExpandoCheckVersion, addr 0x64019a0, size 0x28, virtual false, abstract: false, final false
   static inline bool ExpandoCheckVersion(::System::Dynamic::ExpandoObject* expando, ::System::Object* version);
 
   /// [Obsolete("do not use this method", true)]
   /// [EditorBrowsable((System.ComponentModel.EditorBrowsableState)1)]
-  /// @brief Method ExpandoPromoteClass, addr 0x641a768, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method ExpandoPromoteClass, addr 0x64019e0, size 0x10, virtual false, abstract: false, final false
   static inline void ExpandoPromoteClass(::System::Dynamic::ExpandoObject* expando, ::System::Object* oldClass, ::System::Object* newClass);
 
   /// [EditorBrowsable((System.ComponentModel.EditorBrowsableState)1)]
   /// [Obsolete("do not use this method", true)]
-  /// @brief Method ExpandoTryDeleteValue, addr 0x641a370, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method ExpandoTryDeleteValue, addr 0x64015e8, size 0x9c, virtual false, abstract: false, final false
   static inline bool ExpandoTryDeleteValue(::System::Dynamic::ExpandoObject* expando, ::System::Object* indexClass, int32_t index, ::StringW name, bool ignoreCase);
 
   /// [EditorBrowsable((System.ComponentModel.EditorBrowsableState)1)]
   /// [Obsolete("do not use this method", true)]
-  /// @brief Method ExpandoTryGetValue, addr 0x6419e5c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method ExpandoTryGetValue, addr 0x64010d4, size 0x14, virtual false, abstract: false, final false
   static inline bool ExpandoTryGetValue(::System::Dynamic::ExpandoObject* expando, ::System::Object* indexClass, int32_t index, ::StringW name, bool ignoreCase, ::by_ref<::System::Object*> value);
 
   /// [EditorBrowsable((System.ComponentModel.EditorBrowsableState)1)]
   /// [Obsolete("do not use this method", true)]
-  /// @brief Method ExpandoTrySetValue, addr 0x6419fa4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method ExpandoTrySetValue, addr 0x640121c, size 0x28, virtual false, abstract: false, final false
   static inline ::System::Object* ExpandoTrySetValue(::System::Dynamic::ExpandoObject* expando, ::System::Object* indexClass, int32_t index, ::System::Object* value, ::StringW name, bool ignoreCase);
 
 protected:
@@ -69,7 +69,7 @@ public:
   RuntimeOps(RuntimeOps const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17185 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17183 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

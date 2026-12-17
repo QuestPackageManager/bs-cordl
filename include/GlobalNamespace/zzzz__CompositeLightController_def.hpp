@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CompositeLightController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__FloatFxGroupEffectTarget_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(CompositeLightController)
@@ -138,7 +138,7 @@ public:
   /// @brief Field zTransform, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_zTransform, put = __cordl_internal_set_zTransform)) ::UnityW<::UnityEngine::Transform> zTransform;
 
-  /// @brief Method AssignAxis, addr 0x5de7c7c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method AssignAxis, addr 0x5dcedec, size 0x30, virtual false, abstract: false, final false
   inline void AssignAxis(::GlobalNamespace::LightAxis axis, ::UnityEngine::Transform* target);
 
   static inline ::GlobalNamespace::CompositeLightController_AxisTargetRegistration* New_ctor();
@@ -167,7 +167,7 @@ public:
 
   constexpr void __cordl_internal_set_zTransform(::UnityW<::UnityEngine::Transform> value);
 
-  /// @brief Method .ctor, addr 0x5de7c08, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dced78, size 0x74, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -232,7 +232,7 @@ public:
 
   constexpr void __cordl_internal_set_groupId(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5de9838, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dd09a8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -282,7 +282,7 @@ public:
 
   static inline ::GlobalNamespace::CompositeLightController___c__DisplayClass21_1* New_ctor();
 
-  /// @brief Method <RegisterFloatFxCallbacks>b__0, addr 0x5deb38c, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method <RegisterFloatFxCallbacks>b__0, addr 0x5dd24fc, size 0xe0, virtual false, abstract: false, final false
   inline void _RegisterFloatFxCallbacks_b__0(float_t value);
 
   constexpr ::GlobalNamespace::CompositeLightController___c__DisplayClass21_0* const& __cordl_internal_get_CS$__8__locals1() const;
@@ -303,7 +303,7 @@ public:
 
   constexpr void __cordl_internal_set_elementId(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5de983c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dd09ac, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -399,68 +399,68 @@ public:
 
   __declspec(property(get = get_sets)) ::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::CompositeLightControllerSet*>* sets;
 
-  /// @brief Method CollectAxisTargets, addr 0x5de7960, size 0x2a8, virtual false, abstract: false, final false
+  /// @brief Method CollectAxisTargets, addr 0x5dcead0, size 0x2a8, virtual false, abstract: false, final false
   static inline void
   CollectAxisTargets(::ArrayW<::UnityEngine::Transform*> axisTargets, ::GlobalNamespace::LightAxis axis, int32_t groupId, bool isRotation,
                      ::System::Collections::Generic::Dictionary_2<::UnityW<::UnityEngine::Transform>, ::GlobalNamespace::CompositeLightController_AxisTargetRegistration*>* registrationsByTarget);
 
-  /// @brief Method HandleColorBoostBeatmapEvent, addr 0x5deac38, size 0x2dc, virtual false, abstract: false, final false
+  /// @brief Method HandleColorBoostBeatmapEvent, addr 0x5dd1da8, size 0x2dc, virtual false, abstract: false, final false
   inline void HandleColorBoostBeatmapEvent(::GlobalNamespace::ColorBoostBeatmapEventData* eventData);
 
-  /// @brief Method HandleColorTargetsChangeBeatmapEvent, addr 0x5dea5d8, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method HandleColorTargetsChangeBeatmapEvent, addr 0x5dd1748, size 0x210, virtual false, abstract: false, final false
   inline void HandleColorTargetsChangeBeatmapEvent(::GlobalNamespace::LightColorBeatmapEventData* data);
 
-  /// @brief Method HandleFloatFxChangeBeatmapEvent, addr 0x5dea3c4, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method HandleFloatFxChangeBeatmapEvent, addr 0x5dd1534, size 0x15c, virtual false, abstract: false, final false
   inline void HandleFloatFxChangeBeatmapEvent(::GlobalNamespace::FloatFxBeatmapEventData* data);
 
-  /// @brief Method HandleRotationChangeBeatmapEvent, addr 0x5dea028, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method HandleRotationChangeBeatmapEvent, addr 0x5dd1198, size 0x15c, virtual false, abstract: false, final false
   inline void HandleRotationChangeBeatmapEvent(::GlobalNamespace::LightRotationBeatmapEventData* data);
 
-  /// @brief Method HandleTranslationChangeBeatmapEvent, addr 0x5dea1cc, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method HandleTranslationChangeBeatmapEvent, addr 0x5dd133c, size 0x15c, virtual false, abstract: false, final false
   inline void HandleTranslationChangeBeatmapEvent(::GlobalNamespace::LightTranslationBeatmapEventData* data);
 
   /// [Inject]
   /// [UsedImplicitly]
-  /// @brief Method Initialize, addr 0x5de55d0, size 0x770, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x5dcc740, size 0x770, virtual false, abstract: false, final false
   inline void Initialize(::GlobalNamespace::BeatmapCallbacksController* beatmapCallbacksController, ::GlobalNamespace::ColorManager* colorManager, ::Tweening::SongTimeTweeningManager* tweeningManager,
                          ::GlobalNamespace::LightWithIdManager* lightManager, ::GlobalNamespace::IBpmController* bpmController);
 
   static inline ::GlobalNamespace::CompositeLightController* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5de6e8c, size 0x8e0, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5dcdffc, size 0x8e0, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method RegisterColorBoostCallbacks, addr 0x5de6dd4, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method RegisterColorBoostCallbacks, addr 0x5dcdf44, size 0xb8, virtual false, abstract: false, final false
   inline void RegisterColorBoostCallbacks(::GlobalNamespace::BeatmapCallbacksController* beatmapCallbacksController);
 
-  /// @brief Method RegisterColorTargetsCallbacks, addr 0x5de6c24, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method RegisterColorTargetsCallbacks, addr 0x5dcdd94, size 0x1b0, virtual false, abstract: false, final false
   inline void
   RegisterColorTargetsCallbacks(::GlobalNamespace::BeatmapCallbacksController* beatmapCallbacksController, ::GlobalNamespace::CompositeLightControllerSet* set,
                                 ::Tweening::SongTimeTweeningManager* tweeningManager, ::GlobalNamespace::LightWithIdManager* lightManager, ::GlobalNamespace::IBpmController* bpmController,
                                 ::System::Collections::Generic::Dictionary_2<int32_t, ::System::Collections::Generic::List_1<::GlobalNamespace::LightColorEventHandler*>*>* handlersByElementId);
 
-  /// @brief Method RegisterFloatFxCallbacks, addr 0x5de6858, size 0x3cc, virtual false, abstract: false, final false
+  /// @brief Method RegisterFloatFxCallbacks, addr 0x5dcd9c8, size 0x3cc, virtual false, abstract: false, final false
   inline void RegisterFloatFxCallbacks(::GlobalNamespace::BeatmapCallbacksController* beatmapCallbacksController, ::GlobalNamespace::CompositeLightControllerSet* set,
                                        ::Tweening::SongTimeTweeningManager* tweeningManager, ::System::Collections::Generic::Dictionary_2<int32_t, ::GlobalNamespace::FloatFxEventHandler*>* handlers);
 
-  /// @brief Method RegisterOneColorHandler, addr 0x5de9924, size 0x3d0, virtual false, abstract: false, final false
+  /// @brief Method RegisterOneColorHandler, addr 0x5dd0a94, size 0x3d0, virtual false, abstract: false, final false
   inline void RegisterOneColorHandler(::GlobalNamespace::BeatmapCallbacksController* beatmapCallbacksController, ::Tweening::SongTimeTweeningManager* tweeningManager,
                                       ::GlobalNamespace::LightWithIdManager* lightManager, ::GlobalNamespace::IBpmController* bpmController,
                                       ::System::Collections::Generic::Dictionary_2<int32_t, ::System::Collections::Generic::List_1<::GlobalNamespace::LightColorEventHandler*>*>* handlersByElementId,
                                       int32_t groupId, int32_t elementId);
 
-  /// @brief Method RegisterRotationCallbacks, addr 0x5de5d40, size 0x56c, virtual false, abstract: false, final false
+  /// @brief Method RegisterRotationCallbacks, addr 0x5dcceb0, size 0x56c, virtual false, abstract: false, final false
   inline void RegisterRotationCallbacks(::GlobalNamespace::BeatmapCallbacksController* beatmapCallbacksController, ::GlobalNamespace::CompositeLightControllerSet* set,
                                         ::GlobalNamespace::CompositeModificationFlags flags, ::Tweening::SongTimeTweeningManager* tweeningManager,
                                         ::System::Collections::Generic::Dictionary_2<int32_t, ::GlobalNamespace::LightRotationEventHandler*>* handlers);
 
-  /// @brief Method RegisterTranslationCallbacks, addr 0x5de62ac, size 0x5ac, virtual false, abstract: false, final false
+  /// @brief Method RegisterTranslationCallbacks, addr 0x5dcd41c, size 0x5ac, virtual false, abstract: false, final false
   inline void RegisterTranslationCallbacks(::GlobalNamespace::BeatmapCallbacksController* beatmapCallbacksController, ::GlobalNamespace::CompositeLightControllerSet* set,
                                            ::GlobalNamespace::CompositeModificationFlags flags, ::Tweening::SongTimeTweeningManager* tweeningManager,
                                            ::GlobalNamespace::LightGroupTranslationLimits* limits,
                                            ::System::Collections::Generic::Dictionary_2<int32_t, ::GlobalNamespace::LightTranslationEventHandler*>* handlers);
 
-  /// @brief Method ResolveColor, addr 0x5de792c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method ResolveColor, addr 0x5dcea9c, size 0x34, virtual false, abstract: false, final false
   inline ::UnityEngine::Color ResolveColor(::GlobalNamespace::EnvironmentColorType colorType, bool colorBoost, float_t brightness);
 
   constexpr ::GlobalNamespace::BeatmapCallbacksController* const& __cordl_internal_get__beatmapCallbacksController() const;
@@ -534,13 +534,13 @@ public:
   constexpr void __cordl_internal_set__translationHandlersBySet(
       ::System::Collections::Generic::List_1<::System::Collections::Generic::Dictionary_2<int32_t, ::GlobalNamespace::LightTranslationEventHandler*>*>* value);
 
-  /// @brief Method .ctor, addr 0x5deb074, size 0x27c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dd21e4, size 0x27c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_layout, addr 0x5de55c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_layout, addr 0x5dcc738, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::CompositeLayoutBase* get_layout();
 
-  /// @brief Method get_sets, addr 0x5de55c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_sets, addr 0x5dcc730, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::CompositeLightControllerSet*>* get_sets();
 
 protected:

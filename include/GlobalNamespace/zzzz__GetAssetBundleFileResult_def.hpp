@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/GetAssetBundleFileResult.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(GetAssetBundleFileResult)
 // Forward declare root types
@@ -24,10 +24,10 @@ public:
   /// @brief Field Error, offset 0xffffffff, size 0x10
   __declspec(property(get = getStaticF_Error, put = setStaticF_Error)) ::GlobalNamespace::GetAssetBundleFileResult Error;
 
-  /// @brief Method Success, addr 0x39e4270, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Success, addr 0x39cea88, size 0xc, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::GetAssetBundleFileResult Success(::StringW assetBundlePath);
 
-  /// @brief Method .ctor, addr 0x39e4264, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39cea7c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(bool isError, ::StringW assetBundlePath);
 
   static inline ::GlobalNamespace::GetAssetBundleFileResult getStaticF_Error();
@@ -43,7 +43,7 @@ public:
   constexpr GetAssetBundleFileResult(bool isError, ::StringW assetBundlePath) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14499 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14497 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

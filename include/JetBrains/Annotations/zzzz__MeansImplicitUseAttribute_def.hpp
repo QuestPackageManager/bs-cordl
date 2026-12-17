@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "JetBrains/Annotations/MeansImplicitUseAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "JetBrains/Annotations/zzzz__ImplicitUseKindFlags_def.hpp"
@@ -53,10 +53,10 @@ public:
 
   constexpr void __cordl_internal_set__UseKindFlags_k__BackingField(::JetBrains::Annotations::ImplicitUseKindFlags value);
 
-  /// @brief Method .ctor, addr 0x6ef0848, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ed7ac0, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6ef0858, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ed7ad0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::JetBrains::Annotations::ImplicitUseKindFlags useKindFlags, ::JetBrains::Annotations::ImplicitUseTargetFlags targetFlags);
 
 protected:
@@ -74,7 +74,7 @@ public:
   MeansImplicitUseAttribute(MeansImplicitUseAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9615 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9613 };
 
   /// [CompilerGenerated]
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]

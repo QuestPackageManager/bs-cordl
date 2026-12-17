@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RenderPipelineGlobalSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__IRenderPipelineGraphicsSettings_def.hpp"
@@ -47,7 +47,7 @@ public:
   /// @brief Convert operator to "::UnityEngine::ISerializationCallbackReceiver"
   constexpr operator ::UnityEngine::ISerializationCallbackReceiver*() noexcept;
 
-  /// @brief Method Contains, addr 0x6fbf028, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x6fa62ac, size 0x90, virtual false, abstract: false, final false
   inline bool Contains(::System::Type* type);
 
   /// @brief Method GetSettingsImplementingInterface, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -58,16 +58,16 @@ public:
 
   static inline ::UnityEngine::Rendering::RenderPipelineGlobalSettings* New_ctor();
 
-  /// @brief Method OnAfterDeserialize, addr 0x6fbf0bc, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnAfterDeserialize, addr 0x6fa6340, size 0x4, virtual true, abstract: false, final false
   inline void OnAfterDeserialize();
 
-  /// @brief Method OnBeforeSerialize, addr 0x6fbf0b8, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnBeforeSerialize, addr 0x6fa633c, size 0x4, virtual true, abstract: false, final false
   inline void OnBeforeSerialize();
 
-  /// @brief Method RecreateSettingsMap, addr 0x6fbedf4, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method RecreateSettingsMap, addr 0x6fa6078, size 0x150, virtual false, abstract: false, final false
   inline void RecreateSettingsMap();
 
-  /// @brief Method TryGet, addr 0x6fbef44, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method TryGet, addr 0x6fa61c8, size 0xe4, virtual false, abstract: false, final false
   inline bool TryGet(::System::Type* type, ::by_ref<::UnityEngine::Rendering::IRenderPipelineGraphicsSettings*> settings);
 
   /// @brief Method TryGetFirstSettingsImplementingInterface, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -82,14 +82,14 @@ public:
 
   constexpr void __cordl_internal_set__settingsMap_k__BackingField(::System::Collections::Generic::Dictionary_2<::System::Type*, int32_t>* value);
 
-  /// @brief Method .ctor, addr 0x6fbf0c0, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fa6344, size 0xa0, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_settingsList, addr 0x6fbeba0, size 0x24c, virtual true, abstract: false, final false
+  /// @brief Method get_settingsList, addr 0x6fa5e24, size 0x24c, virtual true, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityEngine::Rendering::IRenderPipelineGraphicsSettings*>* get_settingsList();
 
   /// [CompilerGenerated]
-  /// @brief Method get_settingsMap, addr 0x6fbedec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_settingsMap, addr 0x6fa6070, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::Dictionary_2<::System::Type*, int32_t>* get_settingsMap();
 
   /// @brief Convert to "::UnityEngine::ISerializationCallbackReceiver"
@@ -110,7 +110,7 @@ public:
   RenderPipelineGlobalSettings(RenderPipelineGlobalSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10433 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10431 };
 
   /// [CompilerGenerated]
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]

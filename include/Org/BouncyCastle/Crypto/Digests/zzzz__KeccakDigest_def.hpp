@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Digests/KeccakDigest.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(KeccakDigest)
 namespace Org::BouncyCastle::Crypto {
@@ -57,49 +57,49 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Utilities::IMemoable"
   constexpr operator ::Org::BouncyCastle::Utilities::IMemoable*() noexcept;
 
-  /// @brief Method Absorb, addr 0x399f294, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method Absorb, addr 0x3989aac, size 0x16c, virtual false, abstract: false, final false
   inline void Absorb(::ArrayW<uint8_t> data, int32_t off, int32_t len);
 
-  /// @brief Method Absorb, addr 0x399f1b4, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method Absorb, addr 0x39899cc, size 0xdc, virtual false, abstract: false, final false
   inline void Absorb(uint8_t data);
 
-  /// @brief Method AbsorbBits, addr 0x399f5f4, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method AbsorbBits, addr 0x3989e0c, size 0x124, virtual false, abstract: false, final false
   inline void AbsorbBits(int32_t data, int32_t bits);
 
-  /// @brief Method BlockUpdate, addr 0x399f290, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method BlockUpdate, addr 0x3989aa8, size 0x4, virtual true, abstract: false, final false
   inline void BlockUpdate(::ArrayW<uint8_t> input, int32_t inOff, int32_t len);
 
-  /// @brief Method Copy, addr 0x39a0160, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method Copy, addr 0x398a978, size 0x5c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Utilities::IMemoable* Copy();
 
-  /// @brief Method CopyIn, addr 0x399f0b4, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method CopyIn, addr 0x39898cc, size 0x7c, virtual false, abstract: false, final false
   inline void CopyIn(::Org::BouncyCastle::Crypto::Digests::KeccakDigest* source);
 
-  /// @brief Method DoFinal, addr 0x399f400, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method DoFinal, addr 0x3989c18, size 0x3c, virtual true, abstract: false, final false
   inline int32_t DoFinal(::ArrayW<uint8_t> output, int32_t outOff);
 
-  /// @brief Method DoFinal, addr 0x399f584, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method DoFinal, addr 0x3989d9c, size 0x70, virtual true, abstract: false, final false
   inline int32_t DoFinal(::ArrayW<uint8_t> output, int32_t outOff, uint8_t partialByte, int32_t partialBits);
 
-  /// @brief Method GetByteLength, addr 0x399f720, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method GetByteLength, addr 0x3989f38, size 0xc, virtual true, abstract: false, final false
   inline int32_t GetByteLength();
 
-  /// @brief Method GetDigestSize, addr 0x399f1a4, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method GetDigestSize, addr 0x39899bc, size 0xc, virtual true, abstract: false, final false
   inline int32_t GetDigestSize();
 
-  /// @brief Method Init, addr 0x399ef70, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x3989788, size 0xac, virtual false, abstract: false, final false
   inline void Init(int32_t bitLength);
 
-  /// @brief Method InitSponge, addr 0x399f72c, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method InitSponge, addr 0x3989f44, size 0x104, virtual false, abstract: false, final false
   inline void InitSponge(int32_t rate);
 
-  /// @brief Method KeccakAbsorb, addr 0x399f830, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method KeccakAbsorb, addr 0x398a048, size 0xc0, virtual false, abstract: false, final false
   inline void KeccakAbsorb(::ArrayW<uint8_t> data, int32_t off);
 
-  /// @brief Method KeccakExtract, addr 0x399fae0, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method KeccakExtract, addr 0x398a2f8, size 0x38, virtual false, abstract: false, final false
   inline void KeccakExtract();
 
-  /// @brief Method KeccakPermutation, addr 0x399fb18, size 0x648, virtual false, abstract: false, final false
+  /// @brief Method KeccakPermutation, addr 0x398a330, size 0x648, virtual false, abstract: false, final false
   inline void KeccakPermutation();
 
   static inline ::Org::BouncyCastle::Crypto::Digests::KeccakDigest* New_ctor();
@@ -108,19 +108,19 @@ public:
 
   static inline ::Org::BouncyCastle::Crypto::Digests::KeccakDigest* New_ctor(::Org::BouncyCastle::Crypto::Digests::KeccakDigest* source);
 
-  /// @brief Method PadAndSwitchToSqueezingPhase, addr 0x399f8f0, size 0x1f0, virtual false, abstract: false, final false
+  /// @brief Method PadAndSwitchToSqueezingPhase, addr 0x398a108, size 0x1f0, virtual false, abstract: false, final false
   inline void PadAndSwitchToSqueezingPhase();
 
-  /// @brief Method Reset, addr 0x399f718, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x3989f30, size 0x8, virtual true, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method Reset, addr 0x39a01bc, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x398a9d4, size 0x90, virtual true, abstract: false, final false
   inline void Reset(::Org::BouncyCastle::Utilities::IMemoable* other);
 
-  /// @brief Method Squeeze, addr 0x399f43c, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method Squeeze, addr 0x3989c54, size 0x148, virtual false, abstract: false, final false
   inline void Squeeze(::ArrayW<uint8_t> output, int32_t offset, int64_t outputLength);
 
-  /// @brief Method Update, addr 0x399f1b0, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Update, addr 0x39899c8, size 0x4, virtual true, abstract: false, final false
   inline void Update(uint8_t input);
 
   constexpr int32_t const& __cordl_internal_get_bitsInQueue() const;
@@ -159,18 +159,18 @@ public:
 
   constexpr void __cordl_internal_set_state(::ArrayW<uint64_t> value);
 
-  /// @brief Method .ctor, addr 0x399eed0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39896e8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x399eed8, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39896f0, size 0x98, virtual false, abstract: false, final false
   inline void _ctor(int32_t bitLength);
 
-  /// @brief Method .ctor, addr 0x399f01c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3989834, size 0x98, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::Digests::KeccakDigest* source);
 
   static inline ::ArrayW<uint64_t> getStaticF_KeccakRoundConstants();
 
-  /// @brief Method get_AlgorithmName, addr 0x399f130, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method get_AlgorithmName, addr 0x3989948, size 0x74, virtual true, abstract: false, final false
   inline ::StringW get_AlgorithmName();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::IDigest"

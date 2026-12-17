@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlSchemaType.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__XmlSchemaAnnotated_def.hpp"
 #include "System/Xml/Schema/zzzz__XmlSchemaContentType_def.hpp"
 #include "System/Xml/Schema/zzzz__XmlSchemaDerivationMethod_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlSchemaType)
 namespace System::Xml::Schema {
 class SchemaElementDecl;
@@ -120,40 +120,40 @@ public:
   /// @brief Field redefined, offset 0x88, size 0x8
   __declspec(property(get = __cordl_internal_get_redefined, put = __cordl_internal_set_redefined)) ::System::Xml::Schema::XmlSchemaType* redefined;
 
-  /// @brief Method GetBuiltInComplexType, addr 0x66a1388, size 0x254, virtual false, abstract: false, final false
+  /// @brief Method GetBuiltInComplexType, addr 0x6688600, size 0x254, virtual false, abstract: false, final false
   static inline ::System::Xml::Schema::XmlSchemaComplexType* GetBuiltInComplexType(::System::Xml::XmlQualifiedName* qualifiedName);
 
-  /// @brief Method GetBuiltInSimpleType, addr 0x66a125c, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method GetBuiltInSimpleType, addr 0x66884d4, size 0xd0, virtual false, abstract: false, final false
   static inline ::System::Xml::Schema::XmlSchemaSimpleType* GetBuiltInSimpleType(::System::Xml::XmlQualifiedName* qualifiedName);
 
-  /// @brief Method GetBuiltInSimpleType, addr 0x66a132c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetBuiltInSimpleType, addr 0x66885a4, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::Xml::Schema::XmlSchemaSimpleType* GetBuiltInSimpleType(::System::Xml::Schema::XmlTypeCode typeCode);
 
-  /// @brief Method IsDerivedFrom, addr 0x66a17d4, size 0x218, virtual false, abstract: false, final false
+  /// @brief Method IsDerivedFrom, addr 0x6688a4c, size 0x218, virtual false, abstract: false, final false
   static inline bool IsDerivedFrom(::System::Xml::Schema::XmlSchemaType* derivedType, ::System::Xml::Schema::XmlSchemaType* baseType, ::System::Xml::Schema::XmlSchemaDerivationMethod except);
 
-  /// @brief Method IsDerivedFromDatatype, addr 0x66a19ec, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method IsDerivedFromDatatype, addr 0x6688c64, size 0xe0, virtual false, abstract: false, final false
   static inline bool IsDerivedFromDatatype(::System::Xml::Schema::XmlSchemaDatatype* derivedDataType, ::System::Xml::Schema::XmlSchemaDatatype* baseDataType,
                                            ::System::Xml::Schema::XmlSchemaDerivationMethod except);
 
   static inline ::System::Xml::Schema::XmlSchemaType* New_ctor();
 
-  /// @brief Method SetBaseSchemaType, addr 0x66a178c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetBaseSchemaType, addr 0x6688a04, size 0x8, virtual false, abstract: false, final false
   inline void SetBaseSchemaType(::System::Xml::Schema::XmlSchemaType* value);
 
-  /// @brief Method SetContentType, addr 0x66a17cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetContentType, addr 0x6688a44, size 0x8, virtual false, abstract: false, final false
   inline void SetContentType(::System::Xml::Schema::XmlSchemaContentType value);
 
-  /// @brief Method SetDatatype, addr 0x66a179c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetDatatype, addr 0x6688a14, size 0x8, virtual false, abstract: false, final false
   inline void SetDatatype(::System::Xml::Schema::XmlSchemaDatatype* value);
 
-  /// @brief Method SetDerivedBy, addr 0x66a1794, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetDerivedBy, addr 0x6688a0c, size 0x8, virtual false, abstract: false, final false
   inline void SetDerivedBy(::System::Xml::Schema::XmlSchemaDerivationMethod value);
 
-  /// @brief Method SetFinalResolved, addr 0x66a1784, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetFinalResolved, addr 0x66889fc, size 0x8, virtual false, abstract: false, final false
   inline void SetFinalResolved(::System::Xml::Schema::XmlSchemaDerivationMethod value);
 
-  /// @brief Method SetQualifiedName, addr 0x66a1778, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method SetQualifiedName, addr 0x66889f0, size 0xc, virtual false, abstract: false, final false
   inline void SetQualifiedName(::System::Xml::XmlQualifiedName* value);
 
   constexpr ::System::Xml::Schema::XmlSchemaType* const& __cordl_internal_get_baseSchemaType() const;
@@ -216,67 +216,67 @@ public:
 
   constexpr void __cordl_internal_set_redefined(::System::Xml::Schema::XmlSchemaType* value);
 
-  /// @brief Method .ctor, addr 0x66a09e8, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6687c60, size 0x70, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_BaseXmlSchemaType, addr 0x66a1604, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BaseXmlSchemaType, addr 0x668887c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaType* get_BaseXmlSchemaType();
 
-  /// @brief Method get_Datatype, addr 0x66a1614, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Datatype, addr 0x668888c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaDatatype* get_Datatype();
 
-  /// @brief Method get_DerivedBy, addr 0x66a160c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DerivedBy, addr 0x6688884, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaDerivationMethod get_DerivedBy();
 
-  /// @brief Method get_ElementDecl, addr 0x66a17a4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_ElementDecl, addr 0x6688a1c, size 0xc, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::SchemaElementDecl* get_ElementDecl();
 
-  /// @brief Method get_Final, addr 0x66a15ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Final, addr 0x6688864, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaDerivationMethod get_Final();
 
-  /// @brief Method get_FinalResolved, addr 0x66a15fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FinalResolved, addr 0x6688874, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaDerivationMethod get_FinalResolved();
 
-  /// @brief Method get_IsMixed, addr 0x66a161c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsMixed, addr 0x6688894, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsMixed();
 
-  /// @brief Method get_Name, addr 0x66a15dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x6688854, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_NameAttribute, addr 0x66a1acc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_NameAttribute, addr 0x6688d44, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_NameAttribute();
 
-  /// @brief Method get_QualifiedName, addr 0x66a0538, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_QualifiedName, addr 0x66877b0, size 0xc, virtual false, abstract: false, final false
   inline ::System::Xml::XmlQualifiedName* get_QualifiedName();
 
-  /// @brief Method get_Redefined, addr 0x66a17bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Redefined, addr 0x6688a34, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaType* get_Redefined();
 
-  /// @brief Method get_SchemaContentType, addr 0x66a1770, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SchemaContentType, addr 0x66889e8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaContentType get_SchemaContentType();
 
-  /// @brief Method get_TypeCode, addr 0x66a1628, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method get_TypeCode, addr 0x66888a0, size 0xcc, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlTypeCode get_TypeCode();
 
-  /// @brief Method get_ValueConverter, addr 0x66a16f4, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method get_ValueConverter, addr 0x668896c, size 0x7c, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlValueConverter* get_ValueConverter();
 
-  /// @brief Method set_ElementDecl, addr 0x66a17b0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_ElementDecl, addr 0x6688a28, size 0xc, virtual false, abstract: false, final false
   inline void set_ElementDecl(::System::Xml::Schema::SchemaElementDecl* value);
 
-  /// @brief Method set_Final, addr 0x66a15f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Final, addr 0x668886c, size 0x8, virtual false, abstract: false, final false
   inline void set_Final(::System::Xml::Schema::XmlSchemaDerivationMethod value);
 
-  /// @brief Method set_IsMixed, addr 0x66a1624, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method set_IsMixed, addr 0x668889c, size 0x4, virtual true, abstract: false, final false
   inline void set_IsMixed(bool value);
 
-  /// @brief Method set_Name, addr 0x66a15e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Name, addr 0x668885c, size 0x8, virtual false, abstract: false, final false
   inline void set_Name(::StringW value);
 
-  /// @brief Method set_NameAttribute, addr 0x66a1ad4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_NameAttribute, addr 0x6688d4c, size 0x8, virtual true, abstract: false, final false
   inline void set_NameAttribute(::StringW value);
 
-  /// @brief Method set_Redefined, addr 0x66a17c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Redefined, addr 0x6688a3c, size 0x8, virtual false, abstract: false, final false
   inline void set_Redefined(::System::Xml::Schema::XmlSchemaType* value);
 
 protected:
@@ -294,7 +294,7 @@ public:
   XmlSchemaType(XmlSchemaType const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11793 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11791 };
 
   /// @brief Field name, offset: 0x50, size: 0x8, def value: None
   ::StringW ___name;

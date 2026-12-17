@@ -10,7 +10,7 @@ inline TValue System::Collections::Generic::CollectionExtensions::GetValueOrDefa
                                                            { "GetValueOrDefault",
                                                              { ::i2c::class_of<TKey>(), ::i2c::class_of<TValue>() },
                                                              { ::i2c::type_of<::System::Collections::Generic::IReadOnlyDictionary_2<TKey, TValue>*>(), ::i2c::type_of<TKey>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TKey>(), ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TKey>(), ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<TValue>(nullptr, ___internal_method, dictionary, key);
 }
 template <typename TKey, typename TValue>
@@ -20,7 +20,7 @@ inline TValue System::Collections::Generic::CollectionExtensions::GetValueOrDefa
                                               { "GetValueOrDefault",
                                                 { ::i2c::class_of<TKey>(), ::i2c::class_of<TValue>() },
                                                 { ::i2c::type_of<::System::Collections::Generic::IReadOnlyDictionary_2<TKey, TValue>*>(), ::i2c::type_of<TKey>(), ::i2c::type_of<TValue>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TKey>(), ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TKey>(), ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<TValue>(nullptr, ___internal_method, dictionary, key, defaultValue);
 }
 // Ctor Parameters []

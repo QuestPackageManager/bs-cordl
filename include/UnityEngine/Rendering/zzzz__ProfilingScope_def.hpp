@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/ProfilingScope.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -35,16 +35,16 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*();
 
-  /// @brief Method Dispose, addr 0x6bc3bcc, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6baae44, size 0x4, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method .ctor, addr 0x6bc3bc8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6baae40, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::BaseCommandBuffer* cmd, ::UnityEngine::Rendering::ProfilingSampler* sampler);
 
-  /// @brief Method .ctor, addr 0x6bc3bc4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6baae3c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::ProfilingSampler* sampler);
 
-  /// @brief Method .ctor, addr 0x6bc3bc0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6baae38, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::ProfilingSampler* sampler);
 
   /// @brief Convert to "::System::IDisposable"
@@ -55,7 +55,7 @@ public:
   constexpr ProfilingScope();
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8928 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8926 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x1 };

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ArcVisibilityTypeSettingsDropdown.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ArcVisibilityType_def.hpp"
 #include "GlobalNamespace/zzzz__ValueDropdownController_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ArcVisibilityTypeSettingsDropdown)
 namespace GlobalNamespace {
 struct ArcVisibilityType;
@@ -30,12 +30,12 @@ namespace GlobalNamespace {
 class CORDL_TYPE ArcVisibilityTypeSettingsDropdown : public ::GlobalNamespace::ValueDropdownController_1<::GlobalNamespace::ArcVisibilityType> {
 public:
   // Declarations
-  /// @brief Method GetNamedValues, addr 0x5e6d81c, size 0x168, virtual true, abstract: false, final false
+  /// @brief Method GetNamedValues, addr 0x5e54a88, size 0x168, virtual true, abstract: false, final false
   inline ::System::Collections::Generic::IReadOnlyList_1<::System::Tuple_2<::GlobalNamespace::ArcVisibilityType, ::StringW>*>* GetNamedValues();
 
   static inline ::GlobalNamespace::ArcVisibilityTypeSettingsDropdown* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5e6d984, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e54bf0, size 0x44, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

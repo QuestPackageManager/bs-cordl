@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatmapObjectSpawnControllerHelpers.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -29,10 +29,10 @@ namespace GlobalNamespace {
 class CORDL_TYPE BeatmapObjectSpawnControllerHelpers : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetMinRelativeNoteJumpSpeedUntilLastBeatmapObject, addr 0x5d1a354, size 0x4d8, virtual false, abstract: false, final false
+  /// @brief Method GetMinRelativeNoteJumpSpeedUntilLastBeatmapObject, addr 0x5d01f74, size 0x4d8, virtual false, abstract: false, final false
   static inline float_t GetMinRelativeNoteJumpSpeedUntilLastBeatmapObject(::GlobalNamespace::IReadonlyBeatmapData* beatmapData);
 
-  /// @brief Method GetNoteJumpValues, addr 0x5d1afd8, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method GetNoteJumpValues, addr 0x5d02bf8, size 0x34, virtual false, abstract: false, final false
   static inline void GetNoteJumpValues(::GlobalNamespace::PlayerSpecificSettings* playerSpecificSettings, float_t defaultNoteJumpStartBeatOffset,
                                        ::by_ref<::GlobalNamespace::BeatmapObjectSpawnMovementData_NoteJumpValueType> noteJumpValueType, ::by_ref<float_t> noteJumpValue);
 

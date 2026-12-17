@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/NativeTypes/XrSpatialBufferEXT.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/XR/OpenXR/NativeTypes/zzzz__XrSpatialBufferTypeEXT_def.hpp"
@@ -38,24 +38,24 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBufferEXT>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBufferEXT>*();
 
-  /// @brief Method Equals, addr 0x6e808ac, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6e67b24, size 0x8c, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x6e805a0, size 0x24, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6e67818, size 0x24, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBufferEXT other);
 
-  /// @brief Method GetHashCode, addr 0x6e80938, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6e67bb0, size 0x80, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method .ctor, addr 0x6e808a0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e67b18, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(uint64_t bufferId, ::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBufferTypeEXT bufferType);
 
   /// [CompilerGenerated]
-  /// @brief Method get_bufferId, addr 0x6e80890, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bufferId, addr 0x6e67b08, size 0x8, virtual false, abstract: false, final false
   inline uint64_t get_bufferId();
 
   /// [CompilerGenerated]
-  /// @brief Method get_bufferType, addr 0x6e80898, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bufferType, addr 0x6e67b10, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBufferTypeEXT get_bufferType();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBufferEXT>"
@@ -70,7 +70,7 @@ public:
   constexpr XrSpatialBufferEXT(uint64_t _bufferId_k__BackingField, ::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBufferTypeEXT _bufferType_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17595 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17593 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

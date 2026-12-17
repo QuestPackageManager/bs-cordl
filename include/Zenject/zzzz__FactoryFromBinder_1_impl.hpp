@@ -288,7 +288,7 @@ inline ::Zenject::ConditionCopyNonLazyBinder* Zenject::FactoryFromBinder_1<TCont
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Zenject::FactoryFromBinder_1<TContract>*>(),
                                                            { "FromResolveGetter", { ::i2c::class_of<TObj>() }, { ::i2c::type_of<::System::Func_2<TObj, TContract>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TObj>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TObj>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::ConditionCopyNonLazyBinder*>(this, ___internal_method, method);
 }
 template <typename TContract>
@@ -297,7 +297,7 @@ inline ::Zenject::ConditionCopyNonLazyBinder* Zenject::FactoryFromBinder_1<TCont
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Zenject::FactoryFromBinder_1<TContract>*>(),
                                               { "FromResolveGetter", { ::i2c::class_of<TObj>() }, { ::i2c::type_of<::System::Object*>(), ::i2c::type_of<::System::Func_2<TObj, TContract>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TObj>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TObj>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::ConditionCopyNonLazyBinder*>(this, ___internal_method, subIdentifier, method);
 }
 template <typename TContract>
@@ -309,7 +309,7 @@ inline ::Zenject::ConditionCopyNonLazyBinder* Zenject::FactoryFromBinder_1<TCont
                                               { "FromResolveGetter",
                                                 { ::i2c::class_of<TObj>() },
                                                 { ::i2c::type_of<::System::Object*>(), ::i2c::type_of<::System::Func_2<TObj, TContract>*>(), ::i2c::type_of<::Zenject::InjectSources>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TObj>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TObj>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::ConditionCopyNonLazyBinder*>(this, ___internal_method, subIdentifier, method, source);
 }
 template <typename TContract> inline ::Zenject::ConditionCopyNonLazyBinder* Zenject::FactoryFromBinder_1<TContract>::FromMethod(::System::Func_2<::Zenject::DiContainer*, TContract>* method) {
@@ -323,7 +323,7 @@ template <typename TSubFactory>
 inline ::Zenject::ArgConditionCopyNonLazyBinder* Zenject::FactoryFromBinder_1<TContract>::FromFactory() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Zenject::FactoryFromBinder_1<TContract>*>(), { "FromFactory", { ::i2c::class_of<TSubFactory>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSubFactory>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSubFactory>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::ArgConditionCopyNonLazyBinder*>(this, ___internal_method);
 }
 template <typename TContract> inline ::Zenject::FactorySubContainerBinder_1<TContract>* Zenject::FactoryFromBinder_1<TContract>::FromSubContainerResolve() {

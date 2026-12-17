@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/Features/Interactions/AndroidMouseInteractionProfile.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/zzzz__InputDevice_def.hpp"
 #include "UnityEngine/XR/OpenXR/Features/zzzz__OpenXRInteractionFeature_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(AndroidMouseInteractionProfile)
@@ -63,7 +63,7 @@ public:
   /// @brief Convert operator to "::UnityEngine::InputSystem::LowLevel::IInputStateTypeInfo"
   constexpr operator ::UnityEngine::InputSystem::LowLevel::IInputStateTypeInfo*();
 
-  /// @brief Method get_format, addr 0x6e8b244, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method get_format, addr 0x6e724bc, size 0xc, virtual true, abstract: false, final true
   inline ::UnityEngine::InputSystem::Utilities::FourCC get_format();
 
   /// @brief Convert to "::UnityEngine::InputSystem::LowLevel::IInputStateTypeInfo"
@@ -79,7 +79,7 @@ public:
   constexpr AndroidMouseInteractionProfile_AndroidMouseInteractionState(bool click, bool secondaryClick, bool tertiaryClick, ::UnityEngine::Vector2 scroll) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17663 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17661 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x48 };
@@ -155,7 +155,7 @@ public:
 
   __declspec(property(get = get_tertiaryClick, put = set_tertiaryClick)) ::UnityEngine::InputSystem::Controls::ButtonControl* tertiaryClick;
 
-  /// @brief Method FinishSetup, addr 0x6e8b290, size 0x10c, virtual true, abstract: false, final false
+  /// @brief Method FinishSetup, addr 0x6e72508, size 0x10c, virtual true, abstract: false, final false
   inline void FinishSetup();
 
   static inline ::UnityEngine::XR::OpenXR::Features::Interactions::AndroidMouseInteractionProfile_AndroidMouseInteraction* New_ctor();
@@ -184,39 +184,39 @@ public:
 
   constexpr void __cordl_internal_set__tertiaryClick_k__BackingField(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
-  /// @brief Method .ctor, addr 0x6e8b39c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e72614, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_click, addr 0x6e8b250, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_click, addr 0x6e724c8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_click();
 
   /// [CompilerGenerated]
-  /// @brief Method get_scroll, addr 0x6e8b280, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_scroll, addr 0x6e724f8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::Vector2Control* get_scroll();
 
   /// [CompilerGenerated]
-  /// @brief Method get_secondaryClick, addr 0x6e8b260, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_secondaryClick, addr 0x6e724d8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_secondaryClick();
 
   /// [CompilerGenerated]
-  /// @brief Method get_tertiaryClick, addr 0x6e8b270, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_tertiaryClick, addr 0x6e724e8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_tertiaryClick();
 
   /// [CompilerGenerated]
-  /// @brief Method set_click, addr 0x6e8b258, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_click, addr 0x6e724d0, size 0x8, virtual false, abstract: false, final false
   inline void set_click(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_scroll, addr 0x6e8b288, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_scroll, addr 0x6e72500, size 0x8, virtual false, abstract: false, final false
   inline void set_scroll(::UnityEngine::InputSystem::Controls::Vector2Control* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_secondaryClick, addr 0x6e8b268, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_secondaryClick, addr 0x6e724e0, size 0x8, virtual false, abstract: false, final false
   inline void set_secondaryClick(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_tertiaryClick, addr 0x6e8b278, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_tertiaryClick, addr 0x6e724f0, size 0x8, virtual false, abstract: false, final false
   inline void set_tertiaryClick(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
 protected:
@@ -234,7 +234,7 @@ public:
   AndroidMouseInteractionProfile_AndroidMouseInteraction(AndroidMouseInteractionProfile_AndroidMouseInteraction const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17664 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17662 };
 
   /// [CompilerGenerated]
   /// @brief Field <click>k__BackingField, offset: 0x188, size: 0x8, def value: None
@@ -277,27 +277,27 @@ public:
 
   using AndroidMouseInteractionState = ::UnityEngine::XR::OpenXR::Features::Interactions::AndroidMouseInteractionProfile_AndroidMouseInteractionState;
 
-  /// @brief Method GetDeviceLayoutName, addr 0x6e8a85c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method GetDeviceLayoutName, addr 0x6e71ad4, size 0x44, virtual true, abstract: false, final false
   inline ::StringW GetDeviceLayoutName();
 
-  /// @brief Method GetInteractionProfileType, addr 0x6e8a8a0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetInteractionProfileType, addr 0x6e71b18, size 0x8, virtual true, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_InteractionProfileType GetInteractionProfileType();
 
   static inline ::UnityEngine::XR::OpenXR::Features::Interactions::AndroidMouseInteractionProfile* New_ctor();
 
-  /// @brief Method OnInstanceCreate, addr 0x6e8a638, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method OnInstanceCreate, addr 0x6e718b0, size 0x6c, virtual true, abstract: false, final false
   inline bool OnInstanceCreate(uint64_t instance);
 
-  /// @brief Method RegisterActionMapsWithRuntime, addr 0x6e8a8a8, size 0x940, virtual true, abstract: false, final false
+  /// @brief Method RegisterActionMapsWithRuntime, addr 0x6e71b20, size 0x940, virtual true, abstract: false, final false
   inline void RegisterActionMapsWithRuntime();
 
-  /// @brief Method RegisterDeviceLayout, addr 0x6e8a6a4, size 0x148, virtual true, abstract: false, final false
+  /// @brief Method RegisterDeviceLayout, addr 0x6e7191c, size 0x148, virtual true, abstract: false, final false
   inline void RegisterDeviceLayout();
 
-  /// @brief Method UnregisterDeviceLayout, addr 0x6e8a7ec, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method UnregisterDeviceLayout, addr 0x6e71a64, size 0x70, virtual true, abstract: false, final false
   inline void UnregisterDeviceLayout();
 
-  /// @brief Method .ctor, addr 0x6e8b1e8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e72460, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -315,7 +315,7 @@ public:
   AndroidMouseInteractionProfile(AndroidMouseInteractionProfile const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17665 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17663 };
 
   /// @brief Field aimPath offset 0xffffffff size 0x8
   static constexpr ::ConstString aimPath{ u"/input/aim/pose" };

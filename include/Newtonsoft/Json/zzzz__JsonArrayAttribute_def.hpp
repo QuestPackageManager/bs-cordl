@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/JsonArrayAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/zzzz__JsonContainerAttribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(JsonArrayAttribute)
 // Forward declare root types
 namespace Newtonsoft::Json {
@@ -39,20 +39,20 @@ public:
 
   constexpr void __cordl_internal_set__allowNullItems(bool value);
 
-  /// @brief Method .ctor, addr 0x61299f4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6110c60, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x61299fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6110c68, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(bool allowNullItems);
 
   /// [NullableContext(1)]
-  /// @brief Method .ctor, addr 0x6129a04, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6110c70, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW id);
 
-  /// @brief Method get_AllowNullItems, addr 0x61299e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AllowNullItems, addr 0x6110c50, size 0x8, virtual false, abstract: false, final false
   inline bool get_AllowNullItems();
 
-  /// @brief Method set_AllowNullItems, addr 0x61299ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_AllowNullItems, addr 0x6110c58, size 0x8, virtual false, abstract: false, final false
   inline void set_AllowNullItems(bool value);
 
 protected:
@@ -70,7 +70,7 @@ public:
   JsonArrayAttribute(JsonArrayAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13491 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13489 };
 
   /// @brief Field _allowNullItems, offset: 0x68, size: 0x1, def value: None
   bool ____allowNullItems;

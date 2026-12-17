@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ContactPoint.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__EntityId_def.hpp"
@@ -43,26 +43,26 @@ public:
 
   __declspec(property(get = get_thisCollider)) ::UnityW<::UnityEngine::Collider> thisCollider;
 
-  /// @brief Method .ctor, addr 0x701ae38, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70020bc, size 0x30, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Vector3 point, ::UnityEngine::Vector3 normal, ::UnityEngine::Vector3 impulse, float_t separation, ::UnityEngine::EntityId thisEntityId,
                     ::UnityEngine::EntityId otherEntityId);
 
-  /// @brief Method get_impulse, addr 0x701ac24, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_impulse, addr 0x7001ea8, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_impulse();
 
-  /// @brief Method get_normal, addr 0x701ac18, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_normal, addr 0x7001e9c, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_normal();
 
-  /// @brief Method get_otherCollider, addr 0x701add4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_otherCollider, addr 0x7002058, size 0x5c, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Collider> get_otherCollider();
 
-  /// @brief Method get_point, addr 0x701ac0c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_point, addr 0x7001e90, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_point();
 
-  /// @brief Method get_separation, addr 0x701ae30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_separation, addr 0x70020b4, size 0x8, virtual false, abstract: false, final false
   inline float_t get_separation();
 
-  /// @brief Method get_thisCollider, addr 0x701ac30, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_thisCollider, addr 0x7001eb4, size 0x5c, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Collider> get_thisCollider();
 
   // Ctor Parameters []
@@ -77,7 +77,7 @@ public:
                          ::UnityEngine::EntityId m_OtherColliderEntityId, float_t m_Separation) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19063 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19061 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };

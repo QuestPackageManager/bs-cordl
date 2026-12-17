@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/DBNull.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(DBNull)
@@ -61,71 +61,71 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*() noexcept;
 
-  /// @brief Method GetObjectData, addr 0x607b7ec, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method GetObjectData, addr 0x6062a58, size 0x10, virtual true, abstract: false, final true
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method GetTypeCode, addr 0x607b824, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method GetTypeCode, addr 0x6062a90, size 0x8, virtual true, abstract: false, final true
   inline ::System::TypeCode GetTypeCode();
 
   static inline ::System::DBNull* New_ctor();
 
   static inline ::System::DBNull* New_ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method System.IConvertible.ToBoolean, addr 0x607b82c, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToBoolean, addr 0x6062a98, size 0x4c, virtual true, abstract: false, final true
   inline bool System_IConvertible_ToBoolean(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToByte, addr 0x607b910, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToByte, addr 0x6062b7c, size 0x4c, virtual true, abstract: false, final true
   inline uint8_t System_IConvertible_ToByte(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToChar, addr 0x607b878, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToChar, addr 0x6062ae4, size 0x4c, virtual true, abstract: false, final true
   inline char16_t System_IConvertible_ToChar(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToDateTime, addr 0x607bc08, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToDateTime, addr 0x6062e74, size 0x4c, virtual true, abstract: false, final true
   inline ::System::DateTime System_IConvertible_ToDateTime(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToDecimal, addr 0x607bbbc, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToDecimal, addr 0x6062e28, size 0x4c, virtual true, abstract: false, final true
   inline ::System::Decimal System_IConvertible_ToDecimal(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToDouble, addr 0x607bb70, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToDouble, addr 0x6062ddc, size 0x4c, virtual true, abstract: false, final true
   inline double_t System_IConvertible_ToDouble(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToInt16, addr 0x607b95c, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToInt16, addr 0x6062bc8, size 0x4c, virtual true, abstract: false, final true
   inline int16_t System_IConvertible_ToInt16(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToInt32, addr 0x607b9f4, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToInt32, addr 0x6062c60, size 0x4c, virtual true, abstract: false, final true
   inline int32_t System_IConvertible_ToInt32(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToInt64, addr 0x607ba8c, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToInt64, addr 0x6062cf8, size 0x4c, virtual true, abstract: false, final true
   inline int64_t System_IConvertible_ToInt64(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToSByte, addr 0x607b8c4, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToSByte, addr 0x6062b30, size 0x4c, virtual true, abstract: false, final true
   inline int8_t System_IConvertible_ToSByte(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToSingle, addr 0x607bb24, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToSingle, addr 0x6062d90, size 0x4c, virtual true, abstract: false, final true
   inline float_t System_IConvertible_ToSingle(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToType, addr 0x607bc54, size 0x74, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToType, addr 0x6062ec0, size 0x74, virtual true, abstract: false, final true
   inline ::System::Object* System_IConvertible_ToType(::System::Type* type, ::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToUInt16, addr 0x607b9a8, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToUInt16, addr 0x6062c14, size 0x4c, virtual true, abstract: false, final true
   inline uint16_t System_IConvertible_ToUInt16(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToUInt32, addr 0x607ba40, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToUInt32, addr 0x6062cac, size 0x4c, virtual true, abstract: false, final true
   inline uint32_t System_IConvertible_ToUInt32(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToUInt64, addr 0x607bad8, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToUInt64, addr 0x6062d44, size 0x4c, virtual true, abstract: false, final true
   inline uint64_t System_IConvertible_ToUInt64(::System::IFormatProvider* provider);
 
-  /// @brief Method ToString, addr 0x607b7fc, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6062a68, size 0x14, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method ToString, addr 0x607b810, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method ToString, addr 0x6062a7c, size 0x14, virtual true, abstract: false, final true
   inline ::StringW ToString(::System::IFormatProvider* provider);
 
-  /// @brief Method .ctor, addr 0x607b79c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6062a08, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x607b7a0, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6062a0c, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
   static inline ::System::DBNull* getStaticF_Value();

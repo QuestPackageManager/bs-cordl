@@ -132,7 +132,7 @@ inline void GlobalNamespace::OVRTaskBuilder_1<T>::AwaitOnCompleted(::by_ref<TAwa
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::OVRTaskBuilder_1<T>>(), { "AwaitOnCompleted",
                                                                                                            { ::i2c::class_of<TAwaiter>(), ::i2c::class_of<TStateMachine>() },
                                                                                                            { ::i2c::type_of<::by_ref<TAwaiter>>(), ::i2c::type_of<::by_ref<TStateMachine>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TAwaiter>(), ::i2c::class_of<TStateMachine>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TAwaiter>(), ::i2c::class_of<TStateMachine>() }));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method, awaiter, stateMachine);
 }
 template <typename T>
@@ -144,7 +144,7 @@ inline void GlobalNamespace::OVRTaskBuilder_1<T>::AwaitUnsafeOnCompleted(::by_re
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::OVRTaskBuilder_1<T>>(), { "AwaitUnsafeOnCompleted",
                                                                                                            { ::i2c::class_of<TAwaiter>(), ::i2c::class_of<TStateMachine>() },
                                                                                                            { ::i2c::type_of<::by_ref<TAwaiter>>(), ::i2c::type_of<::by_ref<TStateMachine>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TAwaiter>(), ::i2c::class_of<TStateMachine>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TAwaiter>(), ::i2c::class_of<TStateMachine>() }));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method, awaiter, stateMachine);
 }
 template <typename T>
@@ -154,7 +154,7 @@ inline void GlobalNamespace::OVRTaskBuilder_1<T>::Start(::by_ref<TStateMachine> 
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::GlobalNamespace::OVRTaskBuilder_1<T>>(), { "Start", { ::i2c::class_of<TStateMachine>() }, { ::i2c::type_of<::by_ref<TStateMachine>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TStateMachine>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TStateMachine>() }));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method, stateMachine);
 }
 template <typename T> inline ::GlobalNamespace::OVRTaskBuilder_1<T> GlobalNamespace::OVRTaskBuilder_1<T>::Create() {
@@ -167,7 +167,7 @@ template <typename TStateMachine>
 inline ::GlobalNamespace::OVRTaskBuilder_1_PooledStateMachine<T>* GlobalNamespace::OVRTaskBuilder_1<T>::GetPooledStateMachine() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::OVRTaskBuilder_1<T>>(), { "GetPooledStateMachine", { ::i2c::class_of<TStateMachine>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TStateMachine>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TStateMachine>() }));
   return ::cordl_internals::RunMethodRethrow<::GlobalNamespace::OVRTaskBuilder_1_PooledStateMachine<T>*>(*this, ___internal_method);
 }
 template <typename T> inline void GlobalNamespace::OVRTaskBuilder_1<T>::SetException(::System::Exception* exception) {

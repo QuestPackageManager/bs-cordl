@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/MaterialPropertyValue.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__MaterialPropertyValueType_def.hpp"
 #include "UnityEngine/zzzz__Vector4_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -43,31 +43,31 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::UIElements::MaterialPropertyValue>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::UIElements::MaterialPropertyValue>*();
 
-  /// @brief Method Equals, addr 0x7144b64, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x712bde8, size 0x94, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x7144a68, size 0xfc, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x712bcec, size 0xfc, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::UIElements::MaterialPropertyValue other);
 
-  /// @brief Method GetColor, addr 0x7144098, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GetColor, addr 0x712b31c, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color GetColor();
 
-  /// @brief Method GetFloat, addr 0x7144084, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetFloat, addr 0x712b308, size 0x8, virtual false, abstract: false, final false
   inline float_t GetFloat();
 
-  /// @brief Method GetHashCode, addr 0x7144480, size 0x14c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x712b704, size 0x14c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetVector, addr 0x714408c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GetVector, addr 0x712b310, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector4 GetVector();
 
-  /// @brief Method ToString, addr 0x714479c, size 0x180, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x712ba20, size 0x180, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::UIElements::MaterialPropertyValue>"
   constexpr ::System::IEquatable_1<::UnityEngine::UIElements::MaterialPropertyValue>* i___System__IEquatable_1___UnityEngine__UIElements__MaterialPropertyValue_();
 
-  /// @brief Method op_Inequality, addr 0x7144240, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x712b4c4, size 0x34, virtual false, abstract: false, final false
   static inline bool op_Inequality(::UnityEngine::UIElements::MaterialPropertyValue lhs, ::UnityEngine::UIElements::MaterialPropertyValue rhs);
 
   // Ctor Parameters []

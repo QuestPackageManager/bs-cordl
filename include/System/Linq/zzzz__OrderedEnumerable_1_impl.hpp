@@ -185,7 +185,7 @@ System::Linq::OrderedEnumerable_1<TElement>::System_Linq_IOrderedEnumerable_TEle
                                        { "System.Linq.IOrderedEnumerable<TElement>.CreateOrderedEnumerable",
                                          { ::i2c::class_of<TKey>() },
                                          { ::i2c::type_of<::System::Func_2<TElement, TKey>*>(), ::i2c::type_of<::System::Collections::Generic::IComparer_1<TKey>*>(), ::i2c::type_of<bool>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TKey>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TKey>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Linq::IOrderedEnumerable_1<TElement>*>(this, ___internal_method, keySelector, comparer, descending);
 }
 template <typename TElement> inline void System::Linq::OrderedEnumerable_1<TElement>::_ctor() {

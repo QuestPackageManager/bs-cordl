@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Net/NetworkInformation/SystemGatewayIPAddressInformation.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/NetworkInformation/zzzz__GatewayIPAddressInformation_def.hpp"
@@ -33,7 +33,7 @@ public:
 
   static inline ::System::Net::NetworkInformation::SystemGatewayIPAddressInformation* New_ctor(::System::Net::IPAddress* address);
 
-  /// @brief Method ToGatewayIpAddressInformationCollection, addr 0x67b77bc, size 0x2ac, virtual false, abstract: false, final false
+  /// @brief Method ToGatewayIpAddressInformationCollection, addr 0x679ea34, size 0x2ac, virtual false, abstract: false, final false
   static inline ::System::Net::NetworkInformation::GatewayIPAddressInformationCollection* ToGatewayIpAddressInformationCollection(::System::Net::NetworkInformation::IPAddressCollection* addresses);
 
   constexpr ::System::Net::IPAddress* const& __cordl_internal_get_address() const;
@@ -42,7 +42,7 @@ public:
 
   constexpr void __cordl_internal_set_address(::System::Net::IPAddress* value);
 
-  /// @brief Method .ctor, addr 0x67b77b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x679ea2c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Net::IPAddress* address);
 
 protected:
@@ -60,7 +60,7 @@ public:
   SystemGatewayIPAddressInformation(SystemGatewayIPAddressInformation const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12620 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12618 };
 
   /// @brief Field address, offset: 0x10, size: 0x8, def value: None
   ::System::Net::IPAddress* ___address;

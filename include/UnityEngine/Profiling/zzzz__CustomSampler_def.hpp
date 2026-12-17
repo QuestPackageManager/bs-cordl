@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Profiling/CustomSampler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/Profiling/zzzz__Sampler_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(CustomSampler)
 namespace System {
 struct IntPtr;
@@ -32,7 +32,7 @@ namespace UnityEngine::Profiling {
 class CORDL_TYPE CustomSampler_BindingsMarshaller : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method ConvertToNative, addr 0x6f94ce4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method ConvertToNative, addr 0x6f7bf68, size 0x14, virtual false, abstract: false, final false
   static inline ::System::IntPtr ConvertToNative(::UnityEngine::Profiling::CustomSampler* customSampler);
 
 protected:
@@ -50,7 +50,7 @@ public:
   CustomSampler_BindingsMarshaller(CustomSampler_BindingsMarshaller const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10027 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10025 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -73,17 +73,17 @@ public:
   /// @brief Field s_InvalidCustomSampler, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_InvalidCustomSampler, put = setStaticF_s_InvalidCustomSampler)) ::UnityEngine::Profiling::CustomSampler* s_InvalidCustomSampler;
 
-  /// @brief Method Create, addr 0x6f94bd8, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x6f7be5c, size 0xb0, virtual false, abstract: false, final false
   static inline ::UnityEngine::Profiling::CustomSampler* Create(::StringW name, bool collectGpuData);
 
   static inline ::UnityEngine::Profiling::CustomSampler* New_ctor();
 
   static inline ::UnityEngine::Profiling::CustomSampler* New_ctor(::System::IntPtr ptr);
 
-  /// @brief Method .ctor, addr 0x6f94b1c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f7bda0, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6f94b74, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f7bdf8, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr ptr);
 
   static inline ::UnityEngine::Profiling::CustomSampler* getStaticF_s_InvalidCustomSampler();
@@ -105,7 +105,7 @@ public:
   CustomSampler(CustomSampler const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10028 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10026 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

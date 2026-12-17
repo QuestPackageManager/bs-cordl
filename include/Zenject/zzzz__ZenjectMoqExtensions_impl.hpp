@@ -13,7 +13,7 @@ inline ::Zenject::ScopeConcreteIdArgConditionCopyNonLazyBinder* Zenject::Zenject
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::Zenject::ZenjectMoqExtensions*>(), { "FromMock", { ::i2c::class_of<TContract>() }, { ::i2c::type_of<::Zenject::FromBinderGeneric_1<TContract>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContract>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContract>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::ScopeConcreteIdArgConditionCopyNonLazyBinder*>(nullptr, ___internal_method, binder);
 }
 template <typename TContract>
@@ -22,7 +22,7 @@ inline ::Zenject::ConditionCopyNonLazyBinder* Zenject::ZenjectMoqExtensions::Fro
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::Zenject::ZenjectMoqExtensions*>(), { "FromMock", { ::i2c::class_of<TContract>() }, { ::i2c::type_of<::Zenject::FactoryFromBinder_1<TContract>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContract>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContract>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::ConditionCopyNonLazyBinder*>(nullptr, ___internal_method, binder);
 }
 // Ctor Parameters []

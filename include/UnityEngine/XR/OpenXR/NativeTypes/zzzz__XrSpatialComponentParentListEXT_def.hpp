@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/NativeTypes/XrSpatialComponentParentListEXT.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/XR/OpenXR/NativeTypes/zzzz__XrStructureType_def.hpp"
@@ -39,38 +39,38 @@ public:
 
   __declspec(property(get = get_type)) ::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType type;
 
-  /// @brief Method .ctor, addr 0x6e80298, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e67510, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(void* next, uint32_t parentCount, uint64_t* parents);
 
-  /// @brief Method .ctor, addr 0x6e802d0, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e67548, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(void* next, ::Unity::Collections::NativeArray_1<uint64_t> parents);
 
-  /// @brief Method .ctor, addr 0x6e803ac, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e67624, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(void* next, ::Unity::Collections::NativeArray_1_ReadOnly<uint64_t> parents);
 
-  /// @brief Method .ctor, addr 0x6e802b4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e6752c, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(uint32_t parentCount, uint64_t* parents);
 
-  /// @brief Method .ctor, addr 0x6e80344, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e675bc, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Collections::NativeArray_1<uint64_t> parents);
 
-  /// @brief Method .ctor, addr 0x6e80434, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e676ac, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Collections::NativeArray_1_ReadOnly<uint64_t> parents);
 
   /// [CompilerGenerated]
-  /// @brief Method get_next, addr 0x6e80280, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_next, addr 0x6e674f8, size 0x8, virtual false, abstract: false, final false
   inline void* get_next();
 
   /// [CompilerGenerated]
-  /// @brief Method get_parentCount, addr 0x6e80288, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_parentCount, addr 0x6e67500, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_parentCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_parents, addr 0x6e80290, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_parents, addr 0x6e67508, size 0x8, virtual false, abstract: false, final false
   inline uint64_t* get_parents();
 
   /// [CompilerGenerated]
-  /// @brief Method get_type, addr 0x6e80278, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_type, addr 0x6e674f0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType get_type();
 
   // Ctor Parameters []
@@ -84,7 +84,7 @@ public:
                                             uint64_t* _parents_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17589 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17587 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };

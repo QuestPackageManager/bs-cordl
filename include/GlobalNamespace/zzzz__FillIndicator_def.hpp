@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/FillIndicator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -45,13 +45,13 @@ public:
 
   constexpr void __cordl_internal_set__image(::UnityW<::UnityEngine::UI::Image> value);
 
-  /// @brief Method .ctor, addr 0x5d7780c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d5f0d0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_fillAmount, addr 0x5d777f4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_fillAmount, addr 0x5d5f0b8, size 0x18, virtual false, abstract: false, final false
   inline float_t get_fillAmount();
 
-  /// @brief Method set_fillAmount, addr 0x5d776d0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_fillAmount, addr 0x5d5ef94, size 0x44, virtual false, abstract: false, final false
   inline void set_fillAmount(float_t value);
 
 protected:

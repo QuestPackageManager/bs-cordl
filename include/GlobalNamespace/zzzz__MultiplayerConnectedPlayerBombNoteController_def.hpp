@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerConnectedPlayerBombNoteController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__MultiplayerConnectedPlayerNoteController_def.hpp"
@@ -36,7 +36,7 @@ public:
   // Declarations
   static inline ::GlobalNamespace::MultiplayerConnectedPlayerBombNoteController_Pool* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5e160e8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dfd258, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -71,12 +71,12 @@ public:
   // Declarations
   using Pool = ::GlobalNamespace::MultiplayerConnectedPlayerBombNoteController_Pool;
 
-  /// @brief Method Init, addr 0x5e123f0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5df9560, size 0x18, virtual false, abstract: false, final false
   inline void Init(::GlobalNamespace::NoteData* noteData, /* [IsReadOnly] */ ::by_ref<::GlobalNamespace::NoteSpawnData const> noteSpawnData);
 
   static inline ::GlobalNamespace::MultiplayerConnectedPlayerBombNoteController* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5e160d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dfd248, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/XmlStreamNodeWriter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/zzzz__XmlNodeWriter_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(XmlStreamNodeWriter)
 namespace System::IO {
@@ -55,69 +55,69 @@ public:
   /// @brief Field stream, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_stream, put = __cordl_internal_set_stream)) ::System::IO::Stream* stream;
 
-  /// @brief Method Advance, addr 0x658eb6c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Advance, addr 0x6575de4, size 0x10, virtual false, abstract: false, final false
   inline void Advance(int32_t count);
 
-  /// @brief Method Close, addr 0x658f4a0, size 0x34, virtual true, abstract: false, final false
+  /// @brief Method Close, addr 0x6576718, size 0x34, virtual true, abstract: false, final false
   inline void Close();
 
-  /// @brief Method EnsureByte, addr 0x658eb7c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method EnsureByte, addr 0x6575df4, size 0x20, virtual false, abstract: false, final false
   inline void EnsureByte();
 
-  /// @brief Method Flush, addr 0x658f468, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method Flush, addr 0x65766e0, size 0x38, virtual true, abstract: false, final false
   inline void Flush();
 
-  /// @brief Method FlushBuffer, addr 0x658f428, size 0x40, virtual true, abstract: false, final false
+  /// @brief Method FlushBuffer, addr 0x65766a0, size 0x40, virtual true, abstract: false, final false
   inline void FlushBuffer();
 
-  /// @brief Method GetBuffer, addr 0x658eb20, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method GetBuffer, addr 0x6575d98, size 0x4c, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetBuffer(int32_t count, ::by_ref<int32_t> offset);
 
   static inline ::System::Xml::XmlStreamNodeWriter* New_ctor();
 
-  /// @brief Method SetOutput, addr 0x658eac4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method SetOutput, addr 0x6575d3c, size 0x18, virtual false, abstract: false, final false
   inline void SetOutput(::System::IO::Stream* stream, bool ownsStream, ::System::Text::Encoding* encoding);
 
-  /// @brief Method UnsafeGetUTF8Chars, addr 0x658f128, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method UnsafeGetUTF8Chars, addr 0x65763a0, size 0x10c, virtual false, abstract: false, final false
   inline int32_t UnsafeGetUTF8Chars(char16_t* chars, int32_t charCount, ::ArrayW<uint8_t> buffer, int32_t offset);
 
-  /// @brief Method UnsafeGetUTF8Length, addr 0x658f398, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method UnsafeGetUTF8Length, addr 0x6576610, size 0x90, virtual false, abstract: false, final false
   inline int32_t UnsafeGetUTF8Length(char16_t* chars, int32_t charCount);
 
-  /// @brief Method UnsafeGetUnicodeChars, addr 0x658f32c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method UnsafeGetUnicodeChars, addr 0x65765a4, size 0x6c, virtual false, abstract: false, final false
   inline int32_t UnsafeGetUnicodeChars(char16_t* chars, int32_t charCount, ::ArrayW<uint8_t> buffer, int32_t offset);
 
-  /// @brief Method UnsafeWriteBytes, addr 0x658ed70, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method UnsafeWriteBytes, addr 0x6575fe8, size 0x120, virtual false, abstract: false, final false
   inline void UnsafeWriteBytes(uint8_t* bytes, int32_t byteCount);
 
-  /// @brief Method UnsafeWriteUTF8Chars, addr 0x658ef34, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method UnsafeWriteUTF8Chars, addr 0x65761ac, size 0x108, virtual false, abstract: false, final false
   inline void UnsafeWriteUTF8Chars(char16_t* chars, int32_t charCount);
 
-  /// @brief Method UnsafeWriteUnicodeChars, addr 0x658f234, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method UnsafeWriteUnicodeChars, addr 0x65764ac, size 0xf8, virtual false, abstract: false, final false
   inline void UnsafeWriteUnicodeChars(char16_t* chars, int32_t charCount);
 
-  /// @brief Method WriteByte, addr 0x658eb9c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method WriteByte, addr 0x6575e14, size 0x6c, virtual false, abstract: false, final false
   inline void WriteByte(uint8_t b);
 
-  /// @brief Method WriteByte, addr 0x658ec08, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method WriteByte, addr 0x6575e80, size 0x4, virtual false, abstract: false, final false
   inline void WriteByte(char16_t ch);
 
-  /// @brief Method WriteBytes, addr 0x658ec0c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method WriteBytes, addr 0x6575e84, size 0x98, virtual false, abstract: false, final false
   inline void WriteBytes(uint8_t b1, uint8_t b2);
 
-  /// @brief Method WriteBytes, addr 0x658eca8, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method WriteBytes, addr 0x6575f20, size 0xc8, virtual false, abstract: false, final false
   inline void WriteBytes(::ArrayW<uint8_t> byteBuffer, int32_t byteOffset, int32_t byteCount);
 
-  /// @brief Method WriteBytes, addr 0x658eca4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method WriteBytes, addr 0x6575f1c, size 0x4, virtual false, abstract: false, final false
   inline void WriteBytes(char16_t ch1, char16_t ch2);
 
-  /// @brief Method WriteUTF8Char, addr 0x658ee90, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method WriteUTF8Char, addr 0x6576108, size 0xa4, virtual false, abstract: false, final false
   inline void WriteUTF8Char(int32_t ch);
 
-  /// @brief Method WriteUTF8Chars, addr 0x658f03c, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method WriteUTF8Chars, addr 0x65762b4, size 0xc8, virtual false, abstract: false, final false
   inline void WriteUTF8Chars(::ArrayW<uint8_t> chars, int32_t charOffset, int32_t charCount);
 
-  /// @brief Method WriteUTF8Chars, addr 0x658f104, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method WriteUTF8Chars, addr 0x657637c, size 0x24, virtual false, abstract: false, final false
   inline void WriteUTF8Chars(::StringW value);
 
   constexpr ::ArrayW<uint8_t> const& __cordl_internal_get_buffer() const;
@@ -150,18 +150,18 @@ public:
 
   constexpr void __cordl_internal_set_stream(::System::IO::Stream* value);
 
-  /// @brief Method .ctor, addr 0x658ea34, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6575cac, size 0x90, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Text::UTF8Encoding* getStaticF_UTF8Encoding();
 
-  /// @brief Method get_BufferOffset, addr 0x658eae4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BufferOffset, addr 0x6575d5c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_BufferOffset();
 
-  /// @brief Method get_Position, addr 0x658eaec, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method get_Position, addr 0x6575d64, size 0x34, virtual false, abstract: false, final false
   inline int32_t get_Position();
 
-  /// @brief Method get_StreamBuffer, addr 0x658eadc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_StreamBuffer, addr 0x6575d54, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> get_StreamBuffer();
 
   static inline void setStaticF_UTF8Encoding(::System::Text::UTF8Encoding* value);
@@ -181,7 +181,7 @@ public:
   XmlStreamNodeWriter(XmlStreamNodeWriter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16411 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16409 };
 
   /// @brief Field stream, offset: 0x10, size: 0x8, def value: None
   ::System::IO::Stream* ___stream;

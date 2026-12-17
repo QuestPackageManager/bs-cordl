@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/CameraHistoryItem.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__ContextItem_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CameraHistoryItem)
 namespace UnityEngine::Rendering {
@@ -41,28 +41,28 @@ public:
 
   __declspec(property(get = get_storage)) ::UnityEngine::Rendering::BufferedRTHandleSystem* storage;
 
-  /// @brief Method AllocHistoryFrameRT, addr 0x6ba0414, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method AllocHistoryFrameRT, addr 0x6b8768c, size 0x48, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RTHandle* AllocHistoryFrameRT(int32_t id, int32_t count, ::by_ref<::UnityEngine::RenderTextureDescriptor> desc, ::UnityEngine::FilterMode filterMode,
                                                                  ::StringW name);
 
-  /// @brief Method AllocHistoryFrameRT, addr 0x6ba0408, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method AllocHistoryFrameRT, addr 0x6b87680, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RTHandle* AllocHistoryFrameRT(int32_t id, int32_t count, ::by_ref<::UnityEngine::RenderTextureDescriptor> desc, ::StringW name);
 
-  /// @brief Method GetCurrentFrameRT, addr 0x6ba045c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method GetCurrentFrameRT, addr 0x6b876d4, size 0x1c, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RTHandle* GetCurrentFrameRT(int32_t id);
 
-  /// @brief Method GetPreviousFrameRT, addr 0x6ba0490, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method GetPreviousFrameRT, addr 0x6b87708, size 0x1c, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RTHandle* GetPreviousFrameRT(int32_t id);
 
-  /// @brief Method MakeId, addr 0x6ba03f8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method MakeId, addr 0x6b87670, size 0x10, virtual false, abstract: false, final false
   inline int32_t MakeId(uint32_t index);
 
   static inline ::UnityEngine::Rendering::CameraHistoryItem* New_ctor();
 
-  /// @brief Method OnCreate, addr 0x6ba03e4, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method OnCreate, addr 0x6b8765c, size 0xc, virtual true, abstract: false, final false
   inline void OnCreate(::UnityEngine::Rendering::BufferedRTHandleSystem* owner, uint32_t typeId);
 
-  /// @brief Method ReleaseHistoryFrameRT, addr 0x6ba0478, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method ReleaseHistoryFrameRT, addr 0x6b876f0, size 0x18, virtual false, abstract: false, final false
   inline void ReleaseHistoryFrameRT(int32_t id);
 
   constexpr uint32_t const& __cordl_internal_get_m_TypeId() const;
@@ -77,10 +77,10 @@ public:
 
   constexpr void __cordl_internal_set_m_owner(::UnityEngine::Rendering::BufferedRTHandleSystem* value);
 
-  /// @brief Method .ctor, addr 0x6ba04ac, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b87724, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_storage, addr 0x6ba03f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_storage, addr 0x6b87668, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::BufferedRTHandleSystem* get_storage();
 
 protected:
@@ -98,7 +98,7 @@ public:
   CameraHistoryItem(CameraHistoryItem const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8739 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8737 };
 
   /// @brief Field m_owner, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Rendering::BufferedRTHandleSystem* ___m_owner;

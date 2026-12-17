@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MoveBackWall.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -50,10 +50,10 @@ public:
 
   static inline ::GlobalNamespace::MoveBackWall* New_ctor();
 
-  /// @brief Method Start, addr 0x5e44db0, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e2bf20, size 0x50, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x5e44e00, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5e2bf70, size 0xbc, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr float_t const& __cordl_internal_get__fadeInRegion() const;
@@ -92,7 +92,7 @@ public:
 
   constexpr void __cordl_internal_set__thisZ(float_t value);
 
-  /// @brief Method .ctor, addr 0x5e44ebc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e2c02c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

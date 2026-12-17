@@ -7,7 +7,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint32_t (*)()>(&::System::HashCode::GenerateGlobalSeed)> {
   constexpr static std::size_t size = 0x24;
-  constexpr static std::size_t addrs = 0x6098c30;
+  constexpr static std::size_t addrs = 0x607fe9c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::HashCode>(), { "GenerateGlobalSeed", {}, {} })));
@@ -19,7 +19,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint32_t (*)(uint32_t, int32_t)>(&::System::HashCode::Rol)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6098c54;
+  constexpr static std::size_t addrs = 0x607fec0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -32,7 +32,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::by_ref<uint32_t>, ::by_ref<uint32_t>, ::by_ref<uint32_t>, ::by_ref<uint32_t>)>(&::System::HashCode::Initialize)> {
   constexpr static std::size_t size = 0xb8;
-  constexpr static std::size_t addrs = 0x6098c60;
+  constexpr static std::size_t addrs = 0x607fecc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -48,7 +48,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint32_t (*)(uint32_t, uint32_t)>(&::System::HashCode::Round)> {
   constexpr static std::size_t size = 0x7c;
-  constexpr static std::size_t addrs = 0x6098d18;
+  constexpr static std::size_t addrs = 0x607ff84;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -61,7 +61,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint32_t (*)(uint32_t, uint32_t)>(&::System::HashCode::QueueRound)> {
   constexpr static std::size_t size = 0x7c;
-  constexpr static std::size_t addrs = 0x6098d94;
+  constexpr static std::size_t addrs = 0x6080000;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -74,7 +74,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint32_t (*)(uint32_t, uint32_t, uint32_t, uint32_t)>(&::System::HashCode::MixState)> {
   constexpr static std::size_t size = 0x8c;
-  constexpr static std::size_t addrs = 0x6098e10;
+  constexpr static std::size_t addrs = 0x608007c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -88,7 +88,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint32_t (*)()>(&::System::HashCode::MixEmptyState)> {
   constexpr static std::size_t size = 0x68;
-  constexpr static std::size_t addrs = 0x6098e9c;
+  constexpr static std::size_t addrs = 0x6080108;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::HashCode>(), { "MixEmptyState", {}, {} })));
@@ -100,7 +100,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint32_t (*)(uint32_t)>(&::System::HashCode::MixFinal)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x6098f04;
+  constexpr static std::size_t addrs = 0x6080170;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::HashCode>(), { "MixFinal", {}, { ::i2c::type_of<uint32_t>() } })));
@@ -112,7 +112,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::HashCode::*)(int32_t)>(&::System::HashCode::Add)> {
   constexpr static std::size_t size = 0x2ac;
-  constexpr static std::size_t addrs = 0x6098f2c;
+  constexpr static std::size_t addrs = 0x6080198;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::HashCode>(), { "Add", {}, { ::i2c::type_of<int32_t>() } })));
@@ -124,7 +124,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::HashCode::*)()>(&::System::HashCode::ToHashCode)> {
   constexpr static std::size_t size = 0x258;
-  constexpr static std::size_t addrs = 0x60991d8;
+  constexpr static std::size_t addrs = 0x6080444;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::HashCode>(), { "ToHashCode", {}, {} })));
@@ -136,7 +136,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::HashCode::*)()>(&::System::HashCode::GetHashCode)> {
   constexpr static std::size_t size = 0x48;
-  constexpr static std::size_t addrs = 0x6099430;
+  constexpr static std::size_t addrs = 0x608069c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::System::HashCode>(), { ::i2c::class_of<::System::HashCode>(), 2 }));
@@ -148,7 +148,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::HashCode::*)(::System::Object*)>(&::System::HashCode::Equals)> {
   constexpr static std::size_t size = 0x48;
-  constexpr static std::size_t addrs = 0x609949c;
+  constexpr static std::size_t addrs = 0x6080708;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::System::HashCode>(), { ::i2c::class_of<::System::HashCode>(), 0 }));
@@ -168,7 +168,7 @@ inline uint32_t System::HashCode::GenerateGlobalSeed() {
 template <typename T1, typename T2> inline int32_t System::HashCode::Combine(T1 value1, T2 value2) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::HashCode>(), { "Combine", { ::i2c::class_of<T1>(), ::i2c::class_of<T2>() }, { ::i2c::type_of<T1>(), ::i2c::type_of<T2>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, value1, value2);
 }
 template <typename T1, typename T2, typename T3> inline int32_t System::HashCode::Combine(T1 value1, T2 value2, T3 value3) {
@@ -176,7 +176,7 @@ template <typename T1, typename T2, typename T3> inline int32_t System::HashCode
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::System::HashCode>(),
                                        { "Combine", { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() }, { ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, value1, value2, value3);
 }
 template <typename T1, typename T2, typename T3, typename T4> inline int32_t System::HashCode::Combine(T1 value1, T2 value2, T3 value3, T4 value4) {
@@ -185,7 +185,7 @@ template <typename T1, typename T2, typename T3, typename T4> inline int32_t Sys
                                                                                                     { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>() },
                                                                                                     { ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, value1, value2, value3, value4);
 }
 template <typename T1, typename T2, typename T3, typename T4, typename T5> inline int32_t System::HashCode::Combine(T1 value1, T2 value2, T3 value3, T4 value4, T5 value5) {
@@ -194,8 +194,8 @@ template <typename T1, typename T2, typename T3, typename T4, typename T5> inlin
                    (::i2c::find_method(::i2c::class_of<::System::HashCode>(), { "Combine",
                                                                                 { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>() },
                                                                                 { ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>(), ::i2c::type_of<T5>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, value1, value2, value3, value4, value5);
 }
 template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6> inline int32_t System::HashCode::Combine(T1 value1, T2 value2, T3 value3, T4 value4, T5 value5, T6 value6) {
@@ -204,8 +204,8 @@ template <typename T1, typename T2, typename T3, typename T4, typename T5, typen
                                               { "Combine",
                                                 { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>() },
                                                 { ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>(), ::i2c::type_of<T5>(), ::i2c::type_of<T6>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(),
-                                                                                                                     ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, value1, value2, value3, value4, value5, value6);
 }
 template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7>
@@ -216,9 +216,8 @@ inline int32_t System::HashCode::Combine(T1 value1, T2 value2, T3 value3, T4 val
                           { "Combine",
                             { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>() },
                             { ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>(), ::i2c::type_of<T5>(), ::i2c::type_of<T6>(), ::i2c::type_of<T7>() } })));
-  static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
-                                                                                       ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(
+      ___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, value1, value2, value3, value4, value5, value6, value7);
 }
 template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8>
@@ -230,8 +229,8 @@ inline int32_t System::HashCode::Combine(T1 value1, T2 value2, T3 value3, T4 val
                                                                                                     { ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>(),
                                                                                                       ::i2c::type_of<T5>(), ::i2c::type_of<T6>(), ::i2c::type_of<T7>(), ::i2c::type_of<T8>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
-                                                                                       ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
+                                                                                      ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, value1, value2, value3, value4, value5, value6, value7, value8);
 }
 inline uint32_t System::HashCode::Rol(uint32_t value, int32_t count) {
@@ -273,7 +272,7 @@ inline uint32_t System::HashCode::MixFinal(uint32_t hash) {
 }
 template <typename T> inline void System::HashCode::Add(T value) {
   static auto* ___internal_method_base = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::HashCode>(), { "Add", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method, value);
 }
 inline void System::HashCode::Add(int32_t value) {

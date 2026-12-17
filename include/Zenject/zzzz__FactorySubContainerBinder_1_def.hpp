@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Zenject/FactorySubContainerBinder_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Zenject/zzzz__FactorySubContainerBinderBase_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(FactorySubContainerBinder_1)
 namespace System {
 template <typename T> class Action_1;
@@ -166,7 +166,7 @@ public:
   FactorySubContainerBinder_1___c__DisplayClass1_0(FactorySubContainerBinder_1___c__DisplayClass1_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15167 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15165 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::Zenject::FactorySubContainerBinder_1<TContract>* _____4__this;
@@ -248,7 +248,7 @@ public:
   FactorySubContainerBinder_1___c__DisplayClass2_0(FactorySubContainerBinder_1___c__DisplayClass2_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15168 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15166 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::Zenject::FactorySubContainerBinder_1<TContract>* _____4__this;
@@ -339,7 +339,7 @@ public:
   FactorySubContainerBinder_1___c__DisplayClass3_0(FactorySubContainerBinder_1___c__DisplayClass3_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15169 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15167 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::Zenject::FactorySubContainerBinder_1<TContract>* _____4__this;
@@ -433,7 +433,7 @@ public:
   FactorySubContainerBinder_1___c__DisplayClass4_0(FactorySubContainerBinder_1___c__DisplayClass4_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15170 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15168 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::Zenject::FactorySubContainerBinder_1<TContract>* _____4__this;
@@ -518,7 +518,7 @@ public:
   FactorySubContainerBinder_1___c__DisplayClass6_0(FactorySubContainerBinder_1___c__DisplayClass6_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15171 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15169 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::Zenject::FactorySubContainerBinder_1<TContract>* _____4__this;
@@ -600,7 +600,7 @@ public:
   FactorySubContainerBinder_1___c__DisplayClass8_0(FactorySubContainerBinder_1___c__DisplayClass8_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15172 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15170 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::Zenject::FactorySubContainerBinder_1<TContract>* _____4__this;
@@ -684,7 +684,7 @@ public:
   FactorySubContainerBinder_1(FactorySubContainerBinder_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15173 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15171 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

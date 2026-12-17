@@ -13,7 +13,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour::*)(::UnityEngine::VFX::VisualEffectControlTrack*, bool, bool)>(
     &::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour::Init)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6e4fd2c;
+  constexpr static std::size_t addrs = 0x6e36fa4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -28,7 +28,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour::*)(::UnityEngine::Playables::Playable, ::UnityEngine::Playables::FrameData)>(
     &::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour::ApplyFrame)> {
   constexpr static std::size_t size = 0x148;
-  constexpr static std::size_t addrs = 0x6e52b88;
+  constexpr static std::size_t addrs = 0x6e39e00;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -43,7 +43,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour::*)(::UnityEngine::VFX::VisualEffect*)>(
     &::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour::BindVFX)> {
   constexpr static std::size_t size = 0xa4;
-  constexpr static std::size_t addrs = 0x6e52cd0;
+  constexpr static std::size_t addrs = 0x6e39f48;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -58,7 +58,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour::*)()>(
     &::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour::UnbindVFX)> {
   constexpr static std::size_t size = 0x90;
-  constexpr static std::size_t addrs = 0x6e52d74;
+  constexpr static std::size_t addrs = 0x6e39fec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour*>(), { "UnbindVFX", {}, {} })));
@@ -71,7 +71,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour::*)(::UnityEngine::Playables::Playable, ::UnityEngine::Playables::FrameData)>(
     &::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour::PrepareFrame)> {
   constexpr static std::size_t size = 0x1d4;
-  constexpr static std::size_t addrs = 0x6e52e04;
+  constexpr static std::size_t addrs = 0x6e3a07c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour*>(),
@@ -85,7 +85,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour::*)(::UnityEngine::Playables::Playable, ::UnityEngine::Playables::FrameData)>(
     &::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour::OnBehaviourPause)> {
   constexpr static std::size_t size = 0x2c;
-  constexpr static std::size_t addrs = 0x6e53000;
+  constexpr static std::size_t addrs = 0x6e3a278;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour*>(),
@@ -99,7 +99,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour::*)()>(
     &::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour::InvalidateScrubbingHelper)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x6e52fd8;
+  constexpr static std::size_t addrs = 0x6e3a250;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -113,7 +113,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour::*)(::UnityEngine::Playables::Playable)>(
     &::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour::OnPlayableCreate)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x6e5302c;
+  constexpr static std::size_t addrs = 0x6e3a2a4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour*>(),
@@ -127,7 +127,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour::*)(::UnityEngine::Playables::Playable)>(
     &::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour::OnPlayableDestroy)> {
   constexpr static std::size_t size = 0x2c;
-  constexpr static std::size_t addrs = 0x6e53054;
+  constexpr static std::size_t addrs = 0x6e3a2cc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour*>(),
@@ -140,7 +140,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour::*)()>(&::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e53080;
+  constexpr static std::size_t addrs = 0x6e3a2f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::VisualEffectControlTrackMixerBehaviour*>(), { ".ctor", {}, {} })));

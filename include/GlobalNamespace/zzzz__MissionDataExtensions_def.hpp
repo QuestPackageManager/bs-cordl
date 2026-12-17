@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MissionDataExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MissionDataExtensions)
 namespace GlobalNamespace {
 struct MissionObjective_ReferenceValueComparisonType;
@@ -25,7 +25,7 @@ class CORDL_TYPE MissionDataExtensions : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method Name, addr 0x3a0e3d8, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method Name, addr 0x39f8bf0, size 0x98, virtual false, abstract: false, final false
   static inline ::StringW Name(::GlobalNamespace::MissionObjective_ReferenceValueComparisonType comparisonType);
 
 protected:
@@ -43,7 +43,7 @@ public:
   MissionDataExtensions(MissionDataExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14749 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14747 };
 
   /// @brief Field kMaxMissionObjectiveTypeLocalizationKey offset 0xffffffff size 0x8
   static constexpr ::ConstString kMaxMissionObjectiveTypeLocalizationKey{ u"MAX_MISSION_OBJECTIVE_TYPE" };

@@ -7,7 +7,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Bindings::ManagedSpanWrapper::*)(void*, int32_t)>(&::UnityEngine::Bindings::ManagedSpanWrapper::_ctor)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6f83a40;
+  constexpr static std::size_t addrs = 0x6f6acb8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -24,7 +24,7 @@ template <typename T> inline ::System::ReadOnlySpan_1<T> UnityEngine::Bindings::
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Bindings::ManagedSpanWrapper>(),
                                                            { "ToReadOnlySpan", { ::i2c::class_of<T>() }, { ::i2c::type_of<::UnityEngine::Bindings::ManagedSpanWrapper>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::System::ReadOnlySpan_1<T>>(nullptr, ___internal_method, spanWrapper);
 }
 // Ctor Parameters [CppParam { name: "begin", ty: "void*", modifiers: "", def_value: Some("{}"), comment: None }, CppParam { name: "length", ty: "int32_t", modifiers: "", def_value: Some("{}"),

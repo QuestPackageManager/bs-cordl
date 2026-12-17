@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BGLib/JsonExtension/Vector2Converter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/zzzz__JsonConverter_1_def.hpp"
@@ -39,14 +39,14 @@ public:
   // Declarations
   static inline ::BGLib::JsonExtension::Vector2Converter* New_ctor();
 
-  /// @brief Method ReadJson, addr 0x35c53e8, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method ReadJson, addr 0x35afc00, size 0xbc, virtual true, abstract: false, final false
   inline ::UnityEngine::Vector2 ReadJson(::Newtonsoft::Json::JsonReader* reader, ::System::Type* objectType, ::UnityEngine::Vector2 existingValue, bool hasExistingValue,
                                          ::Newtonsoft::Json::JsonSerializer* serializer);
 
-  /// @brief Method WriteJson, addr 0x35c54a4, size 0xf8, virtual true, abstract: false, final false
+  /// @brief Method WriteJson, addr 0x35afcbc, size 0xf8, virtual true, abstract: false, final false
   inline void WriteJson(::Newtonsoft::Json::JsonWriter* writer, ::UnityEngine::Vector2 value, ::Newtonsoft::Json::JsonSerializer* serializer);
 
-  /// @brief Method .ctor, addr 0x35c559c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35afdb4, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -64,7 +64,7 @@ public:
   Vector2Converter(Vector2Converter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24237 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24153 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

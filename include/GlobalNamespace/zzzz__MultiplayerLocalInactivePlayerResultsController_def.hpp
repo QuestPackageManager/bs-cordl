@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerLocalInactivePlayerResultsController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -28,18 +28,18 @@ public:
   /// @brief Field _multiplayerController, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get__multiplayerController, put = __cordl_internal_set__multiplayerController)) ::UnityW<::GlobalNamespace::MultiplayerController> _multiplayerController;
 
-  /// @brief Method HandleMultiplayerStateChange, addr 0x5e2105c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method HandleMultiplayerStateChange, addr 0x5e081cc, size 0x4, virtual false, abstract: false, final false
   inline void HandleMultiplayerStateChange(::GlobalNamespace::MultiplayerController_State state);
 
   static inline ::GlobalNamespace::MultiplayerLocalInactivePlayerResultsController* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e20f10, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5e08080, size 0x8c, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method SetMultiplayerState, addr 0x5e20ed4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method SetMultiplayerState, addr 0x5e08044, size 0x3c, virtual false, abstract: false, final false
   inline void SetMultiplayerState(::GlobalNamespace::MultiplayerController_State state);
 
-  /// @brief Method Start, addr 0x5e20d5c, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e07ecc, size 0xb8, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::UnityW<::GlobalNamespace::MultiplayerController> const& __cordl_internal_get__multiplayerController() const;
@@ -48,7 +48,7 @@ public:
 
   constexpr void __cordl_internal_set__multiplayerController(::UnityW<::GlobalNamespace::MultiplayerController> value);
 
-  /// @brief Method .ctor, addr 0x5e21060, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e081d0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

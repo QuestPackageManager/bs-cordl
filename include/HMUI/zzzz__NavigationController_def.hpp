@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "HMUI/NavigationController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__ContainerViewController_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -103,7 +103,7 @@ public:
   static ::HMUI::NavigationController_Orientation const Vertical;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21775 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21689 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -162,7 +162,7 @@ public:
   static ::HMUI::NavigationController_Alignment const Middle;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21776 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21690 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -200,7 +200,7 @@ public:
 
   static inline ::HMUI::NavigationController___c__DisplayClass10_0* New_ctor();
 
-  /// @brief Method <PopViewControllers>g__AnimationLayouter|0, addr 0x35a2ef4, size 0x2ac, virtual false, abstract: false, final false
+  /// @brief Method <PopViewControllers>g__AnimationLayouter|0, addr 0x358d70c, size 0x2ac, virtual false, abstract: false, final false
   inline void _PopViewControllers_g__AnimationLayouter_0(float_t t, ::ArrayW<::HMUI::ViewController*> viewControllers,
                                                          ::System::Collections::Generic::HashSet_1<::UnityW<::HMUI::ViewController>>* removingViewControllers);
 
@@ -228,7 +228,7 @@ public:
 
   constexpr void __cordl_internal_set_startPositions(::ArrayW<float_t> value);
 
-  /// @brief Method .ctor, addr 0x35a2e48, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x358d660, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -246,7 +246,7 @@ public:
   NavigationController___c__DisplayClass10_0(NavigationController___c__DisplayClass10_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21777 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21691 };
 
   /// @brief Field startPositions, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<float_t> ___startPositions;
@@ -296,7 +296,7 @@ public:
 
   static inline ::HMUI::NavigationController___c__DisplayClass8_0* New_ctor();
 
-  /// @brief Method <PushViewController>g__AnimationLayouter|0, addr 0x35a31a0, size 0x2e8, virtual false, abstract: false, final false
+  /// @brief Method <PushViewController>g__AnimationLayouter|0, addr 0x358d9b8, size 0x2e8, virtual false, abstract: false, final false
   inline void _PushViewController_g__AnimationLayouter_0(float_t t, ::ArrayW<::HMUI::ViewController*> viewControllers);
 
   constexpr ::UnityW<::HMUI::NavigationController> const& __cordl_internal_get___4__this() const;
@@ -323,7 +323,7 @@ public:
 
   constexpr void __cordl_internal_set_viewController(::UnityW<::HMUI::ViewController> value);
 
-  /// @brief Method .ctor, addr 0x35a2e44, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x358d65c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -341,7 +341,7 @@ public:
   NavigationController___c__DisplayClass8_0(NavigationController___c__DisplayClass8_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21778 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21692 };
 
   /// @brief Field startPositions, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<float_t> ___startPositions;
@@ -399,28 +399,28 @@ public:
   /// @brief Field _viewControllersSeparator, offset 0x98, size 0x4
   __declspec(property(get = __cordl_internal_get__viewControllersSeparator, put = __cordl_internal_set__viewControllersSeparator)) float_t _viewControllersSeparator;
 
-  /// @brief Method GetNewPositionsForViewControllers, addr 0x35a28f0, size 0x508, virtual false, abstract: false, final false
+  /// @brief Method GetNewPositionsForViewControllers, addr 0x358d108, size 0x508, virtual false, abstract: false, final false
   inline ::ArrayW<float_t> GetNewPositionsForViewControllers(::System::Collections::Generic::List_1<::UnityW<::HMUI::ViewController>>* viewControllers,
                                                              ::System::Collections::Generic::HashSet_1<::UnityW<::HMUI::ViewController>>* fixedViewControllers, float_t fixedEndPos);
 
-  /// @brief Method LayoutViewControllers, addr 0x35a27cc, size 0x124, virtual true, abstract: false, final false
+  /// @brief Method LayoutViewControllers, addr 0x358cfe4, size 0x124, virtual true, abstract: false, final false
   inline void LayoutViewControllers(::System::Collections::Generic::List_1<::UnityW<::HMUI::ViewController>>* viewControllers);
 
   static inline ::HMUI::NavigationController* New_ctor();
 
-  /// @brief Method PopViewController, addr 0x35a0c00, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method PopViewController, addr 0x358b418, size 0x10, virtual false, abstract: false, final false
   inline void PopViewController(::System::Action* finishedCallback, bool immediately);
 
-  /// @brief Method PopViewControllers, addr 0x35a0d74, size 0x23c, virtual false, abstract: false, final false
+  /// @brief Method PopViewControllers, addr 0x358b58c, size 0x23c, virtual false, abstract: false, final false
   inline void PopViewControllers(int32_t numberOfViewControllersToPop, ::System::Action* finishedCallback, bool immediately);
 
-  /// @brief Method PositionVector, addr 0x35a2e24, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method PositionVector, addr 0x358d63c, size 0x20, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 PositionVector(float_t pos);
 
-  /// @brief Method PushViewController, addr 0x35a095c, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method PushViewController, addr 0x358b174, size 0x114, virtual false, abstract: false, final false
   inline void PushViewController(::HMUI::ViewController* viewController, ::System::Action* finishedCallback, bool immediately);
 
-  /// @brief Method SetupViewControllerRect, addr 0x35a2df8, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method SetupViewControllerRect, addr 0x358d610, size 0x2c, virtual false, abstract: false, final false
   inline void SetupViewControllerRect(::HMUI::ViewController* viewController);
 
   constexpr ::HMUI::NavigationController_Alignment const& __cordl_internal_get__alignment() const;
@@ -453,7 +453,7 @@ public:
 
   constexpr void __cordl_internal_set__viewControllersSeparator(float_t value);
 
-  /// @brief Method .ctor, addr 0x35a2ee8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x358d700, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -471,7 +471,7 @@ public:
   NavigationController(NavigationController const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21779 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21693 };
 
   /// [SerializeField]
   /// @brief Field _orientation, offset: 0x88, size: 0x4, def value: None

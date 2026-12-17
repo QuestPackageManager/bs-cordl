@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/HID/HIDParser.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Nullable_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/InputSystem/HID/zzzz__HID_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(HIDParser)
@@ -71,7 +71,7 @@ namespace UnityEngine::InputSystem::HID {
 struct CORDL_TYPE HIDParser_HIDReportData {
 public:
   // Declarations
-  /// @brief Method FindOrAddReport, addr 0x6a0eef8, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method FindOrAddReport, addr 0x69f6170, size 0x180, virtual false, abstract: false, final false
   static inline int32_t FindOrAddReport(::System::Nullable_1<int32_t> reportId, ::UnityEngine::InputSystem::HID::HID_HIDReportType reportType,
                                         ::System::Collections::Generic::List_1<::UnityEngine::InputSystem::HID::HIDParser_HIDReportData>* reports);
 
@@ -85,7 +85,7 @@ public:
   constexpr HIDParser_HIDReportData(int32_t reportId, ::UnityEngine::InputSystem::HID::HID_HIDReportType reportType, int32_t currentBitOffset) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10869 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10867 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xc };
@@ -250,7 +250,7 @@ public:
   static ::UnityEngine::InputSystem::HID::HIDParser_HIDItemTypeAndTag const UsagePage;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10870 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10868 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -273,13 +273,13 @@ namespace UnityEngine::InputSystem::HID {
 struct CORDL_TYPE HIDParser_HIDItemStateLocal {
 public:
   // Declarations
-  /// @brief Method GetUsage, addr 0x6a0ed7c, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method GetUsage, addr 0x69f5ff4, size 0x114, virtual false, abstract: false, final false
   inline int32_t GetUsage(int32_t index);
 
-  /// @brief Method Reset, addr 0x6a0ee90, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x69f6108, size 0x68, virtual false, abstract: false, final false
   static inline void Reset(::by_ref<::UnityEngine::InputSystem::HID::HIDParser_HIDItemStateLocal> state);
 
-  /// @brief Method SetUsage, addr 0x6a0eb9c, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method SetUsage, addr 0x69f5e14, size 0x15c, virtual false, abstract: false, final false
   inline void SetUsage(int32_t value);
 
   // Ctor Parameters []
@@ -299,7 +299,7 @@ public:
                                         ::System::Collections::Generic::List_1<int32_t>* usageList) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10871 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10869 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x50 };
@@ -367,13 +367,13 @@ namespace UnityEngine::InputSystem::HID {
 struct CORDL_TYPE HIDParser_HIDItemStateGlobal {
 public:
   // Declarations
-  /// @brief Method GetPhysicalMax, addr 0x6a0f114, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method GetPhysicalMax, addr 0x69f638c, size 0x9c, virtual false, abstract: false, final false
   inline int32_t GetPhysicalMax();
 
-  /// @brief Method GetPhysicalMin, addr 0x6a0f078, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method GetPhysicalMin, addr 0x69f62f0, size 0x9c, virtual false, abstract: false, final false
   inline int32_t GetPhysicalMin();
 
-  /// @brief Method GetUsagePage, addr 0x6a0ecf8, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method GetUsagePage, addr 0x69f5f70, size 0x84, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::HID::HID_UsagePage GetUsagePage(int32_t index, ::by_ref<::UnityEngine::InputSystem::HID::HIDParser_HIDItemStateLocal> localItemState);
 
   // Ctor Parameters []
@@ -393,7 +393,7 @@ public:
                                          ::System::Nullable_1<int32_t> reportId) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10872 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10870 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x50 };
@@ -469,13 +469,13 @@ public:
 
   using HIDReportData = ::UnityEngine::InputSystem::HID::HIDParser_HIDReportData;
 
-  /// @brief Method ParseReportDescriptor, addr 0x6a0dff8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method ParseReportDescriptor, addr 0x69f5270, size 0x68, virtual false, abstract: false, final false
   static inline bool ParseReportDescriptor(::ArrayW<uint8_t> buffer, ::by_ref<::UnityEngine::InputSystem::HID::HID_HIDDeviceDescriptor> deviceDescriptor);
 
-  /// @brief Method ParseReportDescriptor, addr 0x6a0e060, size 0xad4, virtual false, abstract: false, final false
+  /// @brief Method ParseReportDescriptor, addr 0x69f52d8, size 0xad4, virtual false, abstract: false, final false
   static inline bool ParseReportDescriptor(uint8_t* bufferPtr, int32_t bufferLength, ::by_ref<::UnityEngine::InputSystem::HID::HID_HIDDeviceDescriptor> deviceDescriptor);
 
-  /// @brief Method ReadData, addr 0x6a0eb34, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method ReadData, addr 0x69f5dac, size 0x68, virtual false, abstract: false, final false
   static inline int32_t ReadData(int32_t itemSize, uint8_t* currentPtr, uint8_t* endPtr);
 
 protected:
@@ -493,7 +493,7 @@ public:
   HIDParser(HIDParser const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10873 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10871 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -56,7 +56,7 @@ template <typename T>
 inline void GlobalNamespace::RemoteMultiplayerSyncState_3<TStateTable, TType, TState>::UpdateState(T serializable) {
   static auto* ___internal_method_base = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::RemoteMultiplayerSyncState_3<TStateTable, TType, TState>*>(),
                                                                                               { "UpdateState", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, serializable);
 }
 template <typename TStateTable, typename TType, typename TState>
@@ -65,7 +65,7 @@ template <typename T>
 inline void GlobalNamespace::RemoteMultiplayerSyncState_3<TStateTable, TType, TState>::UpdateDelta(T serializable) {
   static auto* ___internal_method_base = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::RemoteMultiplayerSyncState_3<TStateTable, TType, TState>*>(),
                                                                                               { "UpdateDelta", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, serializable);
 }
 template <typename TStateTable, typename TType, typename TState>

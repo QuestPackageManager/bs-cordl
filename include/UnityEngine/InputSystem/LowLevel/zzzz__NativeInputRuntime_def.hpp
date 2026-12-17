@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/LowLevel/NativeInputRuntime.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(NativeInputRuntime)
@@ -97,10 +97,10 @@ public:
 
   constexpr void __cordl_internal_set_value(::System::Action_1<::UnityEngine::InputSystem::LowLevel::InputUpdateType>* value);
 
-  /// @brief Method .ctor, addr 0x6a20700, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a07978, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method <set_onBeforeUpdate>b__0, addr 0x6a21180, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <set_onBeforeUpdate>b__0, addr 0x6a083f8, size 0x20, virtual false, abstract: false, final false
   inline void _set_onBeforeUpdate_b__0(::UnityEngineInternal::Input::NativeInputUpdateType updateType);
 
 protected:
@@ -118,7 +118,7 @@ public:
   NativeInputRuntime___c__DisplayClass10_0(NativeInputRuntime___c__DisplayClass10_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11023 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11021 };
 
   /// @brief Field value, offset: 0x10, size: 0x8, def value: None
   ::System::Action_1<::UnityEngine::InputSystem::LowLevel::InputUpdateType>* ___value;
@@ -150,10 +150,10 @@ public:
 
   constexpr void __cordl_internal_set_value(::System::Func_2<::UnityEngine::InputSystem::LowLevel::InputUpdateType, bool>* value);
 
-  /// @brief Method .ctor, addr 0x6a20844, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a07abc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method <set_onShouldRunUpdate>b__0, addr 0x6a211a0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <set_onShouldRunUpdate>b__0, addr 0x6a08418, size 0x20, virtual false, abstract: false, final false
   inline bool _set_onShouldRunUpdate_b__0(::UnityEngineInternal::Input::NativeInputUpdateType updateType);
 
 protected:
@@ -171,7 +171,7 @@ public:
   NativeInputRuntime___c__DisplayClass13_0(NativeInputRuntime___c__DisplayClass13_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11024 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11022 };
 
   /// @brief Field value, offset: 0x10, size: 0x8, def value: None
   ::System::Func_2<::UnityEngine::InputSystem::LowLevel::InputUpdateType, bool>* ___value;
@@ -203,10 +203,10 @@ public:
 
   constexpr void __cordl_internal_set_value(::UnityEngine::InputSystem::LowLevel::InputUpdateDelegate* value);
 
-  /// @brief Method .ctor, addr 0x6a205bc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a07834, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method <set_onUpdate>b__0, addr 0x6a211c0, size 0x208, virtual false, abstract: false, final false
+  /// @brief Method <set_onUpdate>b__0, addr 0x6a08438, size 0x208, virtual false, abstract: false, final false
   inline void _set_onUpdate_b__0(::UnityEngineInternal::Input::NativeInputUpdateType updateType, ::UnityEngineInternal::Input::NativeInputEventBuffer* eventBufferPtr);
 
 protected:
@@ -224,7 +224,7 @@ public:
   NativeInputRuntime___c__DisplayClass7_0(NativeInputRuntime___c__DisplayClass7_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11025 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11023 };
 
   /// @brief Field value, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::InputSystem::LowLevel::InputUpdateDelegate* ___value;
@@ -313,27 +313,27 @@ public:
   /// @brief Convert operator to "::UnityEngine::InputSystem::LowLevel::IInputRuntime"
   constexpr operator ::UnityEngine::InputSystem::LowLevel::IInputRuntime*() noexcept;
 
-  /// @brief Method AllocateDeviceId, addr 0x6a20240, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method AllocateDeviceId, addr 0x6a074b8, size 0x6c, virtual true, abstract: false, final true
   inline int32_t AllocateDeviceId();
 
-  /// @brief Method DeviceCommand, addr 0x6a2039c, size 0xe0, virtual true, abstract: false, final true
+  /// @brief Method DeviceCommand, addr 0x6a07614, size 0xe0, virtual true, abstract: false, final true
   inline int64_t DeviceCommand(int32_t deviceId, ::UnityEngine::InputSystem::LowLevel::InputDeviceCommand* commandPtr);
 
   static inline ::UnityEngine::InputSystem::LowLevel::NativeInputRuntime* New_ctor();
 
-  /// @brief Method OnFocusChanged, addr 0x6a20f28, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method OnFocusChanged, addr 0x6a081a0, size 0x24, virtual false, abstract: false, final false
   inline void OnFocusChanged(bool focus);
 
-  /// @brief Method OnShutdown, addr 0x6a20ec8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method OnShutdown, addr 0x6a08140, size 0x20, virtual false, abstract: false, final false
   inline void OnShutdown();
 
-  /// @brief Method OnWantsToShutdown, addr 0x6a20ee8, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method OnWantsToShutdown, addr 0x6a08160, size 0x40, virtual false, abstract: false, final false
   inline bool OnWantsToShutdown();
 
-  /// @brief Method QueueEvent, addr 0x6a20324, size 0x78, virtual true, abstract: false, final true
+  /// @brief Method QueueEvent, addr 0x6a0759c, size 0x78, virtual true, abstract: false, final true
   inline void QueueEvent(::UnityEngine::InputSystem::LowLevel::InputEvent* ptr);
 
-  /// @brief Method Update, addr 0x6a202ac, size 0x78, virtual true, abstract: false, final true
+  /// @brief Method Update, addr 0x6a07524, size 0x78, virtual true, abstract: false, final true
   inline void Update(::UnityEngine::InputSystem::LowLevel::InputUpdateType updateType);
 
   constexpr bool const& __cordl_internal_get_m_DidCallOnShutdown() const;
@@ -378,60 +378,60 @@ public:
 
   constexpr void __cordl_internal_set_m_ShutdownMethod(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x6a21128, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a083a0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::InputSystem::LowLevel::NativeInputRuntime* getStaticF_instance();
 
-  /// @brief Method get_currentTime, addr 0x6a20cf0, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method get_currentTime, addr 0x6a07f68, size 0x6c, virtual true, abstract: false, final true
   inline double_t get_currentTime();
 
-  /// @brief Method get_currentTimeForFixedUpdate, addr 0x6a20d5c, size 0x44, virtual true, abstract: false, final true
+  /// @brief Method get_currentTimeForFixedUpdate, addr 0x6a07fd4, size 0x44, virtual true, abstract: false, final true
   inline double_t get_currentTimeForFixedUpdate();
 
-  /// @brief Method get_currentTimeOffsetToRealtimeSinceStartup, addr 0x6a20da0, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method get_currentTimeOffsetToRealtimeSinceStartup, addr 0x6a08018, size 0x6c, virtual true, abstract: false, final true
   inline double_t get_currentTimeOffsetToRealtimeSinceStartup();
 
-  /// @brief Method get_isPlayerFocused, addr 0x6a20b9c, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method get_isPlayerFocused, addr 0x6a07e14, size 0x6c, virtual true, abstract: false, final true
   inline bool get_isPlayerFocused();
 
-  /// @brief Method get_normalizeScrollWheelDelta, addr 0x6a20fd8, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method get_normalizeScrollWheelDelta, addr 0x6a08250, size 0x6c, virtual true, abstract: false, final true
   inline bool get_normalizeScrollWheelDelta();
 
-  /// @brief Method get_onBeforeUpdate, addr 0x6a205c0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_onBeforeUpdate, addr 0x6a07838, size 0x8, virtual true, abstract: false, final true
   inline ::System::Action_1<::UnityEngine::InputSystem::LowLevel::InputUpdateType>* get_onBeforeUpdate();
 
-  /// @brief Method get_onDeviceDiscovered, addr 0x6a20848, size 0x54, virtual true, abstract: false, final true
+  /// @brief Method get_onDeviceDiscovered, addr 0x6a07ac0, size 0x54, virtual true, abstract: false, final true
   inline ::System::Action_2<int32_t, ::StringW>* get_onDeviceDiscovered();
 
-  /// @brief Method get_onPlayerFocusChanged, addr 0x6a20a48, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_onPlayerFocusChanged, addr 0x6a07cc0, size 0x8, virtual true, abstract: false, final true
   inline ::System::Action_1<bool>* get_onPlayerFocusChanged();
 
-  /// @brief Method get_onShouldRunUpdate, addr 0x6a20704, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_onShouldRunUpdate, addr 0x6a0797c, size 0x8, virtual true, abstract: false, final true
   inline ::System::Func_2<::UnityEngine::InputSystem::LowLevel::InputUpdateType, bool>* get_onShouldRunUpdate();
 
-  /// @brief Method get_onShutdown, addr 0x6a208f8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_onShutdown, addr 0x6a07b70, size 0x8, virtual true, abstract: false, final true
   inline ::System::Action* get_onShutdown();
 
-  /// @brief Method get_onUpdate, addr 0x6a2047c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_onUpdate, addr 0x6a076f4, size 0x8, virtual true, abstract: false, final true
   inline ::UnityEngine::InputSystem::LowLevel::InputUpdateDelegate* get_onUpdate();
 
-  /// @brief Method get_pollingFrequency, addr 0x6a20c08, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method get_pollingFrequency, addr 0x6a07e80, size 0x6c, virtual true, abstract: false, final true
   inline float_t get_pollingFrequency();
 
-  /// @brief Method get_runInBackground, addr 0x6a20e34, size 0x8c, virtual true, abstract: false, final true
+  /// @brief Method get_runInBackground, addr 0x6a080ac, size 0x8c, virtual true, abstract: false, final true
   inline bool get_runInBackground();
 
-  /// @brief Method get_screenOrientation, addr 0x6a20fb0, size 0x28, virtual true, abstract: false, final true
+  /// @brief Method get_screenOrientation, addr 0x6a08228, size 0x28, virtual true, abstract: false, final true
   inline ::UnityEngine::ScreenOrientation get_screenOrientation();
 
-  /// @brief Method get_screenSize, addr 0x6a20f4c, size 0x64, virtual true, abstract: false, final true
+  /// @brief Method get_screenSize, addr 0x6a081c4, size 0x64, virtual true, abstract: false, final true
   inline ::UnityEngine::Vector2 get_screenSize();
 
-  /// @brief Method get_scrollWheelDeltaPerTick, addr 0x6a210bc, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method get_scrollWheelDeltaPerTick, addr 0x6a08334, size 0x6c, virtual true, abstract: false, final true
   inline float_t get_scrollWheelDeltaPerTick();
 
-  /// @brief Method get_unscaledGameTime, addr 0x6a20e0c, size 0x28, virtual true, abstract: false, final true
+  /// @brief Method get_unscaledGameTime, addr 0x6a08084, size 0x28, virtual true, abstract: false, final true
   inline float_t get_unscaledGameTime();
 
   /// @brief Convert to "::UnityEngine::InputSystem::LowLevel::IInputRuntime"
@@ -439,31 +439,31 @@ public:
 
   static inline void setStaticF_instance(::UnityEngine::InputSystem::LowLevel::NativeInputRuntime* value);
 
-  /// @brief Method set_normalizeScrollWheelDelta, addr 0x6a21044, size 0x78, virtual true, abstract: false, final true
+  /// @brief Method set_normalizeScrollWheelDelta, addr 0x6a082bc, size 0x78, virtual true, abstract: false, final true
   inline void set_normalizeScrollWheelDelta(bool value);
 
-  /// @brief Method set_onBeforeUpdate, addr 0x6a205c8, size 0x138, virtual true, abstract: false, final true
+  /// @brief Method set_onBeforeUpdate, addr 0x6a07840, size 0x138, virtual true, abstract: false, final true
   inline void set_onBeforeUpdate(::System::Action_1<::UnityEngine::InputSystem::LowLevel::InputUpdateType>* value);
 
-  /// @brief Method set_onDeviceDiscovered, addr 0x6a2089c, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method set_onDeviceDiscovered, addr 0x6a07b14, size 0x5c, virtual true, abstract: false, final true
   inline void set_onDeviceDiscovered(::System::Action_2<int32_t, ::StringW>* value);
 
-  /// @brief Method set_onPlayerFocusChanged, addr 0x6a20a50, size 0x14c, virtual true, abstract: false, final true
+  /// @brief Method set_onPlayerFocusChanged, addr 0x6a07cc8, size 0x14c, virtual true, abstract: false, final true
   inline void set_onPlayerFocusChanged(::System::Action_1<bool>* value);
 
-  /// @brief Method set_onShouldRunUpdate, addr 0x6a2070c, size 0x138, virtual true, abstract: false, final true
+  /// @brief Method set_onShouldRunUpdate, addr 0x6a07984, size 0x138, virtual true, abstract: false, final true
   inline void set_onShouldRunUpdate(::System::Func_2<::UnityEngine::InputSystem::LowLevel::InputUpdateType, bool>* value);
 
-  /// @brief Method set_onShutdown, addr 0x6a20900, size 0x148, virtual true, abstract: false, final true
+  /// @brief Method set_onShutdown, addr 0x6a07b78, size 0x148, virtual true, abstract: false, final true
   inline void set_onShutdown(::System::Action* value);
 
-  /// @brief Method set_onUpdate, addr 0x6a20484, size 0x138, virtual true, abstract: false, final true
+  /// @brief Method set_onUpdate, addr 0x6a076fc, size 0x138, virtual true, abstract: false, final true
   inline void set_onUpdate(::UnityEngine::InputSystem::LowLevel::InputUpdateDelegate* value);
 
-  /// @brief Method set_pollingFrequency, addr 0x6a20c74, size 0x7c, virtual true, abstract: false, final true
+  /// @brief Method set_pollingFrequency, addr 0x6a07eec, size 0x7c, virtual true, abstract: false, final true
   inline void set_pollingFrequency(float_t value);
 
-  /// @brief Method set_runInBackground, addr 0x6a20ec0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method set_runInBackground, addr 0x6a08138, size 0x8, virtual true, abstract: false, final true
   inline void set_runInBackground(bool value);
 
 protected:
@@ -481,7 +481,7 @@ public:
   NativeInputRuntime(NativeInputRuntime const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11026 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11024 };
 
   /// @brief Field m_RunInBackground, offset: 0x10, size: 0x1, def value: None
   bool ___m_RunInBackground;

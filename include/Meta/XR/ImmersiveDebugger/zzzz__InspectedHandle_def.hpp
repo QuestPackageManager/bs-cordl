@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/InspectedHandle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Meta/XR/ImmersiveDebugger/Utils/zzzz__InstanceHandle_def.hpp"
@@ -53,12 +53,12 @@ public:
   __declspec(property(get = __cordl_internal_get_inspectedMembers,
                       put = __cordl_internal_set_inspectedMembers)) ::System::Collections::Generic::List_1<::Meta::XR::ImmersiveDebugger::InspectedMember*>* inspectedMembers;
 
-  /// @brief Method Initialize, addr 0x5e9422c, size 0x3ec, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x5e7b498, size 0x3ec, virtual false, abstract: false, final false
   inline void Initialize(::Meta::XR::ImmersiveDebugger::DebugInspector* owner);
 
   static inline ::Meta::XR::ImmersiveDebugger::InspectedHandle* New_ctor(::Meta::XR::ImmersiveDebugger::DebugInspector* owner, ::System::Type* type);
 
-  /// @brief Method TryGetMember, addr 0x5e95bb4, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method TryGetMember, addr 0x5e7ce20, size 0x134, virtual false, abstract: false, final false
   inline bool TryGetMember(::System::Reflection::MemberInfo* memberInfo, ::by_ref<::Meta::XR::ImmersiveDebugger::InspectedMember*> inspectedMember);
 
   constexpr ::Meta::XR::ImmersiveDebugger::Utils::InstanceHandle const& __cordl_internal_get__InstanceHandle_k__BackingField() const;
@@ -79,23 +79,23 @@ public:
 
   constexpr void __cordl_internal_set_inspectedMembers(::System::Collections::Generic::List_1<::Meta::XR::ImmersiveDebugger::InspectedMember*>* value);
 
-  /// @brief Method .ctor, addr 0x5e94784, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e7b9f0, size 0xb4, virtual false, abstract: false, final false
   inline void _ctor(::Meta::XR::ImmersiveDebugger::DebugInspector* owner, ::System::Type* type);
 
   /// [CompilerGenerated]
-  /// @brief Method get_InstanceHandle, addr 0x5e95adc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_InstanceHandle, addr 0x5e7cd48, size 0x14, virtual false, abstract: false, final false
   inline ::Meta::XR::ImmersiveDebugger::Utils::InstanceHandle get_InstanceHandle();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Type, addr 0x5e95b04, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Type, addr 0x5e7cd70, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* get_Type();
 
   /// [CompilerGenerated]
-  /// @brief Method set_InstanceHandle, addr 0x5e95af0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method set_InstanceHandle, addr 0x5e7cd5c, size 0x14, virtual false, abstract: false, final false
   inline void set_InstanceHandle(::Meta::XR::ImmersiveDebugger::Utils::InstanceHandle value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Type, addr 0x5e95b0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Type, addr 0x5e7cd78, size 0x8, virtual false, abstract: false, final false
   inline void set_Type(::System::Type* value);
 
 protected:
@@ -113,7 +113,7 @@ public:
   InspectedHandle(InspectedHandle const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18906 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18904 };
 
   /// [SerializeField]
   /// @brief Field inspectedMembers, offset: 0x28, size: 0x8, def value: None

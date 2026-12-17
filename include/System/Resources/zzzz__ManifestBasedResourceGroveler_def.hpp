@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Resources/ManifestBasedResourceGroveler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ManifestBasedResourceGroveler)
 namespace System::Collections::Generic {
@@ -57,44 +57,44 @@ public:
   /// @brief Convert operator to "::System::Resources::IResourceGroveler"
   constexpr operator ::System::Resources::IResourceGroveler*() noexcept;
 
-  /// @brief Method CanUseDefaultResourceClasses, addr 0x5fcbd10, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method CanUseDefaultResourceClasses, addr 0x5fb2f7c, size 0x144, virtual false, abstract: false, final false
   inline bool CanUseDefaultResourceClasses(::StringW readerTypeName, ::StringW resSetTypeName);
 
-  /// @brief Method CaseInsensitiveManifestResourceStreamLookup, addr 0x5fcbe6c, size 0x358, virtual false, abstract: false, final false
+  /// @brief Method CaseInsensitiveManifestResourceStreamLookup, addr 0x5fb30d8, size 0x358, virtual false, abstract: false, final false
   inline ::System::IO::Stream* CaseInsensitiveManifestResourceStreamLookup(::System::Reflection::RuntimeAssembly* satellite, ::StringW name);
 
-  /// @brief Method CreateResourceSet, addr 0x5fcadac, size 0x910, virtual false, abstract: false, final false
+  /// @brief Method CreateResourceSet, addr 0x5fb2018, size 0x910, virtual false, abstract: false, final false
   inline ::System::Resources::ResourceSet* CreateResourceSet(::System::IO::Stream* store, ::System::Reflection::Assembly* assembly);
 
-  /// @brief Method GetManifestResourceStream, addr 0x5fcace0, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method GetManifestResourceStream, addr 0x5fb1f4c, size 0xcc, virtual false, abstract: false, final false
   inline ::System::IO::Stream* GetManifestResourceStream(::System::Reflection::RuntimeAssembly* satellite, ::StringW fileName, ::by_ref<::System::Threading::StackCrawlMark> stackMark);
 
-  /// @brief Method GetNeutralResourcesLanguage, addr 0x5fcb980, size 0x314, virtual false, abstract: false, final false
+  /// @brief Method GetNeutralResourcesLanguage, addr 0x5fb2bec, size 0x314, virtual false, abstract: false, final false
   static inline ::System::Globalization::CultureInfo* GetNeutralResourcesLanguage(::System::Reflection::Assembly* a, ::by_ref<::System::Resources::UltimateResourceFallbackLocation> fallbackLocation);
 
-  /// @brief Method GetNeutralResourcesLanguageAttribute, addr 0x5fcbc94, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method GetNeutralResourcesLanguageAttribute, addr 0x5fb2f00, size 0x7c, virtual false, abstract: false, final false
   static inline bool GetNeutralResourcesLanguageAttribute(::System::Reflection::Assembly* assembly, ::by_ref<::StringW> cultureName, ::by_ref<int16_t> fallbackLocation);
 
-  /// @brief Method GetSatelliteAssembly, addr 0x5fca7bc, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method GetSatelliteAssembly, addr 0x5fb1a28, size 0x180, virtual false, abstract: false, final false
   inline ::System::Reflection::RuntimeAssembly* GetSatelliteAssembly(::System::Globalization::CultureInfo* lookForCulture, ::by_ref<::System::Threading::StackCrawlMark> stackMark);
 
-  /// @brief Method GetSatelliteAssemblyName, addr 0x5fcc268, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method GetSatelliteAssemblyName, addr 0x5fb34d4, size 0x7c, virtual false, abstract: false, final false
   inline ::StringW GetSatelliteAssemblyName();
 
-  /// @brief Method GrovelForResourceSet, addr 0x5fca358, size 0x2b4, virtual true, abstract: false, final true
+  /// @brief Method GrovelForResourceSet, addr 0x5fb15c4, size 0x2b4, virtual true, abstract: false, final true
   inline ::System::Resources::ResourceSet* GrovelForResourceSet(::System::Globalization::CultureInfo* culture,
                                                                 ::System::Collections::Generic::Dictionary_2<::StringW, ::System::Resources::ResourceSet*>* localResourceSets, bool tryParents,
                                                                 bool createIfNotExists, ::by_ref<::System::Threading::StackCrawlMark> stackMark);
 
-  /// @brief Method HandleResourceStreamMissing, addr 0x5fcb6bc, size 0x2ac, virtual false, abstract: false, final false
+  /// @brief Method HandleResourceStreamMissing, addr 0x5fb2928, size 0x2ac, virtual false, abstract: false, final false
   inline void HandleResourceStreamMissing(::StringW fileName);
 
-  /// @brief Method HandleSatelliteMissing, addr 0x5fca93c, size 0x3a4, virtual false, abstract: false, final false
+  /// @brief Method HandleSatelliteMissing, addr 0x5fb1ba8, size 0x3a4, virtual false, abstract: false, final false
   inline void HandleSatelliteMissing();
 
   static inline ::System::Resources::ManifestBasedResourceGroveler* New_ctor(::System::Resources::ResourceManager_ResourceManagerMediator* mediator);
 
-  /// @brief Method UltimateFallbackFixup, addr 0x5fca60c, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method UltimateFallbackFixup, addr 0x5fb1878, size 0x110, virtual false, abstract: false, final false
   inline ::System::Globalization::CultureInfo* UltimateFallbackFixup(::System::Globalization::CultureInfo* lookForCulture);
 
   constexpr ::System::Resources::ResourceManager_ResourceManagerMediator* const& __cordl_internal_get__mediator() const;
@@ -103,7 +103,7 @@ public:
 
   constexpr void __cordl_internal_set__mediator(::System::Resources::ResourceManager_ResourceManagerMediator* value);
 
-  /// @brief Method .ctor, addr 0x5fca350, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fb15bc, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Resources::ResourceManager_ResourceManagerMediator* mediator);
 
   /// @brief Convert to "::System::Resources::IResourceGroveler"

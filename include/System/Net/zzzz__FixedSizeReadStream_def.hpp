@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "System/Net/FixedSizeReadStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/zzzz__WebReadStream_def.hpp"
 #include "System/Runtime/CompilerServices/zzzz__AsyncTaskMethodBuilder_1_def.hpp"
 #include "System/Runtime/CompilerServices/zzzz__ConfiguredTaskAwaitable_1_def.hpp"
 #include "System/Threading/zzzz__CancellationToken_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(FixedSizeReadStream)
@@ -53,11 +53,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x689643c, size 0x360, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x687d6b4, size 0x360, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x689679c, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x687da14, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -78,7 +78,7 @@ public:
                                                        int32_t offset, ::System::Runtime::CompilerServices::ConfiguredTaskAwaitable_1_ConfiguredTaskAwaiter<int32_t> __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12531 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12529 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x58 };
@@ -149,7 +149,7 @@ public:
   static inline ::System::Net::FixedSizeReadStream* New_ctor(::System::Net::WebOperation* operation, ::System::IO::Stream* innerStream, int64_t contentLength);
 
   /// [AsyncStateMachine(typeof(System.Net.FixedSizeReadStream::<ProcessReadAsync>d__5))]
-  /// @brief Method ProcessReadAsync, addr 0x6896328, size 0x114, virtual true, abstract: false, final false
+  /// @brief Method ProcessReadAsync, addr 0x687d5a0, size 0x114, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<int32_t>* ProcessReadAsync(::ArrayW<uint8_t> buffer, int32_t offset, int32_t size, ::System::Threading::CancellationToken cancellationToken);
 
   constexpr int64_t const& __cordl_internal_get__ContentLength_k__BackingField() const;
@@ -164,11 +164,11 @@ public:
 
   constexpr void __cordl_internal_set_position(int64_t value);
 
-  /// @brief Method .ctor, addr 0x6896300, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x687d578, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::System::Net::WebOperation* operation, ::System::IO::Stream* innerStream, int64_t contentLength);
 
   /// [CompilerGenerated]
-  /// @brief Method get_ContentLength, addr 0x68962f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ContentLength, addr 0x687d570, size 0x8, virtual false, abstract: false, final false
   inline int64_t get_ContentLength();
 
 protected:
@@ -186,7 +186,7 @@ public:
   FixedSizeReadStream(FixedSizeReadStream const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12532 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12530 };
 
   /// [CompilerGenerated]
   /// @brief Field <ContentLength>k__BackingField, offset: 0x40, size: 0x8, def value: None

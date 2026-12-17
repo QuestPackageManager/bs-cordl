@@ -22,7 +22,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIR::BaseElementBuilder::*)(Il2CppObject*)>(&::UnityEngine::UIElements::UIR::BaseElementBuilder::Build)> {
   constexpr static std::size_t size = 0x2c;
-  constexpr static std::size_t addrs = 0x71a2120;
+  constexpr static std::size_t addrs = 0x71893a4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -36,7 +36,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIR::BaseElementBuilder::*)(Il2CppObject*)>(
     &::UnityEngine::UIElements::UIR::BaseElementBuilder::BuildRenderTreeQuadElement)> {
   constexpr static std::size_t size = 0x600;
-  constexpr static std::size_t addrs = 0x71a214c;
+  constexpr static std::size_t addrs = 0x71893d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -50,7 +50,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIR::BaseElementBuilder::*)(Il2CppObject*)>(
     &::UnityEngine::UIElements::UIR::BaseElementBuilder::BuildStandardElement)> {
   constexpr static std::size_t size = 0x648;
-  constexpr static std::size_t addrs = 0x71a274c;
+  constexpr static std::size_t addrs = 0x71899d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -120,7 +120,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIR::BaseElementBuilder::*)(Il2CppObject*)>(
     &::UnityEngine::UIElements::UIR::BaseElementBuilder::PushVisualElementClipping)> {
   constexpr static std::size_t size = 0x250;
-  constexpr static std::size_t addrs = 0x71a2e98;
+  constexpr static std::size_t addrs = 0x718a11c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -133,7 +133,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(Il2CppObject*)>(&::UnityEngine::UIElements::UIR::BaseElementBuilder::PopVisualElementClipping)> {
   constexpr static std::size_t size = 0x1a4;
-  constexpr static std::size_t addrs = 0x71a31ec;
+  constexpr static std::size_t addrs = 0x718a470;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -146,7 +146,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(Il2CppObject*)>(&::UnityEngine::UIElements::UIR::BaseElementBuilder::InvokeGenerateVisualContent)> {
   constexpr static std::size_t size = 0x104;
-  constexpr static std::size_t addrs = 0x71a30e8;
+  constexpr static std::size_t addrs = 0x718a36c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -159,7 +159,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIR::BaseElementBuilder::*)()>(&::UnityEngine::UIElements::UIR::BaseElementBuilder::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x71a3390;
+  constexpr static std::size_t addrs = 0x718a614;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIR::BaseElementBuilder*>(), { ".ctor", {}, {} })));

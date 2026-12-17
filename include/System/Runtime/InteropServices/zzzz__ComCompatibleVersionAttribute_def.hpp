@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/InteropServices/ComCompatibleVersionAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
@@ -60,7 +60,7 @@ public:
 
   constexpr void __cordl_internal_set__revision(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5fc1048, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fa82b4, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(int32_t major, int32_t minor, int32_t build, int32_t revision);
 
 protected:

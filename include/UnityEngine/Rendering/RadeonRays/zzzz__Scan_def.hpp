@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RadeonRays/Scan.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -44,16 +44,16 @@ public:
   /// @brief Field shaderScan, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_shaderScan, put = __cordl_internal_set_shaderScan)) ::UnityW<::UnityEngine::ComputeShader> shaderScan;
 
-  /// @brief Method Execute, addr 0x6e3c0b4, size 0x240, virtual false, abstract: false, final false
+  /// @brief Method Execute, addr 0x6e2332c, size 0x240, virtual false, abstract: false, final false
   inline void Execute(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::GraphicsBuffer* buffer, uint32_t inputKeysOffset, uint32_t outputKeysOffset, uint32_t scratchDataOffset,
                       uint32_t size);
 
-  /// @brief Method GetScratchDataSizeInDwords, addr 0x6e3c2f4, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method GetScratchDataSizeInDwords, addr 0x6e2356c, size 0x30, virtual false, abstract: false, final false
   static inline uint64_t GetScratchDataSizeInDwords(uint32_t size);
 
   static inline ::UnityEngine::Rendering::RadeonRays::Scan* New_ctor(::UnityEngine::Rendering::RadeonRays::RadeonRaysShaders* shaders);
 
-  /// @brief Method SetState, addr 0x6e3c488, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method SetState, addr 0x6e23700, size 0x134, virtual false, abstract: false, final false
   inline void SetState(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::ComputeShader* shader, int32_t kernelIndex, uint32_t size, ::UnityEngine::GraphicsBuffer* buffer,
                        uint32_t inputKeysOffset, uint32_t scratchDataOffset, uint32_t outputKeysOffset);
 
@@ -81,7 +81,7 @@ public:
 
   constexpr void __cordl_internal_set_shaderScan(::UnityW<::UnityEngine::ComputeShader> value);
 
-  /// @brief Method .ctor, addr 0x6e3c008, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e23280, size 0xac, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::RadeonRays::RadeonRaysShaders* shaders);
 
 protected:
@@ -99,7 +99,7 @@ public:
   Scan(Scan const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20507 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20505 };
 
   /// @brief Field kGroupSize offset 0xffffffff size 0x4
   static constexpr uint32_t kGroupSize{ static_cast<uint32_t>(0x100u) };

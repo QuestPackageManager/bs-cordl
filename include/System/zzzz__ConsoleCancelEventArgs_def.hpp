@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/ConsoleCancelEventArgs.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__ConsoleSpecialKey_def.hpp"
@@ -47,14 +47,14 @@ public:
 
   constexpr void __cordl_internal_set__type(::System::ConsoleSpecialKey value);
 
-  /// @brief Method .ctor, addr 0x60bee88, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a60f4, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x60bee1c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a6088, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(::System::ConsoleSpecialKey type);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Cancel, addr 0x60bee80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Cancel, addr 0x60a60ec, size 0x8, virtual false, abstract: false, final false
   inline bool get_Cancel();
 
 protected:

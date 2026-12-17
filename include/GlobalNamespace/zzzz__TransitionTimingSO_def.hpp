@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/TransitionTimingSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__EaseType_def.hpp"
@@ -62,16 +62,16 @@ public:
 
   constexpr void __cordl_internal_set__easeType(::GlobalNamespace::EaseType value);
 
-  /// @brief Method .ctor, addr 0x68aab44, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6891dbc, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_animationCurve, addr 0x68aab3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_animationCurve, addr 0x6891db4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::AnimationCurve* get_animationCurve();
 
-  /// @brief Method get_easeDuration, addr 0x68aab34, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_easeDuration, addr 0x6891dac, size 0x8, virtual false, abstract: false, final false
   inline float_t get_easeDuration();
 
-  /// @brief Method get_easeType, addr 0x68aab2c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_easeType, addr 0x6891da4, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::EaseType get_easeType();
 
 protected:
@@ -89,7 +89,7 @@ public:
   TransitionTimingSO(TransitionTimingSO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23198 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23114 };
 
   /// [SerializeField]
   /// @brief Field _easeType, offset: 0x18, size: 0x4, def value: None

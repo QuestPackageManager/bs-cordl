@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/Manager/ActionHook.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Meta/XR/ImmersiveDebugger/Manager/zzzz__Hook_def.hpp"
@@ -61,10 +61,10 @@ public:
 
   constexpr void __cordl_internal_set_memberInfo(::System::Reflection::MemberInfo* value);
 
-  /// @brief Method <.ctor>b__0, addr 0x5eb8d50, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method <.ctor>b__0, addr 0x5e9ffbc, size 0xac, virtual false, abstract: false, final false
   inline void __ctor_b__0();
 
-  /// @brief Method .ctor, addr 0x5eb8d2c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e9ff98, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -82,7 +82,7 @@ public:
   ActionHook___c__DisplayClass4_0(ActionHook___c__DisplayClass4_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19010 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19008 };
 
   /// @brief Field memberInfo, offset: 0x10, size: 0x8, def value: None
   ::System::Reflection::MemberInfo* ___memberInfo;
@@ -123,15 +123,15 @@ public:
 
   constexpr void __cordl_internal_set__Delegate_k__BackingField(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5eb5f1c, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e9d188, size 0x128, virtual false, abstract: false, final false
   inline void _ctor(::System::Reflection::MemberInfo* memberInfo, ::Meta::XR::ImmersiveDebugger::Utils::InstanceHandle instanceHandle, ::Meta::XR::ImmersiveDebugger::DebugMember* attribute);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Delegate, addr 0x5eb8d1c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Delegate, addr 0x5e9ff88, size 0x8, virtual false, abstract: false, final false
   inline ::System::Action* get_Delegate();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Delegate, addr 0x5eb8d24, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Delegate, addr 0x5e9ff90, size 0x8, virtual false, abstract: false, final false
   inline void set_Delegate(::System::Action* value);
 
 protected:
@@ -149,7 +149,7 @@ public:
   ActionHook(ActionHook const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19011 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19009 };
 
   /// [CompilerGenerated]
   /// @brief Field <Delegate>k__BackingField, offset: 0x40, size: 0x8, def value: None

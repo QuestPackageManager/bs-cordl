@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/JNINativeMethod.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(JNINativeMethod)
 // Forward declare root types
@@ -31,7 +31,7 @@ public:
   constexpr JNINativeMethod(::StringW name, ::StringW signature, ::System::IntPtr fnPtr) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20699 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20697 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };

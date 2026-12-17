@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Threading/Tasks/AsyncCausalityTracer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(AsyncCausalityTracer)
 namespace System::Threading::Tasks {
@@ -32,21 +32,21 @@ class CORDL_TYPE AsyncCausalityTracer : public ::System::Object {
 public:
   // Declarations
   /// [FriendAccessAllowed]
-  /// @brief Method TraceOperationCompletion, addr 0x611f398, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method TraceOperationCompletion, addr 0x6106604, size 0x4, virtual false, abstract: false, final false
   static inline void TraceOperationCompletion(::System::Threading::Tasks::CausalityTraceLevel traceLevel, int32_t taskId, ::System::Threading::Tasks::AsyncCausalityStatus status);
 
   /// [FriendAccessAllowed]
-  /// @brief Method TraceOperationCreation, addr 0x611f394, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method TraceOperationCreation, addr 0x6106600, size 0x4, virtual false, abstract: false, final false
   static inline void TraceOperationCreation(::System::Threading::Tasks::CausalityTraceLevel traceLevel, int32_t taskId, ::StringW operationName, uint64_t relatedContext);
 
-  /// @brief Method TraceSynchronousWorkCompletion, addr 0x611bc64, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method TraceSynchronousWorkCompletion, addr 0x6102ed0, size 0x4, virtual false, abstract: false, final false
   static inline void TraceSynchronousWorkCompletion(::System::Threading::Tasks::CausalityTraceLevel traceLevel, ::System::Threading::Tasks::CausalitySynchronousWork work);
 
-  /// @brief Method TraceSynchronousWorkStart, addr 0x611f39c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method TraceSynchronousWorkStart, addr 0x6106608, size 0x4, virtual false, abstract: false, final false
   static inline void TraceSynchronousWorkStart(::System::Threading::Tasks::CausalityTraceLevel traceLevel, int32_t taskId, ::System::Threading::Tasks::CausalitySynchronousWork work);
 
   /// [FriendAccessAllowed]
-  /// @brief Method get_LoggingOn, addr 0x611bc5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_LoggingOn, addr 0x6102ec8, size 0x8, virtual false, abstract: false, final false
   static inline bool get_LoggingOn();
 
 protected:

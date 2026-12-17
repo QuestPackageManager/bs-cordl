@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "IgnoranceThirdparty/RingBuffer_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "IgnoranceThirdparty/zzzz__Volatile_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RingBuffer_1)
 // Forward declare root types
@@ -111,7 +111,7 @@ public:
   RingBuffer_1(RingBuffer_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22528 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22444 };
 
   /// @brief Field _entries, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<T> ____entries;

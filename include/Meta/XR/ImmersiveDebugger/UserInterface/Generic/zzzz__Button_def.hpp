@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/UserInterface/Generic/Button.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Meta/XR/ImmersiveDebugger/UserInterface/Generic/zzzz__InteractableController_def.hpp"
@@ -34,15 +34,15 @@ public:
   __declspec(property(get = getStaticF__hapticsClip, put = setStaticF__hapticsClip)) ::GlobalNamespace::OVRHapticsClip* _hapticsClip;
 
   /// [RuntimeInitializeOnLoadMethod((UnityEngine.RuntimeInitializeLoadType)4)]
-  /// @brief Method Init, addr 0x5ead94c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5e94bb8, size 0x4c, virtual false, abstract: false, final false
   static inline void Init();
 
   static inline ::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Button* New_ctor();
 
-  /// @brief Method OnHoverChanged, addr 0x5eadb74, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method OnHoverChanged, addr 0x5e94de0, size 0x20, virtual true, abstract: false, final false
   inline void OnHoverChanged();
 
-  /// @brief Method OnPointerClick, addr 0x5eadb00, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method OnPointerClick, addr 0x5e94d6c, size 0x74, virtual true, abstract: false, final false
   inline void OnPointerClick();
 
   constexpr ::System::Action* const& __cordl_internal_get__Callback_k__BackingField() const;
@@ -51,22 +51,22 @@ public:
 
   constexpr void __cordl_internal_set__Callback_k__BackingField(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5eadccc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e94f38, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::OVRHapticsClip* getStaticF__hapticsClip();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Callback, addr 0x5eadaf0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Callback, addr 0x5e94d5c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Action* get_Callback();
 
-  /// @brief Method get_HapticsClip, addr 0x5ead998, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method get_HapticsClip, addr 0x5e94c04, size 0x158, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRHapticsClip* get_HapticsClip();
 
   static inline void setStaticF__hapticsClip(::GlobalNamespace::OVRHapticsClip* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Callback, addr 0x5eadaf8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Callback, addr 0x5e94d64, size 0x8, virtual false, abstract: false, final false
   inline void set_Callback(::System::Action* value);
 
 protected:
@@ -84,7 +84,7 @@ public:
   Button(Button const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18967 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18965 };
 
   /// [CompilerGenerated]
   /// @brief Field <Callback>k__BackingField, offset: 0x80, size: 0x8, def value: None

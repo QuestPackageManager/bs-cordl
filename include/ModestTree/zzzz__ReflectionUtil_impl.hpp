@@ -24,7 +24,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Array* (*)(::System::Type*, ::System::Collections::Generic::List_1<::System::Object*>*)>(&::ModestTree::ReflectionUtil::CreateArray)> {
   constexpr static std::size_t size = 0x254;
-  constexpr static std::size_t addrs = 0x731d274;
+  constexpr static std::size_t addrs = 0x73044fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -39,7 +39,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Collections::IList* (*)(::System::Type*, ::System::Collections::Generic::List_1<::System::Object*>*)>(
     &::ModestTree::ReflectionUtil::CreateGenericList)> {
   constexpr static std::size_t size = 0x3a0;
-  constexpr static std::size_t addrs = 0x731d4c8;
+  constexpr static std::size_t addrs = 0x7304750;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -53,7 +53,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (*)(::System::Reflection::MethodInfo*)>(&::ModestTree::ReflectionUtil::ToDebugString)> {
   constexpr static std::size_t size = 0x13c;
-  constexpr static std::size_t addrs = 0x731d868;
+  constexpr static std::size_t addrs = 0x7304af0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -66,7 +66,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (*)(::System::Action*)>(&::ModestTree::ReflectionUtil::ToDebugString)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x731d9a4;
+  constexpr static std::size_t addrs = 0x7304c2c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -100,14 +100,14 @@ template <typename TParam1> inline ::StringW ModestTree::ReflectionUtil::ToDebug
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::ModestTree::ReflectionUtil*>(), { "ToDebugString", { ::i2c::class_of<TParam1>() }, { ::i2c::type_of<::System::Action_1<TParam1>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>() }));
   return ::cordl_internals::RunMethodRethrow<::StringW>(nullptr, ___internal_method, action);
 }
 template <typename TParam1, typename TParam2> inline ::StringW ModestTree::ReflectionUtil::ToDebugString(::System::Action_2<TParam1, TParam2>* action) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::ModestTree::ReflectionUtil*>(),
                                               { "ToDebugString", { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>() }, { ::i2c::type_of<::System::Action_2<TParam1, TParam2>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>() }));
   return ::cordl_internals::RunMethodRethrow<::StringW>(nullptr, ___internal_method, action);
 }
 template <typename TParam1, typename TParam2, typename TParam3> inline ::StringW ModestTree::ReflectionUtil::ToDebugString(::System::Action_3<TParam1, TParam2, TParam3>* action) {
@@ -116,7 +116,7 @@ template <typename TParam1, typename TParam2, typename TParam3> inline ::StringW
                                                                                                                { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>() },
                                                                                                                { ::i2c::type_of<::System::Action_3<TParam1, TParam2, TParam3>*>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>() }));
   return ::cordl_internals::RunMethodRethrow<::StringW>(nullptr, ___internal_method, action);
 }
 template <typename TParam1, typename TParam2, typename TParam3, typename TParam4>
@@ -126,8 +126,8 @@ inline ::StringW ModestTree::ReflectionUtil::ToDebugString(::System::Action_4<TP
       (::i2c::find_method(::i2c::class_of<::ModestTree::ReflectionUtil*>(), { "ToDebugString",
                                                                               { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>() },
                                                                               { ::i2c::type_of<::System::Action_4<TParam1, TParam2, TParam3, TParam4>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>() }));
   return ::cordl_internals::RunMethodRethrow<::StringW>(nullptr, ___internal_method, action);
 }
 template <typename TParam1, typename TParam2, typename TParam3, typename TParam4, typename TParam5>
@@ -137,8 +137,8 @@ inline ::StringW ModestTree::ReflectionUtil::ToDebugString(::System::Action_5<TP
                                               { "ToDebugString",
                                                 { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>(), ::i2c::class_of<TParam5>() },
                                                 { ::i2c::type_of<::System::Action_5<TParam1, TParam2, TParam3, TParam4, TParam5>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(),
-                                                                                                                     ::i2c::class_of<TParam4>(), ::i2c::class_of<TParam5>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>(), ::i2c::class_of<TParam5>() }));
   return ::cordl_internals::RunMethodRethrow<::StringW>(nullptr, ___internal_method, action);
 }
 template <typename TParam1, typename TParam2, typename TParam3, typename TParam4, typename TParam5, typename TParam6>
@@ -149,22 +149,22 @@ inline ::StringW ModestTree::ReflectionUtil::ToDebugString(::System::Action_6<TP
                                                                                                     ::i2c::class_of<TParam4>(), ::i2c::class_of<TParam5>(), ::i2c::class_of<TParam6>() },
                                                                                                   { ::i2c::type_of<::System::Action_6<TParam1, TParam2, TParam3, TParam4, TParam5, TParam6>*>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>(),
-                                                                                       ::i2c::class_of<TParam5>(), ::i2c::class_of<TParam6>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>(),
+                                                                                      ::i2c::class_of<TParam5>(), ::i2c::class_of<TParam6>() }));
   return ::cordl_internals::RunMethodRethrow<::StringW>(nullptr, ___internal_method, action);
 }
 template <typename TParam1> inline ::StringW ModestTree::ReflectionUtil::ToDebugString(::System::Func_1<TParam1>* func) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::ModestTree::ReflectionUtil*>(), { "ToDebugString", { ::i2c::class_of<TParam1>() }, { ::i2c::type_of<::System::Func_1<TParam1>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>() }));
   return ::cordl_internals::RunMethodRethrow<::StringW>(nullptr, ___internal_method, func);
 }
 template <typename TParam1, typename TParam2> inline ::StringW ModestTree::ReflectionUtil::ToDebugString(::System::Func_2<TParam1, TParam2>* func) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::ModestTree::ReflectionUtil*>(),
                                               { "ToDebugString", { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>() }, { ::i2c::type_of<::System::Func_2<TParam1, TParam2>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>() }));
   return ::cordl_internals::RunMethodRethrow<::StringW>(nullptr, ___internal_method, func);
 }
 template <typename TParam1, typename TParam2, typename TParam3> inline ::StringW ModestTree::ReflectionUtil::ToDebugString(::System::Func_3<TParam1, TParam2, TParam3>* func) {
@@ -173,7 +173,7 @@ template <typename TParam1, typename TParam2, typename TParam3> inline ::StringW
                                                                                                                { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>() },
                                                                                                                { ::i2c::type_of<::System::Func_3<TParam1, TParam2, TParam3>*>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>() }));
   return ::cordl_internals::RunMethodRethrow<::StringW>(nullptr, ___internal_method, func);
 }
 template <typename TParam1, typename TParam2, typename TParam3, typename TParam4>
@@ -183,8 +183,8 @@ inline ::StringW ModestTree::ReflectionUtil::ToDebugString(::System::Func_4<TPar
       (::i2c::find_method(::i2c::class_of<::ModestTree::ReflectionUtil*>(), { "ToDebugString",
                                                                               { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>() },
                                                                               { ::i2c::type_of<::System::Func_4<TParam1, TParam2, TParam3, TParam4>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>() }));
   return ::cordl_internals::RunMethodRethrow<::StringW>(nullptr, ___internal_method, func);
 }
 // Ctor Parameters []

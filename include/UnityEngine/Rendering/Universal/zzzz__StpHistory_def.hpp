@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/StpHistory.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__CameraHistoryItem_def.hpp"
 #include "UnityEngine/Rendering/zzzz__STP_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(StpHistory)
 namespace UnityEngine::Rendering::Universal {
@@ -34,18 +34,18 @@ public:
   /// @brief Field m_historyContexts, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_m_historyContexts, put = __cordl_internal_set_m_historyContexts)) ::ArrayW<::UnityEngine::Rendering::STP_HistoryContext*> m_historyContexts;
 
-  /// @brief Method GetHistoryContext, addr 0x6cf5cf8, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method GetHistoryContext, addr 0x6cdcf70, size 0x30, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::STP_HistoryContext* GetHistoryContext(int32_t eyeIndex);
 
   static inline ::UnityEngine::Rendering::Universal::StpHistory* New_ctor();
 
-  /// @brief Method OnCreate, addr 0x6cf5be4, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method OnCreate, addr 0x6cdce5c, size 0xb4, virtual true, abstract: false, final false
   inline void OnCreate(::UnityEngine::Rendering::BufferedRTHandleSystem* owner, uint32_t typeId);
 
-  /// @brief Method Reset, addr 0x6cf5c98, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x6cdcf10, size 0x60, virtual true, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method Update, addr 0x6cf5d28, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x6cdcfa0, size 0xcc, virtual false, abstract: false, final false
   inline bool Update(::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData);
 
   constexpr ::ArrayW<::UnityEngine::Rendering::STP_HistoryContext*> const& __cordl_internal_get_m_historyContexts() const;
@@ -54,7 +54,7 @@ public:
 
   constexpr void __cordl_internal_set_m_historyContexts(::ArrayW<::UnityEngine::Rendering::STP_HistoryContext*> value);
 
-  /// @brief Method .ctor, addr 0x6cf5df4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cdd06c, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -72,7 +72,7 @@ public:
   StpHistory(StpHistory const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13009 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13007 };
 
   /// @brief Field m_historyContexts, offset: 0x20, size: 0x8, def value: None
   ::ArrayW<::UnityEngine::Rendering::STP_HistoryContext*> ___m_historyContexts;

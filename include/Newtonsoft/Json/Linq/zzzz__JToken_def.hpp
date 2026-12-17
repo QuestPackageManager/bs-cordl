@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Linq/JToken.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/Linq/zzzz__JTokenType_def.hpp"
@@ -8,8 +8,8 @@ CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__ConfiguredTaskAwaitable_1_def.hpp"
 #include "System/Threading/zzzz__CancellationToken_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -231,7 +231,7 @@ public:
 
   constexpr void __cordl_internal_set_LinePosition(int32_t value);
 
-  /// @brief Method .ctor, addr 0x61da468, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61c16d4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t lineNumber, int32_t linePosition);
 
 protected:
@@ -249,7 +249,7 @@ public:
   JToken_LineInfoAnnotation(JToken_LineInfoAnnotation const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13852 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13850 };
 
   /// @brief Field LineNumber, offset: 0x10, size: 0x4, def value: None
   int32_t ___LineNumber;
@@ -310,34 +310,34 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x61db414, size 0x74, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x61c2680, size 0x74, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::Newtonsoft::Json::Linq::JToken__AfterSelf_d__49* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerable<Newtonsoft.Json.Linq.JToken>.GetEnumerator, addr 0x61db4d0, size 0x98, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerable<Newtonsoft.Json.Linq.JToken>.GetEnumerator, addr 0x61c273c, size 0x98, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerator_1<::Newtonsoft::Json::Linq::JToken*>* System_Collections_Generic_IEnumerable_Newtonsoft_Json_Linq_JToken__GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<Newtonsoft.Json.Linq.JToken>.get_Current, addr 0x61db488, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<Newtonsoft.Json.Linq.JToken>.get_Current, addr 0x61c26f4, size 0x8, virtual true, abstract: false, final true
   inline ::Newtonsoft::Json::Linq::JToken* System_Collections_Generic_IEnumerator_Newtonsoft_Json_Linq_JToken__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x61db568, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x61c27d4, size 0x4, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x61db490, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x61c26fc, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x61db4c8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x61c2734, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x61db410, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x61c267c, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -371,7 +371,7 @@ public:
   constexpr void __cordl_internal_set__o_5__2(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x61d217c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61b93e8, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerable_1<::Newtonsoft::Json::Linq::JToken*>"
@@ -404,7 +404,7 @@ public:
   JToken__AfterSelf_d__49(JToken__AfterSelf_d__49 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13853 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13851 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -586,7 +586,7 @@ public:
   JToken__Annotations_d__185_1(JToken__Annotations_d__185_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13854 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13852 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -663,34 +663,34 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x61db570, size 0x1c8, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x61c27dc, size 0x1c8, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::Newtonsoft::Json::Linq::JToken__Annotations_d__186* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerable<System.Object>.GetEnumerator, addr 0x61db780, size 0xa0, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerable<System.Object>.GetEnumerator, addr 0x61c29ec, size 0xa0, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerator_1<::System::Object*>* System_Collections_Generic_IEnumerable_System_Object__GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x61db738, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x61c29a4, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x61db820, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x61c2a8c, size 0x4, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x61db740, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x61c29ac, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x61db778, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x61c29e4, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x61db56c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x61c27d8, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -742,7 +742,7 @@ public:
   constexpr void __cordl_internal_set_type(::System::Type* value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x61daf70, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61c21dc, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerable_1<::System::Object*>"
@@ -775,7 +775,7 @@ public:
   JToken__Annotations_d__186(JToken__Annotations_d__186 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13855 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13853 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -870,34 +870,34 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x61db828, size 0x9c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x61c2a94, size 0x9c, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::Newtonsoft::Json::Linq::JToken__BeforeSelf_d__50* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerable<Newtonsoft.Json.Linq.JToken>.GetEnumerator, addr 0x61db90c, size 0x98, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerable<Newtonsoft.Json.Linq.JToken>.GetEnumerator, addr 0x61c2b78, size 0x98, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerator_1<::Newtonsoft::Json::Linq::JToken*>* System_Collections_Generic_IEnumerable_Newtonsoft_Json_Linq_JToken__GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<Newtonsoft.Json.Linq.JToken>.get_Current, addr 0x61db8c4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<Newtonsoft.Json.Linq.JToken>.get_Current, addr 0x61c2b30, size 0x8, virtual true, abstract: false, final true
   inline ::Newtonsoft::Json::Linq::JToken* System_Collections_Generic_IEnumerator_Newtonsoft_Json_Linq_JToken__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x61db9a4, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x61c2c10, size 0x4, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x61db8cc, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x61c2b38, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x61db904, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x61c2b70, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x61db824, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x61c2a90, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -931,7 +931,7 @@ public:
   constexpr void __cordl_internal_set__o_5__2(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x61d220c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61b9478, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerable_1<::Newtonsoft::Json::Linq::JToken*>"
@@ -964,7 +964,7 @@ public:
   JToken__BeforeSelf_d__50(JToken__BeforeSelf_d__50 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13856 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13854 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -1048,34 +1048,34 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x61db9ac, size 0x74, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x61c2c18, size 0x74, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::Newtonsoft::Json::Linq::JToken__GetAncestors_d__48* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerable<Newtonsoft.Json.Linq.JToken>.GetEnumerator, addr 0x61dba68, size 0xa0, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerable<Newtonsoft.Json.Linq.JToken>.GetEnumerator, addr 0x61c2cd4, size 0xa0, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerator_1<::Newtonsoft::Json::Linq::JToken*>* System_Collections_Generic_IEnumerable_Newtonsoft_Json_Linq_JToken__GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<Newtonsoft.Json.Linq.JToken>.get_Current, addr 0x61dba20, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<Newtonsoft.Json.Linq.JToken>.get_Current, addr 0x61c2c8c, size 0x8, virtual true, abstract: false, final true
   inline ::Newtonsoft::Json::Linq::JToken* System_Collections_Generic_IEnumerator_Newtonsoft_Json_Linq_JToken__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x61dbb08, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x61c2d74, size 0x4, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x61dba28, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x61c2c94, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x61dba60, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x61c2ccc, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x61db9a8, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x61c2c14, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -1121,7 +1121,7 @@ public:
   constexpr void __cordl_internal_set_self(bool value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x61d20ec, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61b9358, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerable_1<::Newtonsoft::Json::Linq::JToken*>"
@@ -1154,7 +1154,7 @@ public:
   JToken__GetAncestors_d__48(JToken__GetAncestors_d__48 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13857 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13855 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -1211,11 +1211,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x61dbb0c, size 0xb60, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x61c2d78, size 0xb60, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x61dc66c, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x61c38d8, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(/* [Nullable(0)] */ ::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -1244,7 +1244,7 @@ public:
                                        ::System::Runtime::CompilerServices::ConfiguredTaskAwaitable_1_ConfiguredTaskAwaiter<::Newtonsoft::Json::Linq::JProperty*> __u__5) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13858 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13856 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x88 };
@@ -1434,27 +1434,27 @@ public:
   constexpr operator ::System::ICloneable*() noexcept;
 
   /// [NullableContext(2)]
-  /// @brief Method AddAfterSelf, addr 0x61d1f1c, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method AddAfterSelf, addr 0x61b9188, size 0xa0, virtual false, abstract: false, final false
   inline void AddAfterSelf(::System::Object* content);
 
-  /// @brief Method AddAnnotation, addr 0x61da470, size 0x224, virtual false, abstract: false, final false
+  /// @brief Method AddAnnotation, addr 0x61c16dc, size 0x224, virtual false, abstract: false, final false
   inline void AddAnnotation(::System::Object* annotation);
 
   /// [NullableContext(2)]
-  /// @brief Method AddBeforeSelf, addr 0x61d1fbc, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method AddBeforeSelf, addr 0x61b9228, size 0xa0, virtual false, abstract: false, final false
   inline void AddBeforeSelf(::System::Object* content);
 
   /// [IteratorStateMachine(typeof(Newtonsoft.Json.Linq.JToken::<AfterSelf>d__49))]
-  /// @brief Method AfterSelf, addr 0x61d210c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method AfterSelf, addr 0x61b9378, size 0x70, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::Newtonsoft::Json::Linq::JToken*>* AfterSelf();
 
-  /// @brief Method Ancestors, addr 0x61d205c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Ancestors, addr 0x61b92c8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::Newtonsoft::Json::Linq::JToken*>* Ancestors();
 
-  /// @brief Method AncestorsAndSelf, addr 0x61d20e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method AncestorsAndSelf, addr 0x61b9350, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::Newtonsoft::Json::Linq::JToken*>* AncestorsAndSelf();
 
-  /// @brief Method Annotation, addr 0x61dada8, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method Annotation, addr 0x61c2014, size 0x150, virtual false, abstract: false, final false
   inline ::System::Object* Annotation(::System::Type* type);
 
   /// @brief Method Annotation, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -1463,7 +1463,7 @@ public:
   inline T Annotation();
 
   /// [IteratorStateMachine(typeof(Newtonsoft.Json.Linq.JToken::<Annotations>d__186))]
-  /// @brief Method Annotations, addr 0x61daef8, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method Annotations, addr 0x61c2164, size 0x78, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::System::Object*>* Annotations(::System::Type* type);
 
   /// [IteratorStateMachine(typeof(Newtonsoft.Json.Linq.JToken::<Annotations>d__185`1<T>))]
@@ -1473,10 +1473,10 @@ public:
   inline ::System::Collections::Generic::IEnumerable_1<T>* Annotations();
 
   /// [IteratorStateMachine(typeof(Newtonsoft.Json.Linq.JToken::<BeforeSelf>d__50))]
-  /// @brief Method BeforeSelf, addr 0x61d219c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method BeforeSelf, addr 0x61b9408, size 0x70, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::Newtonsoft::Json::Linq::JToken*>* BeforeSelf();
 
-  /// @brief Method Children, addr 0x61d246c, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method Children, addr 0x61b96d8, size 0x5c, virtual true, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JEnumerable_1<::Newtonsoft::Json::Linq::JToken*> Children();
 
   /// [NullableContext(0)]
@@ -1486,98 +1486,98 @@ public:
   /// @brief Method CloneToken, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::Newtonsoft::Json::Linq::JToken* CloneToken(/* [Nullable(2)] */ ::Newtonsoft::Json::Linq::JsonCloneSettings* settings);
 
-  /// @brief Method CopyAnnotations, addr 0x61c4208, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method CopyAnnotations, addr 0x61ab474, size 0x9c, virtual false, abstract: false, final false
   inline void CopyAnnotations(::Newtonsoft::Json::Linq::JToken* target, ::Newtonsoft::Json::Linq::JToken* source);
 
-  /// @brief Method CreateReader, addr 0x61d8dc0, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method CreateReader, addr 0x61c002c, size 0x60, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::JsonReader* CreateReader();
 
-  /// @brief Method DeepClone, addr 0x61dad84, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method DeepClone, addr 0x61c1ff0, size 0x14, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JToken* DeepClone();
 
-  /// @brief Method DeepClone, addr 0x61dad98, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method DeepClone, addr 0x61c2004, size 0x10, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JToken* DeepClone(::Newtonsoft::Json::Linq::JsonCloneSettings* settings);
 
   /// @brief Method DeepEquals, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline bool DeepEquals(::Newtonsoft::Json::Linq::JToken* node);
 
   /// [NullableContext(2)]
-  /// @brief Method DeepEquals, addr 0x61d1b74, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method DeepEquals, addr 0x61b8de0, size 0x30, virtual false, abstract: false, final false
   static inline bool DeepEquals(::Newtonsoft::Json::Linq::JToken* t1, ::Newtonsoft::Json::Linq::JToken* t2);
 
-  /// @brief Method EnsureValue, addr 0x61d2788, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method EnsureValue, addr 0x61b99f4, size 0x11c, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JValue* EnsureValue(::Newtonsoft::Json::Linq::JToken* value);
 
-  /// @brief Method FromObject, addr 0x61d8e20, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method FromObject, addr 0x61c008c, size 0x6c, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* FromObject(::System::Object* o);
 
-  /// @brief Method FromObject, addr 0x61d8e8c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method FromObject, addr 0x61c00f8, size 0x68, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* FromObject(::System::Object* o, ::Newtonsoft::Json::JsonSerializer* jsonSerializer);
 
-  /// @brief Method FromObjectInternal, addr 0x61cba00, size 0x1e8, virtual false, abstract: false, final false
+  /// @brief Method FromObjectInternal, addr 0x61b2c6c, size 0x1e8, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* FromObjectInternal(::System::Object* o, ::Newtonsoft::Json::JsonSerializer* jsonSerializer);
 
   /// [IteratorStateMachine(typeof(Newtonsoft.Json.Linq.JToken::<GetAncestors>d__48))]
-  /// @brief Method GetAncestors, addr 0x61d2064, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method GetAncestors, addr 0x61b92d0, size 0x80, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::Newtonsoft::Json::Linq::JToken*>* GetAncestors(bool self);
 
   /// @brief Method GetDeepHashCode, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline int32_t GetDeepHashCode();
 
-  /// @brief Method GetMetaObject, addr 0x61dac98, size 0xc8, virtual true, abstract: false, final false
+  /// @brief Method GetMetaObject, addr 0x61c1f04, size 0xc8, virtual true, abstract: false, final false
   inline ::System::Dynamic::DynamicMetaObject* GetMetaObject(::System::Linq::Expressions::Expression* parameter);
 
-  /// @brief Method GetType, addr 0x61d28a4, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method GetType, addr 0x61b9b10, size 0x100, virtual false, abstract: false, final false
   static inline ::StringW GetType(::Newtonsoft::Json::Linq::JToken* token);
 
-  /// @brief Method Load, addr 0x61da3a4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Load, addr 0x61c1610, size 0x5c, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* Load(::Newtonsoft::Json::JsonReader* reader);
 
-  /// @brief Method Load, addr 0x61da33c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method Load, addr 0x61c15a8, size 0x68, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* Load(::Newtonsoft::Json::JsonReader* reader, /* [Nullable(2)] */ ::Newtonsoft::Json::Linq::JsonLoadSettings* settings);
 
-  /// @brief Method LoadAsync, addr 0x61d1a88, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method LoadAsync, addr 0x61b8cf4, size 0x6c, virtual false, abstract: false, final false
   static inline ::System::Threading::Tasks::Task_1<::Newtonsoft::Json::Linq::JToken*>* LoadAsync(::Newtonsoft::Json::JsonReader* reader, ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method LoadAsync, addr 0x61d1af4, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method LoadAsync, addr 0x61b8d60, size 0x70, virtual false, abstract: false, final false
   static inline ::System::Threading::Tasks::Task_1<::Newtonsoft::Json::Linq::JToken*>*
   LoadAsync(::Newtonsoft::Json::JsonReader* reader, /* [Nullable(2)] */ ::Newtonsoft::Json::Linq::JsonLoadSettings* settings, ::System::Threading::CancellationToken cancellationToken);
 
   static inline ::Newtonsoft::Json::Linq::JToken* New_ctor();
 
-  /// @brief Method Newtonsoft.Json.IJsonLineInfo.HasLineInfo, addr 0x61da694, size 0x58, virtual true, abstract: false, final true
+  /// @brief Method Newtonsoft.Json.IJsonLineInfo.HasLineInfo, addr 0x61c1900, size 0x58, virtual true, abstract: false, final true
   inline bool Newtonsoft_Json_IJsonLineInfo_HasLineInfo();
 
-  /// @brief Method Newtonsoft.Json.IJsonLineInfo.get_LineNumber, addr 0x61da6ec, size 0x58, virtual true, abstract: false, final true
+  /// @brief Method Newtonsoft.Json.IJsonLineInfo.get_LineNumber, addr 0x61c1958, size 0x58, virtual true, abstract: false, final true
   inline int32_t Newtonsoft_Json_IJsonLineInfo_get_LineNumber();
 
-  /// @brief Method Newtonsoft.Json.IJsonLineInfo.get_LinePosition, addr 0x61da744, size 0x58, virtual true, abstract: false, final true
+  /// @brief Method Newtonsoft.Json.IJsonLineInfo.get_LinePosition, addr 0x61c19b0, size 0x58, virtual true, abstract: false, final true
   inline int32_t Newtonsoft_Json_IJsonLineInfo_get_LinePosition();
 
-  /// @brief Method Newtonsoft.Json.Linq.IJEnumerable<Newtonsoft.Json.Linq.JToken>.get_Item, addr 0x61d8db0, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method Newtonsoft.Json.Linq.IJEnumerable<Newtonsoft.Json.Linq.JToken>.get_Item, addr 0x61c001c, size 0x10, virtual true, abstract: false, final true
   inline ::Newtonsoft::Json::Linq::IJEnumerable_1<::Newtonsoft::Json::Linq::JToken*>* Newtonsoft_Json_Linq_IJEnumerable_Newtonsoft_Json_Linq_JToken__get_Item(::System::Object* key);
 
-  /// @brief Method Parse, addr 0x61da0fc, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x61c1368, size 0x5c, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* Parse(::StringW json);
 
-  /// @brief Method Parse, addr 0x61da158, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x61c13c4, size 0x1e4, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* Parse(::StringW json, /* [Nullable(2)] */ ::Newtonsoft::Json::Linq::JsonLoadSettings* settings);
 
-  /// @brief Method ReadFrom, addr 0x61d9d3c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method ReadFrom, addr 0x61c0fa8, size 0x5c, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* ReadFrom(::Newtonsoft::Json::JsonReader* reader);
 
-  /// @brief Method ReadFrom, addr 0x61d9d98, size 0x364, virtual false, abstract: false, final false
+  /// @brief Method ReadFrom, addr 0x61c1004, size 0x364, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* ReadFrom(::Newtonsoft::Json::JsonReader* reader, /* [Nullable(2)] */ ::Newtonsoft::Json::Linq::JsonLoadSettings* settings);
 
-  /// @brief Method ReadFromAsync, addr 0x61d1928, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method ReadFromAsync, addr 0x61b8b94, size 0x6c, virtual false, abstract: false, final false
   static inline ::System::Threading::Tasks::Task_1<::Newtonsoft::Json::Linq::JToken*>* ReadFromAsync(::Newtonsoft::Json::JsonReader* reader, ::System::Threading::CancellationToken cancellationToken);
 
   /// [AsyncStateMachine(typeof(Newtonsoft.Json.Linq.JToken::<ReadFromAsync>d__3))]
-  /// @brief Method ReadFromAsync, addr 0x61d1994, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method ReadFromAsync, addr 0x61b8c00, size 0xf4, virtual false, abstract: false, final false
   static inline ::System::Threading::Tasks::Task_1<::Newtonsoft::Json::Linq::JToken*>*
   ReadFromAsync(::Newtonsoft::Json::JsonReader* reader, /* [Nullable(2)] */ ::Newtonsoft::Json::Linq::JsonLoadSettings* settings, ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method Remove, addr 0x61cbff0, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method Remove, addr 0x61b325c, size 0x68, virtual false, abstract: false, final false
   inline void Remove();
 
   /// @brief Method RemoveAnnotations, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -1585,61 +1585,61 @@ public:
     requires(::cordl_internals::reference_type_constraint<T>)
   inline void RemoveAnnotations();
 
-  /// @brief Method RemoveAnnotations, addr 0x61daf90, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method RemoveAnnotations, addr 0x61c21fc, size 0x1b8, virtual false, abstract: false, final false
   inline void RemoveAnnotations(::System::Type* type);
 
-  /// @brief Method Replace, addr 0x61c76bc, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method Replace, addr 0x61ae928, size 0x70, virtual false, abstract: false, final false
   inline void Replace(::Newtonsoft::Json::Linq::JToken* value);
 
-  /// @brief Method SelectToken, addr 0x61da79c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SelectToken, addr 0x61c1a08, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JToken* SelectToken(::StringW path);
 
-  /// @brief Method SelectToken, addr 0x61dab00, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method SelectToken, addr 0x61c1d6c, size 0x84, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JToken* SelectToken(::StringW path, bool errorWhenNoMatch);
 
   /// [NullableContext(2)]
-  /// @brief Method SelectToken, addr 0x61da7a4, size 0x35c, virtual false, abstract: false, final false
+  /// @brief Method SelectToken, addr 0x61c1a10, size 0x35c, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JToken* SelectToken(/* [Nullable(1)] */ ::StringW path, ::Newtonsoft::Json::Linq::JsonSelectSettings* settings);
 
-  /// @brief Method SelectTokens, addr 0x61dab84, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SelectTokens, addr 0x61c1df0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::Newtonsoft::Json::Linq::JToken*>* SelectTokens(::StringW path);
 
-  /// @brief Method SelectTokens, addr 0x61dac14, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method SelectTokens, addr 0x61c1e80, size 0x84, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::Newtonsoft::Json::Linq::JToken*>* SelectTokens(::StringW path, bool errorWhenNoMatch);
 
-  /// @brief Method SelectTokens, addr 0x61dab8c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method SelectTokens, addr 0x61c1df8, size 0x88, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::Newtonsoft::Json::Linq::JToken*>* SelectTokens(::StringW path, /* [Nullable(2)] */ ::Newtonsoft::Json::Linq::JsonSelectSettings* settings);
 
   /// [NullableContext(2)]
-  /// @brief Method SetLineInfo, addr 0x61c2e74, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method SetLineInfo, addr 0x61aa0e0, size 0x1a4, virtual false, abstract: false, final false
   inline void SetLineInfo(::Newtonsoft::Json::IJsonLineInfo* lineInfo, ::Newtonsoft::Json::Linq::JsonLoadSettings* settings);
 
-  /// @brief Method SetLineInfo, addr 0x61da400, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method SetLineInfo, addr 0x61c166c, size 0x68, virtual false, abstract: false, final false
   inline void SetLineInfo(int32_t lineNumber, int32_t linePosition);
 
-  /// @brief Method System.Collections.Generic.IEnumerable<Newtonsoft.Json.Linq.JToken>.GetEnumerator, addr 0x61d8d14, size 0x9c, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerable<Newtonsoft.Json.Linq.JToken>.GetEnumerator, addr 0x61bff80, size 0x9c, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerator_1<::Newtonsoft::Json::Linq::JToken*>* System_Collections_Generic_IEnumerable_Newtonsoft_Json_Linq_JToken__GetEnumerator();
 
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x61d8c7c, size 0x98, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x61bfee8, size 0x98, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
-  /// @brief Method System.Dynamic.IDynamicMetaObjectProvider.GetMetaObject, addr 0x61dad60, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method System.Dynamic.IDynamicMetaObjectProvider.GetMetaObject, addr 0x61c1fcc, size 0x10, virtual true, abstract: false, final true
   inline ::System::Dynamic::DynamicMetaObject* System_Dynamic_IDynamicMetaObjectProvider_GetMetaObject(::System::Linq::Expressions::Expression* parameter);
 
-  /// @brief Method System.ICloneable.Clone, addr 0x61dad70, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method System.ICloneable.Clone, addr 0x61c1fdc, size 0x14, virtual true, abstract: false, final true
   inline ::System::Object* System_ICloneable_Clone();
 
-  /// @brief Method ToBigInteger, addr 0x61d76d8, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method ToBigInteger, addr 0x61be944, size 0x154, virtual false, abstract: false, final false
   static inline ::System::Numerics::BigInteger ToBigInteger(::Newtonsoft::Json::Linq::JToken* value);
 
-  /// @brief Method ToBigIntegerNullable, addr 0x61d782c, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method ToBigIntegerNullable, addr 0x61bea98, size 0x198, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<::System::Numerics::BigInteger> ToBigIntegerNullable(::Newtonsoft::Json::Linq::JToken* value);
 
-  /// @brief Method ToObject, addr 0x61d8ef4, size 0xc18, virtual false, abstract: false, final false
+  /// @brief Method ToObject, addr 0x61c0160, size 0xc18, virtual false, abstract: false, final false
   inline ::System::Object* ToObject(::System::Type* objectType);
 
   /// [NullableContext(2)]
-  /// @brief Method ToObject, addr 0x61d9b0c, size 0x230, virtual false, abstract: false, final false
+  /// @brief Method ToObject, addr 0x61c0d78, size 0x230, virtual false, abstract: false, final false
   inline ::System::Object* ToObject(::System::Type* objectType, /* [Nullable(1)] */ ::Newtonsoft::Json::JsonSerializer* jsonSerializer);
 
   /// [NullableContext(2)]
@@ -1650,13 +1650,13 @@ public:
   /// @brief Method ToObject, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> inline T ToObject(/* [Nullable(1)] */ ::Newtonsoft::Json::JsonSerializer* jsonSerializer);
 
-  /// @brief Method ToString, addr 0x61d24c8, size 0xa4, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x61b9734, size 0xa4, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method ToString, addr 0x61d256c, size 0x21c, virtual false, abstract: false, final false
+  /// @brief Method ToString, addr 0x61b97d8, size 0x21c, virtual false, abstract: false, final false
   inline ::StringW ToString(::Newtonsoft::Json::Formatting formatting, /* [ParamArray] */ ::ArrayW<::Newtonsoft::Json::JsonConverter*> converters);
 
-  /// @brief Method ValidateToken, addr 0x61d29a4, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method ValidateToken, addr 0x61b9c10, size 0xd0, virtual false, abstract: false, final false
   static inline bool ValidateToken(::Newtonsoft::Json::Linq::JToken* o, ::ArrayW<::Newtonsoft::Json::Linq::JTokenType> validTypes, bool nullable);
 
   /// [NullableContext(2)]
@@ -1670,11 +1670,11 @@ public:
   /// @brief Method WriteTo, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void WriteTo(::Newtonsoft::Json::JsonWriter* writer, /* [ParamArray] */ ::ArrayW<::Newtonsoft::Json::JsonConverter*> converters);
 
-  /// @brief Method WriteToAsync, addr 0x61d18dc, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method WriteToAsync, addr 0x61b8b48, size 0x38, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task* WriteToAsync(::Newtonsoft::Json::JsonWriter* writer, ::System::Threading::CancellationToken cancellationToken,
                                                         /* [ParamArray] */ ::ArrayW<::Newtonsoft::Json::JsonConverter*> converters);
 
-  /// @brief Method WriteToAsync, addr 0x61d1914, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method WriteToAsync, addr 0x61b8b80, size 0x14, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* WriteToAsync(::Newtonsoft::Json::JsonWriter* writer, /* [ParamArray] */ ::ArrayW<::Newtonsoft::Json::JsonConverter*> converters);
 
   constexpr ::System::Object* const& __cordl_internal_get__annotations() const;
@@ -1701,7 +1701,7 @@ public:
 
   constexpr void __cordl_internal_set__previous(::Newtonsoft::Json::Linq::JToken* value);
 
-  /// @brief Method .ctor, addr 0x61c4204, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61ab470, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<::Newtonsoft::Json::Linq::JTokenType> getStaticF_BigIntegerTypes();
@@ -1726,40 +1726,40 @@ public:
 
   static inline ::Newtonsoft::Json::Linq::JTokenEqualityComparer* getStaticF__equalityComparer();
 
-  /// @brief Method get_EqualityComparer, addr 0x61c7f0c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method get_EqualityComparer, addr 0x61af178, size 0xc0, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JTokenEqualityComparer* get_EqualityComparer();
 
   /// [NullableContext(2)]
-  /// @brief Method get_First, addr 0x61d234c, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method get_First, addr 0x61b95b8, size 0x90, virtual true, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JToken* get_First();
 
   /// @brief Method get_HasValues, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline bool get_HasValues();
 
-  /// @brief Method get_Item, addr 0x61d222c, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method get_Item, addr 0x61b9498, size 0x90, virtual true, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JToken* get_Item(::System::Object* key);
 
   /// [NullableContext(2)]
-  /// @brief Method get_Last, addr 0x61d23dc, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method get_Last, addr 0x61b9648, size 0x90, virtual true, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JToken* get_Last();
 
   /// [NullableContext(2)]
-  /// @brief Method get_Next, addr 0x61d1ba4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Next, addr 0x61b8e10, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JToken* get_Next();
 
   /// [NullableContext(2)]
   /// [DebuggerStepThrough]
-  /// @brief Method get_Parent, addr 0x61d1b64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Parent, addr 0x61b8dd0, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JContainer* get_Parent();
 
-  /// @brief Method get_Path, addr 0x61d1bc4, size 0x358, virtual false, abstract: false, final false
+  /// @brief Method get_Path, addr 0x61b8e30, size 0x358, virtual false, abstract: false, final false
   inline ::StringW get_Path();
 
   /// [NullableContext(2)]
-  /// @brief Method get_Previous, addr 0x61d1bb4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Previous, addr 0x61b8e20, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JToken* get_Previous();
 
-  /// @brief Method get_Root, addr 0x61c4ec8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_Root, addr 0x61ac134, size 0x18, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Linq::JToken* get_Root();
 
   /// @brief Method get_Type, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -1784,258 +1784,258 @@ public:
   constexpr ::System::ICloneable* i___System__ICloneable() noexcept;
 
   /// [NullableContext(2)]
-  /// @brief Method op_Explicit, addr 0x61d69b8, size 0x240, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bdc24, size 0x240, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> op_Explicit___ArrayW_uint8_t_(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [NullableContext(2)]
-  /// @brief Method op_Explicit, addr 0x61d6368, size 0x288, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bd5d4, size 0x288, virtual false, abstract: false, final false
   static inline ::StringW op_Explicit___StringW(::Newtonsoft::Json::Linq::JToken* value);
 
-  /// @brief Method op_Explicit, addr 0x61d5378, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bc5e4, size 0x1f4, virtual false, abstract: false, final false
   static inline ::System::DateTime op_Explicit___System__DateTime(::Newtonsoft::Json::Linq::JToken* value);
 
-  /// @brief Method op_Explicit, addr 0x61d2c80, size 0x248, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61b9eec, size 0x248, virtual false, abstract: false, final false
   static inline ::System::DateTimeOffset op_Explicit___System__DateTimeOffset(::Newtonsoft::Json::Linq::JToken* value);
 
-  /// @brief Method op_Explicit, addr 0x61d599c, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bcc08, size 0x1e4, virtual false, abstract: false, final false
   static inline ::System::Decimal op_Explicit___System__Decimal(::Newtonsoft::Json::Linq::JToken* value);
 
-  /// @brief Method op_Explicit, addr 0x61d6bf8, size 0x22c, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bde64, size 0x22c, virtual false, abstract: false, final false
   static inline ::System::Guid op_Explicit___System__Guid(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [NullableContext(2)]
-  /// @brief Method op_Explicit, addr 0x61d3500, size 0x280, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61ba76c, size 0x280, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<::System::DateTimeOffset> op_Explicit___System__Nullable_1___System__DateTimeOffset_(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [NullableContext(2)]
-  /// @brief Method op_Explicit, addr 0x61d32e8, size 0x218, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61ba554, size 0x218, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<::System::DateTime> op_Explicit___System__Nullable_1___System__DateTime_(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [NullableContext(2)]
-  /// @brief Method op_Explicit, addr 0x61d3780, size 0x224, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61ba9ec, size 0x224, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<::System::Decimal> op_Explicit___System__Nullable_1___System__Decimal_(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [NullableContext(2)]
-  /// @brief Method op_Explicit, addr 0x61d6e24, size 0x278, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61be090, size 0x278, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<::System::Guid> op_Explicit___System__Nullable_1___System__Guid_(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [NullableContext(2)]
-  /// @brief Method op_Explicit, addr 0x61d72a4, size 0x230, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61be510, size 0x230, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<::System::TimeSpan> op_Explicit___System__Nullable_1___System__TimeSpan_(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [NullableContext(2)]
-  /// @brief Method op_Explicit, addr 0x61d2ec8, size 0x23c, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61ba134, size 0x23c, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<bool> op_Explicit___System__Nullable_1_bool_(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [NullableContext(2)]
-  /// @brief Method op_Explicit, addr 0x61d3bc0, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bae2c, size 0x210, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<char16_t> op_Explicit___System__Nullable_1_char16_t_(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [NullableContext(2)]
-  /// @brief Method op_Explicit, addr 0x61d39a4, size 0x21c, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bac10, size 0x21c, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<double_t> op_Explicit___System__Nullable_1_double_t_(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [NullableContext(2)]
-  /// @brief Method op_Explicit, addr 0x61d577c, size 0x220, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bc9e8, size 0x220, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<float_t> op_Explicit___System__Nullable_1_float_t_(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [NullableContext(2)]
-  /// @brief Method op_Explicit, addr 0x61d4b38, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bbda4, size 0x210, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<int16_t> op_Explicit___System__Nullable_1_int16_t_(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [NullableContext(2)]
-  /// @brief Method op_Explicit, addr 0x61d4928, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bbb94, size 0x210, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<int32_t> op_Explicit___System__Nullable_1_int32_t_(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [NullableContext(2)]
-  /// @brief Method op_Explicit, addr 0x61d556c, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bc7d8, size 0x210, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<int64_t> op_Explicit___System__Nullable_1_int64_t_(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [NullableContext(2)]
   /// [CLSCompliant(false)]
-  /// @brief Method op_Explicit, addr 0x61d5168, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bc3d4, size 0x210, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<int8_t> op_Explicit___System__Nullable_1_int8_t_(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [NullableContext(2)]
   /// [CLSCompliant(false)]
-  /// @brief Method op_Explicit, addr 0x61d4d48, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bbfb4, size 0x210, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<uint16_t> op_Explicit___System__Nullable_1_uint16_t_(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [NullableContext(2)]
   /// [CLSCompliant(false)]
-  /// @brief Method op_Explicit, addr 0x61d5b80, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bcdec, size 0x210, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<uint32_t> op_Explicit___System__Nullable_1_uint32_t_(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [NullableContext(2)]
   /// [CLSCompliant(false)]
-  /// @brief Method op_Explicit, addr 0x61d5d90, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bcffc, size 0x210, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<uint64_t> op_Explicit___System__Nullable_1_uint64_t_(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [NullableContext(2)]
-  /// @brief Method op_Explicit, addr 0x61d4f58, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bc1c4, size 0x210, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<uint8_t> op_Explicit___System__Nullable_1_uint8_t_(::Newtonsoft::Json::Linq::JToken* value);
 
-  /// @brief Method op_Explicit, addr 0x61d709c, size 0x208, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61be308, size 0x208, virtual false, abstract: false, final false
   static inline ::System::TimeSpan op_Explicit___System__TimeSpan(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [NullableContext(2)]
-  /// @brief Method op_Explicit, addr 0x61d74d4, size 0x204, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61be740, size 0x204, virtual false, abstract: false, final false
   static inline ::System::Uri* op_Explicit___System__Uri_(::Newtonsoft::Json::Linq::JToken* value);
 
-  /// @brief Method op_Explicit, addr 0x61d2a74, size 0x20c, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61b9ce0, size 0x20c, virtual false, abstract: false, final false
   static inline bool op_Explicit_bool(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method op_Explicit, addr 0x61d437c, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bb5e8, size 0x1e4, virtual false, abstract: false, final false
   static inline char16_t op_Explicit_char16_t(::Newtonsoft::Json::Linq::JToken* value);
 
-  /// @brief Method op_Explicit, addr 0x61d5fa0, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bd20c, size 0x1e4, virtual false, abstract: false, final false
   static inline double_t op_Explicit_double_t(::Newtonsoft::Json::Linq::JToken* value);
 
-  /// @brief Method op_Explicit, addr 0x61d6184, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bd3f0, size 0x1e4, virtual false, abstract: false, final false
   static inline float_t op_Explicit_float_t(::Newtonsoft::Json::Linq::JToken* value);
 
-  /// @brief Method op_Explicit, addr 0x61d3fb4, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bb220, size 0x1e4, virtual false, abstract: false, final false
   static inline int16_t op_Explicit_int16_t(::Newtonsoft::Json::Linq::JToken* value);
 
-  /// @brief Method op_Explicit, addr 0x61d3dd0, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bb03c, size 0x1e4, virtual false, abstract: false, final false
   static inline int32_t op_Explicit_int32_t(::Newtonsoft::Json::Linq::JToken* value);
 
-  /// @brief Method op_Explicit, addr 0x61d3104, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61ba370, size 0x1e4, virtual false, abstract: false, final false
   static inline int64_t op_Explicit_int64_t(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method op_Explicit, addr 0x61d4744, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bb9b0, size 0x1e4, virtual false, abstract: false, final false
   static inline int8_t op_Explicit_int8_t(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method op_Explicit, addr 0x61d4198, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bb404, size 0x1e4, virtual false, abstract: false, final false
   static inline uint16_t op_Explicit_uint16_t(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method op_Explicit, addr 0x61d65f0, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bd85c, size 0x1e4, virtual false, abstract: false, final false
   static inline uint32_t op_Explicit_uint32_t(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method op_Explicit, addr 0x61d67d4, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bda40, size 0x1e4, virtual false, abstract: false, final false
   static inline uint64_t op_Explicit_uint64_t(::Newtonsoft::Json::Linq::JToken* value);
 
-  /// @brief Method op_Explicit, addr 0x61d4560, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x61bb7cc, size 0x1e4, virtual false, abstract: false, final false
   static inline uint8_t op_Explicit_uint8_t(::Newtonsoft::Json::Linq::JToken* value);
 
-  /// @brief Method op_Implicit, addr 0x61d8974, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bfbe0, size 0x70, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(::ArrayW<uint8_t> value);
 
-  /// @brief Method op_Implicit, addr 0x61d8834, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bfaa0, size 0x60, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(/* [Nullable(2)] */ ::StringW value);
 
-  /// @brief Method op_Implicit, addr 0x61d826c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bf4d8, size 0x60, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(::System::DateTime value);
 
-  /// @brief Method op_Implicit, addr 0x61d7a24, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bec90, size 0x70, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(::System::DateTimeOffset value);
 
-  /// @brief Method op_Implicit, addr 0x61d8428, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bf694, size 0x70, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(::System::Decimal value);
 
-  /// @brief Method op_Implicit, addr 0x61d8b58, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bfdc4, size 0x70, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(::System::Guid value);
 
-  /// @brief Method op_Implicit, addr 0x61d7dac, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bf018, size 0xb4, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(::System::Nullable_1<::System::DateTime> value);
 
-  /// @brief Method op_Implicit, addr 0x61d7e60, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bf0cc, size 0xb4, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(::System::Nullable_1<::System::DateTimeOffset> value);
 
-  /// @brief Method op_Implicit, addr 0x61d7f14, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bf180, size 0xdc, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(::System::Nullable_1<::System::Decimal> value);
 
-  /// @brief Method op_Implicit, addr 0x61d8bc8, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bfe34, size 0xb4, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(::System::Nullable_1<::System::Guid> value);
 
-  /// @brief Method op_Implicit, addr 0x61d8aa4, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bfd10, size 0xb4, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(::System::Nullable_1<::System::TimeSpan> value);
 
-  /// @brief Method op_Implicit, addr 0x61d7ca4, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bef10, size 0xa8, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(::System::Nullable_1<bool> value);
 
-  /// @brief Method op_Implicit, addr 0x61d7ff0, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bf25c, size 0xb4, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(::System::Nullable_1<double_t> value);
 
-  /// @brief Method op_Implicit, addr 0x61d8380, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bf5ec, size 0xa8, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(::System::Nullable_1<float_t> value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method op_Implicit, addr 0x61d8498, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bf704, size 0xa8, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(::System::Nullable_1<int16_t> value);
 
-  /// @brief Method op_Implicit, addr 0x61d81c4, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bf430, size 0xa8, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(::System::Nullable_1<int32_t> value);
 
-  /// @brief Method op_Implicit, addr 0x61d82cc, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bf538, size 0xb4, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(::System::Nullable_1<int64_t> value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method op_Implicit, addr 0x61d7bfc, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bee68, size 0xa8, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(::System::Nullable_1<int8_t> value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method op_Implicit, addr 0x61d8540, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bf7ac, size 0xa8, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(::System::Nullable_1<uint16_t> value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method op_Implicit, addr 0x61d85e8, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bf854, size 0xa8, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(::System::Nullable_1<uint32_t> value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method op_Implicit, addr 0x61d8690, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bf8fc, size 0xb4, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(::System::Nullable_1<uint64_t> value);
 
-  /// @brief Method op_Implicit, addr 0x61d7af4, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bed60, size 0xa8, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(::System::Nullable_1<uint8_t> value);
 
-  /// @brief Method op_Implicit, addr 0x61d8a44, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bfcb0, size 0x60, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(::System::TimeSpan value);
 
-  /// @brief Method op_Implicit, addr 0x61d89e4, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bfc50, size 0x60, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(/* [Nullable(2)] */ ::System::Uri* value);
 
-  /// @brief Method op_Implicit, addr 0x61d79c4, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bec30, size 0x60, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(bool value);
 
-  /// @brief Method op_Implicit, addr 0x61d8744, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bf9b0, size 0x68, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(double_t value);
 
-  /// @brief Method op_Implicit, addr 0x61d87ac, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bfa18, size 0x88, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(float_t value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method op_Implicit, addr 0x61d80a4, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bf310, size 0x60, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(int16_t value);
 
-  /// @brief Method op_Implicit, addr 0x61d8164, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bf3d0, size 0x60, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(int32_t value);
 
-  /// @brief Method op_Implicit, addr 0x61d7d4c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61befb8, size 0x60, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(int64_t value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method op_Implicit, addr 0x61d7b9c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bee08, size 0x60, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(int8_t value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method op_Implicit, addr 0x61d8104, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bf370, size 0x60, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(uint16_t value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method op_Implicit, addr 0x61d8894, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bfb00, size 0x60, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(uint32_t value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method op_Implicit, addr 0x61d88f4, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bfb60, size 0x80, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(uint64_t value);
 
-  /// @brief Method op_Implicit, addr 0x61d7a94, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x61bed00, size 0x60, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Linq::JToken* op_Implicit___Newtonsoft__Json__Linq__JToken_(uint8_t value);
 
   static inline void setStaticF_BigIntegerTypes(::ArrayW<::Newtonsoft::Json::Linq::JTokenType> value);
@@ -2060,19 +2060,19 @@ public:
 
   static inline void setStaticF__equalityComparer(::Newtonsoft::Json::Linq::JTokenEqualityComparer* value);
 
-  /// @brief Method set_Item, addr 0x61d22bc, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method set_Item, addr 0x61b9528, size 0x90, virtual true, abstract: false, final false
   inline void set_Item(::System::Object* key, /* [Nullable(2)] */ ::Newtonsoft::Json::Linq::JToken* value);
 
   /// [NullableContext(2)]
-  /// @brief Method set_Next, addr 0x61d1bac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Next, addr 0x61b8e18, size 0x8, virtual false, abstract: false, final false
   inline void set_Next(::Newtonsoft::Json::Linq::JToken* value);
 
   /// [NullableContext(2)]
-  /// @brief Method set_Parent, addr 0x61d1b6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Parent, addr 0x61b8dd8, size 0x8, virtual false, abstract: false, final false
   inline void set_Parent(::Newtonsoft::Json::Linq::JContainer* value);
 
   /// [NullableContext(2)]
-  /// @brief Method set_Previous, addr 0x61d1bbc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Previous, addr 0x61b8e28, size 0x8, virtual false, abstract: false, final false
   inline void set_Previous(::Newtonsoft::Json::Linq::JToken* value);
 
 protected:
@@ -2090,7 +2090,7 @@ public:
   JToken(JToken const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13859 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13857 };
 
   /// [Nullable(2)]
   /// @brief Field _parent, offset: 0x10, size: 0x8, def value: None

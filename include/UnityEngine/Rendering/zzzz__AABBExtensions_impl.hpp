@@ -9,7 +9,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering::AABB (*)(::UnityEngine::Bounds)>(&::UnityEngine::Rendering::AABBExtensions::ToAABB)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6c77434;
+  constexpr static std::size_t addrs = 0x6c5e6ac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -22,7 +22,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Bounds (*)(::UnityEngine::Rendering::AABB)>(&::UnityEngine::Rendering::AABBExtensions::ToBounds)> {
   constexpr static std::size_t size = 0x68;
-  constexpr static std::size_t addrs = 0x6c77448;
+  constexpr static std::size_t addrs = 0x6c5e6c0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/UniversalRenderPipelineDebugDisplayStats.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/Universal/zzzz__URPProfileId_def.hpp"
@@ -39,34 +39,34 @@ public:
   __declspec(property(get = __cordl_internal_get_m_RecordedSamplers,
                       put = __cordl_internal_set_m_RecordedSamplers)) ::System::Collections::Generic::List_1<::UnityEngine::Rendering::Universal::URPProfileId>* m_RecordedSamplers;
 
-  /// @brief Method DisableProfilingRecorders, addr 0x6cc9124, size 0x12c, virtual true, abstract: false, final false
+  /// @brief Method DisableProfilingRecorders, addr 0x6cb039c, size 0x12c, virtual true, abstract: false, final false
   inline void DisableProfilingRecorders();
 
-  /// @brief Method EnableProfilingRecorders, addr 0x6cc90d0, size 0x54, virtual true, abstract: false, final false
+  /// @brief Method EnableProfilingRecorders, addr 0x6cb0348, size 0x54, virtual true, abstract: false, final false
   inline void EnableProfilingRecorders();
 
   static inline ::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplayStats* New_ctor();
 
-  /// @brief Method RegisterDebugUI, addr 0x6cc9250, size 0x580, virtual true, abstract: false, final false
+  /// @brief Method RegisterDebugUI, addr 0x6cb04c8, size 0x580, virtual true, abstract: false, final false
   inline void RegisterDebugUI(::System::Collections::Generic::List_1<::UnityEngine::Rendering::DebugUI_Widget*>* list);
 
-  /// @brief Method Update, addr 0x6cc97d0, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method Update, addr 0x6cb0a48, size 0x64, virtual true, abstract: false, final false
   inline void Update();
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__4_0, addr 0x6cc9834, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__4_0, addr 0x6cb0aac, size 0x8, virtual false, abstract: false, final false
   inline bool _RegisterDebugUI_b__4_0();
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__4_1, addr 0x6cc983c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__4_1, addr 0x6cb0ab4, size 0x8, virtual false, abstract: false, final false
   inline void _RegisterDebugUI_b__4_1(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__4_2, addr 0x6cc9844, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__4_2, addr 0x6cb0abc, size 0x8, virtual false, abstract: false, final false
   inline bool _RegisterDebugUI_b__4_2();
 
   /// [CompilerGenerated]
-  /// @brief Method <RegisterDebugUI>b__4_3, addr 0x6cc984c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <RegisterDebugUI>b__4_3, addr 0x6cb0ac4, size 0x8, virtual false, abstract: false, final false
   inline void _RegisterDebugUI_b__4_3(bool value);
 
   constexpr ::UnityEngine::Rendering::DebugFrameTiming* const& __cordl_internal_get_m_DebugFrameTiming() const;
@@ -81,7 +81,7 @@ public:
 
   constexpr void __cordl_internal_set_m_RecordedSamplers(::System::Collections::Generic::List_1<::UnityEngine::Rendering::Universal::URPProfileId>* value);
 
-  /// @brief Method .ctor, addr 0x6cc8ee0, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cb0158, size 0xec, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -99,7 +99,7 @@ public:
   UniversalRenderPipelineDebugDisplayStats(UniversalRenderPipelineDebugDisplayStats const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12893 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12891 };
 
   /// @brief Field m_DebugFrameTiming, offset: 0x30, size: 0x8, def value: None
   ::UnityEngine::Rendering::DebugFrameTiming* ___m_DebugFrameTiming;

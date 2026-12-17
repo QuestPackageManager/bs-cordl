@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RenderGraphModule/IRenderAttachmentRenderGraphBuilder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstdint>
@@ -44,14 +44,14 @@ public:
   inline ::UnityEngine::Rendering::RenderGraphModule::TextureHandle SetRandomAccessAttachment(::UnityEngine::Rendering::RenderGraphModule::TextureHandle tex, int32_t index,
                                                                                               ::UnityEngine::Rendering::RenderGraphModule::AccessFlags flags);
 
-  /// @brief Method SetRenderAttachment, addr 0x6c4093c, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method SetRenderAttachment, addr 0x6c27bb4, size 0xd4, virtual true, abstract: false, final false
   inline void SetRenderAttachment(::UnityEngine::Rendering::RenderGraphModule::TextureHandle tex, int32_t index, ::UnityEngine::Rendering::RenderGraphModule::AccessFlags flags);
 
   /// @brief Method SetRenderAttachment, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void SetRenderAttachment(::UnityEngine::Rendering::RenderGraphModule::TextureHandle tex, int32_t index, ::UnityEngine::Rendering::RenderGraphModule::AccessFlags flags, int32_t mipLevel,
                                   int32_t depthSlice);
 
-  /// @brief Method SetRenderAttachmentDepth, addr 0x6c40a10, size 0xcc, virtual true, abstract: false, final false
+  /// @brief Method SetRenderAttachmentDepth, addr 0x6c27c88, size 0xcc, virtual true, abstract: false, final false
   inline void SetRenderAttachmentDepth(::UnityEngine::Rendering::RenderGraphModule::TextureHandle tex, ::UnityEngine::Rendering::RenderGraphModule::AccessFlags flags);
 
   /// @brief Method SetRenderAttachmentDepth, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -77,7 +77,7 @@ public:
   IRenderAttachmentRenderGraphBuilder(IRenderAttachmentRenderGraphBuilder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9320 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9318 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

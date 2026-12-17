@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/Input/OpenXRInput.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Guid_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/InputSystem/LowLevel/zzzz__InputDeviceCommand_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -207,7 +207,7 @@ private:
 
 public:
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17531 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17529 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -234,7 +234,7 @@ public:
   constexpr OpenXRInput_SerializedBinding(uint64_t actionId, ::StringW path) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17532 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17530 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -303,7 +303,7 @@ public:
   static ::UnityEngine::XR::OpenXR::Input::OpenXRInput_InputSourceNameFlags const UserPath;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17533 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17531 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -338,7 +338,7 @@ public:
   /// @brief Convert operator to "::UnityEngine::InputSystem::LowLevel::IInputDeviceCommandInfo"
   constexpr operator ::UnityEngine::InputSystem::LowLevel::IInputDeviceCommandInfo*();
 
-  /// @brief Method Create, addr 0x6e798bc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x6e60b34, size 0x14, virtual false, abstract: false, final false
   static inline ::UnityEngine::XR::OpenXR::Input::OpenXRInput_GetInternalDeviceIdCommand Create();
 
   constexpr ::UnityEngine::InputSystem::LowLevel::InputDeviceCommand const& __cordl_internal_get_baseCommand() const;
@@ -353,10 +353,10 @@ public:
 
   constexpr void __cordl_internal_set_deviceId(uint32_t value);
 
-  /// @brief Method get_Type, addr 0x6e79ff4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_Type, addr 0x6e6126c, size 0xc, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::Utilities::FourCC get_Type();
 
-  /// @brief Method get_typeStatic, addr 0x6e7a000, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method get_typeStatic, addr 0x6e61278, size 0xc, virtual true, abstract: false, final true
   inline ::UnityEngine::InputSystem::Utilities::FourCC get_typeStatic();
 
   /// @brief Convert to "::UnityEngine::InputSystem::LowLevel::IInputDeviceCommandInfo"
@@ -405,7 +405,7 @@ private:
 
 public:
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17534 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17532 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xc };
@@ -456,25 +456,25 @@ public:
 
   static inline ::UnityEngine::XR::OpenXR::Input::OpenXRInput___c* New_ctor();
 
-  /// @brief Method <AttachActionSets>b__9_0, addr 0x6e7a064, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method <AttachActionSets>b__9_0, addr 0x6e612dc, size 0x18, virtual false, abstract: false, final false
   inline bool _AttachActionSets_b__9_0(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature* f);
 
-  /// @brief Method <AttachActionSets>b__9_1, addr 0x6e7a07c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method <AttachActionSets>b__9_1, addr 0x6e612f4, size 0x34, virtual false, abstract: false, final false
   inline bool _AttachActionSets_b__9_1(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature* f);
 
-  /// @brief Method <AttachActionSets>b__9_2, addr 0x6e7a0b0, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method <AttachActionSets>b__9_2, addr 0x6e61328, size 0x24, virtual false, abstract: false, final false
   inline bool _AttachActionSets_b__9_2(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature* f);
 
-  /// @brief Method <CreateActions>b__11_0, addr 0x6e7a0d4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <CreateActions>b__11_0, addr 0x6e6134c, size 0x14, virtual false, abstract: false, final false
   inline ::StringW _CreateActions_b__11_0(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_DeviceConfig* d);
 
-  /// @brief Method <CreateActions>b__11_1, addr 0x6e7a0e8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <CreateActions>b__11_1, addr 0x6e61360, size 0x1c, virtual false, abstract: false, final false
   inline bool _CreateActions_b__11_1(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_ActionBinding* b);
 
-  /// @brief Method <CreateActions>b__11_2, addr 0x6e7a104, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <CreateActions>b__11_2, addr 0x6e6137c, size 0x14, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::StringW>* _CreateActions_b__11_2(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_ActionBinding* b);
 
-  /// @brief Method .ctor, addr 0x6e7a060, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e612d8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::XR::OpenXR::Input::OpenXRInput___c* getStaticF___9();
@@ -521,7 +521,7 @@ public:
   OpenXRInput___c(OpenXRInput___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17535 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17533 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -553,155 +553,155 @@ public:
   /// @brief Field kVirtualControlMap, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_kVirtualControlMap, put = setStaticF_kVirtualControlMap)) ::System::Collections::Generic::Dictionary_2<::StringW, ::StringW>* kVirtualControlMap;
 
-  /// @brief Method AttachActionSets, addr 0x6e70d74, size 0xcd0, virtual false, abstract: false, final false
+  /// @brief Method AttachActionSets, addr 0x6e57fec, size 0xcd0, virtual false, abstract: false, final false
   static inline void AttachActionSets();
 
-  /// @brief Method CreateActions, addr 0x6e769fc, size 0xa28, virtual false, abstract: false, final false
+  /// @brief Method CreateActions, addr 0x6e5dc74, size 0xa28, virtual false, abstract: false, final false
   static inline bool
   CreateActions(::System::Collections::Generic::List_1<::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_ActionMapConfig*>* actionMaps,
                 ::System::Collections::Generic::Dictionary_2<::StringW, ::System::Collections::Generic::List_1<::UnityEngine::XR::OpenXR::Input::OpenXRInput_SerializedBinding>*>* interactionProfiles);
 
-  /// @brief Method GetActionHandle, addr 0x6e7970c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method GetActionHandle, addr 0x6e60984, size 0x70, virtual false, abstract: false, final false
   static inline uint64_t GetActionHandle(::UnityEngine::XR::InputDevice device, ::UnityEngine::XR::InputFeatureUsage usage);
 
-  /// @brief Method GetActionHandle, addr 0x6e79668, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method GetActionHandle, addr 0x6e608e0, size 0xa4, virtual false, abstract: false, final false
   static inline uint64_t GetActionHandle(::UnityEngine::XR::InputDevice device, ::StringW usageName);
 
-  /// @brief Method GetActionHandle, addr 0x6e78450, size 0x228, virtual false, abstract: false, final false
+  /// @brief Method GetActionHandle, addr 0x6e5f6c8, size 0x228, virtual false, abstract: false, final false
   static inline uint64_t GetActionHandle(::UnityEngine::InputSystem::InputAction* inputAction, ::UnityEngine::InputSystem::InputDevice* inputDevice);
 
-  /// @brief Method GetActionHandleName, addr 0x6e780c4, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method GetActionHandleName, addr 0x6e5f33c, size 0xe8, virtual false, abstract: false, final false
   static inline ::StringW GetActionHandleName(::UnityEngine::InputSystem::InputControl* control);
 
-  /// @brief Method GetActionIsActive, addr 0x6e79190, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method GetActionIsActive, addr 0x6e60408, size 0x70, virtual false, abstract: false, final false
   static inline bool GetActionIsActive(::UnityEngine::XR::InputDevice device, ::UnityEngine::XR::InputFeatureUsage usage);
 
-  /// @brief Method GetActionIsActive, addr 0x6e79200, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method GetActionIsActive, addr 0x6e60478, size 0xa0, virtual false, abstract: false, final false
   static inline bool GetActionIsActive(::UnityEngine::XR::InputDevice device, ::StringW usageName);
 
-  /// @brief Method GetActionIsActive, addr 0x6e78f30, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method GetActionIsActive, addr 0x6e601a8, size 0x1b8, virtual false, abstract: false, final false
   static inline bool GetActionIsActive(::UnityEngine::InputSystem::InputAction* inputAction);
 
-  /// @brief Method GetDeviceId, addr 0x6e78678, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method GetDeviceId, addr 0x6e5f8f0, size 0xb0, virtual false, abstract: false, final false
   static inline uint32_t GetDeviceId(::UnityEngine::InputSystem::InputDevice* inputDevice);
 
-  /// @brief Method GetDeviceId, addr 0x6e78a30, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method GetDeviceId, addr 0x6e5fca8, size 0xb8, virtual false, abstract: false, final false
   static inline uint32_t GetDeviceId(::UnityEngine::XR::InputDevice inputDevice);
 
-  /// @brief Method Internal_AttachActionSets, addr 0x6e776ac, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method Internal_AttachActionSets, addr 0x6e5e924, size 0x60, virtual false, abstract: false, final false
   static inline bool Internal_AttachActionSets();
 
-  /// @brief Method Internal_CreateAction, addr 0x6e77cd8, size 0x260, virtual false, abstract: false, final false
+  /// @brief Method Internal_CreateAction, addr 0x6e5ef50, size 0x260, virtual false, abstract: false, final false
   static inline uint64_t Internal_CreateAction(uint64_t actionSetId, ::StringW name, ::StringW localizedName, uint32_t actionType, ::UnityEngine::XR::OpenXR::Input::OpenXRInput_SerializedGuid guid,
                                                ::ArrayW<::StringW> userPaths, uint32_t userPathCount, bool isAdditive, ::ArrayW<::StringW> usages, uint32_t usageCount);
 
-  /// @brief Method Internal_CreateActionSet, addr 0x6e77c0c, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method Internal_CreateActionSet, addr 0x6e5ee84, size 0xcc, virtual false, abstract: false, final false
   static inline uint64_t Internal_CreateActionSet(::StringW name, ::StringW localizedName, ::UnityEngine::XR::OpenXR::Input::OpenXRInput_SerializedGuid guid);
 
-  /// @brief Method Internal_GetActionId, addr 0x6e79818, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method Internal_GetActionId, addr 0x6e60a90, size 0xa4, virtual false, abstract: false, final false
   static inline uint64_t Internal_GetActionId(uint32_t deviceId, ::StringW name);
 
-  /// @brief Method Internal_GetActionIdNoISX, addr 0x6e7977c, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method Internal_GetActionIdNoISX, addr 0x6e609f4, size 0x9c, virtual false, abstract: false, final false
   static inline uint64_t Internal_GetActionIdNoISX(uint32_t deviceId, ::StringW usageName);
 
-  /// @brief Method Internal_GetActionIsActive, addr 0x6e790e8, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method Internal_GetActionIsActive, addr 0x6e60360, size 0xa8, virtual false, abstract: false, final false
   static inline bool Internal_GetActionIsActive(uint32_t deviceId, ::StringW name);
 
-  /// @brief Method Internal_GetActionIsActiveNoISX, addr 0x6e792a0, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method Internal_GetActionIsActiveNoISX, addr 0x6e60518, size 0xa0, virtual false, abstract: false, final false
   static inline bool Internal_GetActionIsActiveNoISX(uint32_t deviceId, ::StringW name);
 
-  /// @brief Method Internal_GetDeviceId, addr 0x6e798d0, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method Internal_GetDeviceId, addr 0x6e60b48, size 0x9c, virtual false, abstract: false, final false
   static inline uint32_t Internal_GetDeviceId(::UnityEngine::XR::InputDeviceCharacteristics characteristics, ::StringW name);
 
-  /// @brief Method Internal_RegisterDeviceDefinition, addr 0x6e77914, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method Internal_RegisterDeviceDefinition, addr 0x6e5eb8c, size 0x13c, virtual false, abstract: false, final false
   static inline uint64_t Internal_RegisterDeviceDefinition(::StringW userPath, ::StringW interactionProfile, bool isAdditive, uint32_t characteristics, ::StringW name, ::StringW manufacturer,
                                                            ::StringW serialNumber);
 
-  /// @brief Method Internal_SendHapticImpulse, addr 0x6e78728, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method Internal_SendHapticImpulse, addr 0x6e5f9a0, size 0xac, virtual false, abstract: false, final false
   static inline void Internal_SendHapticImpulse(uint32_t deviceId, uint64_t actionId, float_t amplitude, float_t frequency, float_t duration);
 
-  /// @brief Method Internal_SendHapticImpulseNoISX, addr 0x6e78ae8, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method Internal_SendHapticImpulseNoISX, addr 0x6e5fd60, size 0xa4, virtual false, abstract: false, final false
   static inline void Internal_SendHapticImpulseNoISX(uint32_t deviceId, float_t amplitude, float_t frequency, float_t duration);
 
-  /// @brief Method Internal_SetDpadBindingCustomValues, addr 0x6e77f38, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method Internal_SetDpadBindingCustomValues, addr 0x6e5f1b0, size 0xb4, virtual false, abstract: false, final false
   static inline void Internal_SetDpadBindingCustomValues(bool isLeft, float_t forceThreshold, float_t forceThresholdReleased, float_t centerRegion, float_t wedgeAngle, bool isSticky);
 
-  /// @brief Method Internal_StopHaptics, addr 0x6e78cc0, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method Internal_StopHaptics, addr 0x6e5ff38, size 0x84, virtual false, abstract: false, final false
   static inline void Internal_StopHaptics(uint32_t deviceId, uint64_t actionId);
 
-  /// @brief Method Internal_StopHapticsNoISX, addr 0x6e78c44, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Internal_StopHapticsNoISX, addr 0x6e5febc, size 0x7c, virtual false, abstract: false, final false
   static inline void Internal_StopHapticsNoISX(uint32_t deviceId);
 
-  /// @brief Method Internal_SuggestBindings, addr 0x6e7755c, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method Internal_SuggestBindings, addr 0x6e5e7d4, size 0x150, virtual false, abstract: false, final false
   static inline bool Internal_SuggestBindings(::StringW interactionProfile, ::ArrayW<::UnityEngine::XR::OpenXR::Input::OpenXRInput_SerializedBinding> serializedBindings,
                                               uint32_t serializedBindingCount);
 
-  /// @brief Method Internal_TryGetInputSourceName, addr 0x6e78e30, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method Internal_TryGetInputSourceName, addr 0x6e600a8, size 0x100, virtual false, abstract: false, final false
   static inline bool Internal_TryGetInputSourceName(uint32_t deviceId, uint64_t actionId, uint32_t index, uint32_t flags, ::by_ref<::StringW> outName);
 
-  /// @brief Method Internal_TryGetInputSourceNamePtr, addr 0x6e7996c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method Internal_TryGetInputSourceNamePtr, addr 0x6e60be4, size 0xac, virtual false, abstract: false, final false
   static inline bool Internal_TryGetInputSourceNamePtr(uint32_t deviceId, uint64_t actionId, uint32_t index, uint32_t flags, ::by_ref<::System::IntPtr> outName);
 
-  /// @brief Method Internal_TrySetControllerLateLatchAction, addr 0x6e794a0, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method Internal_TrySetControllerLateLatchAction, addr 0x6e60718, size 0x8c, virtual false, abstract: false, final false
   static inline bool Internal_TrySetControllerLateLatchAction(uint32_t deviceId, uint64_t actionId);
 
-  /// @brief Method RegisterDevices, addr 0x6e76754, size 0x2a8, virtual false, abstract: false, final false
+  /// @brief Method RegisterDevices, addr 0x6e5d9cc, size 0x2a8, virtual false, abstract: false, final false
   static inline bool RegisterDevices(::System::Collections::Generic::List_1<::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_ActionMapConfig*>* actionMaps, bool isAdditive);
 
-  /// @brief Method RegisterLayouts, addr 0x6e6fd68, size 0x1fc, virtual false, abstract: false, final false
+  /// @brief Method RegisterLayouts, addr 0x6e56fe0, size 0x1fc, virtual false, abstract: false, final false
   static inline void RegisterLayouts();
 
-  /// @brief Method SanitizeCharForOpenXRPath, addr 0x6e77fec, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method SanitizeCharForOpenXRPath, addr 0x6e5f264, size 0xd8, virtual false, abstract: false, final false
   static inline char16_t SanitizeCharForOpenXRPath(char16_t c);
 
-  /// @brief Method SanitizeStringForOpenXRPath, addr 0x6e77a50, size 0x1bc, virtual false, abstract: false, final false
+  /// @brief Method SanitizeStringForOpenXRPath, addr 0x6e5ecc8, size 0x1bc, virtual false, abstract: false, final false
   static inline ::StringW SanitizeStringForOpenXRPath(::StringW input);
 
-  /// @brief Method SendHapticImpulse, addr 0x6e783cc, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method SendHapticImpulse, addr 0x6e5f644, size 0x84, virtual false, abstract: false, final false
   static inline void SendHapticImpulse(::UnityEngine::InputSystem::InputAction* action, float_t amplitude, float_t duration, ::UnityEngine::InputSystem::InputDevice* inputDevice);
 
-  /// @brief Method SendHapticImpulse, addr 0x6e782dc, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method SendHapticImpulse, addr 0x6e5f554, size 0xf0, virtual false, abstract: false, final false
   static inline void SendHapticImpulse(::UnityEngine::InputSystem::InputAction* action, float_t amplitude, float_t frequency, float_t duration, ::UnityEngine::InputSystem::InputDevice* inputDevice);
 
-  /// @brief Method SendHapticImpulse, addr 0x6e781ac, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method SendHapticImpulse, addr 0x6e5f424, size 0x84, virtual false, abstract: false, final false
   static inline void SendHapticImpulse(::UnityEngine::InputSystem::InputActionReference* actionRef, float_t amplitude, float_t duration, ::UnityEngine::InputSystem::InputDevice* inputDevice);
 
-  /// @brief Method SendHapticImpulse, addr 0x6e78230, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method SendHapticImpulse, addr 0x6e5f4a8, size 0xac, virtual false, abstract: false, final false
   static inline void SendHapticImpulse(::UnityEngine::InputSystem::InputActionReference* actionRef, float_t amplitude, float_t frequency, float_t duration,
                                        ::UnityEngine::InputSystem::InputDevice* inputDevice);
 
-  /// @brief Method SendHapticImpulse, addr 0x6e78948, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method SendHapticImpulse, addr 0x6e5fbc0, size 0xe8, virtual false, abstract: false, final false
   static inline void SendHapticImpulse(::UnityEngine::XR::InputDevice device, float_t amplitude, float_t frequency, float_t duration);
 
-  /// @brief Method SetDpadBindingCustomValues, addr 0x6e77424, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method SetDpadBindingCustomValues, addr 0x6e5e69c, size 0x138, virtual false, abstract: false, final false
   static inline void SetDpadBindingCustomValues();
 
-  /// @brief Method StopHapticImpulse, addr 0x6e78b8c, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method StopHapticImpulse, addr 0x6e5fe04, size 0xb8, virtual false, abstract: false, final false
   static inline void StopHapticImpulse(::UnityEngine::XR::InputDevice device);
 
-  /// @brief Method StopHaptics, addr 0x6e787d4, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method StopHaptics, addr 0x6e5fa4c, size 0xd0, virtual false, abstract: false, final false
   static inline void StopHaptics(::UnityEngine::InputSystem::InputActionReference* actionRef, ::UnityEngine::InputSystem::InputDevice* inputDevice);
 
-  /// @brief Method StopHaptics, addr 0x6e788a4, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method StopHaptics, addr 0x6e5fb1c, size 0xa4, virtual false, abstract: false, final false
   static inline void StopHaptics(::UnityEngine::InputSystem::InputAction* inputAction, ::UnityEngine::InputSystem::InputDevice* inputDevice);
 
-  /// @brief Method TryGetInputSourceName, addr 0x6e78d44, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method TryGetInputSourceName, addr 0x6e5ffbc, size 0xec, virtual false, abstract: false, final false
   static inline bool TryGetInputSourceName(::UnityEngine::InputSystem::InputAction* inputAction, int32_t index, ::by_ref<::StringW> name,
                                            ::UnityEngine::XR::OpenXR::Input::OpenXRInput_InputSourceNameFlags flags, ::UnityEngine::InputSystem::InputDevice* inputDevice);
 
-  /// @brief Method TrySetControllerLateLatchAction, addr 0x6e7952c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method TrySetControllerLateLatchAction, addr 0x6e607a4, size 0x70, virtual false, abstract: false, final false
   static inline bool TrySetControllerLateLatchAction(::UnityEngine::XR::InputDevice device, ::UnityEngine::XR::InputFeatureUsage usage);
 
-  /// @brief Method TrySetControllerLateLatchAction, addr 0x6e7959c, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method TrySetControllerLateLatchAction, addr 0x6e60814, size 0xcc, virtual false, abstract: false, final false
   static inline bool TrySetControllerLateLatchAction(::UnityEngine::XR::InputDevice device, ::StringW usageName);
 
-  /// @brief Method TrySetControllerLateLatchAction, addr 0x6e79340, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method TrySetControllerLateLatchAction, addr 0x6e605b8, size 0x160, virtual false, abstract: false, final false
   static inline bool TrySetControllerLateLatchAction(::UnityEngine::InputSystem::InputAction* inputAction);
 
-  /// @brief Method UserPathToDeviceName, addr 0x6e7770c, size 0x208, virtual false, abstract: false, final false
+  /// @brief Method UserPathToDeviceName, addr 0x6e5e984, size 0x208, virtual false, abstract: false, final false
   static inline ::StringW UserPathToDeviceName(::StringW userPath);
 
-  /// @brief Method ValidateActionMapConfig, addr 0x6e7659c, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method ValidateActionMapConfig, addr 0x6e5d814, size 0x1b8, virtual false, abstract: false, final false
   static inline bool ValidateActionMapConfig(::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature* interactionFeature,
                                              ::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_ActionMapConfig* actionMapConfig);
 
@@ -732,7 +732,7 @@ public:
   static constexpr ::ConstString Library{ u"UnityOpenXR" };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17536 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17534 };
 
   /// @brief Field s_devicePoseActionName offset 0xffffffff size 0x8
   static constexpr ::ConstString s_devicePoseActionName{ u"devicepose" };

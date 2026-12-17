@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Zenject/ArrayPool_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__StaticMemoryPoolBaseBase_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ArrayPool_1)
 namespace System::Collections::Generic {
@@ -74,7 +74,7 @@ public:
   ArrayPool_1(ArrayPool_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15471 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15469 };
 
   /// @brief Field _length, offset: 0x24, size: 0x4, def value: None
   int32_t ____length;

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/GameSessionAnalyticsManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -29,18 +29,18 @@ public:
   /// @brief Field lastSessionStartTime, offset 0x28, size 0x4
   __declspec(property(get = __cordl_internal_get_lastSessionStartTime, put = __cordl_internal_set_lastSessionStartTime)) float_t lastSessionStartTime;
 
-  /// @brief Method LogSessionEventOnFocus, addr 0x5d000c0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method LogSessionEventOnFocus, addr 0x5ce7ce0, size 0xc, virtual false, abstract: false, final false
   inline void LogSessionEventOnFocus(bool hasFocus);
 
-  /// @brief Method LogSessionFinish, addr 0x5d001a0, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method LogSessionFinish, addr 0x5ce7dc0, size 0xf8, virtual false, abstract: false, final false
   inline void LogSessionFinish();
 
-  /// @brief Method LogSessionStart, addr 0x5d000cc, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method LogSessionStart, addr 0x5ce7cec, size 0xd4, virtual false, abstract: false, final false
   inline void LogSessionStart();
 
   static inline ::GlobalNamespace::GameSessionAnalyticsManager* New_ctor();
 
-  /// @brief Method OnApplicationFocus, addr 0x5d000b4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method OnApplicationFocus, addr 0x5ce7cd4, size 0xc, virtual false, abstract: false, final false
   inline void OnApplicationFocus(bool hasFocus);
 
   constexpr ::GlobalNamespace::IAnalyticsModel* const& __cordl_internal_get__analyticsModel() const;
@@ -55,7 +55,7 @@ public:
 
   constexpr void __cordl_internal_set_lastSessionStartTime(float_t value);
 
-  /// @brief Method .ctor, addr 0x5d00298, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ce7eb8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

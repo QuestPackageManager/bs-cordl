@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Utilities/ExceptionHelpers.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -24,7 +24,7 @@ class CORDL_TYPE ExceptionHelpers : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method IsExceptionIndicatingBugInCode, addr 0x696808c, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method IsExceptionIndicatingBugInCode, addr 0x694f304, size 0xf0, virtual false, abstract: false, final false
   static inline bool IsExceptionIndicatingBugInCode(::System::Exception* exception);
 
 protected:
@@ -42,7 +42,7 @@ public:
   ExceptionHelpers(ExceptionHelpers const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11132 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11130 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

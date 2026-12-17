@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Buffers/MemoryHandle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/InteropServices/zzzz__GCHandle_def.hpp"
@@ -35,14 +35,14 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*();
 
-  /// @brief Method Dispose, addr 0x6048d40, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x602ffac, size 0xc0, virtual true, abstract: false, final true
   inline void Dispose();
 
   /// [CLSCompliant(false)]
-  /// @brief Method .ctor, addr 0x6048d2c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x602ff98, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(void* pointer, ::System::Runtime::InteropServices::GCHandle handle, ::System::Buffers::IPinnable* pinnable);
 
-  /// @brief Method get_Pointer, addr 0x6048d38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Pointer, addr 0x602ffa4, size 0x8, virtual false, abstract: false, final false
   inline void* get_Pointer();
 
   /// @brief Convert to "::System::IDisposable"

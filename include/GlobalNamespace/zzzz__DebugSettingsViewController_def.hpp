@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/DebugSettingsViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__ViewController_def.hpp"
@@ -44,25 +44,25 @@ public:
   /// @brief Field _showBeatmapLevelVersions, offset 0x90, size 0x8
   __declspec(property(get = __cordl_internal_get__showBeatmapLevelVersions, put = __cordl_internal_set__showBeatmapLevelVersions)) ::UnityW<::UnityEngine::UI::Toggle> _showBeatmapLevelVersions;
 
-  /// @brief Method DidActivate, addr 0x5e78708, size 0x37c, virtual true, abstract: false, final false
+  /// @brief Method DidActivate, addr 0x5e5f974, size 0x37c, virtual true, abstract: false, final false
   inline void DidActivate(bool firstActivation, bool addedToHierarchy, bool screenSystemEnabling);
 
-  /// @brief Method DidDeactivate, addr 0x5e78a84, size 0x300, virtual true, abstract: false, final false
+  /// @brief Method DidDeactivate, addr 0x5e5fcf0, size 0x300, virtual true, abstract: false, final false
   inline void DidDeactivate(bool removedFromHierarchy, bool screenSystemDisabling);
 
-  /// @brief Method HandleDisableVRTrackingInAutoplayChanged, addr 0x5e78df4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method HandleDisableVRTrackingInAutoplayChanged, addr 0x5e60060, size 0x1c, virtual false, abstract: false, final false
   inline void HandleDisableVRTrackingInAutoplayChanged(bool newValue);
 
-  /// @brief Method HandleFpsCounterChanged, addr 0x5e78d84, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method HandleFpsCounterChanged, addr 0x5e5fff0, size 0x1c, virtual false, abstract: false, final false
   inline void HandleFpsCounterChanged(bool newValue);
 
-  /// @brief Method HandleFpsRecorderChanged, addr 0x5e78da0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method HandleFpsRecorderChanged, addr 0x5e6000c, size 0x1c, virtual false, abstract: false, final false
   inline void HandleFpsRecorderChanged(bool newValue);
 
-  /// @brief Method HandleMemoryTrackerChanged, addr 0x5e78dbc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method HandleMemoryTrackerChanged, addr 0x5e60028, size 0x1c, virtual false, abstract: false, final false
   inline void HandleMemoryTrackerChanged(bool newValue);
 
-  /// @brief Method HandleShowBeatmapLevelVersionsChanged, addr 0x5e78dd8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method HandleShowBeatmapLevelVersionsChanged, addr 0x5e60044, size 0x1c, virtual false, abstract: false, final false
   inline void HandleShowBeatmapLevelVersionsChanged(bool newValue);
 
   static inline ::GlobalNamespace::DebugSettingsViewController* New_ctor();
@@ -103,7 +103,7 @@ public:
 
   constexpr void __cordl_internal_set__showBeatmapLevelVersions(::UnityW<::UnityEngine::UI::Toggle> value);
 
-  /// @brief Method .ctor, addr 0x5e78e10, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e6007c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

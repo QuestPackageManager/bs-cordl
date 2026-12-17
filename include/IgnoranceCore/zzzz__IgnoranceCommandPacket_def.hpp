@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "IgnoranceCore/IgnoranceCommandPacket.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "IgnoranceCore/zzzz__IgnoranceCommandType_def.hpp"
@@ -30,7 +30,7 @@ public:
   constexpr IgnoranceCommandPacket(::IgnoranceCore::IgnoranceCommandType Type, uint32_t PeerId) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22566 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22482 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/TypedConstantExpression.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/zzzz__ConstantExpression_def.hpp"
@@ -38,11 +38,11 @@ public:
 
   constexpr void __cordl_internal_set__Type_k__BackingField(::System::Type* value);
 
-  /// @brief Method .ctor, addr 0x63d3e28, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63bb0a0, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* value, ::System::Type* type);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Type, addr 0x63d3e4c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_Type, addr 0x63bb0c4, size 0x8, virtual true, abstract: false, final true
   inline ::System::Type* get_Type();
 
 protected:
@@ -60,7 +60,7 @@ public:
   TypedConstantExpression(TypedConstantExpression const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16721 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16719 };
 
   /// [CompilerGenerated]
   /// @brief Field <Type>k__BackingField, offset: 0x18, size: 0x8, def value: None

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/IndirectBufferContext.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Jobs/zzzz__JobHandle_def.hpp"
@@ -76,7 +76,7 @@ public:
   static ::UnityEngine::Rendering::IndirectBufferContext_BufferState const Zeroed;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18310 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18308 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -101,10 +101,10 @@ public:
   // Declarations
   using BufferState = ::UnityEngine::Rendering::IndirectBufferContext_BufferState;
 
-  /// @brief Method Matches, addr 0x6ca2b10, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method Matches, addr 0x6c89d88, size 0x30, virtual false, abstract: false, final false
   inline bool Matches(::UnityEngine::Rendering::IndirectBufferContext_BufferState bufferState, int32_t occluderVersion, int32_t subviewMask);
 
-  /// @brief Method .ctor, addr 0x6ca2b00, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c89d78, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Jobs::JobHandle cullingJobHandle);
 
   // Ctor Parameters []
@@ -118,7 +118,7 @@ public:
                                   int32_t subviewMask) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18311 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18309 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };

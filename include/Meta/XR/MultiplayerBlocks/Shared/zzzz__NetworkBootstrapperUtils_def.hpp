@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/MultiplayerBlocks/Shared/NetworkBootstrapperUtils.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -37,13 +37,13 @@ namespace Meta::XR::MultiplayerBlocks::Shared {
 class CORDL_TYPE NetworkBootstrapperUtils : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method OnColocationFailed, addr 0x5ec750c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method OnColocationFailed, addr 0x5eae778, size 0xac, virtual false, abstract: false, final false
   static inline void OnColocationFailed(::Meta::XR::MultiplayerBlocks::Colocation::ColocationFailedReason e);
 
-  /// @brief Method SetEntitlementIds, addr 0x5ec6dfc, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method SetEntitlementIds, addr 0x5eae068, size 0x40, virtual false, abstract: false, final false
   static inline void SetEntitlementIds(::Meta::XR::MultiplayerBlocks::Shared::PlatformInfo info, ::by_ref<::Meta::XR::MultiplayerBlocks::Shared::NetworkBootstrapperParams> param);
 
-  /// @brief Method SetUpAndStartAutomaticColocation, addr 0x5ec6e3c, size 0x388, virtual false, abstract: false, final false
+  /// @brief Method SetUpAndStartAutomaticColocation, addr 0x5eae0a8, size 0x388, virtual false, abstract: false, final false
   static inline void SetUpAndStartAutomaticColocation(::by_ref<::Meta::XR::MultiplayerBlocks::Shared::NetworkBootstrapperParams> param, ::UnityEngine::GameObject* anchorPrefab,
                                                       ::Meta::XR::MultiplayerBlocks::Colocation::INetworkData* networkData,
                                                       ::Meta::XR::MultiplayerBlocks::Colocation::INetworkMessenger* networkMessenger);
@@ -63,7 +63,7 @@ public:
   NetworkBootstrapperUtils(NetworkBootstrapperUtils const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21667 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21581 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -16,7 +16,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::by_ref<::UnityEngine::InputSystem::Utilities::CallbackArray_1<::System::Action*>>, ::Unity::Profiling::ProfilerMarker, ::StringW,
                                                                 ::System::Object*)>(&::UnityEngine::InputSystem::Utilities::DelegateHelpers::InvokeCallbacksSafe)> {
   constexpr static std::size_t size = 0x2d0;
-  constexpr static std::size_t addrs = 0x6967da4;
+  constexpr static std::size_t addrs = 0x694f01c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -47,7 +47,7 @@ inline void UnityEngine::InputSystem::Utilities::DelegateHelpers::InvokeCallback
                                                              { ::i2c::class_of<TValue>() },
                                                              { ::i2c::type_of<::by_ref<::UnityEngine::InputSystem::Utilities::CallbackArray_1<::System::Action_1<TValue>*>>>(),
                                                                ::i2c::type_of<TValue>(), ::i2c::type_of<::StringW>(), ::i2c::type_of<::System::Object*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, callbacks, argument, callbackName, context);
 }
 template <typename TValue1, typename TValue2>
@@ -61,7 +61,7 @@ inline void UnityEngine::InputSystem::Utilities::DelegateHelpers::InvokeCallback
                                          { ::i2c::class_of<TValue1>(), ::i2c::class_of<TValue2>() },
                                          { ::i2c::type_of<::by_ref<::UnityEngine::InputSystem::Utilities::CallbackArray_1<::System::Action_2<TValue1, TValue2>*>>>(), ::i2c::type_of<TValue1>(),
                                            ::i2c::type_of<TValue2>(), ::i2c::type_of<::Unity::Profiling::ProfilerMarker>(), ::i2c::type_of<::StringW>(), ::i2c::type_of<::System::Object*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue1>(), ::i2c::class_of<TValue2>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue1>(), ::i2c::class_of<TValue2>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, callbacks, argument1, argument2, marker, callbackName, context);
 }
 template <typename TValue1, typename TValue2>
@@ -74,7 +74,7 @@ inline bool UnityEngine::InputSystem::Utilities::DelegateHelpers::InvokeCallback
                                                              { ::i2c::class_of<TValue1>(), ::i2c::class_of<TValue2>() },
                                                              { ::i2c::type_of<::by_ref<::UnityEngine::InputSystem::Utilities::CallbackArray_1<::System::Func_3<TValue1, TValue2, bool>*>>>(),
                                                                ::i2c::type_of<TValue1>(), ::i2c::type_of<TValue2>(), ::i2c::type_of<::StringW>(), ::i2c::type_of<::System::Object*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue1>(), ::i2c::class_of<TValue2>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue1>(), ::i2c::class_of<TValue2>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, callbacks, argument1, argument2, callbackName, context);
 }
 template <typename TValue>
@@ -86,7 +86,7 @@ inline void UnityEngine::InputSystem::Utilities::DelegateHelpers::InvokeCallback
                                                              { ::i2c::class_of<TValue>() },
                                                              { ::i2c::type_of<::by_ref<::UnityEngine::InputSystem::Utilities::CallbackArray_1<::System::Func_2<TValue, ::System::Action*>*>>>(),
                                                                ::i2c::type_of<TValue>(), ::i2c::type_of<::StringW>(), ::i2c::type_of<::System::Object*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, callbacks, argument, callbackName, context);
 }
 template <typename TValue, typename TReturn>
@@ -98,7 +98,7 @@ inline bool UnityEngine::InputSystem::Utilities::DelegateHelpers::InvokeCallback
                                                              { ::i2c::class_of<TValue>(), ::i2c::class_of<TReturn>() },
                                                              { ::i2c::type_of<::by_ref<::UnityEngine::InputSystem::Utilities::CallbackArray_1<::System::Func_2<TValue, TReturn>*>>>(),
                                                                ::i2c::type_of<TValue>(), ::i2c::type_of<::StringW>(), ::i2c::type_of<::System::Object*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>(), ::i2c::class_of<TReturn>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>(), ::i2c::class_of<TReturn>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, callbacks, argument, callbackName, context);
 }
 // Ctor Parameters []

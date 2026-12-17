@@ -377,19 +377,19 @@ template <typename TResult> inline bool GlobalNamespace::OVRTask_1<TResult>::get
 template <typename TResult> template <typename T> inline void GlobalNamespace::OVRTask_1<TResult>::SetInternalData(T data) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::OVRTask_1<TResult>>(), { "SetInternalData", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method, data);
 }
 template <typename TResult> template <typename T> inline ::GlobalNamespace::OVRTask_1<TResult> GlobalNamespace::OVRTask_1<TResult>::WithInternalData(T data) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::OVRTask_1<TResult>>(), { "WithInternalData", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::GlobalNamespace::OVRTask_1<TResult>>(*this, ___internal_method, data);
 }
 template <typename TResult> template <typename T> inline bool GlobalNamespace::OVRTask_1<TResult>::TryGetInternalData(::by_ref<T> data) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::OVRTask_1<TResult>>(), { "TryGetInternalData", { ::i2c::class_of<T>() }, { ::i2c::type_of<::by_ref<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(*this, ___internal_method, data);
 }
 template <typename TResult> inline void GlobalNamespace::OVRTask_1<TResult>::SetException(::System::Exception* exception) {
@@ -416,14 +416,14 @@ inline void GlobalNamespace::OVRTask_1<TResult>::SetIncrementalResultCallback(::
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::OVRTask_1<TResult>>(),
                                               { "SetIncrementalResultCallback", { ::i2c::class_of<TIncrementalResult>() }, { ::i2c::type_of<::System::Action_1<TIncrementalResult>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TIncrementalResult>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TIncrementalResult>() }));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method, onIncrementalResultAvailable);
 }
 template <typename TResult> template <typename TIncrementalResult> inline void GlobalNamespace::OVRTask_1<TResult>::NotifyIncrementalResult(TIncrementalResult incrementalResult) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::OVRTask_1<TResult>>(),
                                                            { "NotifyIncrementalResult", { ::i2c::class_of<TIncrementalResult>() }, { ::i2c::type_of<TIncrementalResult>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TIncrementalResult>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TIncrementalResult>() }));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method, incrementalResult);
 }
 template <typename TResult>
@@ -494,7 +494,7 @@ template <typename TResult> template <typename T> inline void GlobalNamespace::O
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::OVRTask_1<TResult>>(),
                                                            { "ContinueWith", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Action_2<TResult, T>*>(), ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method, onCompleted, state);
 }
 template <typename TResult> inline void GlobalNamespace::OVRTask_1<TResult>::ValidateDelegateAndThrow(::System::Object* delegate, ::StringW paramName) {

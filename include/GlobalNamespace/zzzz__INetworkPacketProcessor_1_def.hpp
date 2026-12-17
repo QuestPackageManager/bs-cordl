@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/INetworkPacketProcessor_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 CORDL_MODULE_EXPORT(INetworkPacketProcessor_1)
@@ -36,7 +36,7 @@ public:
   INetworkPacketProcessor_1(INetworkPacketProcessor_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18800 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18798 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

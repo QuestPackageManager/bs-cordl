@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/OccluderDerivedData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Matrix4x4_def.hpp"
@@ -24,7 +24,7 @@ namespace UnityEngine::Rendering {
 struct CORDL_TYPE OccluderDerivedData {
 public:
   // Declarations
-  /// @brief Method FromParameters, addr 0x6ca2428, size 0x2a8, virtual false, abstract: false, final false
+  /// @brief Method FromParameters, addr 0x6c896a0, size 0x2a8, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::OccluderDerivedData FromParameters(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::OccluderSubviewUpdate const> occluderSubviewUpdate);
 
   // Ctor Parameters []
@@ -38,7 +38,7 @@ public:
                                 ::UnityEngine::Vector4 facingDirWorldSpace) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18304 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18302 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x70 };

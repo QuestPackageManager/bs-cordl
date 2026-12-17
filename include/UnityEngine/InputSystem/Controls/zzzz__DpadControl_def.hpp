@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Controls/DpadControl.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/Controls/zzzz__AxisControl_def.hpp"
@@ -51,12 +51,12 @@ public:
 
   __declspec(property(get = get_component, put = set_component)) int32_t component;
 
-  /// @brief Method FinishSetup, addr 0x6962758, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method FinishSetup, addr 0x69499d0, size 0x8c, virtual true, abstract: false, final false
   inline void FinishSetup();
 
   static inline ::UnityEngine::InputSystem::Controls::DpadControl_DpadAxisControl* New_ctor();
 
-  /// @brief Method ReadUnprocessedValueFromState, addr 0x69627e4, size 0xf8, virtual true, abstract: false, final false
+  /// @brief Method ReadUnprocessedValueFromState, addr 0x6949a5c, size 0xf8, virtual true, abstract: false, final false
   inline float_t ReadUnprocessedValueFromState(void* statePtr);
 
   constexpr int32_t const& __cordl_internal_get__component_k__BackingField() const;
@@ -65,15 +65,15 @@ public:
 
   constexpr void __cordl_internal_set__component_k__BackingField(int32_t value);
 
-  /// @brief Method .ctor, addr 0x69628dc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6949b54, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_component, addr 0x6962748, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_component, addr 0x69499c0, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_component();
 
   /// [CompilerGenerated]
-  /// @brief Method set_component, addr 0x6962750, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_component, addr 0x69499c8, size 0x8, virtual false, abstract: false, final false
   inline void set_component(int32_t value);
 
 protected:
@@ -91,7 +91,7 @@ public:
   DpadControl_DpadAxisControl(DpadControl_DpadAxisControl const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11100 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11098 };
 
   /// [CompilerGenerated]
   /// @brief Field <component>k__BackingField, offset: 0x12c, size: 0x4, def value: None
@@ -152,7 +152,7 @@ public:
   static ::UnityEngine::InputSystem::Controls::DpadControl_ButtonBits const Up;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11101 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11099 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -206,21 +206,21 @@ public:
   /// @brief [InputControl(bit = 0, displayName = "Up")]
   __declspec(property(get = get_up, put = set_up)) ::UnityEngine::InputSystem::Controls::ButtonControl* up;
 
-  /// @brief Method FinishSetup, addr 0x69621cc, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method FinishSetup, addr 0x6949444, size 0xfc, virtual true, abstract: false, final false
   inline void FinishSetup();
 
-  /// @brief Method MakeDpadVector, addr 0x6962528, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method MakeDpadVector, addr 0x69497a0, size 0x5c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector2 MakeDpadVector(bool up, bool down, bool left, bool right, bool normalize);
 
-  /// @brief Method MakeDpadVector, addr 0x6962738, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method MakeDpadVector, addr 0x69499b0, size 0x10, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector2 MakeDpadVector(float_t up, float_t down, float_t left, float_t right);
 
   static inline ::UnityEngine::InputSystem::Controls::DpadControl* New_ctor();
 
-  /// @brief Method ReadUnprocessedValueFromState, addr 0x69622c8, size 0x260, virtual true, abstract: false, final false
+  /// @brief Method ReadUnprocessedValueFromState, addr 0x6949540, size 0x260, virtual true, abstract: false, final false
   inline ::UnityEngine::Vector2 ReadUnprocessedValueFromState(void* statePtr);
 
-  /// @brief Method WriteValueIntoState, addr 0x6962584, size 0x1b4, virtual true, abstract: false, final false
+  /// @brief Method WriteValueIntoState, addr 0x69497fc, size 0x1b4, virtual true, abstract: false, final false
   inline void WriteValueIntoState(::UnityEngine::Vector2 value, void* statePtr);
 
   constexpr ::UnityEngine::InputSystem::Controls::ButtonControl* const& __cordl_internal_get__down_k__BackingField() const;
@@ -247,39 +247,39 @@ public:
 
   constexpr void __cordl_internal_set__up_k__BackingField(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
-  /// @brief Method .ctor, addr 0x6962158, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69493d0, size 0x74, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_down, addr 0x6962128, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_down, addr 0x69493a0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_down();
 
   /// [CompilerGenerated]
-  /// @brief Method get_left, addr 0x6962138, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_left, addr 0x69493b0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_left();
 
   /// [CompilerGenerated]
-  /// @brief Method get_right, addr 0x6962148, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_right, addr 0x69493c0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_right();
 
   /// [CompilerGenerated]
-  /// @brief Method get_up, addr 0x6962118, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_up, addr 0x6949390, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_up();
 
   /// [CompilerGenerated]
-  /// @brief Method set_down, addr 0x6962130, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_down, addr 0x69493a8, size 0x8, virtual false, abstract: false, final false
   inline void set_down(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_left, addr 0x6962140, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_left, addr 0x69493b8, size 0x8, virtual false, abstract: false, final false
   inline void set_left(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_right, addr 0x6962150, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_right, addr 0x69493c8, size 0x8, virtual false, abstract: false, final false
   inline void set_right(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_up, addr 0x6962120, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_up, addr 0x6949398, size 0x8, virtual false, abstract: false, final false
   inline void set_up(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
 protected:
@@ -297,7 +297,7 @@ public:
   DpadControl(DpadControl const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11102 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11100 };
 
   /// [CompilerGenerated]
   /// @brief Field <up>k__BackingField, offset: 0x120, size: 0x8, def value: None

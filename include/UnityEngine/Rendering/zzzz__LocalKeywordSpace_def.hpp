@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/LocalKeywordSpace.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(LocalKeywordSpace)
@@ -40,33 +40,33 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::Rendering::LocalKeywordSpace>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::Rendering::LocalKeywordSpace>*();
 
-  /// @brief Method Equals, addr 0x6fc9374, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6fb05f8, size 0x7c, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* o);
 
-  /// @brief Method Equals, addr 0x6fc93f0, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6fb0674, size 0x10, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::Rendering::LocalKeywordSpace rhs);
 
-  /// @brief Method GetHashCode, addr 0x6fc927c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6fb0500, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   /// [FreeFunction("keywords::GetKeywordCount", HasExplicitThis = true)]
-  /// @brief Method GetKeywordCount, addr 0x6fc92c0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetKeywordCount, addr 0x6fb0544, size 0x3c, virtual false, abstract: false, final false
   inline uint32_t GetKeywordCount();
 
   /// [FreeFunction("keywords::GetKeywords", HasExplicitThis = true)]
-  /// @brief Method GetKeywords, addr 0x6fc9284, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetKeywords, addr 0x6fb0508, size 0x3c, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Rendering::LocalKeyword> GetKeywords();
 
-  /// @brief Method get_keywordCount, addr 0x6fc9338, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_keywordCount, addr 0x6fb05bc, size 0x3c, virtual false, abstract: false, final false
   inline uint32_t get_keywordCount();
 
-  /// @brief Method get_keywords, addr 0x6fc92fc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_keywords, addr 0x6fb0580, size 0x3c, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Rendering::LocalKeyword> get_keywords();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::Rendering::LocalKeywordSpace>"
   constexpr ::System::IEquatable_1<::UnityEngine::Rendering::LocalKeywordSpace>* i___System__IEquatable_1___UnityEngine__Rendering__LocalKeywordSpace_();
 
-  /// @brief Method op_Equality, addr 0x6fc9260, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6fb04e4, size 0xc, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::Rendering::LocalKeywordSpace lhs, ::UnityEngine::Rendering::LocalKeywordSpace rhs);
 
   // Ctor Parameters []
@@ -77,7 +77,7 @@ public:
   constexpr LocalKeywordSpace(::System::IntPtr m_KeywordSpace) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10506 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10504 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };

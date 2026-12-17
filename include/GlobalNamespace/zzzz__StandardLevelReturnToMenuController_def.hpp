@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/StandardLevelReturnToMenuController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -42,7 +42,7 @@ public:
 
   static inline ::GlobalNamespace::StandardLevelReturnToMenuController* New_ctor();
 
-  /// @brief Method ReturnToMenu, addr 0x5e0f8e8, size 0x54, virtual true, abstract: false, final true
+  /// @brief Method ReturnToMenu, addr 0x5df6a58, size 0x54, virtual true, abstract: false, final true
   inline void ReturnToMenu();
 
   constexpr ::UnityW<::GlobalNamespace::PrepareLevelCompletionResults> const& __cordl_internal_get__prepareLevelCompletionResults() const;
@@ -57,7 +57,7 @@ public:
 
   constexpr void __cordl_internal_set__standardLevelSceneSetupData(::GlobalNamespace::StandardLevelScenesTransitionSetupData* value);
 
-  /// @brief Method .ctor, addr 0x5e0f93c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5df6aac, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::GlobalNamespace::IReturnToMenuController"

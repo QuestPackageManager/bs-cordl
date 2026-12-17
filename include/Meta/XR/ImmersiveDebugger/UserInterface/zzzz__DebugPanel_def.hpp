@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/UserInterface/DebugPanel.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Meta/XR/ImmersiveDebugger/UserInterface/Generic/zzzz__OverlayCanvasPanel_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(DebugPanel)
 namespace Meta::XR::ImmersiveDebugger::UserInterface::Generic {
@@ -48,7 +48,7 @@ public:
 
   static inline ::Meta::XR::ImmersiveDebugger::UserInterface::DebugPanel* New_ctor();
 
-  /// @brief Method Setup, addr 0x5e9e844, size 0x34c, virtual true, abstract: false, final false
+  /// @brief Method Setup, addr 0x5e85ab0, size 0x34c, virtual true, abstract: false, final false
   inline void Setup(::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Controller* owner);
 
   constexpr ::UnityW<::UnityEngine::Texture2D> const& __cordl_internal_get__Icon_k__BackingField() const;
@@ -69,21 +69,21 @@ public:
 
   constexpr void __cordl_internal_set__title(::UnityW<::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Label> value);
 
-  /// @brief Method .ctor, addr 0x5ea0cc8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e87f34, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Icon, addr 0x5ea3820, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Icon, addr 0x5e8aa8c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Texture2D> get_Icon();
 
-  /// @brief Method get_Title, addr 0x5ea3830, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_Title, addr 0x5e8aa9c, size 0x2c, virtual false, abstract: false, final false
   inline ::StringW get_Title();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Icon, addr 0x5ea3828, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Icon, addr 0x5e8aa94, size 0x8, virtual false, abstract: false, final false
   inline void set_Icon(::UnityEngine::Texture2D* value);
 
-  /// @brief Method set_Title, addr 0x5ea32e4, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method set_Title, addr 0x5e8a550, size 0x2c, virtual false, abstract: false, final false
   inline void set_Title(::StringW value);
 
 protected:
@@ -104,7 +104,7 @@ public:
   static constexpr float_t DynamicPixelsPerUnit{ static_cast<float_t>(10.0f) };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18941 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18939 };
 
   /// @brief Field _title, offset: 0xc8, size: 0x8, def value: None
   ::UnityW<::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Label> ____title;

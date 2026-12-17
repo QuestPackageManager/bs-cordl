@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/Lifetime/LifetimeServices.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -45,7 +45,7 @@ public:
   /// @brief Field _sponsorshipTimeout, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF__sponsorshipTimeout, put = setStaticF__sponsorshipTimeout)) ::System::TimeSpan _sponsorshipTimeout;
 
-  /// @brief Method TrackLifetime, addr 0x5f82f30, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method TrackLifetime, addr 0x5f6a19c, size 0x6c, virtual false, abstract: false, final false
   static inline void TrackLifetime(::System::Runtime::Remoting::ServerIdentity* identity);
 
   static inline ::System::Runtime::Remoting::Lifetime::LeaseManager* getStaticF__leaseManager();
@@ -58,16 +58,16 @@ public:
 
   static inline ::System::TimeSpan getStaticF__sponsorshipTimeout();
 
-  /// @brief Method get_LeaseManagerPollTime, addr 0x5f8aed4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_LeaseManagerPollTime, addr 0x5f72140, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::TimeSpan get_LeaseManagerPollTime();
 
-  /// @brief Method get_LeaseTime, addr 0x5f8afa8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_LeaseTime, addr 0x5f72214, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::TimeSpan get_LeaseTime();
 
-  /// @brief Method get_RenewOnCallTime, addr 0x5f8b064, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_RenewOnCallTime, addr 0x5f722d0, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::TimeSpan get_RenewOnCallTime();
 
-  /// @brief Method get_SponsorshipTimeout, addr 0x5f8b120, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_SponsorshipTimeout, addr 0x5f7238c, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::TimeSpan get_SponsorshipTimeout();
 
   static inline void setStaticF__leaseManager(::System::Runtime::Remoting::Lifetime::LeaseManager* value);
@@ -80,16 +80,16 @@ public:
 
   static inline void setStaticF__sponsorshipTimeout(::System::TimeSpan value);
 
-  /// @brief Method set_LeaseManagerPollTime, addr 0x5f8af30, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method set_LeaseManagerPollTime, addr 0x5f7219c, size 0x78, virtual false, abstract: false, final false
   static inline void set_LeaseManagerPollTime(::System::TimeSpan value);
 
-  /// @brief Method set_LeaseTime, addr 0x5f8b004, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method set_LeaseTime, addr 0x5f72270, size 0x60, virtual false, abstract: false, final false
   static inline void set_LeaseTime(::System::TimeSpan value);
 
-  /// @brief Method set_RenewOnCallTime, addr 0x5f8b0c0, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method set_RenewOnCallTime, addr 0x5f7232c, size 0x60, virtual false, abstract: false, final false
   static inline void set_RenewOnCallTime(::System::TimeSpan value);
 
-  /// @brief Method set_SponsorshipTimeout, addr 0x5f8b17c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method set_SponsorshipTimeout, addr 0x5f723e8, size 0x60, virtual false, abstract: false, final false
   static inline void set_SponsorshipTimeout(::System::TimeSpan value);
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/OverlapBoxCommand.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__PhysicsScene_def.hpp"
@@ -57,61 +57,61 @@ public:
 
   __declspec(property(get = get_physicsScene, put = set_physicsScene)) ::UnityEngine::PhysicsScene physicsScene;
 
-  /// @brief Method ScheduleBatch, addr 0x7041c74, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method ScheduleBatch, addr 0x7028ef8, size 0x1ac, virtual false, abstract: false, final false
   static inline ::Unity::Jobs::JobHandle ScheduleBatch(::Unity::Collections::NativeArray_1<::UnityEngine::OverlapBoxCommand> commands,
                                                        ::Unity::Collections::NativeArray_1<::UnityEngine::ColliderHit> results, int32_t minCommandsPerJob, int32_t maxHits,
                                                        ::Unity::Jobs::JobHandle dependsOn);
 
   /// [FreeFunction("ScheduleOverlapBoxCommandBatch", ThrowsException = true)]
-  /// @brief Method ScheduleOverlapBoxBatch, addr 0x7041e20, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method ScheduleOverlapBoxBatch, addr 0x70290a4, size 0x9c, virtual false, abstract: false, final false
   static inline ::Unity::Jobs::JobHandle ScheduleOverlapBoxBatch(::by_ref<::Unity::Jobs::LowLevel::Unsafe::JobsUtility_JobScheduleParameters> parameters, void* commands, int32_t commandLen,
                                                                  void* result, int32_t resultLen, int32_t minCommandsPerJob, int32_t maxHits);
 
-  /// @brief Method ScheduleOverlapBoxBatch_Injected, addr 0x7041ebc, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method ScheduleOverlapBoxBatch_Injected, addr 0x7029140, size 0x8c, virtual false, abstract: false, final false
   static inline void ScheduleOverlapBoxBatch_Injected(::by_ref<::Unity::Jobs::LowLevel::Unsafe::JobsUtility_JobScheduleParameters> parameters, void* commands, int32_t commandLen, void* result,
                                                       int32_t resultLen, int32_t minCommandsPerJob, int32_t maxHits, ::by_ref<::Unity::Jobs::JobHandle> ret);
 
-  /// @brief Method .ctor, addr 0x7041b30, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7028db4, size 0xcc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Vector3 center, ::UnityEngine::Vector3 halfExtents, ::UnityEngine::Quaternion orientation, ::UnityEngine::QueryParameters queryParameters);
 
-  /// @brief Method .ctor, addr 0x7041bfc, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7028e80, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::PhysicsScene physicsScene, ::UnityEngine::Vector3 center, ::UnityEngine::Vector3 halfExtents, ::UnityEngine::Quaternion orientation,
                     ::UnityEngine::QueryParameters queryParameters);
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_center, addr 0x7041c1c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_center, addr 0x7028ea0, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_center();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_halfExtents, addr 0x7041c34, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_halfExtents, addr 0x7028eb8, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_halfExtents();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_orientation, addr 0x7041c4c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_orientation, addr 0x7028ed0, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Quaternion get_orientation();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_physicsScene, addr 0x7041c64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_physicsScene, addr 0x7028ee8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::PhysicsScene get_physicsScene();
 
   /// [CompilerGenerated]
-  /// @brief Method set_center, addr 0x7041c28, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_center, addr 0x7028eac, size 0xc, virtual false, abstract: false, final false
   inline void set_center(::UnityEngine::Vector3 value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_halfExtents, addr 0x7041c40, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_halfExtents, addr 0x7028ec4, size 0xc, virtual false, abstract: false, final false
   inline void set_halfExtents(::UnityEngine::Vector3 value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_orientation, addr 0x7041c58, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_orientation, addr 0x7028edc, size 0xc, virtual false, abstract: false, final false
   inline void set_orientation(::UnityEngine::Quaternion value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_physicsScene, addr 0x7041c6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_physicsScene, addr 0x7028ef0, size 0x8, virtual false, abstract: false, final false
   inline void set_physicsScene(::UnityEngine::PhysicsScene value);
 
   // Ctor Parameters []
@@ -126,7 +126,7 @@ public:
                               ::UnityEngine::PhysicsScene _physicsScene_k__BackingField, ::UnityEngine::QueryParameters queryParameters) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19140 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19138 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x40 };

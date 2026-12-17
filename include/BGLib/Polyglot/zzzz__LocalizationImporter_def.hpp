@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BGLib/Polyglot/LocalizationImporter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(LocalizationImporter)
 namespace BGLib::Polyglot {
 class LocalizationAsset;
@@ -31,14 +31,14 @@ namespace BGLib::Polyglot {
 class CORDL_TYPE LocalizationImporter : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method ImportFromFiles, addr 0x35ccdb8, size 0x24c, virtual false, abstract: false, final false
+  /// @brief Method ImportFromFiles, addr 0x35b75d0, size 0x24c, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::Dictionary_2<::StringW, ::System::Collections::Generic::List_1<::StringW>*>*
   ImportFromFiles(::System::Collections::Generic::List_1<::BGLib::Polyglot::LocalizationAsset*>* inputFiles);
 
-  /// @brief Method ImportTextFile, addr 0x35cd004, size 0x650, virtual false, abstract: false, final false
+  /// @brief Method ImportTextFile, addr 0x35b781c, size 0x650, virtual false, abstract: false, final false
   static inline void ImportTextFile(::StringW text, ::System::Collections::Generic::Dictionary_2<::StringW, ::System::Collections::Generic::List_1<::StringW>*>* result);
 
-  /// @brief Method IsLineBreak, addr 0x35cd654, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method IsLineBreak, addr 0x35b7e6c, size 0x60, virtual false, abstract: false, final false
   static inline bool IsLineBreak(::StringW currentString);
 
 protected:
@@ -56,7 +56,7 @@ public:
   LocalizationImporter(LocalizationImporter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23135 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23051 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

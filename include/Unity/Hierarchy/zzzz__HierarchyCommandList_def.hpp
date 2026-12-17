@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Hierarchy/HierarchyCommandList.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
@@ -34,7 +34,7 @@ namespace Unity::Hierarchy {
 class CORDL_TYPE HierarchyCommandList_BindingsMarshaller : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method ConvertToUnmanaged, addr 0x6fd565c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method ConvertToUnmanaged, addr 0x6fbc8e0, size 0x14, virtual false, abstract: false, final false
   static inline ::System::IntPtr ConvertToUnmanaged(::Unity::Hierarchy::HierarchyCommandList* cmdList);
 
 protected:
@@ -52,7 +52,7 @@ public:
   HierarchyCommandList_BindingsMarshaller(HierarchyCommandList_BindingsMarshaller const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22698 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22614 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -82,23 +82,23 @@ public:
   constexpr operator ::System::IDisposable*() noexcept;
 
   /// [RequiredByNativeCode]
-  /// @brief Method CreateCommandList, addr 0x6fd5600, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method CreateCommandList, addr 0x6fbc884, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::IntPtr CreateCommandList(::System::IntPtr nativePtr);
 
   /// [FreeFunction("HierarchyCommandListBindings::Destroy", IsThreadSafe = true)]
-  /// @brief Method Destroy, addr 0x6fd553c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Destroy, addr 0x6fbc7c0, size 0x3c, virtual false, abstract: false, final false
   static inline void Destroy(::System::IntPtr nativePtr);
 
-  /// @brief Method Dispose, addr 0x6fd54d4, size 0x68, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6fbc758, size 0x68, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x6fd5480, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x6fbc704, size 0x54, virtual false, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method Finalize, addr 0x6fd5438, size 0x48, virtual true, abstract: false, final false
+  /// @brief Method Finalize, addr 0x6fbc6bc, size 0x48, virtual true, abstract: false, final false
   inline void Finalize();
 
-  /// @brief Method FromIntPtr, addr 0x6fd5578, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method FromIntPtr, addr 0x6fbc7fc, size 0x88, virtual false, abstract: false, final false
   static inline ::Unity::Hierarchy::HierarchyCommandList* FromIntPtr(::System::IntPtr handlePtr);
 
   static inline ::Unity::Hierarchy::HierarchyCommandList* New_ctor(::System::IntPtr nativePtr);
@@ -115,7 +115,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Ptr(::System::IntPtr value);
 
-  /// @brief Method .ctor, addr 0x6fd542c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fbc6b0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr nativePtr);
 
   /// @brief Convert to "::System::IDisposable"
@@ -136,7 +136,7 @@ public:
   HierarchyCommandList(HierarchyCommandList const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22699 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22615 };
 
   /// @brief Field m_Ptr, offset: 0x10, size: 0x8, def value: None
   ::System::IntPtr ___m_Ptr;

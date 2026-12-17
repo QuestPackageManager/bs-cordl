@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Text/RegularExpressions/RegexParser.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Text/RegularExpressions/zzzz__RegexOptions_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RegexParser)
 namespace System::Collections::Generic {
@@ -111,226 +111,226 @@ public:
   /// @brief Field s_category, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_category, put = setStaticF_s_category)) ::ArrayW<uint8_t> s_category;
 
-  /// @brief Method AddAlternate, addr 0x67f6f00, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method AddAlternate, addr 0x67de178, size 0xbc, virtual false, abstract: false, final false
   inline void AddAlternate();
 
-  /// @brief Method AddConcatenate, addr 0x67f79ac, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method AddConcatenate, addr 0x67dec24, size 0x28, virtual false, abstract: false, final false
   inline void AddConcatenate();
 
-  /// @brief Method AddConcatenate, addr 0x67f7ae0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method AddConcatenate, addr 0x67ded58, size 0x44, virtual false, abstract: false, final false
   inline void AddConcatenate(bool lazy, int32_t min, int32_t max);
 
-  /// @brief Method AddConcatenate, addr 0x67f5b74, size 0x1e8, virtual false, abstract: false, final false
+  /// @brief Method AddConcatenate, addr 0x67dcdec, size 0x1e8, virtual false, abstract: false, final false
   inline void AddConcatenate(int32_t pos, int32_t cch, bool isReplacement);
 
-  /// @brief Method AddGroup, addr 0x67f7078, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method AddGroup, addr 0x67de2f0, size 0x158, virtual false, abstract: false, final false
   inline void AddGroup();
 
-  /// @brief Method AddUnitNode, addr 0x67f98bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method AddUnitNode, addr 0x67e0b34, size 0x8, virtual false, abstract: false, final false
   inline void AddUnitNode(::System::Text::RegularExpressions::RegexNode* node);
 
-  /// @brief Method AddUnitNotone, addr 0x67f78f4, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method AddUnitNotone, addr 0x67deb6c, size 0xa8, virtual false, abstract: false, final false
   inline void AddUnitNotone(char16_t ch);
 
-  /// @brief Method AddUnitOne, addr 0x67f5d94, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method AddUnitOne, addr 0x67dd00c, size 0xa8, virtual false, abstract: false, final false
   inline void AddUnitOne(char16_t ch);
 
-  /// @brief Method AddUnitSet, addr 0x67f6464, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method AddUnitSet, addr 0x67dd6dc, size 0x70, virtual false, abstract: false, final false
   inline void AddUnitSet(::StringW cc);
 
-  /// @brief Method AddUnitType, addr 0x67f7880, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method AddUnitType, addr 0x67deaf8, size 0x68, virtual false, abstract: false, final false
   inline void AddUnitType(int32_t type);
 
-  /// @brief Method AssignNameSlots, addr 0x67f9230, size 0x684, virtual false, abstract: false, final false
+  /// @brief Method AssignNameSlots, addr 0x67e04a8, size 0x684, virtual false, abstract: false, final false
   inline void AssignNameSlots();
 
-  /// @brief Method CaptureSlotFromName, addr 0x67f8470, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method CaptureSlotFromName, addr 0x67df6e8, size 0x50, virtual false, abstract: false, final false
   inline int32_t CaptureSlotFromName(::StringW capname);
 
-  /// @brief Method CharAt, addr 0x67f5d5c, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method CharAt, addr 0x67dcfd4, size 0x38, virtual false, abstract: false, final false
   inline char16_t CharAt(int32_t i);
 
-  /// @brief Method CharsRight, addr 0x67f57bc, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method CharsRight, addr 0x67dca34, size 0x20, virtual false, abstract: false, final false
   inline int32_t CharsRight();
 
-  /// @brief Method CountCaptures, addr 0x67f4140, size 0x34c, virtual false, abstract: false, final false
+  /// @brief Method CountCaptures, addr 0x67db3b8, size 0x34c, virtual false, abstract: false, final false
   inline void CountCaptures();
 
-  /// @brief Method EmptyOptionsStack, addr 0x67f9044, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method EmptyOptionsStack, addr 0x67e02bc, size 0x58, virtual false, abstract: false, final false
   inline bool EmptyOptionsStack();
 
-  /// @brief Method EmptyStack, addr 0x67f6fbc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method EmptyStack, addr 0x67de234, size 0x10, virtual false, abstract: false, final false
   inline bool EmptyStack();
 
-  /// @brief Method HexDigit, addr 0x67f8e10, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method HexDigit, addr 0x67e0088, size 0x34, virtual false, abstract: false, final false
   static inline int32_t HexDigit(char16_t ch);
 
-  /// @brief Method IsCaptureName, addr 0x67f8454, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method IsCaptureName, addr 0x67df6cc, size 0x1c, virtual false, abstract: false, final false
   inline bool IsCaptureName(::StringW capname);
 
-  /// @brief Method IsCaptureSlot, addr 0x67f83ec, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method IsCaptureSlot, addr 0x67df664, size 0x68, virtual false, abstract: false, final false
   inline bool IsCaptureSlot(int32_t i);
 
-  /// @brief Method IsOnlyTopOption, addr 0x67f8ee0, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method IsOnlyTopOption, addr 0x67e0158, size 0x24, virtual false, abstract: false, final false
   inline bool IsOnlyTopOption(::System::Text::RegularExpressions::RegexOptions option);
 
-  /// @brief Method IsQuantifier, addr 0x67f5ad8, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method IsQuantifier, addr 0x67dcd50, size 0x9c, virtual false, abstract: false, final false
   static inline bool IsQuantifier(char16_t ch);
 
-  /// @brief Method IsSpace, addr 0x67f85bc, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method IsSpace, addr 0x67df834, size 0x9c, virtual false, abstract: false, final false
   static inline bool IsSpace(char16_t ch);
 
-  /// @brief Method IsSpecial, addr 0x67f5a3c, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method IsSpecial, addr 0x67dccb4, size 0x9c, virtual false, abstract: false, final false
   static inline bool IsSpecial(char16_t ch);
 
-  /// @brief Method IsStopperX, addr 0x67f5818, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method IsStopperX, addr 0x67dca90, size 0x9c, virtual false, abstract: false, final false
   static inline bool IsStopperX(char16_t ch);
 
-  /// @brief Method IsTrueQuantifier, addr 0x67f58b4, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method IsTrueQuantifier, addr 0x67dcb2c, size 0x188, virtual false, abstract: false, final false
   inline bool IsTrueQuantifier();
 
-  /// @brief Method MakeException, addr 0x67f6fcc, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method MakeException, addr 0x67de244, size 0xac, virtual false, abstract: false, final false
   inline ::System::ArgumentException* MakeException(::StringW message);
 
-  /// @brief Method MoveLeft, addr 0x67f799c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method MoveLeft, addr 0x67dec14, size 0x10, virtual false, abstract: false, final false
   inline void MoveLeft();
 
-  /// @brief Method MoveRight, addr 0x67f57ac, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method MoveRight, addr 0x67dca24, size 0x10, virtual false, abstract: false, final false
   inline void MoveRight();
 
-  /// @brief Method MoveRight, addr 0x67f83d0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method MoveRight, addr 0x67df648, size 0x10, virtual false, abstract: false, final false
   inline void MoveRight(int32_t i);
 
   static inline ::System::Text::RegularExpressions::RegexParser* New_ctor(::System::Globalization::CultureInfo* culture);
 
-  /// @brief Method NoteCaptureName, addr 0x67f909c, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method NoteCaptureName, addr 0x67e0314, size 0x194, virtual false, abstract: false, final false
   inline void NoteCaptureName(::StringW name, int32_t pos);
 
-  /// @brief Method NoteCaptureSlot, addr 0x67f8f64, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method NoteCaptureSlot, addr 0x67e01dc, size 0xe0, virtual false, abstract: false, final false
   inline void NoteCaptureSlot(int32_t i, int32_t pos);
 
-  /// @brief Method NoteCaptures, addr 0x67f4e2c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method NoteCaptures, addr 0x67dc0a4, size 0xc, virtual false, abstract: false, final false
   inline void NoteCaptures(::System::Collections::Hashtable* caps, int32_t capsize, ::System::Collections::Hashtable* capnames);
 
-  /// @brief Method OptionFromCode, addr 0x67f8f04, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method OptionFromCode, addr 0x67e017c, size 0x60, virtual false, abstract: false, final false
   static inline ::System::Text::RegularExpressions::RegexOptions OptionFromCode(char16_t ch);
 
-  /// @brief Method Parse, addr 0x67f3ef0, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x67db168, size 0x178, virtual false, abstract: false, final false
   static inline ::System::Text::RegularExpressions::RegexTree* Parse(::StringW re, ::System::Text::RegularExpressions::RegexOptions op);
 
-  /// @brief Method ParseProperty, addr 0x67f7f60, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method ParseProperty, addr 0x67df1d8, size 0x174, virtual false, abstract: false, final false
   inline ::StringW ParseProperty();
 
-  /// @brief Method ParseReplacement, addr 0x67f4cec, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method ParseReplacement, addr 0x67dbf64, size 0x140, virtual false, abstract: false, final false
   static inline ::System::Text::RegularExpressions::RegexReplacement* ParseReplacement(::StringW rep, ::System::Collections::Hashtable* caps, int32_t capsize,
                                                                                        ::System::Collections::Hashtable* capnames, ::System::Text::RegularExpressions::RegexOptions op);
 
-  /// @brief Method PopGroup, addr 0x67f71d0, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method PopGroup, addr 0x67de448, size 0xe0, virtual false, abstract: false, final false
   inline void PopGroup();
 
-  /// @brief Method PopKeepOptions, addr 0x67f6e54, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method PopKeepOptions, addr 0x67de0cc, size 0x70, virtual false, abstract: false, final false
   inline void PopKeepOptions();
 
-  /// @brief Method PopOptions, addr 0x67f72b0, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method PopOptions, addr 0x67de528, size 0xa8, virtual false, abstract: false, final false
   inline void PopOptions();
 
-  /// @brief Method PushGroup, addr 0x67f6ec4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method PushGroup, addr 0x67de13c, size 0x3c, virtual false, abstract: false, final false
   inline void PushGroup();
 
-  /// @brief Method PushOptions, addr 0x67f64d4, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method PushOptions, addr 0x67dd74c, size 0xa4, virtual false, abstract: false, final false
   inline void PushOptions();
 
-  /// @brief Method Reset, addr 0x67f448c, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x67db704, size 0xa0, virtual false, abstract: false, final false
   inline void Reset(::System::Text::RegularExpressions::RegexOptions topopts);
 
-  /// @brief Method RightChar, addr 0x67f57dc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method RightChar, addr 0x67dca54, size 0x3c, virtual false, abstract: false, final false
   inline char16_t RightChar();
 
-  /// @brief Method RightChar, addr 0x67f8394, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method RightChar, addr 0x67df60c, size 0x3c, virtual false, abstract: false, final false
   inline char16_t RightChar(int32_t i);
 
-  /// @brief Method RightCharMoveRight, addr 0x67f79d4, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method RightCharMoveRight, addr 0x67dec4c, size 0x40, virtual false, abstract: false, final false
   inline char16_t RightCharMoveRight();
 
-  /// @brief Method ScanBackslash, addr 0x67f7358, size 0x51c, virtual false, abstract: false, final false
+  /// @brief Method ScanBackslash, addr 0x67de5d0, size 0x51c, virtual false, abstract: false, final false
   inline ::System::Text::RegularExpressions::RegexNode* ScanBackslash(bool scanOnly);
 
-  /// @brief Method ScanBasicBackslash, addr 0x67f86e8, size 0x554, virtual false, abstract: false, final false
+  /// @brief Method ScanBasicBackslash, addr 0x67df960, size 0x554, virtual false, abstract: false, final false
   inline ::System::Text::RegularExpressions::RegexNode* ScanBasicBackslash(bool scanOnly);
 
-  /// @brief Method ScanBlank, addr 0x67f54c0, size 0x2e0, virtual false, abstract: false, final false
+  /// @brief Method ScanBlank, addr 0x67dc738, size 0x2e0, virtual false, abstract: false, final false
   inline void ScanBlank();
 
-  /// @brief Method ScanCapname, addr 0x67f82d4, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method ScanCapname, addr 0x67df54c, size 0xc0, virtual false, abstract: false, final false
   inline ::StringW ScanCapname();
 
-  /// @brief Method ScanCharClass, addr 0x67f5e48, size 0x61c, virtual false, abstract: false, final false
+  /// @brief Method ScanCharClass, addr 0x67dd0c0, size 0x61c, virtual false, abstract: false, final false
   inline ::System::Text::RegularExpressions::RegexCharClass* ScanCharClass(bool caseInsensitive, bool scanOnly);
 
-  /// @brief Method ScanCharEscape, addr 0x67f80d4, size 0x200, virtual false, abstract: false, final false
+  /// @brief Method ScanCharEscape, addr 0x67df34c, size 0x200, virtual false, abstract: false, final false
   inline char16_t ScanCharEscape();
 
-  /// @brief Method ScanControl, addr 0x67f8e44, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method ScanControl, addr 0x67e00bc, size 0x9c, virtual false, abstract: false, final false
   inline char16_t ScanControl();
 
-  /// @brief Method ScanDecimal, addr 0x67f7a14, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method ScanDecimal, addr 0x67dec8c, size 0xcc, virtual false, abstract: false, final false
   inline int32_t ScanDecimal();
 
-  /// @brief Method ScanDollar, addr 0x67f7b24, size 0x430, virtual false, abstract: false, final false
+  /// @brief Method ScanDollar, addr 0x67ded9c, size 0x430, virtual false, abstract: false, final false
   inline ::System::Text::RegularExpressions::RegexNode* ScanDollar();
 
-  /// @brief Method ScanGroupOpen, addr 0x67f6578, size 0x8dc, virtual false, abstract: false, final false
+  /// @brief Method ScanGroupOpen, addr 0x67dd7f0, size 0x8dc, virtual false, abstract: false, final false
   inline ::System::Text::RegularExpressions::RegexNode* ScanGroupOpen();
 
-  /// @brief Method ScanHex, addr 0x67f8cd8, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method ScanHex, addr 0x67dff50, size 0x138, virtual false, abstract: false, final false
   inline char16_t ScanHex(int32_t c);
 
-  /// @brief Method ScanOctal, addr 0x67f8c3c, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method ScanOctal, addr 0x67dfeb4, size 0x9c, virtual false, abstract: false, final false
   inline char16_t ScanOctal();
 
-  /// @brief Method ScanOptions, addr 0x67f84c0, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method ScanOptions, addr 0x67df738, size 0xfc, virtual false, abstract: false, final false
   inline void ScanOptions();
 
-  /// @brief Method ScanRegex, addr 0x67f452c, size 0x7a8, virtual false, abstract: false, final false
+  /// @brief Method ScanRegex, addr 0x67db7a4, size 0x7a8, virtual false, abstract: false, final false
   inline ::System::Text::RegularExpressions::RegexNode* ScanRegex();
 
-  /// @brief Method ScanReplacement, addr 0x67f4e38, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method ScanReplacement, addr 0x67dc0b0, size 0x118, virtual false, abstract: false, final false
   inline ::System::Text::RegularExpressions::RegexNode* ScanReplacement();
 
-  /// @brief Method SetPattern, addr 0x67f4120, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method SetPattern, addr 0x67db398, size 0x20, virtual false, abstract: false, final false
   inline void SetPattern(::StringW Re);
 
-  /// @brief Method StartGroup, addr 0x67f5430, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method StartGroup, addr 0x67dc6a8, size 0x90, virtual false, abstract: false, final false
   inline void StartGroup(::System::Text::RegularExpressions::RegexNode* openGroup);
 
-  /// @brief Method Textpos, addr 0x67f98c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Textpos, addr 0x67e0b3c, size 0x8, virtual false, abstract: false, final false
   inline int32_t Textpos();
 
-  /// @brief Method Textto, addr 0x67f98cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Textto, addr 0x67e0b44, size 0x8, virtual false, abstract: false, final false
   inline void Textto(int32_t pos);
 
-  /// @brief Method TypeFromCode, addr 0x67f8658, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method TypeFromCode, addr 0x67df8d0, size 0x90, virtual false, abstract: false, final false
   inline int32_t TypeFromCode(char16_t ch);
 
-  /// @brief Method Unit, addr 0x67f98b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Unit, addr 0x67e0b2c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Text::RegularExpressions::RegexNode* Unit();
 
-  /// @brief Method UseOptionE, addr 0x67f7f54, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method UseOptionE, addr 0x67df1cc, size 0xc, virtual false, abstract: false, final false
   inline bool UseOptionE();
 
-  /// @brief Method UseOptionI, addr 0x67f5e3c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method UseOptionI, addr 0x67dd0b4, size 0xc, virtual false, abstract: false, final false
   inline bool UseOptionI();
 
-  /// @brief Method UseOptionM, addr 0x67f7874, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method UseOptionM, addr 0x67deaec, size 0xc, virtual false, abstract: false, final false
   inline bool UseOptionM();
 
-  /// @brief Method UseOptionN, addr 0x67f83e0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method UseOptionN, addr 0x67df658, size 0xc, virtual false, abstract: false, final false
   inline bool UseOptionN();
 
-  /// @brief Method UseOptionS, addr 0x67f78e8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method UseOptionS, addr 0x67deb60, size 0xc, virtual false, abstract: false, final false
   inline bool UseOptionS();
 
-  /// @brief Method UseOptionX, addr 0x67f57a0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method UseOptionX, addr 0x67dca18, size 0xc, virtual false, abstract: false, final false
   inline bool UseOptionX();
 
   constexpr ::System::Text::RegularExpressions::RegexNode* const& __cordl_internal_get__alternation() const;
@@ -447,7 +447,7 @@ public:
 
   constexpr void __cordl_internal_set__unit(::System::Text::RegularExpressions::RegexNode* value);
 
-  /// @brief Method .ctor, addr 0x67f4068, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67db2e0, size 0xb8, virtual false, abstract: false, final false
   inline void _ctor(::System::Globalization::CultureInfo* culture);
 
   static inline ::ArrayW<uint8_t> getStaticF_s_category();
@@ -469,7 +469,7 @@ public:
   RegexParser(RegexParser const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12061 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12059 };
 
   /// @brief Field _stack, offset: 0x10, size: 0x8, def value: None
   ::System::Text::RegularExpressions::RegexNode* ____stack;

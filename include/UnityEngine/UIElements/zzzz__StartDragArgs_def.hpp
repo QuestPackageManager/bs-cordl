@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/StartDragArgs.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__DragVisualMode_def.hpp"
 #include "UnityEngine/zzzz__EventModifiers_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(StartDragArgs)
 namespace System::Collections::Generic {
@@ -53,54 +53,54 @@ public:
 
   __declspec(property(get = get_visualMode)) ::UnityEngine::UIElements::DragVisualMode visualMode;
 
-  /// @brief Method SetGenericData, addr 0x7257520, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method SetGenericData, addr 0x723e7a4, size 0x98, virtual false, abstract: false, final false
   inline void SetGenericData(::StringW key, ::System::Object* data);
 
-  /// @brief Method .ctor, addr 0x72551cc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x723c450, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(::StringW title, ::UnityEngine::UIElements::DragVisualMode visualMode);
 
-  /// @brief Method .ctor, addr 0x72574c4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x723e748, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(::StringW title, ::UnityEngine::UIElements::DragVisualMode visualMode, ::UnityEngine::EventModifiers modifiers);
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_assetPaths, addr 0x7257510, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_assetPaths, addr 0x723e794, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::StringW> get_assetPaths();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_entityIds, addr 0x7257500, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_entityIds, addr 0x723e784, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IReadOnlyList_1<::UnityEngine::EntityId>* get_entityIds();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_genericData, addr 0x72574f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_genericData, addr 0x723e774, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Hashtable* get_genericData();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_title, addr 0x72574d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_title, addr 0x723e75c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_title();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_visualMode, addr 0x72574e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_visualMode, addr 0x723e764, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::DragVisualMode get_visualMode();
 
   /// [CompilerGenerated]
-  /// @brief Method set_assetPaths, addr 0x7257518, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_assetPaths, addr 0x723e79c, size 0x8, virtual false, abstract: false, final false
   inline void set_assetPaths(::ArrayW<::StringW> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_entityIds, addr 0x7257508, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_entityIds, addr 0x723e78c, size 0x8, virtual false, abstract: false, final false
   inline void set_entityIds(::System::Collections::Generic::IReadOnlyList_1<::UnityEngine::EntityId>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_genericData, addr 0x72574f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_genericData, addr 0x723e77c, size 0x8, virtual false, abstract: false, final false
   inline void set_genericData(::System::Collections::Hashtable* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_modifiers, addr 0x72574e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_modifiers, addr 0x723e76c, size 0x8, virtual false, abstract: false, final false
   inline void set_modifiers(::UnityEngine::EventModifiers value);
 
   // Ctor Parameters []

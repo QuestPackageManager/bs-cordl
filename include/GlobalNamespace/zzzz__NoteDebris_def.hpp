@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/NoteDebris.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
 #include "Zenject/zzzz__MonoMemoryPool_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(NoteDebris)
@@ -70,7 +70,7 @@ public:
   // Declarations
   static inline ::GlobalNamespace::NoteDebris_Pool* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5d25258, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d0ce78, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -156,17 +156,17 @@ public:
 
   __declspec(property(get = get_didFinishEvent)) ::GlobalNamespace::ILazyCopyHashSet_1<::GlobalNamespace::INoteDebrisDidFinishEvent*>* didFinishEvent;
 
-  /// @brief Method Awake, addr 0x5d247e4, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5d0c404, size 0x9c, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method Init, addr 0x5d24ae4, size 0x5b8, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5d0c704, size 0x5b8, virtual false, abstract: false, final false
   inline void Init(::GlobalNamespace::ColorType colorType, ::UnityEngine::Vector3 notePos, ::UnityEngine::Quaternion noteRot, ::UnityEngine::Vector3 noteMoveVec, ::UnityEngine::Vector3 noteScale,
                    ::UnityEngine::Vector3 positionOffset, ::UnityEngine::Quaternion rotationOffset, ::UnityEngine::Vector3 cutPoint, ::UnityEngine::Vector3 cutNormal, ::UnityEngine::Vector3 force,
                    ::UnityEngine::Vector3 torque, float_t lifeTime, ::UnityEngine::Vector3 cutoutOffset, bool forceOnlySimplePhysics);
 
   static inline ::GlobalNamespace::NoteDebris* New_ctor();
 
-  /// @brief Method Update, addr 0x5d24880, size 0x264, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5d0c4a0, size 0x264, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::UnityW<::UnityEngine::Mesh> const& __cordl_internal_get__centroidComputationMesh() const;
@@ -229,7 +229,7 @@ public:
 
   constexpr void __cordl_internal_set__physics(::UnityW<::GlobalNamespace::NoteDebrisPhysics> value);
 
-  /// @brief Method .ctor, addr 0x5d2509c, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d0ccbc, size 0xb0, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline int32_t getStaticF__colorID();
@@ -242,7 +242,7 @@ public:
 
   static inline ::ArrayW<::UnityEngine::Vector3> getStaticF__meshVertices();
 
-  /// @brief Method get_didFinishEvent, addr 0x5d247dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_didFinishEvent, addr 0x5d0c3fc, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::ILazyCopyHashSet_1<::GlobalNamespace::INoteDebrisDidFinishEvent*>* get_didFinishEvent();
 
   static inline void setStaticF__colorID(int32_t value);

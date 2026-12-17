@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlNumeric2Converter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__XmlBaseConverter_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(XmlNumeric2Converter)
 namespace System::Xml::Schema {
@@ -36,45 +36,45 @@ namespace System::Xml::Schema {
 class CORDL_TYPE XmlNumeric2Converter : public ::System::Xml::Schema::XmlBaseConverter {
 public:
   // Declarations
-  /// @brief Method ChangeType, addr 0x66b6630, size 0x314, virtual true, abstract: false, final false
+  /// @brief Method ChangeType, addr 0x669d8a8, size 0x314, virtual true, abstract: false, final false
   inline ::System::Object* ChangeType(::StringW value, ::System::Type* destinationType, ::System::Xml::IXmlNamespaceResolver* nsResolver);
 
-  /// @brief Method ChangeType, addr 0x66b6944, size 0x5c8, virtual true, abstract: false, final false
+  /// @brief Method ChangeType, addr 0x669dbbc, size 0x5c8, virtual true, abstract: false, final false
   inline ::System::Object* ChangeType(::System::Object* value, ::System::Type* destinationType, ::System::Xml::IXmlNamespaceResolver* nsResolver);
 
-  /// @brief Method ChangeType, addr 0x66b6348, size 0x2e8, virtual true, abstract: false, final false
+  /// @brief Method ChangeType, addr 0x669d5c0, size 0x2e8, virtual true, abstract: false, final false
   inline ::System::Object* ChangeType(double_t value, ::System::Type* destinationType);
 
-  /// @brief Method Create, addr 0x66b5748, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x669c9c0, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::Xml::Schema::XmlValueConverter* Create(::System::Xml::Schema::XmlSchemaType* schemaType);
 
   static inline ::System::Xml::Schema::XmlNumeric2Converter* New_ctor(::System::Xml::Schema::XmlSchemaType* schemaType);
 
-  /// @brief Method ToDouble, addr 0x66b57a4, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method ToDouble, addr 0x669ca1c, size 0xe8, virtual true, abstract: false, final false
   inline double_t ToDouble(::StringW value);
 
-  /// @brief Method ToDouble, addr 0x66b588c, size 0x2d4, virtual true, abstract: false, final false
+  /// @brief Method ToDouble, addr 0x669cb04, size 0x2d4, virtual true, abstract: false, final false
   inline double_t ToDouble(::System::Object* value);
 
-  /// @brief Method ToSingle, addr 0x66b5b68, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method ToSingle, addr 0x669cde0, size 0xe8, virtual true, abstract: false, final false
   inline float_t ToSingle(::StringW value);
 
-  /// @brief Method ToSingle, addr 0x66b5c50, size 0x2dc, virtual true, abstract: false, final false
+  /// @brief Method ToSingle, addr 0x669cec8, size 0x2dc, virtual true, abstract: false, final false
   inline float_t ToSingle(::System::Object* value);
 
-  /// @brief Method ToSingle, addr 0x66b5b60, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method ToSingle, addr 0x669cdd8, size 0x8, virtual true, abstract: false, final false
   inline float_t ToSingle(double_t value);
 
-  /// @brief Method ToString, addr 0x66b607c, size 0x2cc, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x669d2f4, size 0x2cc, virtual true, abstract: false, final false
   inline ::StringW ToString(::System::Object* value, ::System::Xml::IXmlNamespaceResolver* nsResolver);
 
-  /// @brief Method ToString, addr 0x66b5f2c, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x669d1a4, size 0xbc, virtual true, abstract: false, final false
   inline ::StringW ToString(double_t value);
 
-  /// @brief Method ToString, addr 0x66b5fe8, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x669d260, size 0x94, virtual true, abstract: false, final false
   inline ::StringW ToString(float_t value);
 
-  /// @brief Method .ctor, addr 0x66b56dc, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x669c954, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Schema::XmlSchemaType* schemaType);
 
 protected:
@@ -92,7 +92,7 @@ public:
   XmlNumeric2Converter(XmlNumeric2Converter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11807 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11805 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

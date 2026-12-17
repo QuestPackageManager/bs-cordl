@@ -14,7 +14,7 @@ inline bool UnityEngine::UIElements::INotifyValueChangedExtensions::RegisterValu
                                                              { ::i2c::class_of<T>() },
                                                              { ::i2c::type_of<::UnityEngine::UIElements::INotifyValueChanged_1<T>*>(),
                                                                ::i2c::type_of<::UnityEngine::UIElements::EventCallback_1<::UnityEngine::UIElements::ChangeEvent_1<T>*>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, control, callback);
 }
 template <typename T>
@@ -26,7 +26,7 @@ inline bool UnityEngine::UIElements::INotifyValueChangedExtensions::UnregisterVa
                                                              { ::i2c::class_of<T>() },
                                                              { ::i2c::type_of<::UnityEngine::UIElements::INotifyValueChanged_1<T>*>(),
                                                                ::i2c::type_of<::UnityEngine::UIElements::EventCallback_1<::UnityEngine::UIElements::ChangeEvent_1<T>*>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, control, callback);
 }
 // Ctor Parameters []

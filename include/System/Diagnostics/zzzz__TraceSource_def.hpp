@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Diagnostics/TraceSource.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Diagnostics/zzzz__SourceLevels_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TraceSource)
 namespace System::Collections::Generic {
@@ -68,17 +68,17 @@ public:
   /// @brief Field tracesources, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_tracesources, put = setStaticF_tracesources)) ::System::Collections::Generic::List_1<::System::WeakReference*>* tracesources;
 
-  /// @brief Method Flush, addr 0x68003f0, size 0x6ec, virtual false, abstract: false, final false
+  /// @brief Method Flush, addr 0x67e7668, size 0x6ec, virtual false, abstract: false, final false
   inline void Flush();
 
-  /// @brief Method Initialize, addr 0x6800198, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x67e7410, size 0xe8, virtual false, abstract: false, final false
   inline void Initialize();
 
   static inline ::System::Diagnostics::TraceSource* New_ctor(::StringW name);
 
   static inline ::System::Diagnostics::TraceSource* New_ctor(::StringW name, ::System::Diagnostics::SourceLevels defaultLevel);
 
-  /// @brief Method NoConfigInit, addr 0x6800280, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method NoConfigInit, addr 0x67e74f8, size 0x170, virtual false, abstract: false, final false
   inline void NoConfigInit();
 
   constexpr bool const& __cordl_internal_get__initCalled() const;
@@ -117,23 +117,23 @@ public:
 
   constexpr void __cordl_internal_set_switchLevel(::System::Diagnostics::SourceLevels value);
 
-  /// @brief Method .ctor, addr 0x67ffa0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67e6c84, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW name);
 
-  /// @brief Method .ctor, addr 0x67ffa14, size 0x278, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67e6c8c, size 0x278, virtual false, abstract: false, final false
   inline void _ctor(::StringW name, ::System::Diagnostics::SourceLevels defaultLevel);
 
-  /// @brief Method _pruneCachedTraceSources, addr 0x67ffc8c, size 0x50c, virtual false, abstract: false, final false
+  /// @brief Method _pruneCachedTraceSources, addr 0x67e6f04, size 0x50c, virtual false, abstract: false, final false
   static inline void _pruneCachedTraceSources();
 
   static inline int32_t getStaticF_s_LastCollectionCount();
 
   static inline ::System::Collections::Generic::List_1<::System::WeakReference*>* getStaticF_tracesources();
 
-  /// @brief Method get_Listeners, addr 0x6800adc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_Listeners, addr 0x67e7d54, size 0x1c, virtual false, abstract: false, final false
   inline ::System::Diagnostics::TraceListenerCollection* get_Listeners();
 
-  /// @brief Method get_Switch, addr 0x6800af8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_Switch, addr 0x67e7d70, size 0x1c, virtual false, abstract: false, final false
   inline ::System::Diagnostics::SourceSwitch* get_Switch();
 
   static inline void setStaticF_s_LastCollectionCount(int32_t value);
@@ -155,7 +155,7 @@ public:
   TraceSource(TraceSource const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12084 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12082 };
 
   /// @brief Field internalSwitch, offset: 0x10, size: 0x8, def value: None
   ::System::Diagnostics::SourceSwitch* ___internalSwitch;

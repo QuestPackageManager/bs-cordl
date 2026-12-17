@@ -10,7 +10,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::BindingId::*)(::StringW)>(&::UnityEngine::UIElements::BindingId::_ctor)> {
   constexpr static std::size_t size = 0x8c;
-  constexpr static std::size_t addrs = 0x7192c28;
+  constexpr static std::size_t addrs = 0x7179eac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::BindingId>(), { ".ctor", {}, { ::i2c::type_of<::StringW>() } })));
@@ -23,7 +23,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::BindingId::*)(::by_ref<::Unity::Properties::PropertyPath const>)>(
     &::UnityEngine::UIElements::BindingId::_ctor)> {
   constexpr static std::size_t size = 0x34;
-  constexpr static std::size_t addrs = 0x7192cb4;
+  constexpr static std::size_t addrs = 0x7179f38;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -37,7 +37,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::Unity::Properties::PropertyPath (*)(::by_ref<::UnityEngine::UIElements::BindingId const>)>(
     &::UnityEngine::UIElements::BindingId::op_Implicit___Unity__Properties__PropertyPath)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x7192ce8;
+  constexpr static std::size_t addrs = 0x7179f6c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -51,7 +51,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (*)(::by_ref<::UnityEngine::UIElements::BindingId const>)>(&::UnityEngine::UIElements::BindingId::op_Implicit___StringW)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7192cf8;
+  constexpr static std::size_t addrs = 0x7179f7c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -65,7 +65,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::BindingId (*)(::StringW)>(&::UnityEngine::UIElements::BindingId::op_Implicit___UnityEngine__UIElements__BindingId)> {
   constexpr static std::size_t size = 0x88;
-  constexpr static std::size_t addrs = 0x7192d00;
+  constexpr static std::size_t addrs = 0x7179f84;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -79,7 +79,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::BindingId (*)(::by_ref<::Unity::Properties::PropertyPath const>)>(
     &::UnityEngine::UIElements::BindingId::op_Implicit___UnityEngine__UIElements__BindingId)> {
   constexpr static std::size_t size = 0x58;
-  constexpr static std::size_t addrs = 0x7192d88;
+  constexpr static std::size_t addrs = 0x717a00c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -93,7 +93,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::UIElements::BindingId::*)()>(&::UnityEngine::UIElements::BindingId::ToString)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7192de0;
+  constexpr static std::size_t addrs = 0x717a064;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -106,7 +106,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::UIElements::BindingId::*)(::UnityEngine::UIElements::BindingId)>(&::UnityEngine::UIElements::BindingId::Equals)> {
   constexpr static std::size_t size = 0x50;
-  constexpr static std::size_t addrs = 0x7192de8;
+  constexpr static std::size_t addrs = 0x717a06c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -119,7 +119,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::UIElements::BindingId::*)(::System::Object*)>(&::UnityEngine::UIElements::BindingId::Equals)> {
   constexpr static std::size_t size = 0xc4;
-  constexpr static std::size_t addrs = 0x7192e38;
+  constexpr static std::size_t addrs = 0x717a0bc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -132,7 +132,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::UIElements::BindingId::*)()>(&::UnityEngine::UIElements::BindingId::GetHashCode)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7192efc;
+  constexpr static std::size_t addrs = 0x717a180;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -146,7 +146,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::by_ref<::UnityEngine::UIElements::BindingId const>, ::by_ref<::UnityEngine::UIElements::BindingId const>)>(
     &::UnityEngine::UIElements::BindingId::op_Equality)> {
   constexpr static std::size_t size = 0x50;
-  constexpr static std::size_t addrs = 0x7192f04;
+  constexpr static std::size_t addrs = 0x717a188;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -163,7 +163,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::by_ref<::UnityEngine::UIElements::BindingId const>, ::by_ref<::UnityEngine::UIElements::BindingId const>)>(
     &::UnityEngine::UIElements::BindingId::op_Inequality)> {
   constexpr static std::size_t size = 0x9c;
-  constexpr static std::size_t addrs = 0x7192f54;
+  constexpr static std::size_t addrs = 0x717a1d8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

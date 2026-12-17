@@ -12,7 +12,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::System::Runtime::CompilerServices::CallSite*)>(&::System::Runtime::CompilerServices::CallSiteOps::SetNotMatched)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x641a9e8;
+  constexpr static std::size_t addrs = 0x6401c60;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::CompilerServices::CallSiteOps*>(),
@@ -25,7 +25,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::System::Runtime::CompilerServices::CallSite*)>(&::System::Runtime::CompilerServices::CallSiteOps::GetMatch)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x641aa04;
+  constexpr static std::size_t addrs = 0x6401c7c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::CompilerServices::CallSiteOps*>(),
@@ -38,7 +38,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::System::Runtime::CompilerServices::CallSite*)>(&::System::Runtime::CompilerServices::CallSiteOps::ClearMatch)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x641aa18;
+  constexpr static std::size_t addrs = 0x6401c90;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::CompilerServices::CallSiteOps*>(),
@@ -52,7 +52,7 @@ inline ::System::Runtime::CompilerServices::CallSite_1<T>* System::Runtime::Comp
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::CompilerServices::CallSiteOps*>(),
                                                            { "CreateMatchmaker", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Runtime::CompilerServices::CallSite_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Runtime::CompilerServices::CallSite_1<T>*>(nullptr, ___internal_method, site);
 }
 inline bool System::Runtime::CompilerServices::CallSiteOps::SetNotMatched(::System::Runtime::CompilerServices::CallSite* site) {
@@ -76,7 +76,7 @@ inline void System::Runtime::CompilerServices::CallSiteOps::AddRule(::System::Ru
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::CompilerServices::CallSiteOps*>(),
                                                            { "AddRule", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Runtime::CompilerServices::CallSite_1<T>*>(), ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, site, rule);
 }
 template <typename T>
@@ -85,7 +85,7 @@ inline void System::Runtime::CompilerServices::CallSiteOps::UpdateRules(::System
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::CompilerServices::CallSiteOps*>(),
                                               { "UpdateRules", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Runtime::CompilerServices::CallSite_1<T>*>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, _cordl_this, matched);
 }
 template <typename T>
@@ -94,7 +94,7 @@ inline ::ArrayW<T> System::Runtime::CompilerServices::CallSiteOps::GetRules(::Sy
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::CompilerServices::CallSiteOps*>(),
                                                            { "GetRules", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Runtime::CompilerServices::CallSite_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::ArrayW<T>>(nullptr, ___internal_method, site);
 }
 template <typename T>
@@ -103,7 +103,7 @@ inline ::System::Runtime::CompilerServices::RuleCache_1<T>* System::Runtime::Com
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::CompilerServices::CallSiteOps*>(),
                                                            { "GetRuleCache", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Runtime::CompilerServices::CallSite_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Runtime::CompilerServices::RuleCache_1<T>*>(nullptr, ___internal_method, site);
 }
 template <typename T>
@@ -113,7 +113,7 @@ inline void System::Runtime::CompilerServices::CallSiteOps::MoveRule(::System::R
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::System::Runtime::CompilerServices::CallSiteOps*>(),
                           { "MoveRule", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Runtime::CompilerServices::RuleCache_1<T>*>(), ::i2c::type_of<T>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, cache, rule, i);
 }
 template <typename T>
@@ -122,7 +122,7 @@ inline ::ArrayW<T> System::Runtime::CompilerServices::CallSiteOps::GetCachedRule
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::CompilerServices::CallSiteOps*>(),
                                                            { "GetCachedRules", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Runtime::CompilerServices::RuleCache_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::ArrayW<T>>(nullptr, ___internal_method, cache);
 }
 template <typename T>
@@ -135,7 +135,7 @@ inline T System::Runtime::CompilerServices::CallSiteOps::Bind(::System::Runtime:
                                                              { ::i2c::class_of<T>() },
                                                              { ::i2c::type_of<::System::Runtime::CompilerServices::CallSiteBinder*>(),
                                                                ::i2c::type_of<::System::Runtime::CompilerServices::CallSite_1<T>*>(), ::i2c::type_of<::ArrayW<::System::Object*>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(nullptr, ___internal_method, binder, site, args);
 }
 // Ctor Parameters []

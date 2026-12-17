@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/VolumeProfile.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -92,7 +92,7 @@ public:
   static ::UnityEngine::Rendering::VolumeProfile_DirtyState const Other;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9263 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9261 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -124,10 +124,10 @@ public:
 
   static inline ::UnityEngine::Rendering::VolumeProfile___c* New_ctor();
 
-  /// @brief Method <OnEnable>b__6_0, addr 0x6c2ae50, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method <OnEnable>b__6_0, addr 0x6c120c8, size 0x60, virtual false, abstract: false, final false
   inline bool _OnEnable_b__6_0(::UnityEngine::Rendering::VolumeComponent* x);
 
-  /// @brief Method .ctor, addr 0x6c2ae4c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c120c4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Rendering::VolumeProfile___c* getStaticF___9();
@@ -153,7 +153,7 @@ public:
   VolumeProfile___c(VolumeProfile___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9264 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9262 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -182,7 +182,7 @@ public:
   /// @brief [Obsolete("This field was only public for editor access. #from(6000.0)")]
   __declspec(property(get = get_isDirty, put = set_isDirty)) bool isDirty;
 
-  /// @brief Method Add, addr 0x6c2a564, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x6c117dc, size 0x188, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Rendering::VolumeComponent> Add(::System::Type* type, bool overrides);
 
   /// @brief Method Add, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -190,10 +190,10 @@ public:
     requires(::cordl_internals::type_constraint<T, ::UnityEngine::Rendering::VolumeComponent*>)
   inline T Add(bool overrides);
 
-  /// @brief Method GetComponentListHashCode, addr 0x6c2aa90, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method GetComponentListHashCode, addr 0x6c11d08, size 0xd4, virtual false, abstract: false, final false
   inline int32_t GetComponentListHashCode();
 
-  /// @brief Method GetStateHash, addr 0x6c2ab64, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method GetStateHash, addr 0x6c11ddc, size 0x108, virtual false, abstract: false, final false
   inline int32_t GetStateHash();
 
   /// @brief Method Has, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -201,18 +201,18 @@ public:
     requires(::cordl_internals::type_constraint<T, ::UnityEngine::Rendering::VolumeComponent*>)
   inline bool Has();
 
-  /// @brief Method Has, addr 0x6c2a6ec, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method Has, addr 0x6c11964, size 0x148, virtual false, abstract: false, final false
   inline bool Has(::System::Type* type);
 
-  /// @brief Method HasSubclassOf, addr 0x6c2a944, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method HasSubclassOf, addr 0x6c11bbc, size 0x14c, virtual false, abstract: false, final false
   inline bool HasSubclassOf(::System::Type* type);
 
   static inline ::UnityEngine::Rendering::VolumeProfile* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x6c2a460, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x6c116d8, size 0xf4, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x6c2a354, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x6c115cc, size 0x10c, virtual false, abstract: false, final false
   inline void OnEnable();
 
   /// @brief Method Remove, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -220,13 +220,13 @@ public:
     requires(::cordl_internals::type_constraint<T, ::UnityEngine::Rendering::VolumeComponent*>)
   inline void Remove();
 
-  /// @brief Method Remove, addr 0x6c2a834, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method Remove, addr 0x6c11aac, size 0x110, virtual false, abstract: false, final false
   inline void Remove(::System::Type* type);
 
-  /// @brief Method Reset, addr 0x6c2a554, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x6c117cc, size 0x10, virtual false, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method Sanitize, addr 0x6c2ac6c, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method Sanitize, addr 0x6c11ee4, size 0x110, virtual false, abstract: false, final false
   inline void Sanitize();
 
   /// @brief Method TryGet, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -261,13 +261,13 @@ public:
 
   constexpr void __cordl_internal_set_dirtyState(::UnityEngine::Rendering::VolumeProfile_DirtyState value);
 
-  /// @brief Method .ctor, addr 0x6c2ad7c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c11ff4, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_isDirty, addr 0x6c2a324, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_isDirty, addr 0x6c1159c, size 0x10, virtual false, abstract: false, final false
   inline bool get_isDirty();
 
-  /// @brief Method set_isDirty, addr 0x6c2a334, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_isDirty, addr 0x6c115ac, size 0x20, virtual false, abstract: false, final false
   inline void set_isDirty(bool value);
 
 protected:
@@ -285,7 +285,7 @@ public:
   VolumeProfile(VolumeProfile const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9265 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9263 };
 
   /// @brief Field components, offset: 0x18, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::Rendering::VolumeComponent>>* ___components;

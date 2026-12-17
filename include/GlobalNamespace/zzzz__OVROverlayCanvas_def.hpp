@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVROverlayCanvas.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__OVRRayTransformer_def.hpp"
 #include "UnityEngine/zzzz__Plane_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -119,7 +119,7 @@ public:
   static ::GlobalNamespace::OVROverlayCanvas_DrawMode const TransparentDefaultAlpha;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7389 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7387 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -174,7 +174,7 @@ public:
   static ::GlobalNamespace::OVROverlayCanvas_CanvasShape const Flat;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7390 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7388 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -295,48 +295,48 @@ public:
   /// @brief Field shape, offset 0xa0, size 0x4
   __declspec(property(get = __cordl_internal_get_shape, put = __cordl_internal_set_shape)) ::GlobalNamespace::OVROverlayCanvas_CanvasShape shape;
 
-  /// @brief Method ApplyViewportScale, addr 0x62d0b88, size 0xab0, virtual false, abstract: false, final false
+  /// @brief Method ApplyViewportScale, addr 0x62b7df4, size 0xab0, virtual false, abstract: false, final false
   inline void ApplyViewportScale();
 
-  /// @brief Method CalculateCurveViewBillboardMatrix, addr 0x62d19dc, size 0x418, virtual false, abstract: false, final false
+  /// @brief Method CalculateCurveViewBillboardMatrix, addr 0x62b8c48, size 0x418, virtual false, abstract: false, final false
   inline ::UnityEngine::Matrix4x4 CalculateCurveViewBillboardMatrix(::UnityEngine::Camera* mainCamera);
 
-  /// @brief Method InitializeRenderTexture, addr 0x62cfa2c, size 0x9c8, virtual false, abstract: false, final false
+  /// @brief Method InitializeRenderTexture, addr 0x62b6c98, size 0x9c8, virtual false, abstract: false, final false
   inline void InitializeRenderTexture();
 
-  /// @brief Method LateUpdate, addr 0x62d1940, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method LateUpdate, addr 0x62b8bac, size 0x98, virtual false, abstract: false, final false
   inline void LateUpdate();
 
-  /// @brief Method LineCircleIntersection, addr 0x62d2088, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method LineCircleIntersection, addr 0x62b92f4, size 0xcc, virtual false, abstract: false, final false
   static inline bool LineCircleIntersection(::UnityEngine::Vector2 p1, ::UnityEngine::Vector2 dp, ::UnityEngine::Vector2 center, float_t radius, ::by_ref<float_t> distance);
 
   static inline ::GlobalNamespace::OVROverlayCanvas* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x62d03f4, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x62b7660, size 0xe4, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method OnDisable, addr 0x62d05d4, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x62b7840, size 0x9c, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x62d04d8, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x62b7744, size 0xfc, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnValidate, addr 0x62d19d8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnValidate, addr 0x62b8c44, size 0x4, virtual false, abstract: false, final false
   inline void OnValidate();
 
-  /// @brief Method RenderCamera, addr 0x62d1638, size 0x308, virtual false, abstract: false, final false
+  /// @brief Method RenderCamera, addr 0x62b88a4, size 0x308, virtual false, abstract: false, final false
   inline void RenderCamera();
 
-  /// @brief Method ShouldRender, addr 0x62d0670, size 0x4dc, virtual true, abstract: false, final false
+  /// @brief Method ShouldRender, addr 0x62b78dc, size 0x4dc, virtual true, abstract: false, final false
   inline bool ShouldRender();
 
-  /// @brief Method Start, addr 0x62cf588, size 0x4a4, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x62b67f4, size 0x4a4, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method TransformRay, addr 0x62d1df4, size 0x294, virtual true, abstract: false, final false
+  /// @brief Method TransformRay, addr 0x62b9060, size 0x294, virtual true, abstract: false, final false
   inline ::UnityEngine::Ray TransformRay(::UnityEngine::Ray ray);
 
-  /// @brief Method Update, addr 0x62d0b4c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x62b7db8, size 0x3c, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::UnityW<::UnityEngine::Camera> const& __cordl_internal_get__camera() const;
@@ -507,21 +507,21 @@ public:
 
   constexpr void __cordl_internal_set_shape(::GlobalNamespace::OVROverlayCanvas_CanvasShape value);
 
-  /// @brief Method .ctor, addr 0x62d2154, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x62b93c0, size 0x90, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<::UnityEngine::Vector3> getStaticF__Corners();
 
   static inline ::ArrayW<::UnityEngine::Plane> getStaticF__FrustumPlanes();
 
-  /// @brief Method get_overlayEnabled, addr 0x62cf474, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_overlayEnabled, addr 0x62b66e0, size 0x8, virtual false, abstract: false, final false
   inline bool get_overlayEnabled();
 
   static inline void setStaticF__Corners(::ArrayW<::UnityEngine::Vector3> value);
 
   static inline void setStaticF__FrustumPlanes(::ArrayW<::UnityEngine::Plane> value);
 
-  /// @brief Method set_overlayEnabled, addr 0x62cf47c, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method set_overlayEnabled, addr 0x62b66e8, size 0x10c, virtual false, abstract: false, final false
   inline void set_overlayEnabled(bool value);
 
 protected:
@@ -539,7 +539,7 @@ public:
   OVROverlayCanvas(OVROverlayCanvas const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7391 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7389 };
 
   /// @brief Field kOptimalResolutionScale offset 0xffffffff size 0x4
   static constexpr float_t kOptimalResolutionScale{ static_cast<float_t>(2.0f) };

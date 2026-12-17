@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CenterStageScreenController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -85,36 +85,36 @@ public:
 
   __declspec(property(get = get_countdownShown, put = set_countdownShown)) bool countdownShown;
 
-  /// @brief Method HandleLobbyGameStateControllerSelectedLevelGameplaySetupDataChanged, addr 0x5e74358, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method HandleLobbyGameStateControllerSelectedLevelGameplaySetupDataChanged, addr 0x5e5b5c4, size 0x4, virtual false, abstract: false, final false
   inline void HandleLobbyGameStateControllerSelectedLevelGameplaySetupDataChanged(::GlobalNamespace::ILevelGameplaySetupData* levelGameplaySetupData);
 
-  /// @brief Method Hide, addr 0x5e6a174, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method Hide, addr 0x5e513e0, size 0x13c, virtual false, abstract: false, final false
   inline void Hide();
 
-  /// @brief Method HideCountdown, addr 0x5e74268, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method HideCountdown, addr 0x5e5b4d4, size 0x3c, virtual false, abstract: false, final false
   inline void HideCountdown(bool instant);
 
   static inline ::GlobalNamespace::CenterStageScreenController* New_ctor();
 
-  /// @brief Method SetCountdownEndTime, addr 0x5e742d8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method SetCountdownEndTime, addr 0x5e5b544, size 0x54, virtual false, abstract: false, final false
   inline void SetCountdownEndTime(int64_t countdownEndTime);
 
-  /// @brief Method SetNextGameplaySetupData, addr 0x5e74108, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method SetNextGameplaySetupData, addr 0x5e5b374, size 0x160, virtual false, abstract: false, final false
   inline void SetNextGameplaySetupData(::GlobalNamespace::ILevelGameplaySetupData* levelGameplaySetupData);
 
-  /// @brief Method Setup, addr 0x5e740ac, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method Setup, addr 0x5e5b318, size 0x30, virtual false, abstract: false, final false
   inline void Setup(bool showModifiers);
 
-  /// @brief Method Show, addr 0x5e69fc0, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method Show, addr 0x5e5122c, size 0x194, virtual false, abstract: false, final false
   inline void Show();
 
-  /// @brief Method ShowCountdown, addr 0x5e742a4, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method ShowCountdown, addr 0x5e5b510, size 0x34, virtual false, abstract: false, final false
   inline void ShowCountdown(int64_t countdownEndTime);
 
-  /// @brief Method ShowCountdownColorPreset, addr 0x5e7432c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method ShowCountdownColorPreset, addr 0x5e5b598, size 0x2c, virtual false, abstract: false, final false
   inline void ShowCountdownColorPreset(bool animated);
 
-  /// @brief Method ShowLobbyColorPreset, addr 0x5e740dc, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method ShowLobbyColorPreset, addr 0x5e5b348, size 0x2c, virtual false, abstract: false, final false
   inline void ShowLobbyColorPreset(bool animated);
 
   constexpr ::UnityW<::GlobalNamespace::BeatmapSelectionView> const& __cordl_internal_get__beatmapSelectionView() const;
@@ -183,15 +183,15 @@ public:
 
   constexpr void __cordl_internal_set__multiplayerLobbyCenterScreenLayoutAnimator(::UnityW<::GlobalNamespace::MultiplayerLobbyCenterScreenLayoutAnimator> value);
 
-  /// @brief Method .ctor, addr 0x5e7435c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e5b5c8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_countdownShown, addr 0x5e7409c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_countdownShown, addr 0x5e5b308, size 0x8, virtual false, abstract: false, final false
   inline bool get_countdownShown();
 
   /// [CompilerGenerated]
-  /// @brief Method set_countdownShown, addr 0x5e740a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_countdownShown, addr 0x5e5b310, size 0x8, virtual false, abstract: false, final false
   inline void set_countdownShown(bool value);
 
 protected:

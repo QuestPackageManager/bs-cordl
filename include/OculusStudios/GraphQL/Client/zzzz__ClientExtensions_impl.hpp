@@ -12,7 +12,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (*)(::StringW, ::System::Type*)>(&::OculusStudios::GraphQL::Client::ClientExtensions::ProcessModel)> {
   constexpr static std::size_t size = 0x120;
-  constexpr static std::size_t addrs = 0x6375b78;
+  constexpr static std::size_t addrs = 0x635cde4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::OculusStudios::GraphQL::Client::ClientExtensions*>(),
@@ -26,7 +26,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (*)(::OculusStudios::GraphQL::Client::GraphQLResponse*)>(
     &::OculusStudios::GraphQL::Client::ClientExtensions::ExtractDataStringFromResponse)> {
   constexpr static std::size_t size = 0x1d0;
-  constexpr static std::size_t addrs = 0x6375c9c;
+  constexpr static std::size_t addrs = 0x635cf08;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -41,7 +41,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::OculusStudios::GraphQL::Client::GraphQLRequestException* (*)(::OculusStudios::GraphQL::Client::GraphQLError*)>(
     &::OculusStudios::GraphQL::Client::ClientExtensions::CreateGraphQLRequestExceptionFromError)> {
   constexpr static std::size_t size = 0x160;
-  constexpr static std::size_t addrs = 0x6375e6c;
+  constexpr static std::size_t addrs = 0x635d0d8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -53,7 +53,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::OculusStudios::GraphQL:
 template <typename T> inline T OculusStudios::GraphQL::Client::ClientExtensions::ProcessModel(::StringW dataString) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::OculusStudios::GraphQL::Client::ClientExtensions*>(), { "ProcessModel", { ::i2c::class_of<T>() }, { ::i2c::type_of<::StringW>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(nullptr, ___internal_method, dataString);
 }
 inline ::System::Object* OculusStudios::GraphQL::Client::ClientExtensions::ProcessModel(::StringW dataString, ::System::Type* type) {

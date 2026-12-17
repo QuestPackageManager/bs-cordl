@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Security/GeneratorUtilities.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(GeneratorUtilities)
 namespace Org::BouncyCastle::Asn1 {
@@ -46,48 +46,48 @@ public:
   /// @brief Field kpgAlgorithms, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_kpgAlgorithms, put = setStaticF_kpgAlgorithms)) ::System::Collections::IDictionary* kpgAlgorithms;
 
-  /// @brief Method AddDefaultKeySizeEntries, addr 0x38aef38, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method AddDefaultKeySizeEntries, addr 0x3899750, size 0x15c, virtual false, abstract: false, final false
   static inline void AddDefaultKeySizeEntries(int32_t size, /* [ParamArray] */ ::ArrayW<::StringW> algorithms);
 
-  /// @brief Method AddHMacKeyGenerator, addr 0x38ae984, size 0x380, virtual false, abstract: false, final false
+  /// @brief Method AddHMacKeyGenerator, addr 0x389919c, size 0x380, virtual false, abstract: false, final false
   static inline void AddHMacKeyGenerator(::StringW algorithm, /* [ParamArray] */ ::ArrayW<::System::Object*> aliases);
 
-  /// @brief Method AddKgAlgorithm, addr 0x38ae750, size 0x234, virtual false, abstract: false, final false
+  /// @brief Method AddKgAlgorithm, addr 0x3898f68, size 0x234, virtual false, abstract: false, final false
   static inline void AddKgAlgorithm(::StringW canonicalName, /* [ParamArray] */ ::ArrayW<::System::Object*> aliases);
 
-  /// @brief Method AddKpgAlgorithm, addr 0x38aed04, size 0x234, virtual false, abstract: false, final false
+  /// @brief Method AddKpgAlgorithm, addr 0x389951c, size 0x234, virtual false, abstract: false, final false
   static inline void AddKpgAlgorithm(::StringW canonicalName, /* [ParamArray] */ ::ArrayW<::System::Object*> aliases);
 
-  /// @brief Method FindDefaultKeySize, addr 0x38af5ec, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method FindDefaultKeySize, addr 0x3899e04, size 0x198, virtual false, abstract: false, final false
   static inline int32_t FindDefaultKeySize(::StringW canonicalName);
 
-  /// @brief Method GetCanonicalKeyGeneratorAlgorithm, addr 0x38af094, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method GetCanonicalKeyGeneratorAlgorithm, addr 0x38998ac, size 0x134, virtual false, abstract: false, final false
   static inline ::StringW GetCanonicalKeyGeneratorAlgorithm(::StringW algorithm);
 
-  /// @brief Method GetCanonicalKeyPairGeneratorAlgorithm, addr 0x38af1c8, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method GetCanonicalKeyPairGeneratorAlgorithm, addr 0x38999e0, size 0x134, virtual false, abstract: false, final false
   static inline ::StringW GetCanonicalKeyPairGeneratorAlgorithm(::StringW algorithm);
 
-  /// @brief Method GetDefaultKeySize, addr 0x38afcf8, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultKeySize, addr 0x389a510, size 0x190, virtual false, abstract: false, final false
   static inline int32_t GetDefaultKeySize(::StringW algorithm);
 
-  /// @brief Method GetDefaultKeySize, addr 0x38afc94, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultKeySize, addr 0x389a4ac, size 0x64, virtual false, abstract: false, final false
   static inline int32_t GetDefaultKeySize(::Org::BouncyCastle::Asn1::DerObjectIdentifier* oid);
 
-  /// @brief Method GetKeyGenerator, addr 0x38af360, size 0x28c, virtual false, abstract: false, final false
+  /// @brief Method GetKeyGenerator, addr 0x3899b78, size 0x28c, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::CipherKeyGenerator* GetKeyGenerator(::StringW algorithm);
 
-  /// @brief Method GetKeyGenerator, addr 0x38af2fc, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method GetKeyGenerator, addr 0x3899b14, size 0x64, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::CipherKeyGenerator* GetKeyGenerator(::Org::BouncyCastle::Asn1::DerObjectIdentifier* oid);
 
-  /// @brief Method GetKeyPairGenerator, addr 0x38af7e8, size 0x4ac, virtual false, abstract: false, final false
+  /// @brief Method GetKeyPairGenerator, addr 0x389a000, size 0x4ac, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::IAsymmetricCipherKeyPairGenerator* GetKeyPairGenerator(::StringW algorithm);
 
-  /// @brief Method GetKeyPairGenerator, addr 0x38af784, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method GetKeyPairGenerator, addr 0x3899f9c, size 0x64, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::IAsymmetricCipherKeyPairGenerator* GetKeyPairGenerator(::Org::BouncyCastle::Asn1::DerObjectIdentifier* oid);
 
   static inline ::Org::BouncyCastle::Security::GeneratorUtilities* New_ctor();
 
-  /// @brief Method .ctor, addr 0x38ab9bc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38961d4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Collections::IDictionary* getStaticF_defaultKeySizes();

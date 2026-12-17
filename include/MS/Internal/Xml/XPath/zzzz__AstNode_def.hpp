@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "MS/Internal/Xml/XPath/AstNode.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -92,7 +92,7 @@ public:
   static ::MS::Internal::Xml::XPath::AstNode_AstType const Variable;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11834 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11832 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -123,7 +123,7 @@ public:
 
   static inline ::MS::Internal::Xml::XPath::AstNode* New_ctor();
 
-  /// @brief Method .ctor, addr 0x66db88c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66c2b04, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Method get_ReturnType, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -147,7 +147,7 @@ public:
   AstNode(AstNode const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11835 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11833 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

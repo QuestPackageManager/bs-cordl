@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Security/AccessControl/DirectorySecurity.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/AccessControl/zzzz__FileSystemSecurity_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DirectorySecurity)
 namespace System::Security::AccessControl {
 struct AccessControlSections;
@@ -25,7 +25,7 @@ public:
   // Declarations
   static inline ::System::Security::AccessControl::DirectorySecurity* New_ctor(::StringW name, ::System::Security::AccessControl::AccessControlSections includeSections);
 
-  /// @brief Method .ctor, addr 0x5f73ee8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f5b154, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::StringW name, ::System::Security::AccessControl::AccessControlSections includeSections);
 
 protected:

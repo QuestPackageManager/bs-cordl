@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Zenject/FactoryFromBinder6Extensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Guid_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Component_def.hpp"
 #include "Zenject/zzzz__IPoolable_7_def.hpp"
 #include "Zenject/zzzz__MemoryPool_8_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(FactoryFromBinder6Extensions)
 namespace System {
 template <typename T> class Action_1;
@@ -148,7 +148,7 @@ public:
   FactoryFromBinder6Extensions___c__1_7(FactoryFromBinder6Extensions___c__1_7 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15161 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15159 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -208,7 +208,7 @@ public:
   FactoryFromBinder6Extensions___c__3_7(FactoryFromBinder6Extensions___c__3_7 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15162 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15160 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -268,7 +268,7 @@ public:
   FactoryFromBinder6Extensions___c__5_8(FactoryFromBinder6Extensions___c__5_8 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15163 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15161 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -323,7 +323,7 @@ public:
   FactoryFromBinder6Extensions___c__DisplayClass0_0_7(FactoryFromBinder6Extensions___c__DisplayClass0_0_7 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15164 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15162 };
 
   /// @brief Field factoryId, offset: 0x10, size: 0x10, def value: None
   ::System::Guid ___factoryId;
@@ -381,7 +381,7 @@ public:
   FactoryFromBinder6Extensions___c__DisplayClass6_0_8(FactoryFromBinder6Extensions___c__DisplayClass6_0_8 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15165 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15163 };
 
   /// @brief Field poolId, offset: 0x10, size: 0x10, def value: None
   ::System::Guid ___poolId;
@@ -479,7 +479,7 @@ public:
   FactoryFromBinder6Extensions(FactoryFromBinder6Extensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15166 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15164 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

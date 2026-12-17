@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Mono/Security/Interface/MonoTlsSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Mono/Security/Interface/zzzz__CipherSuiteCode_def.hpp"
@@ -8,8 +8,8 @@ CORDL_MODULE_INIT
 #include "System/zzzz__DateTime_def.hpp"
 #include "System/zzzz__Nullable_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MonoTlsSettings)
 namespace Mono::Security::Interface {
 struct CipherSuiteCode;
@@ -154,14 +154,14 @@ public:
   /// @brief Field useServicePointManagerCallback, offset 0x73, size 0x2
   __declspec(property(get = __cordl_internal_get_useServicePointManagerCallback, put = __cordl_internal_set_useServicePointManagerCallback)) ::System::Nullable_1<bool> useServicePointManagerCallback;
 
-  /// @brief Method Clone, addr 0x5ef2d60, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Clone, addr 0x5ed9fcc, size 0x5c, virtual false, abstract: false, final false
   inline ::Mono::Security::Interface::MonoTlsSettings* Clone();
 
   /// [Obsolete("Do not use outside System.dll!")]
-  /// @brief Method CloneWithValidator, addr 0x5ef2dc4, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method CloneWithValidator, addr 0x5eda030, size 0x80, virtual false, abstract: false, final false
   inline ::Mono::Security::Interface::MonoTlsSettings* CloneWithValidator(::Mono::Security::Interface::ICertificateValidator* validator);
 
-  /// @brief Method CopyDefaultSettings, addr 0x5ef2d48, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method CopyDefaultSettings, addr 0x5ed9fb4, size 0x18, virtual false, abstract: false, final false
   static inline ::Mono::Security::Interface::MonoTlsSettings* CopyDefaultSettings();
 
   static inline ::Mono::Security::Interface::MonoTlsSettings* New_ctor();
@@ -276,117 +276,117 @@ public:
 
   constexpr void __cordl_internal_set_useServicePointManagerCallback(::System::Nullable_1<bool> value);
 
-  /// @brief Method .ctor, addr 0x5ef2cb0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ed9f1c, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5ef2e44, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5eda0b0, size 0x138, virtual false, abstract: false, final false
   inline void _ctor(::Mono::Security::Interface::MonoTlsSettings* other);
 
   static inline ::Mono::Security::Interface::MonoTlsSettings* getStaticF_defaultSettings();
 
-  /// @brief Method get_CallbackNeedsCertificateChain, addr 0x5ef2c14, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CallbackNeedsCertificateChain, addr 0x5ed9e80, size 0x8, virtual false, abstract: false, final false
   inline bool get_CallbackNeedsCertificateChain();
 
   /// [CompilerGenerated]
-  /// @brief Method get_CertificateSearchPaths, addr 0x5ef2c50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CertificateSearchPaths, addr 0x5ed9ebc, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::StringW> get_CertificateSearchPaths();
 
   /// [CompilerGenerated]
-  /// @brief Method get_CertificateValidationTime, addr 0x5ef2c1c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_CertificateValidationTime, addr 0x5ed9e88, size 0xc, virtual false, abstract: false, final false
   inline ::System::Nullable_1<::System::DateTime> get_CertificateValidationTime();
 
-  /// @brief Method get_CertificateValidator, addr 0x5ef2dbc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CertificateValidator, addr 0x5eda028, size 0x8, virtual false, abstract: false, final false
   inline ::Mono::Security::Interface::ICertificateValidator* get_CertificateValidator();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ClientCertificateIssuers, addr 0x5ef2c70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ClientCertificateIssuers, addr 0x5ed9edc, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::StringW> get_ClientCertificateIssuers();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ClientCertificateSelectionCallback, addr 0x5ef2bf4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ClientCertificateSelectionCallback, addr 0x5ed9e60, size 0x8, virtual false, abstract: false, final false
   inline ::Mono::Security::Interface::MonoLocalCertificateSelectionCallback* get_ClientCertificateSelectionCallback();
 
-  /// @brief Method get_DefaultSettings, addr 0x5ef2cc0, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method get_DefaultSettings, addr 0x5ed9f2c, size 0x88, virtual false, abstract: false, final false
   static inline ::Mono::Security::Interface::MonoTlsSettings* get_DefaultSettings();
 
   /// [CompilerGenerated]
-  /// @brief Method get_DisallowUnauthenticatedCertificateRequest, addr 0x5ef2c80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DisallowUnauthenticatedCertificateRequest, addr 0x5ed9eec, size 0x8, virtual false, abstract: false, final false
   inline bool get_DisallowUnauthenticatedCertificateRequest();
 
   /// [CompilerGenerated]
-  /// @brief Method get_EnabledCiphers, addr 0x5ef2ca0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_EnabledCiphers, addr 0x5ed9f0c, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::Mono::Security::Interface::CipherSuiteCode> get_EnabledCiphers();
 
   /// [CompilerGenerated]
-  /// @brief Method get_EnabledProtocols, addr 0x5ef2c90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_EnabledProtocols, addr 0x5ed9efc, size 0x8, virtual false, abstract: false, final false
   inline ::System::Nullable_1<::Mono::Security::Interface::TlsProtocols> get_EnabledProtocols();
 
   /// [CompilerGenerated]
-  /// @brief Method get_RemoteCertificateValidationCallback, addr 0x5ef2be4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RemoteCertificateValidationCallback, addr 0x5ed9e50, size 0x8, virtual false, abstract: false, final false
   inline ::Mono::Security::Interface::MonoRemoteCertificateValidationCallback* get_RemoteCertificateValidationCallback();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SendCloseNotify, addr 0x5ef2c60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SendCloseNotify, addr 0x5ed9ecc, size 0x8, virtual false, abstract: false, final false
   inline bool get_SendCloseNotify();
 
   /// [CompilerGenerated]
-  /// @brief Method get_TrustAnchors, addr 0x5ef2c30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_TrustAnchors, addr 0x5ed9e9c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509CertificateCollection* get_TrustAnchors();
 
-  /// @brief Method get_UseServicePointManagerCallback, addr 0x5ef2c04, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_UseServicePointManagerCallback, addr 0x5ed9e70, size 0x8, virtual false, abstract: false, final false
   inline ::System::Nullable_1<bool> get_UseServicePointManagerCallback();
 
   /// [CompilerGenerated]
-  /// @brief Method get_UserSettings, addr 0x5ef2c40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_UserSettings, addr 0x5ed9eac, size 0x8, virtual false, abstract: false, final false
   inline ::System::Object* get_UserSettings();
 
   static inline void setStaticF_defaultSettings(::Mono::Security::Interface::MonoTlsSettings* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_CertificateSearchPaths, addr 0x5ef2c58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CertificateSearchPaths, addr 0x5ed9ec4, size 0x8, virtual false, abstract: false, final false
   inline void set_CertificateSearchPaths(::ArrayW<::StringW> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_CertificateValidationTime, addr 0x5ef2c28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CertificateValidationTime, addr 0x5ed9e94, size 0x8, virtual false, abstract: false, final false
   inline void set_CertificateValidationTime(::System::Nullable_1<::System::DateTime> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ClientCertificateIssuers, addr 0x5ef2c78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ClientCertificateIssuers, addr 0x5ed9ee4, size 0x8, virtual false, abstract: false, final false
   inline void set_ClientCertificateIssuers(::ArrayW<::StringW> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ClientCertificateSelectionCallback, addr 0x5ef2bfc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ClientCertificateSelectionCallback, addr 0x5ed9e68, size 0x8, virtual false, abstract: false, final false
   inline void set_ClientCertificateSelectionCallback(::Mono::Security::Interface::MonoLocalCertificateSelectionCallback* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_DisallowUnauthenticatedCertificateRequest, addr 0x5ef2c88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_DisallowUnauthenticatedCertificateRequest, addr 0x5ed9ef4, size 0x8, virtual false, abstract: false, final false
   inline void set_DisallowUnauthenticatedCertificateRequest(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_EnabledCiphers, addr 0x5ef2ca8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_EnabledCiphers, addr 0x5ed9f14, size 0x8, virtual false, abstract: false, final false
   inline void set_EnabledCiphers(::ArrayW<::Mono::Security::Interface::CipherSuiteCode> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_EnabledProtocols, addr 0x5ef2c98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_EnabledProtocols, addr 0x5ed9f04, size 0x8, virtual false, abstract: false, final false
   inline void set_EnabledProtocols(::System::Nullable_1<::Mono::Security::Interface::TlsProtocols> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_RemoteCertificateValidationCallback, addr 0x5ef2bec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_RemoteCertificateValidationCallback, addr 0x5ed9e58, size 0x8, virtual false, abstract: false, final false
   inline void set_RemoteCertificateValidationCallback(::Mono::Security::Interface::MonoRemoteCertificateValidationCallback* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_SendCloseNotify, addr 0x5ef2c68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_SendCloseNotify, addr 0x5ed9ed4, size 0x8, virtual false, abstract: false, final false
   inline void set_SendCloseNotify(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_TrustAnchors, addr 0x5ef2c38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_TrustAnchors, addr 0x5ed9ea4, size 0x8, virtual false, abstract: false, final false
   inline void set_TrustAnchors(::System::Security::Cryptography::X509Certificates::X509CertificateCollection* value);
 
-  /// @brief Method set_UseServicePointManagerCallback, addr 0x5ef2c0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_UseServicePointManagerCallback, addr 0x5ed9e78, size 0x8, virtual false, abstract: false, final false
   inline void set_UseServicePointManagerCallback(::System::Nullable_1<bool> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_UserSettings, addr 0x5ef2c48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_UserSettings, addr 0x5ed9eb4, size 0x8, virtual false, abstract: false, final false
   inline void set_UserSettings(::System::Object* value);
 
 protected:
@@ -404,7 +404,7 @@ public:
   MonoTlsSettings(MonoTlsSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20051 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20049 };
 
   /// [CompilerGenerated]
   /// @brief Field <RemoteCertificateValidationCallback>k__BackingField, offset: 0x10, size: 0x8, def value: None

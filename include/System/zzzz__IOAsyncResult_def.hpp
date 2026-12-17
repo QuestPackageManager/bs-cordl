@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/IOAsyncResult.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -65,7 +65,7 @@ public:
   /// @brief Method CompleteDisposed, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void CompleteDisposed();
 
-  /// @brief Method Init, addr 0x67dfabc, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x67c6d34, size 0x20, virtual false, abstract: false, final false
   inline void Init(::System::AsyncCallback* async_callback, ::System::Object* async_state);
 
   static inline ::System::IOAsyncResult* New_ctor();
@@ -102,34 +102,34 @@ public:
 
   constexpr void __cordl_internal_set_wait_handle(::System::Threading::ManualResetEvent* value);
 
-  /// @brief Method .ctor, addr 0x67dfab8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67c6d30, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x67dfadc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67c6d54, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::AsyncCallback* async_callback, ::System::Object* async_state);
 
-  /// @brief Method get_AsyncCallback, addr 0x67dfae4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AsyncCallback, addr 0x67c6d5c, size 0x8, virtual false, abstract: false, final false
   inline ::System::AsyncCallback* get_AsyncCallback();
 
-  /// @brief Method get_AsyncState, addr 0x67dfaec, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_AsyncState, addr 0x67c6d64, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* get_AsyncState();
 
-  /// @brief Method get_AsyncWaitHandle, addr 0x67dfaf4, size 0x120, virtual true, abstract: false, final true
+  /// @brief Method get_AsyncWaitHandle, addr 0x67c6d6c, size 0x120, virtual true, abstract: false, final true
   inline ::System::Threading::WaitHandle* get_AsyncWaitHandle();
 
-  /// @brief Method get_CompletedSynchronously, addr 0x67dfc14, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_CompletedSynchronously, addr 0x67c6e8c, size 0x8, virtual true, abstract: false, final true
   inline bool get_CompletedSynchronously();
 
-  /// @brief Method get_IsCompleted, addr 0x67dfc24, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_IsCompleted, addr 0x67c6e9c, size 0x8, virtual true, abstract: false, final true
   inline bool get_IsCompleted();
 
   /// @brief Convert to "::System::IAsyncResult"
   constexpr ::System::IAsyncResult* i___System__IAsyncResult() noexcept;
 
-  /// @brief Method set_CompletedSynchronously, addr 0x67dfc1c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CompletedSynchronously, addr 0x67c6e94, size 0x8, virtual false, abstract: false, final false
   inline void set_CompletedSynchronously(bool value);
 
-  /// @brief Method set_IsCompleted, addr 0x67dfc2c, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method set_IsCompleted, addr 0x67c6ea4, size 0xc8, virtual false, abstract: false, final false
   inline void set_IsCompleted(bool value);
 
 protected:
@@ -147,7 +147,7 @@ public:
   IOAsyncResult(IOAsyncResult const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12027 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12025 };
 
   /// @brief Field async_callback, offset: 0x10, size: 0x8, def value: None
   ::System::AsyncCallback* ___async_callback;

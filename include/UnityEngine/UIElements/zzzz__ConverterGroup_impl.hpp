@@ -12,7 +12,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::Unity::Properties::ConversionRegistry (::UnityEngine::UIElements::ConverterGroup::*)()>(
     &::UnityEngine::UIElements::ConverterGroup::get_registry)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x70c5fdc;
+  constexpr static std::size_t addrs = 0x70ad260;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::ConverterGroup*>(), { "get_registry", {}, {} })));
@@ -25,7 +25,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::by_ref<::Unity::Properties::ConversionRegistry> (::UnityEngine::UIElements::ConverterGroup::*)()>(
     &::UnityEngine::UIElements::ConverterGroup::get_registerRef)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x70c5fe8;
+  constexpr static std::size_t addrs = 0x70ad26c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::ConverterGroup*>(), { "get_registerRef", {}, {} })));
@@ -37,7 +37,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::ConverterGroup::*)(::StringW, ::StringW, ::StringW)>(&::UnityEngine::UIElements::ConverterGroup::_ctor)> {
   constexpr static std::size_t size = 0x24;
-  constexpr static std::size_t addrs = 0x70c5ff0;
+  constexpr static std::size_t addrs = 0x70ad274;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -112,7 +112,7 @@ template <typename TSource, typename TDestination> inline bool UnityEngine::UIEl
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::ConverterGroup*>(),
                           { "TryConvert", { ::i2c::class_of<TSource>(), ::i2c::class_of<TDestination>() }, { ::i2c::type_of<::by_ref<TSource>>(), ::i2c::type_of<::by_ref<TDestination>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TDestination>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TDestination>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(this, ___internal_method, source, destination);
 }
 template <typename TContainer, typename TValue>
@@ -124,7 +124,7 @@ inline bool UnityEngine::UIElements::ConverterGroup::TrySetValue(::by_ref<TConta
                                                              { ::i2c::class_of<TContainer>(), ::i2c::class_of<TValue>() },
                                                              { ::i2c::type_of<::by_ref<TContainer>>(), ::i2c::type_of<::by_ref<::Unity::Properties::PropertyPath const>>(), ::i2c::type_of<TValue>(),
                                                                ::i2c::type_of<::by_ref<::Unity::Properties::VisitReturnCode>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>(), ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>(), ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(this, ___internal_method, container, path, value, returnCode);
 }
 inline ::UnityEngine::UIElements::ConverterGroup* UnityEngine::UIElements::ConverterGroup::New_ctor(::StringW id, ::StringW displayName, ::StringW description) {

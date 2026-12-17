@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/X509Certificates/X509CertificateImplCollection.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -41,19 +41,19 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Add, addr 0x680fb2c, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x67f6da4, size 0xd4, virtual false, abstract: false, final false
   inline void Add(::System::Security::Cryptography::X509Certificates::X509CertificateImpl* impl, bool takeOwnership);
 
-  /// @brief Method Clone, addr 0x680e9d4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Clone, addr 0x67f5c4c, size 0x5c, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509CertificateImplCollection* Clone();
 
-  /// @brief Method Dispose, addr 0x6810ba4, size 0x70, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x67f7e1c, size 0x70, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x6810c14, size 0x1e4, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x67f7e8c, size 0x1e4, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method Finalize, addr 0x6810df8, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method Finalize, addr 0x67f8070, size 0x50, virtual true, abstract: false, final false
   inline void Finalize();
 
   static inline ::System::Security::Cryptography::X509Certificates::X509CertificateImplCollection* New_ctor();
@@ -66,16 +66,16 @@ public:
 
   constexpr void __cordl_internal_set_list(::System::Collections::Generic::List_1<::System::Security::Cryptography::X509Certificates::X509CertificateImpl*>* value);
 
-  /// @brief Method .ctor, addr 0x680fab8, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67f6d30, size 0x74, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6810910, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67f7b88, size 0x1e0, virtual false, abstract: false, final false
   inline void _ctor(::System::Security::Cryptography::X509Certificates::X509CertificateImplCollection* other);
 
-  /// @brief Method get_Count, addr 0x6810af0, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_Count, addr 0x67f7d68, size 0x50, virtual false, abstract: false, final false
   inline int32_t get_Count();
 
-  /// @brief Method get_Item, addr 0x6810b40, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x67f7db8, size 0x64, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509CertificateImpl* get_Item(int32_t index);
 
   /// @brief Convert to "::System::IDisposable"
@@ -96,7 +96,7 @@ public:
   X509CertificateImplCollection(X509CertificateImplCollection const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12140 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12138 };
 
   /// @brief Field list, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<::System::Security::Cryptography::X509Certificates::X509CertificateImpl*>* ___list;

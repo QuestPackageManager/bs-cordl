@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/Formatters/Binary/MessageEnd.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -28,21 +28,21 @@ namespace System::Runtime::Serialization::Formatters::Binary {
 class CORDL_TYPE MessageEnd : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method Dump, addr 0x5fae750, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Dump, addr 0x5f959bc, size 0x4, virtual false, abstract: false, final false
   inline void Dump();
 
-  /// @brief Method Dump, addr 0x5fae754, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Dump, addr 0x5f959c0, size 0x4, virtual false, abstract: false, final false
   inline void Dump(::System::IO::Stream* sout);
 
   static inline ::System::Runtime::Serialization::Formatters::Binary::MessageEnd* New_ctor();
 
-  /// @brief Method Read, addr 0x5fae74c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Read, addr 0x5f959b8, size 0x4, virtual true, abstract: false, final true
   inline void Read(::System::Runtime::Serialization::Formatters::Binary::__BinaryParser* input);
 
-  /// @brief Method Write, addr 0x5fae724, size 0x28, virtual true, abstract: false, final true
+  /// @brief Method Write, addr 0x5f95990, size 0x28, virtual true, abstract: false, final true
   inline void Write(::System::Runtime::Serialization::Formatters::Binary::__BinaryWriter* sout);
 
-  /// @brief Method .ctor, addr 0x5fae720, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f9598c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

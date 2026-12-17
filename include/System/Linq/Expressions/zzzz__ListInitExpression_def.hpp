@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/ListInitExpression.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/zzzz__Expression_def.hpp"
@@ -55,11 +55,11 @@ public:
   constexpr void __cordl_internal_set__NewExpression_k__BackingField(::System::Linq::Expressions::NewExpression* value);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Initializers, addr 0x63dfc94, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Initializers, addr 0x63c6f0c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::ObjectModel::ReadOnlyCollection_1<::System::Linq::Expressions::ElementInit*>* get_Initializers();
 
   /// [CompilerGenerated]
-  /// @brief Method get_NewExpression, addr 0x63dfc8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_NewExpression, addr 0x63c6f04, size 0x8, virtual false, abstract: false, final false
   inline ::System::Linq::Expressions::NewExpression* get_NewExpression();
 
 protected:
@@ -77,7 +77,7 @@ public:
   ListInitExpression(ListInitExpression const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16753 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16751 };
 
   /// [CompilerGenerated]
   /// @brief Field <NewExpression>k__BackingField, offset: 0x10, size: 0x8, def value: None

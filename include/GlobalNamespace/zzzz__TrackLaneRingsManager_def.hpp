@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/TrackLaneRingsManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__EnvironmentContext_def.hpp"
 #include "GlobalNamespace/zzzz__TrackLaneRing_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(TrackLaneRingsManager)
@@ -70,18 +70,18 @@ public:
 
   __declspec(property(get = get_ringPositionStep)) float_t ringPositionStep;
 
-  /// @brief Method FixedUpdate, addr 0x5e00fe0, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method FixedUpdate, addr 0x5de8150, size 0x68, virtual false, abstract: false, final false
   inline void FixedUpdate();
 
-  /// @brief Method LateUpdate, addr 0x5e01048, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method LateUpdate, addr 0x5de81b8, size 0x88, virtual false, abstract: false, final false
   inline void LateUpdate();
 
   static inline ::GlobalNamespace::TrackLaneRingsManager* New_ctor();
 
-  /// @brief Method OnDrawGizmosSelected, addr 0x5e010d0, size 0x348, virtual false, abstract: false, final false
+  /// @brief Method OnDrawGizmosSelected, addr 0x5de8240, size 0x348, virtual false, abstract: false, final false
   inline void OnDrawGizmosSelected();
 
-  /// @brief Method Start, addr 0x5e00d1c, size 0x2c4, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5de7e8c, size 0x2c4, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::UnityW<::GlobalNamespace::AudioTimeSyncController> const& __cordl_internal_get__audioTimeSyncController() const;
@@ -138,13 +138,13 @@ public:
 
   constexpr void __cordl_internal_set__trackLaneRingPrefab(::UnityW<::GlobalNamespace::TrackLaneRing> value);
 
-  /// @brief Method .ctor, addr 0x5e01418, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5de8588, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Rings, addr 0x5e00d14, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Rings, addr 0x5de7e84, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::GlobalNamespace::TrackLaneRing>> get_Rings();
 
-  /// @brief Method get_ringPositionStep, addr 0x5e00d0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ringPositionStep, addr 0x5de7e7c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_ringPositionStep();
 
 protected:

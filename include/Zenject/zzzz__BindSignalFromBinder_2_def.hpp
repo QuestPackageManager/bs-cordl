@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Zenject/BindSignalFromBinder_2.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(BindSignalFromBinder_2)
 namespace System {
 template <typename T> class Action_1;
@@ -130,7 +130,7 @@ public:
   BindSignalFromBinder_2___c(BindSignalFromBinder_2___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15013 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15011 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -194,7 +194,7 @@ public:
   BindSignalFromBinder_2___c__DisplayClass8_0(BindSignalFromBinder_2___c__DisplayClass8_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15014 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15012 };
 
   /// @brief Field obj, offset: 0x10, size: 0x8, def value: None
   ::System::Object* ___obj;
@@ -300,7 +300,7 @@ public:
   BindSignalFromBinder_2(BindSignalFromBinder_2 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15015 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15013 };
 
   /// @brief Field _bindStatement, offset: 0x10, size: 0x8, def value: None
   ::Zenject::BindStatement* ____bindStatement;

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Bcpg/S2k.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Bcpg/zzzz__BcpgObject_def.hpp"
 #include "Org/BouncyCastle/Bcpg/zzzz__HashAlgorithmTag_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(S2k)
 namespace Org::BouncyCastle::Bcpg {
@@ -54,14 +54,14 @@ public:
   /// @brief Field type, offset 0x10, size 0x4
   __declspec(property(get = __cordl_internal_get_type, put = __cordl_internal_set_type)) int32_t type;
 
-  /// @brief Method Encode, addr 0x394fe74, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method Encode, addr 0x393a68c, size 0xfc, virtual true, abstract: false, final false
   inline void Encode(::Org::BouncyCastle::Bcpg::BcpgOutputStream* bcpgOut);
 
-  /// @brief Method GetIV, addr 0x394fde0, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method GetIV, addr 0x393a5f8, size 0x60, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> GetIV();
 
   /// [Obsolete("Use \'IterationCount\' property instead")]
-  /// @brief Method GetIterationCount, addr 0x394fe40, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GetIterationCount, addr 0x393a658, size 0xc, virtual false, abstract: false, final false
   inline int64_t GetIterationCount();
 
   static inline ::Org::BouncyCastle::Bcpg::S2k* New_ctor(::Org::BouncyCastle::Bcpg::HashAlgorithmTag algorithm);
@@ -102,28 +102,28 @@ public:
 
   constexpr void __cordl_internal_set_type(int32_t value);
 
-  /// @brief Method .ctor, addr 0x394fd90, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x393a5a8, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Bcpg::HashAlgorithmTag algorithm);
 
-  /// @brief Method .ctor, addr 0x394fda0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x393a5b8, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Bcpg::HashAlgorithmTag algorithm, ::ArrayW<uint8_t> iv);
 
-  /// @brief Method .ctor, addr 0x394fdb8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x393a5d0, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Bcpg::HashAlgorithmTag algorithm, ::ArrayW<uint8_t> iv, int32_t itCount);
 
-  /// @brief Method .ctor, addr 0x394fbcc, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x393a3e4, size 0x1c4, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* inStr);
 
-  /// @brief Method get_HashAlgorithm, addr 0x394fdd8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_HashAlgorithm, addr 0x393a5f0, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Bcpg::HashAlgorithmTag get_HashAlgorithm();
 
-  /// @brief Method get_IterationCount, addr 0x394fe4c, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_IterationCount, addr 0x393a664, size 0x20, virtual true, abstract: false, final false
   inline int64_t get_IterationCount();
 
-  /// @brief Method get_ProtectionMode, addr 0x394fe6c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ProtectionMode, addr 0x393a684, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_ProtectionMode();
 
-  /// @brief Method get_Type, addr 0x394fdd0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Type, addr 0x393a5e8, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_Type();
 
 protected:

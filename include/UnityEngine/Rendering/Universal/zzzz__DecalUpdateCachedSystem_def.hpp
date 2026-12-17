@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/DecalUpdateCachedSystem.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -71,13 +71,13 @@ public:
   /// @brief Convert operator to "::UnityEngine::Jobs::IJobParallelForTransform"
   constexpr operator ::UnityEngine::Jobs::IJobParallelForTransform*();
 
-  /// @brief Method DistanceBetweenQuaternions, addr 0x6cd4ba4, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method DistanceBetweenQuaternions, addr 0x6cbbe1c, size 0x30, virtual false, abstract: false, final false
   inline float_t DistanceBetweenQuaternions(::Unity::Mathematics::quaternion a, ::Unity::Mathematics::quaternion b);
 
-  /// @brief Method Execute, addr 0x6cd4bd4, size 0x590, virtual true, abstract: false, final true
+  /// @brief Method Execute, addr 0x6cbbe4c, size 0x590, virtual true, abstract: false, final true
   inline void Execute(int32_t index, ::UnityEngine::Jobs::TransformAccess transform);
 
-  /// @brief Method GetDecalProjectBoundingSphere, addr 0x6cd5164, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method GetDecalProjectBoundingSphere, addr 0x6cbc3dc, size 0x11c, virtual false, abstract: false, final false
   inline ::UnityEngine::BoundingSphere GetDecalProjectBoundingSphere(::UnityEngine::Matrix4x4 decalToWorld);
 
   static inline ::Unity::Mathematics::quaternion getStaticF_k_MinusYtoZRotation();
@@ -110,7 +110,7 @@ public:
                                                         ::Unity::Collections::NativeArray_1<::UnityEngine::BoundingSphere> boundingSpheres, float_t minDistance) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12928 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12926 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x98 };
@@ -194,10 +194,10 @@ public:
   /// @brief Field m_SamplerJob, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_m_SamplerJob, put = __cordl_internal_set_m_SamplerJob)) ::UnityEngine::Rendering::ProfilingSampler* m_SamplerJob;
 
-  /// @brief Method Execute, addr 0x6cd479c, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method Execute, addr 0x6cbba14, size 0x170, virtual false, abstract: false, final false
   inline void Execute();
 
-  /// @brief Method Execute, addr 0x6cd490c, size 0x298, virtual false, abstract: false, final false
+  /// @brief Method Execute, addr 0x6cbbb84, size 0x298, virtual false, abstract: false, final false
   inline void Execute(::UnityEngine::Rendering::Universal::DecalEntityChunk* entityChunk, ::UnityEngine::Rendering::Universal::DecalCachedChunk* cachedChunk, int32_t count);
 
   static inline ::UnityEngine::Rendering::Universal::DecalUpdateCachedSystem* New_ctor(::UnityEngine::Rendering::Universal::DecalEntityManager* entityManager);
@@ -220,7 +220,7 @@ public:
 
   constexpr void __cordl_internal_set_m_SamplerJob(::UnityEngine::Rendering::ProfilingSampler* value);
 
-  /// @brief Method .ctor, addr 0x6cd46e0, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cbb958, size 0xbc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::Universal::DecalEntityManager* entityManager);
 
 protected:
@@ -238,7 +238,7 @@ public:
   DecalUpdateCachedSystem(DecalUpdateCachedSystem const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12929 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12927 };
 
   /// @brief Field m_EntityManager, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Rendering::Universal::DecalEntityManager* ___m_EntityManager;

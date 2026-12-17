@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/StyleValueExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(StyleValueExtensions)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -63,35 +63,35 @@ public:
   template <typename T> static inline ::StringW DebugString(::UnityEngine::UIElements::IStyleValue_1<T>* styleValue);
 
   /// [Extension]
-  /// @brief Method ToLayoutValue, addr 0x7148fbc, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method ToLayoutValue, addr 0x7130240, size 0x164, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::Layout::LayoutValue ToLayoutValue(::UnityEngine::UIElements::Length length);
 
   /// [Extension]
-  /// @brief Method ToLength, addr 0x7149120, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method ToLength, addr 0x71303a4, size 0x110, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::Length ToLength(::UnityEngine::UIElements::StyleKeyword keyword);
 
   /// [Extension]
-  /// @brief Method ToLength, addr 0x7149700, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method ToLength, addr 0x7130984, size 0x30, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::Length ToLength(::UnityEngine::UIElements::StyleLength styleLength);
 
   /// [Extension]
-  /// @brief Method ToRotate, addr 0x7149230, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method ToRotate, addr 0x71304b4, size 0x168, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::Rotate ToRotate(::UnityEngine::UIElements::StyleKeyword keyword);
 
   /// [Extension]
-  /// @brief Method ToScale, addr 0x7149398, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method ToScale, addr 0x713061c, size 0x10c, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::Scale ToScale(::UnityEngine::UIElements::StyleKeyword keyword);
 
   /// [Extension]
-  /// @brief Method ToStyleRatio, addr 0x7149730, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method ToStyleRatio, addr 0x71309b4, size 0x104, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::StyleRatio ToStyleRatio(::UnityEngine::UIElements::StyleKeyword keyword);
 
   /// [Extension]
-  /// @brief Method ToTextAutoSize, addr 0x71495e8, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method ToTextAutoSize, addr 0x713086c, size 0x118, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::TextAutoSize ToTextAutoSize(::UnityEngine::UIElements::StyleKeyword keyword);
 
   /// [Extension]
-  /// @brief Method ToTranslate, addr 0x71494a4, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method ToTranslate, addr 0x7130728, size 0x144, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::Translate ToTranslate(::UnityEngine::UIElements::StyleKeyword keyword);
 
 protected:

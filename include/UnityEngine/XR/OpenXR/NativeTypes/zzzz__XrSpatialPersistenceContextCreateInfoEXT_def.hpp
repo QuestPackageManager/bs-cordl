@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/NativeTypes/XrSpatialPersistenceContextCreateInfoEXT.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/XR/OpenXR/NativeTypes/zzzz__XrSpatialPersistenceScopeEXT_def.hpp"
@@ -34,22 +34,22 @@ public:
 
   __declspec(property(get = get_type)) ::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType type;
 
-  /// @brief Method .ctor, addr 0x6e82ac0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e69d38, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(void* next, ::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialPersistenceScopeEXT scope);
 
-  /// @brief Method .ctor, addr 0x6e7ea84, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e65cfc, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialPersistenceScopeEXT scope);
 
   /// [CompilerGenerated]
-  /// @brief Method get_next, addr 0x6e82ab0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_next, addr 0x6e69d28, size 0x8, virtual false, abstract: false, final false
   inline void* get_next();
 
   /// [CompilerGenerated]
-  /// @brief Method get_scope, addr 0x6e82ab8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_scope, addr 0x6e69d30, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialPersistenceScopeEXT get_scope();
 
   /// [CompilerGenerated]
-  /// @brief Method get_type, addr 0x6e82aa8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_type, addr 0x6e69d20, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType get_type();
 
   // Ctor Parameters []
@@ -63,7 +63,7 @@ public:
                                                      ::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialPersistenceScopeEXT _scope_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17623 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17621 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };

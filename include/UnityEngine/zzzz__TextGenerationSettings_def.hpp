@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/TextGenerationSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Color_def.hpp"
@@ -36,13 +36,13 @@ namespace UnityEngine {
 struct CORDL_TYPE TextGenerationSettings {
 public:
   // Declarations
-  /// @brief Method CompareColors, addr 0x70a6378, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method CompareColors, addr 0x708d5fc, size 0x144, virtual false, abstract: false, final false
   inline bool CompareColors(::UnityEngine::Color left, ::UnityEngine::Color right);
 
-  /// @brief Method CompareVector2, addr 0x70a64bc, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method CompareVector2, addr 0x708d740, size 0xd4, virtual false, abstract: false, final false
   inline bool CompareVector2(::UnityEngine::Vector2 left, ::UnityEngine::Vector2 right);
 
-  /// @brief Method Equals, addr 0x70a6590, size 0x234, virtual false, abstract: false, final false
+  /// @brief Method Equals, addr 0x708d814, size 0x234, virtual false, abstract: false, final false
   inline bool Equals(::UnityEngine::TextGenerationSettings other);
 
   // Ctor Parameters []
@@ -65,7 +65,7 @@ public:
                                    ::UnityEngine::Vector2 generationExtents, ::UnityEngine::Vector2 pivot, bool generateOutOfBounds) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23687 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23603 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x60 };

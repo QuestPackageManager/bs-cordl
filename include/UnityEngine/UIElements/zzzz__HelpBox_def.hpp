@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/HelpBox.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__BindingId_def.hpp"
 #include "UnityEngine/UIElements/zzzz__HelpBoxMessageType_def.hpp"
 #include "UnityEngine/UIElements/zzzz__UxmlFactory_2_def.hpp"
 #include "UnityEngine/UIElements/zzzz__VisualElement_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(HelpBox)
 namespace UnityEngine::UIElements {
 struct CreationContext;
@@ -63,7 +63,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::HelpBox_UxmlFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x71f92bc, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71e0540, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -104,7 +104,7 @@ public:
   /// @brief Field m_Text, offset 0x88, size 0x8
   __declspec(property(get = __cordl_internal_get_m_Text, put = __cordl_internal_set_m_Text)) ::UnityEngine::UIElements::UxmlStringAttributeDescription* m_Text;
 
-  /// @brief Method Init, addr 0x71f9324, size 0x148, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x71e05a8, size 0x148, virtual true, abstract: false, final false
   inline void Init(::UnityEngine::UIElements::VisualElement* ve, ::UnityEngine::UIElements::IUxmlAttributes* bag, ::UnityEngine::UIElements::CreationContext cc);
 
   static inline ::UnityEngine::UIElements::HelpBox_UxmlTraits* New_ctor();
@@ -121,7 +121,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Text(::UnityEngine::UIElements::UxmlStringAttributeDescription* value);
 
-  /// @brief Method .ctor, addr 0x71f946c, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71e06f0, size 0x110, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -210,14 +210,14 @@ public:
   /// @brief Field ussClassName, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_ussClassName, put = setStaticF_ussClassName)) ::StringW ussClassName;
 
-  /// @brief Method GetIconClass, addr 0x71f8f38, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method GetIconClass, addr 0x71e01bc, size 0xcc, virtual false, abstract: false, final false
   inline ::StringW GetIconClass(::UnityEngine::UIElements::HelpBoxMessageType messageType);
 
   static inline ::UnityEngine::UIElements::HelpBox* New_ctor();
 
   static inline ::UnityEngine::UIElements::HelpBox* New_ctor(::StringW text, ::UnityEngine::UIElements::HelpBoxMessageType messageType);
 
-  /// @brief Method UpdateIcon, addr 0x71f8ca0, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method UpdateIcon, addr 0x71dff24, size 0xa4, virtual false, abstract: false, final false
   inline void UpdateIcon(::UnityEngine::UIElements::HelpBoxMessageType messageType);
 
   constexpr ::UnityEngine::UIElements::HelpBoxMessageType const& __cordl_internal_get_m_HelpBoxMessageType() const;
@@ -244,10 +244,10 @@ public:
 
   constexpr void __cordl_internal_set_m_Label(::UnityEngine::UIElements::Label* value);
 
-  /// @brief Method .ctor, addr 0x71f8d44, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71dffc8, size 0x18, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x71f8d5c, size 0x1dc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71dffe0, size 0x1dc, virtual false, abstract: false, final false
   inline void _ctor(::StringW text, ::UnityEngine::UIElements::HelpBoxMessageType messageType);
 
   static inline ::StringW getStaticF_iconErrorUssClassName();
@@ -266,10 +266,10 @@ public:
 
   static inline ::StringW getStaticF_ussClassName();
 
-  /// @brief Method get_messageType, addr 0x71f8bf8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_messageType, addr 0x71dfe7c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::HelpBoxMessageType get_messageType();
 
-  /// @brief Method get_text, addr 0x71f8aec, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_text, addr 0x71dfd70, size 0x20, virtual false, abstract: false, final false
   inline ::StringW get_text();
 
   static inline void setStaticF_iconErrorUssClassName(::StringW value);
@@ -288,10 +288,10 @@ public:
 
   static inline void setStaticF_ussClassName(::StringW value);
 
-  /// @brief Method set_messageType, addr 0x71f8c00, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method set_messageType, addr 0x71dfe84, size 0xa0, virtual false, abstract: false, final false
   inline void set_messageType(::UnityEngine::UIElements::HelpBoxMessageType value);
 
-  /// @brief Method set_text, addr 0x71f8b0c, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method set_text, addr 0x71dfd90, size 0xec, virtual false, abstract: false, final false
   inline void set_text(::StringW value);
 
 protected:

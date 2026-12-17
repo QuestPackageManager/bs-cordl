@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SphereCuttableBySaber.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__CuttableBySaber_def.hpp"
@@ -42,10 +42,10 @@ public:
 
   __declspec(property(get = get_radius)) float_t radius;
 
-  /// @brief Method Awake, addr 0x5e4a528, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5e31698, size 0x2c, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method Cut, addr 0x5e4a554, size 0x34, virtual true, abstract: false, final false
+  /// @brief Method Cut, addr 0x5e316c4, size 0x34, virtual true, abstract: false, final false
   inline void Cut(::GlobalNamespace::Saber* saber, ::UnityEngine::Vector3 cutPoint, ::UnityEngine::Quaternion orientation, ::UnityEngine::Vector3 cutDirVec);
 
   static inline ::GlobalNamespace::SphereCuttableBySaber* New_ctor();
@@ -62,16 +62,16 @@ public:
 
   constexpr void __cordl_internal_set__collider(::UnityW<::UnityEngine::SphereCollider> value);
 
-  /// @brief Method .ctor, addr 0x5e4a588, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e316f8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_canBeCut, addr 0x5e4a520, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_canBeCut, addr 0x5e31690, size 0x8, virtual true, abstract: false, final false
   inline bool get_canBeCut();
 
-  /// @brief Method get_radius, addr 0x5e4a4d0, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_radius, addr 0x5e31640, size 0x18, virtual true, abstract: false, final false
   inline float_t get_radius();
 
-  /// @brief Method set_canBeCut, addr 0x5e4a4e8, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method set_canBeCut, addr 0x5e31658, size 0x38, virtual true, abstract: false, final false
   inline void set_canBeCut(bool value);
 
 protected:

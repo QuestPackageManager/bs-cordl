@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MirrorFrameData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__ContextItem_def.hpp"
@@ -59,21 +59,21 @@ public:
   /// @brief Field singlePassStereo, offset 0x210, size 0x1
   __declspec(property(get = __cordl_internal_get_singlePassStereo, put = __cordl_internal_set_singlePassStereo)) bool singlePassStereo;
 
-  /// @brief Method CleanupPass, addr 0x63a0208, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method CleanupPass, addr 0x6387480, size 0xc4, virtual false, abstract: false, final false
   inline void CleanupPass(::UnityEngine::Experimental::Rendering::XRPass* xr, ::UnityEngine::Rendering::CommandBuffer* cmd);
 
-  /// @brief Method CleanupPass, addr 0x639ff38, size 0x20c, virtual false, abstract: false, final false
+  /// @brief Method CleanupPass, addr 0x63871b0, size 0x20c, virtual false, abstract: false, final false
   inline void CleanupPass(::UnityEngine::Experimental::Rendering::XRPass* xr, ::UnityEngine::Rendering::RasterCommandBuffer* cmd);
 
   static inline ::GlobalNamespace::MirrorFrameData* New_ctor();
 
-  /// @brief Method Reset, addr 0x63a02cc, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x6387544, size 0x10, virtual true, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method SetupPass, addr 0x63a0144, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method SetupPass, addr 0x63873bc, size 0xc4, virtual false, abstract: false, final false
   inline void SetupPass(::UnityEngine::Experimental::Rendering::XRPass* xr, ::UnityEngine::Rendering::CommandBuffer* cmd);
 
-  /// @brief Method SetupPass, addr 0x639fd2c, size 0x20c, virtual false, abstract: false, final false
+  /// @brief Method SetupPass, addr 0x6386fa4, size 0x20c, virtual false, abstract: false, final false
   inline void SetupPass(::UnityEngine::Experimental::Rendering::XRPass* xr, ::UnityEngine::Rendering::RasterCommandBuffer* cmd);
 
   constexpr ::UnityEngine::Matrix4x4 const& __cordl_internal_get_cameraProjLeft() const;
@@ -136,7 +136,7 @@ public:
 
   constexpr void __cordl_internal_set_singlePassStereo(bool value);
 
-  /// @brief Method .ctor, addr 0x63a02dc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6387554, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -154,7 +154,7 @@ public:
   MirrorFrameData(MirrorFrameData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21200 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21198 };
 
   /// @brief Field reflectedViewLeft, offset: 0x10, size: 0x40, def value: None
   ::UnityEngine::Matrix4x4 ___reflectedViewLeft;

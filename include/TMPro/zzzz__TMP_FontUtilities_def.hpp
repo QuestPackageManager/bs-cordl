@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "TMPro/TMP_FontUtilities.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -32,17 +32,17 @@ public:
   /// @brief Field k_searchedFontAssets, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_k_searchedFontAssets, put = setStaticF_k_searchedFontAssets)) ::System::Collections::Generic::List_1<int32_t>* k_searchedFontAssets;
 
-  /// @brief Method SearchForCharacter, addr 0x6da207c, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method SearchForCharacter, addr 0x6d892f4, size 0xf4, virtual false, abstract: false, final false
   static inline ::UnityW<::TMPro::TMP_FontAsset> SearchForCharacter(::TMPro::TMP_FontAsset* font, uint32_t unicode, ::by_ref<::TMPro::TMP_Character*> character);
 
-  /// @brief Method SearchForCharacter, addr 0x6da2488, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method SearchForCharacter, addr 0x6d89700, size 0x4, virtual false, abstract: false, final false
   static inline ::UnityW<::TMPro::TMP_FontAsset> SearchForCharacter(::System::Collections::Generic::List_1<::UnityW<::TMPro::TMP_FontAsset>>* fonts, uint32_t unicode,
                                                                     ::by_ref<::TMPro::TMP_Character*> character);
 
-  /// @brief Method SearchForCharacterInternal, addr 0x6da2170, size 0x318, virtual false, abstract: false, final false
+  /// @brief Method SearchForCharacterInternal, addr 0x6d893e8, size 0x318, virtual false, abstract: false, final false
   static inline ::UnityW<::TMPro::TMP_FontAsset> SearchForCharacterInternal(::TMPro::TMP_FontAsset* font, uint32_t unicode, ::by_ref<::TMPro::TMP_Character*> character);
 
-  /// @brief Method SearchForCharacterInternal, addr 0x6da248c, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method SearchForCharacterInternal, addr 0x6d89704, size 0x100, virtual false, abstract: false, final false
   static inline ::UnityW<::TMPro::TMP_FontAsset> SearchForCharacterInternal(::System::Collections::Generic::List_1<::UnityW<::TMPro::TMP_FontAsset>>* fonts, uint32_t unicode,
                                                                             ::by_ref<::TMPro::TMP_Character*> character);
 
@@ -65,7 +65,7 @@ public:
   TMP_FontUtilities(TMP_FontUtilities const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16186 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16184 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

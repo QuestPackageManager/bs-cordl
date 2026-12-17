@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BGLib/AppFlow/Initialization/FeatureAsyncInstaller.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BGLib/AppFlow/Initialization/zzzz__AddressablesAsyncInstaller_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(FeatureAsyncInstaller)
 namespace BGLib::AppFlow::Initialization {
 class IInstallerRegistry;
@@ -31,19 +31,19 @@ public:
   // Declarations
   __declspec(property(get = get_assetLabelRuntimeKey)) ::StringW assetLabelRuntimeKey;
 
-  /// @brief Method InstallBindings, addr 0x35b9010, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method InstallBindings, addr 0x35a3828, size 0x4, virtual true, abstract: false, final false
   inline void InstallBindings();
 
-  /// @brief Method LoadResourcesBeforeInstall, addr 0x35b8cec, size 0x324, virtual true, abstract: false, final false
+  /// @brief Method LoadResourcesBeforeInstall, addr 0x35a3504, size 0x324, virtual true, abstract: false, final false
   inline void LoadResourcesBeforeInstall(::System::Collections::Generic::IList_1<::UnityW<::Zenject::ScriptableObjectInstaller>>* scriptableObjectInstallers,
                                          ::BGLib::AppFlow::Initialization::IInstallerRegistry* registry);
 
   static inline ::BGLib::AppFlow::Initialization::FeatureAsyncInstaller* New_ctor();
 
-  /// @brief Method .ctor, addr 0x35b9014, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35a382c, size 0x44, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_assetLabelRuntimeKey, addr 0x35b8ca8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_assetLabelRuntimeKey, addr 0x35a34c0, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_assetLabelRuntimeKey();
 
 protected:
@@ -61,7 +61,7 @@ public:
   FeatureAsyncInstaller(FeatureAsyncInstaller const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22345 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22261 };
 
   /// @brief Field kFeatureAsyncInstallerLabel offset 0xffffffff size 0x8
   static constexpr ::ConstString kFeatureAsyncInstallerLabel{ u"FeatureInstaller" };

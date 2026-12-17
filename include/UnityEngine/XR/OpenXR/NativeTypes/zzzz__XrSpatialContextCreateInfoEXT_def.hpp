@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/NativeTypes/XrSpatialContextCreateInfoEXT.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/XR/OpenXR/NativeTypes/zzzz__XrStructureType_def.hpp"
@@ -45,38 +45,38 @@ public:
 
   __declspec(property(get = get_type)) ::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType type;
 
-  /// @brief Method .ctor, addr 0x6e80ec4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e6813c, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(uint32_t capabilityConfigCount, ::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialCapabilityConfigurationBaseHeaderEXT* capabilityConfigs);
 
-  /// @brief Method .ctor, addr 0x6e80f54, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e681cc, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Collections::NativeArray_1<::System::IntPtr> capabilityConfigs);
 
-  /// @brief Method .ctor, addr 0x6e81044, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e682bc, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Collections::NativeArray_1_ReadOnly<::System::IntPtr> capabilityConfigs);
 
-  /// @brief Method .ctor, addr 0x6e80ea8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e68120, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(void* next, uint32_t capabilityConfigCount, ::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialCapabilityConfigurationBaseHeaderEXT* capabilityConfigs);
 
-  /// @brief Method .ctor, addr 0x6e80ee0, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e68158, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(void* next, ::Unity::Collections::NativeArray_1<::System::IntPtr> capabilityConfigs);
 
-  /// @brief Method .ctor, addr 0x6e80fbc, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e68234, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(void* next, ::Unity::Collections::NativeArray_1_ReadOnly<::System::IntPtr> capabilityConfigs);
 
   /// [CompilerGenerated]
-  /// @brief Method get_capabilityConfigCount, addr 0x6e80e98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_capabilityConfigCount, addr 0x6e68110, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_capabilityConfigCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_capabilityConfigs, addr 0x6e80ea0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_capabilityConfigs, addr 0x6e68118, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialCapabilityConfigurationBaseHeaderEXT* get_capabilityConfigs();
 
   /// [CompilerGenerated]
-  /// @brief Method get_next, addr 0x6e80e90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_next, addr 0x6e68108, size 0x8, virtual false, abstract: false, final false
   inline void* get_next();
 
   /// [CompilerGenerated]
-  /// @brief Method get_type, addr 0x6e80e88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_type, addr 0x6e68100, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType get_type();
 
   // Ctor Parameters []
@@ -91,7 +91,7 @@ public:
                                           ::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialCapabilityConfigurationBaseHeaderEXT* _capabilityConfigs_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17601 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17599 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };

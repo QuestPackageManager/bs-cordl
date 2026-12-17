@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/PropertyName.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(PropertyName)
@@ -31,34 +31,34 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::PropertyName>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::PropertyName>*();
 
-  /// @brief Method Equals, addr 0x6f701f0, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6f57468, size 0x7c, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* other);
 
-  /// @brief Method Equals, addr 0x6f7026c, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6f574e4, size 0x10, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::PropertyName other);
 
-  /// @brief Method GetHashCode, addr 0x6f701e8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6f57460, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method IsNullOrEmpty, addr 0x6f701d0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method IsNullOrEmpty, addr 0x6f57448, size 0xc, virtual false, abstract: false, final false
   static inline bool IsNullOrEmpty(::UnityEngine::PropertyName prop);
 
-  /// @brief Method ToString, addr 0x6f70280, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6f574f8, size 0x98, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x6f701ac, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f57424, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(::StringW name);
 
-  /// @brief Method .ctor, addr 0x6f701c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f57440, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::PropertyName other);
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::PropertyName>"
   constexpr ::System::IEquatable_1<::UnityEngine::PropertyName>* i___System__IEquatable_1___UnityEngine__PropertyName_();
 
-  /// @brief Method op_Equality, addr 0x6f701dc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6f57454, size 0xc, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::PropertyName lhs, ::UnityEngine::PropertyName rhs);
 
-  /// @brief Method op_Implicit, addr 0x6f7027c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6f574f4, size 0x4, virtual false, abstract: false, final false
   static inline ::UnityEngine::PropertyName op_Implicit___UnityEngine__PropertyName(::StringW name);
 
   // Ctor Parameters []
@@ -69,7 +69,7 @@ public:
   constexpr PropertyName(int32_t id) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9881 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9879 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };

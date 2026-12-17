@@ -22,7 +22,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Linq::Expressions::Interpreter::LightLambda_DebugViewPrinter::*)(::System::Linq::Expressions::Interpreter::Interpreter*)>(
     &::System::Linq::Expressions::Interpreter::LightLambda_DebugViewPrinter::_ctor)> {
   constexpr static std::size_t size = 0x170;
-  constexpr static std::size_t addrs = 0x64086b8;
+  constexpr static std::size_t addrs = 0x63ef930;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Expressions::Interpreter::LightLambda_DebugViewPrinter*>(),
@@ -36,7 +36,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Linq::Expressions::Interpreter::LightLambda_DebugViewPrinter::*)()>(
     &::System::Linq::Expressions::Interpreter::LightLambda_DebugViewPrinter::Analyze)> {
   constexpr static std::size_t size = 0x2d8;
-  constexpr static std::size_t addrs = 0x640a5d4;
+  constexpr static std::size_t addrs = 0x63f184c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -50,7 +50,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Linq::Expressions::Interpreter::LightLambda_DebugViewPrinter::*)(int32_t)>(
     &::System::Linq::Expressions::Interpreter::LightLambda_DebugViewPrinter::AddTryStart)> {
   constexpr static std::size_t size = 0xe8;
-  constexpr static std::size_t addrs = 0x640a8ac;
+  constexpr static std::size_t addrs = 0x63f1b24;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -64,7 +64,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Linq::Expressions::Interpreter::LightLambda_DebugViewPrinter::*)(int32_t)>(
     &::System::Linq::Expressions::Interpreter::LightLambda_DebugViewPrinter::AddHandlerExit)> {
   constexpr static std::size_t size = 0xb8;
-  constexpr static std::size_t addrs = 0x640a994;
+  constexpr static std::size_t addrs = 0x63f1c0c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -78,7 +78,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Linq::Expressions::Interpreter::LightLambda_DebugViewPrinter::*)()>(
     &::System::Linq::Expressions::Interpreter::LightLambda_DebugViewPrinter::Indent)> {
   constexpr static std::size_t size = 0x30;
-  constexpr static std::size_t addrs = 0x640aa4c;
+  constexpr static std::size_t addrs = 0x63f1cc4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -92,7 +92,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Linq::Expressions::Interpreter::LightLambda_DebugViewPrinter::*)()>(
     &::System::Linq::Expressions::Interpreter::LightLambda_DebugViewPrinter::Dedent)> {
   constexpr static std::size_t size = 0x30;
-  constexpr static std::size_t addrs = 0x640aa7c;
+  constexpr static std::size_t addrs = 0x63f1cf4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -106,7 +106,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::System::Linq::Expressions::Interpreter::LightLambda_DebugViewPrinter::*)()>(
     &::System::Linq::Expressions::Interpreter::LightLambda_DebugViewPrinter::ToString)> {
   constexpr static std::size_t size = 0x52c;
-  constexpr static std::size_t addrs = 0x640aaac;
+  constexpr static std::size_t addrs = 0x63f1d24;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::System::Linq::Expressions::Interpreter::LightLambda_DebugViewPrinter*>(),
@@ -120,7 +120,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Linq::Expressions::Interpreter::LightLambda_DebugViewPrinter::*)(::System::Text::StringBuilder*, int32_t)>(
     &::System::Linq::Expressions::Interpreter::LightLambda_DebugViewPrinter::EmitExits)> {
   constexpr static std::size_t size = 0xd4;
-  constexpr static std::size_t addrs = 0x640afd8;
+  constexpr static std::size_t addrs = 0x63f2250;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Expressions::Interpreter::LightLambda_DebugViewPrinter*>(),
@@ -240,7 +240,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Linq::Expressions::Interpreter::LightLambda___c__DisplayClass74_0::*)()>(
     &::System::Linq::Expressions::Interpreter::LightLambda___c__DisplayClass74_0::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6409204;
+  constexpr static std::size_t addrs = 0x63f047c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -255,7 +255,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::System::Delegate* (::System::Linq::Expressions::Interpreter::LightLambda___c__DisplayClass74_0::*)(::System::Linq::Expressions::Interpreter::LightLambda*)>(
         &::System::Linq::Expressions::Interpreter::LightLambda___c__DisplayClass74_0::_MakeRunDelegateCtor_b__0)> {
   constexpr static std::size_t size = 0x2c;
-  constexpr static std::size_t addrs = 0x640b0ac;
+  constexpr static std::size_t addrs = 0x63f2324;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -309,7 +309,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Linq::Expressions::Interpreter::LightLambda::*)()>(&::System::Linq::Expressions::Interpreter::LightLambda::RunVoid0)> {
   constexpr static std::size_t size = 0xd4;
-  constexpr static std::size_t addrs = 0x6408490;
+  constexpr static std::size_t addrs = 0x63ef708;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Expressions::Interpreter::LightLambda*>(), { "RunVoid0", {}, {} })));
@@ -322,7 +322,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (*)(::System::Linq::Expressions::Interpreter::LightLambda*)>(
     &::System::Linq::Expressions::Interpreter::LightLambda::MakeRunVoid0)> {
   constexpr static std::size_t size = 0x7c;
-  constexpr static std::size_t addrs = 0x64085cc;
+  constexpr static std::size_t addrs = 0x63ef844;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Expressions::Interpreter::LightLambda*>(),
@@ -336,7 +336,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Linq::Expressions::Interpreter::LightLambda::*)(
     ::System::Linq::Expressions::Interpreter::LightDelegateCreator*, ::ArrayW<::System::Runtime::CompilerServices::IStrongBox*>)>(&::System::Linq::Expressions::Interpreter::LightLambda::_ctor)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x64083e4;
+  constexpr static std::size_t addrs = 0x63ef65c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -352,7 +352,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::System::Linq::Expressions::Interpreter::LightLambda::*)()>(&::System::Linq::Expressions::Interpreter::LightLambda::get_DebugView)> {
   constexpr static std::size_t size = 0x70;
-  constexpr static std::size_t addrs = 0x6408648;
+  constexpr static std::size_t addrs = 0x63ef8c0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Expressions::Interpreter::LightLambda*>(), { "get_DebugView", {}, {} })));
@@ -365,7 +365,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Func_2<::System::Linq::Expressions::Interpreter::LightLambda*, ::System::Delegate*>* (*)(::System::Type*)>(
     &::System::Linq::Expressions::Interpreter::LightLambda::GetRunDelegateCtor)> {
   constexpr static std::size_t size = 0x184;
-  constexpr static std::size_t addrs = 0x6408828;
+  constexpr static std::size_t addrs = 0x63efaa0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -379,7 +379,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Func_2<::System::Linq::Expressions::Interpreter::LightLambda*, ::System::Delegate*>* (*)(::System::Type*)>(
     &::System::Linq::Expressions::Interpreter::LightLambda::MakeRunDelegateCtor)> {
   constexpr static std::size_t size = 0x858;
-  constexpr static std::size_t addrs = 0x64089ac;
+  constexpr static std::size_t addrs = 0x63efc24;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -393,7 +393,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::System::Linq::Expressions::Interpreter::LightLambda::*)(::System::Type*)>(
     &::System::Linq::Expressions::Interpreter::LightLambda::CreateCustomDelegate)> {
   constexpr static std::size_t size = 0x8c0;
-  constexpr static std::size_t addrs = 0x64099ac;
+  constexpr static std::size_t addrs = 0x63f0c24;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -407,7 +407,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Delegate* (::System::Linq::Expressions::Interpreter::LightLambda::*)(::System::Type*)>(
     &::System::Linq::Expressions::Interpreter::LightLambda::MakeDelegate)> {
   constexpr static std::size_t size = 0x8c;
-  constexpr static std::size_t addrs = 0x6408404;
+  constexpr static std::size_t addrs = 0x63ef67c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -421,7 +421,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Linq::Expressions::Interpreter::InterpretedFrame* (::System::Linq::Expressions::Interpreter::LightLambda::*)()>(
     &::System::Linq::Expressions::Interpreter::LightLambda::MakeFrame)> {
   constexpr static std::size_t size = 0x68;
-  constexpr static std::size_t addrs = 0x6408564;
+  constexpr static std::size_t addrs = 0x63ef7dc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Expressions::Interpreter::LightLambda*>(), { "MakeFrame", {}, {} })));
@@ -434,7 +434,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (::System::Linq::Expressions::Interpreter::LightLambda::*)(::ArrayW<::System::Object*>)>(
     &::System::Linq::Expressions::Interpreter::LightLambda::Run)> {
   constexpr static std::size_t size = 0x170;
-  constexpr static std::size_t addrs = 0x640a26c;
+  constexpr static std::size_t addrs = 0x63f14e4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -448,7 +448,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (::System::Linq::Expressions::Interpreter::LightLambda::*)(::ArrayW<::System::Object*>)>(
     &::System::Linq::Expressions::Interpreter::LightLambda::RunVoid)> {
   constexpr static std::size_t size = 0x164;
-  constexpr static std::size_t addrs = 0x640a3dc;
+  constexpr static std::size_t addrs = 0x63f1654;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -506,7 +506,7 @@ System::Linq::Expressions::Interpreter::LightLambda::getStaticF__runCache() {
 template <typename TRet> inline TRet System::Linq::Expressions::Interpreter::LightLambda::Run0() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Expressions::Interpreter::LightLambda*>(), { "Run0", { ::i2c::class_of<TRet>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<TRet>(this, ___internal_method);
 }
 inline void System::Linq::Expressions::Interpreter::LightLambda::RunVoid0() {
@@ -517,7 +517,7 @@ template <typename TRet> inline ::System::Delegate* System::Linq::Expressions::I
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Expressions::Interpreter::LightLambda*>(),
                                                            { "MakeRun0", { ::i2c::class_of<TRet>() }, { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::MakeRunVoid0(::System::Linq::Expressions::Interpreter::LightLambda* lambda) {
@@ -528,41 +528,41 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
 template <typename T0, typename TRet> inline TRet System::Linq::Expressions::Interpreter::LightLambda::Run1(T0 arg0) {
   static auto* ___internal_method_base = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Expressions::Interpreter::LightLambda*>(),
                                                                                               { "Run1", { ::i2c::class_of<T0>(), ::i2c::class_of<TRet>() }, { ::i2c::type_of<T0>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<TRet>(this, ___internal_method, arg0);
 }
 template <typename T0> inline void System::Linq::Expressions::Interpreter::LightLambda::RunVoid1(T0 arg0) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Expressions::Interpreter::LightLambda*>(), { "RunVoid1", { ::i2c::class_of<T0>() }, { ::i2c::type_of<T0>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, arg0);
 }
 template <typename T0, typename TRet> inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::MakeRun1(::System::Linq::Expressions::Interpreter::LightLambda* lambda) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Expressions::Interpreter::LightLambda*>(),
                                               { "MakeRun1", { ::i2c::class_of<T0>(), ::i2c::class_of<TRet>() }, { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0> inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::MakeRunVoid1(::System::Linq::Expressions::Interpreter::LightLambda* lambda) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Expressions::Interpreter::LightLambda*>(),
                                                            { "MakeRunVoid1", { ::i2c::class_of<T0>() }, { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename TRet> inline TRet System::Linq::Expressions::Interpreter::LightLambda::Run2(T0 arg0, T1 arg1) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Expressions::Interpreter::LightLambda*>(),
                                                            { "Run2", { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<TRet>() }, { ::i2c::type_of<T0>(), ::i2c::type_of<T1>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<TRet>(this, ___internal_method, arg0, arg1);
 }
 template <typename T0, typename T1> inline void System::Linq::Expressions::Interpreter::LightLambda::RunVoid2(T0 arg0, T1 arg1) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Expressions::Interpreter::LightLambda*>(),
                                                            { "RunVoid2", { ::i2c::class_of<T0>(), ::i2c::class_of<T1>() }, { ::i2c::type_of<T0>(), ::i2c::type_of<T1>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, arg0, arg1);
 }
 template <typename T0, typename T1, typename TRet>
@@ -571,14 +571,14 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::System::Linq::Expressions::Interpreter::LightLambda*>(),
                           { "MakeRun2", { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<TRet>() }, { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1> inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::MakeRunVoid2(::System::Linq::Expressions::Interpreter::LightLambda* lambda) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Expressions::Interpreter::LightLambda*>(),
                                               { "MakeRunVoid2", { ::i2c::class_of<T0>(), ::i2c::class_of<T1>() }, { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2, typename TRet> inline TRet System::Linq::Expressions::Interpreter::LightLambda::Run3(T0 arg0, T1 arg1, T2 arg2) {
@@ -587,7 +587,7 @@ template <typename T0, typename T1, typename T2, typename TRet> inline TRet Syst
                                                                                                 { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<TRet>() },
                                                                                                 { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<TRet>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<TRet>(this, ___internal_method, arg0, arg1, arg2);
 }
 template <typename T0, typename T1, typename T2> inline void System::Linq::Expressions::Interpreter::LightLambda::RunVoid3(T0 arg0, T1 arg1, T2 arg2) {
@@ -595,7 +595,7 @@ template <typename T0, typename T1, typename T2> inline void System::Linq::Expre
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::System::Linq::Expressions::Interpreter::LightLambda*>(),
                                        { "RunVoid3", { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>() }, { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, arg0, arg1, arg2);
 }
 template <typename T0, typename T1, typename T2, typename TRet>
@@ -605,7 +605,7 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
                                                                                                 { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<TRet>() },
                                                                                                 { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<TRet>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2>
@@ -614,7 +614,7 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::System::Linq::Expressions::Interpreter::LightLambda*>(),
                           { "MakeRunVoid3", { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>() }, { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename TRet> inline TRet System::Linq::Expressions::Interpreter::LightLambda::Run4(T0 arg0, T1 arg1, T2 arg2, T3 arg3) {
@@ -623,8 +623,8 @@ template <typename T0, typename T1, typename T2, typename T3, typename TRet> inl
                                                            { "Run4",
                                                              { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<TRet>() },
                                                              { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<TRet>(this, ___internal_method, arg0, arg1, arg2, arg3);
 }
 template <typename T0, typename T1, typename T2, typename T3> inline void System::Linq::Expressions::Interpreter::LightLambda::RunVoid4(T0 arg0, T1 arg1, T2 arg2, T3 arg3) {
@@ -633,7 +633,7 @@ template <typename T0, typename T1, typename T2, typename T3> inline void System
                                                                                                 { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() },
                                                                                                 { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, arg0, arg1, arg2, arg3);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename TRet>
@@ -643,8 +643,8 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
                                                            { "MakeRun4",
                                                              { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<TRet>() },
                                                              { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2, typename T3>
@@ -654,7 +654,7 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
                                                                                                 { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() },
                                                                                                 { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename TRet>
@@ -664,8 +664,8 @@ inline TRet System::Linq::Expressions::Interpreter::LightLambda::Run5(T0 arg0, T
                                               { "Run5",
                                                 { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<TRet>() },
                                                 { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(),
-                                                                                                                     ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<TRet>(this, ___internal_method, arg0, arg1, arg2, arg3, arg4);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4> inline void System::Linq::Expressions::Interpreter::LightLambda::RunVoid5(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4) {
@@ -674,8 +674,8 @@ template <typename T0, typename T1, typename T2, typename T3, typename T4> inlin
                                                            { "RunVoid5",
                                                              { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>() },
                                                              { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, arg0, arg1, arg2, arg3, arg4);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename TRet>
@@ -685,8 +685,8 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
                                               { "MakeRun5",
                                                 { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<TRet>() },
                                                 { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(),
-                                                                                                                     ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4>
@@ -696,8 +696,8 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
                                                            { "MakeRunVoid5",
                                                              { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>() },
                                                              { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename TRet>
@@ -708,9 +708,8 @@ inline TRet System::Linq::Expressions::Interpreter::LightLambda::Run6(T0 arg0, T
                           { "Run6",
                             { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<TRet>() },
                             { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>(), ::i2c::type_of<T5>() } })));
-  static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(),
-                                                                                       ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(
+      ___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<TRet>(this, ___internal_method, arg0, arg1, arg2, arg3, arg4, arg5);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5>
@@ -720,8 +719,8 @@ inline void System::Linq::Expressions::Interpreter::LightLambda::RunVoid6(T0 arg
                                               { "RunVoid6",
                                                 { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>() },
                                                 { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>(), ::i2c::type_of<T5>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(),
-                                                                                                                     ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, arg0, arg1, arg2, arg3, arg4, arg5);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename TRet>
@@ -732,9 +731,8 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
                           { "MakeRun6",
                             { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<TRet>() },
                             { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(),
-                                                                                       ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(
+      ___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5>
@@ -744,8 +742,8 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
                                               { "MakeRunVoid6",
                                                 { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>() },
                                                 { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(),
-                                                                                                                     ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename TRet>
@@ -758,8 +756,8 @@ inline TRet System::Linq::Expressions::Interpreter::LightLambda::Run7(T0 arg0, T
                               ::i2c::class_of<TRet>() },
                             { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>(), ::i2c::type_of<T5>(), ::i2c::type_of<T6>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(),
-                                                                                       ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<TRet>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
+                                                                                      ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<TRet>(this, ___internal_method, arg0, arg1, arg2, arg3, arg4, arg5, arg6);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6>
@@ -770,9 +768,8 @@ inline void System::Linq::Expressions::Interpreter::LightLambda::RunVoid7(T0 arg
                           { "RunVoid7",
                             { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>() },
                             { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>(), ::i2c::type_of<T5>(), ::i2c::type_of<T6>() } })));
-  static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(),
-                                                                                       ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(
+      ___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, arg0, arg1, arg2, arg3, arg4, arg5, arg6);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename TRet>
@@ -783,8 +780,8 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
                                                                                                   ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<TRet>() },
                                                                                                 { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(),
-                                                                                       ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<TRet>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
+                                                                                      ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6>
@@ -795,9 +792,8 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
                           { "MakeRunVoid7",
                             { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>() },
                             { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(),
-                                                                                       ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(
+      ___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename TRet>
@@ -809,9 +805,9 @@ inline TRet System::Linq::Expressions::Interpreter::LightLambda::Run8(T0 arg0, T
                                                                ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<TRet>() },
                                                              { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>(), ::i2c::type_of<T5>(),
                                                                ::i2c::type_of<T6>(), ::i2c::type_of<T7>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
-                                                                          ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method =
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
+                                                                                      ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<TRet>(this, ___internal_method, arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7>
@@ -824,8 +820,8 @@ inline void System::Linq::Expressions::Interpreter::LightLambda::RunVoid8(T0 arg
             { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>() },
             { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>(), ::i2c::type_of<T5>(), ::i2c::type_of<T6>(), ::i2c::type_of<T7>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(),
-                                                                                       ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
+                                                                                      ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename TRet>
@@ -836,9 +832,9 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
                                                              { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
                                                                ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<TRet>() },
                                                              { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
-                                                                          ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method =
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
+                                                                                      ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7>
@@ -849,8 +845,8 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
                                                                                                   ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>() },
                                                                                                 { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(),
-                                                                                       ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
+                                                                                      ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename TRet>
@@ -862,9 +858,9 @@ inline TRet System::Linq::Expressions::Interpreter::LightLambda::Run9(T0 arg0, T
                                                                ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<TRet>() },
                                                              { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>(), ::i2c::type_of<T5>(),
                                                                ::i2c::type_of<T6>(), ::i2c::type_of<T7>(), ::i2c::type_of<T8>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
-                                                                          ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
+                                                     ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<TRet>(this, ___internal_method, arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8>
@@ -876,9 +872,9 @@ inline void System::Linq::Expressions::Interpreter::LightLambda::RunVoid9(T0 arg
                                                                ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>() },
                                                              { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>(), ::i2c::type_of<T5>(),
                                                                ::i2c::type_of<T6>(), ::i2c::type_of<T7>(), ::i2c::type_of<T8>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
-                                                                          ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>() })));
+  static auto* ___internal_method =
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
+                                                                                      ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename TRet>
@@ -889,9 +885,9 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
                                                              { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
                                                                ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<TRet>() },
                                                              { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
-                                                                          ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
+                                                     ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8>
@@ -902,9 +898,9 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
                                                              { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
                                                                ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>() },
                                                              { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
-                                                                          ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>() })));
+  static auto* ___internal_method =
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
+                                                                                      ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename TRet>
@@ -916,10 +912,9 @@ inline TRet System::Linq::Expressions::Interpreter::LightLambda::Run10(T0 arg0, 
                                                                ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<TRet>() },
                                                              { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>(), ::i2c::type_of<T5>(),
                                                                ::i2c::type_of<T6>(), ::i2c::type_of<T7>(), ::i2c::type_of<T8>(), ::i2c::type_of<T9>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{},
-      (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
-                                                      ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
+                                                     ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<TRet>(this, ___internal_method, arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9>
@@ -931,9 +926,9 @@ inline void System::Linq::Expressions::Interpreter::LightLambda::RunVoid10(T0 ar
                                                                ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>() },
                                                              { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>(), ::i2c::type_of<T5>(),
                                                                ::i2c::type_of<T6>(), ::i2c::type_of<T7>(), ::i2c::type_of<T8>(), ::i2c::type_of<T9>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
-                                                                          ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
+                                                     ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename TRet>
@@ -944,10 +939,9 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
                                                              { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
                                                                ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<TRet>() },
                                                              { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{},
-      (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
-                                                      ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
+                                                     ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9>
@@ -958,9 +952,9 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
                                                              { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
                                                                ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>() },
                                                              { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
-                                                                          ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
+                                                     ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename TRet>
@@ -972,10 +966,9 @@ inline TRet System::Linq::Expressions::Interpreter::LightLambda::Run11(T0 arg0, 
                                                   ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<TRet>() },
                                                 { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>(), ::i2c::type_of<T5>(),
                                                   ::i2c::type_of<T6>(), ::i2c::type_of<T7>(), ::i2c::type_of<T8>(), ::i2c::type_of<T9>(), ::i2c::type_of<T10>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{},
-      (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
-                                                      ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
+                                                     ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<TRet>(this, ___internal_method, arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10>
@@ -987,10 +980,9 @@ inline void System::Linq::Expressions::Interpreter::LightLambda::RunVoid11(T0 ar
                                                                ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>() },
                                                              { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>(), ::i2c::type_of<T5>(),
                                                                ::i2c::type_of<T6>(), ::i2c::type_of<T7>(), ::i2c::type_of<T8>(), ::i2c::type_of<T9>(), ::i2c::type_of<T10>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{},
-      (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
-                                                      ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
+                                                     ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename TRet>
@@ -1001,10 +993,9 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
                                                 { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
                                                   ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<TRet>() },
                                                 { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{},
-      (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
-                                                      ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
+                                                     ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10>
@@ -1015,10 +1006,9 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
                                                              { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
                                                                ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>() },
                                                              { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{},
-      (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
-                                                      ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
+                                                     ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11, typename TRet>
@@ -1031,10 +1021,9 @@ inline TRet System::Linq::Expressions::Interpreter::LightLambda::Run12(T0 arg0, 
                               ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<TRet>() },
                             { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>(), ::i2c::type_of<T5>(), ::i2c::type_of<T6>(),
                               ::i2c::type_of<T7>(), ::i2c::type_of<T8>(), ::i2c::type_of<T9>(), ::i2c::type_of<T10>(), ::i2c::type_of<T11>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
-                                                                          ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(),
-                                                                          ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(
+      ___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>(),
+                                 ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<TRet>(this, ___internal_method, arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11>
@@ -1046,10 +1035,9 @@ inline void System::Linq::Expressions::Interpreter::LightLambda::RunVoid12(T0 ar
                                                   ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>() },
                                                 { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>(), ::i2c::type_of<T5>(),
                                                   ::i2c::type_of<T6>(), ::i2c::type_of<T7>(), ::i2c::type_of<T8>(), ::i2c::type_of<T9>(), ::i2c::type_of<T10>(), ::i2c::type_of<T11>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{},
-      (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
-                                                      ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
+                                                     ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11, typename TRet>
@@ -1061,10 +1049,9 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
                             { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>(),
                               ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<TRet>() },
                             { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
-                                                                          ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(),
-                                                                          ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(
+      ___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>(),
+                                 ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11>
@@ -1075,10 +1062,9 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
                                                 { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
                                                   ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>() },
                                                 { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{},
-      (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
-                                                      ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
+                                                     ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11, typename T12, typename TRet>
@@ -1091,10 +1077,10 @@ inline TRet System::Linq::Expressions::Interpreter::LightLambda::Run13(T0 arg0, 
                               ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<T12>(), ::i2c::class_of<TRet>() },
                             { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>(), ::i2c::type_of<T5>(), ::i2c::type_of<T6>(),
                               ::i2c::type_of<T7>(), ::i2c::type_of<T8>(), ::i2c::type_of<T9>(), ::i2c::type_of<T10>(), ::i2c::type_of<T11>(), ::i2c::type_of<T12>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
-                                                                          ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(),
-                                                                          ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<T12>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method =
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
+                                                                                      ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(),
+                                                                                      ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<T12>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<TRet>(this, ___internal_method, arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11, typename T12>
@@ -1107,10 +1093,9 @@ inline void System::Linq::Expressions::Interpreter::LightLambda::RunVoid13(T0 ar
                               ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<T12>() },
                             { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>(), ::i2c::type_of<T5>(), ::i2c::type_of<T6>(),
                               ::i2c::type_of<T7>(), ::i2c::type_of<T8>(), ::i2c::type_of<T9>(), ::i2c::type_of<T10>(), ::i2c::type_of<T11>(), ::i2c::type_of<T12>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
-                                                                          ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(),
-                                                                          ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<T12>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(
+      ___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>(),
+                                 ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<T12>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11, typename T12, typename TRet>
@@ -1122,10 +1107,10 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
                             { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>(),
                               ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<T12>(), ::i2c::class_of<TRet>() },
                             { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
-                                                                          ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(),
-                                                                          ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<T12>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method =
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
+                                                                                      ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(),
+                                                                                      ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<T12>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11, typename T12>
@@ -1137,10 +1122,9 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
                             { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>(),
                               ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<T12>() },
                             { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
-                                                                          ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(),
-                                                                          ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<T12>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(
+      ___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>(),
+                                 ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<T12>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11, typename T12, typename T13,
@@ -1156,10 +1140,10 @@ inline TRet System::Linq::Expressions::Interpreter::LightLambda::Run14(T0 arg0, 
               ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<T12>(), ::i2c::class_of<T13>(), ::i2c::class_of<TRet>() },
             { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>(), ::i2c::type_of<T5>(), ::i2c::type_of<T6>(), ::i2c::type_of<T7>(),
               ::i2c::type_of<T8>(), ::i2c::type_of<T9>(), ::i2c::type_of<T10>(), ::i2c::type_of<T11>(), ::i2c::type_of<T12>(), ::i2c::type_of<T13>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
-                                                                          ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(),
-                                                                          ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<T12>(), ::i2c::class_of<T13>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
+                                                     ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>(),
+                                                     ::i2c::class_of<T12>(), ::i2c::class_of<T13>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<TRet>(this, ___internal_method, arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12, arg13);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11, typename T12, typename T13>
@@ -1173,10 +1157,10 @@ inline void System::Linq::Expressions::Interpreter::LightLambda::RunVoid14(T0 ar
                               ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<T12>(), ::i2c::class_of<T13>() },
                             { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>(), ::i2c::type_of<T5>(), ::i2c::type_of<T6>(),
                               ::i2c::type_of<T7>(), ::i2c::type_of<T8>(), ::i2c::type_of<T9>(), ::i2c::type_of<T10>(), ::i2c::type_of<T11>(), ::i2c::type_of<T12>(), ::i2c::type_of<T13>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
-                                                                          ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(),
-                                                                          ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<T12>(), ::i2c::class_of<T13>() })));
+  static auto* ___internal_method =
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
+                                                                                      ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(),
+                                                                                      ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<T12>(), ::i2c::class_of<T13>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12, arg13);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11, typename T12, typename T13,
@@ -1189,10 +1173,10 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
                                                                ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(),
                                                                ::i2c::class_of<T11>(), ::i2c::class_of<T12>(), ::i2c::class_of<T13>(), ::i2c::class_of<TRet>() },
                                                              { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
-                                                                          ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(),
-                                                                          ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<T12>(), ::i2c::class_of<T13>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
+                                                     ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>(),
+                                                     ::i2c::class_of<T12>(), ::i2c::class_of<T13>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11, typename T12, typename T13>
@@ -1204,10 +1188,10 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
                             { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>(),
                               ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<T12>(), ::i2c::class_of<T13>() },
                             { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
-                                                                          ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(),
-                                                                          ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<T12>(), ::i2c::class_of<T13>() })));
+  static auto* ___internal_method =
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
+                                                                                      ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(),
+                                                                                      ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<T12>(), ::i2c::class_of<T13>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11, typename T12, typename T13,
@@ -1223,11 +1207,10 @@ inline TRet System::Linq::Expressions::Interpreter::LightLambda::Run15(T0 arg0, 
                                                              { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>(), ::i2c::type_of<T5>(),
                                                                ::i2c::type_of<T6>(), ::i2c::type_of<T7>(), ::i2c::type_of<T8>(), ::i2c::type_of<T9>(), ::i2c::type_of<T10>(), ::i2c::type_of<T11>(),
                                                                ::i2c::type_of<T12>(), ::i2c::type_of<T13>(), ::i2c::type_of<T14>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{},
-      (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
-                                                      ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>(),
-                                                      ::i2c::class_of<T12>(), ::i2c::class_of<T13>(), ::i2c::class_of<T14>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
+                                                     ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>(),
+                                                     ::i2c::class_of<T12>(), ::i2c::class_of<T13>(), ::i2c::class_of<T14>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<TRet>(this, ___internal_method, arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12, arg13, arg14);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11, typename T12, typename T13,
@@ -1243,10 +1226,10 @@ inline void System::Linq::Expressions::Interpreter::LightLambda::RunVoid15(T0 ar
               ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<T12>(), ::i2c::class_of<T13>(), ::i2c::class_of<T14>() },
             { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>(), ::i2c::type_of<T5>(), ::i2c::type_of<T6>(), ::i2c::type_of<T7>(),
               ::i2c::type_of<T8>(), ::i2c::type_of<T9>(), ::i2c::type_of<T10>(), ::i2c::type_of<T11>(), ::i2c::type_of<T12>(), ::i2c::type_of<T13>(), ::i2c::type_of<T14>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
-                                                                          ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(),
-                                                                          ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<T12>(), ::i2c::class_of<T13>(), ::i2c::class_of<T14>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
+                                                     ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>(),
+                                                     ::i2c::class_of<T12>(), ::i2c::class_of<T13>(), ::i2c::class_of<T14>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12, arg13, arg14);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11, typename T12, typename T13,
@@ -1259,11 +1242,10 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
                                                                ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(),
                                                                ::i2c::class_of<T11>(), ::i2c::class_of<T12>(), ::i2c::class_of<T13>(), ::i2c::class_of<T14>(), ::i2c::class_of<TRet>() },
                                                              { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{},
-      (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
-                                                      ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>(),
-                                                      ::i2c::class_of<T12>(), ::i2c::class_of<T13>(), ::i2c::class_of<T14>(), ::i2c::class_of<TRet>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
+                                                     ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>(),
+                                                     ::i2c::class_of<T12>(), ::i2c::class_of<T13>(), ::i2c::class_of<T14>(), ::i2c::class_of<TRet>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11, typename T12, typename T13,
@@ -1276,10 +1258,10 @@ inline ::System::Delegate* System::Linq::Expressions::Interpreter::LightLambda::
                                                                ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(),
                                                                ::i2c::class_of<T11>(), ::i2c::class_of<T12>(), ::i2c::class_of<T13>(), ::i2c::class_of<T14>() },
                                                              { ::i2c::type_of<::System::Linq::Expressions::Interpreter::LightLambda*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(),
-                                                                          ::i2c::class_of<T5>(), ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(),
-                                                                          ::i2c::class_of<T10>(), ::i2c::class_of<T11>(), ::i2c::class_of<T12>(), ::i2c::class_of<T13>(), ::i2c::class_of<T14>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(),
+                                                     ::i2c::class_of<T6>(), ::i2c::class_of<T7>(), ::i2c::class_of<T8>(), ::i2c::class_of<T9>(), ::i2c::class_of<T10>(), ::i2c::class_of<T11>(),
+                                                     ::i2c::class_of<T12>(), ::i2c::class_of<T13>(), ::i2c::class_of<T14>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Delegate*>(nullptr, ___internal_method, lambda);
 }
 inline void System::Linq::Expressions::Interpreter::LightLambda::_ctor(::System::Linq::Expressions::Interpreter::LightDelegateCreator* delegateCreator,
@@ -1325,7 +1307,7 @@ template <typename T0, typename T1> inline void System::Linq::Expressions::Inter
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Expressions::Interpreter::LightLambda*>(),
                                                            { "RunVoidRef2", { ::i2c::class_of<T0>(), ::i2c::class_of<T1>() }, { ::i2c::type_of<::by_ref<T0>>(), ::i2c::type_of<::by_ref<T1>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, arg0, arg1);
 }
 inline ::System::Object* System::Linq::Expressions::Interpreter::LightLambda::Run(/* [ParamArray] */ ::ArrayW<::System::Object*> arguments) {

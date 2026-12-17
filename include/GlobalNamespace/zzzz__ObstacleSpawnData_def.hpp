@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ObstacleSpawnData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Vector3_def.hpp"
@@ -25,7 +25,7 @@ namespace GlobalNamespace {
 struct CORDL_TYPE ObstacleSpawnData {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x5d1d2dc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d04efc, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Vector3 moveOffset, float_t obstacleWidth, float_t obstacleHeight);
 
   // Ctor Parameters []

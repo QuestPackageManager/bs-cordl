@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "TMPro/TMP_InputValidator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__ScriptableObject_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TMP_InputValidator)
 // Forward declare root types
@@ -26,7 +26,7 @@ public:
   /// @brief Method Validate, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline char16_t Validate(::by_ref<::StringW> text, ::by_ref<int32_t> pos, char16_t ch);
 
-  /// @brief Method .ctor, addr 0x6dd9930, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6dc0ba8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -44,7 +44,7 @@ public:
   TMP_InputValidator(TMP_InputValidator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16210 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16208 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Haptics/DualMotorRumble.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cmath>
@@ -29,37 +29,37 @@ public:
 
   __declspec(property(get = get_lowFrequencyMotorSpeed, put = set_lowFrequencyMotorSpeed)) float_t lowFrequencyMotorSpeed;
 
-  /// @brief Method PauseHaptics, addr 0x6a17088, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method PauseHaptics, addr 0x69fe300, size 0xfc, virtual false, abstract: false, final false
   inline void PauseHaptics(::UnityEngine::InputSystem::InputDevice* device);
 
-  /// @brief Method ResetHaptics, addr 0x6a1734c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method ResetHaptics, addr 0x69fe5c4, size 0x8c, virtual false, abstract: false, final false
   inline void ResetHaptics(::UnityEngine::InputSystem::InputDevice* device);
 
-  /// @brief Method ResumeHaptics, addr 0x6a171a0, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method ResumeHaptics, addr 0x69fe418, size 0x88, virtual false, abstract: false, final false
   inline void ResumeHaptics(::UnityEngine::InputSystem::InputDevice* device);
 
-  /// @brief Method SetMotorSpeeds, addr 0x6a17228, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method SetMotorSpeeds, addr 0x69fe4a0, size 0x124, virtual false, abstract: false, final false
   inline void SetMotorSpeeds(::UnityEngine::InputSystem::InputDevice* device, float_t lowFrequency, float_t highFrequency);
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_highFrequencyMotorSpeed, addr 0x6a16fbc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_highFrequencyMotorSpeed, addr 0x69fe234, size 0x8, virtual false, abstract: false, final false
   inline float_t get_highFrequencyMotorSpeed();
 
-  /// @brief Method get_isRumbling, addr 0x6a16fcc, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method get_isRumbling, addr 0x69fe244, size 0xbc, virtual false, abstract: false, final false
   inline bool get_isRumbling();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_lowFrequencyMotorSpeed, addr 0x6a16fac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lowFrequencyMotorSpeed, addr 0x69fe224, size 0x8, virtual false, abstract: false, final false
   inline float_t get_lowFrequencyMotorSpeed();
 
   /// [CompilerGenerated]
-  /// @brief Method set_highFrequencyMotorSpeed, addr 0x6a16fc4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_highFrequencyMotorSpeed, addr 0x69fe23c, size 0x8, virtual false, abstract: false, final false
   inline void set_highFrequencyMotorSpeed(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_lowFrequencyMotorSpeed, addr 0x6a16fb4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_lowFrequencyMotorSpeed, addr 0x69fe22c, size 0x8, virtual false, abstract: false, final false
   inline void set_lowFrequencyMotorSpeed(float_t value);
 
   // Ctor Parameters []
@@ -71,7 +71,7 @@ public:
   constexpr DualMotorRumble(float_t _lowFrequencyMotorSpeed_k__BackingField, float_t _highFrequencyMotorSpeed_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10926 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10924 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };

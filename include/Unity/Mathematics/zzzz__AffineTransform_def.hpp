@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Unity/Mathematics/AffineTransform.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Mathematics/zzzz__float3_def.hpp"
 #include "Unity/Mathematics/zzzz__float3x3_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(AffineTransform)
@@ -66,40 +66,40 @@ public:
   /// @brief Convert operator to "::System::IFormattable"
   constexpr operator ::System::IFormattable*();
 
-  /// @brief Method Equals, addr 0x6a73270, size 0x12c, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6a5a4e8, size 0x12c, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* o);
 
-  /// @brief Method Equals, addr 0x6a731a4, size 0xcc, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6a5a41c, size 0xcc, virtual true, abstract: false, final true
   inline bool Equals(::Unity::Mathematics::AffineTransform rhs);
 
-  /// @brief Method GetHashCode, addr 0x6a7339c, size 0xc8, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6a5a614, size 0xc8, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method ToString, addr 0x6a73464, size 0x3a0, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6a5a6dc, size 0x3a0, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method ToString, addr 0x6a73804, size 0x39c, virtual true, abstract: false, final true
+  /// @brief Method ToString, addr 0x6a5aa7c, size 0x39c, virtual true, abstract: false, final true
   inline ::StringW ToString(::StringW format, ::System::IFormatProvider* formatProvider);
 
-  /// @brief Method .ctor, addr 0x6a730c4, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a5a33c, size 0x34, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Mathematics::float3x4 m);
 
-  /// @brief Method .ctor, addr 0x6a730f8, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a5a370, size 0x40, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Mathematics::float4x4 m);
 
-  /// @brief Method .ctor, addr 0x6a73058, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a5a2d0, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Mathematics::RigidTransform rigid);
 
-  /// @brief Method .ctor, addr 0x6a72fe0, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a5a258, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Mathematics::float3x3 rotationScale);
 
-  /// @brief Method .ctor, addr 0x6a72e98, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a5a110, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Mathematics::float3 translation, ::Unity::Mathematics::quaternion rotation);
 
-  /// @brief Method .ctor, addr 0x6a72f0c, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a5a184, size 0xb8, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Mathematics::float3 translation, ::Unity::Mathematics::quaternion rotation, ::Unity::Mathematics::float3 scale);
 
-  /// @brief Method .ctor, addr 0x6a72fc4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a5a23c, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Mathematics::float3 translation, ::Unity::Mathematics::float3x3 rotationScale);
 
   static inline ::Unity::Mathematics::AffineTransform getStaticF_identity();
@@ -112,10 +112,10 @@ public:
   /// @brief Convert to "::System::IFormattable"
   constexpr ::System::IFormattable* i___System__IFormattable();
 
-  /// @brief Method op_Implicit, addr 0x6a73138, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6a5a3b0, size 0x14, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float3x4 op_Implicit___Unity__Mathematics__float3x4(::Unity::Mathematics::AffineTransform m);
 
-  /// @brief Method op_Implicit, addr 0x6a7314c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6a5a3c4, size 0x58, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::float4x4 op_Implicit___Unity__Mathematics__float4x4(::Unity::Mathematics::AffineTransform m);
 
   static inline void setStaticF_identity(::Unity::Mathematics::AffineTransform value);
@@ -131,7 +131,7 @@ public:
   constexpr AffineTransform(::Unity::Mathematics::float3x3 rs, ::Unity::Mathematics::float3 t) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13372 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13370 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };

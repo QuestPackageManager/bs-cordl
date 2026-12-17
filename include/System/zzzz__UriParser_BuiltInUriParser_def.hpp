@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/UriParser_BuiltInUriParser.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__UriParser_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(UriParser_BuiltInUriParser)
 namespace System {
@@ -26,7 +26,7 @@ public:
   // Declarations
   static inline ::GlobalNamespace::UriParser_BuiltInUriParser* New_ctor(::StringW lwrCaseScheme, int32_t defaultPort, ::System::UriSyntaxFlags syntaxFlags);
 
-  /// @brief Method .ctor, addr 0x67de148, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67c53c0, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::StringW lwrCaseScheme, int32_t defaultPort, ::System::UriSyntaxFlags syntaxFlags);
 
 protected:
@@ -44,7 +44,7 @@ public:
   UriParser_BuiltInUriParser(UriParser_BuiltInUriParser const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12018 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12016 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

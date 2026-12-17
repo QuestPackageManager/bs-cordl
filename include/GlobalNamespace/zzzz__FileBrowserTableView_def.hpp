@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/FileBrowserTableView.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__FileBrowserItem_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(FileBrowserTableView)
@@ -61,33 +61,33 @@ public:
   /// @brief Convert operator to "::HMUI::TableView_IDataSource"
   constexpr operator ::HMUI::TableView_IDataSource*() noexcept;
 
-  /// @brief Method CellForIdx, addr 0x5d791c4, size 0x188, virtual true, abstract: false, final true
+  /// @brief Method CellForIdx, addr 0x5d60a88, size 0x188, virtual true, abstract: false, final true
   inline ::UnityW<::HMUI::TableCell> CellForIdx(::HMUI::TableView* tableView, int32_t row);
 
-  /// @brief Method CellSize, addr 0x5d791a4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method CellSize, addr 0x5d60a68, size 0x8, virtual true, abstract: false, final true
   inline float_t CellSize(int32_t idx);
 
-  /// @brief Method ClearSelection, addr 0x5d7939c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method ClearSelection, addr 0x5d60c60, size 0x5c, virtual false, abstract: false, final false
   inline void ClearSelection(bool animated, bool scrollToRow0);
 
-  /// @brief Method HandleDidSelectRowEvent, addr 0x5d7934c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method HandleDidSelectRowEvent, addr 0x5d60c10, size 0x50, virtual false, abstract: false, final false
   inline void HandleDidSelectRowEvent(::HMUI::TableView* tableView, int32_t row);
 
-  /// @brief Method Init, addr 0x5d78f7c, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5d60840, size 0x110, virtual false, abstract: false, final false
   inline void Init(::ArrayW<::GlobalNamespace::FileBrowserItem*> items);
 
   static inline ::GlobalNamespace::FileBrowserTableView* New_ctor();
 
-  /// @brief Method NumberOfCells, addr 0x5d791ac, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method NumberOfCells, addr 0x5d60a70, size 0x18, virtual true, abstract: false, final true
   inline int32_t NumberOfCells();
 
-  /// @brief Method SelectAndScrollRow, addr 0x5d79158, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method SelectAndScrollRow, addr 0x5d60a1c, size 0x4c, virtual false, abstract: false, final false
   inline void SelectAndScrollRow(int32_t row);
 
-  /// @brief Method SelectAndScrollRowToItemWithPath, addr 0x5d790d4, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method SelectAndScrollRowToItemWithPath, addr 0x5d60998, size 0x84, virtual false, abstract: false, final false
   inline bool SelectAndScrollRowToItemWithPath(::StringW folderPath);
 
-  /// @brief Method SetItems, addr 0x5d7908c, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method SetItems, addr 0x5d60950, size 0x48, virtual false, abstract: false, final false
   inline void SetItems(::ArrayW<::GlobalNamespace::FileBrowserItem*> items);
 
   constexpr float_t const& __cordl_internal_get__cellHeight() const;
@@ -120,18 +120,18 @@ public:
 
   constexpr void __cordl_internal_set_didSelectRow(::System::Action_2<::UnityW<::GlobalNamespace::FileBrowserTableView>, ::GlobalNamespace::FileBrowserItem*>* value);
 
-  /// @brief Method .ctor, addr 0x5d793f8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d60cbc, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didSelectRow, addr 0x5d78dfc, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didSelectRow, addr 0x5d606c0, size 0xc0, virtual false, abstract: false, final false
   inline void add_didSelectRow(::System::Action_2<::UnityW<::GlobalNamespace::FileBrowserTableView>, ::GlobalNamespace::FileBrowserItem*>* value);
 
   /// @brief Convert to "::HMUI::TableView_IDataSource"
   constexpr ::HMUI::TableView_IDataSource* i___HMUI__TableView_IDataSource() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didSelectRow, addr 0x5d78ebc, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didSelectRow, addr 0x5d60780, size 0xc0, virtual false, abstract: false, final false
   inline void remove_didSelectRow(::System::Action_2<::UnityW<::GlobalNamespace::FileBrowserTableView>, ::GlobalNamespace::FileBrowserItem*>* value);
 
 protected:

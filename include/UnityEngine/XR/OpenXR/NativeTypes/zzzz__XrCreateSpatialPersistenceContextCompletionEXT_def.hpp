@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/NativeTypes/XrCreateSpatialPersistenceContextCompletionEXT.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/XR/OpenXR/NativeTypes/zzzz__XrResult_def.hpp"
@@ -42,56 +42,56 @@ public:
 
   __declspec(property(get = get_type)) ::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType type;
 
-  /// @brief Method .ctor, addr 0x6e82380, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e695f8, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::XR::OpenXR::NativeTypes::XrResult futureResult, ::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialPersistenceContextResultEXT createResult,
                     uint64_t persistenceContext);
 
-  /// @brief Method .ctor, addr 0x6e823e4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e6965c, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(void* next, ::UnityEngine::XR::OpenXR::NativeTypes::XrResult futureResult, ::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialPersistenceContextResultEXT createResult,
                     uint64_t persistenceContext);
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_createResult, addr 0x6e823c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_createResult, addr 0x6e6963c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialPersistenceContextResultEXT get_createResult();
 
-  /// @brief Method get_defaultValue, addr 0x6e7edec, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_defaultValue, addr 0x6e66064, size 0x18, virtual false, abstract: false, final false
   static inline ::UnityEngine::XR::OpenXR::NativeTypes::XrCreateSpatialPersistenceContextCompletionEXT get_defaultValue();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_futureResult, addr 0x6e823b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_futureResult, addr 0x6e6962c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::NativeTypes::XrResult get_futureResult();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_next, addr 0x6e823a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_next, addr 0x6e6961c, size 0x8, virtual false, abstract: false, final false
   inline void* get_next();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_persistenceContext, addr 0x6e823d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_persistenceContext, addr 0x6e6964c, size 0x8, virtual false, abstract: false, final false
   inline uint64_t get_persistenceContext();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_type, addr 0x6e8239c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_type, addr 0x6e69614, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType get_type();
 
   /// [CompilerGenerated]
-  /// @brief Method set_createResult, addr 0x6e823cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_createResult, addr 0x6e69644, size 0x8, virtual false, abstract: false, final false
   inline void set_createResult(::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialPersistenceContextResultEXT value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_futureResult, addr 0x6e823bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_futureResult, addr 0x6e69634, size 0x8, virtual false, abstract: false, final false
   inline void set_futureResult(::UnityEngine::XR::OpenXR::NativeTypes::XrResult value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_next, addr 0x6e823ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_next, addr 0x6e69624, size 0x8, virtual false, abstract: false, final false
   inline void set_next(void* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_persistenceContext, addr 0x6e823dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_persistenceContext, addr 0x6e69654, size 0x8, virtual false, abstract: false, final false
   inline void set_persistenceContext(uint64_t value);
 
   // Ctor Parameters []
@@ -108,7 +108,7 @@ public:
                                                            uint64_t _persistenceContext_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17619 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17617 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/Samples/MetaCodeSampleAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MetaCodeSampleAttribute)
 // Forward declare root types
 namespace Meta::XR::Samples {
@@ -33,15 +33,15 @@ public:
 
   constexpr void __cordl_internal_set__SampleName_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x62a7354, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x628e5c0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW sampleName);
 
   /// [CompilerGenerated]
-  /// @brief Method get_SampleName, addr 0x62a735c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SampleName, addr 0x628e5c8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_SampleName();
 
   /// [CompilerGenerated]
-  /// @brief Method set_SampleName, addr 0x62a7364, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_SampleName, addr 0x628e5d0, size 0x8, virtual false, abstract: false, final false
   inline void set_SampleName(::StringW value);
 
 protected:
@@ -59,7 +59,7 @@ public:
   MetaCodeSampleAttribute(MetaCodeSampleAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8692 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8690 };
 
   /// [CompilerGenerated]
   /// @brief Field <SampleName>k__BackingField, offset: 0x10, size: 0x8, def value: None

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Reflection/CustomAttributeData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CustomAttributeData)
 namespace System::Collections::Generic {
@@ -96,7 +96,7 @@ public:
 
   constexpr void __cordl_internal_set_data_length(uint32_t value);
 
-  /// @brief Method .ctor, addr 0x5fddfa4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fc5210, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -170,25 +170,25 @@ public:
   __declspec(property(get = __cordl_internal_get_namedArgs,
                       put = __cordl_internal_set_namedArgs)) ::System::Collections::Generic::IList_1<::System::Reflection::CustomAttributeNamedArgument>* namedArgs;
 
-  /// @brief Method Equals, addr 0x5fdea88, size 0x6a4, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x5fc5cf4, size 0x6a4, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetCustomAttributes, addr 0x5fde2ec, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method GetCustomAttributes, addr 0x5fc5558, size 0x60, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::IList_1<::System::Reflection::CustomAttributeData*>* GetCustomAttributes(::System::Reflection::Assembly* target);
 
-  /// @brief Method GetCustomAttributes, addr 0x5fde34c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method GetCustomAttributes, addr 0x5fc55b8, size 0x60, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::IList_1<::System::Reflection::CustomAttributeData*>* GetCustomAttributes(::System::Reflection::MemberInfo* target);
 
-  /// @brief Method GetCustomAttributes, addr 0x5fde40c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method GetCustomAttributes, addr 0x5fc5678, size 0x60, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::IList_1<::System::Reflection::CustomAttributeData*>* GetCustomAttributes(::System::Reflection::Module* target);
 
-  /// @brief Method GetCustomAttributes, addr 0x5fde46c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method GetCustomAttributes, addr 0x5fc56d8, size 0x60, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::IList_1<::System::Reflection::CustomAttributeData*>* GetCustomAttributes(::System::Reflection::ParameterInfo* target);
 
-  /// @brief Method GetCustomAttributesInternal, addr 0x5fde3ac, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method GetCustomAttributesInternal, addr 0x5fc5618, size 0x60, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::IList_1<::System::Reflection::CustomAttributeData*>* GetCustomAttributesInternal(::System::RuntimeType* target);
 
-  /// @brief Method GetHashCode, addr 0x5fdf12c, size 0x304, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x5fc6398, size 0x304, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::System::Reflection::CustomAttributeData* New_ctor();
@@ -202,14 +202,14 @@ public:
                                                                     ::System::Collections::Generic::IList_1<::System::Reflection::CustomAttributeTypedArgument>* ctorArgs,
                                                                     ::System::Collections::Generic::IList_1<::System::Reflection::CustomAttributeNamedArgument>* namedArgs);
 
-  /// @brief Method ResolveArguments, addr 0x5fde0d8, size 0x1dc, virtual false, abstract: false, final false
+  /// @brief Method ResolveArguments, addr 0x5fc5344, size 0x1dc, virtual false, abstract: false, final false
   inline void ResolveArguments();
 
-  /// @brief Method ResolveArgumentsInternal, addr 0x5fde0d4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method ResolveArgumentsInternal, addr 0x5fc5340, size 0x4, virtual false, abstract: false, final false
   static inline void ResolveArgumentsInternal(::System::Reflection::ConstructorInfo* ctor, ::System::Reflection::Assembly* assembly, ::System::IntPtr data, uint32_t data_length,
                                               ::by_ref<::ArrayW<::System::Object*>> ctorArgs, ::by_ref<::ArrayW<::System::Object*>> namedArgs);
 
-  /// @brief Method ToString, addr 0x5fde4e8, size 0x5a0, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x5fc5754, size 0x5a0, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   /// @brief Method UnboxValues, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -239,29 +239,29 @@ public:
 
   constexpr void __cordl_internal_set_namedArgs(::System::Collections::Generic::IList_1<::System::Reflection::CustomAttributeNamedArgument>* value);
 
-  /// @brief Method .ctor, addr 0x5fddf1c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fc5188, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5fddfa8, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fc5214, size 0x120, virtual false, abstract: false, final false
   inline void _ctor(::System::Reflection::ConstructorInfo* ctorInfo);
 
-  /// @brief Method .ctor, addr 0x5fddf20, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fc518c, size 0x84, virtual false, abstract: false, final false
   inline void _ctor(::System::Reflection::ConstructorInfo* ctorInfo, ::System::Reflection::Assembly* assembly, ::System::IntPtr data, uint32_t data_length);
 
-  /// @brief Method .ctor, addr 0x5fde0c8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fc5334, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Reflection::ConstructorInfo* ctorInfo, ::System::Collections::Generic::IList_1<::System::Reflection::CustomAttributeTypedArgument>* ctorArgs,
                     ::System::Collections::Generic::IList_1<::System::Reflection::CustomAttributeNamedArgument>* namedArgs);
 
-  /// @brief Method get_AttributeType, addr 0x5fde4cc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_AttributeType, addr 0x5fc5738, size 0x1c, virtual false, abstract: false, final false
   inline ::System::Type* get_AttributeType();
 
-  /// @brief Method get_Constructor, addr 0x5fde2b4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Constructor, addr 0x5fc5520, size 0x8, virtual true, abstract: false, final false
   inline ::System::Reflection::ConstructorInfo* get_Constructor();
 
-  /// @brief Method get_ConstructorArguments, addr 0x5fde2bc, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_ConstructorArguments, addr 0x5fc5528, size 0x18, virtual true, abstract: false, final false
   inline ::System::Collections::Generic::IList_1<::System::Reflection::CustomAttributeTypedArgument>* get_ConstructorArguments();
 
-  /// @brief Method get_NamedArguments, addr 0x5fde2d4, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_NamedArguments, addr 0x5fc5540, size 0x18, virtual true, abstract: false, final false
   inline ::System::Collections::Generic::IList_1<::System::Reflection::CustomAttributeNamedArgument>* get_NamedArguments();
 
 protected:

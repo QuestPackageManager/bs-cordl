@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/XmlNodeList.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -51,19 +51,19 @@ public:
 
   static inline ::System::Xml::XmlNodeList* New_ctor();
 
-  /// @brief Method PrivateDisposeNodeList, addr 0x672da14, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method PrivateDisposeNodeList, addr 0x6714c8c, size 0x4, virtual true, abstract: false, final false
   inline void PrivateDisposeNodeList();
 
-  /// @brief Method System.IDisposable.Dispose, addr 0x672da08, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x6714c80, size 0xc, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
-  /// @brief Method .ctor, addr 0x671fc3c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6706eb4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Method get_Count, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline int32_t get_Count();
 
-  /// @brief Method get_ItemOf, addr 0x672d9fc, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method get_ItemOf, addr 0x6714c74, size 0xc, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNode* get_ItemOf(int32_t i);
 
   /// @brief Convert to "::System::Collections::IEnumerable"
@@ -87,7 +87,7 @@ public:
   XmlNodeList(XmlNodeList const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11375 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11373 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

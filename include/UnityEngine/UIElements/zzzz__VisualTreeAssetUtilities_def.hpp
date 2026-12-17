@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/VisualTreeAssetUtilities.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(VisualTreeAssetUtilities)
 namespace System::Collections::Generic {
@@ -97,34 +97,34 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x7190bc8, size 0xdc, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x7177e4c, size 0xdc, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::UnityEngine::UIElements::VisualTreeAssetUtilities__EnumerateEnclosingNamespaces_d__0* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerable<System.String>.GetEnumerator, addr 0x7190cec, size 0x98, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerable<System.String>.GetEnumerator, addr 0x7177f70, size 0x98, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerator_1<::StringW>* System_Collections_Generic_IEnumerable_System_String__GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.String>.get_Current, addr 0x7190ca4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.String>.get_Current, addr 0x7177f28, size 0x8, virtual true, abstract: false, final true
   inline ::StringW System_Collections_Generic_IEnumerator_System_String__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x7190d84, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x7178008, size 0x4, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x7190cac, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x7177f30, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x7190ce4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x7177f68, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x7190bc4, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x7177e48, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -170,7 +170,7 @@ public:
   constexpr void __cordl_internal_set_fullTypeName(::StringW value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x7190ba4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7177e28, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerable_1<::StringW>"
@@ -258,11 +258,11 @@ public:
   using _EnumerateEnclosingNamespaces_d__0 = ::UnityEngine::UIElements::VisualTreeAssetUtilities__EnumerateEnclosingNamespaces_d__0;
 
   /// [IteratorStateMachine(typeof(UnityEngine.UIElements.VisualTreeAssetUtilities::<EnumerateEnclosingNamespaces>d__0))]
-  /// @brief Method EnumerateEnclosingNamespaces, addr 0x7190b34, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method EnumerateEnclosingNamespaces, addr 0x7177db8, size 0x70, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::IEnumerable_1<::StringW>* EnumerateEnclosingNamespaces(::StringW fullTypeName);
 
   /// [Extension]
-  /// @brief Method FindUxmlNamespaceDefinitionForTypeName, addr 0x718e444, size 0x5e0, virtual false, abstract: false, final false
+  /// @brief Method FindUxmlNamespaceDefinitionForTypeName, addr 0x71756c8, size 0x5e0, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::UxmlNamespaceDefinition FindUxmlNamespaceDefinitionForTypeName(::UnityEngine::UIElements::VisualTreeAsset* vta, ::UnityEngine::UIElements::UxmlAsset* asset,
                                                                                                           ::StringW fullTypeName);
 

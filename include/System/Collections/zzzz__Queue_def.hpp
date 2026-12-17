@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Collections/Queue.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(Queue)
@@ -76,15 +76,15 @@ public:
   /// @brief Convert operator to "::System::ICloneable"
   constexpr operator ::System::ICloneable*() noexcept;
 
-  /// @brief Method Clone, addr 0x603b5cc, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Clone, addr 0x6022838, size 0x4, virtual true, abstract: false, final true
   inline ::System::Object* Clone();
 
-  /// @brief Method MoveNext, addr 0x603b5d0, size 0xcc, virtual true, abstract: false, final false
+  /// @brief Method MoveNext, addr 0x602283c, size 0xcc, virtual true, abstract: false, final false
   inline bool MoveNext();
 
   static inline ::System::Collections::Queue_QueueEnumerator* New_ctor(::System::Collections::Queue* q);
 
-  /// @brief Method Reset, addr 0x603b730, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x602299c, size 0x88, virtual true, abstract: false, final false
   inline void Reset();
 
   constexpr ::System::Object* const& __cordl_internal_get__currentElement() const;
@@ -111,10 +111,10 @@ public:
 
   constexpr void __cordl_internal_set__version(int32_t value);
 
-  /// @brief Method .ctor, addr 0x603b3fc, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6022668, size 0x38, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Queue* q);
 
-  /// @brief Method get_Current, addr 0x603b69c, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method get_Current, addr 0x6022908, size 0x94, virtual true, abstract: false, final false
   inline ::System::Object* get_Current();
 
   /// @brief Convert to "::System::Collections::IEnumerator"
@@ -245,22 +245,22 @@ public:
   /// @brief Convert operator to "::System::ICloneable"
   constexpr operator ::System::ICloneable*() noexcept;
 
-  /// @brief Method Clone, addr 0x603ae64, size 0xe4, virtual true, abstract: false, final false
+  /// @brief Method Clone, addr 0x60220d0, size 0xe4, virtual true, abstract: false, final false
   inline ::System::Object* Clone();
 
-  /// @brief Method CopyTo, addr 0x603afbc, size 0x1e0, virtual true, abstract: false, final false
+  /// @brief Method CopyTo, addr 0x6022228, size 0x1e0, virtual true, abstract: false, final false
   inline void CopyTo(::System::Array* array, int32_t index);
 
-  /// @brief Method Dequeue, addr 0x603b434, size 0xc8, virtual true, abstract: false, final false
+  /// @brief Method Dequeue, addr 0x60226a0, size 0xc8, virtual true, abstract: false, final false
   inline ::System::Object* Dequeue();
 
-  /// @brief Method Enqueue, addr 0x603b19c, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method Enqueue, addr 0x6022408, size 0xfc, virtual true, abstract: false, final false
   inline void Enqueue(::System::Object* obj);
 
-  /// @brief Method GetElement, addr 0x603b58c, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method GetElement, addr 0x60227f8, size 0x40, virtual false, abstract: false, final false
   inline ::System::Object* GetElement(int32_t i);
 
-  /// @brief Method GetEnumerator, addr 0x603b384, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method GetEnumerator, addr 0x60225f0, size 0x78, virtual true, abstract: false, final false
   inline ::System::Collections::IEnumerator* GetEnumerator();
 
   static inline ::System::Collections::Queue* New_ctor();
@@ -271,10 +271,10 @@ public:
 
   static inline ::System::Collections::Queue* New_ctor(::System::Collections::ICollection* col);
 
-  /// @brief Method Peek, addr 0x603b4fc, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method Peek, addr 0x6022768, size 0x90, virtual true, abstract: false, final false
   inline ::System::Object* Peek();
 
-  /// @brief Method SetCapacity, addr 0x603b298, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method SetCapacity, addr 0x6022504, size 0xec, virtual false, abstract: false, final false
   inline void SetCapacity(int32_t capacity);
 
   constexpr ::ArrayW<::System::Object*> const& __cordl_internal_get__array() const;
@@ -319,25 +319,25 @@ public:
 
   constexpr void __cordl_internal_set__version(int32_t value);
 
-  /// @brief Method .ctor, addr 0x603aa10, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6021c7c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x603abd0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6021e3c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t capacity);
 
-  /// @brief Method .ctor, addr 0x603aa1c, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6021c88, size 0x1b4, virtual false, abstract: false, final false
   inline void _ctor(int32_t capacity, float_t growFactor);
 
-  /// @brief Method .ctor, addr 0x603abd8, size 0x284, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6021e44, size 0x284, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::ICollection* col);
 
-  /// @brief Method get_Count, addr 0x603ae5c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Count, addr 0x60220c8, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_Count();
 
-  /// @brief Method get_IsSynchronized, addr 0x603af48, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsSynchronized, addr 0x60221b4, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsSynchronized();
 
-  /// @brief Method get_SyncRoot, addr 0x603af50, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method get_SyncRoot, addr 0x60221bc, size 0x6c, virtual true, abstract: false, final false
   inline ::System::Object* get_SyncRoot();
 
   /// @brief Convert to "::System::Collections::ICollection"

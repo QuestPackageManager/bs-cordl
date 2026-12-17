@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Reflection/Emit/PropertyBuilder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Reflection/zzzz__PropertyInfo_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(PropertyBuilder)
 namespace System::Globalization {
 class CultureInfo;
@@ -54,48 +54,48 @@ public:
 
   __declspec(property(get = get_ReflectedType)) ::System::Type* ReflectedType;
 
-  /// @brief Method GetCustomAttributes, addr 0x5fe8178, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method GetCustomAttributes, addr 0x5fcf3e4, size 0x38, virtual true, abstract: false, final false
   inline ::ArrayW<::System::Object*> GetCustomAttributes(::System::Type* attributeType, bool inherit);
 
-  /// @brief Method GetCustomAttributes, addr 0x5fe8140, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method GetCustomAttributes, addr 0x5fcf3ac, size 0x38, virtual true, abstract: false, final false
   inline ::ArrayW<::System::Object*> GetCustomAttributes(bool inherit);
 
-  /// @brief Method GetGetMethod, addr 0x5fe81b0, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method GetGetMethod, addr 0x5fcf41c, size 0x38, virtual true, abstract: false, final false
   inline ::System::Reflection::MethodInfo* GetGetMethod(bool nonPublic);
 
-  /// @brief Method GetIndexParameters, addr 0x5fe81e8, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method GetIndexParameters, addr 0x5fcf454, size 0x38, virtual true, abstract: false, final false
   inline ::ArrayW<::System::Reflection::ParameterInfo*> GetIndexParameters();
 
-  /// @brief Method GetSetMethod, addr 0x5fe8220, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method GetSetMethod, addr 0x5fcf48c, size 0x38, virtual true, abstract: false, final false
   inline ::System::Reflection::MethodInfo* GetSetMethod(bool nonPublic);
 
-  /// @brief Method GetValue, addr 0x5fe8258, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x5fcf4c4, size 0x38, virtual true, abstract: false, final false
   inline ::System::Object* GetValue(::System::Object* obj, ::System::Reflection::BindingFlags invokeAttr, ::System::Reflection::Binder* binder, ::ArrayW<::System::Object*> index,
                                     ::System::Globalization::CultureInfo* culture);
 
-  /// @brief Method IsDefined, addr 0x5fe8290, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method IsDefined, addr 0x5fcf4fc, size 0x38, virtual true, abstract: false, final false
   inline bool IsDefined(::System::Type* attributeType, bool inherit);
 
-  /// @brief Method SetValue, addr 0x5fe82c8, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x5fcf534, size 0x38, virtual true, abstract: false, final false
   inline void SetValue(::System::Object* obj, ::System::Object* value, ::System::Reflection::BindingFlags invokeAttr, ::System::Reflection::Binder* binder, ::ArrayW<::System::Object*> index,
                        ::System::Globalization::CultureInfo* culture);
 
-  /// @brief Method get_CanRead, addr 0x5fe7ff0, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method get_CanRead, addr 0x5fcf25c, size 0x38, virtual true, abstract: false, final false
   inline bool get_CanRead();
 
-  /// @brief Method get_CanWrite, addr 0x5fe8028, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method get_CanWrite, addr 0x5fcf294, size 0x38, virtual true, abstract: false, final false
   inline bool get_CanWrite();
 
-  /// @brief Method get_DeclaringType, addr 0x5fe8060, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method get_DeclaringType, addr 0x5fcf2cc, size 0x38, virtual true, abstract: false, final false
   inline ::System::Type* get_DeclaringType();
 
-  /// @brief Method get_Name, addr 0x5fe8098, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x5fcf304, size 0x38, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_PropertyType, addr 0x5fe80d0, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method get_PropertyType, addr 0x5fcf33c, size 0x38, virtual true, abstract: false, final false
   inline ::System::Type* get_PropertyType();
 
-  /// @brief Method get_ReflectedType, addr 0x5fe8108, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method get_ReflectedType, addr 0x5fcf374, size 0x38, virtual true, abstract: false, final false
   inline ::System::Type* get_ReflectedType();
 
 protected:

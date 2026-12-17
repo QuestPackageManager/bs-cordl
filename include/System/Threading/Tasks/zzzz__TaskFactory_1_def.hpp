@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Threading/Tasks/TaskFactory_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Threading/Tasks/zzzz__TaskContinuationOptions_def.hpp"

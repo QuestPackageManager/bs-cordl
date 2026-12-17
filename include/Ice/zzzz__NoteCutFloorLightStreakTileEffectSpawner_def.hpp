@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Ice/NoteCutFloorLightStreakTileEffectSpawner.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Color_def.hpp"
@@ -53,15 +53,15 @@ public:
 
   __declspec(property(get = get_spawnColor, put = set_spawnColor)) ::UnityEngine::Color spawnColor;
 
-  /// @brief Method HandleNoteWasCut, addr 0x3533c30, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method HandleNoteWasCut, addr 0x3527438, size 0x64, virtual false, abstract: false, final false
   inline void HandleNoteWasCut(::GlobalNamespace::NoteController* noteController, /* [IsReadOnly] */ ::by_ref<::GlobalNamespace::NoteCutInfo const> noteCutInfo);
 
   static inline ::Ice::NoteCutFloorLightStreakTileEffectSpawner* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x3533b98, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x35273a0, size 0x98, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x3533b08, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x3527310, size 0x90, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::GlobalNamespace::BeatmapObjectManager* const& __cordl_internal_get__beatmapObjectManager() const;
@@ -88,13 +88,13 @@ public:
 
   constexpr void __cordl_internal_set__spawnColor(::UnityEngine::Color value);
 
-  /// @brief Method .ctor, addr 0x3533c94, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x352749c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_spawnColor, addr 0x3533afc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_spawnColor, addr 0x3527304, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_spawnColor();
 
-  /// @brief Method set_spawnColor, addr 0x3533af0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_spawnColor, addr 0x35272f8, size 0xc, virtual false, abstract: false, final false
   inline void set_spawnColor(::UnityEngine::Color value);
 
 protected:
@@ -112,7 +112,7 @@ public:
   NoteCutFloorLightStreakTileEffectSpawner(NoteCutFloorLightStreakTileEffectSpawner const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24109 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24025 };
 
   /// [SerializeField]
   /// @brief Field _floorLightStreakTileEffect, offset: 0x20, size: 0x8, def value: None

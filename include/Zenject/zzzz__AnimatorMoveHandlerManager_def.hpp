@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Zenject/AnimatorMoveHandlerManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(AnimatorMoveHandlerManager)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -36,12 +36,12 @@ public:
   __declspec(property(get = __cordl_internal_get__handlers, put = __cordl_internal_set__handlers)) ::System::Collections::Generic::List_1<::Zenject::IAnimatorMoveHandler*>* _handlers;
 
   /// [Inject]
-  /// @brief Method Construct, addr 0x7368b5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Construct, addr 0x734fde4, size 0x8, virtual false, abstract: false, final false
   inline void Construct(/* [Inject(Source = (Zenject.InjectSources)1)] */ ::System::Collections::Generic::List_1<::Zenject::IAnimatorMoveHandler*>* handlers);
 
   static inline ::Zenject::AnimatorMoveHandlerManager* New_ctor();
 
-  /// @brief Method OnAnimatorMove, addr 0x7368b64, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method OnAnimatorMove, addr 0x734fdec, size 0x170, virtual false, abstract: false, final false
   inline void OnAnimatorMove();
 
   constexpr ::System::Collections::Generic::List_1<::Zenject::IAnimatorMoveHandler*>* const& __cordl_internal_get__handlers() const;
@@ -51,13 +51,13 @@ public:
   constexpr void __cordl_internal_set__handlers(::System::Collections::Generic::List_1<::Zenject::IAnimatorMoveHandler*>* value);
 
   /// [Preserve]
-  /// @brief Method __zenCreateInjectTypeInfo, addr 0x7368dc4, size 0x2d8, virtual false, abstract: false, final false
+  /// @brief Method __zenCreateInjectTypeInfo, addr 0x735004c, size 0x2d8, virtual false, abstract: false, final false
   static inline ::Zenject::InjectTypeInfo* __zenCreateInjectTypeInfo();
 
-  /// @brief Method __zenInjectMethod0, addr 0x7368cd8, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method __zenInjectMethod0, addr 0x734ff60, size 0xec, virtual false, abstract: false, final false
   static inline void __zenInjectMethod0(::System::Object* P_0, ::ArrayW<::System::Object*> P_1);
 
-  /// @brief Method .ctor, addr 0x7368cd4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x734ff5c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -75,7 +75,7 @@ public:
   AnimatorMoveHandlerManager(AnimatorMoveHandlerManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15679 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15677 };
 
   /// @brief Field _handlers, offset: 0x20, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<::Zenject::IAnimatorMoveHandler*>* ____handlers;

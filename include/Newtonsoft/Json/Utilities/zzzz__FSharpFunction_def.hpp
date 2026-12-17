@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Utilities/FSharpFunction.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(FSharpFunction)
 namespace Newtonsoft::Json::Utilities {
 template <typename T, typename TResult> class MethodCall_2;
@@ -35,7 +35,7 @@ public:
   __declspec(property(get = __cordl_internal_get__invoker, put = __cordl_internal_set__invoker)) ::Newtonsoft::Json::Utilities::MethodCall_2<::System::Object*, ::System::Object*>* _invoker;
 
   /// [NullableContext(1)]
-  /// @brief Method Invoke, addr 0x617e2e0, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method Invoke, addr 0x616554c, size 0x2c, virtual false, abstract: false, final false
   inline ::System::Object* Invoke(/* [ParamArray] */ ::ArrayW<::System::Object*> args);
 
   static inline ::Newtonsoft::Json::Utilities::FSharpFunction* New_ctor(::System::Object* instance,
@@ -53,7 +53,7 @@ public:
 
   constexpr void __cordl_internal_set__invoker(::Newtonsoft::Json::Utilities::MethodCall_2<::System::Object*, ::System::Object*>* value);
 
-  /// @brief Method .ctor, addr 0x617e2d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6165544, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* instance, /* [Nullable(new[] { 1, 2, 1 })] */ ::Newtonsoft::Json::Utilities::MethodCall_2<::System::Object*, ::System::Object*>* invoker);
 
 protected:
@@ -71,7 +71,7 @@ public:
   FSharpFunction(FSharpFunction const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13665 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13663 };
 
   /// @brief Field _instance, offset: 0x10, size: 0x8, def value: None
   ::System::Object* ____instance;

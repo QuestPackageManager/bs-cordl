@@ -14,7 +14,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::System::Type*, ::System::Type*, ::System::Func_1<::System::Delegate*>*)>(
     &::UnityEngine::UIElements::ConverterGroups_Unsafe::LazyRegisterGlobal)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x70c6128;
+  constexpr static std::size_t addrs = 0x70ad3ac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -54,7 +54,7 @@ template <typename TSource, typename TDestination> inline bool UnityEngine::UIEl
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::ConverterGroups*>(),
                           { "TryConvert", { ::i2c::class_of<TSource>(), ::i2c::class_of<TDestination>() }, { ::i2c::type_of<::by_ref<TSource>>(), ::i2c::type_of<::by_ref<TDestination>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TDestination>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TDestination>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, source, destination);
 }
 // Ctor Parameters []

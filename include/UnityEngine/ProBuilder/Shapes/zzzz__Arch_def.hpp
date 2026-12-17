@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/Shapes/Arch.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/ProBuilder/Shapes/zzzz__Shape_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(Arch)
@@ -56,18 +56,18 @@ public:
   /// @brief Field m_Thickness, offset 0x10, size 0x4
   __declspec(property(get = __cordl_internal_get_m_Thickness, put = __cordl_internal_set_m_Thickness)) float_t m_Thickness;
 
-  /// @brief Method CopyShape, addr 0x6b54ce8, size 0xa0, virtual true, abstract: false, final false
+  /// @brief Method CopyShape, addr 0x6b3bf60, size 0xa0, virtual true, abstract: false, final false
   inline void CopyShape(::UnityEngine::ProBuilder::Shapes::Shape* shape);
 
-  /// @brief Method GetFace, addr 0x6b54d88, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method GetFace, addr 0x6b3c000, size 0xc8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Vector3> GetFace(::UnityEngine::Vector2 vertex1, ::UnityEngine::Vector2 vertex2, float_t depth);
 
   static inline ::UnityEngine::ProBuilder::Shapes::Arch* New_ctor();
 
-  /// @brief Method RebuildMesh, addr 0x6b54e50, size 0xc24, virtual true, abstract: false, final false
+  /// @brief Method RebuildMesh, addr 0x6b3c0c8, size 0xc24, virtual true, abstract: false, final false
   inline ::UnityEngine::Bounds RebuildMesh(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::UnityEngine::Vector3 size, ::UnityEngine::Quaternion rotation);
 
-  /// @brief Method SetParametersToBuiltInShape, addr 0x6b54cc8, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method SetParametersToBuiltInShape, addr 0x6b3bf40, size 0x20, virtual true, abstract: false, final false
   inline void SetParametersToBuiltInShape();
 
   constexpr float_t const& __cordl_internal_get_m_ArchDegrees() const;
@@ -100,7 +100,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Thickness(float_t value);
 
-  /// @brief Method .ctor, addr 0x6b55a74, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b3ccec, size 0x24, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -118,7 +118,7 @@ public:
   Arch(Arch const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17400 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17398 };
 
   /// [Min(0.01)]
   /// [SerializeField]

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/AABBExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -27,11 +27,11 @@ class CORDL_TYPE AABBExtensions : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method ToAABB, addr 0x6c77434, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method ToAABB, addr 0x6c5e6ac, size 0x14, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::AABB ToAABB(::UnityEngine::Bounds bounds);
 
   /// [Extension]
-  /// @brief Method ToBounds, addr 0x6c77448, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method ToBounds, addr 0x6c5e6c0, size 0x68, virtual false, abstract: false, final false
   static inline ::UnityEngine::Bounds ToBounds(::UnityEngine::Rendering::AABB aabb);
 
 protected:
@@ -49,7 +49,7 @@ public:
   AABBExtensions(AABBExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18146 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18144 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

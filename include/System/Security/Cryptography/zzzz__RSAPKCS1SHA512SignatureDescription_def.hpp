@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/RSAPKCS1SHA512SignatureDescription.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/zzzz__RSAPKCS1SignatureDescription_def.hpp"
@@ -21,7 +21,7 @@ public:
   // Declarations
   static inline ::System::Security::Cryptography::RSAPKCS1SHA512SignatureDescription* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5f5b93c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f42ba8, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

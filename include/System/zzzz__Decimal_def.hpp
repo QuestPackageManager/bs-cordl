@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Decimal.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -186,7 +186,7 @@ namespace System {
 struct CORDL_TYPE DecCalc_Decimal_PowerOvfl {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x60ff234, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60e64a0, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(uint32_t hi, uint32_t mid, uint32_t lo);
 
   // Ctor Parameters []
@@ -274,16 +274,16 @@ public:
 
   constexpr void __cordl_internal_set_ulo64LE(uint64_t value);
 
-  /// @brief Method get_High64, addr 0x60fd7fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_High64, addr 0x60e4a68, size 0x8, virtual false, abstract: false, final false
   inline uint64_t get_High64();
 
-  /// @brief Method get_Low64, addr 0x60fd80c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Low64, addr 0x60e4a78, size 0x8, virtual false, abstract: false, final false
   inline uint64_t get_Low64();
 
-  /// @brief Method set_High64, addr 0x60fd804, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_High64, addr 0x60e4a70, size 0x8, virtual false, abstract: false, final false
   inline void set_High64(uint64_t value);
 
-  /// @brief Method set_Low64, addr 0x60fd814, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Low64, addr 0x60e4a80, size 0x8, virtual false, abstract: false, final false
   inline void set_Low64(uint64_t value);
 
   // Ctor Parameters []
@@ -448,16 +448,16 @@ public:
 
   constexpr void __cordl_internal_set_ulo64LE(uint64_t value);
 
-  /// @brief Method get_High64, addr 0x60fdcf0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_High64, addr 0x60e4f5c, size 0x8, virtual false, abstract: false, final false
   inline uint64_t get_High64();
 
-  /// @brief Method get_Low64, addr 0x60fdcf8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Low64, addr 0x60e4f64, size 0x8, virtual false, abstract: false, final false
   inline uint64_t get_Low64();
 
-  /// @brief Method set_High64, addr 0x60ff008, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_High64, addr 0x60e6274, size 0x8, virtual false, abstract: false, final false
   inline void set_High64(uint64_t value);
 
-  /// @brief Method set_Low64, addr 0x60fdd00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Low64, addr 0x60e4f6c, size 0x8, virtual false, abstract: false, final false
   inline void set_Low64(uint64_t value);
 
   // Ctor Parameters []
@@ -665,16 +665,16 @@ public:
 
   constexpr void __cordl_internal_set_umid64LE(uint64_t value);
 
-  /// @brief Method get_Low64, addr 0x60fee24, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Low64, addr 0x60e6090, size 0x8, virtual false, abstract: false, final false
   inline uint64_t get_Low64();
 
-  /// @brief Method set_High64, addr 0x60ff000, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_High64, addr 0x60e626c, size 0x8, virtual false, abstract: false, final false
   inline void set_High64(uint64_t value);
 
-  /// @brief Method set_Low64, addr 0x60fee14, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Low64, addr 0x60e6080, size 0x8, virtual false, abstract: false, final false
   inline void set_Low64(uint64_t value);
 
-  /// @brief Method set_Mid64, addr 0x60fee1c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Mid64, addr 0x60e6088, size 0x8, virtual false, abstract: false, final false
   inline void set_Mid64(uint64_t value);
 
   // Ctor Parameters []
@@ -886,91 +886,91 @@ public:
   /// @brief Field umid, offset 0xc, size 0x4
   __declspec(property(get = __cordl_internal_get_umid, put = __cordl_internal_set_umid)) uint32_t umid;
 
-  /// @brief Method Add32To96, addr 0x60febf0, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method Add32To96, addr 0x60e5e5c, size 0x30, virtual false, abstract: false, final false
   static inline bool Add32To96(::by_ref<::System::DecCalc_Decimal_Buf12> bufNum, uint32_t value);
 
-  /// @brief Method DecAddSub, addr 0x60f8ba8, size 0x6cc, virtual false, abstract: false, final false
+  /// @brief Method DecAddSub, addr 0x60dfe14, size 0x6cc, virtual false, abstract: false, final false
   static inline void DecAddSub(::by_ref<::System::Decimal_DecCalc> d1, ::by_ref<::System::Decimal_DecCalc> d2, bool sign);
 
-  /// @brief Method DecDivMod1E9, addr 0x60f7e3c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method DecDivMod1E9, addr 0x60df0a8, size 0x5c, virtual false, abstract: false, final false
   static inline uint32_t DecDivMod1E9(::by_ref<::System::Decimal_DecCalc> value);
 
-  /// @brief Method Div128By96, addr 0x60fdbdc, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method Div128By96, addr 0x60e4e48, size 0x114, virtual false, abstract: false, final false
   static inline uint32_t Div128By96(::by_ref<::System::DecCalc_Decimal_Buf16> bufNum, ::by_ref<::System::DecCalc_Decimal_Buf12> bufDen);
 
-  /// @brief Method Div96By32, addr 0x60fd79c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method Div96By32, addr 0x60e4a08, size 0x60, virtual false, abstract: false, final false
   static inline uint32_t Div96By32(::by_ref<::System::DecCalc_Decimal_Buf12> bufNum, uint32_t den);
 
-  /// @brief Method Div96By64, addr 0x60fdadc, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method Div96By64, addr 0x60e4d48, size 0x100, virtual false, abstract: false, final false
   static inline uint32_t Div96By64(::by_ref<::System::DecCalc_Decimal_Buf12> bufNum, uint64_t den);
 
-  /// @brief Method Div96ByConst, addr 0x60fd81c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Div96ByConst, addr 0x60e4a88, size 0x3c, virtual false, abstract: false, final false
   static inline bool Div96ByConst(::by_ref<uint64_t> high64, ::by_ref<uint32_t> low, uint32_t pow);
 
-  /// @brief Method DivByConst, addr 0x60fea10, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method DivByConst, addr 0x60e5c7c, size 0x50, virtual false, abstract: false, final false
   static inline uint32_t DivByConst(uint32_t* result, uint32_t hiRes, ::by_ref<uint32_t> quotient, ::by_ref<uint32_t> remainder, uint32_t power);
 
-  /// @brief Method GetExponent, addr 0x60fd65c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GetExponent, addr 0x60e48c8, size 0xc, virtual false, abstract: false, final false
   static inline uint32_t GetExponent(double_t d);
 
-  /// @brief Method GetExponent, addr 0x60fd650, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GetExponent, addr 0x60e48bc, size 0xc, virtual false, abstract: false, final false
   static inline uint32_t GetExponent(float_t f);
 
-  /// @brief Method GetHashCode, addr 0x60fa0a4, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x60e1310, size 0x14c, virtual false, abstract: false, final false
   static inline int32_t GetHashCode(/* [IsReadOnly] */ ::by_ref<::System::Decimal const> d);
 
-  /// @brief Method IncreaseScale, addr 0x60fdd08, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method IncreaseScale, addr 0x60e4f74, size 0x8c, virtual false, abstract: false, final false
   static inline uint32_t IncreaseScale(::by_ref<::System::DecCalc_Decimal_Buf12> bufNum, uint32_t power);
 
-  /// @brief Method IncreaseScale64, addr 0x60fdd94, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method IncreaseScale64, addr 0x60e5000, size 0x7c, virtual false, abstract: false, final false
   static inline void IncreaseScale64(::by_ref<::System::DecCalc_Decimal_Buf12> bufNum, uint32_t power);
 
-  /// @brief Method InternalRound, addr 0x60fb148, size 0x2f8, virtual false, abstract: false, final false
+  /// @brief Method InternalRound, addr 0x60e23b4, size 0x2f8, virtual false, abstract: false, final false
   static inline void InternalRound(::by_ref<::System::Decimal_DecCalc> d, uint32_t scale, ::System::DecCalc_Decimal_RoundingMode mode);
 
-  /// @brief Method LeadingZeroCount, addr 0x60fea60, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method LeadingZeroCount, addr 0x60e5ccc, size 0x64, virtual false, abstract: false, final false
   static inline int32_t LeadingZeroCount(uint32_t value);
 
-  /// @brief Method OverflowUnscale, addr 0x60feac4, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method OverflowUnscale, addr 0x60e5d30, size 0x12c, virtual false, abstract: false, final false
   static inline int32_t OverflowUnscale(::by_ref<::System::DecCalc_Decimal_Buf12> bufQuo, int32_t scale, bool sticky);
 
-  /// @brief Method ScaleResult, addr 0x60fde10, size 0xc00, virtual false, abstract: false, final false
+  /// @brief Method ScaleResult, addr 0x60e507c, size 0xc00, virtual false, abstract: false, final false
   static inline int32_t ScaleResult(::System::DecCalc_Decimal_Buf24* bufRes, uint32_t hiRes, int32_t scale);
 
-  /// @brief Method SearchScale, addr 0x60fec20, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method SearchScale, addr 0x60e5e8c, size 0x1f4, virtual false, abstract: false, final false
   static inline int32_t SearchScale(::by_ref<::System::DecCalc_Decimal_Buf12> bufQuo, int32_t scale);
 
-  /// @brief Method UInt32x32To64, addr 0x60fd668, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method UInt32x32To64, addr 0x60e48d4, size 0x8, virtual false, abstract: false, final false
   static inline uint64_t UInt32x32To64(uint32_t a, uint32_t b);
 
-  /// @brief Method UInt64x64To128, addr 0x60fd670, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method UInt64x64To128, addr 0x60e48dc, size 0x12c, virtual false, abstract: false, final false
   static inline void UInt64x64To128(uint64_t a, uint64_t b, ::by_ref<::System::Decimal_DecCalc> result);
 
-  /// @brief Method Unscale, addr 0x60fd858, size 0x284, virtual false, abstract: false, final false
+  /// @brief Method Unscale, addr 0x60e4ac4, size 0x284, virtual false, abstract: false, final false
   static inline void Unscale(::by_ref<uint32_t> low, ::by_ref<uint64_t> high64, ::by_ref<int32_t> scale);
 
-  /// @brief Method VarDecCmp, addr 0x60f9300, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method VarDecCmp, addr 0x60e056c, size 0x148, virtual false, abstract: false, final false
   static inline int32_t VarDecCmp(/* [IsReadOnly] */ ::by_ref<::System::Decimal const> d1, /* [IsReadOnly] */ ::by_ref<::System::Decimal const> d2);
 
-  /// @brief Method VarDecCmpSub, addr 0x60fee2c, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method VarDecCmpSub, addr 0x60e6098, size 0x1d4, virtual false, abstract: false, final false
   static inline int32_t VarDecCmpSub(/* [IsReadOnly] */ ::by_ref<::System::Decimal const> d1, /* [IsReadOnly] */ ::by_ref<::System::Decimal const> d2);
 
-  /// @brief Method VarDecDiv, addr 0x60f96bc, size 0x81c, virtual false, abstract: false, final false
+  /// @brief Method VarDecDiv, addr 0x60e0928, size 0x81c, virtual false, abstract: false, final false
   static inline void VarDecDiv(::by_ref<::System::Decimal_DecCalc> d1, ::by_ref<::System::Decimal_DecCalc> d2);
 
-  /// @brief Method VarDecFromR4, addr 0x60f7f74, size 0x408, virtual false, abstract: false, final false
+  /// @brief Method VarDecFromR4, addr 0x60df1e0, size 0x408, virtual false, abstract: false, final false
   static inline void VarDecFromR4(float_t input, ::by_ref<::System::Decimal_DecCalc> result);
 
-  /// @brief Method VarDecFromR8, addr 0x60f840c, size 0x414, virtual false, abstract: false, final false
+  /// @brief Method VarDecFromR8, addr 0x60df678, size 0x414, virtual false, abstract: false, final false
   static inline void VarDecFromR8(double_t input, ::by_ref<::System::Decimal_DecCalc> result);
 
-  /// @brief Method VarDecMul, addr 0x60fa9d8, size 0x500, virtual false, abstract: false, final false
+  /// @brief Method VarDecMul, addr 0x60e1c44, size 0x500, virtual false, abstract: false, final false
   static inline void VarDecMul(::by_ref<::System::Decimal_DecCalc> d1, ::by_ref<::System::Decimal_DecCalc> d2);
 
-  /// @brief Method VarR4FromDec, addr 0x60fc31c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method VarR4FromDec, addr 0x60e3588, size 0x60, virtual false, abstract: false, final false
   static inline float_t VarR4FromDec(/* [IsReadOnly] */ ::by_ref<::System::Decimal const> value);
 
-  /// @brief Method VarR8FromDec, addr 0x60fbc94, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method VarR8FromDec, addr 0x60e2f00, size 0x110, virtual false, abstract: false, final false
   static inline double_t VarR8FromDec(/* [IsReadOnly] */ ::by_ref<::System::Decimal const> value);
 
   constexpr uint32_t const& __cordl_internal_get_uflags() const;
@@ -1011,19 +1011,19 @@ public:
 
   static inline ::ArrayW<uint64_t> getStaticF_s_ulongPowers10();
 
-  /// @brief Method get_High, addr 0x60fd604, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_High, addr 0x60e4870, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_High();
 
-  /// @brief Method get_IsNegative, addr 0x60fd634, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_IsNegative, addr 0x60e48a0, size 0xc, virtual false, abstract: false, final false
   inline bool get_IsNegative();
 
-  /// @brief Method get_Low, addr 0x60fd614, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Low, addr 0x60e4880, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_Low();
 
-  /// @brief Method get_Low64, addr 0x60fd640, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Low64, addr 0x60e48ac, size 0x8, virtual false, abstract: false, final false
   inline uint64_t get_Low64();
 
-  /// @brief Method get_Mid, addr 0x60fd624, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Mid, addr 0x60e4890, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_Mid();
 
   static inline void setStaticF_PowerOvflValues(::ArrayW<::System::DecCalc_Decimal_PowerOvfl> value);
@@ -1034,16 +1034,16 @@ public:
 
   static inline void setStaticF_s_ulongPowers10(::ArrayW<uint64_t> value);
 
-  /// @brief Method set_High, addr 0x60fd60c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_High, addr 0x60e4878, size 0x8, virtual false, abstract: false, final false
   inline void set_High(uint32_t value);
 
-  /// @brief Method set_Low, addr 0x60fd61c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Low, addr 0x60e4888, size 0x8, virtual false, abstract: false, final false
   inline void set_Low(uint32_t value);
 
-  /// @brief Method set_Low64, addr 0x60fd648, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Low64, addr 0x60e48b4, size 0x8, virtual false, abstract: false, final false
   inline void set_Low64(uint64_t value);
 
-  /// @brief Method set_Mid, addr 0x60fd62c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Mid, addr 0x60e4898, size 0x8, virtual false, abstract: false, final false
   inline void set_Mid(uint32_t value);
 
   // Ctor Parameters []
@@ -1216,173 +1216,173 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::IDeserializationCallback"
   constexpr operator ::System::Runtime::Serialization::IDeserializationCallback*();
 
-  /// @brief Method Abs, addr 0x60f8ad8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Abs, addr 0x60dfd44, size 0x14, virtual false, abstract: false, final false
   static inline ::System::Decimal Abs(::by_ref<::System::Decimal> d);
 
-  /// @brief Method Add, addr 0x60f8aec, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x60dfd58, size 0xbc, virtual false, abstract: false, final false
   static inline ::System::Decimal Add(::System::Decimal d1, ::System::Decimal d2);
 
-  /// @brief Method AsMutable, addr 0x60f7d68, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method AsMutable, addr 0x60defd4, size 0x4, virtual false, abstract: false, final false
   static inline ::by_ref<::System::Decimal_DecCalc> AsMutable(::by_ref<::System::Decimal> d);
 
-  /// @brief Method Compare, addr 0x60f9274, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method Compare, addr 0x60e04e0, size 0x8c, virtual false, abstract: false, final false
   static inline int32_t Compare(::System::Decimal d1, ::System::Decimal d2);
 
-  /// @brief Method CompareTo, addr 0x60f9570, size 0x94, virtual true, abstract: false, final true
+  /// @brief Method CompareTo, addr 0x60e07dc, size 0x94, virtual true, abstract: false, final true
   inline int32_t CompareTo(::System::Decimal value);
 
-  /// @brief Method CompareTo, addr 0x60f9448, size 0x128, virtual true, abstract: false, final true
+  /// @brief Method CompareTo, addr 0x60e06b4, size 0x128, virtual true, abstract: false, final true
   inline int32_t CompareTo(::System::Object* value);
 
-  /// @brief Method DecDivMod1E9, addr 0x60f7d6c, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method DecDivMod1E9, addr 0x60defd8, size 0xd0, virtual false, abstract: false, final false
   static inline uint32_t DecDivMod1E9(::by_ref<::System::Decimal> value);
 
-  /// @brief Method Divide, addr 0x60f9604, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method Divide, addr 0x60e0870, size 0xb8, virtual false, abstract: false, final false
   static inline ::System::Decimal Divide(::System::Decimal d1, ::System::Decimal d2);
 
-  /// @brief Method Equals, addr 0x60f9fb0, size 0x9c, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x60e121c, size 0x9c, virtual true, abstract: false, final true
   inline bool Equals(::System::Decimal value);
 
-  /// @brief Method Equals, addr 0x60f9ed8, size 0xd8, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x60e1144, size 0xd8, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* value);
 
-  /// @brief Method GetBits, addr 0x60fa798, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method GetBits, addr 0x60e1a04, size 0xa0, virtual false, abstract: false, final false
   static inline ::ArrayW<int32_t> GetBits(::System::Decimal d);
 
-  /// @brief Method GetHashCode, addr 0x60fa04c, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x60e12b8, size 0x58, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetTypeCode, addr 0x60fcf38, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method GetTypeCode, addr 0x60e41a4, size 0x8, virtual true, abstract: false, final true
   inline ::System::TypeCode GetTypeCode();
 
-  /// @brief Method IsValid, addr 0x60f8820, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method IsValid, addr 0x60dfa8c, size 0x1c, virtual false, abstract: false, final false
   static inline bool IsValid(int32_t flags);
 
-  /// @brief Method Max, addr 0x60fa838, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method Max, addr 0x60e1aa4, size 0x74, virtual false, abstract: false, final false
   static inline ::by_ref<::System::Decimal> Max(::by_ref<::System::Decimal> d1, ::by_ref<::System::Decimal> d2);
 
-  /// @brief Method Min, addr 0x60fa8ac, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method Min, addr 0x60e1b18, size 0x74, virtual false, abstract: false, final false
   static inline ::by_ref<::System::Decimal> Min(::by_ref<::System::Decimal> d1, ::by_ref<::System::Decimal> d2);
 
-  /// @brief Method Multiply, addr 0x60fa920, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method Multiply, addr 0x60e1b8c, size 0xb8, virtual false, abstract: false, final false
   static inline ::System::Decimal Multiply(::System::Decimal d1, ::System::Decimal d2);
 
-  /// @brief Method Negate, addr 0x60faed8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Negate, addr 0x60e2144, size 0x8, virtual false, abstract: false, final false
   static inline ::System::Decimal Negate(::System::Decimal d);
 
-  /// @brief Method Parse, addr 0x60fa50c, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x60e1778, size 0xc4, virtual false, abstract: false, final false
   static inline ::System::Decimal Parse(::StringW s, ::System::IFormatProvider* provider);
 
-  /// @brief Method Parse, addr 0x60fa5d0, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x60e183c, size 0xd4, virtual false, abstract: false, final false
   static inline ::System::Decimal Parse(::StringW s, ::System::Globalization::NumberStyles style, ::System::IFormatProvider* provider);
 
-  /// @brief Method Round, addr 0x60faee0, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method Round, addr 0x60e214c, size 0x98, virtual false, abstract: false, final false
   static inline ::System::Decimal Round(::System::Decimal d, int32_t decimals);
 
-  /// @brief Method Round, addr 0x60faf78, size 0x1d0, virtual false, abstract: false, final false
+  /// @brief Method Round, addr 0x60e21e4, size 0x1d0, virtual false, abstract: false, final false
   static inline ::System::Decimal Round(::by_ref<::System::Decimal> d, int32_t decimals, ::System::MidpointRounding mode);
 
-  /// @brief Method System.IConvertible.ToBoolean, addr 0x60fcf40, size 0x64, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToBoolean, addr 0x60e41ac, size 0x64, virtual true, abstract: false, final true
   inline bool System_IConvertible_ToBoolean(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToByte, addr 0x60fd08c, size 0x64, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToByte, addr 0x60e42f8, size 0x64, virtual true, abstract: false, final true
   inline uint8_t System_IConvertible_ToByte(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToChar, addr 0x60fcfa4, size 0x84, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToChar, addr 0x60e4210, size 0x84, virtual true, abstract: false, final true
   inline char16_t System_IConvertible_ToChar(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToDateTime, addr 0x60fd41c, size 0x84, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToDateTime, addr 0x60e4688, size 0x84, virtual true, abstract: false, final true
   inline ::System::DateTime System_IConvertible_ToDateTime(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToDecimal, addr 0x60fd410, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToDecimal, addr 0x60e467c, size 0xc, virtual true, abstract: false, final true
   inline ::System::Decimal System_IConvertible_ToDecimal(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToDouble, addr 0x60fd3ac, size 0x64, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToDouble, addr 0x60e4618, size 0x64, virtual true, abstract: false, final true
   inline double_t System_IConvertible_ToDouble(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToInt16, addr 0x60fd0f0, size 0x64, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToInt16, addr 0x60e435c, size 0x64, virtual true, abstract: false, final true
   inline int16_t System_IConvertible_ToInt16(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToInt32, addr 0x60fd1b8, size 0x64, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToInt32, addr 0x60e4424, size 0x64, virtual true, abstract: false, final true
   inline int32_t System_IConvertible_ToInt32(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToInt64, addr 0x60fd280, size 0x64, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToInt64, addr 0x60e44ec, size 0x64, virtual true, abstract: false, final true
   inline int64_t System_IConvertible_ToInt64(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToSByte, addr 0x60fd028, size 0x64, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToSByte, addr 0x60e4294, size 0x64, virtual true, abstract: false, final true
   inline int8_t System_IConvertible_ToSByte(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToSingle, addr 0x60fd348, size 0x64, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToSingle, addr 0x60e45b4, size 0x64, virtual true, abstract: false, final true
   inline float_t System_IConvertible_ToSingle(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToType, addr 0x60fd4a0, size 0xd8, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToType, addr 0x60e470c, size 0xd8, virtual true, abstract: false, final true
   inline ::System::Object* System_IConvertible_ToType(::System::Type* type, ::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToUInt16, addr 0x60fd154, size 0x64, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToUInt16, addr 0x60e43c0, size 0x64, virtual true, abstract: false, final true
   inline uint16_t System_IConvertible_ToUInt16(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToUInt32, addr 0x60fd21c, size 0x64, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToUInt32, addr 0x60e4488, size 0x64, virtual true, abstract: false, final true
   inline uint32_t System_IConvertible_ToUInt32(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToUInt64, addr 0x60fd2e4, size 0x64, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToUInt64, addr 0x60e4550, size 0x64, virtual true, abstract: false, final true
   inline uint64_t System_IConvertible_ToUInt64(::System::IFormatProvider* provider);
 
-  /// @brief Method System.Runtime.Serialization.IDeserializationCallback.OnDeserialization, addr 0x60f8a10, size 0xb8, virtual true, abstract: false, final true
+  /// @brief Method System.Runtime.Serialization.IDeserializationCallback.OnDeserialization, addr 0x60dfc7c, size 0xb8, virtual true, abstract: false, final true
   inline void System_Runtime_Serialization_IDeserializationCallback_OnDeserialization(::System::Object* sender);
 
-  /// @brief Method ToByte, addr 0x60fb440, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method ToByte, addr 0x60e26ac, size 0x180, virtual false, abstract: false, final false
   static inline uint8_t ToByte(::System::Decimal value);
 
-  /// @brief Method ToDouble, addr 0x60fbc10, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method ToDouble, addr 0x60e2e7c, size 0x84, virtual false, abstract: false, final false
   static inline double_t ToDouble(::System::Decimal d);
 
-  /// @brief Method ToInt16, addr 0x60fba90, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method ToInt16, addr 0x60e2cfc, size 0x180, virtual false, abstract: false, final false
   static inline int16_t ToInt16(::System::Decimal value);
 
-  /// @brief Method ToInt32, addr 0x60fb8e0, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method ToInt32, addr 0x60e2b4c, size 0x1b0, virtual false, abstract: false, final false
   static inline int32_t ToInt32(::System::Decimal d);
 
-  /// @brief Method ToInt64, addr 0x60fbda4, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method ToInt64, addr 0x60e3010, size 0x1c0, virtual false, abstract: false, final false
   static inline int64_t ToInt64(::System::Decimal d);
 
   /// [CLSCompliant(false)]
-  /// @brief Method ToSByte, addr 0x60fb760, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method ToSByte, addr 0x60e29cc, size 0x180, virtual false, abstract: false, final false
   static inline int8_t ToSByte(::System::Decimal value);
 
-  /// @brief Method ToSingle, addr 0x60fc298, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method ToSingle, addr 0x60e3504, size 0x84, virtual false, abstract: false, final false
   static inline float_t ToSingle(::System::Decimal d);
 
-  /// @brief Method ToString, addr 0x60fa1f0, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x60e145c, size 0xb0, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method ToString, addr 0x60fa360, size 0xdc, virtual true, abstract: false, final true
+  /// @brief Method ToString, addr 0x60e15cc, size 0xdc, virtual true, abstract: false, final true
   inline ::StringW ToString(::StringW format, ::System::IFormatProvider* provider);
 
-  /// @brief Method ToString, addr 0x60fa2a0, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method ToString, addr 0x60e150c, size 0xc0, virtual true, abstract: false, final true
   inline ::StringW ToString(::System::IFormatProvider* provider);
 
   /// [CLSCompliant(false)]
-  /// @brief Method ToUInt16, addr 0x60fbf64, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method ToUInt16, addr 0x60e31d0, size 0x180, virtual false, abstract: false, final false
   static inline uint16_t ToUInt16(::System::Decimal value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method ToUInt32, addr 0x60fb5c0, size 0x1a0, virtual false, abstract: false, final false
+  /// @brief Method ToUInt32, addr 0x60e282c, size 0x1a0, virtual false, abstract: false, final false
   static inline uint32_t ToUInt32(::System::Decimal d);
 
   /// [CLSCompliant(false)]
-  /// @brief Method ToUInt64, addr 0x60fc0e4, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method ToUInt64, addr 0x60e3350, size 0x1b4, virtual false, abstract: false, final false
   static inline uint64_t ToUInt64(::System::Decimal d);
 
-  /// @brief Method Truncate, addr 0x60fc37c, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method Truncate, addr 0x60e35e8, size 0x118, virtual false, abstract: false, final false
   static inline ::System::Decimal Truncate(::System::Decimal d);
 
-  /// @brief Method Truncate, addr 0x60fc494, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method Truncate, addr 0x60e3700, size 0xa0, virtual false, abstract: false, final false
   static inline void Truncate(::by_ref<::System::Decimal> d);
 
-  /// @brief Method TryFormat, addr 0x60fa43c, size 0xd0, virtual true, abstract: false, final true
+  /// @brief Method TryFormat, addr 0x60e16a8, size 0xd0, virtual true, abstract: false, final true
   inline bool TryFormat(::System::Span_1<char16_t> destination, ::by_ref<int32_t> charsWritten, ::System::ReadOnlySpan_1<char16_t> format, ::System::IFormatProvider* provider);
 
-  /// @brief Method TryParse, addr 0x60fa6a4, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method TryParse, addr 0x60e1910, size 0xf4, virtual false, abstract: false, final false
   static inline bool TryParse(::StringW s, ::System::Globalization::NumberStyles style, ::System::IFormatProvider* provider, ::by_ref<::System::Decimal> result);
 
   constexpr int32_t const& __cordl_internal_get_flags() const;
@@ -1415,33 +1415,33 @@ public:
 
   constexpr void __cordl_internal_set_ulomidLE(uint64_t value);
 
-  /// @brief Method .ctor, addr 0x60f883c, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60dfaa8, size 0x144, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<int32_t> bits);
 
-  /// @brief Method .ctor, addr 0x60f8ac8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60dfd34, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(/* [IsReadOnly] */ ::by_ref<::System::Decimal const> d, int32_t flags);
 
-  /// @brief Method .ctor, addr 0x60f8980, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60dfbec, size 0x90, virtual false, abstract: false, final false
   inline void _ctor(int32_t lo, int32_t mid, int32_t hi, bool isNegative, uint8_t scale);
 
-  /// @brief Method .ctor, addr 0x60f837c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60df5e8, size 0x90, virtual false, abstract: false, final false
   inline void _ctor(double_t value);
 
-  /// @brief Method .ctor, addr 0x60f7ee4, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60df150, size 0x90, virtual false, abstract: false, final false
   inline void _ctor(float_t value);
 
-  /// @brief Method .ctor, addr 0x60f7e98, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60df104, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(int32_t value);
 
-  /// @brief Method .ctor, addr 0x60f7ebc, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60df128, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(int64_t value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method .ctor, addr 0x60f7eb0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60df11c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(uint32_t value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method .ctor, addr 0x60f7edc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60df148, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(uint64_t value);
 
   static inline ::System::Decimal getStaticF_MaxValue();
@@ -1454,22 +1454,22 @@ public:
 
   static inline ::System::Decimal getStaticF_Zero();
 
-  /// @brief Method get_High, addr 0x60f7cf8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_High, addr 0x60def64, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_High();
 
-  /// @brief Method get_IsNegative, addr 0x60f7d10, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_IsNegative, addr 0x60def7c, size 0xc, virtual false, abstract: false, final false
   inline bool get_IsNegative();
 
-  /// @brief Method get_Low, addr 0x60f7d00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Low, addr 0x60def6c, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_Low();
 
-  /// @brief Method get_Low64, addr 0x60f7d24, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_Low64, addr 0x60def90, size 0x44, virtual false, abstract: false, final false
   inline uint64_t get_Low64();
 
-  /// @brief Method get_Mid, addr 0x60f7d08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Mid, addr 0x60def74, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_Mid();
 
-  /// @brief Method get_Scale, addr 0x60f7d1c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Scale, addr 0x60def88, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Scale();
 
   /// @brief Convert to "::System::IComparable"
@@ -1493,93 +1493,93 @@ public:
   /// @brief Convert to "::System::Runtime::Serialization::IDeserializationCallback"
   constexpr ::System::Runtime::Serialization::IDeserializationCallback* i___System__Runtime__Serialization__IDeserializationCallback();
 
-  /// @brief Method op_Addition, addr 0x60fc8dc, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method op_Addition, addr 0x60e3b48, size 0xbc, virtual false, abstract: false, final false
   static inline ::System::Decimal op_Addition(::System::Decimal d1, ::System::Decimal d2);
 
-  /// @brief Method op_Division, addr 0x60fcb0c, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method op_Division, addr 0x60e3d78, size 0xb8, virtual false, abstract: false, final false
   static inline ::System::Decimal op_Division(::System::Decimal d1, ::System::Decimal d2);
 
-  /// @brief Method op_Equality, addr 0x60fcbc4, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x60e3e30, size 0x94, virtual false, abstract: false, final false
   static inline bool op_Equality(::System::Decimal d1, ::System::Decimal d2);
 
-  /// @brief Method op_Explicit, addr 0x60fc614, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x60e3880, size 0x44, virtual false, abstract: false, final false
   static inline ::System::Decimal op_Explicit___System__Decimal(double_t value);
 
-  /// @brief Method op_Explicit, addr 0x60fc5d0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x60e383c, size 0x44, virtual false, abstract: false, final false
   static inline ::System::Decimal op_Explicit___System__Decimal(float_t value);
 
-  /// @brief Method op_Explicit, addr 0x60fc7f8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x60e3a64, size 0x68, virtual false, abstract: false, final false
   static inline double_t op_Explicit_double_t(::System::Decimal value);
 
-  /// @brief Method op_Explicit, addr 0x60fc790, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x60e39fc, size 0x68, virtual false, abstract: false, final false
   static inline float_t op_Explicit_float_t(::System::Decimal value);
 
-  /// @brief Method op_Explicit, addr 0x60fc658, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x60e38c4, size 0x68, virtual false, abstract: false, final false
   static inline int32_t op_Explicit_int32_t(::System::Decimal value);
 
-  /// @brief Method op_Explicit, addr 0x60fc6c0, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x60e392c, size 0x68, virtual false, abstract: false, final false
   static inline int64_t op_Explicit_int64_t(::System::Decimal value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method op_Explicit, addr 0x60fc728, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x60e3994, size 0x68, virtual false, abstract: false, final false
   static inline uint64_t op_Explicit_uint64_t(::System::Decimal value);
 
-  /// @brief Method op_GreaterThan, addr 0x60fce10, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method op_GreaterThan, addr 0x60e407c, size 0x94, virtual false, abstract: false, final false
   static inline bool op_GreaterThan(::System::Decimal d1, ::System::Decimal d2);
 
-  /// @brief Method op_GreaterThanOrEqual, addr 0x60fcea4, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method op_GreaterThanOrEqual, addr 0x60e4110, size 0x94, virtual false, abstract: false, final false
   static inline bool op_GreaterThanOrEqual(::System::Decimal d1, ::System::Decimal d2);
 
-  /// @brief Method op_Implicit, addr 0x60fc57c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x60e37e8, size 0x10, virtual false, abstract: false, final false
   static inline ::System::Decimal op_Implicit___System__Decimal(char16_t value);
 
-  /// @brief Method op_Implicit, addr 0x60fc558, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x60e37c4, size 0x14, virtual false, abstract: false, final false
   static inline ::System::Decimal op_Implicit___System__Decimal(int16_t value);
 
-  /// @brief Method op_Implicit, addr 0x60fc58c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x60e37f8, size 0x14, virtual false, abstract: false, final false
   static inline ::System::Decimal op_Implicit___System__Decimal(int32_t value);
 
-  /// @brief Method op_Implicit, addr 0x60fc5b0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x60e381c, size 0x14, virtual false, abstract: false, final false
   static inline ::System::Decimal op_Implicit___System__Decimal(int64_t value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method op_Implicit, addr 0x60fc544, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x60e37b0, size 0x14, virtual false, abstract: false, final false
   static inline ::System::Decimal op_Implicit___System__Decimal(int8_t value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method op_Implicit, addr 0x60fc56c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x60e37d8, size 0x10, virtual false, abstract: false, final false
   static inline ::System::Decimal op_Implicit___System__Decimal(uint16_t value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method op_Implicit, addr 0x60fc5a0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x60e380c, size 0x10, virtual false, abstract: false, final false
   static inline ::System::Decimal op_Implicit___System__Decimal(uint32_t value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method op_Implicit, addr 0x60fc5c4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x60e3830, size 0xc, virtual false, abstract: false, final false
   static inline ::System::Decimal op_Implicit___System__Decimal(uint64_t value);
 
-  /// @brief Method op_Implicit, addr 0x60fc534, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x60e37a0, size 0x10, virtual false, abstract: false, final false
   static inline ::System::Decimal op_Implicit___System__Decimal(uint8_t value);
 
-  /// @brief Method op_Increment, addr 0x60fc868, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method op_Increment, addr 0x60e3ad4, size 0x74, virtual false, abstract: false, final false
   static inline ::System::Decimal op_Increment(::System::Decimal d);
 
-  /// @brief Method op_Inequality, addr 0x60fcc58, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x60e3ec4, size 0x94, virtual false, abstract: false, final false
   static inline bool op_Inequality(::System::Decimal d1, ::System::Decimal d2);
 
-  /// @brief Method op_LessThan, addr 0x60fccec, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method op_LessThan, addr 0x60e3f58, size 0x90, virtual false, abstract: false, final false
   static inline bool op_LessThan(::System::Decimal d1, ::System::Decimal d2);
 
-  /// @brief Method op_LessThanOrEqual, addr 0x60fcd7c, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method op_LessThanOrEqual, addr 0x60e3fe8, size 0x94, virtual false, abstract: false, final false
   static inline bool op_LessThanOrEqual(::System::Decimal d1, ::System::Decimal d2);
 
-  /// @brief Method op_Multiply, addr 0x60fca54, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method op_Multiply, addr 0x60e3cc0, size 0xb8, virtual false, abstract: false, final false
   static inline ::System::Decimal op_Multiply(::System::Decimal d1, ::System::Decimal d2);
 
-  /// @brief Method op_Subtraction, addr 0x60fc998, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method op_Subtraction, addr 0x60e3c04, size 0xbc, virtual false, abstract: false, final false
   static inline ::System::Decimal op_Subtraction(::System::Decimal d1, ::System::Decimal d2);
 
-  /// @brief Method op_UnaryNegation, addr 0x60fc860, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method op_UnaryNegation, addr 0x60e3acc, size 0x8, virtual false, abstract: false, final false
   static inline ::System::Decimal op_UnaryNegation(::System::Decimal d);
 
   static inline void setStaticF_MaxValue(::System::Decimal value);

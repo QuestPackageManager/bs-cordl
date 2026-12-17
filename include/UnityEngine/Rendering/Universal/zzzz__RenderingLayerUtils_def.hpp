@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/RenderingLayerUtils.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -90,7 +90,7 @@ public:
   static ::UnityEngine::Rendering::Universal::RenderingLayerUtils_Event const Opaque;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13191 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13189 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -153,7 +153,7 @@ public:
   static ::UnityEngine::Rendering::Universal::RenderingLayerUtils_MaskSize const Bits8;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13192 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13190 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -180,46 +180,46 @@ public:
 
   using MaskSize = ::UnityEngine::Rendering::Universal::RenderingLayerUtils_MaskSize;
 
-  /// @brief Method Combine, addr 0x6d28d08, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Combine, addr 0x6d0ff80, size 0xc, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::Universal::RenderingLayerUtils_Event Combine(::UnityEngine::Rendering::Universal::RenderingLayerUtils_Event a,
                                                                                        ::UnityEngine::Rendering::Universal::RenderingLayerUtils_Event b);
 
-  /// @brief Method Combine, addr 0x6d29040, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Combine, addr 0x6d102b8, size 0xc, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::Universal::RenderingLayerUtils_MaskSize Combine(::UnityEngine::Rendering::Universal::RenderingLayerUtils_MaskSize a,
                                                                                           ::UnityEngine::Rendering::Universal::RenderingLayerUtils_MaskSize b);
 
-  /// @brief Method CombineRendererEvents, addr 0x6d28ce0, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method CombineRendererEvents, addr 0x6d0ff58, size 0x28, virtual false, abstract: false, final false
   static inline void CombineRendererEvents(bool isDeferred, int32_t msaaSampleCount, ::UnityEngine::Rendering::Universal::RenderingLayerUtils_Event rendererEvent,
                                            ::by_ref<::UnityEngine::Rendering::Universal::RenderingLayerUtils_Event> combinedEvent);
 
-  /// @brief Method GetBits, addr 0x6d291d4, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method GetBits, addr 0x6d1044c, size 0x4c, virtual false, abstract: false, final false
   static inline int32_t GetBits(::UnityEngine::Rendering::Universal::RenderingLayerUtils_MaskSize maskSize);
 
-  /// @brief Method GetFormat, addr 0x6d29220, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method GetFormat, addr 0x6d10498, size 0x50, virtual false, abstract: false, final false
   static inline ::UnityEngine::Experimental::Rendering::GraphicsFormat GetFormat(::UnityEngine::Rendering::Universal::RenderingLayerUtils_MaskSize maskSize);
 
-  /// @brief Method GetMaskSize, addr 0x6d2904c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method GetMaskSize, addr 0x6d102c4, size 0x34, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::Universal::RenderingLayerUtils_MaskSize GetMaskSize(int32_t bits);
 
-  /// @brief Method RequireRenderingLayers, addr 0x6d28d84, size 0x2bc, virtual false, abstract: false, final false
+  /// @brief Method RequireRenderingLayers, addr 0x6d0fffc, size 0x2bc, virtual false, abstract: false, final false
   static inline bool RequireRenderingLayers(::System::Collections::Generic::List_1<::UnityW<::UnityEngine::Rendering::Universal::ScriptableRendererFeature>>* rendererFeatures,
                                             ::UnityEngine::Rendering::Universal::RenderingMode renderingMode, bool accurateGbufferNormals, int32_t msaaSampleCount,
                                             ::by_ref<::UnityEngine::Rendering::Universal::RenderingLayerUtils_Event> combinedEvent,
                                             ::by_ref<::UnityEngine::Rendering::Universal::RenderingLayerUtils_MaskSize> combinedMaskSize);
 
-  /// @brief Method RequireRenderingLayers, addr 0x6d28d14, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method RequireRenderingLayers, addr 0x6d0ff8c, size 0x70, virtual false, abstract: false, final false
   static inline bool RequireRenderingLayers(::UnityEngine::Rendering::Universal::UniversalRenderer* universalRenderer,
                                             ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::Rendering::Universal::ScriptableRendererFeature>>* rendererFeatures, int32_t msaaSampleCount,
                                             ::by_ref<::UnityEngine::Rendering::Universal::RenderingLayerUtils_Event> combinedEvent,
                                             ::by_ref<::UnityEngine::Rendering::Universal::RenderingLayerUtils_MaskSize> combinedMaskSize);
 
-  /// @brief Method SetupProperties, addr 0x6d29080, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method SetupProperties, addr 0x6d102f8, size 0xb4, virtual false, abstract: false, final false
   static inline void SetupProperties(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::Universal::RenderingLayerUtils_MaskSize maskSize);
 
-  /// @brief Method SetupProperties, addr 0x6d29134, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method SetupProperties, addr 0x6d103ac, size 0xa0, virtual false, abstract: false, final false
   static inline void SetupProperties(::UnityEngine::Rendering::RasterCommandBuffer* cmd, ::UnityEngine::Rendering::Universal::RenderingLayerUtils_MaskSize maskSize);
 
-  /// @brief Method ToValidRenderingLayers, addr 0x6d29270, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method ToValidRenderingLayers, addr 0x6d104e8, size 0x104, virtual false, abstract: false, final false
   static inline uint32_t ToValidRenderingLayers(uint32_t renderingLayers);
 
 protected:
@@ -237,7 +237,7 @@ public:
   RenderingLayerUtils(RenderingLayerUtils const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13193 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13191 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

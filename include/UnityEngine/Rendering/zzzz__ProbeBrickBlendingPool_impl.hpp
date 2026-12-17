@@ -18,7 +18,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::UnityEngine::Rendering::ProbeBrickBlendingPool::Initialize)> {
   constexpr static std::size_t size = 0x18c;
-  constexpr static std::size_t addrs = 0x6be5284;
+  constexpr static std::size_t addrs = 0x6bcc4fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ProbeBrickBlendingPool*>(), { "Initialize", {}, {} })));
@@ -30,7 +30,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::Rendering::ProbeBrickBlendingPool::*)()>(&::UnityEngine::Rendering::ProbeBrickBlendingPool::get_isAllocated)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x6be5410;
+  constexpr static std::size_t addrs = 0x6bcc688;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ProbeBrickBlendingPool*>(), { "get_isAllocated", {}, {} })));
@@ -42,7 +42,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Rendering::ProbeBrickBlendingPool::*)()>(&::UnityEngine::Rendering::ProbeBrickBlendingPool::get_estimatedVMemCost)> {
   constexpr static std::size_t size = 0x118;
-  constexpr static std::size_t addrs = 0x6be5420;
+  constexpr static std::size_t addrs = 0x6bcc698;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ProbeBrickBlendingPool*>(), { "get_estimatedVMemCost", {}, {} })));
@@ -54,7 +54,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Rendering::ProbeBrickBlendingPool::*)()>(&::UnityEngine::Rendering::ProbeBrickBlendingPool::GetPoolWidth)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x6be5538;
+  constexpr static std::size_t addrs = 0x6bcc7b0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ProbeBrickBlendingPool*>(), { "GetPoolWidth", {}, {} })));
@@ -66,7 +66,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Rendering::ProbeBrickBlendingPool::*)()>(&::UnityEngine::Rendering::ProbeBrickBlendingPool::GetPoolHeight)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x6be5550;
+  constexpr static std::size_t addrs = 0x6bcc7c8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ProbeBrickBlendingPool*>(), { "GetPoolHeight", {}, {} })));
@@ -78,7 +78,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Rendering::ProbeBrickBlendingPool::*)()>(&::UnityEngine::Rendering::ProbeBrickBlendingPool::GetPoolDepth)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x6be5568;
+  constexpr static std::size_t addrs = 0x6bcc7e0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ProbeBrickBlendingPool*>(), { "GetPoolDepth", {}, {} })));
@@ -91,7 +91,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::ProbeBrickBlendingPool::*)(
     ::UnityEngine::Rendering::ProbeVolumeBlendingTextureMemoryBudget, ::UnityEngine::Rendering::ProbeVolumeSHBands, bool)>(&::UnityEngine::Rendering::ProbeBrickBlendingPool::_ctor)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6be5580;
+  constexpr static std::size_t addrs = 0x6bcc7f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ProbeBrickBlendingPool*>(),
@@ -107,7 +107,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::ProbeBrickBlendingPool::*)()>(&::UnityEngine::Rendering::ProbeBrickBlendingPool::AllocateResourcesIfNeeded)> {
   constexpr static std::size_t size = 0x148;
-  constexpr static std::size_t addrs = 0x6be558c;
+  constexpr static std::size_t addrs = 0x6bcc804;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -123,7 +123,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rend
     ::System::Collections::Generic::List_1<::UnityEngine::Rendering::ProbeBrickPool_BrickChunkAlloc>*, int32_t, ::UnityEngine::Rendering::ProbeVolumeSHBands, int32_t)>(
     &::UnityEngine::Rendering::ProbeBrickBlendingPool::Update)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x6be56d4;
+  constexpr static std::size_t addrs = 0x6bcc94c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -146,7 +146,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rend
     ::UnityEngine::Rendering::ProbeVolumeSHBands, int32_t, ::UnityEngine::Texture*, bool, ::UnityEngine::Texture*, bool, ::UnityEngine::Texture*, bool)>(
     &::UnityEngine::Rendering::ProbeBrickBlendingPool::Update)> {
   constexpr static std::size_t size = 0xdc;
-  constexpr static std::size_t addrs = 0x6be574c;
+  constexpr static std::size_t addrs = 0x6bcc9c4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -168,7 +168,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::ProbeBrickBlendingPool::*)(
     ::UnityEngine::Rendering::CommandBuffer*, float_t, ::UnityEngine::Rendering::ProbeBrickPool*)>(&::UnityEngine::Rendering::ProbeBrickBlendingPool::PerformBlending)> {
   constexpr static std::size_t size = 0xd1c;
-  constexpr static std::size_t addrs = 0x6be5828;
+  constexpr static std::size_t addrs = 0x6bccaa0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -185,7 +185,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::ProbeBrickBlendingPool::*)(
     ::UnityEngine::Rendering::ProbeReferenceVolume_Cell*, ::UnityEngine::Rendering::ProbeBrickPool*)>(&::UnityEngine::Rendering::ProbeBrickBlendingPool::BlendChunks)> {
   constexpr static std::size_t size = 0x12c;
-  constexpr static std::size_t addrs = 0x6be6544;
+  constexpr static std::size_t addrs = 0x6bcd7bc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -200,7 +200,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::ProbeBrickBlendingPool::*)()>(&::UnityEngine::Rendering::ProbeBrickBlendingPool::Clear)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x6be6670;
+  constexpr static std::size_t addrs = 0x6bcd8e8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ProbeBrickBlendingPool*>(), { "Clear", {}, {} })));
@@ -213,7 +213,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::Rendering::ProbeBrickBlendingPool::*)(
     int32_t, ::System::Collections::Generic::List_1<::UnityEngine::Rendering::ProbeBrickPool_BrickChunkAlloc>*)>(&::UnityEngine::Rendering::ProbeBrickBlendingPool::Allocate)> {
   constexpr static std::size_t size = 0x58;
-  constexpr static std::size_t addrs = 0x6be6680;
+  constexpr static std::size_t addrs = 0x6bcd8f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -229,7 +229,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::ProbeBrickBlendingPool::*)(
     ::System::Collections::Generic::List_1<::UnityEngine::Rendering::ProbeBrickPool_BrickChunkAlloc>*)>(&::UnityEngine::Rendering::ProbeBrickBlendingPool::Deallocate)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x6be66d8;
+  constexpr static std::size_t addrs = 0x6bcd950;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -243,7 +243,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::ProbeBrickBlendingPool::*)()>(&::UnityEngine::Rendering::ProbeBrickBlendingPool::EnsureTextureValidity)> {
   constexpr static std::size_t size = 0x30;
-  constexpr static std::size_t addrs = 0x6be6750;
+  constexpr static std::size_t addrs = 0x6bcd9c8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ProbeBrickBlendingPool*>(), { "EnsureTextureValidity", {}, {} })));
@@ -255,7 +255,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::ProbeBrickBlendingPool::*)()>(&::UnityEngine::Rendering::ProbeBrickBlendingPool::Cleanup)> {
   constexpr static std::size_t size = 0x38;
-  constexpr static std::size_t addrs = 0x6be6780;
+  constexpr static std::size_t addrs = 0x6bcd9f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ProbeBrickBlendingPool*>(), { "Cleanup", {}, {} })));

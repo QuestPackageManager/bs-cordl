@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "ENet/Extensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Extensions)
 // Forward declare root types
@@ -23,7 +23,7 @@ class CORDL_TYPE Extensions : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method StringLength, addr 0x5ce3da4, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method StringLength, addr 0x5ccb9c4, size 0x94, virtual false, abstract: false, final false
   static inline int32_t StringLength(::ArrayW<uint8_t> data);
 
 protected:
@@ -41,7 +41,7 @@ public:
   Extensions(Extensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22553 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22469 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

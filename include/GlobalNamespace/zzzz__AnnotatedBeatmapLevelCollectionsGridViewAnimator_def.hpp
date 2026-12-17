@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/AnnotatedBeatmapLevelCollectionsGridViewAnimator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__EaseType_def.hpp"
@@ -79,62 +79,62 @@ public:
   /// @brief Field _visibleColumnCount, offset 0x50, size 0x4
   __declspec(property(get = __cordl_internal_get__visibleColumnCount, put = __cordl_internal_set__visibleColumnCount)) int32_t _visibleColumnCount;
 
-  /// @brief Method AnimateClose, addr 0x5dbf91c, size 0x44c, virtual false, abstract: false, final false
+  /// @brief Method AnimateClose, addr 0x5da6a8c, size 0x44c, virtual false, abstract: false, final false
   inline void AnimateClose(int32_t selectedColumn, int32_t selectedRow, bool animated);
 
-  /// @brief Method AnimateOpen, addr 0x5dbf46c, size 0x488, virtual false, abstract: false, final false
+  /// @brief Method AnimateOpen, addr 0x5da65d8, size 0x48c, virtual false, abstract: false, final false
   inline void AnimateOpen(bool animated);
 
-  /// @brief Method DespawnAllActiveTweens, addr 0x5dc04dc, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method DespawnAllActiveTweens, addr 0x5da764c, size 0xd0, virtual false, abstract: false, final false
   inline void DespawnAllActiveTweens();
 
-  /// @brief Method GetContentXOffset, addr 0x5dc0458, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method GetContentXOffset, addr 0x5da75c8, size 0x54, virtual false, abstract: false, final false
   inline float_t GetContentXOffset();
 
-  /// @brief Method GetContentYOffset, addr 0x5dc04ac, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method GetContentYOffset, addr 0x5da761c, size 0x2c, virtual false, abstract: false, final false
   inline float_t GetContentYOffset();
 
-  /// @brief Method Init, addr 0x5dbe700, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5da586c, size 0xdc, virtual false, abstract: false, final false
   inline void Init(float_t columnWidth, float_t rowHeight, int32_t columnCount, int32_t rowCount, int32_t visibleColumnCount);
 
   static inline ::GlobalNamespace::AnnotatedBeatmapLevelCollectionsGridViewAnimator* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5dc04d8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5da7648, size 0x4, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method ScrollToRowIdxInstant, addr 0x5dbf374, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method ScrollToRowIdxInstant, addr 0x5da64e0, size 0x84, virtual false, abstract: false, final false
   inline void ScrollToRowIdxInstant(int32_t selectedColumn, int32_t selectedRow);
 
   /// [CompilerGenerated]
-  /// @brief Method <AnimateClose>b__19_0, addr 0x5dc0718, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method <AnimateClose>b__19_0, addr 0x5da7888, size 0x18, virtual false, abstract: false, final false
   inline void _AnimateClose_b__19_0(::UnityEngine::Vector2 size);
 
   /// [CompilerGenerated]
-  /// @brief Method <AnimateClose>b__19_1, addr 0x5dc0730, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method <AnimateClose>b__19_1, addr 0x5da78a0, size 0x90, virtual false, abstract: false, final false
   inline void _AnimateClose_b__19_1();
 
   /// [CompilerGenerated]
-  /// @brief Method <AnimateClose>b__19_2, addr 0x5dc07c0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method <AnimateClose>b__19_2, addr 0x5da7930, size 0x18, virtual false, abstract: false, final false
   inline void _AnimateClose_b__19_2(::UnityEngine::Vector2 pos);
 
   /// [CompilerGenerated]
-  /// @brief Method <AnimateClose>b__19_3, addr 0x5dc07d8, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method <AnimateClose>b__19_3, addr 0x5da7948, size 0x90, virtual false, abstract: false, final false
   inline void _AnimateClose_b__19_3();
 
   /// [CompilerGenerated]
-  /// @brief Method <AnimateOpen>b__18_0, addr 0x5dc05c8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method <AnimateOpen>b__18_0, addr 0x5da7738, size 0x18, virtual false, abstract: false, final false
   inline void _AnimateOpen_b__18_0(::UnityEngine::Vector2 size);
 
   /// [CompilerGenerated]
-  /// @brief Method <AnimateOpen>b__18_1, addr 0x5dc05e0, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method <AnimateOpen>b__18_1, addr 0x5da7750, size 0x90, virtual false, abstract: false, final false
   inline void _AnimateOpen_b__18_1();
 
   /// [CompilerGenerated]
-  /// @brief Method <AnimateOpen>b__18_2, addr 0x5dc0670, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method <AnimateOpen>b__18_2, addr 0x5da77e0, size 0x18, virtual false, abstract: false, final false
   inline void _AnimateOpen_b__18_2(::UnityEngine::Vector2 pos);
 
   /// [CompilerGenerated]
-  /// @brief Method <AnimateOpen>b__18_3, addr 0x5dc0688, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method <AnimateOpen>b__18_3, addr 0x5da77f8, size 0x90, virtual false, abstract: false, final false
   inline void _AnimateOpen_b__18_3();
 
   constexpr int32_t const& __cordl_internal_get__columnCount() const;
@@ -227,7 +227,7 @@ public:
 
   constexpr void __cordl_internal_set__visibleColumnCount(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5dc05ac, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5da771c, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -245,7 +245,7 @@ public:
   AnnotatedBeatmapLevelCollectionsGridViewAnimator(AnnotatedBeatmapLevelCollectionsGridViewAnimator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7124 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7122 };
 
   /// [SerializeField]
   /// @brief Field _viewportTransform, offset: 0x20, size: 0x8, def value: None

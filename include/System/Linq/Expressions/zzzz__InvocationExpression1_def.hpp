@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/InvocationExpression1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/zzzz__InvocationExpression_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(InvocationExpression1)
 namespace System::Linq::Expressions {
@@ -38,13 +38,13 @@ public:
   /// @brief Field _arg0, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get__arg0, put = __cordl_internal_set__arg0)) ::System::Object* _arg0;
 
-  /// @brief Method GetArgument, addr 0x63defd4, size 0xa4, virtual true, abstract: false, final false
+  /// @brief Method GetArgument, addr 0x63c624c, size 0xa4, virtual true, abstract: false, final false
   inline ::System::Linq::Expressions::Expression* GetArgument(int32_t index);
 
   static inline ::System::Linq::Expressions::InvocationExpression1* New_ctor(::System::Linq::Expressions::Expression* lambda, ::System::Type* returnType,
                                                                              ::System::Linq::Expressions::Expression* arg0);
 
-  /// @brief Method Rewrite, addr 0x63df080, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method Rewrite, addr 0x63c62f8, size 0xb8, virtual true, abstract: false, final false
   inline ::System::Linq::Expressions::InvocationExpression* Rewrite(::System::Linq::Expressions::Expression* lambda, ::ArrayW<::System::Linq::Expressions::Expression*> arguments);
 
   constexpr ::System::Object* const& __cordl_internal_get__arg0() const;
@@ -53,10 +53,10 @@ public:
 
   constexpr void __cordl_internal_set__arg0(::System::Object* value);
 
-  /// @brief Method .ctor, addr 0x63defb0, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63c6228, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::System::Linq::Expressions::Expression* lambda, ::System::Type* returnType, ::System::Linq::Expressions::Expression* arg0);
 
-  /// @brief Method get_ArgumentCount, addr 0x63df078, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ArgumentCount, addr 0x63c62f0, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_ArgumentCount();
 
 protected:
@@ -74,7 +74,7 @@ public:
   InvocationExpression1(InvocationExpression1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16737 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16735 };
 
   /// @brief Field _arg0, offset: 0x20, size: 0x8, def value: None
   ::System::Object* ____arg0;

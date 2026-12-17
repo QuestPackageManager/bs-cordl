@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Bcpg/Sig/IssuerKeyId.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Bcpg/zzzz__SignatureSubpacket_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(IssuerKeyId)
 // Forward declare root types
@@ -23,20 +23,20 @@ public:
   // Declarations
   __declspec(property(get = get_KeyId)) int64_t KeyId;
 
-  /// @brief Method KeyIdToBytes, addr 0x3944a70, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method KeyIdToBytes, addr 0x392f288, size 0xd8, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> KeyIdToBytes(int64_t keyId);
 
   static inline ::Org::BouncyCastle::Bcpg::Sig::IssuerKeyId* New_ctor(bool critical, bool isLongLength, ::ArrayW<uint8_t> data);
 
   static inline ::Org::BouncyCastle::Bcpg::Sig::IssuerKeyId* New_ctor(bool critical, int64_t keyId);
 
-  /// @brief Method .ctor, addr 0x3944b48, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x392f360, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(bool critical, bool isLongLength, ::ArrayW<uint8_t> data);
 
-  /// @brief Method .ctor, addr 0x3944b60, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x392f378, size 0x38, virtual false, abstract: false, final false
   inline void _ctor(bool critical, int64_t keyId);
 
-  /// @brief Method get_KeyId, addr 0x3944b98, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method get_KeyId, addr 0x392f3b0, size 0x9c, virtual false, abstract: false, final false
   inline int64_t get_KeyId();
 
 protected:

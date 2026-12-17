@@ -28,7 +28,7 @@ template <typename TValue>
 inline ::Unity::Collections::KVPair_2<TKey, TValue> Unity::Collections::LowLevel::Unsafe::HashMapHelper_1_Enumerator<TKey>::GetCurrent() {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::HashMapHelper_1_Enumerator<TKey>>(), { "GetCurrent", { ::i2c::class_of<TValue>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<::Unity::Collections::KVPair_2<TKey, TValue>>(*this, ___internal_method);
 }
 template <typename TKey> inline TKey Unity::Collections::LowLevel::Unsafe::HashMapHelper_1_Enumerator<TKey>::GetCurrentKey() {
@@ -152,7 +152,7 @@ inline bool Unity::Collections::LowLevel::Unsafe::HashMapHelper_1<TKey>::TryGetV
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::HashMapHelper_1<TKey>>(),
                                                            { "TryGetValue", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<TKey>(), ::i2c::type_of<::by_ref<TValue>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(*this, ___internal_method, key, item);
 }
 template <typename TKey> inline int32_t Unity::Collections::LowLevel::Unsafe::HashMapHelper_1<TKey>::TryRemove(TKey key) {
@@ -185,7 +185,7 @@ inline ::Unity::Collections::NativeArray_1<TValue> Unity::Collections::LowLevel:
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::HashMapHelper_1<TKey>>(),
                                                            { "GetValueArray", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::Unity::Collections::AllocatorManager_AllocatorHandle>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<::Unity::Collections::NativeArray_1<TValue>>(*this, ___internal_method, allocator);
 }
 template <typename TKey>
@@ -196,7 +196,7 @@ Unity::Collections::LowLevel::Unsafe::HashMapHelper_1<TKey>::GetKeyValueArrays(:
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::HashMapHelper_1<TKey>>(),
                                                            { "GetKeyValueArrays", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::Unity::Collections::AllocatorManager_AllocatorHandle>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<::Unity::Collections::NativeKeyValueArrays_2<TKey, TValue>>(*this, ___internal_method, allocator);
 }
 template <typename TKey> inline void Unity::Collections::LowLevel::Unsafe::HashMapHelper_1<TKey>::CheckIndexOutOfBounds(int32_t idx) {

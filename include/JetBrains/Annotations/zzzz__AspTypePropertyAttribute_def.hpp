@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "JetBrains/Annotations/AspTypePropertyAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
@@ -34,15 +34,15 @@ public:
 
   constexpr void __cordl_internal_set__CreateConstructorReferences_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x73190f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7300378, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(bool createConstructorReferences);
 
   /// [CompilerGenerated]
-  /// @brief Method get_CreateConstructorReferences, addr 0x73190e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CreateConstructorReferences, addr 0x7300368, size 0x8, virtual false, abstract: false, final false
   inline bool get_CreateConstructorReferences();
 
   /// [CompilerGenerated]
-  /// @brief Method set_CreateConstructorReferences, addr 0x73190e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CreateConstructorReferences, addr 0x7300370, size 0x8, virtual false, abstract: false, final false
   inline void set_CreateConstructorReferences(bool value);
 
 protected:
@@ -60,7 +60,7 @@ public:
   AspTypePropertyAttribute(AspTypePropertyAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23548 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23464 };
 
   /// [CompilerGenerated]
   /// @brief Field <CreateConstructorReferences>k__BackingField, offset: 0x10, size: 0x1, def value: None

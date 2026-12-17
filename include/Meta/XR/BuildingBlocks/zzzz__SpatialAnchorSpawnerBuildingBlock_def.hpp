@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/BuildingBlocks/SpatialAnchorSpawnerBuildingBlock.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -65,15 +65,15 @@ public:
   __declspec(property(get = __cordl_internal_get__spatialAnchorCore, put = __cordl_internal_set__spatialAnchorCore)) ::UnityW<::Meta::XR::BuildingBlocks::SpatialAnchorCoreBuildingBlock>
       _spatialAnchorCore;
 
-  /// @brief Method Awake, addr 0x5e8a89c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5e71b08, size 0x98, virtual false, abstract: false, final false
   inline void Awake();
 
   static inline ::Meta::XR::BuildingBlocks::SpatialAnchorSpawnerBuildingBlock* New_ctor();
 
-  /// @brief Method SpawnSpatialAnchor, addr 0x5e8aac8, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method SpawnSpatialAnchor, addr 0x5e71d34, size 0xc8, virtual false, abstract: false, final false
   inline void SpawnSpatialAnchor();
 
-  /// @brief Method SpawnSpatialAnchor, addr 0x5e8a934, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method SpawnSpatialAnchor, addr 0x5e71ba0, size 0x1c, virtual false, abstract: false, final false
   inline void SpawnSpatialAnchor(::UnityEngine::Vector3 position, ::UnityEngine::Quaternion rotation);
 
   constexpr ::UnityW<::UnityEngine::GameObject> const& __cordl_internal_get__anchorPrefab() const;
@@ -118,19 +118,19 @@ public:
 
   constexpr void __cordl_internal_set__spatialAnchorCore(::UnityW<::Meta::XR::BuildingBlocks::SpatialAnchorCoreBuildingBlock> value);
 
-  /// @brief Method .ctor, addr 0x5e8ab90, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e71dfc, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_AnchorPrefab, addr 0x5e8a638, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AnchorPrefab, addr 0x5e718a4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::GameObject> get_AnchorPrefab();
 
-  /// @brief Method get_FollowHand, addr 0x5e8a894, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FollowHand, addr 0x5e71b00, size 0x8, virtual false, abstract: false, final false
   inline bool get_FollowHand();
 
-  /// @brief Method set_AnchorPrefab, addr 0x5e8a640, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method set_AnchorPrefab, addr 0x5e718ac, size 0x104, virtual false, abstract: false, final false
   inline void set_AnchorPrefab(::UnityEngine::GameObject* value);
 
-  /// @brief Method set_FollowHand, addr 0x5e8a744, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method set_FollowHand, addr 0x5e719b0, size 0x150, virtual false, abstract: false, final false
   inline void set_FollowHand(bool value);
 
 protected:
@@ -148,7 +148,7 @@ public:
   SpatialAnchorSpawnerBuildingBlock(SpatialAnchorSpawnerBuildingBlock const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22146 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22062 };
 
   /// [Tooltip("A placeholder object to place in the anchor\'s position.")]
   /// [SerializeField]

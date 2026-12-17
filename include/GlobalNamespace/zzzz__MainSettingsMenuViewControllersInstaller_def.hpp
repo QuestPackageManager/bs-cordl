@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MainSettingsMenuViewControllersInstaller.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__MonoInstaller_def.hpp"
@@ -54,7 +54,7 @@ public:
   __declspec(property(get = __cordl_internal_get__tabBarViewControllerPrefab, put = __cordl_internal_set__tabBarViewControllerPrefab)) ::UnityW<::GlobalNamespace::TabBarViewController>
       _tabBarViewControllerPrefab;
 
-  /// @brief Method InstallBindings, addr 0x5e56f78, size 0xc8, virtual true, abstract: false, final false
+  /// @brief Method InstallBindings, addr 0x5e3e1e4, size 0xc8, virtual true, abstract: false, final false
   inline void InstallBindings();
 
   static inline ::GlobalNamespace::MainSettingsMenuViewControllersInstaller* New_ctor();
@@ -95,7 +95,7 @@ public:
 
   constexpr void __cordl_internal_set__tabBarViewControllerPrefab(::UnityW<::GlobalNamespace::TabBarViewController> value);
 
-  /// @brief Method .ctor, addr 0x5e57040, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e3e2ac, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

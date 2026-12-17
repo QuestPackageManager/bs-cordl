@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/TypeInitializationException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__SystemException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(TypeInitializationException)
 namespace System::Runtime::Serialization {
 class SerializationInfo;
@@ -34,7 +34,7 @@ public:
   /// @brief Field _typeName, offset 0x90, size 0x8
   __declspec(property(get = __cordl_internal_get__typeName, put = __cordl_internal_set__typeName)) ::StringW _typeName;
 
-  /// @brief Method GetObjectData, addr 0x60ba4f8, size 0xc8, virtual true, abstract: false, final false
+  /// @brief Method GetObjectData, addr 0x60a1764, size 0xc8, virtual true, abstract: false, final false
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
   static inline ::System::TypeInitializationException* New_ctor();
@@ -51,19 +51,19 @@ public:
 
   constexpr void __cordl_internal_set__typeName(::StringW value);
 
-  /// @brief Method .ctor, addr 0x60ba350, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a15bc, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x60ba3ac, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a1618, size 0x84, virtual false, abstract: false, final false
   inline void _ctor(::StringW fullTypeName, ::System::Exception* innerException);
 
-  /// @brief Method .ctor, addr 0x60ba430, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a169c, size 0x38, virtual false, abstract: false, final false
   inline void _ctor(::StringW fullTypeName, ::StringW message, ::System::Exception* innerException);
 
-  /// @brief Method .ctor, addr 0x60ba468, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a16d4, size 0x90, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method get_TypeName, addr 0x60ba5c0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_TypeName, addr 0x60a182c, size 0x20, virtual false, abstract: false, final false
   inline ::StringW get_TypeName();
 
 protected:

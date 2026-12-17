@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Layout/LayoutDefaults.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/Layout/zzzz__FixedBuffer2_1_def.hpp"
 #include "UnityEngine/UIElements/Layout/zzzz__FixedBuffer9_1_def.hpp"
 #include "UnityEngine/UIElements/Layout/zzzz__LayoutValue_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstddef>
 CORDL_MODULE_EXPORT(LayoutDefaults)

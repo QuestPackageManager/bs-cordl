@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Internal/MultiColumnHeaderColumnSortIndicator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__VisualElement_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MultiColumnHeaderColumnSortIndicator)
 namespace UnityEngine::UIElements {
 class Label;
@@ -45,7 +45,7 @@ public:
 
   constexpr void __cordl_internal_set_m_IndexLabel(::UnityEngine::UIElements::Label* value);
 
-  /// @brief Method .ctor, addr 0x7219a0c, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7200c90, size 0x178, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::StringW getStaticF_arrowUssClassName();
@@ -60,7 +60,7 @@ public:
 
   static inline void setStaticF_ussClassName(::StringW value);
 
-  /// @brief Method set_sortOrderLabel, addr 0x72199ec, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_sortOrderLabel, addr 0x7200c70, size 0x20, virtual false, abstract: false, final false
   inline void set_sortOrderLabel(::StringW value);
 
 protected:

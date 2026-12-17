@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Timeline/TimeUtility.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(TimeUtility)
@@ -57,16 +57,16 @@ public:
 
   static inline ::UnityEngine::Timeline::TimeUtility___c* New_ctor();
 
-  /// @brief Method <ParseTimeCode>b__19_0, addr 0x6e37438, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method <ParseTimeCode>b__19_0, addr 0x6e1e6b0, size 0x2c, virtual false, abstract: false, final false
   inline bool _ParseTimeCode_b__19_0(char16_t c);
 
-  /// @brief Method <ParseTimeCode>b__19_1, addr 0x6e37464, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method <ParseTimeCode>b__19_1, addr 0x6e1e6dc, size 0x18, virtual false, abstract: false, final false
   inline bool _ParseTimeCode_b__19_1(char16_t c);
 
-  /// @brief Method <ParseTimeSeconds>b__20_0, addr 0x6e3747c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method <ParseTimeSeconds>b__20_0, addr 0x6e1e6f4, size 0x2c, virtual false, abstract: false, final false
   inline bool _ParseTimeSeconds_b__20_0(char16_t c);
 
-  /// @brief Method .ctor, addr 0x6e37434, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e1e6ac, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Timeline::TimeUtility___c* getStaticF___9();
@@ -100,7 +100,7 @@ public:
   TimeUtility___c(TimeUtility___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19416 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19414 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -129,70 +129,70 @@ public:
   /// @brief Field k_MaxTimelineDurationInSeconds, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_k_MaxTimelineDurationInSeconds, put = setStaticF_k_MaxTimelineDurationInSeconds)) double_t k_MaxTimelineDurationInSeconds;
 
-  /// @brief Method FromFrames, addr 0x6e359d0, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method FromFrames, addr 0x6e1cc48, size 0x6c, virtual false, abstract: false, final false
   static inline double_t FromFrames(double_t frames, double_t frameRate);
 
-  /// @brief Method FromFrames, addr 0x6e35960, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method FromFrames, addr 0x6e1cbd8, size 0x70, virtual false, abstract: false, final false
   static inline double_t FromFrames(int32_t frames, double_t frameRate);
 
-  /// @brief Method GetAnimationClipLength, addr 0x6e36cec, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method GetAnimationClipLength, addr 0x6e1df64, size 0x168, virtual false, abstract: false, final false
   static inline double_t GetAnimationClipLength(::UnityEngine::AnimationClip* clip);
 
-  /// @brief Method GetClosestFrameRate, addr 0x6e36e54, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method GetClosestFrameRate, addr 0x6e1e0cc, size 0xf0, virtual false, abstract: false, final false
   static inline ::UnityEngine::Playables::FrameRate GetClosestFrameRate(double_t frameRate);
 
-  /// @brief Method GetEpsilon, addr 0x6e3583c, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method GetEpsilon, addr 0x6e1cab4, size 0xb8, virtual false, abstract: false, final false
   static inline double_t GetEpsilon(double_t time, double_t frameRate);
 
-  /// @brief Method NextFrame, addr 0x6e35c80, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method NextFrame, addr 0x6e1cef8, size 0x70, virtual false, abstract: false, final false
   static inline int32_t NextFrame(double_t time, double_t frameRate);
 
-  /// @brief Method NextFrameTime, addr 0x6e35d60, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method NextFrameTime, addr 0x6e1cfd8, size 0x70, virtual false, abstract: false, final false
   static inline double_t NextFrameTime(double_t time, double_t frameRate);
 
-  /// @brief Method OnFrameBoundary, addr 0x6e35a3c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method OnFrameBoundary, addr 0x6e1ccb4, size 0x78, virtual false, abstract: false, final false
   static inline bool OnFrameBoundary(double_t time, double_t frameRate);
 
-  /// @brief Method OnFrameBoundary, addr 0x6e35ab4, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method OnFrameBoundary, addr 0x6e1cd2c, size 0x128, virtual false, abstract: false, final false
   static inline bool OnFrameBoundary(double_t time, double_t frameRate, double_t epsilon);
 
-  /// @brief Method ParseTimeCode, addr 0x6e363b8, size 0x4f4, virtual false, abstract: false, final false
+  /// @brief Method ParseTimeCode, addr 0x6e1d630, size 0x4f4, virtual false, abstract: false, final false
   static inline double_t ParseTimeCode(::StringW timeCode, double_t frameRate, double_t defaultValue);
 
-  /// @brief Method ParseTimeSeconds, addr 0x6e36974, size 0x378, virtual false, abstract: false, final false
+  /// @brief Method ParseTimeSeconds, addr 0x6e1dbec, size 0x378, virtual false, abstract: false, final false
   static inline double_t ParseTimeSeconds(::StringW timeCode, double_t frameRate, double_t defaultValue);
 
-  /// @brief Method PreviousFrame, addr 0x6e35bdc, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method PreviousFrame, addr 0x6e1ce54, size 0xa4, virtual false, abstract: false, final false
   static inline int32_t PreviousFrame(double_t time, double_t frameRate);
 
-  /// @brief Method PreviousFrameTime, addr 0x6e35cf0, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method PreviousFrameTime, addr 0x6e1cf68, size 0x70, virtual false, abstract: false, final false
   static inline double_t PreviousFrameTime(double_t time, double_t frameRate);
 
-  /// @brief Method RemoveChar, addr 0x6e368ac, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method RemoveChar, addr 0x6e1db24, size 0xc8, virtual false, abstract: false, final false
   static inline ::StringW RemoveChar(::StringW str, ::System::Func_2<char16_t, bool>* charToRemoveFunc);
 
-  /// @brief Method RoundToFrame, addr 0x6e35dd0, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method RoundToFrame, addr 0x6e1d048, size 0xe4, virtual false, abstract: false, final false
   static inline double_t RoundToFrame(double_t time, double_t frameRate);
 
-  /// @brief Method TimeAsFrames, addr 0x6e35eb4, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method TimeAsFrames, addr 0x6e1d12c, size 0xd8, virtual false, abstract: false, final false
   static inline ::StringW TimeAsFrames(double_t timeValue, double_t frameRate, ::StringW format);
 
-  /// @brief Method TimeAsTimeCode, addr 0x6e35f8c, size 0x42c, virtual false, abstract: false, final false
+  /// @brief Method TimeAsTimeCode, addr 0x6e1d204, size 0x42c, virtual false, abstract: false, final false
   static inline ::StringW TimeAsTimeCode(double_t timeValue, double_t frameRate, ::StringW format);
 
-  /// @brief Method ToExactFrames, addr 0x6e358f4, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method ToExactFrames, addr 0x6e1cb6c, size 0x6c, virtual false, abstract: false, final false
   static inline double_t ToExactFrames(double_t time, double_t frameRate);
 
-  /// @brief Method ToFrameRate, addr 0x6e36f44, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method ToFrameRate, addr 0x6e1e1bc, size 0x1b4, virtual false, abstract: false, final false
   static inline ::UnityEngine::Playables::FrameRate ToFrameRate(::UnityEngine::Timeline::StandardFrameRates enumValue);
 
-  /// @brief Method ToFrames, addr 0x6e356f4, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method ToFrames, addr 0x6e1c96c, size 0x148, virtual false, abstract: false, final false
   static inline int32_t ToFrames(double_t time, double_t frameRate);
 
-  /// @brief Method ToStandardFrameRate, addr 0x6e370f8, size 0x28c, virtual false, abstract: false, final false
+  /// @brief Method ToStandardFrameRate, addr 0x6e1e370, size 0x28c, virtual false, abstract: false, final false
   static inline bool ToStandardFrameRate(::UnityEngine::Playables::FrameRate rate, ::by_ref<::UnityEngine::Timeline::StandardFrameRates> standard);
 
-  /// @brief Method ValidateFrameRate, addr 0x6e3563c, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method ValidateFrameRate, addr 0x6e1c8b4, size 0xb8, virtual false, abstract: false, final false
   static inline void ValidateFrameRate(double_t frameRate);
 
   static inline double_t getStaticF_kFrameRateEpsilon();
@@ -226,7 +226,7 @@ public:
   TimeUtility(TimeUtility const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19417 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19415 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

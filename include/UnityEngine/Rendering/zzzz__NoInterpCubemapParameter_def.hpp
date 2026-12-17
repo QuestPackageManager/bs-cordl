@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/NoInterpCubemapParameter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__VolumeParameter_1_def.hpp"
@@ -24,12 +24,12 @@ namespace UnityEngine::Rendering {
 class CORDL_TYPE NoInterpCubemapParameter : public ::UnityEngine::Rendering::VolumeParameter_1<::UnityW<::UnityEngine::Cubemap>> {
 public:
   // Declarations
-  /// @brief Method GetHashCode, addr 0x6c29f48, size 0x104, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6c111c0, size 0x104, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::UnityEngine::Rendering::NoInterpCubemapParameter* New_ctor(::UnityEngine::Cubemap* value, bool overrideState);
 
-  /// @brief Method .ctor, addr 0x6c29ee4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c1115c, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Cubemap* value, bool overrideState);
 
 protected:
@@ -47,7 +47,7 @@ public:
   NoInterpCubemapParameter(NoInterpCubemapParameter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9258 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9256 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

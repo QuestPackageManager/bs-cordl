@@ -15,7 +15,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::System::IntPtr, ::UnityEngine::IntegratedSubsystemDescriptor*)>(
     &::UnityEngine::SubsystemsImplementation::SubsystemDescriptorStore::InitializeManagedDescriptor)> {
   constexpr static std::size_t size = 0xec;
-  constexpr static std::size_t addrs = 0x7055994;
+  constexpr static std::size_t addrs = 0x703cc18;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -29,7 +29,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::UnityEngine::SubsystemsImplementation::SubsystemDescriptorStore::ClearManagedDescriptors)> {
   constexpr static std::size_t size = 0x190;
-  constexpr static std::size_t addrs = 0x7055a80;
+  constexpr static std::size_t addrs = 0x703cd04;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -42,7 +42,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::StringW)>(&::UnityEngine::SubsystemsImplementation::SubsystemDescriptorStore::ReportSingleSubsystemAnalytics)> {
   constexpr static std::size_t size = 0x14c;
-  constexpr static std::size_t addrs = 0x7055c10;
+  constexpr static std::size_t addrs = 0x703ce94;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::SubsystemsImplementation::SubsystemDescriptorStore*>(),
@@ -56,7 +56,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::SubsystemDescriptor*)>(
     &::UnityEngine::SubsystemsImplementation::SubsystemDescriptorStore::RegisterDeprecatedDescriptor)> {
   constexpr static std::size_t size = 0x80;
-  constexpr static std::size_t addrs = 0x70550fc;
+  constexpr static std::size_t addrs = 0x703c380;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::SubsystemsImplementation::SubsystemDescriptorStore*>(),
@@ -70,7 +70,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper>)>(
     &::UnityEngine::SubsystemsImplementation::SubsystemDescriptorStore::ReportSingleSubsystemAnalytics_Injected)> {
   constexpr static std::size_t size = 0x3c;
-  constexpr static std::size_t addrs = 0x7055d5c;
+  constexpr static std::size_t addrs = 0x703cfe0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -131,7 +131,7 @@ inline void UnityEngine::SubsystemsImplementation::SubsystemDescriptorStore::Get
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::SubsystemsImplementation::SubsystemDescriptorStore*>(),
                                                            { "GetSubsystemDescriptors", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Collections::Generic::List_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, descriptors);
 }
 template <typename TBaseTypeInList, typename TQueryType>
@@ -144,7 +144,7 @@ inline void UnityEngine::SubsystemsImplementation::SubsystemDescriptorStore::Add
                                        { "AddDescriptorSubset",
                                          { ::i2c::class_of<TBaseTypeInList>(), ::i2c::class_of<TQueryType>() },
                                          { ::i2c::type_of<::System::Collections::Generic::List_1<TBaseTypeInList>*>(), ::i2c::type_of<::System::Collections::Generic::List_1<TQueryType>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TBaseTypeInList>(), ::i2c::class_of<TQueryType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TBaseTypeInList>(), ::i2c::class_of<TQueryType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, copyFrom, copyTo);
 }
 template <typename TDescriptor, typename TBaseTypeInList>
@@ -155,7 +155,7 @@ inline void UnityEngine::SubsystemsImplementation::SubsystemDescriptorStore::Reg
                                                            { "RegisterDescriptor",
                                                              { ::i2c::class_of<TDescriptor>(), ::i2c::class_of<TBaseTypeInList>() },
                                                              { ::i2c::type_of<TDescriptor>(), ::i2c::type_of<::System::Collections::Generic::List_1<TBaseTypeInList>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDescriptor>(), ::i2c::class_of<TBaseTypeInList>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDescriptor>(), ::i2c::class_of<TBaseTypeInList>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, descriptor, storeInList);
 }
 inline void UnityEngine::SubsystemsImplementation::SubsystemDescriptorStore::RegisterDeprecatedDescriptor(::UnityEngine::SubsystemDescriptor* descriptor) {

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/ByteMatcher.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ByteMatcher)
 namespace System::Collections {
@@ -33,18 +33,18 @@ public:
   /// @brief Field starts, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_starts, put = __cordl_internal_set_starts)) ::System::Collections::Hashtable* starts;
 
-  /// @brief Method AddMapping, addr 0x60f37dc, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method AddMapping, addr 0x60daa48, size 0x104, virtual false, abstract: false, final false
   inline void AddMapping(::System::TermInfoStrings key, ::ArrayW<uint8_t> val);
 
-  /// @brief Method Match, addr 0x60f118c, size 0x46c, virtual false, abstract: false, final false
+  /// @brief Method Match, addr 0x60d83f8, size 0x46c, virtual false, abstract: false, final false
   inline ::System::TermInfoStrings Match(::ArrayW<char16_t> buffer, int32_t offset, int32_t length, ::by_ref<int32_t> used);
 
   static inline ::System::ByteMatcher* New_ctor();
 
-  /// @brief Method Sort, addr 0x60f38e0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Sort, addr 0x60dab4c, size 0x4, virtual false, abstract: false, final false
   inline void Sort();
 
-  /// @brief Method StartsWith, addr 0x60f1138, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method StartsWith, addr 0x60d83a4, size 0x54, virtual false, abstract: false, final false
   inline bool StartsWith(int32_t c);
 
   constexpr ::System::Collections::Hashtable* const& __cordl_internal_get_map() const;
@@ -59,7 +59,7 @@ public:
 
   constexpr void __cordl_internal_set_starts(::System::Collections::Hashtable* value);
 
-  /// @brief Method .ctor, addr 0x60f3714, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60da980, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/ContextualMenuManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -35,19 +35,19 @@ public:
 
   __declspec(property(get = get_displayMenuHandledOSX, put = set_displayMenuHandledOSX)) bool displayMenuHandledOSX;
 
-  /// @brief Method AfterPointerUp, addr 0x70df0a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method AfterPointerUp, addr 0x70c6324, size 0x8, virtual false, abstract: false, final false
   inline void AfterPointerUp();
 
-  /// @brief Method BeforePointerDown, addr 0x70df098, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method BeforePointerDown, addr 0x70c631c, size 0x8, virtual false, abstract: false, final false
   inline void BeforePointerDown();
 
-  /// @brief Method CheckIfEventMatches, addr 0x70dec84, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method CheckIfEventMatches, addr 0x70c5f08, size 0x8, virtual true, abstract: false, final false
   inline bool CheckIfEventMatches(::UnityEngine::UIElements::EventBase* evt);
 
-  /// @brief Method DisplayMenu, addr 0x70dec8c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method DisplayMenu, addr 0x70c5f10, size 0x78, virtual false, abstract: false, final false
   inline void DisplayMenu(::UnityEngine::UIElements::EventBase* triggerEvent, ::UnityEngine::UIElements::IEventHandler* target);
 
-  /// @brief Method DisplayMenu, addr 0x70ded04, size 0x338, virtual false, abstract: false, final false
+  /// @brief Method DisplayMenu, addr 0x70c5f88, size 0x338, virtual false, abstract: false, final false
   inline void DisplayMenu(::UnityEngine::UIElements::EventBase* triggerEvent, ::UnityEngine::UIElements::IEventHandler* target, ::UnityEngine::UIElements::DropdownMenu* menu);
 
   /// @brief Method DoDisplayMenu, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -55,7 +55,7 @@ public:
 
   static inline ::UnityEngine::UIElements::ContextualMenuManager* New_ctor();
 
-  /// @brief Method ResetPointerDown, addr 0x70df03c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method ResetPointerDown, addr 0x70c62c0, size 0x5c, virtual false, abstract: false, final false
   static inline void ResetPointerDown(int32_t pointerId);
 
   constexpr bool const& __cordl_internal_get__displayMenuHandledOSX_k__BackingField() const;
@@ -64,15 +64,15 @@ public:
 
   constexpr void __cordl_internal_set__displayMenuHandledOSX_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x70df0a8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70c632c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_displayMenuHandledOSX, addr 0x70dec74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_displayMenuHandledOSX, addr 0x70c5ef8, size 0x8, virtual false, abstract: false, final false
   inline bool get_displayMenuHandledOSX();
 
   /// [CompilerGenerated]
-  /// @brief Method set_displayMenuHandledOSX, addr 0x70dec7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_displayMenuHandledOSX, addr 0x70c5f00, size 0x8, virtual false, abstract: false, final false
   inline void set_displayMenuHandledOSX(bool value);
 
 protected:

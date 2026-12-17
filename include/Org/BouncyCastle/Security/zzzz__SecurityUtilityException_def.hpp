@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Security/SecurityUtilityException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Exception_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SecurityUtilityException)
 namespace System {
 class Exception;
@@ -29,13 +29,13 @@ public:
 
   static inline ::Org::BouncyCastle::Security::SecurityUtilityException* New_ctor(::StringW message, ::System::Exception* exception);
 
-  /// @brief Method .ctor, addr 0x38c0edc, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38ab6f4, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x38c0e70, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38ab688, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x38c0f34, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38ab74c, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::System::Exception* exception);
 
 protected:

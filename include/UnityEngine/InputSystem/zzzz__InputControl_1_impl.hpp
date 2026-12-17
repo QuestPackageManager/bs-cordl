@@ -173,7 +173,7 @@ template <typename TProcessor>
 inline TProcessor UnityEngine::InputSystem::InputControl_1<TValue>::TryGetProcessor() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::InputControl_1<TValue>*>(), { "TryGetProcessor", { ::i2c::class_of<TProcessor>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TProcessor>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TProcessor>() }));
   return ::cordl_internals::RunMethodRethrow<TProcessor>(this, ___internal_method);
 }
 template <typename TValue> inline void UnityEngine::InputSystem::InputControl_1<TValue>::AddProcessor(::System::Object* processor) {

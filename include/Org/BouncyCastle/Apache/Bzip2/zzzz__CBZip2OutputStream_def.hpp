@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Apache/Bzip2/CBZip2OutputStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__Stream_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CBZip2OutputStream)
 namespace Org::BouncyCastle::Apache::Bzip2 {
@@ -68,7 +68,7 @@ public:
 
   constexpr void __cordl_internal_set_ll(int32_t value);
 
-  /// @brief Method .ctor, addr 0x382eaac, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38192c4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -233,113 +233,113 @@ public:
   /// @brief Field zptr, offset 0x90, size 0x8
   __declspec(property(get = __cordl_internal_get_zptr, put = __cordl_internal_set_zptr)) ::ArrayW<int32_t> zptr;
 
-  /// @brief Method AllocateCompressStructures, addr 0x382c500, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method AllocateCompressStructures, addr 0x3816d18, size 0xfc, virtual false, abstract: false, final false
   inline void AllocateCompressStructures();
 
-  /// @brief Method BsFinishedWithStream, addr 0x382cdbc, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method BsFinishedWithStream, addr 0x38175d4, size 0x100, virtual false, abstract: false, final false
   inline void BsFinishedWithStream();
 
-  /// @brief Method BsPutIntVS, addr 0x382cf44, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method BsPutIntVS, addr 0x381775c, size 0x4, virtual false, abstract: false, final false
   inline void BsPutIntVS(int32_t numBits, int32_t c);
 
-  /// @brief Method BsPutUChar, addr 0x382cb64, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method BsPutUChar, addr 0x381737c, size 0xc, virtual false, abstract: false, final false
   inline void BsPutUChar(int32_t c);
 
-  /// @brief Method BsPutint, addr 0x382cc24, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method BsPutint, addr 0x381743c, size 0x54, virtual false, abstract: false, final false
   inline void BsPutint(int32_t u);
 
-  /// @brief Method BsSetStream, addr 0x382c4f0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method BsSetStream, addr 0x3816d08, size 0x10, virtual false, abstract: false, final false
   inline void BsSetStream(::System::IO::Stream* f);
 
-  /// @brief Method BsW, addr 0x382cc78, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method BsW, addr 0x3817490, size 0x11c, virtual false, abstract: false, final false
   inline void BsW(int32_t n, int32_t v);
 
-  /// @brief Method Close, addr 0x382ca28, size 0xa0, virtual true, abstract: false, final false
+  /// @brief Method Close, addr 0x3817240, size 0xa0, virtual true, abstract: false, final false
   inline void Close();
 
-  /// @brief Method DoReversibleTransformation, addr 0x382cb70, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method DoReversibleTransformation, addr 0x3817388, size 0xb4, virtual false, abstract: false, final false
   inline void DoReversibleTransformation();
 
-  /// @brief Method EndBlock, addr 0x382c94c, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method EndBlock, addr 0x3817164, size 0xdc, virtual false, abstract: false, final false
   inline void EndBlock();
 
-  /// @brief Method EndCompression, addr 0x382cac8, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method EndCompression, addr 0x38172e0, size 0x7c, virtual false, abstract: false, final false
   inline void EndCompression();
 
-  /// @brief Method Finish, addr 0x382bbb4, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method Finish, addr 0x38163cc, size 0x60, virtual false, abstract: false, final false
   inline void Finish();
 
-  /// @brief Method Flush, addr 0x382cb44, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method Flush, addr 0x381735c, size 0x20, virtual true, abstract: false, final false
   inline void Flush();
 
-  /// @brief Method FullGtU, addr 0x382e2e0, size 0x2f4, virtual false, abstract: false, final false
+  /// @brief Method FullGtU, addr 0x3818af8, size 0x2f4, virtual false, abstract: false, final false
   inline bool FullGtU(int32_t i1, int32_t i2);
 
-  /// @brief Method GenerateMTFValues, addr 0x382dc5c, size 0x390, virtual false, abstract: false, final false
+  /// @brief Method GenerateMTFValues, addr 0x3818474, size 0x390, virtual false, abstract: false, final false
   inline void GenerateMTFValues();
 
-  /// @brief Method HbAssignCodes, addr 0x382cebc, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method HbAssignCodes, addr 0x38176d4, size 0x88, virtual false, abstract: false, final false
   inline void HbAssignCodes(::ArrayW<int32_t> code, ::ArrayW<char16_t> length, int32_t minLen, int32_t maxLen, int32_t alphaSize);
 
-  /// @brief Method HbMakeCodeLengths, addr 0x382bcd4, size 0x604, virtual false, abstract: false, final false
+  /// @brief Method HbMakeCodeLengths, addr 0x38164ec, size 0x604, virtual false, abstract: false, final false
   static inline void HbMakeCodeLengths(::ArrayW<char16_t> len, ::ArrayW<int32_t> freq, int32_t alphaSize, int32_t maxLen);
 
-  /// @brief Method InitBlock, addr 0x382c638, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method InitBlock, addr 0x3816e50, size 0x6c, virtual false, abstract: false, final false
   inline void InitBlock();
 
-  /// @brief Method Initialize, addr 0x382c5fc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x3816e14, size 0x3c, virtual false, abstract: false, final false
   inline void Initialize();
 
-  /// @brief Method MainSort, addr 0x382eab0, size 0x804, virtual false, abstract: false, final false
+  /// @brief Method MainSort, addr 0x38192c8, size 0x804, virtual false, abstract: false, final false
   inline void MainSort();
 
-  /// @brief Method MakeMaps, addr 0x382bc48, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method MakeMaps, addr 0x3816460, size 0x8c, virtual false, abstract: false, final false
   inline void MakeMaps();
 
-  /// @brief Method Med3, addr 0x382e648, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method Med3, addr 0x3818e60, size 0x2c, virtual false, abstract: false, final false
   inline char16_t Med3(char16_t a, char16_t b, char16_t c);
 
-  /// @brief Method MoveToFrontCodeAndSend, addr 0x382cd94, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method MoveToFrontCodeAndSend, addr 0x38175ac, size 0x28, virtual false, abstract: false, final false
   inline void MoveToFrontCodeAndSend();
 
   static inline ::Org::BouncyCastle::Apache::Bzip2::CBZip2OutputStream* New_ctor(::System::IO::Stream* inStream);
 
   static inline ::Org::BouncyCastle::Apache::Bzip2::CBZip2OutputStream* New_ctor(::System::IO::Stream* inStream, int32_t inBlockSize);
 
-  /// @brief Method Panic, addr 0x382bc44, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Panic, addr 0x381645c, size 0x4, virtual false, abstract: false, final false
   static inline void Panic();
 
-  /// @brief Method QSort3, addr 0x382e674, size 0x438, virtual false, abstract: false, final false
+  /// @brief Method QSort3, addr 0x3818e8c, size 0x438, virtual false, abstract: false, final false
   inline void QSort3(int32_t loSt, int32_t hiSt, int32_t dSt);
 
-  /// @brief Method RandomiseBlock, addr 0x382f2b4, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method RandomiseBlock, addr 0x3819acc, size 0x13c, virtual false, abstract: false, final false
   inline void RandomiseBlock();
 
-  /// @brief Method Read, addr 0x382f3f0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method Read, addr 0x3819c08, size 0x8, virtual true, abstract: false, final false
   inline int32_t Read(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method Seek, addr 0x382f3f8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method Seek, addr 0x3819c10, size 0x8, virtual true, abstract: false, final false
   inline int64_t Seek(int64_t offset, ::System::IO::SeekOrigin origin);
 
-  /// @brief Method SendMTFValues, addr 0x382cf48, size 0xd14, virtual false, abstract: false, final false
+  /// @brief Method SendMTFValues, addr 0x3817760, size 0xd14, virtual false, abstract: false, final false
   inline void SendMTFValues();
 
-  /// @brief Method SetLength, addr 0x382f400, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method SetLength, addr 0x3819c18, size 0x4, virtual true, abstract: false, final false
   inline void SetLength(int64_t value);
 
-  /// @brief Method SimpleSort, addr 0x382dfec, size 0x2f4, virtual false, abstract: false, final false
+  /// @brief Method SimpleSort, addr 0x3818804, size 0x2f4, virtual false, abstract: false, final false
   inline void SimpleSort(int32_t lo, int32_t hi, int32_t d);
 
-  /// @brief Method Vswap, addr 0x382e5d4, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method Vswap, addr 0x3818dec, size 0x74, virtual false, abstract: false, final false
   inline void Vswap(int32_t p1, int32_t p2, int32_t n);
 
-  /// @brief Method Write, addr 0x382f404, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x3819c1c, size 0x88, virtual true, abstract: false, final false
   inline void Write(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method WriteByte, addr 0x382c6a4, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method WriteByte, addr 0x3816ebc, size 0x74, virtual true, abstract: false, final false
   inline void WriteByte(uint8_t bv);
 
-  /// @brief Method WriteRun, addr 0x382c718, size 0x234, virtual false, abstract: false, final false
+  /// @brief Method WriteRun, addr 0x3816f30, size 0x234, virtual false, abstract: false, final false
   inline void WriteRun();
 
   constexpr int32_t const& __cordl_internal_get_allowableBlockSize() const;
@@ -552,28 +552,28 @@ public:
 
   constexpr void __cordl_internal_set_zptr(::ArrayW<int32_t> value);
 
-  /// @brief Method .ctor, addr 0x382bba8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38163c0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* inStream);
 
-  /// @brief Method .ctor, addr 0x382c2d8, size 0x218, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3816af0, size 0x218, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* inStream, int32_t inBlockSize);
 
-  /// @brief Method get_CanRead, addr 0x382f48c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanRead, addr 0x3819ca4, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanRead();
 
-  /// @brief Method get_CanSeek, addr 0x382f494, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanSeek, addr 0x3819cac, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanSeek();
 
-  /// @brief Method get_CanWrite, addr 0x382f49c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanWrite, addr 0x3819cb4, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanWrite();
 
-  /// @brief Method get_Length, addr 0x382f4a4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Length, addr 0x3819cbc, size 0x8, virtual true, abstract: false, final false
   inline int64_t get_Length();
 
-  /// @brief Method get_Position, addr 0x382f4ac, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Position, addr 0x3819cc4, size 0x8, virtual true, abstract: false, final false
   inline int64_t get_Position();
 
-  /// @brief Method set_Position, addr 0x382f4b4, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method set_Position, addr 0x3819ccc, size 0x4, virtual true, abstract: false, final false
   inline void set_Position(int64_t value);
 
 protected:

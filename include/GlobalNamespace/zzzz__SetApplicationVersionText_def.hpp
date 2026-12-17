@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SetApplicationVersionText.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Color_def.hpp"
@@ -59,14 +59,14 @@ public:
 
   static inline ::GlobalNamespace::SetApplicationVersionText* New_ctor();
 
-  /// @brief Method SetText, addr 0x5e05218, size 0x300, virtual false, abstract: false, final false
+  /// @brief Method SetText, addr 0x5dec388, size 0x300, virtual false, abstract: false, final false
   inline void SetText(::BeatSaber::Init::GameVersion* gameVersion);
 
-  /// @brief Method Start, addr 0x5e05104, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5dec274, size 0x114, virtual false, abstract: false, final false
   inline void Start();
 
   /// [DebugMember((Meta.XR.ImmersiveDebugger.DebugColor)1)]
-  /// @brief Method ToggleVersionColor, addr 0x5e05518, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method ToggleVersionColor, addr 0x5dec688, size 0x94, virtual false, abstract: false, final false
   inline void ToggleVersionColor();
 
   constexpr ::UnityW<::TMPro::TextMeshPro> const& __cordl_internal_get__buildIdText() const;
@@ -117,7 +117,7 @@ public:
 
   constexpr void __cordl_internal_set__versionText(::UnityW<::TMPro::TextMeshPro> value);
 
-  /// @brief Method .ctor, addr 0x5e055ac, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dec71c, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

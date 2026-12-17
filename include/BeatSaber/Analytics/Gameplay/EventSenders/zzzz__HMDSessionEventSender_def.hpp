@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Analytics/Gameplay/EventSenders/HMDSessionEventSender.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatSaber/Analytics/Gameplay/EventSenders/zzzz__EventSenderBase_def.hpp"
 #include "System/zzzz__DateTime_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(HMDSessionEventSender)
 namespace BeatSaber::Analytics::Gameplay::EventSenders {
 class IHMDSessionEventSender;
@@ -53,19 +53,19 @@ public:
   /// @brief Convert operator to "::BeatSaber::Analytics::Gameplay::EventSenders::IHMDSessionEventSender"
   constexpr operator ::BeatSaber::Analytics::Gameplay::EventSenders::IHMDSessionEventSender*() noexcept;
 
-  /// @brief Method NewEventsBuilder, addr 0x3506128, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method NewEventsBuilder, addr 0x34f9930, size 0x14, virtual false, abstract: false, final false
   inline ::BeatSaber::Analytics::Gameplay::EventsBuilder* NewEventsBuilder();
 
   static inline ::BeatSaber::Analytics::Gameplay::EventSenders::HMDSessionEventSender* New_ctor(::OSCE::Analytics::AnalyticsManager* analyticsManager,
                                                                                                 ::BeatSaber::Analytics::Gameplay::EventsBuilderFactory* eventsBuilderFactory, ::StringW platform);
 
-  /// @brief Method SegmentNameFor, addr 0x35060d0, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method SegmentNameFor, addr 0x34f98d8, size 0x50, virtual false, abstract: false, final false
   static inline ::StringW SegmentNameFor(::StringW platform);
 
-  /// @brief Method SendHMDSessionEnd, addr 0x3506328, size 0x218, virtual true, abstract: false, final true
+  /// @brief Method SendHMDSessionEnd, addr 0x34f9b30, size 0x218, virtual true, abstract: false, final true
   inline void SendHMDSessionEnd();
 
-  /// @brief Method SendHMDSessionStart, addr 0x350613c, size 0x1ec, virtual true, abstract: false, final true
+  /// @brief Method SendHMDSessionStart, addr 0x34f9944, size 0x1ec, virtual true, abstract: false, final true
   inline void SendHMDSessionStart();
 
   constexpr ::BeatSaber::Analytics::Gameplay::EventsBuilderFactory* const& __cordl_internal_get__eventsBuilderFactory() const;
@@ -92,10 +92,10 @@ public:
 
   constexpr void __cordl_internal_set__startSessionTime(::System::DateTime value);
 
-  /// @brief Method .ctor, addr 0x3503d60, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x34f7568, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::OSCE::Analytics::AnalyticsManager* analyticsManager, ::BeatSaber::Analytics::Gameplay::EventsBuilderFactory* eventsBuilderFactory, ::StringW platform);
 
-  /// @brief Method get_CurrentSegment, addr 0x3506120, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CurrentSegment, addr 0x34f9928, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_CurrentSegment();
 
   /// @brief Convert to "::BeatSaber::Analytics::Gameplay::EventSenders::IHMDSessionEventSender"
@@ -116,7 +116,7 @@ public:
   HMDSessionEventSender(HMDSessionEventSender const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22919 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22835 };
 
   /// @brief Field _eventsBuilderFactory, offset: 0x18, size: 0x8, def value: None
   ::BeatSaber::Analytics::Gameplay::EventsBuilderFactory* ____eventsBuilderFactory;

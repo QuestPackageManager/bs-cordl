@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/ColorUtility.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -35,31 +35,31 @@ namespace UnityEngine::ProBuilder {
 class CORDL_TYPE ColorUtility : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method DeltaE, addr 0x6b02754, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method DeltaE, addr 0x6ae99cc, size 0x44, virtual false, abstract: false, final false
   static inline float_t DeltaE(::UnityEngine::ProBuilder::CIELabColor* lhs, ::UnityEngine::ProBuilder::CIELabColor* rhs);
 
-  /// @brief Method GetColor, addr 0x6b02698, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method GetColor, addr 0x6ae9910, size 0xbc, virtual false, abstract: false, final false
   static inline ::UnityEngine::Color GetColor(::UnityEngine::Vector3 vec);
 
-  /// @brief Method HSVtoRGB, addr 0x6b027b0, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method HSVtoRGB, addr 0x6ae9a28, size 0xf4, virtual false, abstract: false, final false
   static inline ::UnityEngine::Color HSVtoRGB(float_t h, float_t s, float_t v);
 
-  /// @brief Method HSVtoRGB, addr 0x6b02798, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method HSVtoRGB, addr 0x6ae9a10, size 0x18, virtual false, abstract: false, final false
   static inline ::UnityEngine::Color HSVtoRGB(::UnityEngine::ProBuilder::HSVColor* hsv);
 
-  /// @brief Method RGBToXYZ, addr 0x6b0214c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method RGBToXYZ, addr 0x6ae93c4, size 0x4, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::XYZColor* RGBToXYZ(::UnityEngine::Color col);
 
-  /// @brief Method RGBToXYZ, addr 0x6b02154, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method RGBToXYZ, addr 0x6ae93cc, size 0x1a8, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::XYZColor* RGBToXYZ(float_t r, float_t g, float_t b);
 
-  /// @brief Method RGBtoHSV, addr 0x6b01ec8, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method RGBtoHSV, addr 0x6ae9140, size 0x158, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::HSVColor* RGBtoHSV(::UnityEngine::Color color);
 
-  /// @brief Method XYZToCIE_Lab, addr 0x6b023e4, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method XYZToCIE_Lab, addr 0x6ae965c, size 0x164, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::CIELabColor* XYZToCIE_Lab(::UnityEngine::ProBuilder::XYZColor* xyz);
 
-  /// @brief Method approx, addr 0x6b02630, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method approx, addr 0x6ae98a8, size 0x68, virtual false, abstract: false, final false
   static inline bool approx(float_t lhs, float_t rhs);
 
 protected:
@@ -77,7 +77,7 @@ public:
   ColorUtility(ColorUtility const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17288 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17286 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

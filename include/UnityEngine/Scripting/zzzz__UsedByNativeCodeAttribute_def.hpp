@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Scripting/UsedByNativeCodeAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(UsedByNativeCodeAttribute)
 // Forward declare root types
 namespace UnityEngine::Scripting {
@@ -37,14 +37,14 @@ public:
 
   constexpr void __cordl_internal_set__Name_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x7053078, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x703a2fc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x705307c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x703a300, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW name);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Name, addr 0x7053084, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Name, addr 0x703a308, size 0x8, virtual false, abstract: false, final false
   inline void set_Name(::StringW value);
 
 protected:
@@ -62,7 +62,7 @@ public:
   UsedByNativeCodeAttribute(UsedByNativeCodeAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23682 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23598 };
 
   /// [CompilerGenerated]
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]

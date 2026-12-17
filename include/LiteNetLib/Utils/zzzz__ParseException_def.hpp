@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "LiteNetLib/Utils/ParseException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Exception_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ParseException)
 // Forward declare root types
 namespace LiteNetLib::Utils {
@@ -22,7 +22,7 @@ public:
   // Declarations
   static inline ::LiteNetLib::Utils::ParseException* New_ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x5cfb878, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ce3498, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
 protected:
@@ -40,7 +40,7 @@ public:
   ParseException(ParseException const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20657 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20655 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

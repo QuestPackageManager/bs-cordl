@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIR/CommandList.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/InteropServices/zzzz__GCHandle_def.hpp"
@@ -9,7 +9,7 @@ CORDL_MODULE_INIT
 #include "Unity/Collections/zzzz__MemoryLabel_def.hpp"
 #include "UnityEngine/UIElements/UIR/zzzz__CommandFlags_def.hpp"
 #include "UnityEngine/zzzz__Vector4_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CommandList)
 namespace System::Collections::Generic {
@@ -120,34 +120,34 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method ApplyBatchProps, addr 0x719fecc, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method ApplyBatchProps, addr 0x7187150, size 0xf0, virtual false, abstract: false, final false
   inline void ApplyBatchProps();
 
-  /// @brief Method ApplyUserProps, addr 0x719fdc8, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method ApplyUserProps, addr 0x718704c, size 0x104, virtual false, abstract: false, final false
   inline void ApplyUserProps(::UnityEngine::MaterialPropertyBlock* userProps);
 
-  /// @brief Method Dispose, addr 0x71a0164, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x71873e8, size 0x8, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x71a016c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x71873f0, size 0x90, virtual false, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method DrawRanges, addr 0x719ffbc, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method DrawRanges, addr 0x7187240, size 0x198, virtual false, abstract: false, final false
   inline void DrawRanges(::UnityEngine::UIElements::UIR::Utility_GPUBuffer_1<uint16_t>* ib, ::UnityEngine::UIElements::UIR::Utility_GPUBuffer_1<::UnityEngine::UIElements::Vertex>* vb,
                          ::Unity::Collections::NativeSlice_1<::UnityEngine::UIElements::UIR::DrawBufferRange> ranges);
 
-  /// @brief Method Execute, addr 0x719f660, size 0x5d0, virtual false, abstract: false, final false
+  /// @brief Method Execute, addr 0x71868e4, size 0x5d0, virtual false, abstract: false, final false
   inline void Execute();
 
-  /// @brief Method Init, addr 0x719f4fc, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x7186780, size 0x164, virtual false, abstract: false, final false
   inline void Init(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::Material* material, ::UnityEngine::UIElements::UIR::CommandFlags commandFlags);
 
   static inline ::UnityEngine::UIElements::UIR::CommandList* New_ctor(::System::IntPtr vertexDecl, ::System::IntPtr stencilState);
 
-  /// @brief Method Reset, addr 0x719f458, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x71866dc, size 0xa4, virtual false, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method SetTexture, addr 0x719fc30, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method SetTexture, addr 0x7186eb4, size 0x198, virtual false, abstract: false, final false
   inline void SetTexture(int32_t name, ::UnityEngine::Texture* texture, int32_t gpuDataOffset, ::UnityEngine::Vector4 gpuData0, ::UnityEngine::Vector4 gpuData1);
 
   constexpr bool const& __cordl_internal_get__disposed_k__BackingField() const;
@@ -222,13 +222,13 @@ public:
 
   constexpr void __cordl_internal_set_m_VertexDecl(::System::IntPtr value);
 
-  /// @brief Method .ctor, addr 0x719f284, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7186508, size 0x1d4, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr vertexDecl, ::System::IntPtr stencilState);
 
   static inline ::Unity::Collections::MemoryLabel getStaticF_k_MemoryLabel();
 
   /// [CompilerGenerated]
-  /// @brief Method get_disposed, addr 0x71a0154, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_disposed, addr 0x71873d8, size 0x8, virtual false, abstract: false, final false
   inline bool get_disposed();
 
   /// @brief Convert to "::System::IDisposable"
@@ -237,7 +237,7 @@ public:
   static inline void setStaticF_k_MemoryLabel(::Unity::Collections::MemoryLabel value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_disposed, addr 0x71a015c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_disposed, addr 0x71873e0, size 0x8, virtual false, abstract: false, final false
   inline void set_disposed(bool value);
 
 protected:

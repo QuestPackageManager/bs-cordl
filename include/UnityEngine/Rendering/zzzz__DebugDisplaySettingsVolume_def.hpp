@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/DebugDisplaySettingsVolume.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/Rendering/zzzz__DebugDisplaySettingsPanel_1_def.hpp"
 #include "UnityEngine/Rendering/zzzz__DebugUI_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -224,7 +224,7 @@ public:
   DebugDisplaySettingsVolume_Styles(DebugDisplaySettingsVolume_Styles const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8829 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8827 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -380,7 +380,7 @@ public:
   DebugDisplaySettingsVolume_Strings(DebugDisplaySettingsVolume_Strings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8830 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8828 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -409,7 +409,7 @@ public:
                                                                           ::UnityW<::UnityEngine::Rendering::Volume> volume) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8831 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8829 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x28 };
@@ -462,19 +462,19 @@ public:
 
   static inline ::UnityEngine::Rendering::WidgetFactory_DebugDisplaySettingsVolume___c* New_ctor();
 
-  /// @brief Method <CreateVolumeParameterWidget>b__2_0, addr 0x6bb4fb0, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method <CreateVolumeParameterWidget>b__2_0, addr 0x6b9c228, size 0x5c, virtual false, abstract: false, final false
   inline ::System::Object* _CreateVolumeParameterWidget_b__2_0();
 
-  /// @brief Method <CreateVolumeTable>b__7_0, addr 0x6bb500c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <CreateVolumeTable>b__7_0, addr 0x6b9c284, size 0x8, virtual false, abstract: false, final false
   inline bool _CreateVolumeTable_b__7_0();
 
-  /// @brief Method <GenerateTableColumns>b__8_3, addr 0x6bb5014, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <GenerateTableColumns>b__8_3, addr 0x6b9c28c, size 0x14, virtual false, abstract: false, final false
   inline ::System::Object* _GenerateTableColumns_b__8_3();
 
-  /// @brief Method <.cctor>b__10_0, addr 0x6bb5028, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__10_0, addr 0x6b9c2a0, size 0x14, virtual false, abstract: false, final false
   inline ::System::Object* __cctor_b__10_0();
 
-  /// @brief Method .ctor, addr 0x6bb4fac, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b9c224, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Rendering::WidgetFactory_DebugDisplaySettingsVolume___c* getStaticF___9();
@@ -508,7 +508,7 @@ public:
   WidgetFactory_DebugDisplaySettingsVolume___c(WidgetFactory_DebugDisplaySettingsVolume___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8832 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8830 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -529,16 +529,16 @@ public:
 
   static inline ::UnityEngine::Rendering::WidgetFactory_DebugDisplaySettingsVolume___c__DisplayClass0_0* New_ctor();
 
-  /// @brief Method <CreateComponentSelector>b__0, addr 0x6bb503c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method <CreateComponentSelector>b__0, addr 0x6b9c2b4, size 0x58, virtual false, abstract: false, final false
   inline int32_t _CreateComponentSelector_b__0();
 
-  /// @brief Method <CreateComponentSelector>b__1, addr 0x6bb5094, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method <CreateComponentSelector>b__1, addr 0x6b9c30c, size 0x64, virtual false, abstract: false, final false
   inline void _CreateComponentSelector_b__1(int32_t value);
 
-  /// @brief Method <CreateComponentSelector>b__2, addr 0x6bb50f8, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method <CreateComponentSelector>b__2, addr 0x6b9c370, size 0x58, virtual false, abstract: false, final false
   inline int32_t _CreateComponentSelector_b__2();
 
-  /// @brief Method <CreateComponentSelector>b__3, addr 0x6bb5150, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method <CreateComponentSelector>b__3, addr 0x6b9c3c8, size 0x64, virtual false, abstract: false, final false
   inline void _CreateComponentSelector_b__3(int32_t value);
 
   constexpr ::UnityEngine::Rendering::DebugDisplaySettingsVolume_SettingsPanel* const& __cordl_internal_get_panel() const;
@@ -547,7 +547,7 @@ public:
 
   constexpr void __cordl_internal_set_panel(::UnityEngine::Rendering::DebugDisplaySettingsVolume_SettingsPanel* value);
 
-  /// @brief Method .ctor, addr 0x6bb2f14, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b9a18c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -565,7 +565,7 @@ public:
   WidgetFactory_DebugDisplaySettingsVolume___c__DisplayClass0_0(WidgetFactory_DebugDisplaySettingsVolume___c__DisplayClass0_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8833 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8831 };
 
   /// @brief Field panel, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Rendering::DebugDisplaySettingsVolume_SettingsPanel* ___panel;
@@ -591,10 +591,10 @@ public:
 
   static inline ::UnityEngine::Rendering::WidgetFactory_DebugDisplaySettingsVolume___c__DisplayClass1_0* New_ctor();
 
-  /// @brief Method <CreateCameraSelector>b__0, addr 0x6bb51b4, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method <CreateCameraSelector>b__0, addr 0x6b9c42c, size 0x58, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Object> _CreateCameraSelector_b__0();
 
-  /// @brief Method <CreateCameraSelector>b__1, addr 0x6bb520c, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method <CreateCameraSelector>b__1, addr 0x6b9c484, size 0x94, virtual false, abstract: false, final false
   inline void _CreateCameraSelector_b__1(::UnityEngine::Object* value);
 
   constexpr ::UnityEngine::Rendering::DebugDisplaySettingsVolume_SettingsPanel* const& __cordl_internal_get_panel() const;
@@ -603,7 +603,7 @@ public:
 
   constexpr void __cordl_internal_set_panel(::UnityEngine::Rendering::DebugDisplaySettingsVolume_SettingsPanel* value);
 
-  /// @brief Method .ctor, addr 0x6bb311c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b9a394, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -621,7 +621,7 @@ public:
   WidgetFactory_DebugDisplaySettingsVolume___c__DisplayClass1_0(WidgetFactory_DebugDisplaySettingsVolume___c__DisplayClass1_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8834 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8832 };
 
   /// @brief Field panel, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Rendering::DebugDisplaySettingsVolume_SettingsPanel* ___panel;
@@ -653,7 +653,7 @@ public:
 
   constexpr void __cordl_internal_set_data(::UnityEngine::Rendering::DebugDisplaySettingsVolume* value);
 
-  /// @brief Method .ctor, addr 0x6bb4d94, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b9c00c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -671,7 +671,7 @@ public:
   WidgetFactory_DebugDisplaySettingsVolume___c__DisplayClass8_0(WidgetFactory_DebugDisplaySettingsVolume___c__DisplayClass8_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8835 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8833 };
 
   /// @brief Field data, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Rendering::DebugDisplaySettingsVolume* ___data;
@@ -701,16 +701,16 @@ public:
 
   static inline ::UnityEngine::Rendering::WidgetFactory_DebugDisplaySettingsVolume___c__DisplayClass8_1* New_ctor();
 
-  /// @brief Method <GenerateTableColumns>b__0, addr 0x6bb52a0, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method <GenerateTableColumns>b__0, addr 0x6b9c518, size 0x164, virtual false, abstract: false, final false
   inline ::System::Object* _GenerateTableColumns_b__0();
 
-  /// @brief Method <GenerateTableColumns>b__1, addr 0x6bb5404, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <GenerateTableColumns>b__1, addr 0x6b9c67c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Object> _GenerateTableColumns_b__1();
 
-  /// @brief Method <GenerateTableColumns>b__2, addr 0x6bb540c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <GenerateTableColumns>b__2, addr 0x6b9c684, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* _GenerateTableColumns_b__2();
 
-  /// @brief Method <GenerateTableColumns>b__4, addr 0x6bb543c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <GenerateTableColumns>b__4, addr 0x6b9c6b4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Object> _GenerateTableColumns_b__4();
 
   constexpr ::UnityEngine::Rendering::WidgetFactory_DebugDisplaySettingsVolume___c__DisplayClass8_0* const& __cordl_internal_get_CS$__8__locals1() const;
@@ -725,7 +725,7 @@ public:
 
   constexpr void __cordl_internal_set_chain(::UnityEngine::Rendering::WidgetFactory_DebugDisplaySettingsVolume_VolumeParameterChain value);
 
-  /// @brief Method .ctor, addr 0x6bb4d98, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b9c010, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -743,7 +743,7 @@ public:
   WidgetFactory_DebugDisplaySettingsVolume___c__DisplayClass8_1(WidgetFactory_DebugDisplaySettingsVolume___c__DisplayClass8_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8836 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8834 };
 
   /// @brief Field chain, offset: 0x10, size: 0x28, def value: None
   ::UnityEngine::Rendering::WidgetFactory_DebugDisplaySettingsVolume_VolumeParameterChain ___chain;
@@ -783,34 +783,34 @@ public:
   /// @brief Field s_EmptyDebugUIValue, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_EmptyDebugUIValue, put = setStaticF_s_EmptyDebugUIValue)) ::UnityEngine::Rendering::DebugUI_Value* s_EmptyDebugUIValue;
 
-  /// @brief Method CreateCameraSelector, addr 0x6bb2f84, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method CreateCameraSelector, addr 0x6b9a1fc, size 0x198, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::DebugUI_CameraSelector*
   CreateCameraSelector(::UnityEngine::Rendering::DebugDisplaySettingsVolume_SettingsPanel* panel,
                        ::System::Action_2<::UnityEngine::Rendering::DebugUI_Field_1<::UnityW<::UnityEngine::Object>>*, ::UnityW<::UnityEngine::Object>>* refresh);
 
-  /// @brief Method CreateComponentSelector, addr 0x6bb280c, size 0x708, virtual false, abstract: false, final false
+  /// @brief Method CreateComponentSelector, addr 0x6b99a84, size 0x708, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::DebugUI_EnumField* CreateComponentSelector(::UnityEngine::Rendering::DebugDisplaySettingsVolume_SettingsPanel* panel,
                                                                                      ::System::Action_2<::UnityEngine::Rendering::DebugUI_Field_1<int32_t>*, int32_t>* refresh);
 
-  /// @brief Method CreateVolumeParameterWidget, addr 0x6bb322c, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method CreateVolumeParameterWidget, addr 0x6b9a4a4, size 0x140, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::DebugUI_Widget* CreateVolumeParameterWidget(::StringW name, bool isResultParameter, ::UnityEngine::Rendering::VolumeParameter* param);
 
-  /// @brief Method CreateVolumeTable, addr 0x6bb3ed4, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method CreateVolumeTable, addr 0x6b9b14c, size 0x1d4, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::DebugUI_Table* CreateVolumeTable(::UnityEngine::Rendering::DebugDisplaySettingsVolume* data);
 
-  /// @brief Method GenerateTableColumns, addr 0x6bb4334, size 0xa60, virtual false, abstract: false, final false
+  /// @brief Method GenerateTableColumns, addr 0x6b9b5ac, size 0xa60, virtual false, abstract: false, final false
   static inline void GenerateTableColumns(::UnityEngine::Rendering::DebugUI_Table* table, ::UnityEngine::Rendering::DebugDisplaySettingsVolume* data,
                                           ::System::Collections::Generic::List_1<::UnityEngine::Rendering::WidgetFactory_DebugDisplaySettingsVolume_VolumeParameterChain>* resolutionChain);
 
-  /// @brief Method GenerateTableRows, addr 0x6bb40a8, size 0x28c, virtual false, abstract: false, final false
+  /// @brief Method GenerateTableRows, addr 0x6b9b320, size 0x28c, virtual false, abstract: false, final false
   static inline void GenerateTableRows(::UnityEngine::Rendering::DebugUI_Table* table,
                                        ::System::Collections::Generic::List_1<::UnityEngine::Rendering::WidgetFactory_DebugDisplaySettingsVolume_VolumeParameterChain>* resolutionChain);
 
-  /// @brief Method GetResolutionChain, addr 0x6bb34f4, size 0x9e0, virtual false, abstract: false, final false
+  /// @brief Method GetResolutionChain, addr 0x6b9a76c, size 0x9e0, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::List_1<::UnityEngine::Rendering::WidgetFactory_DebugDisplaySettingsVolume_VolumeParameterChain>*
   GetResolutionChain(::UnityEngine::Rendering::DebugDisplaySettingsVolume* data);
 
-  /// @brief Method GetSelectedVolumeComponent, addr 0x6bb336c, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method GetSelectedVolumeComponent, addr 0x6b9a5e4, size 0x188, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Rendering::VolumeComponent> GetSelectedVolumeComponent(::UnityEngine::Rendering::VolumeProfile* profile, ::System::Type* selectedType);
 
   static inline ::UnityEngine::Rendering::DebugUI_Value* getStaticF_s_EmptyDebugUIValue();
@@ -832,7 +832,7 @@ public:
   DebugDisplaySettingsVolume_WidgetFactory(DebugDisplaySettingsVolume_WidgetFactory const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8837 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8835 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -868,16 +868,16 @@ public:
 
   constexpr void __cordl_internal_set_data(::UnityEngine::Rendering::DebugDisplaySettingsVolume* value);
 
-  /// @brief Method <.ctor>b__0, addr 0x6bb5a2c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <.ctor>b__0, addr 0x6b9cca4, size 0x14, virtual false, abstract: false, final false
   inline void __ctor_b__0(::UnityEngine::Rendering::DebugUI_Field_1<::UnityW<::UnityEngine::Object>>* _, ::UnityEngine::Object* __);
 
-  /// @brief Method <.ctor>b__1, addr 0x6bb5a40, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <.ctor>b__1, addr 0x6b9ccb8, size 0x14, virtual false, abstract: false, final false
   inline void __ctor_b__1(::UnityEngine::Rendering::DebugUI_Field_1<int32_t>* _, int32_t __);
 
-  /// @brief Method <.ctor>b__2, addr 0x6bb5a54, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method <.ctor>b__2, addr 0x6b9cccc, size 0x94, virtual false, abstract: false, final false
   inline bool __ctor_b__2();
 
-  /// @brief Method .ctor, addr 0x6bb5574, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b9c7ec, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -895,7 +895,7 @@ public:
   SettingsPanel_DebugDisplaySettingsVolume___c__DisplayClass3_0(SettingsPanel_DebugDisplaySettingsVolume___c__DisplayClass3_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8838 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8836 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Rendering::DebugDisplaySettingsVolume_SettingsPanel* _____4__this;
@@ -928,16 +928,16 @@ public:
   /// @brief Field m_VolumeTable, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_m_VolumeTable, put = __cordl_internal_set_m_VolumeTable)) ::UnityEngine::Rendering::DebugUI_Table* m_VolumeTable;
 
-  /// @brief Method Dispose, addr 0x6bb544c, size 0x128, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x6b9c6c4, size 0x128, virtual true, abstract: false, final false
   inline void Dispose();
 
   static inline ::UnityEngine::Rendering::DebugDisplaySettingsVolume_SettingsPanel* New_ctor(::UnityEngine::Rendering::DebugDisplaySettingsVolume* data);
 
-  /// @brief Method OnVolumeInfluenceChanged, addr 0x6bb557c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method OnVolumeInfluenceChanged, addr 0x6b9c7f4, size 0x84, virtual false, abstract: false, final false
   inline void OnVolumeInfluenceChanged(::UnityEngine::Rendering::ObservableList_1<::UnityW<::UnityEngine::Rendering::Volume>>* sender,
                                        ::UnityEngine::Rendering::ListChangedEventArgs_1<::UnityW<::UnityEngine::Rendering::Volume>>* e);
 
-  /// @brief Method Refresh, addr 0x6bb5600, size 0x404, virtual false, abstract: false, final false
+  /// @brief Method Refresh, addr 0x6b9c878, size 0x404, virtual false, abstract: false, final false
   inline void Refresh();
 
   constexpr ::UnityEngine::Rendering::DebugUI_Table* const& __cordl_internal_get_m_VolumeTable() const;
@@ -946,10 +946,10 @@ public:
 
   constexpr void __cordl_internal_set_m_VolumeTable(::UnityEngine::Rendering::DebugUI_Table* value);
 
-  /// @brief Method .ctor, addr 0x6bb2078, size 0x494, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b992f0, size 0x494, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::DebugDisplaySettingsVolume* data);
 
-  /// @brief Method get_Flags, addr 0x6bb5444, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Flags, addr 0x6b9c6bc, size 0x8, virtual true, abstract: false, final false
   inline ::UnityEngine::Rendering::DebugUI_Flags get_Flags();
 
 protected:
@@ -967,7 +967,7 @@ public:
   DebugDisplaySettingsVolume_SettingsPanel(DebugDisplaySettingsVolume_SettingsPanel const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8839 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8837 };
 
   /// @brief Field m_VolumeTable, offset: 0x28, size: 0x8, def value: None
   ::UnityEngine::Rendering::DebugUI_Table* ___m_VolumeTable;
@@ -999,10 +999,10 @@ public:
 
   constexpr void __cordl_internal_set_value(::System::Type* value);
 
-  /// @brief Method .ctor, addr 0x6bb124c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b984c4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method <set_selectedComponentType>b__0, addr 0x6bb5ae8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method <set_selectedComponentType>b__0, addr 0x6b9cd60, size 0x3c, virtual false, abstract: false, final false
   inline bool _set_selectedComponentType_b__0(::System::ValueTuple_2<::StringW, ::System::Type*> t);
 
 protected:
@@ -1020,7 +1020,7 @@ public:
   DebugDisplaySettingsVolume___c__DisplayClass10_0(DebugDisplaySettingsVolume___c__DisplayClass10_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8840 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8838 };
 
   /// @brief Field value, offset: 0x10, size: 0x8, def value: None
   ::System::Type* ___value;
@@ -1100,27 +1100,27 @@ public:
   /// @brief Convert operator to "::UnityEngine::Rendering::IDebugDisplaySettingsQuery"
   constexpr operator ::UnityEngine::Rendering::IDebugDisplaySettingsQuery*() noexcept;
 
-  /// @brief Method AreVolumesChanged, addr 0x6bb1368, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method AreVolumesChanged, addr 0x6b985e0, size 0x158, virtual false, abstract: false, final false
   static inline bool AreVolumesChanged(
       ::UnityEngine::Rendering::ObservableList_1<::UnityW<::UnityEngine::Rendering::Volume>>* influenceVolumes,
       /* [TupleElementNames(new[] { "volume", "weight" })] */ ::System::Collections::Generic::List_1<::System::ValueTuple_2<::UnityW<::UnityEngine::Rendering::Volume>, float_t>>* volumesWeights);
 
-  /// @brief Method ClearInterpolationData, addr 0x6bb12f0, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method ClearInterpolationData, addr 0x6b98568, size 0x78, virtual false, abstract: false, final false
   inline void ClearInterpolationData();
 
-  /// @brief Method CreatePanel, addr 0x6bb201c, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method CreatePanel, addr 0x6b99294, size 0x5c, virtual true, abstract: false, final true
   inline ::UnityEngine::Rendering::IDebugDisplaySettingsPanelDisposable* CreatePanel();
 
-  /// @brief Method DestroyVolumeInterpolatedResults, addr 0x6bb0f58, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method DestroyVolumeInterpolatedResults, addr 0x6b981d0, size 0x94, virtual false, abstract: false, final false
   inline void DestroyVolumeInterpolatedResults();
 
-  /// @brief Method ExtractResult, addr 0x6bb1c48, size 0x3cc, virtual false, abstract: false, final false
+  /// @brief Method ExtractResult, addr 0x6b98ec0, size 0x3cc, virtual false, abstract: false, final false
   static inline ::StringW ExtractResult(::UnityEngine::Rendering::VolumeParameter* param);
 
-  /// @brief Method GetVolumeWeight, addr 0x6bb19c0, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method GetVolumeWeight, addr 0x6b98c38, size 0x16c, virtual false, abstract: false, final false
   inline float_t GetVolumeWeight(::UnityEngine::Rendering::Volume* volume);
 
-  /// @brief Method GetVolumesList, addr 0x6bb1b2c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetVolumesList, addr 0x6b98da4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::ObservableList_1<::UnityW<::UnityEngine::Rendering::Volume>>* GetVolumesList();
 
   static inline ::UnityEngine::Rendering::DebugDisplaySettingsVolume* New_ctor();
@@ -1128,19 +1128,19 @@ public:
   /// @brief [Obsolete("This constructor has been obsoleted and will be removed in a future version. #from(6000.2)")]
   static inline ::UnityEngine::Rendering::DebugDisplaySettingsVolume* New_ctor(::UnityEngine::Rendering::IVolumeDebugSettings* volumeDebugSettings);
 
-  /// @brief Method OnBeginVolumeStackUpdate, addr 0x6bb14c0, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method OnBeginVolumeStackUpdate, addr 0x6b98738, size 0xe0, virtual false, abstract: false, final false
   inline void OnBeginVolumeStackUpdate(::UnityEngine::Rendering::VolumeStack* stack, ::UnityEngine::Camera* camera);
 
-  /// @brief Method OnEndVolumeStackUpdate, addr 0x6bb15a0, size 0x25c, virtual false, abstract: false, final false
+  /// @brief Method OnEndVolumeStackUpdate, addr 0x6b98818, size 0x25c, virtual false, abstract: false, final false
   inline void OnEndVolumeStackUpdate(::UnityEngine::Rendering::VolumeStack* stack, ::UnityEngine::Camera* camera);
 
-  /// @brief Method OnSelectionChanged, addr 0x6bb0f40, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method OnSelectionChanged, addr 0x6b981b8, size 0x18, virtual false, abstract: false, final false
   inline void OnSelectionChanged();
 
-  /// @brief Method OnVolumeStackInterpolated, addr 0x6bb18dc, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method OnVolumeStackInterpolated, addr 0x6b98b54, size 0xe4, virtual false, abstract: false, final false
   inline void OnVolumeStackInterpolated(::UnityEngine::Rendering::VolumeStack* stack, ::UnityEngine::Rendering::Volume* volume, float_t interpolationFactor);
 
-  /// @brief Method UnityEngine.Rendering.IDebugDisplaySettingsData.Reset, addr 0x6bb1b34, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.Rendering.IDebugDisplaySettingsData.Reset, addr 0x6b98dac, size 0x18, virtual true, abstract: false, final true
   inline void UnityEngine_Rendering_IDebugDisplaySettingsData_Reset();
 
   constexpr ::UnityEngine::Rendering::IVolumeDebugSettings* const& __cordl_internal_get__volumeDebugSettings_k__BackingField() const;
@@ -1191,33 +1191,33 @@ public:
 
   constexpr void __cordl_internal_set_volumeComponentEnumIndex(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6bb1b70, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b98de8, size 0xd8, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [Obsolete("This constructor has been obsoleted and will be removed in a future version. #from(6000.2)")]
-  /// @brief Method .ctor, addr 0x6bb1b4c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b98dc4, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::IVolumeDebugSettings* volumeDebugSettings);
 
-  /// @brief Method get_AreAnySettingsActive, addr 0x6bb2014, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_AreAnySettingsActive, addr 0x6b9928c, size 0x8, virtual true, abstract: false, final true
   inline bool get_AreAnySettingsActive();
 
-  /// @brief Method get_resultVolumeComponent, addr 0x6bb17fc, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method get_resultVolumeComponent, addr 0x6b98a74, size 0xe0, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Rendering::VolumeComponent> get_resultVolumeComponent();
 
-  /// @brief Method get_selectedCamera, addr 0x6bb1250, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_selectedCamera, addr 0x6b984c8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Camera> get_selectedCamera();
 
-  /// @brief Method get_selectedComponent, addr 0x6bb0f0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_selectedComponent, addr 0x6b98184, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_selectedComponent();
 
-  /// @brief Method get_selectedComponentType, addr 0x6bb0fec, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method get_selectedComponentType, addr 0x6b98264, size 0x78, virtual false, abstract: false, final false
   inline ::System::Type* get_selectedComponentType();
 
-  /// @brief Method get_volumeComponentsPathAndType, addr 0x6bb1064, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_volumeComponentsPathAndType, addr 0x6b982dc, size 0xa4, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::System::ValueTuple_2<::StringW, ::System::Type*>>* get_volumeComponentsPathAndType();
 
   /// [CompilerGenerated]
-  /// @brief Method get_volumeDebugSettings, addr 0x6bb0f04, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_volumeDebugSettings, addr 0x6b9817c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::IVolumeDebugSettings* get_volumeDebugSettings();
 
   /// @brief Convert to "::UnityEngine::Rendering::IDebugDisplaySettingsData"
@@ -1226,13 +1226,13 @@ public:
   /// @brief Convert to "::UnityEngine::Rendering::IDebugDisplaySettingsQuery"
   constexpr ::UnityEngine::Rendering::IDebugDisplaySettingsQuery* i___UnityEngine__Rendering__IDebugDisplaySettingsQuery() noexcept;
 
-  /// @brief Method set_selectedCamera, addr 0x6bb1258, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method set_selectedCamera, addr 0x6b984d0, size 0x98, virtual false, abstract: false, final false
   inline void set_selectedCamera(::UnityEngine::Camera* value);
 
-  /// @brief Method set_selectedComponent, addr 0x6bb0f14, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method set_selectedComponent, addr 0x6b9818c, size 0x2c, virtual false, abstract: false, final false
   inline void set_selectedComponent(int32_t value);
 
-  /// @brief Method set_selectedComponentType, addr 0x6bb1108, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method set_selectedComponentType, addr 0x6b98380, size 0x144, virtual false, abstract: false, final false
   inline void set_selectedComponentType(::System::Type* value);
 
 protected:
@@ -1250,7 +1250,7 @@ public:
   DebugDisplaySettingsVolume(DebugDisplaySettingsVolume const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8841 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8839 };
 
   /// @brief Field k_PanelTitle offset 0xffffffff size 0x8
   static constexpr ::ConstString k_PanelTitle{ u"Volume" };

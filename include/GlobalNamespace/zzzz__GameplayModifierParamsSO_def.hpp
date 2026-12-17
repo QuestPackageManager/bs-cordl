@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/GameplayModifierParamsSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__PersistentScriptableObject_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(GameplayModifierParamsSO)
 namespace UnityEngine {
@@ -127,34 +127,34 @@ public:
 
   constexpr void __cordl_internal_set__requires(::ArrayW<::UnityW<::GlobalNamespace::GameplayModifierParamsSO>> value);
 
-  /// @brief Method .ctor, addr 0x39bea74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39a928c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_descriptionLocalizationKey, addr 0x39bea34, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_descriptionLocalizationKey, addr 0x39a924c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_descriptionLocalizationKey();
 
-  /// @brief Method get_icon, addr 0x39bea3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_icon, addr 0x39a9254, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Sprite> get_icon();
 
-  /// @brief Method get_isInBeta, addr 0x39bea6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isInBeta, addr 0x39a9284, size 0x8, virtual false, abstract: false, final false
   inline bool get_isInBeta();
 
-  /// @brief Method get_modifierNameLocalizationKey, addr 0x39bea2c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_modifierNameLocalizationKey, addr 0x39a9244, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_modifierNameLocalizationKey();
 
-  /// @brief Method get_multiplier, addr 0x39bea5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_multiplier, addr 0x39a9274, size 0x8, virtual false, abstract: false, final false
   inline float_t get_multiplier();
 
-  /// @brief Method get_multiplierConditionallyValid, addr 0x39bea64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_multiplierConditionallyValid, addr 0x39a927c, size 0x8, virtual false, abstract: false, final false
   inline bool get_multiplierConditionallyValid();
 
-  /// @brief Method get_mutuallyExclusives, addr 0x39bea44, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_mutuallyExclusives, addr 0x39a925c, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::GlobalNamespace::GameplayModifierParamsSO>> get_mutuallyExclusives();
 
-  /// @brief Method get_requiredBy, addr 0x39bea54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_requiredBy, addr 0x39a926c, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::GlobalNamespace::GameplayModifierParamsSO>> get_requiredBy();
 
-  /// @brief Method get_requires, addr 0x39bea4c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_requires, addr 0x39a9264, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::GlobalNamespace::GameplayModifierParamsSO>> get_requires();
 
 protected:
@@ -172,7 +172,7 @@ public:
   GameplayModifierParamsSO(GameplayModifierParamsSO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14327 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14325 };
 
   /// [SerializeField]
   /// [LocalizationKey]

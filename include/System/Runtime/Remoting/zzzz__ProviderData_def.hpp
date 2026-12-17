@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/ProviderData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ProviderData)
 namespace System::Collections {
 class Hashtable;
@@ -41,7 +41,7 @@ public:
   /// @brief Field Type, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_Type, put = __cordl_internal_set_Type)) ::StringW Type;
 
-  /// @brief Method CopyFrom, addr 0x5f7d59c, size 0x69c, virtual false, abstract: false, final false
+  /// @brief Method CopyFrom, addr 0x5f64808, size 0x69c, virtual false, abstract: false, final false
   inline void CopyFrom(::System::Runtime::Remoting::ProviderData* other);
 
   static inline ::System::Runtime::Remoting::ProviderData* New_ctor();
@@ -76,7 +76,7 @@ public:
 
   constexpr void __cordl_internal_set_Type(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5f7d53c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f647a8, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/AnnotatedBeatmapLevelCollectionsGridView.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -168,54 +168,54 @@ public:
   /// @brief Convert operator to "::UnityEngine::EventSystems::IPointerExitHandler"
   constexpr operator ::UnityEngine::EventSystems::IPointerExitHandler*() noexcept;
 
-  /// @brief Method CancelAsyncOperations, addr 0x5dbec80, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method CancelAsyncOperations, addr 0x5da5dec, size 0x154, virtual false, abstract: false, final false
   inline void CancelAsyncOperations();
 
-  /// @brief Method CellForIdx, addr 0x5dc0220, size 0x234, virtual true, abstract: false, final true
+  /// @brief Method CellForIdx, addr 0x5da7390, size 0x234, virtual true, abstract: false, final true
   inline ::UnityW<::UnityEngine::Component> CellForIdx(::GlobalNamespace::GridView* gridView, int32_t idx);
 
-  /// @brief Method CloseLevelCollection, addr 0x5dbebdc, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method CloseLevelCollection, addr 0x5da5d48, size 0x5c, virtual false, abstract: false, final false
   inline void CloseLevelCollection(bool animated);
 
-  /// @brief Method HandleAdditionalContentModelDidInvalidateData, addr 0x5dbfd68, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method HandleAdditionalContentModelDidInvalidateData, addr 0x5da6ed8, size 0x5c, virtual false, abstract: false, final false
   inline void HandleAdditionalContentModelDidInvalidateData();
 
-  /// @brief Method HandleCellSelectionDidChange, addr 0x5dbfdd0, size 0x450, virtual false, abstract: false, final false
+  /// @brief Method HandleCellSelectionDidChange, addr 0x5da6f40, size 0x450, virtual false, abstract: false, final false
   inline void HandleCellSelectionDidChange(::HMUI::SelectableCell* selectableCell, ::HMUI::SelectableCell_TransitionType transition, ::System::Object* changeOwner);
 
-  /// @brief Method HandleSystemStateChange, addr 0x5dbfdc4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method HandleSystemStateChange, addr 0x5da6f34, size 0xc, virtual false, abstract: false, final false
   inline void HandleSystemStateChange(::GlobalNamespace::XRSystemEventType eventType);
 
-  /// @brief Method Hide, addr 0x5dbec5c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method Hide, addr 0x5da5dc8, size 0x24, virtual false, abstract: false, final false
   inline void Hide();
 
   static inline ::GlobalNamespace::AnnotatedBeatmapLevelCollectionsGridView* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5dbea0c, size 0x1d0, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5da5b78, size 0x1d0, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5dbe7dc, size 0x230, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5da5948, size 0x230, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnPointerEnter, addr 0x5dbf3f8, size 0x48, virtual true, abstract: false, final true
+  /// @brief Method OnPointerEnter, addr 0x5da6564, size 0x48, virtual true, abstract: false, final true
   inline void OnPointerEnter(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method OnPointerExit, addr 0x5dbf8f4, size 0x28, virtual true, abstract: false, final true
+  /// @brief Method OnPointerExit, addr 0x5da6a64, size 0x28, virtual true, abstract: false, final true
   inline void OnPointerExit(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method RefreshAvailability, addr 0x5dbedd4, size 0x2a0, virtual false, abstract: false, final false
+  /// @brief Method RefreshAvailability, addr 0x5da5f40, size 0x2a0, virtual false, abstract: false, final false
   inline void RefreshAvailability();
 
-  /// @brief Method SelectAndScrollToCellWithIdx, addr 0x5dbf074, size 0x300, virtual false, abstract: false, final false
+  /// @brief Method SelectAndScrollToCellWithIdx, addr 0x5da61e0, size 0x300, virtual false, abstract: false, final false
   inline void SelectAndScrollToCellWithIdx(int32_t idx);
 
-  /// @brief Method SetData, addr 0x5dbe1bc, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method SetData, addr 0x5da5328, size 0xc8, virtual false, abstract: false, final false
   inline void SetData(::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::BeatmapLevelPack*>* annotatedBeatmapLevelCollections);
 
-  /// @brief Method ShouldExpandCollection, addr 0x5dbf440, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method ShouldExpandCollection, addr 0x5da65ac, size 0x2c, virtual false, abstract: false, final false
   inline bool ShouldExpandCollection();
 
-  /// @brief Method Show, addr 0x5dbec38, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method Show, addr 0x5da5da4, size 0x24, virtual false, abstract: false, final false
   inline void Show();
 
   constexpr ::GlobalNamespace::IAdditionalContentModel* const& __cordl_internal_get__additionalContentModel() const;
@@ -320,28 +320,28 @@ public:
 
   constexpr void __cordl_internal_set_didSelectAnnotatedBeatmapLevelCollectionEvent(::System::Action_1<::GlobalNamespace::BeatmapLevelPack*>* value);
 
-  /// @brief Method .ctor, addr 0x5dc0454, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5da75c4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didCloseAnnotatedBeatmapLevelCollectionEvent, addr 0x5dbdee4, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_didCloseAnnotatedBeatmapLevelCollectionEvent, addr 0x5da5050, size 0xac, virtual false, abstract: false, final false
   inline void add_didCloseAnnotatedBeatmapLevelCollectionEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_didOpenAnnotatedBeatmapLevelCollectionEvent, addr 0x5dbdd8c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_didOpenAnnotatedBeatmapLevelCollectionEvent, addr 0x5da4ef8, size 0xac, virtual false, abstract: false, final false
   inline void add_didOpenAnnotatedBeatmapLevelCollectionEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_didSelectAnnotatedBeatmapLevelCollectionEvent, addr 0x5dbe03c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didSelectAnnotatedBeatmapLevelCollectionEvent, addr 0x5da51a8, size 0xc0, virtual false, abstract: false, final false
   inline void add_didSelectAnnotatedBeatmapLevelCollectionEvent(::System::Action_1<::GlobalNamespace::BeatmapLevelPack*>* value);
 
-  /// @brief Method get_cellHeight, addr 0x5dbdd84, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_cellHeight, addr 0x5da4ef0, size 0x8, virtual true, abstract: false, final true
   inline float_t get_cellHeight();
 
-  /// @brief Method get_cellWidth, addr 0x5dbdd7c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_cellWidth, addr 0x5da4ee8, size 0x8, virtual true, abstract: false, final true
   inline float_t get_cellWidth();
 
-  /// @brief Method get_numberOfCells, addr 0x5dbdccc, size 0xb0, virtual true, abstract: false, final true
+  /// @brief Method get_numberOfCells, addr 0x5da4e38, size 0xb0, virtual true, abstract: false, final true
   inline int32_t get_numberOfCells();
 
   /// @brief Convert to "::GlobalNamespace::GridView_IDataSource"
@@ -357,15 +357,15 @@ public:
   constexpr ::UnityEngine::EventSystems::IPointerExitHandler* i___UnityEngine__EventSystems__IPointerExitHandler() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didCloseAnnotatedBeatmapLevelCollectionEvent, addr 0x5dbdf90, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_didCloseAnnotatedBeatmapLevelCollectionEvent, addr 0x5da50fc, size 0xac, virtual false, abstract: false, final false
   inline void remove_didCloseAnnotatedBeatmapLevelCollectionEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didOpenAnnotatedBeatmapLevelCollectionEvent, addr 0x5dbde38, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_didOpenAnnotatedBeatmapLevelCollectionEvent, addr 0x5da4fa4, size 0xac, virtual false, abstract: false, final false
   inline void remove_didOpenAnnotatedBeatmapLevelCollectionEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didSelectAnnotatedBeatmapLevelCollectionEvent, addr 0x5dbe0fc, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didSelectAnnotatedBeatmapLevelCollectionEvent, addr 0x5da5268, size 0xc0, virtual false, abstract: false, final false
   inline void remove_didSelectAnnotatedBeatmapLevelCollectionEvent(::System::Action_1<::GlobalNamespace::BeatmapLevelPack*>* value);
 
 protected:
@@ -383,7 +383,7 @@ public:
   AnnotatedBeatmapLevelCollectionsGridView(AnnotatedBeatmapLevelCollectionsGridView const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7123 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7121 };
 
   /// [SerializeField]
   /// @brief Field _gridView, offset: 0x20, size: 0x8, def value: None

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/InteropServices/RuntimeInformation.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/InteropServices/zzzz__Architecture_def.hpp"
 #include "System/Runtime/InteropServices/zzzz__OSPlatform_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(RuntimeInformation)
 namespace System::Runtime::InteropServices {
 struct Architecture;
@@ -37,13 +37,13 @@ public:
   /// @brief Field _processArchitecture, offset 0xffffffff, size 0x4
   __declspec(property(get = getStaticF__processArchitecture, put = setStaticF__processArchitecture)) ::System::Runtime::InteropServices::Architecture _processArchitecture;
 
-  /// @brief Method GetOSName, addr 0x5fc1b8c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method GetOSName, addr 0x5fa8df8, size 0x10, virtual false, abstract: false, final false
   static inline ::StringW GetOSName();
 
-  /// @brief Method GetRuntimeArchitecture, addr 0x5fc1b7c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method GetRuntimeArchitecture, addr 0x5fa8de8, size 0x10, virtual false, abstract: false, final false
   static inline ::StringW GetRuntimeArchitecture();
 
-  /// @brief Method IsOSPlatform, addr 0x5fc1b9c, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method IsOSPlatform, addr 0x5fa8e08, size 0x94, virtual false, abstract: false, final false
   static inline bool IsOSPlatform(::System::Runtime::InteropServices::OSPlatform osPlatform);
 
   static inline ::System::Runtime::InteropServices::Architecture getStaticF__osArchitecture();
@@ -52,7 +52,7 @@ public:
 
   static inline ::System::Runtime::InteropServices::Architecture getStaticF__processArchitecture();
 
-  /// @brief Method get_ProcessArchitecture, addr 0x5fc1c30, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_ProcessArchitecture, addr 0x5fa8e9c, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::Runtime::InteropServices::Architecture get_ProcessArchitecture();
 
   static inline void setStaticF__osArchitecture(::System::Runtime::InteropServices::Architecture value);

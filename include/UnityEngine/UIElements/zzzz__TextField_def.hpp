@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/TextField.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__BindingId_def.hpp"
 #include "UnityEngine/UIElements/zzzz__TextInputBaseField_1_def.hpp"
 #include "UnityEngine/UIElements/zzzz__UxmlFactory_2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TextField)
 namespace UnityEngine::UIElements {
@@ -68,7 +68,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::TextField_UxmlFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x71fded8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71e515c, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -108,7 +108,7 @@ public:
   /// @brief Field m_Multiline, offset 0x120, size 0x8
   __declspec(property(get = __cordl_internal_get_m_Multiline, put = __cordl_internal_set_m_Multiline)) ::UnityEngine::UIElements::UxmlBoolAttributeDescription* m_Multiline;
 
-  /// @brief Method Init, addr 0x71fdf40, size 0x1b4, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x71e51c4, size 0x1b4, virtual true, abstract: false, final false
   inline void Init(::UnityEngine::UIElements::VisualElement* ve, ::UnityEngine::UIElements::IUxmlAttributes* bag, ::UnityEngine::UIElements::CreationContext cc);
 
   static inline ::UnityEngine::UIElements::TextField_UxmlTraits* New_ctor();
@@ -119,7 +119,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Multiline(::UnityEngine::UIElements::UxmlBoolAttributeDescription* value);
 
-  /// @brief Method .ctor, addr 0x71fe0f4, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71e5378, size 0xa4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::UxmlStringAttributeDescription* getStaticF_k_Value();
@@ -167,19 +167,19 @@ public:
 
   static inline ::UnityEngine::UIElements::TextField_TextInput* New_ctor();
 
-  /// @brief Method StringToValue, addr 0x71fe318, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method StringToValue, addr 0x71e559c, size 0x8, virtual true, abstract: false, final false
   inline ::StringW StringToValue(::StringW str);
 
-  /// @brief Method .ctor, addr 0x71fd708, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71e498c, size 0x74, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_multiline, addr 0x71fd02c, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method get_multiline, addr 0x71e42b0, size 0xb8, virtual false, abstract: false, final false
   inline bool get_multiline();
 
-  /// @brief Method get_parentTextField, addr 0x71fe29c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method get_parentTextField, addr 0x71e5520, size 0x7c, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::TextField* get_parentTextField();
 
-  /// @brief Method set_multiline, addr 0x71fd1a0, size 0x2d0, virtual false, abstract: false, final false
+  /// @brief Method set_multiline, addr 0x71e4424, size 0x2d0, virtual false, abstract: false, final false
   inline void set_multiline(bool value);
 
 protected:
@@ -238,7 +238,7 @@ public:
   __declspec(property(get = get_value, put = set_value)) ::StringW value;
 
   /// [EventInterest(new[] { typeof(UnityEngine.UIElements.FocusOutEvent) })]
-  /// @brief Method HandleEventBubbleUp, addr 0x71fdaa0, size 0x1f0, virtual true, abstract: false, final false
+  /// @brief Method HandleEventBubbleUp, addr 0x71e4d24, size 0x1f0, virtual true, abstract: false, final false
   inline void HandleEventBubbleUp(::UnityEngine::UIElements::EventBase* evt);
 
   static inline ::UnityEngine::UIElements::TextField* New_ctor();
@@ -247,28 +247,28 @@ public:
 
   static inline ::UnityEngine::UIElements::TextField* New_ctor(::StringW label, int32_t maxLength, bool multiline, bool isPasswordField, char16_t maskChar);
 
-  /// @brief Method OnViewDataReady, addr 0x71fdc90, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method OnViewDataReady, addr 0x71e4f14, size 0xa8, virtual true, abstract: false, final false
   inline void OnViewDataReady();
 
-  /// @brief Method SetValueWithoutNotify, addr 0x71fd8dc, size 0x170, virtual true, abstract: false, final false
+  /// @brief Method SetValueWithoutNotify, addr 0x71e4b60, size 0x170, virtual true, abstract: false, final false
   inline void SetValueWithoutNotify(::StringW newValue);
 
-  /// @brief Method StringToValue, addr 0x71fdd40, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method StringToValue, addr 0x71e4fc4, size 0x8, virtual true, abstract: false, final false
   inline ::StringW StringToValue(::StringW str);
 
-  /// @brief Method UpdateTextFromValue, addr 0x71fda4c, size 0x54, virtual true, abstract: false, final false
+  /// @brief Method UpdateTextFromValue, addr 0x71e4cd0, size 0x54, virtual true, abstract: false, final false
   inline void UpdateTextFromValue();
 
-  /// @brief Method ValueToString, addr 0x71fdd38, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method ValueToString, addr 0x71e4fbc, size 0x8, virtual true, abstract: false, final false
   inline ::StringW ValueToString(::StringW value);
 
-  /// @brief Method .ctor, addr 0x71fd470, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71e46f4, size 0x18, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x71fd488, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71e470c, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(::StringW label);
 
-  /// @brief Method .ctor, addr 0x71fd49c, size 0x26c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71e4720, size 0x26c, virtual false, abstract: false, final false
   inline void _ctor(::StringW label, int32_t maxLength, bool multiline, bool isPasswordField, char16_t maskChar);
 
   static inline ::StringW getStaticF_inputUssClassName();
@@ -279,13 +279,13 @@ public:
 
   static inline ::StringW getStaticF_ussClassName();
 
-  /// @brief Method get_multiline, addr 0x71fd014, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_multiline, addr 0x71e4298, size 0x18, virtual false, abstract: false, final false
   inline bool get_multiline();
 
-  /// @brief Method get_textInput, addr 0x71fcf84, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method get_textInput, addr 0x71e4208, size 0x90, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::TextField_TextInput* get_textInput();
 
-  /// @brief Method get_value, addr 0x71fd77c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_value, addr 0x71e4a00, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_value();
 
   static inline void setStaticF_inputUssClassName(::StringW value);
@@ -296,10 +296,10 @@ public:
 
   static inline void setStaticF_ussClassName(::StringW value);
 
-  /// @brief Method set_multiline, addr 0x71fd0e4, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method set_multiline, addr 0x71e4368, size 0xbc, virtual false, abstract: false, final false
   inline void set_multiline(bool value);
 
-  /// @brief Method set_value, addr 0x71fd7c0, size 0x11c, virtual true, abstract: false, final false
+  /// @brief Method set_value, addr 0x71e4a44, size 0x11c, virtual true, abstract: false, final false
   inline void set_value(::StringW value);
 
 protected:

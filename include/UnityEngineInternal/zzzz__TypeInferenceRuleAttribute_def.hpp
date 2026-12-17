@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngineInternal/TypeInferenceRuleAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(TypeInferenceRuleAttribute)
 namespace UnityEngineInternal {
 struct TypeInferenceRules;
@@ -31,7 +31,7 @@ public:
 
   static inline ::UnityEngineInternal::TypeInferenceRuleAttribute* New_ctor(::UnityEngineInternal::TypeInferenceRules rule);
 
-  /// @brief Method ToString, addr 0x6eeb194, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6ed240c, size 0x8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::StringW const& __cordl_internal_get__rule() const;
@@ -40,10 +40,10 @@ public:
 
   constexpr void __cordl_internal_set__rule(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6eeb18c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ed2404, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW rule);
 
-  /// @brief Method .ctor, addr 0x6eeb114, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ed238c, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngineInternal::TypeInferenceRules rule);
 
 protected:
@@ -61,7 +61,7 @@ public:
   TypeInferenceRuleAttribute(TypeInferenceRuleAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9492 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9490 };
 
   /// @brief Field _rule, offset: 0x10, size: 0x8, def value: None
   ::StringW ____rule;

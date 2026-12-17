@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputForUI/InputEventPartialProvider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/InputForUI/zzzz__EventModifiers_def.hpp"
 #include "UnityEngine/InputForUI/zzzz__KeyEvent_def.hpp"
 #include "UnityEngine/zzzz__OperatingSystemFamily_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(InputEventPartialProvider)
 namespace System::Collections::Generic {
 template <typename TKey, typename TValue> class IDictionary_2;
@@ -73,39 +73,39 @@ public:
   /// @brief Convert operator to "::UnityEngine::InputForUI::IEventProviderImpl"
   constexpr operator ::UnityEngine::InputForUI::IEventProviderImpl*() noexcept;
 
-  /// @brief Method GetTimestamp, addr 0x6ffb1ac, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method GetTimestamp, addr 0x6fe2430, size 0x18, virtual false, abstract: false, final false
   inline ::Unity::IntegerTime::DiscreteTime GetTimestamp(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Event* const> ev);
 
-  /// @brief Method Initialize, addr 0x6ffa200, size 0x1b0, virtual true, abstract: false, final true
+  /// @brief Method Initialize, addr 0x6fe1484, size 0x1b0, virtual true, abstract: false, final true
   inline void Initialize();
 
   static inline ::UnityEngine::InputForUI::InputEventPartialProvider* New_ctor();
 
-  /// @brief Method OnFocusChanged, addr 0x6ffaee8, size 0x178, virtual true, abstract: false, final true
+  /// @brief Method OnFocusChanged, addr 0x6fe216c, size 0x178, virtual true, abstract: false, final true
   inline void OnFocusChanged(bool focus);
 
-  /// @brief Method RequestCurrentState, addr 0x6ffb060, size 0x14c, virtual true, abstract: false, final true
+  /// @brief Method RequestCurrentState, addr 0x6fe22e4, size 0x14c, virtual true, abstract: false, final true
   inline bool RequestCurrentState(::UnityEngine::InputForUI::Event_Type type);
 
-  /// @brief Method SendNextOrPreviousNavigationEventOnTabKeyDownEvent, addr 0x6ffab58, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method SendNextOrPreviousNavigationEventOnTabKeyDownEvent, addr 0x6fe1ddc, size 0x16c, virtual false, abstract: false, final false
   inline void SendNextOrPreviousNavigationEventOnTabKeyDownEvent(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Event* const> ev);
 
-  /// @brief Method Shutdown, addr 0x6ffa3b0, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Shutdown, addr 0x6fe1634, size 0x4, virtual true, abstract: false, final true
   inline void Shutdown();
 
-  /// @brief Method ToCommandEvent, addr 0x6ffad2c, size 0x1bc, virtual false, abstract: false, final false
+  /// @brief Method ToCommandEvent, addr 0x6fe1fb0, size 0x1bc, virtual false, abstract: false, final false
   inline ::UnityEngine::InputForUI::CommandEvent ToCommandEvent(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Event* const> ev);
 
-  /// @brief Method ToKeyEvent, addr 0x6ffa9e8, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method ToKeyEvent, addr 0x6fe1c6c, size 0x170, virtual false, abstract: false, final false
   inline ::UnityEngine::InputForUI::KeyEvent ToKeyEvent(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Event* const> ev);
 
-  /// @brief Method ToTextInputEvent, addr 0x6ffacc4, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method ToTextInputEvent, addr 0x6fe1f48, size 0x68, virtual false, abstract: false, final false
   inline ::UnityEngine::InputForUI::TextInputEvent ToTextInputEvent(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Event* const> ev);
 
-  /// @brief Method Update, addr 0x6ffa3b4, size 0x344, virtual true, abstract: false, final true
+  /// @brief Method Update, addr 0x6fe1638, size 0x344, virtual true, abstract: false, final true
   inline void Update();
 
-  /// @brief Method UpdateEventModifiers, addr 0x6ffa6f8, size 0x2f0, virtual false, abstract: false, final false
+  /// @brief Method UpdateEventModifiers, addr 0x6fe197c, size 0x2f0, virtual false, abstract: false, final false
   inline void UpdateEventModifiers(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Event* const> ev);
 
   constexpr ::System::Collections::Generic::IDictionary_2<::StringW, ::UnityEngine::InputForUI::CommandEvent_Command>* const& __cordl_internal_get__IMGUICommandToInputForUICommandType() const;
@@ -144,7 +144,7 @@ public:
 
   constexpr void __cordl_internal_set__sendNavigationEventOnTabKey(bool value);
 
-  /// @brief Method .ctor, addr 0x6ffb1c4, size 0x674, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fe2448, size 0x674, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::UnityEngine::InputForUI::IEventProviderImpl"
@@ -165,7 +165,7 @@ public:
   InputEventPartialProvider(InputEventPartialProvider const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22608 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22524 };
 
   /// @brief Field _ev, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Event* ____ev;

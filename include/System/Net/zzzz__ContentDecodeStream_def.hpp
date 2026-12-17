@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/ContentDecodeStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/zzzz__WebReadStream_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ContentDecodeStream)
@@ -77,7 +77,7 @@ public:
   static ::System::Net::ContentDecodeStream_Mode const GZip;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12520 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12518 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -108,15 +108,15 @@ public:
   __declspec(property(get = __cordl_internal_get__OriginalInnerStream_k__BackingField,
                       put = __cordl_internal_set__OriginalInnerStream_k__BackingField)) ::System::IO::Stream* _OriginalInnerStream_k__BackingField;
 
-  /// @brief Method Create, addr 0x688ee24, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x687609c, size 0xec, virtual false, abstract: false, final false
   static inline ::System::Net::ContentDecodeStream* Create(::System::Net::WebOperation* operation, ::System::IO::Stream* innerStream, ::System::Net::ContentDecodeStream_Mode mode);
 
-  /// @brief Method FinishReading, addr 0x688ef60, size 0x10c, virtual true, abstract: false, final false
+  /// @brief Method FinishReading, addr 0x68761d8, size 0x10c, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task* FinishReading(::System::Threading::CancellationToken cancellationToken);
 
   static inline ::System::Net::ContentDecodeStream* New_ctor(::System::Net::WebOperation* operation, ::System::IO::Stream* decodeStream, ::System::IO::Stream* originalInnerStream);
 
-  /// @brief Method ProcessReadAsync, addr 0x688ef40, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method ProcessReadAsync, addr 0x68761b8, size 0x20, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<int32_t>* ProcessReadAsync(::ArrayW<uint8_t> buffer, int32_t offset, int32_t size, ::System::Threading::CancellationToken cancellationToken);
 
   constexpr ::System::IO::Stream* const& __cordl_internal_get__OriginalInnerStream_k__BackingField() const;
@@ -125,11 +125,11 @@ public:
 
   constexpr void __cordl_internal_set__OriginalInnerStream_k__BackingField(::System::IO::Stream* value);
 
-  /// @brief Method .ctor, addr 0x688ef10, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6876188, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::System::Net::WebOperation* operation, ::System::IO::Stream* decodeStream, ::System::IO::Stream* originalInnerStream);
 
   /// [CompilerGenerated]
-  /// @brief Method get_OriginalInnerStream, addr 0x688ef38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_OriginalInnerStream, addr 0x68761b0, size 0x8, virtual false, abstract: false, final false
   inline ::System::IO::Stream* get_OriginalInnerStream();
 
 protected:
@@ -147,7 +147,7 @@ public:
   ContentDecodeStream(ContentDecodeStream const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12521 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12519 };
 
   /// [CompilerGenerated]
   /// @brief Field <OriginalInnerStream>k__BackingField, offset: 0x40, size: 0x8, def value: None

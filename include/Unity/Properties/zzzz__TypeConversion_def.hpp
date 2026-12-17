@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Unity/Properties/TypeConversion.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Unity/Properties/zzzz__ConversionRegistry_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -76,7 +76,7 @@ namespace Unity::Properties {
 struct CORDL_TYPE TypeConversion_Unsafe {
 public:
   // Declarations
-  /// @brief Method LazyRegister, addr 0x704c790, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method LazyRegister, addr 0x7033a14, size 0x78, virtual false, abstract: false, final false
   static inline void LazyRegister(::System::Type* source, ::System::Type* destination, ::System::Func_1<::System::Delegate*>* getConverterDelegate);
 
   // Ctor Parameters []
@@ -84,7 +84,7 @@ public:
   constexpr TypeConversion_Unsafe();
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20839 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20837 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x1 };
@@ -115,10 +115,10 @@ public:
 
   static inline ::Unity::Properties::PrimitiveConverters_TypeConversion___c* New_ctor();
 
-  /// @brief Method <Register>b__0_0, addr 0x704c860, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method <Register>b__0_0, addr 0x7033ae4, size 0x2c, virtual false, abstract: false, final false
   inline ::System::Guid _Register_b__0_0(::by_ref<::StringW> g);
 
-  /// @brief Method .ctor, addr 0x704c85c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7033ae0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Unity::Properties::PrimitiveConverters_TypeConversion___c* getStaticF___9();
@@ -144,7 +144,7 @@ public:
   PrimitiveConverters_TypeConversion___c(PrimitiveConverters_TypeConversion___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20840 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20838 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -161,7 +161,7 @@ public:
   // Declarations
   using __c = ::Unity::Properties::PrimitiveConverters_TypeConversion___c;
 
-  /// @brief Method Register, addr 0x704c5d0, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method Register, addr 0x7033854, size 0x180, virtual false, abstract: false, final false
   static inline void Register();
 
 protected:
@@ -179,7 +179,7 @@ public:
   TypeConversion_PrimitiveConverters(TypeConversion_PrimitiveConverters const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20841 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20839 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -252,7 +252,7 @@ public:
   TypeConversion_PrimitivesConverters(TypeConversion_PrimitivesConverters const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20842 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20840 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -276,7 +276,7 @@ public:
   /// @brief Field s_GlobalConverters, offset 0xffffffff, size 0x10
   __declspec(property(get = getStaticF_s_GlobalConverters, put = setStaticF_s_GlobalConverters)) ::Unity::Properties::ConversionRegistry s_GlobalConverters;
 
-  /// @brief Method IsNumericType, addr 0x704c750, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method IsNumericType, addr 0x70339d4, size 0x40, virtual false, abstract: false, final false
   static inline bool IsNumericType(::System::Type* t);
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.UIElementsModule" })]
@@ -315,7 +315,7 @@ public:
   TypeConversion(TypeConversion const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20843 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20841 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

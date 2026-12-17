@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/Messaging/CADMethodRef.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(CADMethodRef)
 namespace System::Reflection {
 class MethodBase;
@@ -45,12 +45,12 @@ public:
   /// @brief Field typeName, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_typeName, put = __cordl_internal_set_typeName)) ::StringW typeName;
 
-  /// @brief Method GetTypes, addr 0x5f94ba4, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method GetTypes, addr 0x5f7be10, size 0x14c, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Type*> GetTypes(::ArrayW<::StringW> typeArray);
 
   static inline ::System::Runtime::Remoting::Messaging::CADMethodRef* New_ctor(::System::Runtime::Remoting::Messaging::IMethodMessage* msg);
 
-  /// @brief Method Resolve, addr 0x5f94cf0, size 0x460, virtual false, abstract: false, final false
+  /// @brief Method Resolve, addr 0x5f7bf5c, size 0x460, virtual false, abstract: false, final false
   inline ::System::Reflection::MethodBase* Resolve();
 
   constexpr bool const& __cordl_internal_get_ctor() const;
@@ -83,7 +83,7 @@ public:
 
   constexpr void __cordl_internal_set_typeName(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5f95150, size 0x280, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f7c3bc, size 0x280, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Remoting::Messaging::IMethodMessage* msg);
 
 protected:

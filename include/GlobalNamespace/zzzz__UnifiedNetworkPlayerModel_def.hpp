@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/UnifiedNetworkPlayerModel.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapLevelSelectionMask_def.hpp"
 #include "GlobalNamespace/zzzz__GameplayServerConfiguration_def.hpp"
 #include "GlobalNamespace/zzzz__INetworkPlayerModel_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(UnifiedNetworkPlayerModel)
@@ -143,7 +143,7 @@ public:
   static ::GlobalNamespace::UnifiedNetworkPlayerModel_ActiveNetworkPlayerModelType const LocalServer;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22386 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22302 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -207,7 +207,7 @@ public:
 
   constexpr void __cordl_internal_set_selectionMask(::GlobalNamespace::BeatmapLevelSelectionMask value);
 
-  /// @brief Method .ctor, addr 0x6127f3c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x610f1a8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::GlobalNamespace::INetworkPlayerModelPartyConfig_1<::GlobalNamespace::UnifiedNetworkPlayerModel*>"
@@ -229,7 +229,7 @@ public:
   UnifiedNetworkPlayerModel_JoinMatchmakingPartyConfig(UnifiedNetworkPlayerModel_JoinMatchmakingPartyConfig const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22387 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22303 };
 
   /// @brief Field selectionMask, offset: 0x10, size: 0x28, def value: None
   ::GlobalNamespace::BeatmapLevelSelectionMask ___selectionMask;
@@ -287,7 +287,7 @@ public:
 
   constexpr void __cordl_internal_set_selectionMask(::GlobalNamespace::BeatmapLevelSelectionMask value);
 
-  /// @brief Method .ctor, addr 0x6127c24, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x610ee90, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::GlobalNamespace::INetworkPlayerModelPartyConfig_1<::GlobalNamespace::UnifiedNetworkPlayerModel*>"
@@ -309,7 +309,7 @@ public:
   UnifiedNetworkPlayerModel_StartClientPartyConfig(UnifiedNetworkPlayerModel_StartClientPartyConfig const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22388 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22304 };
 
   /// @brief Field selectionMask, offset: 0x10, size: 0x28, def value: None
   ::GlobalNamespace::BeatmapLevelSelectionMask ___selectionMask;
@@ -369,34 +369,34 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x6127f5c, size 0x340, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x610f1c8, size 0x340, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::GlobalNamespace::UnifiedNetworkPlayerModel__get_otherPlayers_d__61* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerable<INetworkPlayer>.GetEnumerator, addr 0x6128398, size 0x98, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerable<INetworkPlayer>.GetEnumerator, addr 0x610f604, size 0x98, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerator_1<::GlobalNamespace::INetworkPlayer*>* System_Collections_Generic_IEnumerable_INetworkPlayer__GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<INetworkPlayer>.get_Current, addr 0x6128350, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<INetworkPlayer>.get_Current, addr 0x610f5bc, size 0x8, virtual true, abstract: false, final true
   inline ::GlobalNamespace::INetworkPlayer* System_Collections_Generic_IEnumerator_INetworkPlayer__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x6128430, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x610f69c, size 0x4, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x6128358, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x610f5c4, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x6128390, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x610f5fc, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x6127f40, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x610f1ac, size 0x1c, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -429,11 +429,11 @@ public:
 
   constexpr void __cordl_internal_set___l__initialThreadId(int32_t value);
 
-  /// @brief Method <>m__Finally1, addr 0x612829c, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method <>m__Finally1, addr 0x610f508, size 0xb4, virtual false, abstract: false, final false
   inline void __m__Finally1();
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x6127a68, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x610ecd4, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerable_1<::GlobalNamespace::INetworkPlayer*>"
@@ -466,7 +466,7 @@ public:
   UnifiedNetworkPlayerModel__get_otherPlayers_d__61(UnifiedNetworkPlayerModel__get_otherPlayers_d__61 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22389 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22305 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -599,48 +599,48 @@ public:
     requires(::cordl_internals::type_constraint<T, ::GlobalNamespace::INetworkPlayerModel*>)
   inline bool CreatePartyConnection(::GlobalNamespace::INetworkPlayerModelPartyConfig_1<T>* partyConfig);
 
-  /// @brief Method DestroyPartyConnection, addr 0x6127e38, size 0xc4, virtual true, abstract: false, final true
+  /// @brief Method DestroyPartyConnection, addr 0x610f0a4, size 0xc4, virtual true, abstract: false, final true
   inline void DestroyPartyConnection();
 
-  /// @brief Method Dispose, addr 0x61273bc, size 0x578, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x610e628, size 0x578, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method HandleConnectedPlayerManagerCreated, addr 0x6127d30, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method HandleConnectedPlayerManagerCreated, addr 0x610ef9c, size 0x54, virtual false, abstract: false, final false
   inline void HandleConnectedPlayerManagerCreated(::GlobalNamespace::INetworkPlayerModel* networkPlayerModel);
 
-  /// @brief Method HandleConnectedPlayerManagerDestroyed, addr 0x6127d84, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method HandleConnectedPlayerManagerDestroyed, addr 0x610eff0, size 0x54, virtual false, abstract: false, final false
   inline void HandleConnectedPlayerManagerDestroyed(::GlobalNamespace::INetworkPlayerModel* networkPlayerModel);
 
-  /// @brief Method HandleInviteRequested, addr 0x6127c8c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method HandleInviteRequested, addr 0x610eef8, size 0x1c, virtual false, abstract: false, final false
   inline void HandleInviteRequested(::GlobalNamespace::INetworkPlayer* player);
 
-  /// @brief Method HandleJoinRequested, addr 0x6127ca8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method HandleJoinRequested, addr 0x610ef14, size 0x1c, virtual false, abstract: false, final false
   inline void HandleJoinRequested(::GlobalNamespace::INetworkPlayer* player);
 
-  /// @brief Method HandlePartyChanged, addr 0x6127cc4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method HandlePartyChanged, addr 0x610ef30, size 0x20, virtual false, abstract: false, final false
   inline void HandlePartyChanged(::GlobalNamespace::INetworkPlayerModel* playerModel);
 
-  /// @brief Method HandlePartyRefreshing, addr 0x6127d14, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method HandlePartyRefreshing, addr 0x610ef80, size 0x1c, virtual false, abstract: false, final false
   inline void HandlePartyRefreshing();
 
-  /// @brief Method HandlePartySizeChanged, addr 0x6127ce4, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method HandlePartySizeChanged, addr 0x610ef50, size 0x30, virtual false, abstract: false, final false
   inline void HandlePartySizeChanged(int32_t size);
 
-  /// @brief Method HandlePlayersChanged, addr 0x6127c28, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method HandlePlayersChanged, addr 0x610ee94, size 0x64, virtual false, abstract: false, final false
   inline void HandlePlayersChanged();
 
-  /// @brief Method Initialize, addr 0x6126e44, size 0x578, virtual true, abstract: false, final true
+  /// @brief Method Initialize, addr 0x610e0b0, size 0x578, virtual true, abstract: false, final true
   inline void Initialize();
 
   static inline ::GlobalNamespace::UnifiedNetworkPlayerModel* New_ctor();
 
-  /// @brief Method ResetMasterServerReachability, addr 0x6127dd8, size 0x60, virtual true, abstract: false, final true
+  /// @brief Method ResetMasterServerReachability, addr 0x610f044, size 0x60, virtual true, abstract: false, final true
   inline void ResetMasterServerReachability();
 
-  /// @brief Method SetActiveNetworkPlayerModelType, addr 0x6127efc, size 0x3c, virtual true, abstract: false, final true
+  /// @brief Method SetActiveNetworkPlayerModelType, addr 0x610f168, size 0x3c, virtual true, abstract: false, final true
   inline void SetActiveNetworkPlayerModelType(::GlobalNamespace::UnifiedNetworkPlayerModel_ActiveNetworkPlayerModelType activeNetworkPlayerModelType);
 
-  /// @brief Method SetServerFilter, addr 0x6127a88, size 0x19c, virtual true, abstract: false, final true
+  /// @brief Method SetServerFilter, addr 0x610ecf4, size 0x19c, virtual true, abstract: false, final true
   inline void SetServerFilter(::GlobalNamespace::BeatmapLevelSelectionMask selectionMask, ::GlobalNamespace::GameplayServerConfiguration configuration);
 
   constexpr ::GlobalNamespace::UnifiedNetworkPlayerModel_ActiveNetworkPlayerModelType const& __cordl_internal_get__activeNetworkPlayerModelType() const;
@@ -709,82 +709,82 @@ public:
 
   constexpr void __cordl_internal_set_partySizeChangedEvent(::System::Action_1<int32_t>* value);
 
-  /// @brief Method .ctor, addr 0x6127f38, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x610f1a4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_connectedPlayerManagerCreatedEvent, addr 0x6125c80, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_connectedPlayerManagerCreatedEvent, addr 0x610ceec, size 0xc0, virtual true, abstract: false, final true
   inline void add_connectedPlayerManagerCreatedEvent(::System::Action_1<::GlobalNamespace::INetworkPlayerModel*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_connectedPlayerManagerDestroyedEvent, addr 0x6125e00, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_connectedPlayerManagerDestroyedEvent, addr 0x610d06c, size 0xc0, virtual true, abstract: false, final true
   inline void add_connectedPlayerManagerDestroyedEvent(::System::Action_1<::GlobalNamespace::INetworkPlayerModel*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_inviteRequestedEvent, addr 0x6126558, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_inviteRequestedEvent, addr 0x610d7c4, size 0xc0, virtual true, abstract: false, final true
   inline void add_inviteRequestedEvent(::System::Action_1<::GlobalNamespace::INetworkPlayer*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_joinRequestedEvent, addr 0x61263d8, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_joinRequestedEvent, addr 0x610d644, size 0xc0, virtual true, abstract: false, final true
   inline void add_joinRequestedEvent(::System::Action_1<::GlobalNamespace::INetworkPlayer*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_partyChangedEvent, addr 0x6126258, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_partyChangedEvent, addr 0x610d4c4, size 0xc0, virtual true, abstract: false, final true
   inline void add_partyChangedEvent(::System::Action_1<::GlobalNamespace::INetworkPlayerModel*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_partyRefreshingEvent, addr 0x6126100, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method add_partyRefreshingEvent, addr 0x610d36c, size 0xac, virtual true, abstract: false, final true
   inline void add_partyRefreshingEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_partySizeChangedEvent, addr 0x6125f80, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_partySizeChangedEvent, addr 0x610d1ec, size 0xc0, virtual true, abstract: false, final true
   inline void add_partySizeChangedEvent(::System::Action_1<int32_t>* value);
 
-  /// @brief Method get_activeNetworkPlayerModel, addr 0x61266d8, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_activeNetworkPlayerModel, addr 0x610d944, size 0x2c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::INetworkPlayerModel* get_activeNetworkPlayerModel();
 
-  /// @brief Method get_activeNetworkPlayerModelType, addr 0x6126704, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_activeNetworkPlayerModelType, addr 0x610d970, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::UnifiedNetworkPlayerModel_ActiveNetworkPlayerModelType get_activeNetworkPlayerModelType();
 
-  /// @brief Method get_code, addr 0x6126b6c, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method get_code, addr 0x610ddd8, size 0x20, virtual true, abstract: false, final true
   inline ::StringW get_code();
 
-  /// @brief Method get_configuration, addr 0x6126a60, size 0xec, virtual true, abstract: false, final true
+  /// @brief Method get_configuration, addr 0x610dccc, size 0xec, virtual true, abstract: false, final true
   inline ::GlobalNamespace::GameplayServerConfiguration get_configuration();
 
-  /// @brief Method get_connectedPlayerManager, addr 0x6126b9c, size 0xc4, virtual true, abstract: false, final true
+  /// @brief Method get_connectedPlayerManager, addr 0x610de08, size 0xc4, virtual true, abstract: false, final true
   inline ::GlobalNamespace::BeatSaberConnectedPlayerManager* get_connectedPlayerManager();
 
-  /// @brief Method get_currentPartySize, addr 0x61268ac, size 0xc4, virtual true, abstract: false, final true
+  /// @brief Method get_currentPartySize, addr 0x610db18, size 0xc4, virtual true, abstract: false, final true
   inline int32_t get_currentPartySize();
 
-  /// @brief Method get_discoveryEnabled, addr 0x6126cb0, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method get_discoveryEnabled, addr 0x610df1c, size 0xc0, virtual true, abstract: false, final true
   inline bool get_discoveryEnabled();
 
-  /// @brief Method get_hasNetworkingFailed, addr 0x61267dc, size 0xd0, virtual true, abstract: false, final true
+  /// @brief Method get_hasNetworkingFailed, addr 0x610da48, size 0xd0, virtual true, abstract: false, final true
   inline bool get_hasNetworkingFailed();
 
-  /// @brief Method get_localPlayerIsPartyOwner, addr 0x612670c, size 0xd0, virtual true, abstract: false, final true
+  /// @brief Method get_localPlayerIsPartyOwner, addr 0x610d978, size 0xd0, virtual true, abstract: false, final true
   inline bool get_localPlayerIsPartyOwner();
 
   /// [CompilerGenerated]
-  /// @brief Method get_localServerPort, addr 0x6126b8c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_localServerPort, addr 0x610ddf8, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_localServerPort();
 
   /// [IteratorStateMachine(typeof(UnifiedNetworkPlayerModel::<get_otherPlayers>d__61))]
-  /// @brief Method get_otherPlayers, addr 0x61279f8, size 0x70, virtual true, abstract: false, final true
+  /// @brief Method get_otherPlayers, addr 0x610ec64, size 0x70, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerable_1<::GlobalNamespace::INetworkPlayer*>* get_otherPlayers();
 
-  /// @brief Method get_partyPlayers, addr 0x6127934, size 0xc4, virtual true, abstract: false, final true
+  /// @brief Method get_partyPlayers, addr 0x610eba0, size 0xc4, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerable_1<::GlobalNamespace::INetworkPlayer*>* get_partyPlayers();
 
-  /// @brief Method get_publicServers, addr 0x6126c60, size 0x50, virtual true, abstract: false, final true
+  /// @brief Method get_publicServers, addr 0x610decc, size 0x50, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerable_1<::GlobalNamespace::INetworkPlayer*>* get_publicServers();
 
-  /// @brief Method get_secret, addr 0x6126b4c, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method get_secret, addr 0x610ddb8, size 0x20, virtual true, abstract: false, final true
   inline ::StringW get_secret();
 
-  /// @brief Method get_selectionMask, addr 0x6126970, size 0xf0, virtual true, abstract: false, final true
+  /// @brief Method get_selectionMask, addr 0x610dbdc, size 0xf0, virtual true, abstract: false, final true
   inline ::GlobalNamespace::BeatmapLevelSelectionMask get_selectionMask();
 
   /// @brief Convert to "::GlobalNamespace::INetworkPlayerModel"
@@ -800,38 +800,38 @@ public:
   constexpr ::Zenject::IInitializable* i___Zenject__IInitializable() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_connectedPlayerManagerCreatedEvent, addr 0x6125d40, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_connectedPlayerManagerCreatedEvent, addr 0x610cfac, size 0xc0, virtual true, abstract: false, final true
   inline void remove_connectedPlayerManagerCreatedEvent(::System::Action_1<::GlobalNamespace::INetworkPlayerModel*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_connectedPlayerManagerDestroyedEvent, addr 0x6125ec0, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_connectedPlayerManagerDestroyedEvent, addr 0x610d12c, size 0xc0, virtual true, abstract: false, final true
   inline void remove_connectedPlayerManagerDestroyedEvent(::System::Action_1<::GlobalNamespace::INetworkPlayerModel*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_inviteRequestedEvent, addr 0x6126618, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_inviteRequestedEvent, addr 0x610d884, size 0xc0, virtual true, abstract: false, final true
   inline void remove_inviteRequestedEvent(::System::Action_1<::GlobalNamespace::INetworkPlayer*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_joinRequestedEvent, addr 0x6126498, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_joinRequestedEvent, addr 0x610d704, size 0xc0, virtual true, abstract: false, final true
   inline void remove_joinRequestedEvent(::System::Action_1<::GlobalNamespace::INetworkPlayer*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_partyChangedEvent, addr 0x6126318, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_partyChangedEvent, addr 0x610d584, size 0xc0, virtual true, abstract: false, final true
   inline void remove_partyChangedEvent(::System::Action_1<::GlobalNamespace::INetworkPlayerModel*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_partyRefreshingEvent, addr 0x61261ac, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method remove_partyRefreshingEvent, addr 0x610d418, size 0xac, virtual true, abstract: false, final true
   inline void remove_partyRefreshingEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_partySizeChangedEvent, addr 0x6126040, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_partySizeChangedEvent, addr 0x610d2ac, size 0xc0, virtual true, abstract: false, final true
   inline void remove_partySizeChangedEvent(::System::Action_1<int32_t>* value);
 
-  /// @brief Method set_discoveryEnabled, addr 0x6126d70, size 0xd4, virtual true, abstract: false, final true
+  /// @brief Method set_discoveryEnabled, addr 0x610dfdc, size 0xd4, virtual true, abstract: false, final true
   inline void set_discoveryEnabled(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_localServerPort, addr 0x6126b94, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method set_localServerPort, addr 0x610de00, size 0x8, virtual true, abstract: false, final true
   inline void set_localServerPort(int32_t value);
 
 protected:
@@ -849,7 +849,7 @@ public:
   UnifiedNetworkPlayerModel(UnifiedNetworkPlayerModel const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22390 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22306 };
 
   /// [Inject]
   /// @brief Field _gameLiftNetworkPlayerModel, offset: 0x10, size: 0x8, def value: None

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "LufsMetering/CalculateRmsJob.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Collections/zzzz__NativeArray_1_def.hpp"
@@ -32,10 +32,10 @@ public:
   /// @brief Convert operator to "::Unity::Jobs::IJobParallelFor"
   constexpr operator ::Unity::Jobs::IJobParallelFor*();
 
-  /// @brief Method Execute, addr 0x3510974, size 0x294, virtual true, abstract: false, final true
+  /// @brief Method Execute, addr 0x350417c, size 0x294, virtual true, abstract: false, final true
   inline void Execute(int32_t i);
 
-  /// @brief Method .ctor, addr 0x3510960, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3504168, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Collections::NativeArray_1<float_t> inputData, ::Unity::Collections::NativeArray_1<float_t> outputData, float_t step, float_t timeGate, int32_t rate);
 
   /// @brief Convert to "::Unity::Jobs::IJobParallelFor"
@@ -51,7 +51,7 @@ public:
   constexpr CalculateRmsJob(::Unity::Collections::NativeArray_1<float_t> inputData, ::Unity::Collections::NativeArray_1<float_t> outputData, float_t step, float_t timeGate, int32_t rate) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23599 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23515 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };

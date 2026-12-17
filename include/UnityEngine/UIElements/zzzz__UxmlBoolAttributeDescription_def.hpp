@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UxmlBoolAttributeDescription.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/UIElements/zzzz__TypedUxmlAttributeDescription_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(UxmlBoolAttributeDescription)
 namespace System {
 template <typename T1, typename T2, typename TResult> class Func_3;
@@ -47,10 +47,10 @@ public:
 
   static inline ::UnityEngine::UIElements::UxmlBoolAttributeDescription___c* New_ctor();
 
-  /// @brief Method <GetValueFromBag>b__3_0, addr 0x71845fc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method <GetValueFromBag>b__3_0, addr 0x716b880, size 0xc, virtual false, abstract: false, final false
   inline bool _GetValueFromBag_b__3_0(::StringW s, bool b);
 
-  /// @brief Method .ctor, addr 0x71845f8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x716b87c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::UxmlBoolAttributeDescription___c* getStaticF___9();
@@ -93,15 +93,15 @@ public:
   // Declarations
   using __c = ::UnityEngine::UIElements::UxmlBoolAttributeDescription___c;
 
-  /// @brief Method ConvertValueToBool, addr 0x7184548, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method ConvertValueToBool, addr 0x716b7cc, size 0x5c, virtual false, abstract: false, final false
   static inline bool ConvertValueToBool(::StringW v, bool defaultValue);
 
-  /// @brief Method GetValueFromBag, addr 0x71843cc, size 0x17c, virtual true, abstract: false, final false
+  /// @brief Method GetValueFromBag, addr 0x716b650, size 0x17c, virtual true, abstract: false, final false
   inline bool GetValueFromBag(::UnityEngine::UIElements::IUxmlAttributes* bag, ::UnityEngine::UIElements::CreationContext cc);
 
   static inline ::UnityEngine::UIElements::UxmlBoolAttributeDescription* New_ctor();
 
-  /// @brief Method .ctor, addr 0x718432c, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x716b5b0, size 0xa0, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

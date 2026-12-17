@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Data/XmlToDatasetMap.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/zzzz__Hashtable_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(XmlToDatasetMap)
 namespace System::Collections {
@@ -76,10 +76,10 @@ public:
   /// @brief Field NamespaceURI, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_NamespaceURI, put = __cordl_internal_set_NamespaceURI)) ::StringW NamespaceURI;
 
-  /// @brief Method Equals, addr 0x64c9100, size 0xac, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x64b0378, size 0xac, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetHashCode, addr 0x64c90e4, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x64b035c, size 0x1c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::System::Data::XmlToDatasetMap_XmlNodeIdentety* New_ctor(::StringW localName, ::StringW namespaceURI);
@@ -96,7 +96,7 @@ public:
 
   constexpr void __cordl_internal_set_NamespaceURI(::StringW value);
 
-  /// @brief Method .ctor, addr 0x64c8710, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64af988, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW localName, ::StringW namespaceURI);
 
 protected:
@@ -114,7 +114,7 @@ public:
   XmlToDatasetMap_XmlNodeIdentety(XmlToDatasetMap_XmlNodeIdentety const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14119 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14117 };
 
   /// @brief Field LocalName, offset: 0x10, size: 0x8, def value: None
   ::StringW ___LocalName;
@@ -159,19 +159,19 @@ public:
 
   constexpr void __cordl_internal_set__id(::System::Data::XmlToDatasetMap_XmlNodeIdentety* value);
 
-  /// @brief Method .ctor, addr 0x64c91ac, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64b0424, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(int32_t capacity);
 
-  /// @brief Method get_Item, addr 0x64c92a4, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x64b051c, size 0x70, virtual false, abstract: false, final false
   inline ::System::Object* get_Item(::System::Xml::XmlReader* dataReader);
 
-  /// @brief Method get_Item, addr 0x64c9384, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x64b05fc, size 0x38, virtual false, abstract: false, final false
   inline ::System::Object* get_Item(::StringW name);
 
-  /// @brief Method get_Item, addr 0x64c922c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x64b04a4, size 0x78, virtual false, abstract: false, final false
   inline ::System::Object* get_Item(::System::Xml::XmlNode* node);
 
-  /// @brief Method get_Item, addr 0x64c9314, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x64b058c, size 0x70, virtual false, abstract: false, final false
   inline ::System::Object* get_Item(::System::Data::DataTable* table);
 
 protected:
@@ -189,7 +189,7 @@ public:
   XmlToDatasetMap_XmlNodeIdHashtable(XmlToDatasetMap_XmlNodeIdHashtable const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14120 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14118 };
 
   /// @brief Field _id, offset: 0x50, size: 0x8, def value: None
   ::System::Data::XmlToDatasetMap_XmlNodeIdentety* ____id;
@@ -229,7 +229,7 @@ public:
 
   constexpr void __cordl_internal_set_TableSchema(::System::Data::DataTable* value);
 
-  /// @brief Method .ctor, addr 0x64c93bc, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64b0634, size 0x90, virtual false, abstract: false, final false
   inline void _ctor(::System::Data::DataTable* tableSchema);
 
 protected:
@@ -247,7 +247,7 @@ public:
   XmlToDatasetMap_TableSchemaInfo(XmlToDatasetMap_TableSchemaInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14121 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14119 };
 
   /// @brief Field TableSchema, offset: 0x10, size: 0x8, def value: None
   ::System::Data::DataTable* ___TableSchema;
@@ -284,49 +284,49 @@ public:
   /// @brief Field _tableSchemaMap, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__tableSchemaMap, put = __cordl_internal_set__tableSchemaMap)) ::System::Data::XmlToDatasetMap_XmlNodeIdHashtable* _tableSchemaMap;
 
-  /// @brief Method AddColumnSchema, addr 0x64c8880, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method AddColumnSchema, addr 0x64afaf8, size 0x124, virtual false, abstract: false, final false
   inline bool AddColumnSchema(::System::Data::DataColumn* col, ::System::Xml::XmlNameTable* nameTable, ::System::Data::XmlToDatasetMap_XmlNodeIdHashtable* columns);
 
-  /// @brief Method AddColumnSchema, addr 0x64c8b04, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method AddColumnSchema, addr 0x64afd7c, size 0x1a4, virtual false, abstract: false, final false
   inline bool AddColumnSchema(::System::Xml::XmlNameTable* nameTable, ::System::Data::DataColumn* col, ::System::Data::XmlToDatasetMap_XmlNodeIdHashtable* columns);
 
-  /// @brief Method AddTableSchema, addr 0x64c8718, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method AddTableSchema, addr 0x64af990, size 0x168, virtual false, abstract: false, final false
   inline ::System::Data::XmlToDatasetMap_TableSchemaInfo* AddTableSchema(::System::Xml::XmlNameTable* nameTable, ::System::Data::DataTable* table);
 
-  /// @brief Method AddTableSchema, addr 0x64c85f8, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method AddTableSchema, addr 0x64af870, size 0x118, virtual false, abstract: false, final false
   inline ::System::Data::XmlToDatasetMap_TableSchemaInfo* AddTableSchema(::System::Data::DataTable* table, ::System::Xml::XmlNameTable* nameTable);
 
-  /// @brief Method BuildIdentityMap, addr 0x64c6888, size 0x5c0, virtual false, abstract: false, final false
+  /// @brief Method BuildIdentityMap, addr 0x64adb00, size 0x5c0, virtual false, abstract: false, final false
   inline void BuildIdentityMap(::System::Data::DataSet* dataSet, ::System::Xml::XmlNameTable* nameTable);
 
-  /// @brief Method BuildIdentityMap, addr 0x64c78a8, size 0x32c, virtual false, abstract: false, final false
+  /// @brief Method BuildIdentityMap, addr 0x64aeb20, size 0x32c, virtual false, abstract: false, final false
   inline void BuildIdentityMap(::System::Data::DataTable* dataTable, ::System::Xml::XmlNameTable* nameTable);
 
-  /// @brief Method BuildIdentityMap, addr 0x64c6e48, size 0xa60, virtual false, abstract: false, final false
+  /// @brief Method BuildIdentityMap, addr 0x64ae0c0, size 0xa60, virtual false, abstract: false, final false
   inline void BuildIdentityMap(::System::Xml::XmlNameTable* nameTable, ::System::Data::DataSet* dataSet);
 
-  /// @brief Method BuildIdentityMap, addr 0x64c7bd4, size 0xa24, virtual false, abstract: false, final false
+  /// @brief Method BuildIdentityMap, addr 0x64aee4c, size 0xa24, virtual false, abstract: false, final false
   inline void BuildIdentityMap(::System::Xml::XmlNameTable* nameTable, ::System::Data::DataTable* dataTable);
 
-  /// @brief Method GetColumnSchema, addr 0x64c29a4, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method GetColumnSchema, addr 0x64a9c1c, size 0x1f8, virtual false, abstract: false, final false
   inline ::System::Object* GetColumnSchema(::System::Xml::XmlNode* node, bool fIgnoreNamespace);
 
-  /// @brief Method GetColumnSchema, addr 0x64c5e24, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method GetColumnSchema, addr 0x64ad09c, size 0x13c, virtual false, abstract: false, final false
   inline ::System::Object* GetColumnSchema(::System::Data::DataTable* table, ::System::Xml::XmlReader* dataReader, bool fIgnoreNamespace);
 
-  /// @brief Method GetSchemaForNode, addr 0x64c2f24, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method GetSchemaForNode, addr 0x64aa19c, size 0xf4, virtual false, abstract: false, final false
   inline ::System::Object* GetSchemaForNode(::System::Xml::XmlNode* node, bool fIgnoreNamespace);
 
-  /// @brief Method GetSelfAndDescendants, addr 0x64c8ca8, size 0x43c, virtual false, abstract: false, final false
+  /// @brief Method GetSelfAndDescendants, addr 0x64aff20, size 0x43c, virtual false, abstract: false, final false
   inline ::System::Collections::ArrayList* GetSelfAndDescendants(::System::Data::DataTable* dt);
 
-  /// @brief Method GetTableForNode, addr 0x64c4eb4, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method GetTableForNode, addr 0x64ac12c, size 0xcc, virtual false, abstract: false, final false
   inline ::System::Data::DataTable* GetTableForNode(::System::Xml::XmlReader* node, bool fIgnoreNamespace);
 
-  /// @brief Method HandleSpecialColumn, addr 0x64c89a4, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method HandleSpecialColumn, addr 0x64afc1c, size 0x160, virtual false, abstract: false, final false
   inline void HandleSpecialColumn(::System::Data::DataColumn* col, ::System::Xml::XmlNameTable* nameTable, ::System::Data::XmlToDatasetMap_XmlNodeIdHashtable* columns);
 
-  /// @brief Method IsMappedColumn, addr 0x64c3f74, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method IsMappedColumn, addr 0x64ab1ec, size 0x28, virtual false, abstract: false, final false
   static inline bool IsMappedColumn(::System::Data::DataColumn* c);
 
   static inline ::System::Data::XmlToDatasetMap* New_ctor(::System::Data::DataSet* dataSet, ::System::Xml::XmlNameTable* nameTable);
@@ -349,16 +349,16 @@ public:
 
   constexpr void __cordl_internal_set__tableSchemaMap(::System::Data::XmlToDatasetMap_XmlNodeIdHashtable* value);
 
-  /// @brief Method .ctor, addr 0x64c2f20, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64aa198, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::System::Data::DataSet* dataSet, ::System::Xml::XmlNameTable* nameTable);
 
-  /// @brief Method .ctor, addr 0x64c2f1c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64aa194, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::System::Data::DataTable* dataTable, ::System::Xml::XmlNameTable* nameTable);
 
-  /// @brief Method .ctor, addr 0x64c4588, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64ab800, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::XmlNameTable* nameTable, ::System::Data::DataSet* dataSet);
 
-  /// @brief Method .ctor, addr 0x64c458c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64ab804, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::XmlNameTable* nameTable, ::System::Data::DataTable* dataTable);
 
 protected:
@@ -376,7 +376,7 @@ public:
   XmlToDatasetMap(XmlToDatasetMap const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14122 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14120 };
 
   /// @brief Field _tableSchemaMap, offset: 0x10, size: 0x8, def value: None
   ::System::Data::XmlToDatasetMap_XmlNodeIdHashtable* ____tableSchemaMap;

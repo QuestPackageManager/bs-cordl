@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/RomanNumerals.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RomanNumerals)
 // Forward declare root types
@@ -23,7 +23,7 @@ class CORDL_TYPE RomanNumerals : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method ToRomanNumeralString, addr 0x5d54d68, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method ToRomanNumeralString, addr 0x5d3c628, size 0xbc, virtual false, abstract: false, final false
   static inline ::StringW ToRomanNumeralString(int32_t input);
 
 protected:

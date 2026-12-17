@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/DocumentationInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DocumentationInfo)
 // Forward declare root types
 namespace UnityEngine::Rendering {
@@ -20,30 +20,30 @@ namespace UnityEngine::Rendering {
 class CORDL_TYPE DocumentationInfo : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetDefaultPackageLink, addr 0x6be0bb8, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultPackageLink, addr 0x6bc7e30, size 0xb0, virtual false, abstract: false, final false
   static inline ::StringW GetDefaultPackageLink(::StringW packageName);
 
-  /// @brief Method GetDefaultPackageLink, addr 0x6be0b28, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultPackageLink, addr 0x6bc7da0, size 0x90, virtual false, abstract: false, final false
   static inline ::StringW GetDefaultPackageLink(::StringW packageName, ::StringW packageVersion);
 
-  /// @brief Method GetPackageLink, addr 0x6be06b8, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method GetPackageLink, addr 0x6bc7930, size 0x158, virtual false, abstract: false, final false
   static inline ::StringW GetPackageLink(::StringW packageName, ::StringW packageVersion, ::StringW pageName);
 
-  /// @brief Method GetPackageLink, addr 0x6be0810, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method GetPackageLink, addr 0x6bc7a88, size 0x194, virtual false, abstract: false, final false
   static inline ::StringW GetPackageLink(::StringW packageName, ::StringW packageVersion, ::StringW pageName, ::StringW pageHash);
 
-  /// @brief Method GetPageLink, addr 0x6be09a4, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method GetPageLink, addr 0x6bc7c1c, size 0x184, virtual false, abstract: false, final false
   static inline ::StringW GetPageLink(::StringW packageName, ::StringW pageName);
 
-  /// @brief Method GetPageLink, addr 0x6be0328, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method GetPageLink, addr 0x6bc75a0, size 0x1b8, virtual false, abstract: false, final false
   static inline ::StringW GetPageLink(::StringW packageName, ::StringW pageName, ::StringW pageHash);
 
   static inline ::UnityEngine::Rendering::DocumentationInfo* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6be0c68, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6bc7ee0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_version, addr 0x6be0674, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_version, addr 0x6bc78ec, size 0x44, virtual false, abstract: false, final false
   static inline ::StringW get_version();
 
 protected:
@@ -61,7 +61,7 @@ public:
   DocumentationInfo(DocumentationInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8947 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8945 };
 
   /// @brief Field fallbackVersion offset 0xffffffff size 0x8
   static constexpr ::ConstString fallbackVersion{ u"13.1" };

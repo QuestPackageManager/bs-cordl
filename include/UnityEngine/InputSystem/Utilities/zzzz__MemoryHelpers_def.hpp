@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Utilities/MemoryHelpers.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -32,16 +32,16 @@ public:
   // Declarations
   __declspec(property(get = get_isEmpty)) bool isEmpty;
 
-  /// @brief Method Overlap, addr 0x696ba0c, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method Overlap, addr 0x6952c84, size 0xa0, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::MemoryHelpers_BitRegion Overlap(::UnityEngine::InputSystem::Utilities::MemoryHelpers_BitRegion other);
 
-  /// @brief Method .ctor, addr 0x696b9f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6952c70, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(uint32_t bitOffset, uint32_t sizeInBits);
 
-  /// @brief Method .ctor, addr 0x696ba00, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6952c78, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(uint32_t byteOffset, uint32_t bitOffset, uint32_t sizeInBits);
 
-  /// @brief Method get_isEmpty, addr 0x696b9e8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_isEmpty, addr 0x6952c60, size 0x10, virtual false, abstract: false, final false
   inline bool get_isEmpty();
 
   // Ctor Parameters []
@@ -53,7 +53,7 @@ public:
   constexpr MemoryHelpers_BitRegion(uint32_t bitOffset, uint32_t sizeInBits) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11143 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11141 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };
@@ -83,61 +83,61 @@ public:
   // Declarations
   using BitRegion = ::UnityEngine::InputSystem::Utilities::MemoryHelpers_BitRegion;
 
-  /// @brief Method AlignNatural, addr 0x696b964, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method AlignNatural, addr 0x6952bdc, size 0x84, virtual false, abstract: false, final false
   static inline uint32_t AlignNatural(uint32_t offset, uint32_t sizeInBytes);
 
-  /// @brief Method Compare, addr 0x696b10c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method Compare, addr 0x6952384, size 0x44, virtual false, abstract: false, final false
   static inline bool Compare(void* ptr1, void* ptr2, ::UnityEngine::InputSystem::Utilities::MemoryHelpers_BitRegion region);
 
-  /// @brief Method ComputeFollowingByteOffset, addr 0x696b2f8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method ComputeFollowingByteOffset, addr 0x6952570, size 0x10, virtual false, abstract: false, final false
   static inline uint32_t ComputeFollowingByteOffset(uint32_t byteOffset, uint32_t sizeInBits);
 
-  /// @brief Method MemCmpBitRegion, addr 0x696b16c, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method MemCmpBitRegion, addr 0x69523e4, size 0x18c, virtual false, abstract: false, final false
   static inline bool MemCmpBitRegion(void* ptr1, void* ptr2, uint32_t bitOffset, uint32_t bitCount, void* mask);
 
-  /// @brief Method MemCpyBitRegion, addr 0x696b338, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method MemCpyBitRegion, addr 0x69525b0, size 0x11c, virtual false, abstract: false, final false
   static inline void MemCpyBitRegion(void* destination, void* source, uint32_t bitOffset, uint32_t bitCount);
 
-  /// @brief Method MemCpyMasked, addr 0x696b4a4, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method MemCpyMasked, addr 0x695271c, size 0x84, virtual false, abstract: false, final false
   static inline void MemCpyMasked(void* destination, void* source, int32_t numBytes, void* mask);
 
-  /// @brief Method MemSet, addr 0x696b454, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method MemSet, addr 0x69526cc, size 0x50, virtual false, abstract: false, final false
   static inline void MemSet(void* destination, int32_t numBytes, uint8_t value);
 
-  /// @brief Method ReadExcessKMultipleBitsAsInt, addr 0x696b6cc, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method ReadExcessKMultipleBitsAsInt, addr 0x6952944, size 0x24, virtual false, abstract: false, final false
   static inline int32_t ReadExcessKMultipleBitsAsInt(void* ptr, uint32_t bitOffset, uint32_t bitCount);
 
-  /// @brief Method ReadMultipleBitsAsNormalizedUInt, addr 0x696b704, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method ReadMultipleBitsAsNormalizedUInt, addr 0x695297c, size 0x48, virtual false, abstract: false, final false
   static inline float_t ReadMultipleBitsAsNormalizedUInt(void* ptr, uint32_t bitOffset, uint32_t bitCount);
 
-  /// @brief Method ReadMultipleBitsAsUInt, addr 0x6963f34, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method ReadMultipleBitsAsUInt, addr 0x694b1ac, size 0x164, virtual false, abstract: false, final false
   static inline uint32_t ReadMultipleBitsAsUInt(void* ptr, uint32_t bitOffset, uint32_t bitCount);
 
-  /// @brief Method ReadSingleBit, addr 0x696b150, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method ReadSingleBit, addr 0x69523c8, size 0x1c, virtual false, abstract: false, final false
   static inline bool ReadSingleBit(void* ptr, uint32_t bitOffset);
 
-  /// @brief Method ReadTwosComplementMultipleBitsAsInt, addr 0x6961e60, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method ReadTwosComplementMultipleBitsAsInt, addr 0x69490d8, size 0x4, virtual false, abstract: false, final false
   static inline int32_t ReadTwosComplementMultipleBitsAsInt(void* ptr, uint32_t bitOffset, uint32_t bitCount);
 
-  /// @brief Method SetBitsInBuffer, addr 0x696b79c, size 0x1c8, virtual false, abstract: false, final false
+  /// @brief Method SetBitsInBuffer, addr 0x6952a14, size 0x1c8, virtual false, abstract: false, final false
   static inline void SetBitsInBuffer(void* buffer, int32_t byteOffset, int32_t bitOffset, int32_t sizeInBits, bool value);
 
   /// @brief Method Swap, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename TValue> static inline void Swap(::by_ref<TValue> a, ::by_ref<TValue> b);
 
-  /// @brief Method WriteIntAsExcessKMultipleBits, addr 0x696b6f0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method WriteIntAsExcessKMultipleBits, addr 0x6952968, size 0x14, virtual false, abstract: false, final false
   static inline void WriteIntAsExcessKMultipleBits(void* ptr, uint32_t bitOffset, uint32_t bitCount, int32_t value);
 
-  /// @brief Method WriteIntAsTwosComplementMultipleBits, addr 0x6961fa4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method WriteIntAsTwosComplementMultipleBits, addr 0x694921c, size 0x4, virtual false, abstract: false, final false
   static inline void WriteIntAsTwosComplementMultipleBits(void* ptr, uint32_t bitOffset, uint32_t bitCount, int32_t value);
 
-  /// @brief Method WriteNormalizedUIntAsMultipleBits, addr 0x696b74c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method WriteNormalizedUIntAsMultipleBits, addr 0x69529c4, size 0x50, virtual false, abstract: false, final false
   static inline void WriteNormalizedUIntAsMultipleBits(void* ptr, uint32_t bitOffset, uint32_t bitCount, float_t value);
 
-  /// @brief Method WriteSingleBit, addr 0x696b308, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method WriteSingleBit, addr 0x6952580, size 0x30, virtual false, abstract: false, final false
   static inline void WriteSingleBit(void* ptr, uint32_t bitOffset, bool value);
 
-  /// @brief Method WriteUIntAsMultipleBits, addr 0x696b528, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method WriteUIntAsMultipleBits, addr 0x69527a0, size 0x1a4, virtual false, abstract: false, final false
   static inline void WriteUIntAsMultipleBits(void* ptr, uint32_t bitOffset, uint32_t bitCount, uint32_t value);
 
 protected:
@@ -155,7 +155,7 @@ public:
   MemoryHelpers(MemoryHelpers const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11144 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11142 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -66,7 +66,7 @@ template <typename T> inline ::System::Collections::Generic::IList_1<T>* BGLib::
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::BGLib::UnityExtension::AddressablesExtensions*>(), { "LoadContent", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Object*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IList_1<T>*>(nullptr, ___internal_method, label);
 }
 template <typename T>
@@ -74,7 +74,7 @@ inline ::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle_
 BGLib::UnityExtension::AddressablesExtensions::LoadContentOperation(::System::Object* label) {
   static auto* ___internal_method_base = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::BGLib::UnityExtension::AddressablesExtensions*>(),
                                                                                               { "LoadContentOperation", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Object*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle_1<::System::Collections::Generic::IList_1<T>*>>(nullptr, ___internal_method,
                                                                                                                                                                       label);
 }
@@ -84,7 +84,7 @@ BGLib::UnityExtension::AddressablesExtensions::GetAssetLoadingAsyncOperationHand
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::BGLib::UnityExtension::AddressablesExtensions*>(),
                                                            { "GetAssetLoadingAsyncOperationHandleOrNull", { ::i2c::class_of<T>() }, { ::i2c::type_of<::StringW>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Nullable_1<::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle_1<::System::Collections::Generic::IList_1<T>*>>>(
       nullptr, ___internal_method, runtimeKey);
 }
@@ -94,7 +94,7 @@ BGLib::UnityExtension::AddressablesExtensions::GetUniqueAssetLocations(::StringW
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::BGLib::UnityExtension::AddressablesExtensions*>(), { "GetUniqueAssetLocations", { ::i2c::class_of<T>() }, { ::i2c::type_of<::StringW>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::List_1<::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation*>*>(nullptr, ___internal_method,
                                                                                                                                                                 runtimeKey);
 }
@@ -104,7 +104,7 @@ BGLib::UnityExtension::AddressablesExtensions::GetAwaiter(::UnityEngine::Resourc
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::BGLib::UnityExtension::AddressablesExtensions*>(),
                                               { "GetAwaiter", { ::i2c::class_of<T>() }, { ::i2c::type_of<::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle_1<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Runtime::CompilerServices::TaskAwaiter_1<T>>(nullptr, ___internal_method, asyncOperationHandle);
 }
 template <typename T>
@@ -116,7 +116,7 @@ inline void BGLib::UnityExtension::AddressablesExtensions::CompleteTaskSource(::
                                                              { ::i2c::class_of<T>() },
                                                              { ::i2c::type_of<::System::Threading::Tasks::TaskCompletionSource_1<T>*>(),
                                                                ::i2c::type_of<::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle_1<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, taskSource, handle);
 }
 // Ctor Parameters []

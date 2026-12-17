@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/VolumeParameter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(VolumeParameter)
 namespace System {
@@ -47,18 +47,18 @@ public:
   /// @brief Method Interp, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void Interp(::UnityEngine::Rendering::VolumeParameter* from, ::UnityEngine::Rendering::VolumeParameter* to, float_t t);
 
-  /// @brief Method IsObjectParameter, addr 0x6c28114, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method IsObjectParameter, addr 0x6c0f38c, size 0x120, virtual false, abstract: false, final false
   static inline bool IsObjectParameter(::System::Type* type);
 
   static inline ::UnityEngine::Rendering::VolumeParameter* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x6c28430, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x6c0f6a8, size 0x4, virtual true, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x6c2842c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x6c0f6a4, size 0x4, virtual true, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method Release, addr 0x6c28434, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Release, addr 0x6c0f6ac, size 0x4, virtual true, abstract: false, final false
   inline void Release();
 
   /// @brief Method SetValue, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -70,16 +70,16 @@ public:
 
   constexpr void __cordl_internal_set_m_OverrideState(bool value);
 
-  /// @brief Method .ctor, addr 0x6c28438, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c0f6b0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_overrideState, addr 0x6c2841c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_overrideState, addr 0x6c0f694, size 0x8, virtual true, abstract: false, final false
   inline bool get_overrideState();
 
   /// @brief Convert to "::System::ICloneable"
   constexpr ::System::ICloneable* i___System__ICloneable() noexcept;
 
-  /// @brief Method set_overrideState, addr 0x6c28424, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_overrideState, addr 0x6c0f69c, size 0x8, virtual true, abstract: false, final false
   inline void set_overrideState(bool value);
 
 protected:
@@ -97,7 +97,7 @@ public:
   VolumeParameter(VolumeParameter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9218 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9216 };
 
   /// @brief Field k_DebuggerDisplay offset 0xffffffff size 0x8
   static constexpr ::ConstString k_DebuggerDisplay{ u"{m_Value} ({m_OverrideState})" };

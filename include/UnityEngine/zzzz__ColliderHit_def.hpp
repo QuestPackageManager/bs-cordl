@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ColliderHit.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -27,10 +27,10 @@ public:
 
   __declspec(property(get = get_instanceID)) int32_t instanceID;
 
-  /// @brief Method get_collider, addr 0x703f900, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method get_collider, addr 0x7026b84, size 0xb4, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Collider> get_collider();
 
-  /// @brief Method get_instanceID, addr 0x703f8f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_instanceID, addr 0x7026b7c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_instanceID();
 
   // Ctor Parameters []
@@ -41,7 +41,7 @@ public:
   constexpr ColliderHit(int32_t m_ColliderInstanceID) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19133 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19131 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };

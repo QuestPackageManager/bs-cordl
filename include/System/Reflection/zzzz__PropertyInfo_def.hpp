@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Reflection/PropertyInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Reflection/zzzz__MemberInfo_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PropertyInfo)
 namespace System::Globalization {
@@ -57,22 +57,22 @@ public:
 
   __declspec(property(get = get_SetMethod)) ::System::Reflection::MethodInfo* SetMethod;
 
-  /// @brief Method Equals, addr 0x5fd5b98, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x5fbce04, size 0xc, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetGetMethod, addr 0x5fd5af4, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method GetGetMethod, addr 0x5fbcd60, size 0x14, virtual true, abstract: false, final true
   inline ::System::Reflection::MethodInfo* GetGetMethod();
 
   /// @brief Method GetGetMethod, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::System::Reflection::MethodInfo* GetGetMethod(bool nonPublic);
 
-  /// @brief Method GetHashCode, addr 0x5fd5ba4, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x5fbce10, size 0x14, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   /// @brief Method GetIndexParameters, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::ArrayW<::System::Reflection::ParameterInfo*> GetIndexParameters();
 
-  /// @brief Method GetSetMethod, addr 0x5fd5b1c, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method GetSetMethod, addr 0x5fbcd88, size 0x14, virtual true, abstract: false, final true
   inline ::System::Reflection::MethodInfo* GetSetMethod();
 
   /// @brief Method GetSetMethod, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -80,12 +80,12 @@ public:
 
   /// [DebuggerStepThrough]
   /// [DebuggerHidden]
-  /// @brief Method GetValue, addr 0x5fd5b30, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetValue, addr 0x5fbcd9c, size 0x14, virtual false, abstract: false, final false
   inline ::System::Object* GetValue(::System::Object* obj);
 
   /// [DebuggerStepThrough]
   /// [DebuggerHidden]
-  /// @brief Method GetValue, addr 0x5fd5b44, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x5fbcdb0, size 0x20, virtual true, abstract: false, final false
   inline ::System::Object* GetValue(::System::Object* obj, ::ArrayW<::System::Object*> index);
 
   /// @brief Method GetValue, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -96,19 +96,19 @@ public:
 
   /// [DebuggerStepThrough]
   /// [DebuggerHidden]
-  /// @brief Method SetValue, addr 0x5fd5b64, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method SetValue, addr 0x5fbcdd0, size 0x14, virtual false, abstract: false, final false
   inline void SetValue(::System::Object* obj, ::System::Object* value);
 
   /// [DebuggerStepThrough]
   /// [DebuggerHidden]
-  /// @brief Method SetValue, addr 0x5fd5b78, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x5fbcde4, size 0x20, virtual true, abstract: false, final false
   inline void SetValue(::System::Object* obj, ::System::Object* value, ::ArrayW<::System::Object*> index);
 
   /// @brief Method SetValue, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void SetValue(::System::Object* obj, ::System::Object* value, ::System::Reflection::BindingFlags invokeAttr, ::System::Reflection::Binder* binder, ::ArrayW<::System::Object*> index,
                        ::System::Globalization::CultureInfo* culture);
 
-  /// @brief Method .ctor, addr 0x5fd5ad4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fbcd40, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Method get_CanRead, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -117,22 +117,22 @@ public:
   /// @brief Method get_CanWrite, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline bool get_CanWrite();
 
-  /// @brief Method get_GetMethod, addr 0x5fd5ae0, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method get_GetMethod, addr 0x5fbcd4c, size 0x14, virtual true, abstract: false, final false
   inline ::System::Reflection::MethodInfo* get_GetMethod();
 
-  /// @brief Method get_MemberType, addr 0x5fd5ad8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_MemberType, addr 0x5fbcd44, size 0x8, virtual true, abstract: false, final false
   inline ::System::Reflection::MemberTypes get_MemberType();
 
   /// @brief Method get_PropertyType, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::System::Type* get_PropertyType();
 
-  /// @brief Method get_SetMethod, addr 0x5fd5b08, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method get_SetMethod, addr 0x5fbcd74, size 0x14, virtual true, abstract: false, final false
   inline ::System::Reflection::MethodInfo* get_SetMethod();
 
-  /// @brief Method op_Equality, addr 0x5fd40a0, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x5fbb30c, size 0x2c, virtual false, abstract: false, final false
   static inline bool op_Equality(::System::Reflection::PropertyInfo* left, ::System::Reflection::PropertyInfo* right);
 
-  /// @brief Method op_Inequality, addr 0x5fd4064, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x5fbb2d0, size 0x3c, virtual false, abstract: false, final false
   static inline bool op_Inequality(::System::Reflection::PropertyInfo* left, ::System::Reflection::PropertyInfo* right);
 
 protected:

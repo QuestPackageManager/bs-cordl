@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ManagedStreamHelpers.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ManagedStreamHelpers)
 namespace System::IO {
@@ -28,18 +28,18 @@ class CORDL_TYPE ManagedStreamHelpers : public ::System::Object {
 public:
   // Declarations
   /// [RequiredByNativeCode]
-  /// @brief Method ManagedStreamLength, addr 0x6f7c9c8, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method ManagedStreamLength, addr 0x6f63c40, size 0x9c, virtual false, abstract: false, final false
   static inline void ManagedStreamLength(::System::IO::Stream* stream, ::System::IntPtr returnValueAddress);
 
   /// [RequiredByNativeCode]
-  /// @brief Method ManagedStreamRead, addr 0x6f7c848, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method ManagedStreamRead, addr 0x6f63ac0, size 0xc4, virtual false, abstract: false, final false
   static inline void ManagedStreamRead(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count, ::System::IO::Stream* stream, ::System::IntPtr returnValueAddress);
 
   /// [RequiredByNativeCode]
-  /// @brief Method ManagedStreamSeek, addr 0x6f7c90c, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method ManagedStreamSeek, addr 0x6f63b84, size 0xbc, virtual false, abstract: false, final false
   static inline void ManagedStreamSeek(int64_t offset, uint32_t origin, ::System::IO::Stream* stream, ::System::IntPtr returnValueAddress);
 
-  /// @brief Method ValidateLoadFromStream, addr 0x6f7c744, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method ValidateLoadFromStream, addr 0x6f639bc, size 0x104, virtual false, abstract: false, final false
   static inline void ValidateLoadFromStream(::System::IO::Stream* stream);
 
 protected:
@@ -57,7 +57,7 @@ public:
   ManagedStreamHelpers(ManagedStreamHelpers const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9946 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9944 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

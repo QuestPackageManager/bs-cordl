@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Generators/DHParametersGenerator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -35,10 +35,10 @@ public:
   /// @brief Field size, offset 0x10, size 0x4
   __declspec(property(get = __cordl_internal_get_size, put = __cordl_internal_set_size)) int32_t size;
 
-  /// @brief Method GenerateParameters, addr 0x3685f8c, size 0x124, virtual true, abstract: false, final false
+  /// @brief Method GenerateParameters, addr 0x36707a4, size 0x124, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Parameters::DHParameters* GenerateParameters();
 
-  /// @brief Method Init, addr 0x3685f80, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x3670798, size 0xc, virtual true, abstract: false, final false
   inline void Init(int32_t size, int32_t certainty, ::Org::BouncyCastle::Security::SecureRandom* random);
 
   static inline ::Org::BouncyCastle::Crypto::Generators::DHParametersGenerator* New_ctor();
@@ -61,7 +61,7 @@ public:
 
   constexpr void __cordl_internal_set_size(int32_t value);
 
-  /// @brief Method .ctor, addr 0x368666c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3670e84, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

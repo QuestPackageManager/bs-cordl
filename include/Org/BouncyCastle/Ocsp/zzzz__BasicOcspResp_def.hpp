@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Ocsp/BasicOcspResp.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/X509/zzzz__X509ExtensionBase_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BasicOcspResp)
 namespace Org::BouncyCastle::Asn1::Ocsp {
@@ -78,40 +78,40 @@ public:
   /// @brief Field resp, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_resp, put = __cordl_internal_set_resp)) ::Org::BouncyCastle::Asn1::Ocsp::BasicOcspResponse* resp;
 
-  /// @brief Method Equals, addr 0x38231b4, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x380d9cc, size 0xb8, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetCertList, addr 0x3822558, size 0x540, virtual false, abstract: false, final false
+  /// @brief Method GetCertList, addr 0x380cd70, size 0x540, virtual false, abstract: false, final false
   inline ::System::Collections::IList* GetCertList();
 
-  /// @brief Method GetCertificates, addr 0x3822d2c, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method GetCertificates, addr 0x380d544, size 0x178, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::Store::IX509Store* GetCertificates(::StringW type);
 
-  /// @brief Method GetCerts, addr 0x3822a98, size 0x294, virtual false, abstract: false, final false
+  /// @brief Method GetCerts, addr 0x380d2b0, size 0x294, virtual false, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::X509::X509Certificate*> GetCerts();
 
-  /// @brief Method GetEncoded, addr 0x382319c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method GetEncoded, addr 0x380d9b4, size 0x18, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetEncoded();
 
-  /// @brief Method GetHashCode, addr 0x382326c, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x380da84, size 0x18, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   /// [Obsolete("RespData class is no longer required as all functionality is available on this class")]
-  /// @brief Method GetResponseData, addr 0x38224d4, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method GetResponseData, addr 0x380ccec, size 0x54, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Ocsp::RespData* GetResponseData();
 
-  /// @brief Method GetSignature, addr 0x3822530, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method GetSignature, addr 0x380cd48, size 0x28, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetSignature();
 
-  /// @brief Method GetTbsResponseData, addr 0x3821f14, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method GetTbsResponseData, addr 0x380c72c, size 0xe8, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetTbsResponseData();
 
-  /// @brief Method GetX509Extensions, addr 0x3822278, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method GetX509Extensions, addr 0x380ca90, size 0x18, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::X509Extensions* GetX509Extensions();
 
   static inline ::Org::BouncyCastle::Ocsp::BasicOcspResp* New_ctor(::Org::BouncyCastle::Asn1::Ocsp::BasicOcspResponse* resp);
 
-  /// @brief Method Verify, addr 0x3822ea4, size 0x2f8, virtual false, abstract: false, final false
+  /// @brief Method Verify, addr 0x380d6bc, size 0x2f8, virtual false, abstract: false, final false
   inline bool Verify(::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* publicKey);
 
   constexpr ::Org::BouncyCastle::Asn1::Ocsp::ResponseData* const& __cordl_internal_get_data() const;
@@ -126,28 +126,28 @@ public:
 
   constexpr void __cordl_internal_set_resp(::Org::BouncyCastle::Asn1::Ocsp::BasicOcspResponse* value);
 
-  /// @brief Method .ctor, addr 0x3821ef8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x380c710, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Ocsp::BasicOcspResponse* resp);
 
-  /// @brief Method get_ProducedAt, addr 0x3822104, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_ProducedAt, addr 0x380c91c, size 0x24, virtual false, abstract: false, final false
   inline ::System::DateTime get_ProducedAt();
 
-  /// @brief Method get_ResponderId, addr 0x382209c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_ResponderId, addr 0x380c8b4, size 0x60, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Ocsp::RespID* get_ResponderId();
 
-  /// @brief Method get_ResponseExtensions, addr 0x3822260, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_ResponseExtensions, addr 0x380ca78, size 0x18, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::X509Extensions* get_ResponseExtensions();
 
-  /// @brief Method get_Responses, addr 0x3822128, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method get_Responses, addr 0x380c940, size 0x130, virtual false, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Ocsp::SingleResp*> get_Responses();
 
-  /// @brief Method get_SignatureAlgName, addr 0x3822290, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_SignatureAlgName, addr 0x380caa8, size 0x80, virtual false, abstract: false, final false
   inline ::StringW get_SignatureAlgName();
 
-  /// @brief Method get_SignatureAlgOid, addr 0x38224a0, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method get_SignatureAlgOid, addr 0x380ccb8, size 0x34, virtual false, abstract: false, final false
   inline ::StringW get_SignatureAlgOid();
 
-  /// @brief Method get_Version, addr 0x3822070, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_Version, addr 0x380c888, size 0x2c, virtual false, abstract: false, final false
   inline int32_t get_Version();
 
 protected:

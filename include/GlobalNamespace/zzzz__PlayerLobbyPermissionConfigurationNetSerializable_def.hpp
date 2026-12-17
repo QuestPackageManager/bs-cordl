@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PlayerLobbyPermissionConfigurationNetSerializable.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__PoolableSerializable_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(PlayerLobbyPermissionConfigurationNetSerializable)
 namespace LiteNetLib::Utils {
 class NetDataReader;
@@ -57,19 +57,19 @@ public:
 
   __declspec(property(get = get_userId)) ::StringW userId;
 
-  /// @brief Method Deserialize, addr 0x3a39448, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method Deserialize, addr 0x3a23ec0, size 0x68, virtual true, abstract: false, final false
   inline void Deserialize(::LiteNetLib::Utils::NetDataReader* reader);
 
-  /// @brief Method Init, addr 0x3a39368, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x3a23de0, size 0x1c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::PlayerLobbyPermissionConfigurationNetSerializable* Init(::StringW userId, bool isServerOwner, bool hasRecommendBeatmapsPermission,
                                                                                     bool hasRecommendGameplayModifiersPermission, bool hasKickVotePermission, bool hasInvitePermission);
 
   static inline ::GlobalNamespace::PlayerLobbyPermissionConfigurationNetSerializable* New_ctor();
 
-  /// @brief Method Obtain, addr 0x3a392fc, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Obtain, addr 0x3a23d74, size 0x6c, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::PlayerLobbyPermissionConfigurationNetSerializable* Obtain();
 
-  /// @brief Method Serialize, addr 0x3a393dc, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method Serialize, addr 0x3a23e54, size 0x6c, virtual true, abstract: false, final false
   inline void Serialize(::LiteNetLib::Utils::NetDataWriter* writer);
 
   constexpr bool const& __cordl_internal_get__hasInvitePermission() const;
@@ -108,25 +108,25 @@ public:
 
   constexpr void __cordl_internal_set__userId(::StringW value);
 
-  /// @brief Method .ctor, addr 0x3a39384, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a23dfc, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_hasInvitePermission, addr 0x3a392f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_hasInvitePermission, addr 0x3a23d6c, size 0x8, virtual false, abstract: false, final false
   inline bool get_hasInvitePermission();
 
-  /// @brief Method get_hasKickVotePermission, addr 0x3a392ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_hasKickVotePermission, addr 0x3a23d64, size 0x8, virtual false, abstract: false, final false
   inline bool get_hasKickVotePermission();
 
-  /// @brief Method get_hasRecommendBeatmapsPermission, addr 0x3a392dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_hasRecommendBeatmapsPermission, addr 0x3a23d54, size 0x8, virtual false, abstract: false, final false
   inline bool get_hasRecommendBeatmapsPermission();
 
-  /// @brief Method get_hasRecommendGameplayModifiersPermission, addr 0x3a392e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_hasRecommendGameplayModifiersPermission, addr 0x3a23d5c, size 0x8, virtual false, abstract: false, final false
   inline bool get_hasRecommendGameplayModifiersPermission();
 
-  /// @brief Method get_isServerOwner, addr 0x3a392d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isServerOwner, addr 0x3a23d4c, size 0x8, virtual false, abstract: false, final false
   inline bool get_isServerOwner();
 
-  /// @brief Method get_userId, addr 0x3a392cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_userId, addr 0x3a23d44, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_userId();
 
 protected:
@@ -144,7 +144,7 @@ public:
   PlayerLobbyPermissionConfigurationNetSerializable(PlayerLobbyPermissionConfigurationNetSerializable const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22051 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21967 };
 
   /// @brief Field _userId, offset: 0x18, size: 0x8, def value: None
   ::StringW ____userId;

@@ -7,7 +7,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Data::DataCommonEventSource::*)(::StringW)>(&::System::Data::DataCommonEventSource::Trace)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x647637c;
+  constexpr static std::size_t addrs = 0x645d5f4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -20,7 +20,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int64_t (::System::Data::DataCommonEventSource::*)(::StringW)>(&::System::Data::DataCommonEventSource::EnterScope)> {
   constexpr static std::size_t size = 0x68;
-  constexpr static std::size_t addrs = 0x647638c;
+  constexpr static std::size_t addrs = 0x645d604;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -33,7 +33,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Data::DataCommonEventSource::*)(int64_t)>(&::System::Data::DataCommonEventSource::ExitScope)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x64763f4;
+  constexpr static std::size_t addrs = 0x645d66c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -46,7 +46,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Data::DataCommonEventSource::*)()>(&::System::Data::DataCommonEventSource::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6476404;
+  constexpr static std::size_t addrs = 0x645d67c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Data::DataCommonEventSource*>(), { ".ctor", {}, {} })));
@@ -73,14 +73,14 @@ template <typename T0> inline void System::Data::DataCommonEventSource::Trace(::
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::System::Data::DataCommonEventSource*>(), { "Trace", { ::i2c::class_of<T0>() }, { ::i2c::type_of<::StringW>(), ::i2c::type_of<T0>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, format, arg0);
 }
 template <typename T0, typename T1> inline void System::Data::DataCommonEventSource::Trace(::StringW format, T0 arg0, T1 arg1) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Data::DataCommonEventSource*>(),
                                               { "Trace", { ::i2c::class_of<T0>(), ::i2c::class_of<T1>() }, { ::i2c::type_of<::StringW>(), ::i2c::type_of<T0>(), ::i2c::type_of<T1>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, format, arg0, arg1);
 }
 template <typename T0, typename T1, typename T2> inline void System::Data::DataCommonEventSource::Trace(::StringW format, T0 arg0, T1 arg1, T2 arg2) {
@@ -88,7 +88,7 @@ template <typename T0, typename T1, typename T2> inline void System::Data::DataC
                                                                                               { "Trace",
                                                                                                 { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>() },
                                                                                                 { ::i2c::type_of<::StringW>(), ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, format, arg0, arg1, arg2);
 }
 template <typename T0, typename T1, typename T2, typename T3> inline void System::Data::DataCommonEventSource::Trace(::StringW format, T0 arg0, T1 arg1, T2 arg2, T3 arg3) {
@@ -98,7 +98,7 @@ template <typename T0, typename T1, typename T2, typename T3> inline void System
                                                              { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() },
                                                              { ::i2c::type_of<::StringW>(), ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, format, arg0, arg1, arg2, arg3);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4> inline void System::Data::DataCommonEventSource::Trace(::StringW format, T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4) {
@@ -107,8 +107,8 @@ template <typename T0, typename T1, typename T2, typename T3, typename T4> inlin
                                               { "Trace",
                                                 { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>() },
                                                 { ::i2c::type_of<::StringW>(), ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, format, arg0, arg1, arg2, arg3, arg4);
 }
 template <typename T0, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6>
@@ -120,9 +120,8 @@ inline void System::Data::DataCommonEventSource::Trace(::StringW format, T0 arg0
                             { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>() },
                             { ::i2c::type_of<::StringW>(), ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>(), ::i2c::type_of<T5>(),
                               ::i2c::type_of<T6>() } })));
-  static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(),
-                                                                                       ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(
+      ___internal_method_base, { ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>(), ::i2c::class_of<T5>(), ::i2c::class_of<T6>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, format, arg0, arg1, arg2, arg3, arg4, arg5, arg6);
 }
 inline int64_t System::Data::DataCommonEventSource::EnterScope(::StringW message) {
@@ -134,14 +133,14 @@ template <typename T1> inline int64_t System::Data::DataCommonEventSource::Enter
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::System::Data::DataCommonEventSource*>(), { "EnterScope", { ::i2c::class_of<T1>() }, { ::i2c::type_of<::StringW>(), ::i2c::type_of<T1>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>() }));
   return ::cordl_internals::RunMethodRethrow<int64_t>(this, ___internal_method, format, arg1);
 }
 template <typename T1, typename T2> inline int64_t System::Data::DataCommonEventSource::EnterScope(::StringW format, T1 arg1, T2 arg2) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Data::DataCommonEventSource*>(),
                                               { "EnterScope", { ::i2c::class_of<T1>(), ::i2c::class_of<T2>() }, { ::i2c::type_of<::StringW>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>() }));
   return ::cordl_internals::RunMethodRethrow<int64_t>(this, ___internal_method, format, arg1, arg2);
 }
 template <typename T1, typename T2, typename T3> inline int64_t System::Data::DataCommonEventSource::EnterScope(::StringW format, T1 arg1, T2 arg2, T3 arg3) {
@@ -149,7 +148,7 @@ template <typename T1, typename T2, typename T3> inline int64_t System::Data::Da
                                                                                               { "EnterScope",
                                                                                                 { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() },
                                                                                                 { ::i2c::type_of<::StringW>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() }));
   return ::cordl_internals::RunMethodRethrow<int64_t>(this, ___internal_method, format, arg1, arg2, arg3);
 }
 template <typename T1, typename T2, typename T3, typename T4> inline int64_t System::Data::DataCommonEventSource::EnterScope(::StringW format, T1 arg1, T2 arg2, T3 arg3, T4 arg4) {
@@ -159,7 +158,7 @@ template <typename T1, typename T2, typename T3, typename T4> inline int64_t Sys
                                                              { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>() },
                                                              { ::i2c::type_of<::StringW>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<T4>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>(), ::i2c::class_of<T4>() }));
   return ::cordl_internals::RunMethodRethrow<int64_t>(this, ___internal_method, format, arg1, arg2, arg3, arg4);
 }
 inline void System::Data::DataCommonEventSource::ExitScope(int64_t scopeId) {

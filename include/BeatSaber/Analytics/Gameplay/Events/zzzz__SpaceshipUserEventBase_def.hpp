@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Analytics/Gameplay/Events/SpaceshipUserEventBase.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "OSCE/Analytics/zzzz__BaseAnalyticsEvent_def.hpp"
 #include "System/zzzz__Nullable_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SpaceshipUserEventBase)
 namespace GlobalNamespace {
@@ -49,15 +49,15 @@ public:
   __declspec(property(get = __cordl_internal_get_user_type, put = __cordl_internal_set_user_type)) ::StringW user_type;
 
   /// [NullableContext(1)]
-  /// @brief Method ApplyBasicFields, addr 0x35045fc, size 0x128, virtual true, abstract: false, final false
+  /// @brief Method ApplyBasicFields, addr 0x34f7e04, size 0x128, virtual true, abstract: false, final false
   inline void ApplyBasicFields(::OSCE::Analytics::AnalyticsManager* manager);
 
-  /// @brief Method GetIDType, addr 0x350512c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetIDType, addr 0x34f8934, size 0x8, virtual true, abstract: false, final false
   inline ::GlobalNamespace::IDType GetIDType();
 
   static inline ::BeatSaber::Analytics::Gameplay::Events::SpaceshipUserEventBase* New_ctor();
 
-  /// @brief Method ReturnEventToPool, addr 0x3505134, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method ReturnEventToPool, addr 0x34f893c, size 0x4c, virtual true, abstract: false, final false
   inline void ReturnEventToPool();
 
   constexpr ::System::Nullable_1<uint64_t> const& __cordl_internal_get_app_id() const;
@@ -96,7 +96,7 @@ public:
 
   constexpr void __cordl_internal_set_user_type(::StringW value);
 
-  /// @brief Method .ctor, addr 0x35045dc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x34f7de4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -114,7 +114,7 @@ public:
   SpaceshipUserEventBase(SpaceshipUserEventBase const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22911 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22827 };
 
   /// @brief Field seg_id, offset: 0x28, size: 0x8, def value: None
   ::StringW ___seg_id;

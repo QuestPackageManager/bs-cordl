@@ -1,14 +1,14 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SetSaberGlowColor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__SaberType_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SetSaberGlowColor)
 namespace GlobalNamespace {
 class ColorManager;
@@ -67,7 +67,7 @@ public:
 
   constexpr void __cordl_internal_set_tintColor(::UnityEngine::Color value);
 
-  /// @brief Method .ctor, addr 0x5e4a464, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e315d4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -137,10 +137,10 @@ public:
 
   static inline ::GlobalNamespace::SetSaberGlowColor* New_ctor();
 
-  /// @brief Method SetColors, addr 0x5e4a284, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method SetColors, addr 0x5e313f4, size 0x158, virtual false, abstract: false, final false
   inline void SetColors();
 
-  /// @brief Method Start, addr 0x5e4a3dc, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e3154c, size 0x84, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::GlobalNamespace::ColorManager* const& __cordl_internal_get__colorManager() const;
@@ -179,10 +179,10 @@ public:
 
   constexpr void __cordl_internal_set__saberTypeObject(::UnityW<::GlobalNamespace::SaberTypeObject> value);
 
-  /// @brief Method .ctor, addr 0x5e4a460, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e315d0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method set_saberType, addr 0x5e49d24, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_saberType, addr 0x5e30e94, size 0xc, virtual false, abstract: false, final false
   inline void set_saberType(::GlobalNamespace::SaberType value);
 
 protected:

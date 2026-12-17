@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Schema/ValidationEventArgs.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__EventArgs_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ValidationEventArgs)
 namespace Newtonsoft::Json::Schema {
 class JsonSchemaException;
@@ -41,16 +41,16 @@ public:
 
   constexpr void __cordl_internal_set__ex(::Newtonsoft::Json::Schema::JsonSchemaException* value);
 
-  /// @brief Method .ctor, addr 0x61bece8, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61a5f54, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor(::Newtonsoft::Json::Schema::JsonSchemaException* ex);
 
-  /// @brief Method get_Exception, addr 0x61bed74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Exception, addr 0x61a5fe0, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Schema::JsonSchemaException* get_Exception();
 
-  /// @brief Method get_Message, addr 0x61b3d0c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_Message, addr 0x619af78, size 0x1c, virtual false, abstract: false, final false
   inline ::StringW get_Message();
 
-  /// @brief Method get_Path, addr 0x61bed7c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_Path, addr 0x61a5fe8, size 0x18, virtual false, abstract: false, final false
   inline ::StringW get_Path();
 
 protected:
@@ -68,7 +68,7 @@ public:
   ValidationEventArgs(ValidationEventArgs const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13807 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13805 };
 
   /// @brief Field _ex, offset: 0x10, size: 0x8, def value: None
   ::Newtonsoft::Json::Schema::JsonSchemaException* ____ex;

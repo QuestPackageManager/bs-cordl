@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlSchemaCollection.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(XmlSchemaCollection)
 namespace System::Collections {
@@ -114,40 +114,40 @@ public:
   /// @brief Convert operator to "::System::Collections::IEnumerable"
   constexpr operator ::System::Collections::IEnumerable*() noexcept;
 
-  /// @brief Method Add, addr 0x668bf7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x66731f4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchema* Add(::StringW ns, ::System::Xml::Schema::SchemaInfo* schemaInfo, ::System::Xml::Schema::XmlSchema* schema, bool compile);
 
-  /// @brief Method Add, addr 0x66928fc, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x6679b74, size 0x138, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchema* Add(::StringW ns, ::System::Xml::Schema::SchemaInfo* schemaInfo, ::System::Xml::Schema::XmlSchema* schema, bool compile,
                                                ::System::Xml::XmlResolver* resolver);
 
-  /// @brief Method Add, addr 0x6692a38, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x6679cb0, size 0x140, virtual false, abstract: false, final false
   inline void Add(::StringW ns, ::System::Xml::Schema::XmlSchemaCollectionNode* node);
 
-  /// @brief Method GetEnumerator, addr 0x6692528, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method GetEnumerator, addr 0x66797a0, size 0x7c, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaCollectionEnumerator* GetEnumerator();
 
-  /// @brief Method GetSchemaInfo, addr 0x668d840, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method GetSchemaInfo, addr 0x6674ab8, size 0xa0, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::SchemaInfo* GetSchemaInfo(::StringW ns);
 
-  /// @brief Method GetSchemaNames, addr 0x6692858, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method GetSchemaNames, addr 0x6679ad0, size 0xa4, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::SchemaNames* GetSchemaNames(::System::Xml::XmlNameTable* nt);
 
   static inline ::System::Xml::Schema::XmlSchemaCollection* New_ctor(::System::Xml::XmlNameTable* nametable);
 
-  /// @brief Method System.Collections.ICollection.CopyTo, addr 0x66925a4, size 0x104, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.ICollection.CopyTo, addr 0x667981c, size 0x104, virtual true, abstract: false, final true
   inline void System_Collections_ICollection_CopyTo(::System::Array* array, int32_t index);
 
-  /// @brief Method System.Collections.ICollection.get_Count, addr 0x6692838, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.ICollection.get_Count, addr 0x6679ab0, size 0x20, virtual true, abstract: false, final true
   inline int32_t System_Collections_ICollection_get_Count();
 
-  /// @brief Method System.Collections.ICollection.get_IsSynchronized, addr 0x669282c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.ICollection.get_IsSynchronized, addr 0x6679aa4, size 0x8, virtual true, abstract: false, final true
   inline bool System_Collections_ICollection_get_IsSynchronized();
 
-  /// @brief Method System.Collections.ICollection.get_SyncRoot, addr 0x6692834, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.ICollection.get_SyncRoot, addr 0x6679aac, size 0x4, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_ICollection_get_SyncRoot();
 
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x6692478, size 0x7c, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x66796f0, size 0x7c, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
   constexpr ::System::Collections::Hashtable* const& __cordl_internal_get_collection() const;
@@ -198,19 +198,19 @@ public:
 
   constexpr void __cordl_internal_set_xmlResolver(::System::Xml::XmlResolver* value);
 
-  /// @brief Method .ctor, addr 0x6692290, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6679508, size 0x118, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::XmlNameTable* nametable);
 
-  /// @brief Method get_Count, addr 0x66923a8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_Count, addr 0x6679620, size 0x20, virtual false, abstract: false, final false
   inline int32_t get_Count();
 
-  /// @brief Method get_EventHandler, addr 0x6692b78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_EventHandler, addr 0x6679df0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::ValidationEventHandler* get_EventHandler();
 
-  /// @brief Method get_Item, addr 0x66923d8, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x6679650, size 0xa0, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchema* get_Item(::StringW ns);
 
-  /// @brief Method get_NameTable, addr 0x66923c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_NameTable, addr 0x6679640, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlNameTable* get_NameTable();
 
   /// @brief Convert to "::System::Collections::ICollection"
@@ -219,10 +219,10 @@ public:
   /// @brief Convert to "::System::Collections::IEnumerable"
   constexpr ::System::Collections::IEnumerable* i___System__Collections__IEnumerable() noexcept;
 
-  /// @brief Method set_EventHandler, addr 0x6692b80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_EventHandler, addr 0x6679df8, size 0x8, virtual false, abstract: false, final false
   inline void set_EventHandler(::System::Xml::Schema::ValidationEventHandler* value);
 
-  /// @brief Method set_XmlResolver, addr 0x66923d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_XmlResolver, addr 0x6679648, size 0x8, virtual false, abstract: false, final false
   inline void set_XmlResolver(::System::Xml::XmlResolver* value);
 
 protected:
@@ -240,7 +240,7 @@ public:
   XmlSchemaCollection(XmlSchemaCollection const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11722 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11720 };
 
   /// @brief Field collection, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Hashtable* ___collection;

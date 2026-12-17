@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/Interpreter/ByRefMethodInfoCallInstruction.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/Interpreter/zzzz__ByRefUpdater_def.hpp"
 #include "System/Linq/Expressions/Interpreter/zzzz__MethodInfoCallInstruction_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ByRefMethodInfoCallInstruction)
 namespace System::Linq::Expressions::Interpreter {
@@ -39,7 +39,7 @@ public:
   static inline ::System::Linq::Expressions::Interpreter::ByRefMethodInfoCallInstruction* New_ctor(::System::Reflection::MethodInfo* target, int32_t argumentCount,
                                                                                                    ::ArrayW<::System::Linq::Expressions::Interpreter::ByRefUpdater*> byrefArgs);
 
-  /// @brief Method Run, addr 0x63e7e78, size 0x4f4, virtual true, abstract: false, final true
+  /// @brief Method Run, addr 0x63cf0f0, size 0x4f4, virtual true, abstract: false, final true
   inline int32_t Run(::System::Linq::Expressions::Interpreter::InterpretedFrame* frame);
 
   constexpr ::ArrayW<::System::Linq::Expressions::Interpreter::ByRefUpdater*> const& __cordl_internal_get__byrefArgs() const;
@@ -48,10 +48,10 @@ public:
 
   constexpr void __cordl_internal_set__byrefArgs(::ArrayW<::System::Linq::Expressions::Interpreter::ByRefUpdater*> value);
 
-  /// @brief Method .ctor, addr 0x63e7e00, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63cf078, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::System::Reflection::MethodInfo* target, int32_t argumentCount, ::ArrayW<::System::Linq::Expressions::Interpreter::ByRefUpdater*> byrefArgs);
 
-  /// @brief Method get_ProducedStack, addr 0x63e7e10, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method get_ProducedStack, addr 0x63cf088, size 0x68, virtual true, abstract: false, final false
   inline int32_t get_ProducedStack();
 
 protected:
@@ -69,7 +69,7 @@ public:
   ByRefMethodInfoCallInstruction(ByRefMethodInfoCallInstruction const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16834 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16832 };
 
   /// @brief Field _byrefArgs, offset: 0x20, size: 0x8, def value: None
   ::ArrayW<::System::Linq::Expressions::Interpreter::ByRefUpdater*> ____byrefArgs;

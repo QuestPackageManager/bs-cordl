@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Diagnostics/DebuggerTypeProxyAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DebuggerTypeProxyAttribute)
 namespace System {
 class Type;
@@ -36,7 +36,7 @@ public:
 
   constexpr void __cordl_internal_set_typeName(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6035958, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x601cbc4, size 0x98, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* type);
 
 protected:

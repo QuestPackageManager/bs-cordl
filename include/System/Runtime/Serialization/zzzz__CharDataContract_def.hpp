@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/CharDataContract.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Serialization/zzzz__PrimitiveDataContract_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(CharDataContract)
 namespace System::Runtime::Serialization {
 class XmlObjectSerializerReadContext;
@@ -46,22 +46,22 @@ public:
 
   static inline ::System::Runtime::Serialization::CharDataContract* New_ctor(::System::Xml::XmlDictionaryString* name, ::System::Xml::XmlDictionaryString* ns);
 
-  /// @brief Method ReadXmlValue, addr 0x65c053c, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method ReadXmlValue, addr 0x65a77b4, size 0x9c, virtual true, abstract: false, final false
   inline ::System::Object* ReadXmlValue(::System::Runtime::Serialization::XmlReaderDelegator* reader, ::System::Runtime::Serialization::XmlObjectSerializerReadContext* context);
 
-  /// @brief Method WriteXmlValue, addr 0x65c04e0, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method WriteXmlValue, addr 0x65a7758, size 0x5c, virtual true, abstract: false, final false
   inline void WriteXmlValue(::System::Runtime::Serialization::XmlWriterDelegator* writer, ::System::Object* obj, ::System::Runtime::Serialization::XmlObjectSerializerWriteContext* context);
 
-  /// @brief Method .ctor, addr 0x65c038c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65a7604, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x65c03f4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65a766c, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::XmlDictionaryString* name, ::System::Xml::XmlDictionaryString* ns);
 
-  /// @brief Method get_ReadMethodName, addr 0x65c049c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_ReadMethodName, addr 0x65a7714, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_ReadMethodName();
 
-  /// @brief Method get_WriteMethodName, addr 0x65c0458, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_WriteMethodName, addr 0x65a76d0, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_WriteMethodName();
 
 protected:
@@ -79,7 +79,7 @@ public:
   CharDataContract(CharDataContract const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16481 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16479 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

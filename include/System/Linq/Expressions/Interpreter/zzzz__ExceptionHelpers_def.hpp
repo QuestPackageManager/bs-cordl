@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/Interpreter/ExceptionHelpers.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -22,7 +22,7 @@ namespace System::Linq::Expressions::Interpreter {
 class CORDL_TYPE ExceptionHelpers : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method UnwrapAndRethrow, addr 0x6407ee4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method UnwrapAndRethrow, addr 0x63ef15c, size 0x18, virtual false, abstract: false, final false
   static inline void UnwrapAndRethrow(::System::Reflection::TargetInvocationException* exception);
 
 protected:
@@ -40,7 +40,7 @@ public:
   ExceptionHelpers(ExceptionHelpers const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17182 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17180 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

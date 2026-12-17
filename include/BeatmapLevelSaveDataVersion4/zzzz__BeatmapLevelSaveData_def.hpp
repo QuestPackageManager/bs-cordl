@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "BeatmapLevelSaveDataVersion4/BeatmapLevelSaveData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -76,7 +76,7 @@ public:
   constexpr BeatmapLevelSaveData_SongData(::StringW title, ::StringW subTitle, ::StringW author) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14899 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14897 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -121,7 +121,7 @@ public:
                                            float_t previewDuration) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14900 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14898 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x28 };
@@ -266,7 +266,7 @@ public:
 
   constexpr void __cordl_internal_set_saberBColor(::StringW value);
 
-  /// @brief Method .ctor, addr 0x3a17fd8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a027f0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -284,7 +284,7 @@ public:
   BeatmapLevelSaveData_ColorScheme(BeatmapLevelSaveData_ColorScheme const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14901 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14899 };
 
   /// @brief Field colorSchemeName, offset: 0x10, size: 0x8, def value: None
   ::StringW ___colorSchemeName;
@@ -358,7 +358,7 @@ public:
   constexpr BeatmapLevelSaveData_BeatmapAuthors(::ArrayW<::StringW> mappers, ::ArrayW<::StringW> lighters) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14902 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14900 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -469,7 +469,7 @@ public:
 
   constexpr void __cordl_internal_set_noteJumpStartBeatOffset(float_t value);
 
-  /// @brief Method .ctor, addr 0x3a17fdc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a027f4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -487,7 +487,7 @@ public:
   BeatmapLevelSaveData_DifficultyBeatmap(BeatmapLevelSaveData_DifficultyBeatmap const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14903 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14901 };
 
   /// @brief Field characteristic, offset: 0x10, size: 0x8, def value: None
   ::StringW ___characteristic;
@@ -636,7 +636,7 @@ public:
 
   constexpr void __cordl_internal_set_version(::StringW value);
 
-  /// @brief Method .ctor, addr 0x3a17ef8, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a02710, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Version* getStaticF_kCustomColorOverridesVersion();
@@ -658,7 +658,7 @@ public:
   BeatmapLevelSaveData(BeatmapLevelSaveData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14904 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14902 };
 
   /// @brief Field kCurrentVersion offset 0xffffffff size 0x8
   static constexpr ::ConstString kCurrentVersion{ u"4.0.1" };

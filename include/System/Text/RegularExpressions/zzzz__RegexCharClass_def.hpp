@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Text/RegularExpressions/RegexCharClass.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(RegexCharClass)
@@ -66,7 +66,7 @@ namespace System::Text::RegularExpressions {
 struct CORDL_TYPE RegexCharClass_LowerCaseMapping {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x67ef1cc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67d6444, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(char16_t chMin, char16_t chMax, int32_t lcOp, int32_t data);
 
   // Ctor Parameters []
@@ -78,7 +78,7 @@ public:
   constexpr RegexCharClass_LowerCaseMapping(char16_t ChMin, char16_t ChMax, int32_t LcOp, int32_t Data) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12050 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12048 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xc };
@@ -122,12 +122,12 @@ public:
   /// @brief Convert operator to "::System::Collections::Generic::IComparer_1<::System::Text::RegularExpressions::RegexCharClass_SingleRange>"
   constexpr operator ::System::Collections::Generic::IComparer_1<::System::Text::RegularExpressions::RegexCharClass_SingleRange>*() noexcept;
 
-  /// @brief Method Compare, addr 0x67ef1e0, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method Compare, addr 0x67d6458, size 0x38, virtual true, abstract: false, final true
   inline int32_t Compare(::System::Text::RegularExpressions::RegexCharClass_SingleRange x, ::System::Text::RegularExpressions::RegexCharClass_SingleRange y);
 
   static inline ::System::Text::RegularExpressions::RegexCharClass_SingleRangeComparer* New_ctor();
 
-  /// @brief Method .ctor, addr 0x67ef1dc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67d6454, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Text::RegularExpressions::RegexCharClass_SingleRangeComparer* getStaticF_Instance();
@@ -153,7 +153,7 @@ public:
   RegexCharClass_SingleRangeComparer(RegexCharClass_SingleRangeComparer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12051 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12049 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -169,7 +169,7 @@ namespace System::Text::RegularExpressions {
 struct CORDL_TYPE RegexCharClass_SingleRange {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x67ef26c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67d64e4, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(char16_t first, char16_t last);
 
   // Ctor Parameters []
@@ -181,7 +181,7 @@ public:
   constexpr RegexCharClass_SingleRange(char16_t First, char16_t Last) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12052 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12050 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -277,88 +277,88 @@ public:
   /// @brief Field s_word, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_word, put = setStaticF_s_word)) ::StringW s_word;
 
-  /// @brief Method AddCategory, addr 0x67e8f60, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method AddCategory, addr 0x67d01d8, size 0x18, virtual false, abstract: false, final false
   inline void AddCategory(::StringW category);
 
-  /// @brief Method AddCategoryFromName, addr 0x67e8a44, size 0x234, virtual false, abstract: false, final false
+  /// @brief Method AddCategoryFromName, addr 0x67cfcbc, size 0x234, virtual false, abstract: false, final false
   inline void AddCategoryFromName(::StringW categoryName, bool invert, bool caseInsensitive, ::StringW pattern);
 
-  /// @brief Method AddChar, addr 0x67e8520, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method AddChar, addr 0x67cf798, size 0x8, virtual false, abstract: false, final false
   inline void AddChar(char16_t c);
 
-  /// @brief Method AddCharClass, addr 0x67e863c, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method AddCharClass, addr 0x67cf8b4, size 0x174, virtual false, abstract: false, final false
   inline void AddCharClass(::System::Text::RegularExpressions::RegexCharClass* cc);
 
-  /// @brief Method AddDigit, addr 0x67e94ec, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method AddDigit, addr 0x67d0764, size 0xd0, virtual false, abstract: false, final false
   inline void AddDigit(bool ecma, bool negate, ::StringW pattern);
 
-  /// @brief Method AddLowercase, addr 0x67e8f78, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method AddLowercase, addr 0x67d01f0, size 0x130, virtual false, abstract: false, final false
   inline void AddLowercase(::System::Globalization::CultureInfo* culture);
 
-  /// @brief Method AddLowercaseRange, addr 0x67e90a8, size 0x234, virtual false, abstract: false, final false
+  /// @brief Method AddLowercaseRange, addr 0x67d0320, size 0x234, virtual false, abstract: false, final false
   inline void AddLowercaseRange(char16_t chMin, char16_t chMax, ::System::Globalization::CultureInfo* culture);
 
-  /// @brief Method AddRange, addr 0x67e8528, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method AddRange, addr 0x67cf7a0, size 0x114, virtual false, abstract: false, final false
   inline void AddRange(char16_t first, char16_t last);
 
-  /// @brief Method AddSet, addr 0x67e8864, size 0x1d8, virtual false, abstract: false, final false
+  /// @brief Method AddSet, addr 0x67cfadc, size 0x1d8, virtual false, abstract: false, final false
   inline void AddSet(::StringW set);
 
-  /// @brief Method AddSpace, addr 0x67e93e4, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method AddSpace, addr 0x67d065c, size 0x108, virtual false, abstract: false, final false
   inline void AddSpace(bool ecma, bool negate);
 
-  /// @brief Method AddSubtraction, addr 0x67e8a3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method AddSubtraction, addr 0x67cfcb4, size 0x8, virtual false, abstract: false, final false
   inline void AddSubtraction(::System::Text::RegularExpressions::RegexCharClass* sub);
 
-  /// @brief Method AddWord, addr 0x67e92dc, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method AddWord, addr 0x67d0554, size 0x108, virtual false, abstract: false, final false
   inline void AddWord(bool ecma, bool negate);
 
-  /// @brief Method Canonicalize, addr 0x67ea3f0, size 0x260, virtual false, abstract: false, final false
+  /// @brief Method Canonicalize, addr 0x67d1668, size 0x260, virtual false, abstract: false, final false
   inline void Canonicalize();
 
-  /// @brief Method CharInCategory, addr 0x67e9d04, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method CharInCategory, addr 0x67d0f7c, size 0x18c, virtual false, abstract: false, final false
   static inline bool CharInCategory(char16_t ch, ::StringW set, int32_t start, int32_t mySetLength, int32_t myCategoryLength);
 
-  /// @brief Method CharInCategoryGroup, addr 0x67e9e90, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method CharInCategoryGroup, addr 0x67d1108, size 0xc8, virtual false, abstract: false, final false
   static inline bool CharInCategoryGroup(char16_t ch, ::System::Globalization::UnicodeCategory chcategory, ::StringW category, ::by_ref<int32_t> i);
 
-  /// @brief Method CharInClass, addr 0x67e99dc, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method CharInClass, addr 0x67d0c54, size 0x6c, virtual false, abstract: false, final false
   static inline bool CharInClass(char16_t ch, ::StringW set);
 
-  /// @brief Method CharInClassInternal, addr 0x67e9bf4, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method CharInClassInternal, addr 0x67d0e6c, size 0x110, virtual false, abstract: false, final false
   static inline bool CharInClassInternal(char16_t ch, ::StringW set, int32_t start, int32_t mySetLength, int32_t myCategoryLength);
 
-  /// @brief Method CharInClassRecursive, addr 0x67e9ac8, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method CharInClassRecursive, addr 0x67d0d40, size 0x12c, virtual false, abstract: false, final false
   static inline bool CharInClassRecursive(char16_t ch, ::StringW set, int32_t start);
 
-  /// @brief Method GetRangeAt, addr 0x67e8800, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method GetRangeAt, addr 0x67cfa78, size 0x64, virtual false, abstract: false, final false
   inline ::System::Text::RegularExpressions::RegexCharClass_SingleRange GetRangeAt(int32_t i);
 
-  /// @brief Method IsECMAWordChar, addr 0x67e9968, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method IsECMAWordChar, addr 0x67d0be0, size 0x74, virtual false, abstract: false, final false
   static inline bool IsECMAWordChar(char16_t ch);
 
-  /// @brief Method IsEmpty, addr 0x67e9704, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method IsEmpty, addr 0x67d097c, size 0xa0, virtual false, abstract: false, final false
   static inline bool IsEmpty(::StringW charClass);
 
-  /// @brief Method IsMergeable, addr 0x67e95e8, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method IsMergeable, addr 0x67d0860, size 0xa8, virtual false, abstract: false, final false
   static inline bool IsMergeable(::StringW charClass);
 
-  /// @brief Method IsNegated, addr 0x67e9690, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method IsNegated, addr 0x67d0908, size 0x2c, virtual false, abstract: false, final false
   static inline bool IsNegated(::StringW set);
 
-  /// @brief Method IsSingleton, addr 0x67e97a4, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method IsSingleton, addr 0x67d0a1c, size 0xe0, virtual false, abstract: false, final false
   static inline bool IsSingleton(::StringW set);
 
-  /// @brief Method IsSingletonInverse, addr 0x67e9884, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method IsSingletonInverse, addr 0x67d0afc, size 0xe4, virtual false, abstract: false, final false
   static inline bool IsSingletonInverse(::StringW set);
 
-  /// @brief Method IsSubtraction, addr 0x67e96bc, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method IsSubtraction, addr 0x67d0934, size 0x48, virtual false, abstract: false, final false
   static inline bool IsSubtraction(::StringW charClass);
 
-  /// @brief Method IsWordChar, addr 0x67e9a48, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method IsWordChar, addr 0x67d0cc0, size 0x80, virtual false, abstract: false, final false
   static inline bool IsWordChar(char16_t ch);
 
-  /// @brief Method NegateCategory, addr 0x67e8c78, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method NegateCategory, addr 0x67cfef0, size 0x84, virtual false, abstract: false, final false
   static inline ::StringW NegateCategory(::StringW category);
 
   static inline ::System::Text::RegularExpressions::RegexCharClass* New_ctor();
@@ -367,22 +367,22 @@ public:
                                                                              ::System::Collections::Generic::List_1<::System::Text::RegularExpressions::RegexCharClass_SingleRange>* ranges,
                                                                              ::System::Text::StringBuilder* categories, ::System::Text::RegularExpressions::RegexCharClass* subtraction);
 
-  /// @brief Method Parse, addr 0x67e9f58, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x67d11d0, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::Text::RegularExpressions::RegexCharClass* Parse(::StringW charClass);
 
-  /// @brief Method ParseRecursive, addr 0x67e9fb4, size 0x278, virtual false, abstract: false, final false
+  /// @brief Method ParseRecursive, addr 0x67d122c, size 0x278, virtual false, abstract: false, final false
   static inline ::System::Text::RegularExpressions::RegexCharClass* ParseRecursive(::StringW charClass, int32_t start);
 
-  /// @brief Method RangeCount, addr 0x67e87b0, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method RangeCount, addr 0x67cfa28, size 0x50, virtual false, abstract: false, final false
   inline int32_t RangeCount();
 
-  /// @brief Method SetFromProperty, addr 0x67e8cfc, size 0x264, virtual false, abstract: false, final false
+  /// @brief Method SetFromProperty, addr 0x67cff74, size 0x264, virtual false, abstract: false, final false
   static inline ::StringW SetFromProperty(::StringW capname, bool invert, ::StringW pattern);
 
-  /// @brief Method SingletonChar, addr 0x67e95bc, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method SingletonChar, addr 0x67d0834, size 0x2c, virtual false, abstract: false, final false
   static inline char16_t SingletonChar(::StringW set);
 
-  /// @brief Method ToStringClass, addr 0x67ea22c, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method ToStringClass, addr 0x67d14a4, size 0x1c4, virtual false, abstract: false, final false
   inline ::StringW ToStringClass();
 
   constexpr bool const& __cordl_internal_get__canonical() const;
@@ -415,10 +415,10 @@ public:
 
   constexpr void __cordl_internal_set__subtractor(::System::Text::RegularExpressions::RegexCharClass* value);
 
-  /// @brief Method .ctor, addr 0x67e8430, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67cf6a8, size 0xb0, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x67e84e0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67cf758, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(bool negate, ::System::Collections::Generic::List_1<::System::Text::RegularExpressions::RegexCharClass_SingleRange>* ranges, ::System::Text::StringBuilder* categories,
                     ::System::Text::RegularExpressions::RegexCharClass* subtraction);
 
@@ -450,7 +450,7 @@ public:
 
   static inline ::StringW getStaticF_s_word();
 
-  /// @brief Method get_CanMerge, addr 0x67e84f8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_CanMerge, addr 0x67cf770, size 0x20, virtual false, abstract: false, final false
   inline bool get_CanMerge();
 
   static inline void setStaticF_DigitClass(::StringW value);
@@ -481,7 +481,7 @@ public:
 
   static inline void setStaticF_s_word(::StringW value);
 
-  /// @brief Method set_Negate, addr 0x67e8518, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Negate, addr 0x67cf790, size 0x8, virtual false, abstract: false, final false
   inline void set_Negate(bool value);
 
 protected:
@@ -499,7 +499,7 @@ public:
   RegexCharClass(RegexCharClass const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12053 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12051 };
 
   /// @brief Field _rangelist, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<::System::Text::RegularExpressions::RegexCharClass_SingleRange>* ____rangelist;

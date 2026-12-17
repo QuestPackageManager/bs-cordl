@@ -28,7 +28,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer::*)()>(&::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer::get_isEnabled)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e67960;
+  constexpr static std::size_t addrs = 0x6e4ebd8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer>(), { "get_isEnabled", {}, {} })));
@@ -40,7 +40,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer::*)(bool)>(&::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer::set_isEnabled)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e67968;
+  constexpr static std::size_t addrs = 0x6e4ebe0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -54,7 +54,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Runtime::InteropServices::Architecture (::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer::*)()>(
     &::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer::get_libraryArchitecture)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e67970;
+  constexpr static std::size_t addrs = 0x6e4ebe8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer>(), { "get_libraryArchitecture", {}, {} })));
@@ -66,7 +66,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer::*)()>(&::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer::get_name)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e67304;
+  constexpr static std::size_t addrs = 0x6e4e57c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer>(), { "get_name", {}, {} })));
@@ -78,7 +78,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer::*)()>(&::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer::get_libraryPath)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e67978;
+  constexpr static std::size_t addrs = 0x6e4ebf0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer>(), { "get_libraryPath", {}, {} })));
@@ -90,7 +90,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer::*)()>(&::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer::get_apiVersion)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e67980;
+  constexpr static std::size_t addrs = 0x6e4ebf8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer>(), { "get_apiVersion", {}, {} })));
@@ -102,7 +102,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer::*)()>(&::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer::get_implementationVersion)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e67988;
+  constexpr static std::size_t addrs = 0x6e4ec00;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer>(), { "get_implementationVersion", {}, {} })));
@@ -114,7 +114,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer::*)()>(&::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer::get_description)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e67990;
+  constexpr static std::size_t addrs = 0x6e4ec08;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer>(), { "get_description", {}, {} })));
@@ -126,7 +126,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer::*)()>(&::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer::get_jsonFileName)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e67998;
+  constexpr static std::size_t addrs = 0x6e4ec10;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer>(), { "get_jsonFileName", {}, {} })));
@@ -139,7 +139,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer::*)(
     ::UnityEngine::XR::OpenXR::ApiLayers_ApiLayerJson, ::StringW, ::System::Runtime::InteropServices::Architecture, bool)>(&::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer::_ctor)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x6e679a0;
+  constexpr static std::size_t addrs = 0x6e4ec18;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer>(),
@@ -224,7 +224,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::StringW, ::Str
                                                                 ::by_ref<::UnityEngine::XR::OpenXR::ApiLayers_ApiLayerManifestJson>)>(
     &::UnityEngine::XR::OpenXR::ApiLayers_FileProcessor::CopyApiLayerFiles)> {
   constexpr static std::size_t size = 0x674;
-  constexpr static std::size_t addrs = 0x6e679bc;
+  constexpr static std::size_t addrs = 0x6e4ec34;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -242,7 +242,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::StringW, ::StringW)>(&::UnityEngine::XR::OpenXR::ApiLayers_FileProcessor::CleanupApiLayerFiles)> {
   constexpr static std::size_t size = 0x33c;
-  constexpr static std::size_t addrs = 0x6e68030;
+  constexpr static std::size_t addrs = 0x6e4f2a8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_FileProcessor*>(),
@@ -255,7 +255,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (*)(::StringW, ::StringW)>(&::UnityEngine::XR::OpenXR::ApiLayers_FileProcessor::ResolveLibraryPath)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x6e6836c;
+  constexpr static std::size_t addrs = 0x6e4f5e4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_FileProcessor*>(),
@@ -293,7 +293,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers_AndroidPlatformSupport::*)(::System::IntPtr)>(
     &::UnityEngine::XR::OpenXR::ApiLayers_AndroidPlatformSupport::Setup)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e6841c;
+  constexpr static std::size_t addrs = 0x6e4f694;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -307,7 +307,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers_AndroidPlatformSupport::*)(uint64_t)>(
     &::UnityEngine::XR::OpenXR::ApiLayers_AndroidPlatformSupport::Teardown)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e68420;
+  constexpr static std::size_t addrs = 0x6e4f698;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -321,7 +321,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::XR::OpenXR::ApiLayers_AndroidPlatformSupport::*)()>(
     &::UnityEngine::XR::OpenXR::ApiLayers_AndroidPlatformSupport::GetApiLayersDir)> {
   constexpr static std::size_t size = 0xc8;
-  constexpr static std::size_t addrs = 0x6e68424;
+  constexpr static std::size_t addrs = 0x6e4f69c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -335,7 +335,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::XR::OpenXR::ApiLayers_AndroidPlatformSupport::*)()>(
     &::UnityEngine::XR::OpenXR::ApiLayers_AndroidPlatformSupport::GetBundleDir)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6e684ec;
+  constexpr static std::size_t addrs = 0x6e4f764;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -349,7 +349,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::ArrayW<::System::Runtime::InteropServices::Architecture> (::UnityEngine::XR::OpenXR::ApiLayers_AndroidPlatformSupport::*)()>(
     &::UnityEngine::XR::OpenXR::ApiLayers_AndroidPlatformSupport::GetSupportedArchitectures)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x6e68500;
+  constexpr static std::size_t addrs = 0x6e4f778;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -363,7 +363,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::ArrayW<::StringW> (::UnityEngine::XR::OpenXR::ApiLayers_AndroidPlatformSupport::*)()>(
     &::UnityEngine::XR::OpenXR::ApiLayers_AndroidPlatformSupport::GetSupportedExtensions)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x6e6855c;
+  constexpr static std::size_t addrs = 0x6e4f7d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -377,7 +377,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::XR::OpenXR::ApiLayers_AndroidPlatformSupport::*)(::System::Runtime::InteropServices::Architecture)>(
     &::UnityEngine::XR::OpenXR::ApiLayers_AndroidPlatformSupport::GetExpectedArchitectureImportString)> {
   constexpr static std::size_t size = 0x64;
-  constexpr static std::size_t addrs = 0x6e685b8;
+  constexpr static std::size_t addrs = 0x6e4f830;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -391,7 +391,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers_AndroidPlatformSupport::*)()>(&::UnityEngine::XR::OpenXR::ApiLayers_AndroidPlatformSupport::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e6861c;
+  constexpr static std::size_t addrs = 0x6e4f894;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_AndroidPlatformSupport*>(), { ".ctor", {}, {} })));
@@ -560,7 +560,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::XR::OpenXR::ApiLayers_WindowsPlatformSupport::*)()>(
     &::UnityEngine::XR::OpenXR::ApiLayers_WindowsPlatformSupport::get_callbackOrder)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e6870c;
+  constexpr static std::size_t addrs = 0x6e4f984;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -574,7 +574,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers_WindowsPlatformSupport::*)(::System::IntPtr)>(
     &::UnityEngine::XR::OpenXR::ApiLayers_WindowsPlatformSupport::Setup)> {
   constexpr static std::size_t size = 0xf0;
-  constexpr static std::size_t addrs = 0x6e68714;
+  constexpr static std::size_t addrs = 0x6e4f98c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -588,7 +588,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers_WindowsPlatformSupport::*)(uint64_t)>(
     &::UnityEngine::XR::OpenXR::ApiLayers_WindowsPlatformSupport::Teardown)> {
   constexpr static std::size_t size = 0x50;
-  constexpr static std::size_t addrs = 0x6e688cc;
+  constexpr static std::size_t addrs = 0x6e4fb44;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -602,7 +602,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::XR::OpenXR::ApiLayers_WindowsPlatformSupport::*)()>(
     &::UnityEngine::XR::OpenXR::ApiLayers_WindowsPlatformSupport::GetApiLayersDir)> {
   constexpr static std::size_t size = 0xc8;
-  constexpr static std::size_t addrs = 0x6e68804;
+  constexpr static std::size_t addrs = 0x6e4fa7c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -616,7 +616,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::XR::OpenXR::ApiLayers_WindowsPlatformSupport::*)()>(
     &::UnityEngine::XR::OpenXR::ApiLayers_WindowsPlatformSupport::GetBundleDir)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6e6891c;
+  constexpr static std::size_t addrs = 0x6e4fb94;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -630,7 +630,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::ArrayW<::System::Runtime::InteropServices::Architecture> (::UnityEngine::XR::OpenXR::ApiLayers_WindowsPlatformSupport::*)()>(
     &::UnityEngine::XR::OpenXR::ApiLayers_WindowsPlatformSupport::GetSupportedArchitectures)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x6e68930;
+  constexpr static std::size_t addrs = 0x6e4fba8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -644,7 +644,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::ArrayW<::StringW> (::UnityEngine::XR::OpenXR::ApiLayers_WindowsPlatformSupport::*)()>(
     &::UnityEngine::XR::OpenXR::ApiLayers_WindowsPlatformSupport::GetSupportedExtensions)> {
   constexpr static std::size_t size = 0x80;
-  constexpr static std::size_t addrs = 0x6e6898c;
+  constexpr static std::size_t addrs = 0x6e4fc04;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -657,7 +657,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers_WindowsPlatformSupport::*)()>(&::UnityEngine::XR::OpenXR::ApiLayers_WindowsPlatformSupport::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e68a0c;
+  constexpr static std::size_t addrs = 0x6e4fc84;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_WindowsPlatformSupport*>(), { ".ctor", {}, {} })));
@@ -773,7 +773,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers_LogSupport::*)(::System::IntPtr)>(&::UnityEngine::XR::OpenXR::ApiLayers_LogSupport::Setup)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x6e69424;
+  constexpr static std::size_t addrs = 0x6e5069c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -786,7 +786,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers_LogSupport::*)(uint64_t)>(&::UnityEngine::XR::OpenXR::ApiLayers_LogSupport::Teardown)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e69000;
+  constexpr static std::size_t addrs = 0x6e50278;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -812,7 +812,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::XR::OpenXR::ApiLayers_LogSupport::*)()>(&::UnityEngine::XR::OpenXR::ApiLayers_LogSupport::GetDefaultLogPath)> {
   constexpr static std::size_t size = 0x13c;
-  constexpr static std::size_t addrs = 0x6e68e18;
+  constexpr static std::size_t addrs = 0x6e50090;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_LogSupport*>(), { "GetDefaultLogPath", {}, {} })));
@@ -824,7 +824,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers_LogSupport::*)()>(&::UnityEngine::XR::OpenXR::ApiLayers_LogSupport::ProcessLog)> {
   constexpr static std::size_t size = 0x1ac;
-  constexpr static std::size_t addrs = 0x6e69478;
+  constexpr static std::size_t addrs = 0x6e506f0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_LogSupport*>(), { "ProcessLog", {}, {} })));
@@ -837,7 +837,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers_LogSupport::*)(::StringW, int32_t)>(
     &::UnityEngine::XR::OpenXR::ApiLayers_LogSupport::ProcessLogFile)> {
   constexpr static std::size_t size = 0x208;
-  constexpr static std::size_t addrs = 0x6e69624;
+  constexpr static std::size_t addrs = 0x6e5089c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -851,7 +851,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers_LogSupport::*)()>(&::UnityEngine::XR::OpenXR::ApiLayers_LogSupport::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e69004;
+  constexpr static std::size_t addrs = 0x6e5027c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_LogSupport*>(), { ".ctor", {}, {} })));
@@ -931,7 +931,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::UnityEngine::XR::OpenXR::ApiLayers_ApiDumpLogSupport::AddSupport)> {
   constexpr static std::size_t size = 0x80;
-  constexpr static std::size_t addrs = 0x6e68a9c;
+  constexpr static std::size_t addrs = 0x6e4fd14;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_ApiDumpLogSupport*>(), { "AddSupport", {}, {} })));
@@ -944,7 +944,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::XR::OpenXR::ApiLayers_ApiDumpLogSupport::*)()>(
     &::UnityEngine::XR::OpenXR::ApiLayers_ApiDumpLogSupport::get_LogFileName)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x6e68b20;
+  constexpr static std::size_t addrs = 0x6e4fd98;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_ApiDumpLogSupport*>(),
@@ -958,7 +958,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::XR::OpenXR::ApiLayers_ApiDumpLogSupport::*)()>(
     &::UnityEngine::XR::OpenXR::ApiLayers_ApiDumpLogSupport::get_LogPrefix)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x6e68b64;
+  constexpr static std::size_t addrs = 0x6e4fddc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_ApiDumpLogSupport*>(),
@@ -971,7 +971,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers_ApiDumpLogSupport::*)()>(&::UnityEngine::XR::OpenXR::ApiLayers_ApiDumpLogSupport::SetupLog)> {
   constexpr static std::size_t size = 0x1a4;
-  constexpr static std::size_t addrs = 0x6e68ba8;
+  constexpr static std::size_t addrs = 0x6e4fe20;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_ApiDumpLogSupport*>(),
@@ -984,7 +984,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers_ApiDumpLogSupport::*)()>(&::UnityEngine::XR::OpenXR::ApiLayers_ApiDumpLogSupport::SetupWindowsLog)> {
   constexpr static std::size_t size = 0xc4;
-  constexpr static std::size_t addrs = 0x6e68d54;
+  constexpr static std::size_t addrs = 0x6e4ffcc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_ApiDumpLogSupport*>(), { "SetupWindowsLog", {}, {} })));
@@ -997,7 +997,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers_ApiDumpLogSupport::*)()>(
     &::UnityEngine::XR::OpenXR::ApiLayers_ApiDumpLogSupport::TeardownWindowsLog)> {
   constexpr static std::size_t size = 0xa8;
-  constexpr static std::size_t addrs = 0x6e68f54;
+  constexpr static std::size_t addrs = 0x6e501cc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1010,7 +1010,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers_ApiDumpLogSupport::*)(uint64_t)>(&::UnityEngine::XR::OpenXR::ApiLayers_ApiDumpLogSupport::Teardown)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e68ffc;
+  constexpr static std::size_t addrs = 0x6e50274;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_ApiDumpLogSupport*>(),
@@ -1023,7 +1023,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers_ApiDumpLogSupport::*)()>(&::UnityEngine::XR::OpenXR::ApiLayers_ApiDumpLogSupport::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e68b1c;
+  constexpr static std::size_t addrs = 0x6e4fd94;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_ApiDumpLogSupport*>(), { ".ctor", {}, {} })));
@@ -1078,7 +1078,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::XR::OpenXR::ApiLayers_CoreValidationLogSupport::*)()>(
     &::UnityEngine::XR::OpenXR::ApiLayers_CoreValidationLogSupport::get_LogFileName)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x6e69008;
+  constexpr static std::size_t addrs = 0x6e50280;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_CoreValidationLogSupport*>(),
@@ -1092,7 +1092,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::XR::OpenXR::ApiLayers_CoreValidationLogSupport::*)()>(
     &::UnityEngine::XR::OpenXR::ApiLayers_CoreValidationLogSupport::get_LogPrefix)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x6e6904c;
+  constexpr static std::size_t addrs = 0x6e502c4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_CoreValidationLogSupport*>(),
@@ -1105,7 +1105,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::UnityEngine::XR::OpenXR::ApiLayers_CoreValidationLogSupport::AddSupport)> {
   constexpr static std::size_t size = 0x80;
-  constexpr static std::size_t addrs = 0x6e69090;
+  constexpr static std::size_t addrs = 0x6e50308;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1119,7 +1119,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers_CoreValidationLogSupport::*)()>(
     &::UnityEngine::XR::OpenXR::ApiLayers_CoreValidationLogSupport::SetupLog)> {
   constexpr static std::size_t size = 0x1a4;
-  constexpr static std::size_t addrs = 0x6e69114;
+  constexpr static std::size_t addrs = 0x6e5038c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_CoreValidationLogSupport*>(),
@@ -1133,7 +1133,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers_CoreValidationLogSupport::*)()>(
     &::UnityEngine::XR::OpenXR::ApiLayers_CoreValidationLogSupport::SetupWindowsLog)> {
   constexpr static std::size_t size = 0xc4;
-  constexpr static std::size_t addrs = 0x6e692b8;
+  constexpr static std::size_t addrs = 0x6e50530;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1147,7 +1147,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers_CoreValidationLogSupport::*)(uint64_t)>(
     &::UnityEngine::XR::OpenXR::ApiLayers_CoreValidationLogSupport::Teardown)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e6937c;
+  constexpr static std::size_t addrs = 0x6e505f4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_CoreValidationLogSupport*>(),
@@ -1161,7 +1161,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers_CoreValidationLogSupport::*)()>(
     &::UnityEngine::XR::OpenXR::ApiLayers_CoreValidationLogSupport::TeardownWindowsLog)> {
   constexpr static std::size_t size = 0xa4;
-  constexpr static std::size_t addrs = 0x6e69380;
+  constexpr static std::size_t addrs = 0x6e505f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1175,7 +1175,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers_CoreValidationLogSupport::*)()>(
     &::UnityEngine::XR::OpenXR::ApiLayers_CoreValidationLogSupport::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e69110;
+  constexpr static std::size_t addrs = 0x6e50388;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers_CoreValidationLogSupport*>(), { ".ctor", {}, {} })));
@@ -1266,7 +1266,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers___c::*)()>(&::UnityEngine::XR::OpenXR::ApiLayers___c::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e69880;
+  constexpr static std::size_t addrs = 0x6e50af8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers___c*>(), { ".ctor", {}, {} })));
@@ -1279,7 +1279,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::XR::OpenXR::ApiLayers___c::*)(::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer)>(
     &::UnityEngine::XR::OpenXR::ApiLayers___c::_IsEnabled_b__20_1)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e69884;
+  constexpr static std::size_t addrs = 0x6e50afc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers___c*>(),
@@ -1319,7 +1319,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass19_0::*)()>(&::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass19_0::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e66ec0;
+  constexpr static std::size_t addrs = 0x6e4e138;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass19_0*>(), { ".ctor", {}, {} })));
@@ -1332,7 +1332,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass19_0::*)(::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer)>(
     &::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass19_0::_IsEnabled_b__0)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x6e6988c;
+  constexpr static std::size_t addrs = 0x6e50b04;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass19_0*>(),
@@ -1383,7 +1383,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass20_0::*)()>(&::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass20_0::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e670b8;
+  constexpr static std::size_t addrs = 0x6e4e330;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass20_0*>(), { ".ctor", {}, {} })));
@@ -1396,7 +1396,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass20_0::*)(::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer)>(
     &::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass20_0::_IsEnabled_b__0)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x6e698d0;
+  constexpr static std::size_t addrs = 0x6e50b48;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass20_0*>(),
@@ -1435,7 +1435,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass21_0::*)()>(&::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass21_0::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e672e8;
+  constexpr static std::size_t addrs = 0x6e4e560;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass21_0*>(), { ".ctor", {}, {} })));
@@ -1448,7 +1448,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass21_0::*)(::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer)>(
     &::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass21_0::_SetEnabled_b__0)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x6e698e0;
+  constexpr static std::size_t addrs = 0x6e50b58;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass21_0*>(),
@@ -1499,7 +1499,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass23_0::*)()>(&::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass23_0::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e6750c;
+  constexpr static std::size_t addrs = 0x6e4e784;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass23_0*>(), { ".ctor", {}, {} })));
@@ -1512,7 +1512,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass23_0::*)(::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer)>(
     &::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass23_0::_SetEnabled_b__0)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x6e69924;
+  constexpr static std::size_t addrs = 0x6e50b9c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass23_0*>(),
@@ -1551,7 +1551,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass25_0::*)()>(&::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass25_0::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e6778c;
+  constexpr static std::size_t addrs = 0x6e4ea04;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass25_0*>(), { ".ctor", {}, {} })));
@@ -1564,7 +1564,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass25_0::*)(::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer)>(
     &::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass25_0::_SetIndex_b__0)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x6e69934;
+  constexpr static std::size_t addrs = 0x6e50bac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass25_0*>(),
@@ -1615,7 +1615,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass27_0::*)()>(&::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass27_0::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e678c4;
+  constexpr static std::size_t addrs = 0x6e4eb3c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass27_0*>(), { ".ctor", {}, {} })));
@@ -1628,7 +1628,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass27_0::*)(::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer)>(
     &::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass27_0::_Exists_b__0)> {
   constexpr static std::size_t size = 0x48;
-  constexpr static std::size_t addrs = 0x6e69978;
+  constexpr static std::size_t addrs = 0x6e50bf0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers___c__DisplayClass27_0*>(),
@@ -1679,7 +1679,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers::*)()>(&::UnityEngine::XR::OpenXR::ApiLayers::_ctor)> {
   constexpr static std::size_t size = 0x74;
-  constexpr static std::size_t addrs = 0x6e66aec;
+  constexpr static std::size_t addrs = 0x6e4dd64;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers*>(), { ".ctor", {}, {} })));
@@ -1692,7 +1692,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Collections::Generic::IReadOnlyList_1<::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer>* (::UnityEngine::XR::OpenXR::ApiLayers::*)()>(
     &::UnityEngine::XR::OpenXR::ApiLayers::get_collection)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e66b60;
+  constexpr static std::size_t addrs = 0x6e4ddd8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers*>(), { "get_collection", {}, {} })));
@@ -1704,7 +1704,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (*)()>(&::UnityEngine::XR::OpenXR::ApiLayers::GetExplicitLayersDir)> {
   constexpr static std::size_t size = 0x10c;
-  constexpr static std::size_t addrs = 0x6e66b68;
+  constexpr static std::size_t addrs = 0x6e4dde0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::ApiLayers*>(), { "GetExplicitLayersDir", {}, {} })));
@@ -1717,7 +1717,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::XR::OpenXR::ApiLayers::*)(::StringW, ::System::Runtime::InteropServices::Architecture)>(
     &::UnityEngine::XR::OpenXR::ApiLayers::IsEnabled)> {
   constexpr static std::size_t size = 0x13c;
-  constexpr static std::size_t addrs = 0x6e66d84;
+  constexpr static std::size_t addrs = 0x6e4dffc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1731,7 +1731,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::XR::OpenXR::ApiLayers::*)(::StringW)>(&::UnityEngine::XR::OpenXR::ApiLayers::IsEnabled)> {
   constexpr static std::size_t size = 0x1f4;
-  constexpr static std::size_t addrs = 0x6e66ec4;
+  constexpr static std::size_t addrs = 0x6e4e13c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1745,7 +1745,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers::*)(::StringW, ::System::Runtime::InteropServices::Architecture, bool)>(
     &::UnityEngine::XR::OpenXR::ApiLayers::SetEnabled)> {
   constexpr static std::size_t size = 0x22c;
-  constexpr static std::size_t addrs = 0x6e670bc;
+  constexpr static std::size_t addrs = 0x6e4e334;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -1760,7 +1760,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers::*)(::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer, bool)>(
     &::UnityEngine::XR::OpenXR::ApiLayers::SetEnabled)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x6e672ec;
+  constexpr static std::size_t addrs = 0x6e4e564;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1774,7 +1774,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::ApiLayers::*)(::StringW, bool)>(&::UnityEngine::XR::OpenXR::ApiLayers::SetEnabled)> {
   constexpr static std::size_t size = 0x200;
-  constexpr static std::size_t addrs = 0x6e6730c;
+  constexpr static std::size_t addrs = 0x6e4e584;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1787,7 +1787,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::XR::OpenXR::ApiLayers::*)(int32_t, int32_t)>(&::UnityEngine::XR::OpenXR::ApiLayers::SetIndex)> {
   constexpr static std::size_t size = 0x140;
-  constexpr static std::size_t addrs = 0x6e67510;
+  constexpr static std::size_t addrs = 0x6e4e788;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1801,7 +1801,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::XR::OpenXR::ApiLayers::*)(::StringW, ::System::Runtime::InteropServices::Architecture, int32_t)>(
     &::UnityEngine::XR::OpenXR::ApiLayers::SetIndex)> {
   constexpr static std::size_t size = 0x13c;
-  constexpr static std::size_t addrs = 0x6e67650;
+  constexpr static std::size_t addrs = 0x6e4e8c8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -1816,7 +1816,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::XR::OpenXR::ApiLayers::*)(::UnityEngine::XR::OpenXR::ApiLayers_ApiLayer, int32_t)>(
     &::UnityEngine::XR::OpenXR::ApiLayers::SetIndex)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x6e67790;
+  constexpr static std::size_t addrs = 0x6e4ea08;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1831,7 +1831,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::XR::OpenXR::ApiLayers::*)(::StringW, ::System::Runtime::InteropServices::Architecture)>(
     &::UnityEngine::XR::OpenXR::ApiLayers::Exists)> {
   constexpr static std::size_t size = 0x11c;
-  constexpr static std::size_t addrs = 0x6e677a8;
+  constexpr static std::size_t addrs = 0x6e4ea20;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

@@ -144,7 +144,7 @@ inline void UnityEngine::InputSystem::InputControlList_1<TControl>::AddSlice(TLi
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::InputControlList_1<TControl>>(),
                                        { "AddSlice", { ::i2c::class_of<TList>() }, { ::i2c::type_of<TList>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TList>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TList>() }));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method, list, count, destinationIndex, sourceIndex);
 }
 template <typename TControl>
@@ -213,7 +213,7 @@ inline void UnityEngine::InputSystem::InputControlList_1<TControl>::Sort(int32_t
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::InputControlList_1<TControl>>(),
                                                            { "Sort", { ::i2c::class_of<TCompare>() }, { ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<TCompare>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TCompare>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TCompare>() }));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method, startIndex, count, comparer);
 }
 template <typename TControl> inline ::ArrayW<TControl> UnityEngine::InputSystem::InputControlList_1<TControl>::ToArray(bool dispose) {

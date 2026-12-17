@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RenderGraphModule/RenderGraph.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/Generic/zzzz__List_1_def.hpp"
@@ -19,8 +19,8 @@ CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__RenderTargetIdentifier_def.hpp"
 #include "UnityEngine/zzzz__EntityId_def.hpp"
 #include "UnityEngine/zzzz__GraphicsBuffer_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(RenderGraph)
@@ -444,15 +444,15 @@ public:
 
   constexpr void __cordl_internal_set__name_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6c3ba74, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c22cec, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::EntityId id, ::StringW name);
 
   /// [CompilerGenerated]
-  /// @brief Method get_id, addr 0x6c3d188, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_id, addr 0x6c24400, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::EntityId get_id();
 
   /// [CompilerGenerated]
-  /// @brief Method get_name, addr 0x6c3d190, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_name, addr 0x6c24408, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_name();
 
 protected:
@@ -470,7 +470,7 @@ public:
   RenderGraph_DebugExecutionItem(RenderGraph_DebugExecutionItem const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9286 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9284 };
 
   /// [CompilerGenerated]
   /// @brief Field <id>k__BackingField, offset: 0x10, size: 0x4, def value: None
@@ -558,7 +558,7 @@ public:
   DebugData_RenderGraph_ResourceLists_1(DebugData_RenderGraph_ResourceLists_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9287 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9285 };
 
   /// [SerializeField]
   /// @brief Field m_Textures, offset: 0x10, size: 0x8, def value: None
@@ -600,7 +600,7 @@ public:
                                                ::UnityEngine::Rendering::RenderGraphModule::DebugData_RenderGraph_BufferResourceData* bufferData) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9298 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9296 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x40 };
@@ -668,7 +668,7 @@ public:
   // Declarations
   static inline ::UnityEngine::Rendering::RenderGraphModule::DebugData_RenderGraph_ResourceDataLists* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6c3d248, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c244c0, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -686,7 +686,7 @@ public:
   DebugData_RenderGraph_ResourceDataLists(DebugData_RenderGraph_ResourceDataLists const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9288 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9286 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -749,7 +749,7 @@ public:
 
   constexpr void __cordl_internal_set_storeAction(::UnityEngine::Rendering::RenderBufferStoreAction value);
 
-  /// @brief Method .ctor, addr 0x6c3d294, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c2450c, size 0x30, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler::NativePassAttachment att);
 
 protected:
@@ -767,7 +767,7 @@ public:
   DebugData_RenderGraph_SerializableNativePassAttachment(DebugData_RenderGraph_SerializableNativePassAttachment const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9289 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9287 };
 
   /// @brief Field loadAction, offset: 0x10, size: 0x4, def value: None
   ::UnityEngine::Rendering::RenderBufferLoadAction ___loadAction;
@@ -809,7 +809,7 @@ public:
   // Declarations
   static inline ::UnityEngine::Rendering::RenderGraphModule::PassData_DebugData_RenderGraph_ResourceIdLists* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6c3cd68, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c23fe0, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -827,7 +827,7 @@ public:
   PassData_DebugData_RenderGraph_ResourceIdLists(PassData_DebugData_RenderGraph_ResourceIdLists const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9290 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9288 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -899,7 +899,7 @@ public:
 
   constexpr void __cordl_internal_set_storeReason(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6c3d35c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c245d4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -917,7 +917,7 @@ public:
   NativeRenderPassInfo_NRPInfo_PassData_DebugData_RenderGraph_AttachmentInfo(NativeRenderPassInfo_NRPInfo_PassData_DebugData_RenderGraph_AttachmentInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9291 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9289 };
 
   /// @brief Field resourceName, offset: 0x10, size: 0x8, def value: None
   ::StringW ___resourceName;
@@ -971,7 +971,7 @@ public:
   constexpr NativeRenderPassInfo_NRPInfo_PassData_DebugData_RenderGraph_PassCompatibilityInfo(::StringW message, bool isCompatible) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9292 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9290 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -1050,7 +1050,7 @@ public:
   constexpr void __cordl_internal_set_passCompatibility(
       ::UnityEngine::Rendering::SerializedDictionary_2<int32_t, ::UnityEngine::Rendering::RenderGraphModule::NativeRenderPassInfo_NRPInfo_PassData_DebugData_RenderGraph_PassCompatibilityInfo>* value);
 
-  /// @brief Method .ctor, addr 0x6c3d358, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c245d0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1068,7 +1068,7 @@ public:
   NRPInfo_PassData_DebugData_RenderGraph_NativeRenderPassInfo(NRPInfo_PassData_DebugData_RenderGraph_NativeRenderPassInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9293 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9291 };
 
   /// @brief Field passBreakReasoning, offset: 0x10, size: 0x8, def value: None
   ::StringW ___passBreakReasoning;
@@ -1181,7 +1181,7 @@ public:
 
   constexpr void __cordl_internal_set_width(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6c3d2c4, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c2453c, size 0x94, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1199,7 +1199,7 @@ public:
   PassData_DebugData_RenderGraph_NRPInfo(PassData_DebugData_RenderGraph_NRPInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9294 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9292 };
 
   /// [SerializeReference]
   /// @brief Field nativePassInfo, offset: 0x10, size: 0x8, def value: None
@@ -1264,7 +1264,7 @@ public:
   constexpr DebugData_RenderGraph_PassScriptInfo(::StringW filePath, int32_t line) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9299 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9297 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -1318,7 +1318,7 @@ public:
                                            ::UnityEngine::Rendering::RenderGraphModule::DebugData_RenderGraph_PassScriptInfo scriptInfo) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9295 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9293 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x50 };
@@ -1435,7 +1435,7 @@ public:
 
   constexpr void __cordl_internal_set_usage(::UnityEngine::GraphicsBuffer_UsageFlags value);
 
-  /// @brief Method .ctor, addr 0x6c3cd64, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c23fdc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1453,7 +1453,7 @@ public:
   DebugData_RenderGraph_BufferResourceData(DebugData_RenderGraph_BufferResourceData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9296 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9294 };
 
   /// @brief Field count, offset: 0x10, size: 0x4, def value: None
   int32_t ___count;
@@ -1553,7 +1553,7 @@ public:
 
   constexpr void __cordl_internal_set_width(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6c3cd60, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c23fd8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1571,7 +1571,7 @@ public:
   DebugData_RenderGraph_TextureResourceData(DebugData_RenderGraph_TextureResourceData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9297 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9295 };
 
   /// @brief Field width, offset: 0x10, size: 0x4, def value: None
   int32_t ___width;
@@ -1657,7 +1657,7 @@ public:
   /// @brief Field valid, offset 0x18, size 0x1
   __declspec(property(get = __cordl_internal_get_valid, put = __cordl_internal_set_valid)) bool valid;
 
-  /// @brief Method Clear, addr 0x6c3bbb8, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x6c22e30, size 0x9c, virtual false, abstract: false, final false
   inline void Clear();
 
   static inline ::UnityEngine::Rendering::RenderGraphModule::RenderGraph_DebugData* New_ctor(::StringW executionName);
@@ -1698,7 +1698,7 @@ public:
 
   constexpr void __cordl_internal_set_valid(bool value);
 
-  /// @brief Method .ctor, addr 0x6c3d198, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c24410, size 0xb0, virtual false, abstract: false, final false
   inline void _ctor(::StringW executionName);
 
 protected:
@@ -1716,7 +1716,7 @@ public:
   RenderGraph_DebugData(RenderGraph_DebugData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9300 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9298 };
 
   /// @brief Field executionName, offset: 0x10, size: 0x8, def value: None
   ::StringW ___executionName;
@@ -1761,10 +1761,10 @@ namespace UnityEngine::Rendering::RenderGraphModule {
 class CORDL_TYPE RenderGraph_DebugDataSerialization : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method FromJson, addr 0x6c30e2c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method FromJson, addr 0x6c180a4, size 0x68, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::RenderGraphModule::RenderGraph_DebugData* FromJson(::StringW json);
 
-  /// @brief Method ToJson, addr 0x6c30df4, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method ToJson, addr 0x6c1806c, size 0x24, virtual false, abstract: false, final false
   static inline ::StringW ToJson(::UnityEngine::Rendering::RenderGraphModule::RenderGraph_DebugData* debugData);
 
 protected:
@@ -1782,7 +1782,7 @@ public:
   RenderGraph_DebugDataSerialization(RenderGraph_DebugDataSerialization const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9301 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9299 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -1805,41 +1805,41 @@ public:
       get = getStaticF_m_RenderGraphStateMessages,
       put = setStaticF_m_RenderGraphStateMessages)) ::System::Collections::Generic::Dictionary_2<::UnityEngine::Rendering::RenderGraphModule::RenderGraphState, ::StringW>* m_RenderGraphStateMessages;
 
-  /// @brief Method GetExceptionMessage, addr 0x6c33924, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method GetExceptionMessage, addr 0x6c1ab9c, size 0x198, virtual false, abstract: false, final false
   static inline ::StringW GetExceptionMessage(::UnityEngine::Rendering::RenderGraphModule::RenderGraphState state);
 
-  /// @brief Method GetHigherCaller, addr 0x6c3de0c, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method GetHigherCaller, addr 0x6c25084, size 0xe0, virtual false, abstract: false, final false
   static inline ::StringW GetHigherCaller();
 
-  /// @brief Method IncompatibleTextureUVOrigin, addr 0x6c3d90c, size 0x234, virtual false, abstract: false, final false
+  /// @brief Method IncompatibleTextureUVOrigin, addr 0x6c24b84, size 0x234, virtual false, abstract: false, final false
   static inline ::StringW IncompatibleTextureUVOrigin(::UnityEngine::Rendering::RenderGraphModule::TextureUVOriginSelection origin, ::StringW attachmentType, ::StringW attachmentName,
                                                       ::UnityEngine::Rendering::RenderGraphModule::RenderGraphResourceType attachmentResourceType, int32_t attachmentResourceIndex,
                                                       ::UnityEngine::Rendering::RenderGraphModule::TextureUVOriginSelection attachmentOrigin);
 
-  /// @brief Method IncompatibleTextureUVOriginStore, addr 0x6c3dc84, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method IncompatibleTextureUVOriginStore, addr 0x6c24efc, size 0x188, virtual false, abstract: false, final false
   static inline ::StringW IncompatibleTextureUVOriginStore(::StringW firstAttachmentName, ::UnityEngine::Rendering::RenderGraphModule::TextureUVOriginSelection firstAttachmentOrigin,
                                                            ::StringW secondAttachmentName, ::UnityEngine::Rendering::RenderGraphModule::TextureUVOriginSelection secondAttachmentOrigin);
 
-  /// @brief Method IncompatibleTextureUVOriginUseTexture, addr 0x6c3db40, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method IncompatibleTextureUVOriginUseTexture, addr 0x6c24db8, size 0xd8, virtual false, abstract: false, final false
   static inline ::StringW IncompatibleTextureUVOriginUseTexture(::UnityEngine::Rendering::RenderGraphModule::TextureUVOriginSelection origin);
 
-  /// @brief Method MismatchInDimensions, addr 0x6c3d360, size 0x244, virtual false, abstract: false, final false
+  /// @brief Method MismatchInDimensions, addr 0x6c245d8, size 0x244, virtual false, abstract: false, final false
   static inline ::StringW MismatchInDimensions(::StringW name, int32_t fragWidth, int32_t fragHeight, int32_t fragVolumeDepth,
                                                ::UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler::ResourceUnversionedData resInfo);
 
-  /// @brief Method MismatchInMSAASamlpes, addr 0x6c3d5a4, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method MismatchInMSAASamlpes, addr 0x6c2481c, size 0x198, virtual false, abstract: false, final false
   static inline ::StringW MismatchInMSAASamlpes(::StringW name, int32_t expectedSamples, int32_t actualSamples);
 
-  /// @brief Method NoGlobalTextureAtPropertyID, addr 0x6c3d73c, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method NoGlobalTextureAtPropertyID, addr 0x6c249b4, size 0x94, virtual false, abstract: false, final false
   static inline ::StringW NoGlobalTextureAtPropertyID(int32_t propertyId);
 
-  /// @brief Method UseDepthWithColorFormat, addr 0x6c3d7d0, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method UseDepthWithColorFormat, addr 0x6c24a48, size 0xa8, virtual false, abstract: false, final false
   static inline ::StringW UseDepthWithColorFormat(::UnityEngine::Experimental::Rendering::GraphicsFormat colorFormat);
 
-  /// @brief Method UseTransientTextureInWrongPass, addr 0x6c3d878, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method UseTransientTextureInWrongPass, addr 0x6c24af0, size 0x94, virtual false, abstract: false, final false
   static inline ::StringW UseTransientTextureInWrongPass(int32_t transientIndex);
 
-  /// @brief Method UsingLegacyRenderGraph, addr 0x6c3dc18, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method UsingLegacyRenderGraph, addr 0x6c24e90, size 0x6c, virtual false, abstract: false, final false
   static inline ::StringW UsingLegacyRenderGraph(::StringW passName);
 
   static inline bool getStaticF_enableCaller();
@@ -1865,7 +1865,7 @@ public:
   RenderGraph_RenderGraphExceptionMessages(RenderGraph_RenderGraphExceptionMessages const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9302 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9300 };
 
   /// @brief Field k_AddingOlderAttachmentVersion offset 0xffffffff size 0x8
   static constexpr ::ConstString k_AddingOlderAttachmentVersion{
@@ -2017,7 +2017,7 @@ namespace UnityEngine::Rendering::RenderGraphModule {
 struct CORDL_TYPE RenderGraph_CompiledResourceInfo {
 public:
   // Declarations
-  /// @brief Method Reset, addr 0x6c3e100, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x6c25378, size 0xe8, virtual false, abstract: false, final false
   inline void Reset();
 
   // Ctor Parameters []
@@ -2031,7 +2031,7 @@ public:
                                              bool imported) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9303 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9301 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -2070,7 +2070,7 @@ namespace UnityEngine::Rendering::RenderGraphModule {
 struct CORDL_TYPE RenderGraph_CompiledPassInfo {
 public:
   // Declarations
-  /// @brief Method Reset, addr 0x6c39be0, size 0x240, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x6c20e58, size 0x240, virtual false, abstract: false, final false
   inline void Reset(::UnityEngine::Rendering::RenderGraphModule::RenderGraphPass* pass, int32_t index);
 
   // Ctor Parameters []
@@ -2095,7 +2095,7 @@ public:
                                          ::UnityEngine::Rendering::RenderGraphModule::ExtendedFeatureFlags extendedFeatureFlags, bool hasShadingRateImage, bool hasShadingRateStates) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9304 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9302 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x50 };
@@ -2211,7 +2211,7 @@ public:
   RenderGraph_ICompiledGraph(RenderGraph_ICompiledGraph const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9305 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9303 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -2241,13 +2241,13 @@ public:
   /// @brief Convert operator to "::UnityEngine::Rendering::RenderGraphModule::RenderGraph_ICompiledGraph"
   constexpr operator ::UnityEngine::Rendering::RenderGraphModule::RenderGraph_ICompiledGraph*() noexcept;
 
-  /// @brief Method Clear, addr 0x6c35c40, size 0xa0, virtual true, abstract: false, final true
+  /// @brief Method Clear, addr 0x6c1ceb8, size 0xa0, virtual true, abstract: false, final true
   inline void Clear();
 
-  /// @brief Method InitResourceInfosData, addr 0x6c3e1e8, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method InitResourceInfosData, addr 0x6c25460, size 0xd8, virtual false, abstract: false, final false
   inline void InitResourceInfosData(::UnityEngine::Rendering::DynamicArray_1<::UnityEngine::Rendering::RenderGraphModule::RenderGraph_CompiledResourceInfo>* resourceInfos, int32_t count);
 
-  /// @brief Method InitializeCompilationData, addr 0x6c390f8, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method InitializeCompilationData, addr 0x6c20370, size 0x1d4, virtual false, abstract: false, final false
   inline void InitializeCompilationData(::System::Collections::Generic::List_1<::UnityEngine::Rendering::RenderGraphModule::RenderGraphPass*>* passes,
                                         ::UnityEngine::Rendering::RenderGraphModule::RenderGraphResourceRegistry* resources);
 
@@ -2272,7 +2272,7 @@ public:
 
   constexpr void __cordl_internal_set_lastExecutionFrame(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6c31df8, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c19070, size 0x14c, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::UnityEngine::Rendering::RenderGraphModule::RenderGraph_ICompiledGraph"
@@ -2293,7 +2293,7 @@ public:
   RenderGraph_CompiledGraph(RenderGraph_CompiledGraph const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9306 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9304 };
 
   /// @brief Field compiledResourcesInfos, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<::UnityEngine::Rendering::DynamicArray_1<::UnityEngine::Rendering::RenderGraphModule::RenderGraph_CompiledResourceInfo>*> ___compiledResourcesInfos;
@@ -2334,7 +2334,7 @@ public:
 
   constexpr void __cordl_internal_set_sampler(::UnityEngine::Rendering::ProfilingSampler* value);
 
-  /// @brief Method .ctor, addr 0x6c3e2c0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c25538, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -2352,7 +2352,7 @@ public:
   RenderGraph_ProfilingScopePassData(RenderGraph_ProfilingScopePassData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9307 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9305 };
 
   /// @brief Field sampler, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Rendering::ProfilingSampler* ___sampler;
@@ -2372,18 +2372,18 @@ namespace UnityEngine::Rendering::RenderGraphModule {
 class CORDL_TYPE RenderGraph_OnGraphRegisteredDelegate : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x6c3e354, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x6c255cc, size 0x20, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(::StringW graphName, ::System::AsyncCallback* callback, ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x6c3e374, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x6c255ec, size 0xc, virtual true, abstract: false, final false
   inline void EndInvoke(::System::IAsyncResult* result);
 
-  /// @brief Method Invoke, addr 0x6c3e340, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x6c255b8, size 0x14, virtual true, abstract: false, final false
   inline void Invoke(::StringW graphName);
 
   static inline ::UnityEngine::Rendering::RenderGraphModule::RenderGraph_OnGraphRegisteredDelegate* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x6c3e2c4, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c2553c, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -2401,7 +2401,7 @@ public:
   RenderGraph_OnGraphRegisteredDelegate(RenderGraph_OnGraphRegisteredDelegate const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9308 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9306 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -2416,18 +2416,18 @@ namespace UnityEngine::Rendering::RenderGraphModule {
 class CORDL_TYPE RenderGraph_OnExecutionRegisteredDelegate : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x6c3e418, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x6c25690, size 0x9c, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(::StringW graphName, ::UnityEngine::EntityId executionId, ::StringW executionName, ::System::AsyncCallback* callback, ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x6c3e4b4, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x6c2572c, size 0xc, virtual true, abstract: false, final false
   inline void EndInvoke(::System::IAsyncResult* result);
 
-  /// @brief Method Invoke, addr 0x6c3e400, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x6c25678, size 0x18, virtual true, abstract: false, final false
   inline void Invoke(::StringW graphName, ::UnityEngine::EntityId executionId, ::StringW executionName);
 
   static inline ::UnityEngine::Rendering::RenderGraphModule::RenderGraph_OnExecutionRegisteredDelegate* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x6c3e380, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c255f8, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -2445,7 +2445,7 @@ public:
   RenderGraph_OnExecutionRegisteredDelegate(RenderGraph_OnExecutionRegisteredDelegate const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9309 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9307 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -2476,15 +2476,15 @@ public:
 
   static inline ::UnityEngine::Rendering::RenderGraphModule::RenderGraph___c* New_ctor();
 
-  /// @brief Method <BeginProfilingSampler>b__134_0, addr 0x6c3e518, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method <BeginProfilingSampler>b__134_0, addr 0x6c25790, size 0x88, virtual false, abstract: false, final false
   inline void _BeginProfilingSampler_b__134_0(::UnityEngine::Rendering::RenderGraphModule::RenderGraph_ProfilingScopePassData* data,
                                               ::UnityEngine::Rendering::RenderGraphModule::UnsafeGraphContext* ctx);
 
-  /// @brief Method <EndProfilingSampler>b__135_0, addr 0x6c3e5a0, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method <EndProfilingSampler>b__135_0, addr 0x6c25818, size 0x88, virtual false, abstract: false, final false
   inline void _EndProfilingSampler_b__135_0(::UnityEngine::Rendering::RenderGraphModule::RenderGraph_ProfilingScopePassData* data,
                                             ::UnityEngine::Rendering::RenderGraphModule::UnsafeGraphContext* ctx);
 
-  /// @brief Method .ctor, addr 0x6c3e514, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c2578c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Rendering::RenderGraphModule::RenderGraph___c* getStaticF___9();
@@ -2520,7 +2520,7 @@ public:
   RenderGraph___c(RenderGraph___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9310 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9308 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -2729,7 +2729,7 @@ public:
 
   /// [Conditional("UNITY_EDITOR")]
   /// [Conditional("DEVELOPMENT_BUILD")]
-  /// @brief Method AddPassDebugMetadata, addr 0x6c30fe0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method AddPassDebugMetadata, addr 0x6c18258, size 0x4, virtual false, abstract: false, final false
   inline void AddPassDebugMetadata(::UnityEngine::Rendering::RenderGraphModule::RenderGraphPass* renderPass, ::StringW file, int32_t line);
 
   /// @brief Method AddRasterRenderPass, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -2771,374 +2771,374 @@ public:
   inline ::UnityEngine::Rendering::RenderGraphModule::IUnsafeRenderGraphBuilder* AddUnsafePass(::StringW passName, ::by_ref<PassData> passData, ::UnityEngine::Rendering::ProfilingSampler* sampler,
                                                                                                /* [CallerFilePath] */ ::StringW file, /* [CallerLineNumber] */ int32_t line);
 
-  /// @brief Method AllGlobals, addr 0x6c3cfd8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method AllGlobals, addr 0x6c24250, size 0x54, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::Dictionary_2_ValueCollection<int32_t, ::UnityEngine::Rendering::RenderGraphModule::TextureHandle>* AllGlobals();
 
-  /// @brief Method AllocateCulledPassResources, addr 0x6c380b4, size 0x36c, virtual false, abstract: false, final false
+  /// @brief Method AllocateCulledPassResources, addr 0x6c1f32c, size 0x36c, virtual false, abstract: false, final false
   inline void AllocateCulledPassResources(::by_ref<::UnityEngine::Rendering::RenderGraphModule::RenderGraph_CompiledPassInfo> passInfo);
 
-  /// @brief Method AreRendererListsEmpty, addr 0x6c38d28, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method AreRendererListsEmpty, addr 0x6c1ffa0, size 0x1d4, virtual false, abstract: false, final false
   inline bool AreRendererListsEmpty(::System::Collections::Generic::List_1<::UnityEngine::Rendering::RenderGraphModule::RendererListHandle>* rendererLists);
 
-  /// @brief Method BeginProfilingSampler, addr 0x6c3531c, size 0x3d8, virtual false, abstract: false, final false
+  /// @brief Method BeginProfilingSampler, addr 0x6c1c594, size 0x3d8, virtual false, abstract: false, final false
   inline void BeginProfilingSampler(::UnityEngine::Rendering::ProfilingSampler* sampler, /* [CallerFilePath] */ ::StringW file, /* [CallerLineNumber] */ int32_t line);
 
-  /// @brief Method BeginRecording, addr 0x6c341c4, size 0x304, virtual false, abstract: false, final false
+  /// @brief Method BeginRecording, addr 0x6c1b43c, size 0x304, virtual false, abstract: false, final false
   inline void BeginRecording(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::RenderGraphParameters const> parameters);
 
   /// [Conditional("DEVELOPMENT_BUILD")]
   /// [Conditional("UNITY_EDITOR")]
-  /// @brief Method CheckNotUsedWhenActive, addr 0x6c33fc0, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method CheckNotUsedWhenActive, addr 0x6c1b238, size 0x104, virtual false, abstract: false, final false
   inline void CheckNotUsedWhenActive();
 
   /// [Conditional("DEVELOPMENT_BUILD")]
   /// [Conditional("UNITY_EDITOR")]
-  /// @brief Method CheckNotUsedWhenExecuting, addr 0x6c33820, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method CheckNotUsedWhenExecuting, addr 0x6c1aa98, size 0x104, virtual false, abstract: false, final false
   inline void CheckNotUsedWhenExecuting();
 
   /// [Conditional("DEVELOPMENT_BUILD")]
   /// [Conditional("UNITY_EDITOR")]
-  /// @brief Method CheckNotUsedWhenIdle, addr 0x6c340c4, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method CheckNotUsedWhenIdle, addr 0x6c1b33c, size 0x100, virtual false, abstract: false, final false
   inline void CheckNotUsedWhenIdle();
 
   /// [Conditional("DEVELOPMENT_BUILD")]
   /// [Conditional("UNITY_EDITOR")]
-  /// @brief Method CheckNotUsedWhenRecordPassOrExecute, addr 0x6c33bc0, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method CheckNotUsedWhenRecordPassOrExecute, addr 0x6c1ae38, size 0x10c, virtual false, abstract: false, final false
   inline void CheckNotUsedWhenRecordPassOrExecute();
 
   /// [Conditional("DEVELOPMENT_BUILD")]
   /// [Conditional("UNITY_EDITOR")]
-  /// @brief Method CheckNotUsedWhenRecordingGraph, addr 0x6c33abc, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method CheckNotUsedWhenRecordingGraph, addr 0x6c1ad34, size 0x104, virtual false, abstract: false, final false
   inline void CheckNotUsedWhenRecordingGraph();
 
   /// [Conditional("DEVELOPMENT_BUILD")]
   /// [Conditional("UNITY_EDITOR")]
-  /// @brief Method CheckNotUsedWhenRecordingPass, addr 0x6c33ccc, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method CheckNotUsedWhenRecordingPass, addr 0x6c1af44, size 0x104, virtual false, abstract: false, final false
   inline void CheckNotUsedWhenRecordingPass();
 
   /// [Conditional("DEVELOPMENT_BUILD")]
   /// [Conditional("UNITY_EDITOR")]
-  /// @brief Method CheckNotUsingNativeRenderPassCompiler, addr 0x6c33dd0, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method CheckNotUsingNativeRenderPassCompiler, addr 0x6c1b048, size 0xf4, virtual false, abstract: false, final false
   inline void CheckNotUsingNativeRenderPassCompiler();
 
   /// [Conditional("DEVELOPMENT_BUILD")]
   /// [Conditional("UNITY_EDITOR")]
-  /// @brief Method CheckUsingNativeRenderPassCompiler, addr 0x6c33ec4, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method CheckUsingNativeRenderPassCompiler, addr 0x6c1b13c, size 0xfc, virtual false, abstract: false, final false
   inline void CheckUsingNativeRenderPassCompiler();
 
-  /// @brief Method Cleanup, addr 0x6c3212c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method Cleanup, addr 0x6c193a4, size 0x2c, virtual false, abstract: false, final false
   inline void Cleanup();
 
-  /// @brief Method CleanupResourcesAndGraph, addr 0x6c32064, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method CleanupResourcesAndGraph, addr 0x6c192dc, size 0xbc, virtual false, abstract: false, final false
   inline void CleanupResourcesAndGraph();
 
-  /// @brief Method ClearCacheIfNewActiveDebugSession, addr 0x6c3b3ac, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method ClearCacheIfNewActiveDebugSession, addr 0x6c22624, size 0xe0, virtual false, abstract: false, final false
   inline void ClearCacheIfNewActiveDebugSession();
 
-  /// @brief Method ClearCompiledGraph, addr 0x6c34bec, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method ClearCompiledGraph, addr 0x6c1be64, size 0xd0, virtual false, abstract: false, final false
   inline void ClearCompiledGraph(::UnityEngine::Rendering::RenderGraphModule::RenderGraph_CompiledGraph* compiledGraph, bool useCompilationCaching);
 
-  /// @brief Method ClearCurrentCompiledGraph, addr 0x6c32120, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method ClearCurrentCompiledGraph, addr 0x6c19398, size 0xc, virtual false, abstract: false, final false
   inline void ClearCurrentCompiledGraph();
 
-  /// @brief Method ClearGlobalBindings, addr 0x6c3513c, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method ClearGlobalBindings, addr 0x6c1c3b4, size 0x1e0, virtual false, abstract: false, final false
   inline void ClearGlobalBindings();
 
-  /// @brief Method ClearRenderPasses, addr 0x6c35ae4, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method ClearRenderPasses, addr 0x6c1cd5c, size 0x15c, virtual false, abstract: false, final false
   inline void ClearRenderPasses();
 
-  /// @brief Method CompileNativeRenderGraph, addr 0x6c30fe4, size 0x2e0, virtual false, abstract: false, final false
+  /// @brief Method CompileNativeRenderGraph, addr 0x6c1825c, size 0x2e0, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler::NativePassCompiler* CompileNativeRenderGraph(int32_t graphHash);
 
-  /// @brief Method CompilePassImmediatly, addr 0x6c393e4, size 0x7fc, virtual false, abstract: false, final false
+  /// @brief Method CompilePassImmediatly, addr 0x6c2065c, size 0x7fc, virtual false, abstract: false, final false
   inline ::by_ref<::UnityEngine::Rendering::RenderGraphModule::RenderGraph_CompiledPassInfo> CompilePassImmediatly(::UnityEngine::Rendering::RenderGraphModule::RenderGraphPass* pass);
 
-  /// @brief Method CompileRenderGraph, addr 0x6c34f0c, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method CompileRenderGraph, addr 0x6c1c184, size 0x120, virtual false, abstract: false, final false
   inline void CompileRenderGraph(int32_t graphHash);
 
-  /// @brief Method ComputeGraphHash, addr 0x6c34df4, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method ComputeGraphHash, addr 0x6c1c06c, size 0x118, virtual false, abstract: false, final false
   inline int32_t ComputeGraphHash();
 
-  /// @brief Method CountReferences, addr 0x6c362d4, size 0x6b4, virtual false, abstract: false, final false
+  /// @brief Method CountReferences, addr 0x6c1d54c, size 0x6b4, virtual false, abstract: false, final false
   inline void CountReferences();
 
-  /// @brief Method CreateBuffer, addr 0x6c3375c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method CreateBuffer, addr 0x6c1a9d4, size 0x28, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::BufferHandle CreateBuffer(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::BufferDesc const> desc);
 
-  /// @brief Method CreateBuffer, addr 0x6c33784, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method CreateBuffer, addr 0x6c1a9fc, size 0x40, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::BufferHandle CreateBuffer(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::BufferHandle const> graphicsBuffer);
 
-  /// @brief Method CreateGizmoRendererList, addr 0x6c33538, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method CreateGizmoRendererList, addr 0x6c1a7b0, size 0x38, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::RendererListHandle CreateGizmoRendererList(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Camera* const> camera,
                                                                                                  /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::GizmoSubset const> gizmoSubset);
 
-  /// @brief Method CreateRendererList, addr 0x6c334e0, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method CreateRendererList, addr 0x6c1a758, size 0x24, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::RendererListHandle CreateRendererList(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RendererListParams const> desc);
 
-  /// @brief Method CreateRendererList, addr 0x6c334bc, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method CreateRendererList, addr 0x6c1a734, size 0x24, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::RendererListHandle CreateRendererList(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RendererUtils::RendererListDesc const> desc);
 
-  /// @brief Method CreateRendererLists, addr 0x6c37c58, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method CreateRendererLists, addr 0x6c1eed0, size 0x148, virtual false, abstract: false, final false
   inline void CreateRendererLists();
 
-  /// @brief Method CreateShadowRendererList, addr 0x6c33504, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method CreateShadowRendererList, addr 0x6c1a77c, size 0x34, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::RendererListHandle CreateShadowRendererList(::by_ref<::UnityEngine::Rendering::ShadowDrawingSettings> shadowDrawingSettings);
 
   /// [Obsolete("CreateSharedTexture() and shared texture workflow are deprecated, use ImportTexture() workflow instead.")]
-  /// @brief Method CreateSharedTexture, addr 0x6c331c0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method CreateSharedTexture, addr 0x6c1a438, size 0x1c, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::TextureHandle CreateSharedTexture(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::TextureDesc const> desc,
                                                                                         bool explicitRelease);
 
-  /// @brief Method CreateSkyboxRendererList, addr 0x6c3361c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method CreateSkyboxRendererList, addr 0x6c1a894, size 0x34, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::RendererListHandle CreateSkyboxRendererList(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Camera* const> camera);
 
-  /// @brief Method CreateSkyboxRendererList, addr 0x6c33650, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method CreateSkyboxRendererList, addr 0x6c1a8c8, size 0x68, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::RendererListHandle CreateSkyboxRendererList(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Camera* const> camera,
                                                                                                   ::UnityEngine::Matrix4x4 projectionMatrix, ::UnityEngine::Matrix4x4 viewMatrix);
 
-  /// @brief Method CreateSkyboxRendererList, addr 0x6c336b8, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method CreateSkyboxRendererList, addr 0x6c1a930, size 0x90, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::RendererListHandle CreateSkyboxRendererList(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Camera* const> camera,
                                                                                                   ::UnityEngine::Matrix4x4 projectionMatrixL, ::UnityEngine::Matrix4x4 viewMatrixL,
                                                                                                   ::UnityEngine::Matrix4x4 projectionMatrixR, ::UnityEngine::Matrix4x4 viewMatrixR);
 
-  /// @brief Method CreateTexture, addr 0x6c331a4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method CreateTexture, addr 0x6c1a41c, size 0x1c, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::TextureHandle CreateTexture(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::TextureDesc const> desc);
 
-  /// @brief Method CreateTexture, addr 0x6c33240, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method CreateTexture, addr 0x6c1a4b8, size 0x48, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::TextureHandle CreateTexture(::UnityEngine::Rendering::RenderGraphModule::TextureHandle texture);
 
-  /// @brief Method CreateTexture, addr 0x6c33288, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method CreateTexture, addr 0x6c1a500, size 0x70, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::TextureHandle CreateTexture(::UnityEngine::Rendering::RenderGraphModule::TextureHandle texture, ::StringW name, bool clear);
 
-  /// @brief Method CreateTextureIfInvalid, addr 0x6c3332c, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method CreateTextureIfInvalid, addr 0x6c1a5a4, size 0x140, virtual false, abstract: false, final false
   inline void CreateTextureIfInvalid(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::TextureDesc const> desc,
                                      ::by_ref<::UnityEngine::Rendering::RenderGraphModule::TextureHandle> texture);
 
-  /// @brief Method CreateUIOverlayRendererList, addr 0x6c33570, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method CreateUIOverlayRendererList, addr 0x6c1a7e8, size 0x40, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::RendererListHandle CreateUIOverlayRendererList(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Camera* const> camera);
 
-  /// @brief Method CreateUIOverlayRendererList, addr 0x6c335b0, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method CreateUIOverlayRendererList, addr 0x6c1a828, size 0x38, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::RendererListHandle CreateUIOverlayRendererList(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Camera* const> camera,
                                                                                                      /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::UISubset const> uiSubset);
 
-  /// @brief Method CreateWireOverlayRendererList, addr 0x6c335e8, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method CreateWireOverlayRendererList, addr 0x6c1a860, size 0x34, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::RendererListHandle CreateWireOverlayRendererList(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Camera* const> camera);
 
-  /// @brief Method CullRendererLists, addr 0x6c38fe0, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method CullRendererLists, addr 0x6c20258, size 0x118, virtual false, abstract: false, final false
   inline void CullRendererLists();
 
-  /// @brief Method CullUnusedPasses, addr 0x6c36988, size 0x5b8, virtual false, abstract: false, final false
+  /// @brief Method CullUnusedPasses, addr 0x6c1dc00, size 0x5b8, virtual false, abstract: false, final false
   inline void CullUnusedPasses();
 
-  /// @brief Method EndFrame, addr 0x6c32e04, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method EndFrame, addr 0x6c1a07c, size 0x70, virtual false, abstract: false, final false
   inline void EndFrame();
 
-  /// @brief Method EndProfilingSampler, addr 0x6c356f4, size 0x3d8, virtual false, abstract: false, final false
+  /// @brief Method EndProfilingSampler, addr 0x6c1c96c, size 0x3d8, virtual false, abstract: false, final false
   inline void EndProfilingSampler(::UnityEngine::Rendering::ProfilingSampler* sampler, /* [CallerFilePath] */ ::StringW file, /* [CallerLineNumber] */ int32_t line);
 
-  /// @brief Method EndRecordingAndExecute, addr 0x6c34968, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method EndRecordingAndExecute, addr 0x6c1bbe0, size 0x68, virtual false, abstract: false, final false
   inline void EndRecordingAndExecute();
 
-  /// @brief Method Execute, addr 0x6c349d0, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method Execute, addr 0x6c1bc48, size 0xd0, virtual false, abstract: false, final false
   inline void Execute();
 
-  /// @brief Method ExecuteCompiledPass, addr 0x6c39e20, size 0x374, virtual false, abstract: false, final false
+  /// @brief Method ExecuteCompiledPass, addr 0x6c21098, size 0x374, virtual false, abstract: false, final false
   inline void ExecuteCompiledPass(::by_ref<::UnityEngine::Rendering::RenderGraphModule::RenderGraph_CompiledPassInfo> passInfo);
 
-  /// @brief Method ExecuteNativeRenderGraph, addr 0x6c312c4, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method ExecuteNativeRenderGraph, addr 0x6c1853c, size 0x9c, virtual false, abstract: false, final false
   inline void ExecuteNativeRenderGraph();
 
-  /// @brief Method ExecutePassImmediately, addr 0x6c35d18, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method ExecutePassImmediately, addr 0x6c1cf90, size 0x1c, virtual false, abstract: false, final false
   inline void ExecutePassImmediately(::UnityEngine::Rendering::RenderGraphModule::RenderGraphPass* pass);
 
-  /// @brief Method ExecuteRenderGraph, addr 0x6c3502c, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method ExecuteRenderGraph, addr 0x6c1c2a4, size 0x110, virtual false, abstract: false, final false
   inline void ExecuteRenderGraph();
 
-  /// @brief Method FindTextureProducer, addr 0x6c37848, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method FindTextureProducer, addr 0x6c1eac0, size 0x12c, virtual false, abstract: false, final false
   inline int32_t FindTextureProducer(int32_t consumerPass, /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::RenderGraph_CompiledResourceInfo const> info,
                                      ::by_ref<int32_t> index);
 
-  /// @brief Method GenerateCompilerDebugData, addr 0x6c3bc54, size 0x1048, virtual false, abstract: false, final false
+  /// @brief Method GenerateCompilerDebugData, addr 0x6c22ecc, size 0x1048, virtual false, abstract: false, final false
   inline void GenerateCompilerDebugData(::by_ref<::UnityEngine::Rendering::RenderGraphModule::RenderGraph_DebugData*> debugData);
 
-  /// @brief Method GenerateDebugData, addr 0x6c3b48c, size 0x5e8, virtual false, abstract: false, final false
+  /// @brief Method GenerateDebugData, addr 0x6c22704, size 0x5e8, virtual false, abstract: false, final false
   inline void GenerateDebugData(int32_t graphHash);
 
-  /// @brief Method GetBufferDesc, addr 0x6c337c4, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method GetBufferDesc, addr 0x6c1aa3c, size 0x38, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::BufferDesc GetBufferDesc(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::BufferHandle const> graphicsBuffer);
 
-  /// @brief Method GetCompiledPassInfos, addr 0x6c35acc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method GetCompiledPassInfos, addr 0x6c1cd44, size 0x18, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::DynamicArray_1<::UnityEngine::Rendering::RenderGraphModule::RenderGraph_CompiledPassInfo>* GetCompiledPassInfos();
 
-  /// @brief Method GetDefaultProfilingSampler, addr 0x6c3b238, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultProfilingSampler, addr 0x6c224b0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::ProfilingSampler* GetDefaultProfilingSampler(::StringW name);
 
-  /// @brief Method GetExecutionNameAllocates, addr 0x6c344e8, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method GetExecutionNameAllocates, addr 0x6c1b760, size 0x114, virtual false, abstract: false, final false
   static inline ::StringW GetExecutionNameAllocates(::UnityEngine::EntityId entityId);
 
-  /// @brief Method GetFirstValidConsumerIndex, addr 0x6c376ec, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method GetFirstValidConsumerIndex, addr 0x6c1e964, size 0x15c, virtual false, abstract: false, final false
   inline int32_t GetFirstValidConsumerIndex(int32_t passIndex, /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::RenderGraph_CompiledResourceInfo const> info);
 
-  /// @brief Method GetFirstValidWriteIndex, addr 0x6c37a64, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method GetFirstValidWriteIndex, addr 0x6c1ecdc, size 0x104, virtual false, abstract: false, final false
   inline int32_t GetFirstValidWriteIndex(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::RenderGraph_CompiledResourceInfo const> info);
 
-  /// @brief Method GetGlobal, addr 0x6c3d02c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method GetGlobal, addr 0x6c242a4, size 0x7c, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::TextureHandle GetGlobal(int32_t globalPropertyId);
 
-  /// @brief Method GetImportedFallback, addr 0x6c37da0, size 0x314, virtual false, abstract: false, final false
+  /// @brief Method GetImportedFallback, addr 0x6c1f018, size 0x314, virtual false, abstract: false, final false
   inline bool GetImportedFallback(::UnityEngine::Rendering::RenderGraphModule::TextureDesc desc, ::by_ref<::UnityEngine::Rendering::RenderGraphModule::TextureHandle> fallback);
 
-  /// @brief Method GetLatestProducerIndex, addr 0x6c3757c, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method GetLatestProducerIndex, addr 0x6c1e7f4, size 0x170, virtual false, abstract: false, final false
   inline int32_t GetLatestProducerIndex(int32_t passIndex, /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::RenderGraph_CompiledResourceInfo const> info);
 
-  /// @brief Method GetLatestValidReadIndex, addr 0x6c37974, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method GetLatestValidReadIndex, addr 0x6c1ebec, size 0xf0, virtual false, abstract: false, final false
   inline int32_t GetLatestValidReadIndex(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::RenderGraph_CompiledResourceInfo const> info);
 
-  /// @brief Method GetLatestValidWriteIndex, addr 0x6c37b68, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method GetLatestValidWriteIndex, addr 0x6c1ede0, size 0xf0, virtual false, abstract: false, final false
   inline int32_t GetLatestValidWriteIndex(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::RenderGraph_CompiledResourceInfo const> info);
 
-  /// @brief Method GetRegisteredExecutions, addr 0x6c32da8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetRegisteredExecutions, addr 0x6c1a020, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::Dictionary_2<::UnityEngine::Rendering::RenderGraphModule::RenderGraph*,
                                                              ::System::Collections::Generic::List_1<::UnityEngine::Rendering::RenderGraphModule::RenderGraph_DebugExecutionItem*>*>*
   GetRegisteredExecutions();
 
-  /// @brief Method GetRegisteredRenderGraphs, addr 0x6c32cd0, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method GetRegisteredRenderGraphs, addr 0x6c19f48, size 0xd8, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::List_1<::UnityEngine::Rendering::RenderGraphModule::RenderGraph*>* GetRegisteredRenderGraphs();
 
-  /// @brief Method GetRenderTargetInfo, addr 0x6c3346c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method GetRenderTargetInfo, addr 0x6c1a6e4, size 0x50, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::RenderTargetInfo GetRenderTargetInfo(::UnityEngine::Rendering::RenderGraphModule::TextureHandle texture);
 
-  /// @brief Method GetTextureDesc, addr 0x6c332f8, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method GetTextureDesc, addr 0x6c1a570, size 0x34, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::TextureDesc GetTextureDesc(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::TextureHandle const> texture);
 
-  /// @brief Method GetWidgetList, addr 0x6c32218, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method GetWidgetList, addr 0x6c19490, size 0x1c, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityEngine::Rendering::DebugUI_Widget*>* GetWidgetList();
 
-  /// @brief Method ImportBackbuffer, addr 0x6c33140, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method ImportBackbuffer, addr 0x6c1a3b8, size 0x64, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::TextureHandle ImportBackbuffer(::UnityEngine::Rendering::RenderTargetIdentifier rt);
 
-  /// @brief Method ImportBackbuffer, addr 0x6c33104, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method ImportBackbuffer, addr 0x6c1a37c, size 0x3c, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::TextureHandle ImportBackbuffer(::UnityEngine::Rendering::RenderTargetIdentifier rt,
                                                                                      ::UnityEngine::Rendering::RenderGraphModule::RenderTargetInfo info,
                                                                                      ::UnityEngine::Rendering::RenderGraphModule::ImportResourceParams importParams);
 
-  /// @brief Method ImportBuffer, addr 0x6c2c2bc, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method ImportBuffer, addr 0x6c13534, size 0x24, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::BufferHandle ImportBuffer(::UnityEngine::GraphicsBuffer* graphicsBuffer);
 
   /// [Obsolete("ImportBuffer with forceRelease parameter is deprecated. Use ImportBuffer without it instead. #from(6000.3)")]
-  /// @brief Method ImportBuffer, addr 0x6c33748, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method ImportBuffer, addr 0x6c1a9c0, size 0x14, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::BufferHandle ImportBuffer(::UnityEngine::GraphicsBuffer* graphicsBuffer, bool forceRelease);
 
-  /// @brief Method ImportRayTracingAccelerationStructure, addr 0x6c337fc, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method ImportRayTracingAccelerationStructure, addr 0x6c1aa74, size 0x24, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::RayTracingAccelerationStructureHandle
   ImportRayTracingAccelerationStructure(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RayTracingAccelerationStructure* const> accelStruct, ::StringW name);
 
-  /// @brief Method ImportShadingRateImageTexture, addr 0x6c2b9a8, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method ImportShadingRateImageTexture, addr 0x6c12c20, size 0xf4, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::TextureHandle ImportShadingRateImageTexture(::UnityEngine::Rendering::RTHandle* rt);
 
-  /// @brief Method ImportTexture, addr 0x6c2ba9c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method ImportTexture, addr 0x6c12d14, size 0x3c, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::TextureHandle ImportTexture(::UnityEngine::Rendering::RTHandle* rt);
 
-  /// @brief Method ImportTexture, addr 0x6c3305c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method ImportTexture, addr 0x6c1a2d4, size 0x28, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::TextureHandle ImportTexture(::UnityEngine::Rendering::RTHandle* rt,
                                                                                   ::UnityEngine::Rendering::RenderGraphModule::ImportResourceParams importParams);
 
-  /// @brief Method ImportTexture, addr 0x6c33084, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method ImportTexture, addr 0x6c1a2fc, size 0x40, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::TextureHandle ImportTexture(::UnityEngine::Rendering::RTHandle* rt, ::UnityEngine::Rendering::RenderGraphModule::RenderTargetInfo info,
                                                                                   ::UnityEngine::Rendering::RenderGraphModule::ImportResourceParams importParams);
 
-  /// @brief Method ImportTexture, addr 0x6c330c4, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method ImportTexture, addr 0x6c1a33c, size 0x40, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::TextureHandle ImportTexture(::UnityEngine::Rendering::RTHandle* rt, bool isBuiltin);
 
-  /// @brief Method InvalidateContext, addr 0x6c34cbc, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method InvalidateContext, addr 0x6c1bf34, size 0x20, virtual false, abstract: false, final false
   inline void InvalidateContext();
 
-  /// @brief Method IsGlobal, addr 0x6c3cf5c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method IsGlobal, addr 0x6c241d4, size 0x7c, virtual false, abstract: false, final false
   inline bool IsGlobal(int32_t globalPropertyId);
 
-  /// @brief Method LogCulledPasses, addr 0x6c36fd0, size 0x448, virtual false, abstract: false, final false
+  /// @brief Method LogCulledPasses, addr 0x6c1e248, size 0x448, virtual false, abstract: false, final false
   inline void LogCulledPasses();
 
-  /// @brief Method LogFrameInformation, addr 0x6c3473c, size 0x22c, virtual false, abstract: false, final false
+  /// @brief Method LogFrameInformation, addr 0x6c1b9b4, size 0x22c, virtual false, abstract: false, final false
   inline void LogFrameInformation();
 
-  /// @brief Method LogRenderPassBegin, addr 0x6c3a194, size 0x35c, virtual false, abstract: false, final false
+  /// @brief Method LogRenderPassBegin, addr 0x6c2140c, size 0x35c, virtual false, abstract: false, final false
   inline void LogRenderPassBegin(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::RenderGraph_CompiledPassInfo const> passInfo);
 
-  /// @brief Method LogRendererListsCreation, addr 0x6c392cc, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method LogRendererListsCreation, addr 0x6c20544, size 0x118, virtual false, abstract: false, final false
   inline void LogRendererListsCreation();
 
   static inline ::UnityEngine::Rendering::RenderGraphModule::RenderGraph* New_ctor(::StringW name);
 
-  /// @brief Method OnPassAdded, addr 0x6c35ce0, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method OnPassAdded, addr 0x6c1cf58, size 0x38, virtual false, abstract: false, final false
   inline void OnPassAdded(::UnityEngine::Rendering::RenderGraphModule::RenderGraphPass* pass);
 
-  /// @brief Method PostRenderPassExecute, addr 0x6c3a870, size 0x3cc, virtual false, abstract: false, final false
+  /// @brief Method PostRenderPassExecute, addr 0x6c21ae8, size 0x3cc, virtual false, abstract: false, final false
   inline void PostRenderPassExecute(::by_ref<::UnityEngine::Rendering::RenderGraphModule::RenderGraph_CompiledPassInfo> passInfo, ::UnityEngine::Rendering::RenderGraphModule::RenderGraphPass* pass,
                                     ::UnityEngine::Rendering::RenderGraphModule::InternalRenderGraphContext* rgContext);
 
-  /// @brief Method PreRenderPassExecute, addr 0x6c3a514, size 0x35c, virtual false, abstract: false, final false
+  /// @brief Method PreRenderPassExecute, addr 0x6c2178c, size 0x35c, virtual false, abstract: false, final false
   inline void PreRenderPassExecute(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::RenderGraph_CompiledPassInfo const> passInfo,
                                    ::UnityEngine::Rendering::RenderGraphModule::RenderGraphPass* pass, ::UnityEngine::Rendering::RenderGraphModule::InternalRenderGraphContext* rgContext);
 
-  /// @brief Method PreRenderPassSetRenderTargets, addr 0x6c3ac3c, size 0x5fc, virtual false, abstract: false, final false
+  /// @brief Method PreRenderPassSetRenderTargets, addr 0x6c21eb4, size 0x5fc, virtual false, abstract: false, final false
   inline void PreRenderPassSetRenderTargets(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::RenderGraph_CompiledPassInfo const> passInfo,
                                             ::UnityEngine::Rendering::RenderGraphModule::RenderGraphPass* pass, ::UnityEngine::Rendering::RenderGraphModule::InternalRenderGraphContext* rgContext);
 
   /// [Obsolete("RefreshSharedTextureDesc() and shared texture workflow are deprecated, use ImportTexture() workflow instead.")]
-  /// @brief Method RefreshSharedTextureDesc, addr 0x6c331dc, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method RefreshSharedTextureDesc, addr 0x6c1a454, size 0x34, virtual false, abstract: false, final false
   inline void RefreshSharedTextureDesc(::UnityEngine::Rendering::RenderGraphModule::TextureHandle handle,
                                        /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::TextureDesc const> desc);
 
-  /// @brief Method RegisterDebug, addr 0x6c32ab4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method RegisterDebug, addr 0x6c19d2c, size 0x20, virtual false, abstract: false, final false
   inline void RegisterDebug(::UnityEngine::Rendering::DebugUI_Panel* panel);
 
-  /// @brief Method RegisterGraph, addr 0x6c31f44, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method RegisterGraph, addr 0x6c191bc, size 0x120, virtual false, abstract: false, final false
   inline void RegisterGraph();
 
-  /// @brief Method ReleaseImmediateModeResources, addr 0x6c34aa0, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method ReleaseImmediateModeResources, addr 0x6c1bd18, size 0x14c, virtual false, abstract: false, final false
   inline void ReleaseImmediateModeResources();
 
   /// [Obsolete("ReleaseSharedTexture() and shared texture workflow are deprecated, use ImportTexture() workflow instead.")]
-  /// @brief Method ReleaseSharedTexture, addr 0x6c33210, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method ReleaseSharedTexture, addr 0x6c1a488, size 0x30, virtual false, abstract: false, final false
   inline void ReleaseSharedTexture(::UnityEngine::Rendering::RenderGraphModule::TextureHandle texture);
 
-  /// @brief Method ResetGraphAndLogException, addr 0x6c34cdc, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method ResetGraphAndLogException, addr 0x6c1bf54, size 0x118, virtual false, abstract: false, final false
   inline bool ResetGraphAndLogException(::System::Exception* e);
 
-  /// @brief Method SetGlobal, addr 0x6c3cdb4, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method SetGlobal, addr 0x6c2402c, size 0x1a8, virtual false, abstract: false, final false
   inline void SetGlobal(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::TextureHandle const> h, int32_t globalPropertyId);
 
-  /// @brief Method SetIntraFrameMemoryAliasing, addr 0x6c3d0a8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method SetIntraFrameMemoryAliasing, addr 0x6c24320, size 0x1c, virtual false, abstract: false, final false
   inline void SetIntraFrameMemoryAliasing(bool enabled);
 
-  /// @brief Method TryCullPassAtIndex, addr 0x6c38efc, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method TryCullPassAtIndex, addr 0x6c20174, size 0xe4, virtual false, abstract: false, final false
   inline void TryCullPassAtIndex(int32_t passIndex);
 
-  /// @brief Method UnRegisterDebug, addr 0x6c32c54, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method UnRegisterDebug, addr 0x6c19ecc, size 0x14, virtual false, abstract: false, final false
   inline void UnRegisterDebug();
 
-  /// @brief Method UnregisterGraph, addr 0x6c32158, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method UnregisterGraph, addr 0x6c193d0, size 0xb8, virtual false, abstract: false, final false
   inline void UnregisterGraph();
 
-  /// @brief Method UpdateAllSharedResourceLastFrameIndex, addr 0x6c38bf8, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method UpdateAllSharedResourceLastFrameIndex, addr 0x6c1fe70, size 0x130, virtual false, abstract: false, final false
   inline void UpdateAllSharedResourceLastFrameIndex();
 
-  /// @brief Method UpdateCurrentCompiledGraph, addr 0x6c346fc, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method UpdateCurrentCompiledGraph, addr 0x6c1b974, size 0x40, virtual false, abstract: false, final false
   inline bool UpdateCurrentCompiledGraph(int32_t graphHash, bool forceNoCaching);
 
-  /// @brief Method UpdateImportedResourceLifeTime, addr 0x6c3b240, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method UpdateImportedResourceLifeTime, addr 0x6c224b8, size 0x16c, virtual false, abstract: false, final false
   inline void UpdateImportedResourceLifeTime(::by_ref<::UnityEngine::Rendering::RenderGraphModule::DebugData_RenderGraph_ResourceData> data, ::System::Collections::Generic::List_1<int32_t>* passList);
 
-  /// @brief Method UpdatePassSynchronization, addr 0x6c37418, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method UpdatePassSynchronization, addr 0x6c1e690, size 0x28, virtual false, abstract: false, final false
   inline void UpdatePassSynchronization(::by_ref<::UnityEngine::Rendering::RenderGraphModule::RenderGraph_CompiledPassInfo> currentPassInfo,
                                         ::by_ref<::UnityEngine::Rendering::RenderGraphModule::RenderGraph_CompiledPassInfo> producerPassInfo, int32_t currentPassIndex, int32_t lastProducer,
                                         ::by_ref<int32_t> intLastSyncIndex);
 
-  /// @brief Method UpdateResourceAllocationAndSynchronization, addr 0x6c38420, size 0x7d8, virtual false, abstract: false, final false
+  /// @brief Method UpdateResourceAllocationAndSynchronization, addr 0x6c1f698, size 0x7d8, virtual false, abstract: false, final false
   inline void UpdateResourceAllocationAndSynchronization();
 
-  /// @brief Method UpdateResourceSynchronization, addr 0x6c37440, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method UpdateResourceSynchronization, addr 0x6c1e6b8, size 0x13c, virtual false, abstract: false, final false
   inline void UpdateResourceSynchronization(::by_ref<int32_t> lastGraphicsPipeSync, ::by_ref<int32_t> lastComputePipeSync, int32_t currentPassIndex,
                                             /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::RenderGraph_CompiledResourceInfo const> resource);
 
@@ -3328,19 +3328,19 @@ public:
 
   constexpr void __cordl_internal_set_registeredGlobals(::System::Collections::Generic::Dictionary_2<int32_t, ::UnityEngine::Rendering::RenderGraphModule::TextureHandle>* value);
 
-  /// @brief Method .ctor, addr 0x6c316ac, size 0x698, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c18924, size 0x698, virtual false, abstract: false, final false
   inline void _ctor(::StringW name);
 
   /// [CompilerGenerated]
-  /// @brief Method add_onExecutionRegistered, addr 0x6c360f4, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method add_onExecutionRegistered, addr 0x6c1d36c, size 0xf0, virtual false, abstract: false, final false
   static inline void add_onExecutionRegistered(::UnityEngine::Rendering::RenderGraphModule::RenderGraph_OnExecutionRegisteredDelegate* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_onGraphRegistered, addr 0x6c35d34, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method add_onGraphRegistered, addr 0x6c1cfac, size 0xf0, virtual false, abstract: false, final false
   static inline void add_onGraphRegistered(::UnityEngine::Rendering::RenderGraphModule::RenderGraph_OnGraphRegisteredDelegate* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_onGraphUnregistered, addr 0x6c35f14, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method add_onGraphUnregistered, addr 0x6c1d18c, size 0xf0, virtual false, abstract: false, final false
   static inline void add_onGraphUnregistered(::UnityEngine::Rendering::RenderGraphModule::RenderGraph_OnGraphRegisteredDelegate* value);
 
   static inline bool getStaticF__enableValidityChecks_k__BackingField();
@@ -3361,49 +3361,49 @@ public:
                                                              ::System::Collections::Generic::List_1<::UnityEngine::Rendering::RenderGraphModule::RenderGraph_DebugExecutionItem*>*>*
   getStaticF_s_RegisteredExecutions();
 
-  /// @brief Method get_RenderGraphState, addr 0x6c31500, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RenderGraphState, addr 0x6c18778, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::RenderGraphState get_RenderGraphState();
 
-  /// @brief Method get_areAnySettingsActive, addr 0x6c32a58, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_areAnySettingsActive, addr 0x6c19cd0, size 0x14, virtual false, abstract: false, final false
   inline bool get_areAnySettingsActive();
 
-  /// @brief Method get_debugParams, addr 0x6c32210, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_debugParams, addr 0x6c19488, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugParams* get_debugParams();
 
-  /// @brief Method get_defaultResources, addr 0x6c316a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_defaultResources, addr 0x6c1891c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::RenderGraphDefaultResources* get_defaultResources();
 
   /// [CompilerGenerated]
-  /// @brief Method get_enableValidityChecks, addr 0x6c315e4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_enableValidityChecks, addr 0x6c1885c, size 0x5c, virtual false, abstract: false, final false
   static inline bool get_enableValidityChecks();
 
-  /// @brief Method get_hasAnyRenderGraphWithNativeRenderPassesEnabled, addr 0x6c31370, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method get_hasAnyRenderGraphWithNativeRenderPassesEnabled, addr 0x6c185e8, size 0x180, virtual false, abstract: false, final false
   static inline bool get_hasAnyRenderGraphWithNativeRenderPassesEnabled();
 
-  /// @brief Method get_isRenderGraphViewerActive, addr 0x6c31520, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_isRenderGraphViewerActive, addr 0x6c18798, size 0x50, virtual false, abstract: false, final false
   static inline bool get_isRenderGraphViewerActive();
 
   /// [CompilerGenerated]
-  /// @brief Method get_name, addr 0x6c314f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_name, addr 0x6c18768, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_name();
 
   /// [CompilerGenerated]
-  /// @brief Method get_nativeRenderPassesEnabled, addr 0x6c31360, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_nativeRenderPassesEnabled, addr 0x6c185d8, size 0x8, virtual false, abstract: false, final false
   inline bool get_nativeRenderPassesEnabled();
 
-  /// @brief Method get_renderTextureUVOriginStrategy, addr 0x6c31510, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_renderTextureUVOriginStrategy, addr 0x6c18788, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderGraphModule::RenderTextureUVOriginStrategy get_renderTextureUVOriginStrategy();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_onExecutionRegistered, addr 0x6c361e4, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method remove_onExecutionRegistered, addr 0x6c1d45c, size 0xf0, virtual false, abstract: false, final false
   static inline void remove_onExecutionRegistered(::UnityEngine::Rendering::RenderGraphModule::RenderGraph_OnExecutionRegisteredDelegate* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_onGraphRegistered, addr 0x6c35e24, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method remove_onGraphRegistered, addr 0x6c1d09c, size 0xf0, virtual false, abstract: false, final false
   static inline void remove_onGraphRegistered(::UnityEngine::Rendering::RenderGraphModule::RenderGraph_OnGraphRegisteredDelegate* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_onGraphUnregistered, addr 0x6c36004, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method remove_onGraphUnregistered, addr 0x6c1d27c, size 0xf0, virtual false, abstract: false, final false
   static inline void remove_onGraphUnregistered(::UnityEngine::Rendering::RenderGraphModule::RenderGraph_OnGraphRegisteredDelegate* value);
 
   static inline void setStaticF__enableValidityChecks_k__BackingField(bool value);
@@ -3424,22 +3424,22 @@ public:
       ::System::Collections::Generic::Dictionary_2<::UnityEngine::Rendering::RenderGraphModule::RenderGraph*,
                                                    ::System::Collections::Generic::List_1<::UnityEngine::Rendering::RenderGraphModule::RenderGraph_DebugExecutionItem*>*>* value);
 
-  /// @brief Method set_RenderGraphState, addr 0x6c31508, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_RenderGraphState, addr 0x6c18780, size 0x8, virtual false, abstract: false, final false
   inline void set_RenderGraphState(::UnityEngine::Rendering::RenderGraphModule::RenderGraphState value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_enableValidityChecks, addr 0x6c31640, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method set_enableValidityChecks, addr 0x6c188b8, size 0x64, virtual false, abstract: false, final false
   static inline void set_enableValidityChecks(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_name, addr 0x6c314f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_name, addr 0x6c18770, size 0x8, virtual false, abstract: false, final false
   inline void set_name(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_nativeRenderPassesEnabled, addr 0x6c31368, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_nativeRenderPassesEnabled, addr 0x6c185e0, size 0x8, virtual false, abstract: false, final false
   inline void set_nativeRenderPassesEnabled(bool value);
 
-  /// @brief Method set_renderTextureUVOriginStrategy, addr 0x6c31518, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_renderTextureUVOriginStrategy, addr 0x6c18790, size 0x8, virtual false, abstract: false, final false
   inline void set_renderTextureUVOriginStrategy(::UnityEngine::Rendering::RenderGraphModule::RenderTextureUVOriginStrategy value);
 
 protected:
@@ -3457,7 +3457,7 @@ public:
   RenderGraph(RenderGraph const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9311 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9309 };
 
   /// @brief Field k_BeginProfilingSamplerPassName offset 0xffffffff size 0x8
   static constexpr ::ConstString k_BeginProfilingSamplerPassName{ u"BeginProfile" };

@@ -13,7 +13,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::CameraSwitcher::*)()>(&::UnityEngine::Rendering::CameraSwitcher::OnEnable)> {
   constexpr static std::size_t size = 0x6a8;
-  constexpr static std::size_t addrs = 0x6ba04bc;
+  constexpr static std::size_t addrs = 0x6b87734;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::CameraSwitcher*>(), { "OnEnable", {}, {} })));
@@ -25,7 +25,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::CameraSwitcher::*)()>(&::UnityEngine::Rendering::CameraSwitcher::OnDisable)> {
   constexpr static std::size_t size = 0x94;
-  constexpr static std::size_t addrs = 0x6ba0b80;
+  constexpr static std::size_t addrs = 0x6b87df8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::CameraSwitcher*>(), { "OnDisable", {}, {} })));
@@ -37,7 +37,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Rendering::CameraSwitcher::*)()>(&::UnityEngine::Rendering::CameraSwitcher::GetCameraCount)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x6ba0b64;
+  constexpr static std::size_t addrs = 0x6b87ddc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::CameraSwitcher*>(), { "GetCameraCount", {}, {} })));
@@ -49,7 +49,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::UnityEngine::Camera> (::UnityEngine::Rendering::CameraSwitcher::*)()>(&::UnityEngine::Rendering::CameraSwitcher::GetNextCamera)> {
   constexpr static std::size_t size = 0x48;
-  constexpr static std::size_t addrs = 0x6ba0c14;
+  constexpr static std::size_t addrs = 0x6b87e8c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::CameraSwitcher*>(), { "GetNextCamera", {}, {} })));
@@ -61,7 +61,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::CameraSwitcher::*)(int32_t)>(&::UnityEngine::Rendering::CameraSwitcher::SetCameraIndex)> {
   constexpr static std::size_t size = 0x234;
-  constexpr static std::size_t addrs = 0x6ba0c5c;
+  constexpr static std::size_t addrs = 0x6b87ed4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -74,7 +74,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::CameraSwitcher::*)()>(&::UnityEngine::Rendering::CameraSwitcher::_ctor)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6ba0e90;
+  constexpr static std::size_t addrs = 0x6b88108;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::CameraSwitcher*>(), { ".ctor", {}, {} })));
@@ -86,7 +86,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Rendering::CameraSwitcher::*)()>(&::UnityEngine::Rendering::CameraSwitcher::_OnEnable_b__10_0)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6ba0e9c;
+  constexpr static std::size_t addrs = 0x6b88114;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::CameraSwitcher*>(), { "<OnEnable>b__10_0", {}, {} })));
@@ -98,7 +98,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::CameraSwitcher::*)(int32_t)>(&::UnityEngine::Rendering::CameraSwitcher::_OnEnable_b__10_1)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6ba0ea4;
+  constexpr static std::size_t addrs = 0x6b8811c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -111,7 +111,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Rendering::CameraSwitcher::*)()>(&::UnityEngine::Rendering::CameraSwitcher::_OnEnable_b__10_2)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6ba0ea8;
+  constexpr static std::size_t addrs = 0x6b88120;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::CameraSwitcher*>(), { "<OnEnable>b__10_2", {}, {} })));
@@ -123,7 +123,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::CameraSwitcher::*)(int32_t)>(&::UnityEngine::Rendering::CameraSwitcher::_OnEnable_b__10_3)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6ba0eb0;
+  constexpr static std::size_t addrs = 0x6b88128;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ScoreController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -96,12 +96,12 @@ public:
   /// @brief Convert operator to "::System::Collections::Generic::IComparer_1<float_t>"
   constexpr operator ::System::Collections::Generic::IComparer_1<float_t>*() noexcept;
 
-  /// @brief Method Compare, addr 0x5e4f608, size 0xe0, virtual true, abstract: false, final true
+  /// @brief Method Compare, addr 0x5e36874, size 0xe0, virtual true, abstract: false, final true
   inline int32_t Compare(float_t x, float_t y);
 
   static inline ::GlobalNamespace::ScoreController_ApproximateFloatComparer* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5e4f604, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e36870, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::System::Collections::Generic::IComparer_1<float_t>"
@@ -212,6 +212,10 @@ public:
   /// @brief Field _scoreMultiplierCounter, offset 0xc0, size 0x8
   __declspec(property(get = __cordl_internal_get__scoreMultiplierCounter, put = __cordl_internal_set__scoreMultiplierCounter)) ::GlobalNamespace::ScoreMultiplierCounter* _scoreMultiplierCounter;
 
+  /// @brief Field _scoringElementsToDespawnNextFrame, offset 0xe8, size 0x8
+  __declspec(property(get = __cordl_internal_get__scoringElementsToDespawnNextFrame,
+                      put = __cordl_internal_set__scoringElementsToDespawnNextFrame)) ::System::Collections::Generic::List_1<::GlobalNamespace::ScoringElement*>* _scoringElementsToDespawnNextFrame;
+
   /// @brief Field _scoringElementsToRemove, offset 0xe0, size 0x8
   __declspec(property(get = __cordl_internal_get__scoringElementsToRemove,
                       put = __cordl_internal_set__scoringElementsToRemove)) ::System::Collections::Generic::List_1<::GlobalNamespace::ScoringElement*>* _scoringElementsToRemove;
@@ -256,36 +260,36 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IScoreController"
   constexpr operator ::GlobalNamespace::IScoreController*() noexcept;
 
-  /// @brief Method DespawnScoringElement, addr 0x5e4e71c, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method DespawnScoringElement, addr 0x5e358c0, size 0x1ac, virtual false, abstract: false, final false
   inline void DespawnScoringElement(::GlobalNamespace::ScoringElement* scoringElement);
 
-  /// @brief Method HandleNoteWasCut, addr 0x5e4eba4, size 0x4c4, virtual false, abstract: false, final false
+  /// @brief Method HandleNoteWasCut, addr 0x5e35df4, size 0x4c4, virtual false, abstract: false, final false
   inline void HandleNoteWasCut(::GlobalNamespace::NoteController* noteController, /* [IsReadOnly] */ ::by_ref<::GlobalNamespace::NoteCutInfo const> noteCutInfo);
 
-  /// @brief Method HandleNoteWasMissed, addr 0x5e4f120, size 0x254, virtual false, abstract: false, final false
+  /// @brief Method HandleNoteWasMissed, addr 0x5e36370, size 0x254, virtual false, abstract: false, final false
   inline void HandleNoteWasMissed(::GlobalNamespace::NoteController* noteController);
 
-  /// @brief Method HandleNoteWasSpawned, addr 0x5e4eaf8, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method HandleNoteWasSpawned, addr 0x5e35d48, size 0xac, virtual false, abstract: false, final false
   inline void HandleNoteWasSpawned(::GlobalNamespace::NoteController* noteController);
 
-  /// @brief Method HandlePlayerHeadDidEnterObstacles, addr 0x5e4f3bc, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method HandlePlayerHeadDidEnterObstacles, addr 0x5e3660c, size 0x84, virtual false, abstract: false, final false
   inline void HandlePlayerHeadDidEnterObstacles();
 
-  /// @brief Method HasMultipleNotesOnBeat, addr 0x5e4e8c8, size 0x230, virtual false, abstract: false, final false
+  /// @brief Method HasMultipleNotesOnBeat, addr 0x5e35b18, size 0x230, virtual false, abstract: false, final false
   inline bool HasMultipleNotesOnBeat(float_t noteTime);
 
-  /// @brief Method LateUpdate, addr 0x5e4df68, size 0x708, virtual false, abstract: false, final false
+  /// @brief Method LateUpdate, addr 0x5e350d8, size 0x7e8, virtual false, abstract: false, final false
   inline void LateUpdate();
 
   static inline ::GlobalNamespace::ScoreController* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e4dd3c, size 0x22c, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5e34eac, size 0x22c, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method SetEnabled, addr 0x5e4dad8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method SetEnabled, addr 0x5e34c48, size 0x8, virtual true, abstract: false, final true
   inline void SetEnabled(bool enabled);
 
-  /// @brief Method Start, addr 0x5e4dae0, size 0x25c, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e34c50, size 0x25c, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::UnityW<::GlobalNamespace::AudioTimeSyncController> const& __cordl_internal_get__audioTimeSyncController() const;
@@ -368,6 +372,10 @@ public:
 
   constexpr ::GlobalNamespace::ScoreMultiplierCounter*& __cordl_internal_get__scoreMultiplierCounter();
 
+  constexpr ::System::Collections::Generic::List_1<::GlobalNamespace::ScoringElement*>* const& __cordl_internal_get__scoringElementsToDespawnNextFrame() const;
+
+  constexpr ::System::Collections::Generic::List_1<::GlobalNamespace::ScoringElement*>*& __cordl_internal_get__scoringElementsToDespawnNextFrame();
+
   constexpr ::System::Collections::Generic::List_1<::GlobalNamespace::ScoringElement*>* const& __cordl_internal_get__scoringElementsToRemove() const;
 
   constexpr ::System::Collections::Generic::List_1<::GlobalNamespace::ScoringElement*>*& __cordl_internal_get__scoringElementsToRemove();
@@ -440,6 +448,8 @@ public:
 
   constexpr void __cordl_internal_set__scoreMultiplierCounter(::GlobalNamespace::ScoreMultiplierCounter* value);
 
+  constexpr void __cordl_internal_set__scoringElementsToDespawnNextFrame(::System::Collections::Generic::List_1<::GlobalNamespace::ScoringElement*>* value);
+
   constexpr void __cordl_internal_set__scoringElementsToRemove(::System::Collections::Generic::List_1<::GlobalNamespace::ScoringElement*>* value);
 
   constexpr void __cordl_internal_set__scoringElementsWithMultiplier(::System::Collections::Generic::List_1<::GlobalNamespace::ScoringElement*>* value);
@@ -456,59 +466,59 @@ public:
 
   constexpr void __cordl_internal_set_scoringForNoteStartedEvent(::System::Action_1<::GlobalNamespace::ScoringElement*>* value);
 
-  /// @brief Method .ctor, addr 0x5e4f440, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e36690, size 0x174, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_multiplierDidChangeEvent, addr 0x5e4d630, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_multiplierDidChangeEvent, addr 0x5e347a0, size 0xc0, virtual true, abstract: false, final true
   inline void add_multiplierDidChangeEvent(::System::Action_2<int32_t, float_t>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_scoreDidChangeEvent, addr 0x5e4d4b0, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_scoreDidChangeEvent, addr 0x5e34620, size 0xc0, virtual true, abstract: false, final true
   inline void add_scoreDidChangeEvent(::System::Action_2<int32_t, int32_t>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_scoringForNoteFinishedEvent, addr 0x5e4d930, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_scoringForNoteFinishedEvent, addr 0x5e34aa0, size 0xc0, virtual true, abstract: false, final true
   inline void add_scoringForNoteFinishedEvent(::System::Action_1<::GlobalNamespace::ScoringElement*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_scoringForNoteStartedEvent, addr 0x5e4d7b0, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_scoringForNoteStartedEvent, addr 0x5e34920, size 0xc0, virtual true, abstract: false, final true
   inline void add_scoringForNoteStartedEvent(::System::Action_1<::GlobalNamespace::ScoringElement*>* value);
 
   static inline ::GlobalNamespace::ScoreController_ApproximateFloatComparer* getStaticF__approximateFloatComparer();
 
-  /// @brief Method get_immediateMaxPossibleModifiedScore, addr 0x5e4dad0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_immediateMaxPossibleModifiedScore, addr 0x5e34c40, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_immediateMaxPossibleModifiedScore();
 
-  /// @brief Method get_immediateMaxPossibleMultipliedScore, addr 0x5e4dac0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_immediateMaxPossibleMultipliedScore, addr 0x5e34c30, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_immediateMaxPossibleMultipliedScore();
 
-  /// @brief Method get_invalidated, addr 0x5e4dab0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_invalidated, addr 0x5e34c20, size 0x8, virtual true, abstract: false, final true
   inline bool get_invalidated();
 
-  /// @brief Method get_modifiedScore, addr 0x5e4dac8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_modifiedScore, addr 0x5e34c38, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_modifiedScore();
 
-  /// @brief Method get_multipliedScore, addr 0x5e4dab8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_multipliedScore, addr 0x5e34c28, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_multipliedScore();
 
   /// @brief Convert to "::GlobalNamespace::IScoreController"
   constexpr ::GlobalNamespace::IScoreController* i___GlobalNamespace__IScoreController() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_multiplierDidChangeEvent, addr 0x5e4d6f0, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_multiplierDidChangeEvent, addr 0x5e34860, size 0xc0, virtual true, abstract: false, final true
   inline void remove_multiplierDidChangeEvent(::System::Action_2<int32_t, float_t>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_scoreDidChangeEvent, addr 0x5e4d570, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_scoreDidChangeEvent, addr 0x5e346e0, size 0xc0, virtual true, abstract: false, final true
   inline void remove_scoreDidChangeEvent(::System::Action_2<int32_t, int32_t>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_scoringForNoteFinishedEvent, addr 0x5e4d9f0, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_scoringForNoteFinishedEvent, addr 0x5e34b60, size 0xc0, virtual true, abstract: false, final true
   inline void remove_scoringForNoteFinishedEvent(::System::Action_1<::GlobalNamespace::ScoringElement*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_scoringForNoteStartedEvent, addr 0x5e4d870, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_scoringForNoteStartedEvent, addr 0x5e349e0, size 0xc0, virtual true, abstract: false, final true
   inline void remove_scoringForNoteStartedEvent(::System::Action_1<::GlobalNamespace::ScoringElement*>* value);
 
   static inline void setStaticF__approximateFloatComparer(::GlobalNamespace::ScoreController_ApproximateFloatComparer* value);
@@ -629,6 +639,9 @@ public:
   /// @brief Field _scoringElementsToRemove, offset: 0xe0, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<::GlobalNamespace::ScoringElement*>* ____scoringElementsToRemove;
 
+  /// @brief Field _scoringElementsToDespawnNextFrame, offset: 0xe8, size: 0x8, def value: None
+  ::System::Collections::Generic::List_1<::GlobalNamespace::ScoringElement*>* ____scoringElementsToDespawnNextFrame;
+
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
 // Non member Declarations
@@ -688,6 +701,8 @@ static_assert(offsetof(::GlobalNamespace::ScoreController, ____scoringElementsWi
 
 static_assert(offsetof(::GlobalNamespace::ScoreController, ____scoringElementsToRemove) == 0xe0, "Offset mismatch!");
 
-static_assert(sizeof(::GlobalNamespace::ScoreController) == 0xe8, "Size mismatch!");
+static_assert(offsetof(::GlobalNamespace::ScoreController, ____scoringElementsToDespawnNextFrame) == 0xe8, "Offset mismatch!");
+
+static_assert(sizeof(::GlobalNamespace::ScoreController) == 0xf0, "Size mismatch!");
 
 } // namespace GlobalNamespace

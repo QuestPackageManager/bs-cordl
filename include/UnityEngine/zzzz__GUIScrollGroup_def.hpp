@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/GUIScrollGroup.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__GUILayoutGroup_def.hpp"
@@ -59,19 +59,19 @@ public:
   /// @brief Field verticalScrollbar, offset 0xb8, size 0x8
   __declspec(property(get = __cordl_internal_get_verticalScrollbar, put = __cordl_internal_set_verticalScrollbar)) ::UnityEngine::GUIStyle* verticalScrollbar;
 
-  /// @brief Method CalcHeight, addr 0x6fed260, size 0xc8, virtual true, abstract: false, final false
+  /// @brief Method CalcHeight, addr 0x6fd44e4, size 0xc8, virtual true, abstract: false, final false
   inline void CalcHeight();
 
-  /// @brief Method CalcWidth, addr 0x6fed0c4, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method CalcWidth, addr 0x6fd4348, size 0x74, virtual true, abstract: false, final false
   inline void CalcWidth();
 
   /// @brief [RequiredByNativeCode]
   static inline ::UnityEngine::GUIScrollGroup* New_ctor();
 
-  /// @brief Method SetHorizontal, addr 0x6fed138, size 0x128, virtual true, abstract: false, final false
+  /// @brief Method SetHorizontal, addr 0x6fd43bc, size 0x128, virtual true, abstract: false, final false
   inline void SetHorizontal(float_t x, float_t width);
 
-  /// @brief Method SetVertical, addr 0x6fed328, size 0x1d0, virtual true, abstract: false, final false
+  /// @brief Method SetVertical, addr 0x6fd45ac, size 0x1d0, virtual true, abstract: false, final false
   inline void SetVertical(float_t y, float_t height);
 
   constexpr bool const& __cordl_internal_get_allowHorizontalScroll() const;
@@ -147,7 +147,7 @@ public:
   constexpr void __cordl_internal_set_verticalScrollbar(::UnityEngine::GUIStyle* value);
 
   /// [RequiredByNativeCode]
-  /// @brief Method .ctor, addr 0x6fed064, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fd42e8, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -165,7 +165,7 @@ public:
   GUIScrollGroup(GUIScrollGroup const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20225 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20223 };
 
   /// @brief Field calcMinWidth, offset: 0x90, size: 0x4, def value: None
   float_t ___calcMinWidth;

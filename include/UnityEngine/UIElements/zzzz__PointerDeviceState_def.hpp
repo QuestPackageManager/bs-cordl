@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/PointerDeviceState.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Nullable_1_def.hpp"
@@ -11,7 +11,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Quaternion_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -167,34 +167,34 @@ public:
 
   __declspec(property(get = get_Position, put = set_Position)) ::UnityEngine::Vector3 Position;
 
-  /// @brief Method SetLocation, addr 0x726e630, size 0x1f0, virtual false, abstract: false, final false
+  /// @brief Method SetLocation, addr 0x72558b4, size 0x1f0, virtual false, abstract: false, final false
   inline void SetLocation(::UnityEngine::Vector3 position, ::UnityEngine::UIElements::IPanel* panel);
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_Flags, addr 0x726fa6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Flags, addr 0x7256cf0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::PointerDeviceState_LocationFlag get_Flags();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_Panel, addr 0x726fa5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Panel, addr 0x7256ce0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::IPanel* get_Panel();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_Position, addr 0x726fa44, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_Position, addr 0x7256cc8, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_Position();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Flags, addr 0x726fa74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Flags, addr 0x7256cf8, size 0x8, virtual false, abstract: false, final false
   inline void set_Flags(::UnityEngine::UIElements::PointerDeviceState_LocationFlag value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Panel, addr 0x726fa64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Panel, addr 0x7256ce8, size 0x8, virtual false, abstract: false, final false
   inline void set_Panel(::UnityEngine::UIElements::IPanel* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Position, addr 0x726fa50, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_Position, addr 0x7256cd4, size 0xc, virtual false, abstract: false, final false
   inline void set_Position(::UnityEngine::Vector3 value);
 
   // Ctor Parameters []
@@ -306,7 +306,7 @@ public:
 
   static inline ::UnityEngine::UIElements::PointerDeviceState_RuntimePointerState* New_ctor();
 
-  /// @brief Method Reset, addr 0x726fa7c, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x7256d00, size 0x10, virtual true, abstract: false, final false
   inline void Reset();
 
   constexpr ::UnityEngine::UIElements::RuntimePointerState_PointerDeviceState_RaycastHit const& __cordl_internal_get_hit() const;
@@ -321,7 +321,7 @@ public:
 
   constexpr void __cordl_internal_set_updateFrameCount(int32_t value);
 
-  /// @brief Method .ctor, addr 0x726fa8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7256d10, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -372,7 +372,7 @@ public:
 
   static inline ::UnityEngine::UIElements::PointerDeviceState_ScreenPointerState* New_ctor();
 
-  /// @brief Method Reset, addr 0x726fa94, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x7256d18, size 0x64, virtual true, abstract: false, final false
   inline void Reset();
 
   constexpr ::UnityEngine::Vector2 const& __cordl_internal_get_mousePosition() const;
@@ -387,7 +387,7 @@ public:
 
   constexpr void __cordl_internal_set_targetDisplay(::System::Nullable_1<int32_t> value);
 
-  /// @brief Method .ctor, addr 0x726f874, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7256af8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -443,7 +443,7 @@ public:
 
   static inline ::UnityEngine::UIElements::PointerDeviceState_TrackedPointerState* New_ctor();
 
-  /// @brief Method Reset, addr 0x726fc28, size 0xac, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x7256eac, size 0xac, virtual true, abstract: false, final false
   inline void Reset();
 
   constexpr float_t const& __cordl_internal_get_maxDistance() const;
@@ -464,10 +464,10 @@ public:
 
   constexpr void __cordl_internal_set_worldPosition(::UnityEngine::Vector3 value);
 
-  /// @brief Method .ctor, addr 0x726f538, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72567bc, size 0xa4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_worldRay, addr 0x726faf8, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method get_worldRay, addr 0x7256d7c, size 0x130, virtual false, abstract: false, final false
   inline ::UnityEngine::Ray get_worldRay();
 
 protected:
@@ -549,64 +549,64 @@ public:
                       put = setStaticF_s_WorldSpaceDocumentWithSoftPointerCapture)) ::ArrayW<::UnityW<::UnityEngine::UIElements::UIDocument>>
       s_WorldSpaceDocumentWithSoftPointerCapture;
 
-  /// @brief Method GetCameraWithSoftPointerCapture, addr 0x726f0d8, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method GetCameraWithSoftPointerCapture, addr 0x725635c, size 0x80, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Camera> GetCameraWithSoftPointerCapture(int32_t pointerId);
 
-  /// @brief Method GetPanel, addr 0x726ed94, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method GetPanel, addr 0x7256018, size 0x84, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::IPanel* GetPanel(int32_t pointerId, ::UnityEngine::UIElements::ContextType contextType);
 
-  /// @brief Method GetPlayerPanelWithSoftPointerCapture, addr 0x726efd8, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method GetPlayerPanelWithSoftPointerCapture, addr 0x725625c, size 0x80, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::RuntimePanel* GetPlayerPanelWithSoftPointerCapture(int32_t pointerId);
 
-  /// @brief Method GetPointerDeltaPosition, addr 0x726ec70, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method GetPointerDeltaPosition, addr 0x7255ef4, size 0x124, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3 GetPointerDeltaPosition(int32_t pointerId, ::UnityEngine::UIElements::ContextType contextType, ::UnityEngine::Vector3 newPosition);
 
-  /// @brief Method GetPointerPosition, addr 0x7263520, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method GetPointerPosition, addr 0x724a7a4, size 0x88, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3 GetPointerPosition(int32_t pointerId, ::UnityEngine::UIElements::ContextType contextType);
 
-  /// @brief Method GetPressedButtons, addr 0x726eebc, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method GetPressedButtons, addr 0x7256140, size 0x80, virtual false, abstract: false, final false
   static inline int32_t GetPressedButtons(int32_t pointerId);
 
-  /// @brief Method GetScreenPointerState, addr 0x726f6b8, size 0x1bc, virtual false, abstract: false, final false
+  /// @brief Method GetScreenPointerState, addr 0x725693c, size 0x1bc, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::PointerDeviceState_ScreenPointerState* GetScreenPointerState(int32_t pointerId, bool createIfNull);
 
-  /// @brief Method GetTrackedState, addr 0x726f378, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method GetTrackedState, addr 0x72565fc, size 0x1c0, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::PointerDeviceState_TrackedPointerState* GetTrackedState(int32_t pointerId, bool createIfNull);
 
-  /// @brief Method GetWorldSpaceDocumentWithSoftPointerCapture, addr 0x726f058, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method GetWorldSpaceDocumentWithSoftPointerCapture, addr 0x72562dc, size 0x80, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::UIElements::UIDocument> GetWorldSpaceDocumentWithSoftPointerCapture(int32_t pointerId);
 
-  /// @brief Method HasAdditionalPressedButtons, addr 0x726ef3c, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method HasAdditionalPressedButtons, addr 0x72561c0, size 0x9c, virtual false, abstract: false, final false
   static inline bool HasAdditionalPressedButtons(int32_t pointerId, int32_t exceptButtonId);
 
-  /// @brief Method HasFlagFast, addr 0x726ee18, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method HasFlagFast, addr 0x725609c, size 0xc, virtual false, abstract: false, final false
   static inline bool HasFlagFast(::UnityEngine::UIElements::PointerDeviceState_LocationFlag flagSet, ::UnityEngine::UIElements::PointerDeviceState_LocationFlag flag);
 
-  /// @brief Method HasLocationFlag, addr 0x726ee24, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method HasLocationFlag, addr 0x72560a8, size 0x98, virtual false, abstract: false, final false
   static inline bool HasLocationFlag(int32_t pointerId, ::UnityEngine::UIElements::ContextType contextType, ::UnityEngine::UIElements::PointerDeviceState_LocationFlag flag);
 
-  /// @brief Method PressButton, addr 0x726ea38, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method PressButton, addr 0x7255cbc, size 0x11c, virtual false, abstract: false, final false
   static inline void PressButton(int32_t pointerId, int32_t buttonId);
 
-  /// @brief Method ReleaseAllButtons, addr 0x726c824, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method ReleaseAllButtons, addr 0x7253aa8, size 0x80, virtual false, abstract: false, final false
   static inline void ReleaseAllButtons(int32_t pointerId);
 
-  /// @brief Method ReleaseButton, addr 0x726eb54, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method ReleaseButton, addr 0x7255dd8, size 0x11c, virtual false, abstract: false, final false
   static inline void ReleaseButton(int32_t pointerId, int32_t buttonId);
 
-  /// @brief Method RemoveDocumentData, addr 0x726e820, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method RemoveDocumentData, addr 0x7255aa4, size 0x15c, virtual false, abstract: false, final false
   static inline void RemoveDocumentData(::UnityEngine::UIElements::UIDocument* document);
 
-  /// @brief Method RemovePanelData, addr 0x726e3c4, size 0x26c, virtual false, abstract: false, final false
+  /// @brief Method RemovePanelData, addr 0x7255648, size 0x26c, virtual false, abstract: false, final false
   static inline void RemovePanelData(::UnityEngine::UIElements::IPanel* panel);
 
-  /// @brief Method RemoveTrackedState, addr 0x726f5dc, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method RemoveTrackedState, addr 0x7256860, size 0xdc, virtual false, abstract: false, final false
   static inline void RemoveTrackedState(int32_t pointerId);
 
-  /// @brief Method SavePointerPosition, addr 0x726e97c, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method SavePointerPosition, addr 0x7255c00, size 0xbc, virtual false, abstract: false, final false
   static inline void SavePointerPosition(int32_t pointerId, ::UnityEngine::Vector3 position, ::UnityEngine::UIElements::IPanel* panel, ::UnityEngine::UIElements::ContextType contextType);
 
-  /// @brief Method SetElementWithSoftPointerCapture, addr 0x726f158, size 0x220, virtual false, abstract: false, final false
+  /// @brief Method SetElementWithSoftPointerCapture, addr 0x72563dc, size 0x220, virtual false, abstract: false, final false
   static inline void SetElementWithSoftPointerCapture(int32_t pointerId, ::UnityEngine::UIElements::VisualElement* element, ::UnityEngine::Camera* camera);
 
   static inline ::ArrayW<::UnityW<::UnityEngine::Camera>> getStaticF_s_CameraWithSoftPointerCapture();

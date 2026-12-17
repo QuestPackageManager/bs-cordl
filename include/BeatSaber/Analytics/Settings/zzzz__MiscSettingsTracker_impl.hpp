@@ -10,7 +10,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::BeatSaber::Analytics::Settings::MiscSettingsTracker::*)(::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender*)>(
     &::BeatSaber::Analytics::Settings::MiscSettingsTracker::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x3508770;
+  constexpr static std::size_t addrs = 0x34fbf78;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -25,7 +25,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::BeatSaber::Analytics::Settings::MiscSettingsTracker::*)(::BeatSaber::Settings::MiscSettings)>(
     &::BeatSaber::Analytics::Settings::MiscSettingsTracker::TakeSnapshot)> {
   constexpr static std::size_t size = 0x94;
-  constexpr static std::size_t addrs = 0x350b004;
+  constexpr static std::size_t addrs = 0x34fe80c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::BeatSaber::Analytics::Settings::MiscSettingsTracker*>(),
@@ -39,7 +39,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::BeatSaber::Analytics::Settings::MiscSettingsTracker::*)(::BeatSaber::Settings::MiscSettings)>(
     &::BeatSaber::Analytics::Settings::MiscSettingsTracker::DiffAndSend)> {
   constexpr static std::size_t size = 0x314;
-  constexpr static std::size_t addrs = 0x350b098;
+  constexpr static std::size_t addrs = 0x34fe8a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

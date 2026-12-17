@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Diagnostics/TraceRecord.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -24,10 +24,10 @@ public:
   // Declarations
   static inline ::System::Runtime::Diagnostics::TraceRecord* New_ctor();
 
-  /// @brief Method WriteTo, addr 0x65f6970, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method WriteTo, addr 0x65ddbe8, size 0x4, virtual true, abstract: false, final false
   inline void WriteTo(::System::Xml::XmlWriter* writer);
 
-  /// @brief Method .ctor, addr 0x65f1b00, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65d8d78, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -45,7 +45,7 @@ public:
   TraceRecord(TraceRecord const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22112 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22028 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

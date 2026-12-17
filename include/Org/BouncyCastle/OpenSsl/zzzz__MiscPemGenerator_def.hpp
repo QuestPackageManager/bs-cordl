@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/OpenSsl/MiscPemGenerator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(MiscPemGenerator)
 namespace Org::BouncyCastle::Crypto {
@@ -52,17 +52,17 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Utilities::IO::Pem::PemObjectGenerator"
   constexpr operator ::Org::BouncyCastle::Utilities::IO::Pem::PemObjectGenerator*() noexcept;
 
-  /// @brief Method CreatePemObject, addr 0x3855718, size 0x6b0, virtual false, abstract: false, final false
+  /// @brief Method CreatePemObject, addr 0x383ff30, size 0x6b0, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Utilities::IO::Pem::PemObject* CreatePemObject(::System::Object* obj);
 
-  /// @brief Method CreatePemObject, addr 0x38562f4, size 0x5cc, virtual false, abstract: false, final false
+  /// @brief Method CreatePemObject, addr 0x3840b0c, size 0x5cc, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Utilities::IO::Pem::PemObject* CreatePemObject(::System::Object* obj, ::StringW algorithm, ::ArrayW<char16_t> password,
                                                                                     ::Org::BouncyCastle::Security::SecureRandom* random);
 
-  /// @brief Method EncodePrivateKey, addr 0x3855dc8, size 0x52c, virtual false, abstract: false, final false
+  /// @brief Method EncodePrivateKey, addr 0x38405e0, size 0x52c, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> EncodePrivateKey(::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* akp, ::by_ref<::StringW> keyType);
 
-  /// @brief Method Generate, addr 0x3856e0c, size 0xf4, virtual true, abstract: false, final true
+  /// @brief Method Generate, addr 0x3841624, size 0xf4, virtual true, abstract: false, final true
   inline ::Org::BouncyCastle::Utilities::IO::Pem::PemObject* Generate();
 
   static inline ::Org::BouncyCastle::OpenSsl::MiscPemGenerator* New_ctor(::System::Object* obj);
@@ -93,10 +93,10 @@ public:
 
   constexpr void __cordl_internal_set_random(::Org::BouncyCastle::Security::SecureRandom* value);
 
-  /// @brief Method .ctor, addr 0x3855704, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x383ff1c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* obj);
 
-  /// @brief Method .ctor, addr 0x385570c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x383ff24, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* obj, ::StringW algorithm, ::ArrayW<char16_t> password, ::Org::BouncyCastle::Security::SecureRandom* random);
 
   /// @brief Convert to "::Org::BouncyCastle::Utilities::IO::Pem::PemObjectGenerator"

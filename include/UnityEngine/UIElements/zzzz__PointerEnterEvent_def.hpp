@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/PointerEnterEvent.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -40,10 +40,10 @@ public:
 
   static inline ::UnityEngine::UIElements::PointerEnterEvent___c* New_ctor();
 
-  /// @brief Method <.cctor>b__0_0, addr 0x72721d0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__0_0, addr 0x7259454, size 0x54, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::PointerEnterEvent* __cctor_b__0_0();
 
-  /// @brief Method .ctor, addr 0x72721cc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7259450, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::PointerEnterEvent___c* getStaticF___9();
@@ -83,21 +83,21 @@ public:
   // Declarations
   using __c = ::UnityEngine::UIElements::PointerEnterEvent___c;
 
-  /// @brief Method Dispatch, addr 0x72720d8, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Dispatch, addr 0x725935c, size 0x4, virtual true, abstract: false, final false
   inline void Dispatch(::UnityEngine::UIElements::BaseVisualElementPanel* panel);
 
-  /// @brief Method Init, addr 0x727201c, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x72592a0, size 0x58, virtual true, abstract: false, final false
   inline void Init();
 
-  /// @brief Method LocalInit, addr 0x7272074, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method LocalInit, addr 0x72592f8, size 0xc, virtual false, abstract: false, final false
   inline void LocalInit();
 
   static inline ::UnityEngine::UIElements::PointerEnterEvent* New_ctor();
 
-  /// @brief Method PreDispatch, addr 0x72720dc, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method PreDispatch, addr 0x7259360, size 0x9c, virtual true, abstract: false, final false
   inline void PreDispatch(::UnityEngine::UIElements::IPanel* panel);
 
-  /// @brief Method .ctor, addr 0x7272080, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7259304, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

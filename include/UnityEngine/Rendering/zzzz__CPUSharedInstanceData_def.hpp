@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/CPUSharedInstanceData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Collections/zzzz__NativeArray_1_def.hpp"
@@ -78,28 +78,28 @@ public:
 
   __declspec(property(get = get_instancesLength)) int32_t instancesLength;
 
-  /// @brief Method IndexToSharedInstance, addr 0x6c9a518, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method IndexToSharedInstance, addr 0x6c81790, size 0x70, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::SharedInstanceHandle IndexToSharedInstance(int32_t index);
 
-  /// @brief Method InstanceToIndex, addr 0x6c9a800, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method InstanceToIndex, addr 0x6c81a78, size 0x8c, virtual false, abstract: false, final false
   inline int32_t InstanceToIndex(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::CPUInstanceData_ReadOnly const> instanceData, ::UnityEngine::Rendering::InstanceHandle instance);
 
-  /// @brief Method IsValidIndex, addr 0x6c9a6fc, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method IsValidIndex, addr 0x6c81974, size 0x104, virtual false, abstract: false, final false
   inline bool IsValidIndex(int32_t index);
 
-  /// @brief Method IsValidSharedInstance, addr 0x6c9a588, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method IsValidSharedInstance, addr 0x6c81800, size 0x174, virtual false, abstract: false, final false
   inline bool IsValidSharedInstance(::UnityEngine::Rendering::SharedInstanceHandle instance);
 
-  /// @brief Method SharedInstanceToIndex, addr 0x6c9a47c, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method SharedInstanceToIndex, addr 0x6c816f4, size 0x9c, virtual false, abstract: false, final false
   inline int32_t SharedInstanceToIndex(::UnityEngine::Rendering::SharedInstanceHandle instance);
 
-  /// @brief Method .ctor, addr 0x6c99ef0, size 0x504, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c81168, size 0x504, virtual false, abstract: false, final false
   inline void _ctor(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::CPUSharedInstanceData const> instanceData);
 
-  /// @brief Method get_handlesLength, addr 0x6c9a3f4, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_handlesLength, addr 0x6c8166c, size 0x44, virtual false, abstract: false, final false
   inline int32_t get_handlesLength();
 
-  /// @brief Method get_instancesLength, addr 0x6c9a438, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_instancesLength, addr 0x6c816b0, size 0x44, virtual false, abstract: false, final false
   inline int32_t get_instancesLength();
 
   // Ctor Parameters []
@@ -126,7 +126,7 @@ public:
       ::Unity::Collections::NativeArray_1_ReadOnly<int32_t> gameObjectLayers, ::Unity::Collections::NativeArray_1_ReadOnly<int32_t> refCounts) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18263 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18261 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xb0 };
@@ -211,128 +211,128 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*();
 
-  /// @brief Method Add, addr 0x6c9975c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x6c809d4, size 0x54, virtual false, abstract: false, final false
   inline void Add(::UnityEngine::Rendering::SharedInstanceHandle instance);
 
-  /// @brief Method AddNoGrow, addr 0x6c996b4, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method AddNoGrow, addr 0x6c8092c, size 0x2c, virtual false, abstract: false, final false
   inline void AddNoGrow(::UnityEngine::Rendering::SharedInstanceHandle instance);
 
-  /// @brief Method AddUnsafe, addr 0x6c99044, size 0x1f0, virtual false, abstract: false, final false
+  /// @brief Method AddUnsafe, addr 0x6c802bc, size 0x1f0, virtual false, abstract: false, final false
   inline void AddUnsafe(::UnityEngine::Rendering::SharedInstanceHandle instance);
 
-  /// @brief Method AsReadOnly, addr 0x6c99ebc, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method AsReadOnly, addr 0x6c81134, size 0x34, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::CPUSharedInstanceData_ReadOnly AsReadOnly();
 
-  /// @brief Method Dispose, addr 0x6c98a2c, size 0x318, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6c7fca4, size 0x318, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method EnsureFreeInstances, addr 0x6c9968c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method EnsureFreeInstances, addr 0x6c80904, size 0x28, virtual false, abstract: false, final false
   inline void EnsureFreeInstances(int32_t instancesCount);
 
-  /// @brief Method GetFreeInstancesCount, addr 0x6c9967c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method GetFreeInstancesCount, addr 0x6c808f4, size 0x10, virtual false, abstract: false, final false
   inline int32_t GetFreeInstancesCount();
 
-  /// @brief Method Get_Flags, addr 0x6c99a94, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Get_Flags, addr 0x6c80d0c, size 0x20, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::CPUSharedInstanceFlags Get_Flags(::UnityEngine::Rendering::SharedInstanceHandle instance);
 
-  /// @brief Method Get_GameObjectLayer, addr 0x6c99ad4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Get_GameObjectLayer, addr 0x6c80d4c, size 0x20, virtual false, abstract: false, final false
   inline int32_t Get_GameObjectLayer(::UnityEngine::Rendering::SharedInstanceHandle instance);
 
-  /// @brief Method Get_LODGroupAndMask, addr 0x6c99ab4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Get_LODGroupAndMask, addr 0x6c80d2c, size 0x20, virtual false, abstract: false, final false
   inline uint32_t Get_LODGroupAndMask(::UnityEngine::Rendering::SharedInstanceHandle instance);
 
-  /// @brief Method Get_LocalAABB, addr 0x6c99a18, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Get_LocalAABB, addr 0x6c80c90, size 0x7c, virtual false, abstract: false, final false
   inline ::by_ref<::UnityEngine::Rendering::AABB> Get_LocalAABB(::UnityEngine::Rendering::SharedInstanceHandle instance);
 
-  /// @brief Method Get_MaterialIDs, addr 0x6c99b14, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method Get_MaterialIDs, addr 0x6c80d8c, size 0x78, virtual false, abstract: false, final false
   inline ::by_ref<::UnityEngine::Rendering::SmallEntityIdArray> Get_MaterialIDs(::UnityEngine::Rendering::SharedInstanceHandle instance);
 
-  /// @brief Method Get_MeshID, addr 0x6c999f8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Get_MeshID, addr 0x6c80c70, size 0x20, virtual false, abstract: false, final false
   inline int32_t Get_MeshID(::UnityEngine::Rendering::SharedInstanceHandle instance);
 
-  /// @brief Method Get_RefCount, addr 0x6c99af4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Get_RefCount, addr 0x6c80d6c, size 0x20, virtual false, abstract: false, final false
   inline int32_t Get_RefCount(::UnityEngine::Rendering::SharedInstanceHandle instance);
 
-  /// @brief Method Get_RendererGroupID, addr 0x6c999d8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Get_RendererGroupID, addr 0x6c80c50, size 0x20, virtual false, abstract: false, final false
   inline int32_t Get_RendererGroupID(::UnityEngine::Rendering::SharedInstanceHandle instance);
 
-  /// @brief Method Grow, addr 0x6c98da0, size 0x2a4, virtual false, abstract: false, final false
+  /// @brief Method Grow, addr 0x6c80018, size 0x2a4, virtual false, abstract: false, final false
   inline void Grow(int32_t newCapacity);
 
-  /// @brief Method IndexToSharedInstance, addr 0x6c992d4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method IndexToSharedInstance, addr 0x6c8054c, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::SharedInstanceHandle IndexToSharedInstance(int32_t index);
 
-  /// @brief Method Initialize, addr 0x6c986a4, size 0x388, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x6c7f91c, size 0x388, virtual false, abstract: false, final false
   inline void Initialize(int32_t initCapacity);
 
-  /// @brief Method InstanceToIndex, addr 0x6c992e0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method InstanceToIndex, addr 0x6c80558, size 0x54, virtual false, abstract: false, final false
   inline int32_t InstanceToIndex(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::CPUInstanceData const> instanceData, ::UnityEngine::Rendering::InstanceHandle instance);
 
-  /// @brief Method IsFreeInstanceHandle, addr 0x6c9948c, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method IsFreeInstanceHandle, addr 0x6c80704, size 0x128, virtual false, abstract: false, final false
   inline bool IsFreeInstanceHandle(::UnityEngine::Rendering::SharedInstanceHandle instance);
 
-  /// @brief Method IsValidIndex, addr 0x6c995b4, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method IsValidIndex, addr 0x6c8082c, size 0xc8, virtual false, abstract: false, final false
   inline bool IsValidIndex(int32_t index);
 
-  /// @brief Method IsValidInstance, addr 0x6c99334, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method IsValidInstance, addr 0x6c805ac, size 0x158, virtual false, abstract: false, final false
   inline bool IsValidInstance(::UnityEngine::Rendering::SharedInstanceHandle instance);
 
-  /// @brief Method Remove, addr 0x6c997b0, size 0x228, virtual false, abstract: false, final false
+  /// @brief Method Remove, addr 0x6c80a28, size 0x228, virtual false, abstract: false, final false
   inline void Remove(::UnityEngine::Rendering::SharedInstanceHandle instance);
 
-  /// @brief Method Set, addr 0x6c99d68, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method Set, addr 0x6c80fe0, size 0x154, virtual false, abstract: false, final false
   inline void Set(::UnityEngine::Rendering::SharedInstanceHandle instance, ::UnityEngine::EntityId rendererGroupID,
                   /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::SmallEntityIdArray const> materialIDs, int32_t meshID,
                   /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::AABB const> localAABB, ::UnityEngine::Rendering::TransformUpdateFlags transformUpdateFlags,
                   ::UnityEngine::Rendering::InstanceFlags instanceFlags, uint32_t lodGroupAndMask, ::UnityEngine::Rendering::GPUDrivenMeshLodInfo meshLodInfo, int32_t gameObjectLayer,
                   int32_t refCount);
 
-  /// @brief Method SetDefault, addr 0x6c996e0, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method SetDefault, addr 0x6c80958, size 0x7c, virtual false, abstract: false, final false
   inline void SetDefault(::UnityEngine::Rendering::SharedInstanceHandle instance);
 
-  /// @brief Method Set_Flags, addr 0x6c99c28, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method Set_Flags, addr 0x6c80ea0, size 0x2c, virtual false, abstract: false, final false
   inline void Set_Flags(::UnityEngine::Rendering::SharedInstanceHandle instance, ::UnityEngine::Rendering::CPUSharedInstanceFlags instanceFlags);
 
-  /// @brief Method Set_GameObjectLayer, addr 0x6c99c80, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method Set_GameObjectLayer, addr 0x6c80ef8, size 0x2c, virtual false, abstract: false, final false
   inline void Set_GameObjectLayer(::UnityEngine::Rendering::SharedInstanceHandle instance, int32_t gameObjectLayer);
 
-  /// @brief Method Set_LODGroupAndMask, addr 0x6c99c54, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method Set_LODGroupAndMask, addr 0x6c80ecc, size 0x2c, virtual false, abstract: false, final false
   inline void Set_LODGroupAndMask(::UnityEngine::Rendering::SharedInstanceHandle instance, uint32_t lodGroupAndMask);
 
-  /// @brief Method Set_LocalAABB, addr 0x6c99be4, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method Set_LocalAABB, addr 0x6c80e5c, size 0x44, virtual false, abstract: false, final false
   inline void Set_LocalAABB(::UnityEngine::Rendering::SharedInstanceHandle instance, /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::AABB const> localAABB);
 
-  /// @brief Method Set_MaterialIDs, addr 0x6c99cd8, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method Set_MaterialIDs, addr 0x6c80f50, size 0x90, virtual false, abstract: false, final false
   inline void Set_MaterialIDs(::UnityEngine::Rendering::SharedInstanceHandle instance, /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::SmallEntityIdArray const> materialIDs);
 
-  /// @brief Method Set_MeshID, addr 0x6c99bb8, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method Set_MeshID, addr 0x6c80e30, size 0x2c, virtual false, abstract: false, final false
   inline void Set_MeshID(::UnityEngine::Rendering::SharedInstanceHandle instance, int32_t meshID);
 
-  /// @brief Method Set_RefCount, addr 0x6c99cac, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method Set_RefCount, addr 0x6c80f24, size 0x2c, virtual false, abstract: false, final false
   inline void Set_RefCount(::UnityEngine::Rendering::SharedInstanceHandle instance, int32_t refCount);
 
-  /// @brief Method Set_RendererGroupID, addr 0x6c99b8c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method Set_RendererGroupID, addr 0x6c80e04, size 0x2c, virtual false, abstract: false, final false
   inline void Set_RendererGroupID(::UnityEngine::Rendering::SharedInstanceHandle instance, int32_t rendererGroupID);
 
-  /// @brief Method SharedInstanceToIndex, addr 0x6c99234, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method SharedInstanceToIndex, addr 0x6c804ac, size 0xa0, virtual false, abstract: false, final false
   inline int32_t SharedInstanceToIndex(::UnityEngine::Rendering::SharedInstanceHandle instance);
 
-  /// @brief Method get_handlesLength, addr 0x6c98640, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_handlesLength, addr 0x6c7f8b8, size 0x64, virtual false, abstract: false, final false
   inline int32_t get_handlesLength();
 
-  /// @brief Method get_instancesCapacity, addr 0x6c98628, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_instancesCapacity, addr 0x6c7f8a0, size 0xc, virtual false, abstract: false, final false
   inline int32_t get_instancesCapacity();
 
-  /// @brief Method get_instancesLength, addr 0x6c98610, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_instancesLength, addr 0x6c7f888, size 0xc, virtual false, abstract: false, final false
   inline int32_t get_instancesLength();
 
   /// @brief Convert to "::System::IDisposable"
   constexpr ::System::IDisposable* i___System__IDisposable();
 
-  /// @brief Method set_instancesCapacity, addr 0x6c98634, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_instancesCapacity, addr 0x6c7f8ac, size 0xc, virtual false, abstract: false, final false
   inline void set_instancesCapacity(int32_t value);
 
-  /// @brief Method set_instancesLength, addr 0x6c9861c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_instancesLength, addr 0x6c7f894, size 0xc, virtual false, abstract: false, final false
   inline void set_instancesLength(int32_t value);
 
   // Ctor Parameters []
@@ -361,7 +361,7 @@ public:
                                   ::Unity::Collections::NativeArray_1<int32_t> refCounts) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18264 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18262 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xb8 };

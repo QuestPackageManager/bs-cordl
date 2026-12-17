@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/NativeTypes/XrSpatialAnchorCreateInfoEXT.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/XR/OpenXR/NativeTypes/zzzz__XrPosef_def.hpp"
@@ -45,36 +45,36 @@ public:
 
   __declspec(property(get = get_type)) ::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType type;
 
-  /// @brief Method .ctor, addr 0x6e7f45c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e666d4, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor(uint64_t baseSpace, int64_t time, ::UnityEngine::XR::OpenXR::NativeTypes::XrPosef pose);
 
-  /// @brief Method .ctor, addr 0x6e7f4cc, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e66744, size 0x34, virtual false, abstract: false, final false
   inline void _ctor(uint64_t baseSpace, int64_t time, ::UnityEngine::Vector3 position, ::UnityEngine::Quaternion rotation);
 
-  /// @brief Method .ctor, addr 0x6e7f42c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e666a4, size 0x30, virtual false, abstract: false, final false
   inline void _ctor(void* next, uint64_t baseSpace, int64_t time, ::UnityEngine::XR::OpenXR::NativeTypes::XrPosef pose);
 
-  /// @brief Method .ctor, addr 0x6e7f498, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e66710, size 0x34, virtual false, abstract: false, final false
   inline void _ctor(void* next, uint64_t baseSpace, int64_t time, ::UnityEngine::Vector3 position, ::UnityEngine::Quaternion rotation);
 
   /// [CompilerGenerated]
-  /// @brief Method get_baseSpace, addr 0x6e7f408, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_baseSpace, addr 0x6e66680, size 0x8, virtual false, abstract: false, final false
   inline uint64_t get_baseSpace();
 
   /// [CompilerGenerated]
-  /// @brief Method get_next, addr 0x6e7f400, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_next, addr 0x6e66678, size 0x8, virtual false, abstract: false, final false
   inline void* get_next();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pose, addr 0x6e7f418, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_pose, addr 0x6e66690, size 0x14, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::NativeTypes::XrPosef get_pose();
 
   /// [CompilerGenerated]
-  /// @brief Method get_time, addr 0x6e7f410, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_time, addr 0x6e66688, size 0x8, virtual false, abstract: false, final false
   inline int64_t get_time();
 
   /// [CompilerGenerated]
-  /// @brief Method get_type, addr 0x6e7f3f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_type, addr 0x6e66670, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType get_type();
 
   // Ctor Parameters []
@@ -89,7 +89,7 @@ public:
                                          int64_t _time_k__BackingField, ::UnityEngine::XR::OpenXR::NativeTypes::XrPosef _pose_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17576 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17574 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x40 };

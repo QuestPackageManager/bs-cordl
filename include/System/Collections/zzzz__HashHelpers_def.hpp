@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Collections/HashHelpers.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(HashHelpers)
 namespace System::Runtime::CompilerServices {
@@ -38,20 +38,20 @@ public:
                       put = setStaticF_s_serializationInfoTable)) ::System::Runtime::CompilerServices::ConditionalWeakTable_2<::System::Object*, ::System::Runtime::Serialization::SerializationInfo*>*
       s_serializationInfoTable;
 
-  /// @brief Method ExpandPrime, addr 0x60385bc, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method ExpandPrime, addr 0x601f828, size 0x88, virtual false, abstract: false, final false
   static inline int32_t ExpandPrime(int32_t oldSize);
 
-  /// @brief Method GetPrime, addr 0x6038434, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method GetPrime, addr 0x601f6a0, size 0x188, virtual false, abstract: false, final false
   static inline int32_t GetPrime(int32_t min);
 
-  /// @brief Method IsPrime, addr 0x603838c, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method IsPrime, addr 0x601f5f8, size 0xa8, virtual false, abstract: false, final false
   static inline bool IsPrime(int32_t candidate);
 
   static inline ::ArrayW<int32_t> getStaticF_primes();
 
   static inline ::System::Runtime::CompilerServices::ConditionalWeakTable_2<::System::Object*, ::System::Runtime::Serialization::SerializationInfo*>* getStaticF_s_serializationInfoTable();
 
-  /// @brief Method get_SerializationInfoTable, addr 0x6038644, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method get_SerializationInfoTable, addr 0x601f8b0, size 0xe8, virtual false, abstract: false, final false
   static inline ::System::Runtime::CompilerServices::ConditionalWeakTable_2<::System::Object*, ::System::Runtime::Serialization::SerializationInfo*>* get_SerializationInfoTable();
 
   static inline void setStaticF_primes(::ArrayW<int32_t> value);

@@ -15,7 +15,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::OculusStudios::Platform::Core::Product___c::*)()>(&::OculusStudios::Platform::Core::Product___c::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x638693c;
+  constexpr static std::size_t addrs = 0x636dba8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::OculusStudios::Platform::Core::Product___c*>(), { ".ctor", {}, {} })));
@@ -28,7 +28,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::OculusStudios::Platform::Core::Product___c::*)(::OculusStudios::Platform::Core::Product*)>(
     &::OculusStudios::Platform::Core::Product___c::_get_owned_b__15_0)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6386940;
+  constexpr static std::size_t addrs = 0x636dbac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::OculusStudios::Platform::Core::Product___c*>(),
@@ -42,7 +42,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::OculusStudios::Platform::Core::Product___c::*)(::OculusStudios::Platform::Core::Product*)>(
     &::OculusStudios::Platform::Core::Product___c::_get_owned_b__15_1)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6386954;
+  constexpr static std::size_t addrs = 0x636dbc0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::OculusStudios::Platform::Core::Product___c*>(),
@@ -96,7 +96,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::OculusStudios::Platform::Core::Product::*)(
     ::OculusStudios::Platform::Core::IProductDefinition*, ::StringW, ::OculusStudios::Platform::Core::InstallStatus, bool)>(&::OculusStudios::Platform::Core::Product::_ctor)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6386520;
+  constexpr static std::size_t addrs = 0x636d78c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::OculusStudios::Platform::Core::Product*>(),
@@ -112,7 +112,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::OculusStudios::Platform::Core::Product::*)()>(&::OculusStudios::Platform::Core::Product::get_id)> {
   constexpr static std::size_t size = 0xa4;
-  constexpr static std::size_t addrs = 0x6386534;
+  constexpr static std::size_t addrs = 0x636d7a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::OculusStudios::Platform::Core::Product*>(), { "get_id", {}, {} })));
@@ -125,7 +125,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::OculusStudios::Platform::Core::OwnershipRequirement (::OculusStudios::Platform::Core::Product::*)()>(
     &::OculusStudios::Platform::Core::Product::get_ownershipRequirement)> {
   constexpr static std::size_t size = 0xa8;
-  constexpr static std::size_t addrs = 0x63865d8;
+  constexpr static std::size_t addrs = 0x636d844;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::OculusStudios::Platform::Core::Product*>(), { "get_ownershipRequirement", {}, {} })));
@@ -138,7 +138,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::OculusStudios::Platform::Core::IProductDefinition* (::OculusStudios::Platform::Core::Product::*)()>(
     &::OculusStudios::Platform::Core::Product::get_definition)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6386680;
+  constexpr static std::size_t addrs = 0x636d8ec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::OculusStudios::Platform::Core::Product*>(), { "get_definition", {}, {} })));
@@ -151,7 +151,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Collections::Generic::IReadOnlyList_1<::OculusStudios::Platform::Core::Product*>* (::OculusStudios::Platform::Core::Product::*)()>(
     &::OculusStudios::Platform::Core::Product::get_children)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6386688;
+  constexpr static std::size_t addrs = 0x636d8f4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::OculusStudios::Platform::Core::Product*>(), { "get_children", {}, {} })));
@@ -163,7 +163,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::OculusStudios::Platform::Core::Product::*)()>(&::OculusStudios::Platform::Core::Product::get_owned)> {
   constexpr static std::size_t size = 0x250;
-  constexpr static std::size_t addrs = 0x6386690;
+  constexpr static std::size_t addrs = 0x636d8fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::OculusStudios::Platform::Core::Product*>(), { "get_owned", {}, {} })));
@@ -176,7 +176,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::OculusStudios::Platform::Core::Product::*)(::System::Collections::Generic::List_1<::OculusStudios::Platform::Core::Product*>*)>(
     &::OculusStudios::Platform::Core::Product::SetChildren)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x63868e0;
+  constexpr static std::size_t addrs = 0x636db4c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

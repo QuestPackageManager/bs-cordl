@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Paddings/TbcPadding.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TbcPadding)
 namespace Org::BouncyCastle::Crypto::Paddings {
@@ -33,21 +33,21 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::Paddings::IBlockCipherPadding"
   constexpr operator ::Org::BouncyCastle::Crypto::Paddings::IBlockCipherPadding*() noexcept;
 
-  /// @brief Method AddPadding, addr 0x36bc790, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method AddPadding, addr 0x36a6fa8, size 0x78, virtual true, abstract: false, final false
   inline int32_t AddPadding(::ArrayW<uint8_t> input, int32_t inOff);
 
-  /// @brief Method Init, addr 0x36bc78c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x36a6fa4, size 0x4, virtual true, abstract: false, final false
   inline void Init(::Org::BouncyCastle::Security::SecureRandom* random);
 
   static inline ::Org::BouncyCastle::Crypto::Paddings::TbcPadding* New_ctor();
 
-  /// @brief Method PadCount, addr 0x36bc808, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method PadCount, addr 0x36a7020, size 0x70, virtual true, abstract: false, final false
   inline int32_t PadCount(::ArrayW<uint8_t> input);
 
-  /// @brief Method .ctor, addr 0x36bc878, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36a7090, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_PaddingName, addr 0x36bc748, size 0x44, virtual true, abstract: false, final true
+  /// @brief Method get_PaddingName, addr 0x36a6f60, size 0x44, virtual true, abstract: false, final true
   inline ::StringW get_PaddingName();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::Paddings::IBlockCipherPadding"

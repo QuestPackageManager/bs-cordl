@@ -7,7 +7,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::JetBrains::Annotations::MustUseReturnValueAttribute::*)()>(&::JetBrains::Annotations::MustUseReturnValueAttribute::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x7318e88;
+  constexpr static std::size_t addrs = 0x7300110;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::JetBrains::Annotations::MustUseReturnValueAttribute*>(), { ".ctor", {}, {} })));
@@ -19,7 +19,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::JetBrains::Annotations::MustUseReturnValueAttribute::*)(::StringW)>(&::JetBrains::Annotations::MustUseReturnValueAttribute::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7318e8c;
+  constexpr static std::size_t addrs = 0x7300114;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -33,7 +33,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::JetBrains::Annotations::MustUseReturnValueAttribute::*)()>(
     &::JetBrains::Annotations::MustUseReturnValueAttribute::get_Justification)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7318e94;
+  constexpr static std::size_t addrs = 0x730011c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -47,7 +47,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::JetBrains::Annotations::MustUseReturnValueAttribute::*)(::StringW)>(
     &::JetBrains::Annotations::MustUseReturnValueAttribute::set_Justification)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7318e9c;
+  constexpr static std::size_t addrs = 0x7300124;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

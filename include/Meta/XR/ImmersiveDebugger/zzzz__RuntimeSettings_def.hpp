@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/RuntimeSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__OVRInput_def.hpp"
 #include "GlobalNamespace/zzzz__OVRRuntimeAssetsBase_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(RuntimeSettings)
@@ -88,7 +88,7 @@ public:
   static ::Meta::XR::ImmersiveDebugger::RuntimeSettings_DistanceOption const Far;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18909 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18907 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -267,15 +267,15 @@ public:
   constexpr operator ::UnityEngine::ISerializationCallbackReceiver*() noexcept;
 
   /// [RuntimeInitializeOnLoadMethod((UnityEngine.RuntimeInitializeLoadType)4)]
-  /// @brief Method Init, addr 0x5e96710, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5e7d97c, size 0x5c, virtual false, abstract: false, final false
   static inline void Init();
 
   static inline ::Meta::XR::ImmersiveDebugger::RuntimeSettings* New_ctor();
 
-  /// @brief Method OnAfterDeserialize, addr 0x5e97090, size 0x144, virtual true, abstract: false, final true
+  /// @brief Method OnAfterDeserialize, addr 0x5e7e2fc, size 0x144, virtual true, abstract: false, final true
   inline void OnAfterDeserialize();
 
-  /// @brief Method OnBeforeSerialize, addr 0x5e96e50, size 0x240, virtual true, abstract: false, final true
+  /// @brief Method OnBeforeSerialize, addr 0x5e7e0bc, size 0x240, virtual true, abstract: false, final true
   inline void OnBeforeSerialize();
 
   constexpr bool const& __cordl_internal_get_automaticLayerCullingUpdate() const;
@@ -446,11 +446,11 @@ public:
 
   constexpr void __cordl_internal_set_useCustomIntegrationConfig(bool value);
 
-  /// @brief Method .ctor, addr 0x5e96c90, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e7defc, size 0x1c0, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_OnImmersiveDebuggerEnabledChanged, addr 0x5e9687c, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method add_OnImmersiveDebuggerEnabledChanged, addr 0x5e7dae8, size 0xf0, virtual false, abstract: false, final false
   static inline void add_OnImmersiveDebuggerEnabledChanged(::System::Action* value);
 
   static inline ::StringW getStaticF_InstanceAssetName();
@@ -459,92 +459,92 @@ public:
 
   static inline ::UnityW<::Meta::XR::ImmersiveDebugger::RuntimeSettings> getStaticF__instance();
 
-  /// @brief Method get_AutomaticLayerCullingUpdate, addr 0x5e96bc0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AutomaticLayerCullingUpdate, addr 0x5e7de2c, size 0x8, virtual false, abstract: false, final false
   inline bool get_AutomaticLayerCullingUpdate();
 
-  /// @brief Method get_ClickButton, addr 0x5e96c50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ClickButton, addr 0x5e7debc, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRInput_Button get_ClickButton();
 
-  /// @brief Method get_CollapsedIdenticalLogEntries, addr 0x5e96b80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CollapsedIdenticalLogEntries, addr 0x5e7ddec, size 0x8, virtual false, abstract: false, final false
   inline bool get_CollapsedIdenticalLogEntries();
 
-  /// @brief Method get_CreateEventSystem, addr 0x5e96bb0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CreateEventSystem, addr 0x5e7de1c, size 0x8, virtual false, abstract: false, final false
   inline bool get_CreateEventSystem();
 
-  /// @brief Method get_CustomIntegrationConfigClassName, addr 0x5e96c30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CustomIntegrationConfigClassName, addr 0x5e7de9c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_CustomIntegrationConfigClassName();
 
-  /// @brief Method get_FollowOverride, addr 0x5e96b30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FollowOverride, addr 0x5e7dd9c, size 0x8, virtual false, abstract: false, final false
   inline bool get_FollowOverride();
 
-  /// @brief Method get_HierarchyViewShowsPrivateMembers, addr 0x5e96c40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_HierarchyViewShowsPrivateMembers, addr 0x5e7deac, size 0x8, virtual false, abstract: false, final false
   inline bool get_HierarchyViewShowsPrivateMembers();
 
-  /// @brief Method get_ImmersiveDebuggerDisplayAtStartup, addr 0x5e96b00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ImmersiveDebuggerDisplayAtStartup, addr 0x5e7dd6c, size 0x8, virtual false, abstract: false, final false
   inline bool get_ImmersiveDebuggerDisplayAtStartup();
 
-  /// @brief Method get_ImmersiveDebuggerEnabled, addr 0x5e96a5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ImmersiveDebuggerEnabled, addr 0x5e7dcc8, size 0x8, virtual false, abstract: false, final false
   inline bool get_ImmersiveDebuggerEnabled();
 
-  /// @brief Method get_ImmersiveDebuggerToggleDisplayButton, addr 0x5e96c80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ImmersiveDebuggerToggleDisplayButton, addr 0x5e7deec, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRInput_Button get_ImmersiveDebuggerToggleDisplayButton();
 
-  /// @brief Method get_InspectedDataAssets, addr 0x5e96c10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_InspectedDataAssets, addr 0x5e7de7c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityW<::Meta::XR::ImmersiveDebugger::InspectedData>>* get_InspectedDataAssets();
 
-  /// @brief Method get_InspectedDataEnabled, addr 0x5e96c00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_InspectedDataEnabled, addr 0x5e7de6c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<bool>* get_InspectedDataEnabled();
 
-  /// @brief Method get_Instance, addr 0x5e9676c, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method get_Instance, addr 0x5e7d9d8, size 0x110, virtual false, abstract: false, final false
   static inline ::UnityW<::Meta::XR::ImmersiveDebugger::RuntimeSettings> get_Instance();
 
-  /// @brief Method get_MaximumNumberOfLogEntries, addr 0x5e96b90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MaximumNumberOfLogEntries, addr 0x5e7ddfc, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_MaximumNumberOfLogEntries();
 
-  /// @brief Method get_MeshRendererLayer, addr 0x5e96be0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MeshRendererLayer, addr 0x5e7de4c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_MeshRendererLayer();
 
-  /// @brief Method get_OverlayDepth, addr 0x5e96bf0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_OverlayDepth, addr 0x5e7de5c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_OverlayDepth();
 
-  /// @brief Method get_PanelDistance, addr 0x5e96ba0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_PanelDistance, addr 0x5e7de0c, size 0x8, virtual false, abstract: false, final false
   inline ::Meta::XR::ImmersiveDebugger::RuntimeSettings_DistanceOption get_PanelDistance();
 
-  /// @brief Method get_PanelLayer, addr 0x5e96bd0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_PanelLayer, addr 0x5e7de3c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_PanelLayer();
 
-  /// @brief Method get_RotateOverride, addr 0x5e96b40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RotateOverride, addr 0x5e7ddac, size 0x8, virtual false, abstract: false, final false
   inline bool get_RotateOverride();
 
-  /// @brief Method get_ShowConsole, addr 0x5e96b20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ShowConsole, addr 0x5e7dd8c, size 0x8, virtual false, abstract: false, final false
   inline bool get_ShowConsole();
 
-  /// @brief Method get_ShowErrorLog, addr 0x5e96b70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ShowErrorLog, addr 0x5e7dddc, size 0x8, virtual false, abstract: false, final false
   inline bool get_ShowErrorLog();
 
-  /// @brief Method get_ShowInfoLog, addr 0x5e96b50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ShowInfoLog, addr 0x5e7ddbc, size 0x8, virtual false, abstract: false, final false
   inline bool get_ShowInfoLog();
 
-  /// @brief Method get_ShowInspectors, addr 0x5e96b10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ShowInspectors, addr 0x5e7dd7c, size 0x8, virtual false, abstract: false, final false
   inline bool get_ShowInspectors();
 
-  /// @brief Method get_ShowWarningLog, addr 0x5e96b60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ShowWarningLog, addr 0x5e7ddcc, size 0x8, virtual false, abstract: false, final false
   inline bool get_ShowWarningLog();
 
-  /// @brief Method get_ToggleFollowRotationButton, addr 0x5e96c70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ToggleFollowRotationButton, addr 0x5e7dedc, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRInput_Button get_ToggleFollowRotationButton();
 
-  /// @brief Method get_ToggleFollowTranslationButton, addr 0x5e96c60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ToggleFollowTranslationButton, addr 0x5e7decc, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRInput_Button get_ToggleFollowTranslationButton();
 
-  /// @brief Method get_UseCustomIntegrationConfig, addr 0x5e96c20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_UseCustomIntegrationConfig, addr 0x5e7de8c, size 0x8, virtual false, abstract: false, final false
   inline bool get_UseCustomIntegrationConfig();
 
   /// @brief Convert to "::UnityEngine::ISerializationCallbackReceiver"
   constexpr ::UnityEngine::ISerializationCallbackReceiver* i___UnityEngine__ISerializationCallbackReceiver() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_OnImmersiveDebuggerEnabledChanged, addr 0x5e9696c, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method remove_OnImmersiveDebuggerEnabledChanged, addr 0x5e7dbd8, size 0xf0, virtual false, abstract: false, final false
   static inline void remove_OnImmersiveDebuggerEnabledChanged(::System::Action* value);
 
   static inline void setStaticF_InstanceAssetName(::StringW value);
@@ -553,82 +553,82 @@ public:
 
   static inline void setStaticF__instance(::UnityW<::Meta::XR::ImmersiveDebugger::RuntimeSettings> value);
 
-  /// @brief Method set_AutomaticLayerCullingUpdate, addr 0x5e96bc8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_AutomaticLayerCullingUpdate, addr 0x5e7de34, size 0x8, virtual false, abstract: false, final false
   inline void set_AutomaticLayerCullingUpdate(bool value);
 
-  /// @brief Method set_ClickButton, addr 0x5e96c58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ClickButton, addr 0x5e7dec4, size 0x8, virtual false, abstract: false, final false
   inline void set_ClickButton(::GlobalNamespace::OVRInput_Button value);
 
-  /// @brief Method set_CollapsedIdenticalLogEntries, addr 0x5e96b88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CollapsedIdenticalLogEntries, addr 0x5e7ddf4, size 0x8, virtual false, abstract: false, final false
   inline void set_CollapsedIdenticalLogEntries(bool value);
 
-  /// @brief Method set_CreateEventSystem, addr 0x5e96bb8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CreateEventSystem, addr 0x5e7de24, size 0x8, virtual false, abstract: false, final false
   inline void set_CreateEventSystem(bool value);
 
-  /// @brief Method set_CustomIntegrationConfigClassName, addr 0x5e96c38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CustomIntegrationConfigClassName, addr 0x5e7dea4, size 0x8, virtual false, abstract: false, final false
   inline void set_CustomIntegrationConfigClassName(::StringW value);
 
-  /// @brief Method set_FollowOverride, addr 0x5e96b38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_FollowOverride, addr 0x5e7dda4, size 0x8, virtual false, abstract: false, final false
   inline void set_FollowOverride(bool value);
 
-  /// @brief Method set_HierarchyViewShowsPrivateMembers, addr 0x5e96c48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_HierarchyViewShowsPrivateMembers, addr 0x5e7deb4, size 0x8, virtual false, abstract: false, final false
   inline void set_HierarchyViewShowsPrivateMembers(bool value);
 
-  /// @brief Method set_ImmersiveDebuggerDisplayAtStartup, addr 0x5e96b08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ImmersiveDebuggerDisplayAtStartup, addr 0x5e7dd74, size 0x8, virtual false, abstract: false, final false
   inline void set_ImmersiveDebuggerDisplayAtStartup(bool value);
 
-  /// @brief Method set_ImmersiveDebuggerEnabled, addr 0x5e96a64, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method set_ImmersiveDebuggerEnabled, addr 0x5e7dcd0, size 0x9c, virtual false, abstract: false, final false
   inline void set_ImmersiveDebuggerEnabled(bool value);
 
-  /// @brief Method set_ImmersiveDebuggerToggleDisplayButton, addr 0x5e96c88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ImmersiveDebuggerToggleDisplayButton, addr 0x5e7def4, size 0x8, virtual false, abstract: false, final false
   inline void set_ImmersiveDebuggerToggleDisplayButton(::GlobalNamespace::OVRInput_Button value);
 
-  /// @brief Method set_InspectedDataAssets, addr 0x5e96c18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_InspectedDataAssets, addr 0x5e7de84, size 0x8, virtual false, abstract: false, final false
   inline void set_InspectedDataAssets(::System::Collections::Generic::List_1<::UnityW<::Meta::XR::ImmersiveDebugger::InspectedData>>* value);
 
-  /// @brief Method set_InspectedDataEnabled, addr 0x5e96c08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_InspectedDataEnabled, addr 0x5e7de74, size 0x8, virtual false, abstract: false, final false
   inline void set_InspectedDataEnabled(::System::Collections::Generic::List_1<bool>* value);
 
-  /// @brief Method set_MaximumNumberOfLogEntries, addr 0x5e96b98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_MaximumNumberOfLogEntries, addr 0x5e7de04, size 0x8, virtual false, abstract: false, final false
   inline void set_MaximumNumberOfLogEntries(int32_t value);
 
-  /// @brief Method set_MeshRendererLayer, addr 0x5e96be8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_MeshRendererLayer, addr 0x5e7de54, size 0x8, virtual false, abstract: false, final false
   inline void set_MeshRendererLayer(int32_t value);
 
-  /// @brief Method set_OverlayDepth, addr 0x5e96bf8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_OverlayDepth, addr 0x5e7de64, size 0x8, virtual false, abstract: false, final false
   inline void set_OverlayDepth(int32_t value);
 
-  /// @brief Method set_PanelDistance, addr 0x5e96ba8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_PanelDistance, addr 0x5e7de14, size 0x8, virtual false, abstract: false, final false
   inline void set_PanelDistance(::Meta::XR::ImmersiveDebugger::RuntimeSettings_DistanceOption value);
 
-  /// @brief Method set_PanelLayer, addr 0x5e96bd8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_PanelLayer, addr 0x5e7de44, size 0x8, virtual false, abstract: false, final false
   inline void set_PanelLayer(int32_t value);
 
-  /// @brief Method set_RotateOverride, addr 0x5e96b48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_RotateOverride, addr 0x5e7ddb4, size 0x8, virtual false, abstract: false, final false
   inline void set_RotateOverride(bool value);
 
-  /// @brief Method set_ShowConsole, addr 0x5e96b28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ShowConsole, addr 0x5e7dd94, size 0x8, virtual false, abstract: false, final false
   inline void set_ShowConsole(bool value);
 
-  /// @brief Method set_ShowErrorLog, addr 0x5e96b78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ShowErrorLog, addr 0x5e7dde4, size 0x8, virtual false, abstract: false, final false
   inline void set_ShowErrorLog(bool value);
 
-  /// @brief Method set_ShowInfoLog, addr 0x5e96b58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ShowInfoLog, addr 0x5e7ddc4, size 0x8, virtual false, abstract: false, final false
   inline void set_ShowInfoLog(bool value);
 
-  /// @brief Method set_ShowInspectors, addr 0x5e96b18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ShowInspectors, addr 0x5e7dd84, size 0x8, virtual false, abstract: false, final false
   inline void set_ShowInspectors(bool value);
 
-  /// @brief Method set_ShowWarningLog, addr 0x5e96b68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ShowWarningLog, addr 0x5e7ddd4, size 0x8, virtual false, abstract: false, final false
   inline void set_ShowWarningLog(bool value);
 
-  /// @brief Method set_ToggleFollowRotationButton, addr 0x5e96c78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ToggleFollowRotationButton, addr 0x5e7dee4, size 0x8, virtual false, abstract: false, final false
   inline void set_ToggleFollowRotationButton(::GlobalNamespace::OVRInput_Button value);
 
-  /// @brief Method set_ToggleFollowTranslationButton, addr 0x5e96c68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ToggleFollowTranslationButton, addr 0x5e7ded4, size 0x8, virtual false, abstract: false, final false
   inline void set_ToggleFollowTranslationButton(::GlobalNamespace::OVRInput_Button value);
 
-  /// @brief Method set_UseCustomIntegrationConfig, addr 0x5e96c28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_UseCustomIntegrationConfig, addr 0x5e7de94, size 0x8, virtual false, abstract: false, final false
   inline void set_UseCustomIntegrationConfig(bool value);
 
 protected:
@@ -646,7 +646,7 @@ public:
   RuntimeSettings(RuntimeSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18910 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18908 };
 
   /// [SerializeField]
   /// @brief Field debugTypes, offset: 0x18, size: 0x8, def value: None

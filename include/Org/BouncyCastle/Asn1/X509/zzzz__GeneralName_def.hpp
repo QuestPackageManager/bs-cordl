@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/X509/GeneralName.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Encodable_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(GeneralName)
 namespace Org::BouncyCastle::Asn1::X509 {
@@ -53,10 +53,10 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Asn1::IAsn1Choice"
   constexpr operator ::Org::BouncyCastle::Asn1::IAsn1Choice*() noexcept;
 
-  /// @brief Method GetInstance, addr 0x390d338, size 0x3d8, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x38f7b50, size 0x3d8, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::X509::GeneralName* GetInstance(::System::Object* obj);
 
-  /// @brief Method GetInstance, addr 0x390d78c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x38f7fa4, size 0x18, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::X509::GeneralName* GetInstance(::Org::BouncyCastle::Asn1::Asn1TaggedObject* tagObj, bool explicitly);
 
   static inline ::Org::BouncyCastle::Asn1::X509::GeneralName* New_ctor(::Org::BouncyCastle::Asn1::X509::X509Name* directoryName);
@@ -67,10 +67,10 @@ public:
 
   static inline ::Org::BouncyCastle::Asn1::X509::GeneralName* New_ctor(int32_t tag, ::StringW name);
 
-  /// @brief Method ToAsn1Object, addr 0x390e09c, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method ToAsn1Object, addr 0x38f88b4, size 0x7c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ToAsn1Object();
 
-  /// @brief Method ToString, addr 0x390d7b4, size 0x134, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x38f7fcc, size 0x134, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::Org::BouncyCastle::Asn1::Asn1Encodable* const& __cordl_internal_get_obj() const;
@@ -85,43 +85,43 @@ public:
 
   constexpr void __cordl_internal_set_tag(int32_t value);
 
-  /// @brief Method .ctor, addr 0x390ce38, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38f7650, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::X509::X509Name* directoryName);
 
-  /// @brief Method .ctor, addr 0x390ce48, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38f7660, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1Object* name, int32_t tag);
 
-  /// @brief Method .ctor, addr 0x390ce54, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38f766c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(int32_t tag, ::Org::BouncyCastle::Asn1::Asn1Encodable* name);
 
-  /// @brief Method .ctor, addr 0x390ce60, size 0x230, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38f7678, size 0x230, virtual false, abstract: false, final false
   inline void _ctor(int32_t tag, ::StringW name);
 
-  /// @brief Method copyInts, addr 0x390ddcc, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method copyInts, addr 0x38f85e4, size 0x8c, virtual false, abstract: false, final false
   inline void copyInts(::ArrayW<int32_t> parsedIp, ::ArrayW<uint8_t> addr, int32_t offSet);
 
-  /// @brief Method get_Name, addr 0x390d7ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x38f7fc4, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Encodable* get_Name();
 
-  /// @brief Method get_TagNo, addr 0x390d7a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_TagNo, addr 0x38f7fbc, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_TagNo();
 
   /// @brief Convert to "::Org::BouncyCastle::Asn1::IAsn1Choice"
   constexpr ::Org::BouncyCastle::Asn1::IAsn1Choice* i___Org__BouncyCastle__Asn1__IAsn1Choice() noexcept;
 
-  /// @brief Method parseIPv4, addr 0x390df14, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method parseIPv4, addr 0x38f872c, size 0x104, virtual false, abstract: false, final false
   inline void parseIPv4(::StringW ip, ::ArrayW<uint8_t> addr, int32_t offset);
 
-  /// @brief Method parseIPv4Mask, addr 0x390e018, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method parseIPv4Mask, addr 0x38f8830, size 0x84, virtual false, abstract: false, final false
   inline void parseIPv4Mask(::StringW mask, ::ArrayW<uint8_t> addr, int32_t offset);
 
-  /// @brief Method parseIPv6, addr 0x390d988, size 0x444, virtual false, abstract: false, final false
+  /// @brief Method parseIPv6, addr 0x38f81a0, size 0x444, virtual false, abstract: false, final false
   inline ::ArrayW<int32_t> parseIPv6(::StringW ip);
 
-  /// @brief Method parseMask, addr 0x390de58, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method parseMask, addr 0x38f8670, size 0xbc, virtual false, abstract: false, final false
   inline ::ArrayW<int32_t> parseMask(::StringW mask);
 
-  /// @brief Method toGeneralNameEncoding, addr 0x390d10c, size 0x22c, virtual false, abstract: false, final false
+  /// @brief Method toGeneralNameEncoding, addr 0x38f7924, size 0x22c, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> toGeneralNameEncoding(::StringW ip);
 
 protected:

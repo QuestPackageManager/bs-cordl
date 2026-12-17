@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/SceneSetup.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -20,13 +20,13 @@ class CORDL_TYPE SceneSetup : public ::System::Object {
 public:
   // Declarations
   /// [RuntimeInitializeOnLoadMethod]
-  /// @brief Method OnLoad, addr 0x5e9723c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method OnLoad, addr 0x5e7e4a8, size 0x5c, virtual false, abstract: false, final false
   static inline void OnLoad();
 
   /// [Conditional("UNITY_EDITOR")]
   /// [Conditional("DEBUG")]
   /// [Conditional("IMMERSIVE_DEBUGGER_ALLOW_USE_IN_PROD")]
-  /// @brief Method SetupImmersiveDebugger, addr 0x5e97298, size 0x34c, virtual false, abstract: false, final false
+  /// @brief Method SetupImmersiveDebugger, addr 0x5e7e504, size 0x34c, virtual false, abstract: false, final false
   static inline void SetupImmersiveDebugger();
 
 protected:
@@ -44,7 +44,7 @@ public:
   SceneSetup(SceneSetup const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18911 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18909 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

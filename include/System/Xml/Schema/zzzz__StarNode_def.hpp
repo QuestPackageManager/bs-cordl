@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/StarNode.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__InteriorNode_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(StarNode)
 namespace System::Xml::Schema {
 class BitSet;
@@ -25,15 +25,15 @@ public:
   // Declarations
   __declspec(property(get = get_IsNullable)) bool IsNullable;
 
-  /// @brief Method ConstructPos, addr 0x6784b8c, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method ConstructPos, addr 0x676be04, size 0x9c, virtual true, abstract: false, final false
   inline void ConstructPos(::System::Xml::Schema::BitSet* firstpos, ::System::Xml::Schema::BitSet* lastpos, ::ArrayW<::System::Xml::Schema::BitSet*> followpos);
 
   static inline ::System::Xml::Schema::StarNode* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6784c30, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x676bea8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsNullable, addr 0x6784c28, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsNullable, addr 0x676bea0, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsNullable();
 
 protected:
@@ -51,7 +51,7 @@ public:
   StarNode(StarNode const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11570 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11568 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

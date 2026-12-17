@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "OSCE/Analytics/AnalyticsManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "OSCE/Analytics/zzzz__AnalyticsSystemModeEnum_def.hpp"
 #include "OSCE/Analytics/zzzz__BaseAnalyticsEvent_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(AnalyticsManager)
 namespace OSCE::Analytics {
@@ -153,85 +153,85 @@ public:
 
   __declspec(property(get = get_metaApiUserAgentProvider)) ::OculusStudios::MetaNetworking::Utils::IMetaApiUserAgentProvider* metaApiUserAgentProvider;
 
-  /// @brief Method CheckIfIDPresent, addr 0x63932f4, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method CheckIfIDPresent, addr 0x637a56c, size 0x100, virtual false, abstract: false, final false
   inline bool CheckIfIDPresent(::OSCE::Analytics::BaseAnalyticsEvent* analyticsEvent, bool hasPlatformRID, bool hasSpecificRID, bool hasPlatformID, bool hasGameSpecificID);
 
-  /// @brief Method CheckToQueueEvents, addr 0x6392d3c, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method CheckToQueueEvents, addr 0x6379fb4, size 0xb4, virtual false, abstract: false, final false
   inline void CheckToQueueEvents();
 
-  /// @brief Method CheckToSendNextBatch, addr 0x6392df0, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method CheckToSendNextBatch, addr 0x637a068, size 0xac, virtual false, abstract: false, final false
   inline void CheckToSendNextBatch();
 
-  /// @brief Method CreateNewSessionId, addr 0x6392614, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method CreateNewSessionId, addr 0x637988c, size 0x50, virtual false, abstract: false, final false
   inline void CreateNewSessionId();
 
-  /// @brief Method Deinitialize, addr 0x6392b84, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Deinitialize, addr 0x6379dfc, size 0x4, virtual false, abstract: false, final false
   inline void Deinitialize();
 
-  /// @brief Method FixedUpdate, addr 0x6392c78, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method FixedUpdate, addr 0x6379ef0, size 0xc4, virtual false, abstract: false, final false
   inline void FixedUpdate();
 
-  /// @brief Method FlushAllEvents, addr 0x6393810, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method FlushAllEvents, addr 0x637aa88, size 0x58, virtual false, abstract: false, final false
   inline void FlushAllEvents();
 
-  /// @brief Method GetActiveMode, addr 0x6393744, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetActiveMode, addr 0x637a9bc, size 0x8, virtual false, abstract: false, final false
   inline ::OSCE::Analytics::AnalyticsSystemModeEnum GetActiveMode();
 
-  /// @brief Method GetDefaultLogger, addr 0x63938ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultLogger, addr 0x637ab24, size 0x8, virtual false, abstract: false, final false
   inline ::StringW GetDefaultLogger();
 
-  /// @brief Method GetGameSpecificID, addr 0x63938cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetGameSpecificID, addr 0x637ab44, size 0x8, virtual false, abstract: false, final false
   inline ::StringW GetGameSpecificID();
 
-  /// @brief Method GetGameSpecificRID, addr 0x63938c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetGameSpecificRID, addr 0x637ab3c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW GetGameSpecificRID();
 
-  /// @brief Method GetGraphAPIUrl, addr 0x6392440, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetGraphAPIUrl, addr 0x63796b8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW GetGraphAPIUrl();
 
-  /// @brief Method GetPlatformRID, addr 0x63938bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetPlatformRID, addr 0x637ab34, size 0x8, virtual false, abstract: false, final false
   inline ::StringW GetPlatformRID();
 
-  /// @brief Method GetPlatformUserID, addr 0x63938d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetPlatformUserID, addr 0x637ab4c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW GetPlatformUserID();
 
-  /// @brief Method GetSessionId, addr 0x63938b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetSessionId, addr 0x637ab2c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW GetSessionId();
 
-  /// @brief Method GetSessionOrder, addr 0x6393bd8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetSessionOrder, addr 0x637ae50, size 0x8, virtual false, abstract: false, final false
   inline uint32_t GetSessionOrder();
 
-  /// @brief Method GetSessionTimeMS, addr 0x639213c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method GetSessionTimeMS, addr 0x63793b4, size 0x18, virtual false, abstract: false, final false
   inline int64_t GetSessionTimeMS();
 
-  /// @brief Method IncrementSessionOrder, addr 0x6392154, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method IncrementSessionOrder, addr 0x63793cc, size 0x10, virtual false, abstract: false, final false
   inline void IncrementSessionOrder();
 
-  /// @brief Method InitializeAnalytics, addr 0x6392464, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method InitializeAnalytics, addr 0x63796dc, size 0x1b0, virtual false, abstract: false, final false
   inline void InitializeAnalytics(::StringW oculusAuthToken, ::StringW defaultLogger, int32_t secondsBetweenSends, ::OSCE::Analytics::AnalyticsSystemModeEnum startingMode,
                                   ::OSCE::Web::IRequestSender* requestSender, ::StringW environment, ::StringW buildIdentifier);
 
   static inline ::OSCE::Analytics::AnalyticsManager* New_ctor();
 
-  /// @brief Method OnAnalyticsIDRetrieveSuccess, addr 0x6393be4, size 0x214, virtual false, abstract: false, final false
+  /// @brief Method OnAnalyticsIDRetrieveSuccess, addr 0x637ae5c, size 0x214, virtual false, abstract: false, final false
   inline void OnAnalyticsIDRetrieveSuccess(::StringW result, ::OSCE::Analytics::LoggerAnalyticsBatch* _);
 
-  /// @brief Method OnAnalyticsIdRetrieveFailed, addr 0x6393df8, size 0x26c, virtual false, abstract: false, final false
+  /// @brief Method OnAnalyticsIdRetrieveFailed, addr 0x637b070, size 0x26c, virtual false, abstract: false, final false
   inline void OnAnalyticsIdRetrieveFailed(::System::Exception* e, ::OSCE::Web::FailedPostRequest failedRequest);
 
-  /// @brief Method OnApplicationQuit, addr 0x6393be0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnApplicationQuit, addr 0x637ae58, size 0x4, virtual false, abstract: false, final false
   inline void OnApplicationQuit();
 
-  /// @brief Method OnBatchFailed, addr 0x63941f4, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method OnBatchFailed, addr 0x637b46c, size 0x17c, virtual false, abstract: false, final false
   inline void OnBatchFailed(::System::Exception* e, ::OSCE::Web::FailedPostRequest request);
 
-  /// @brief Method OnBatchSuccess, addr 0x6394064, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method OnBatchSuccess, addr 0x637b2dc, size 0x190, virtual false, abstract: false, final false
   inline void OnBatchSuccess(::StringW result, ::OSCE::Analytics::LoggerAnalyticsBatch* batch);
 
-  /// @brief Method QueueIdRequest, addr 0x6392664, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method QueueIdRequest, addr 0x63798dc, size 0xf4, virtual false, abstract: false, final false
   inline void QueueIdRequest(bool isResettingId);
 
-  /// @brief Method ResetAnalyticsId, addr 0x6393808, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ResetAnalyticsId, addr 0x637aa80, size 0x8, virtual false, abstract: false, final false
   inline void ResetAnalyticsId();
 
   /// @brief Method SendAnalyticsEvent, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -239,10 +239,10 @@ public:
     requires(::cordl_internals::type_constraint<T, ::OSCE::Analytics::BaseAnalyticsEvent*>)
   inline void SendAnalyticsEvent(T newEvent, bool isThreaded, int32_t timestampToApply);
 
-  /// @brief Method SendBatch, addr 0x6393a3c, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method SendBatch, addr 0x637acb4, size 0x19c, virtual false, abstract: false, final false
   inline void SendBatch(::OSCE::Analytics::LoggerAnalyticsBatch* batch);
 
-  /// @brief Method SendIdRequest, addr 0x639295c, size 0x228, virtual false, abstract: false, final false
+  /// @brief Method SendIdRequest, addr 0x6379bd4, size 0x228, virtual false, abstract: false, final false
   inline void SendIdRequest();
 
   /// @brief Method SendMultipleEventsWithSameTimestamp, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -250,22 +250,22 @@ public:
     requires(::cordl_internals::type_constraint<T, ::OSCE::Analytics::BaseAnalyticsEvent*>)
   inline void SendMultipleEventsWithSameTimestamp(::System::Collections::Generic::List_1<T>* newEvents, bool isThreaded);
 
-  /// @brief Method SetGraphApiBaseUrl, addr 0x6392448, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method SetGraphApiBaseUrl, addr 0x63796c0, size 0x14, virtual false, abstract: false, final false
   inline void SetGraphApiBaseUrl(::StringW graphApiBaseUrl);
 
-  /// @brief Method SetMetaApiUserAgentProvider, addr 0x639245c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetMetaApiUserAgentProvider, addr 0x63796d4, size 0x8, virtual false, abstract: false, final false
   inline void SetMetaApiUserAgentProvider(::OculusStudios::MetaNetworking::Utils::IMetaApiUserAgentProvider* metaApiUserAgentProvider);
 
-  /// @brief Method SetOculusAuthToken, addr 0x6392934, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method SetOculusAuthToken, addr 0x6379bac, size 0x28, virtual false, abstract: false, final false
   inline void SetOculusAuthToken(::StringW oculusAuthToken);
 
-  /// @brief Method SetSystemMode, addr 0x639374c, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method SetSystemMode, addr 0x637a9c4, size 0xbc, virtual false, abstract: false, final false
   inline void SetSystemMode(::OSCE::Analytics::AnalyticsSystemModeEnum newMode);
 
-  /// @brief Method Shutdown, addr 0x6392b88, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method Shutdown, addr 0x6379e00, size 0xf0, virtual false, abstract: false, final false
   inline void Shutdown();
 
-  /// @brief Method TryGetNextBatch, addr 0x6392e9c, size 0x318, virtual false, abstract: false, final false
+  /// @brief Method TryGetNextBatch, addr 0x637a114, size 0x318, virtual false, abstract: false, final false
   inline bool TryGetNextBatch(::by_ref<::OSCE::Analytics::LoggerAnalyticsBatch*> nextBatch);
 
   constexpr ::OSCE::Analytics::AnalyticsSystemModeEnum const& __cordl_internal_get__activeMode() const;
@@ -412,33 +412,33 @@ public:
 
   constexpr void __cordl_internal_set__unsentEvents(::System::Collections::Generic::List_1<::OSCE::Analytics::BaseAnalyticsEvent*>* value);
 
-  /// @brief Method .ctor, addr 0x6392300, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6379578, size 0x140, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityW<::OSCE::Analytics::AnalyticsManager> getStaticF_Instance();
 
-  /// @brief Method get_BuildID, addr 0x63922f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BuildID, addr 0x6379568, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_BuildID();
 
-  /// @brief Method get_Environment, addr 0x63922f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Environment, addr 0x6379570, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Environment();
 
-  /// @brief Method get_GameSpecificRID, addr 0x63922c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_GameSpecificRID, addr 0x6379540, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_GameSpecificRID();
 
-  /// @brief Method get_GameSpecificUserID, addr 0x63922d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_GameSpecificUserID, addr 0x6379548, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_GameSpecificUserID();
 
-  /// @brief Method get_OculusAuthToken, addr 0x63922e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_OculusAuthToken, addr 0x6379558, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_OculusAuthToken();
 
-  /// @brief Method get_PlatformRID, addr 0x63922c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_PlatformRID, addr 0x6379538, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_PlatformRID();
 
-  /// @brief Method get_PlatformUserID, addr 0x63922d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_PlatformUserID, addr 0x6379550, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_PlatformUserID();
 
-  /// @brief Method get_metaApiUserAgentProvider, addr 0x63922e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_metaApiUserAgentProvider, addr 0x6379560, size 0x8, virtual false, abstract: false, final false
   inline ::OculusStudios::MetaNetworking::Utils::IMetaApiUserAgentProvider* get_metaApiUserAgentProvider();
 
   static inline void setStaticF_Instance(::UnityW<::OSCE::Analytics::AnalyticsManager> value);
@@ -470,7 +470,7 @@ public:
   static constexpr int32_t MAX_QUEUE_SIZE{ static_cast<int32_t>(0x1e) };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22747 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22663 };
 
   /// @brief Field _graphApiBaseUrl, offset: 0x20, size: 0x8, def value: None
   ::StringW ____graphApiBaseUrl;

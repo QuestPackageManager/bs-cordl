@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Digests/Blake2bDigest.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Blake2bDigest)
 namespace Org::BouncyCastle::Crypto {
@@ -75,34 +75,34 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::IDigest"
   constexpr operator ::Org::BouncyCastle::Crypto::IDigest*() noexcept;
 
-  /// @brief Method BlockUpdate, addr 0x3998058, size 0x140, virtual true, abstract: false, final false
+  /// @brief Method BlockUpdate, addr 0x3982870, size 0x140, virtual true, abstract: false, final false
   inline void BlockUpdate(::ArrayW<uint8_t> message, int32_t offset, int32_t len);
 
-  /// @brief Method ClearKey, addr 0x39985b8, size 0x48, virtual true, abstract: false, final false
+  /// @brief Method ClearKey, addr 0x3982dd0, size 0x48, virtual true, abstract: false, final false
   inline void ClearKey();
 
-  /// @brief Method ClearSalt, addr 0x3998600, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method ClearSalt, addr 0x3982e18, size 0x1c, virtual true, abstract: false, final false
   inline void ClearSalt();
 
-  /// @brief Method Compress, addr 0x3997ab4, size 0x5a4, virtual false, abstract: false, final false
+  /// @brief Method Compress, addr 0x39822cc, size 0x5a4, virtual false, abstract: false, final false
   inline void Compress(::ArrayW<uint8_t> message, int32_t messagePos);
 
-  /// @brief Method DoFinal, addr 0x3998198, size 0x14c, virtual true, abstract: false, final false
+  /// @brief Method DoFinal, addr 0x39829b0, size 0x14c, virtual true, abstract: false, final false
   inline int32_t DoFinal(::ArrayW<uint8_t> output, int32_t outOffset);
 
-  /// @brief Method G, addr 0x399834c, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method G, addr 0x3982b64, size 0x210, virtual false, abstract: false, final false
   inline void G(uint64_t m1, uint64_t m2, int32_t posA, int32_t posB, int32_t posC, int32_t posD);
 
-  /// @brief Method GetByteLength, addr 0x39985b0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetByteLength, addr 0x3982dc8, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetByteLength();
 
-  /// @brief Method GetDigestSize, addr 0x39985a8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetDigestSize, addr 0x3982dc0, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetDigestSize();
 
-  /// @brief Method Init, addr 0x39971dc, size 0x320, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x39819f4, size 0x320, virtual false, abstract: false, final false
   inline void Init();
 
-  /// @brief Method InitializeInternalState, addr 0x39978b0, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method InitializeInternalState, addr 0x39820c8, size 0x14c, virtual false, abstract: false, final false
   inline void InitializeInternalState();
 
   static inline ::Org::BouncyCastle::Crypto::Digests::Blake2bDigest* New_ctor();
@@ -115,13 +115,13 @@ public:
 
   static inline ::Org::BouncyCastle::Crypto::Digests::Blake2bDigest* New_ctor(::ArrayW<uint8_t> key, int32_t digestLength, ::ArrayW<uint8_t> salt, ::ArrayW<uint8_t> personalization);
 
-  /// @brief Method Reset, addr 0x39982e4, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x3982afc, size 0x68, virtual true, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method Rotr64, addr 0x399855c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Rotr64, addr 0x3982d74, size 0x8, virtual false, abstract: false, final false
   static inline uint64_t Rotr64(uint64_t x, int32_t rot);
 
-  /// @brief Method Update, addr 0x39979fc, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method Update, addr 0x3982214, size 0xb8, virtual true, abstract: false, final false
   inline void Update(uint8_t b);
 
   constexpr ::ArrayW<uint8_t> const& __cordl_internal_get_buffer() const;
@@ -196,26 +196,26 @@ public:
 
   constexpr void __cordl_internal_set_t1(uint64_t value);
 
-  /// @brief Method .ctor, addr 0x3996f88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39817a0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x39970a4, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39818bc, size 0x138, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::Digests::Blake2bDigest* digest);
 
-  /// @brief Method .ctor, addr 0x3996f90, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39817a8, size 0x114, virtual false, abstract: false, final false
   inline void _ctor(int32_t digestSize);
 
-  /// @brief Method .ctor, addr 0x39974fc, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3981d14, size 0x15c, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> key);
 
-  /// @brief Method .ctor, addr 0x3997658, size 0x258, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3981e70, size 0x258, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> key, int32_t digestLength, ::ArrayW<uint8_t> salt, ::ArrayW<uint8_t> personalization);
 
   static inline ::ArrayW<uint64_t> getStaticF_blake2b_IV();
 
   static inline ::System::Object* getStaticF_blake2b_sigma();
 
-  /// @brief Method get_AlgorithmName, addr 0x3998564, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_AlgorithmName, addr 0x3982d7c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_AlgorithmName();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::IDigest"

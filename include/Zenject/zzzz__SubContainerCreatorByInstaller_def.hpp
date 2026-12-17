@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Zenject/SubContainerCreatorByInstaller.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -59,7 +59,7 @@ public:
   /// @brief Convert operator to "::Zenject::ISubContainerCreator"
   constexpr operator ::Zenject::ISubContainerCreator*() noexcept;
 
-  /// @brief Method CreateSubContainer, addr 0x73654f4, size 0x18c, virtual true, abstract: false, final true
+  /// @brief Method CreateSubContainer, addr 0x734c77c, size 0x18c, virtual true, abstract: false, final true
   inline ::Zenject::DiContainer* CreateSubContainer(::System::Collections::Generic::List_1<::Zenject::TypeValuePair>* args, ::Zenject::InjectContext* context);
 
   static inline ::Zenject::SubContainerCreatorByInstaller* New_ctor(::Zenject::DiContainer* container, ::Zenject::SubContainerCreatorBindInfo* containerBindInfo, ::System::Type* installerType);
@@ -91,10 +91,10 @@ public:
 
   constexpr void __cordl_internal_set__installerType(::System::Type* value);
 
-  /// @brief Method .ctor, addr 0x7365454, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x734c6dc, size 0xa0, virtual false, abstract: false, final false
   inline void _ctor(::Zenject::DiContainer* container, ::Zenject::SubContainerCreatorBindInfo* containerBindInfo, ::System::Type* installerType);
 
-  /// @brief Method .ctor, addr 0x7365364, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x734c5ec, size 0xf0, virtual false, abstract: false, final false
   inline void _ctor(::Zenject::DiContainer* container, ::Zenject::SubContainerCreatorBindInfo* containerBindInfo, ::System::Type* installerType,
                     ::System::Collections::Generic::IEnumerable_1<::Zenject::TypeValuePair>* extraArgs);
 
@@ -116,7 +116,7 @@ public:
   SubContainerCreatorByInstaller(SubContainerCreatorByInstaller const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15620 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15618 };
 
   /// @brief Field _installerType, offset: 0x10, size: 0x8, def value: None
   ::System::Type* ____installerType;

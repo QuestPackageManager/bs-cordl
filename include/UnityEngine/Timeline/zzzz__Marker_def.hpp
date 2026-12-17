@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Timeline/Marker.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__ScriptableObject_def.hpp"
@@ -41,10 +41,10 @@ public:
 
   static inline ::UnityEngine::Timeline::Marker* New_ctor();
 
-  /// @brief Method OnInitialize, addr 0x6e2bdb8, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnInitialize, addr 0x6e13030, size 0x4, virtual true, abstract: false, final false
   inline void OnInitialize(::UnityEngine::Timeline::TrackAsset* aPent);
 
-  /// @brief Method UnityEngine.Timeline.IMarker.Initialize, addr 0x6e2bc60, size 0x158, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.Timeline.IMarker.Initialize, addr 0x6e12ed8, size 0x158, virtual true, abstract: false, final true
   inline void UnityEngine_Timeline_IMarker_Initialize(::UnityEngine::Timeline::TrackAsset* parentTrack);
 
   constexpr ::UnityW<::UnityEngine::Timeline::TrackAsset> const& __cordl_internal_get__parent_k__BackingField() const;
@@ -59,24 +59,24 @@ public:
 
   constexpr void __cordl_internal_set_m_Time(double_t value);
 
-  /// @brief Method .ctor, addr 0x6e2bdbc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e13034, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_parent, addr 0x6e2bbc8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_parent, addr 0x6e12e40, size 0x8, virtual true, abstract: false, final true
   inline ::UnityW<::UnityEngine::Timeline::TrackAsset> get_parent();
 
-  /// @brief Method get_time, addr 0x6e2bbd8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_time, addr 0x6e12e50, size 0x8, virtual true, abstract: false, final true
   inline double_t get_time();
 
   /// @brief Convert to "::UnityEngine::Timeline::IMarker"
   constexpr ::UnityEngine::Timeline::IMarker* i___UnityEngine__Timeline__IMarker() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_parent, addr 0x6e2bbd0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_parent, addr 0x6e12e48, size 0x8, virtual false, abstract: false, final false
   inline void set_parent(::UnityEngine::Timeline::TrackAsset* value);
 
-  /// @brief Method set_time, addr 0x6e2bbe0, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method set_time, addr 0x6e12e58, size 0x80, virtual true, abstract: false, final true
   inline void set_time(double_t value);
 
 protected:
@@ -94,7 +94,7 @@ public:
   Marker(Marker const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19361 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19359 };
 
   /// [SerializeField]
   /// [TimeField((UnityEngine.Timeline.TimeFieldAttribute::UseEditMode)1)]

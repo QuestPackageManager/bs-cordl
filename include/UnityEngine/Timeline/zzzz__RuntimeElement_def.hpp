@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Timeline/RuntimeElement.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -55,11 +55,11 @@ public:
 
   constexpr void __cordl_internal_set__intervalBit_k__BackingField(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6e2ac5c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e11ed4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_intervalBit, addr 0x6e2b614, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_intervalBit, addr 0x6e1288c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_intervalBit();
 
   /// @brief Method get_intervalEnd, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -75,7 +75,7 @@ public:
   inline void set_enable(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_intervalBit, addr 0x6e2b61c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_intervalBit, addr 0x6e12894, size 0x8, virtual false, abstract: false, final false
   inline void set_intervalBit(int32_t value);
 
 protected:
@@ -93,7 +93,7 @@ public:
   RuntimeElement(RuntimeElement const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19357 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19355 };
 
   /// [CompilerGenerated]
   /// @brief Field <intervalBit>k__BackingField, offset: 0x10, size: 0x4, def value: None

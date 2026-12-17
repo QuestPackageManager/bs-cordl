@@ -12,7 +12,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::OculusStudios::GraphQL::Client::QueryRequest::*)(::System::Action_1<::OculusStudios::GraphQL::Client::QueryRequest*>*)>(
     &::OculusStudios::GraphQL::Client::QueryRequest::add_performRequestCalled)> {
   constexpr static std::size_t size = 0xc0;
-  constexpr static std::size_t addrs = 0x637a6f8;
+  constexpr static std::size_t addrs = 0x6361964;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -27,7 +27,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::OculusStudios::GraphQL::Client::QueryRequest::*)(::System::Action_1<::OculusStudios::GraphQL::Client::QueryRequest*>*)>(
     &::OculusStudios::GraphQL::Client::QueryRequest::remove_performRequestCalled)> {
   constexpr static std::size_t size = 0xc0;
-  constexpr static std::size_t addrs = 0x637a7b8;
+  constexpr static std::size_t addrs = 0x6361a24;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -42,7 +42,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::OculusStudios::GraphQL::Client::QueryRequest::*)(::OculusStudios::GraphQL::Client::GraphQLQueryOperation*, bool)>(
     &::OculusStudios::GraphQL::Client::QueryRequest::_ctor)> {
   constexpr static std::size_t size = 0x7c;
-  constexpr static std::size_t addrs = 0x637a878;
+  constexpr static std::size_t addrs = 0x6361ae4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -56,7 +56,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::OculusStudios::GraphQL::Client::QueryRequest::*)()>(&::OculusStudios::GraphQL::Client::QueryRequest::PerformRequest)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x637a8f4;
+  constexpr static std::size_t addrs = 0x6361b60;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -69,7 +69,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::OculusStudios::GraphQL::Client::QueryRequest::*)()>(&::OculusStudios::GraphQL::Client::QueryRequest::SupportsClientMutationId)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x637a914;
+  constexpr static std::size_t addrs = 0x6361b80;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -83,7 +83,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::OculusStudios::GraphQL::ClientInterface::IGraphQLOperation* (::OculusStudios::GraphQL::Client::QueryRequest::*)()>(
     &::OculusStudios::GraphQL::Client::QueryRequest::GetCodeGenInfo)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x637a91c;
+  constexpr static std::size_t addrs = 0x6361b88;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(

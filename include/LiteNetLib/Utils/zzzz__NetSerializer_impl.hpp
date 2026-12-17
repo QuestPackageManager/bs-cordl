@@ -878,7 +878,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::LiteNetLib::Utils::NetSerializer_CustomType::*)()>(&::LiteNetLib::Utils::NetSerializer_CustomType::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x5cfbb94;
+  constexpr static std::size_t addrs = 0x5ce37b4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetSerializer_CustomType*>(), { ".ctor", {}, {} })));
@@ -888,7 +888,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::LiteNetLib::Utils
 template <typename T> inline ::LiteNetLib::Utils::NetSerializer_FastCall_1<T>* LiteNetLib::Utils::NetSerializer_CustomType::Get() {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::LiteNetLib::Utils::NetSerializer_CustomType*>(), 4 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::LiteNetLib::Utils::NetSerializer_FastCall_1<T>*>(this, ___internal_method);
 }
 inline void LiteNetLib::Utils::NetSerializer_CustomType::_ctor() {
@@ -903,7 +903,7 @@ constexpr ::LiteNetLib::Utils::NetSerializer_CustomType::NetSerializer_CustomTyp
 template <typename TProperty> template <typename T> inline ::LiteNetLib::Utils::NetSerializer_FastCall_1<T>* LiteNetLib::Utils::NetSerializer_CustomTypeStruct_1<TProperty>::Get() {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::LiteNetLib::Utils::NetSerializer_CustomTypeStruct_1<TProperty>*>(), 4 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::LiteNetLib::Utils::NetSerializer_FastCall_1<T>*>(this, ___internal_method);
 }
 template <typename TProperty> inline void LiteNetLib::Utils::NetSerializer_CustomTypeStruct_1<TProperty>::_ctor() {
@@ -936,7 +936,7 @@ template <typename TProperty> inline void LiteNetLib::Utils::NetSerializer_Custo
 template <typename TProperty> template <typename T> inline ::LiteNetLib::Utils::NetSerializer_FastCall_1<T>* LiteNetLib::Utils::NetSerializer_CustomTypeClass_1<TProperty>::Get() {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::LiteNetLib::Utils::NetSerializer_CustomTypeClass_1<TProperty>*>(), 4 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::LiteNetLib::Utils::NetSerializer_FastCall_1<T>*>(this, ___internal_method);
 }
 template <typename TProperty>
@@ -988,7 +988,7 @@ inline void LiteNetLib::Utils::NetSerializer_CustomTypeStatic_1<TProperty>::_cto
 template <typename TProperty> template <typename T> inline ::LiteNetLib::Utils::NetSerializer_FastCall_1<T>* LiteNetLib::Utils::NetSerializer_CustomTypeStatic_1<TProperty>::Get() {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::LiteNetLib::Utils::NetSerializer_CustomTypeStatic_1<TProperty>*>(), 4 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::LiteNetLib::Utils::NetSerializer_FastCall_1<T>*>(this, ___internal_method);
 }
 template <typename TProperty>
@@ -1004,7 +1004,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::LiteNetLib::Utils::NetSerializer::*)()>(&::LiteNetLib::Utils::NetSerializer::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5cfb5e8;
+  constexpr static std::size_t addrs = 0x5ce3208;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetSerializer*>(), { ".ctor", {}, {} })));
@@ -1016,7 +1016,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::LiteNetLib::Utils::NetSerializer::*)(int32_t)>(&::LiteNetLib::Utils::NetSerializer::_ctor)> {
   constexpr static std::size_t size = 0xa8;
-  constexpr static std::size_t addrs = 0x5cfb6f8;
+  constexpr static std::size_t addrs = 0x5ce3318;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetSerializer*>(), { ".ctor", {}, { ::i2c::type_of<int32_t>() } })));
@@ -1066,7 +1066,7 @@ template <typename T>
 inline void LiteNetLib::Utils::NetSerializer::RegisterNestedType() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetSerializer*>(), { "RegisterNestedType", { ::i2c::class_of<T>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method);
 }
 template <typename T>
@@ -1074,7 +1074,7 @@ template <typename T>
 inline void LiteNetLib::Utils::NetSerializer::RegisterNestedType(::System::Func_1<T>* constructor) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetSerializer*>(), { "RegisterNestedType", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Func_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, constructor);
 }
 template <typename T>
@@ -1084,7 +1084,7 @@ inline void LiteNetLib::Utils::NetSerializer::RegisterNestedType(::System::Actio
                                                                                                         { ::i2c::class_of<T>() },
                                                                                                         { ::i2c::type_of<::System::Action_2<::LiteNetLib::Utils::NetDataWriter*, T>*>(),
                                                                                                           ::i2c::type_of<::System::Func_2<::LiteNetLib::Utils::NetDataReader*, T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, writer, reader);
 }
 inline void LiteNetLib::Utils::NetSerializer::_ctor() {
@@ -1098,12 +1098,12 @@ inline void LiteNetLib::Utils::NetSerializer::_ctor(int32_t maxStringLength) {
 template <typename T> inline ::LiteNetLib::Utils::NetSerializer_ClassInfo_1<T>* LiteNetLib::Utils::NetSerializer::RegisterInternal() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetSerializer*>(), { "RegisterInternal", { ::i2c::class_of<T>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::LiteNetLib::Utils::NetSerializer_ClassInfo_1<T>*>(this, ___internal_method);
 }
 template <typename T> inline void LiteNetLib::Utils::NetSerializer::Register() {
   static auto* ___internal_method_base = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetSerializer*>(), { "Register", { ::i2c::class_of<T>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method);
 }
 template <typename T>
@@ -1111,7 +1111,7 @@ template <typename T>
 inline T LiteNetLib::Utils::NetSerializer::Deserialize(::LiteNetLib::Utils::NetDataReader* reader) {
   static auto* ___internal_method_base = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetSerializer*>(),
                                                                                               { "Deserialize", { ::i2c::class_of<T>() }, { ::i2c::type_of<::LiteNetLib::Utils::NetDataReader*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(this, ___internal_method, reader);
 }
 template <typename T>
@@ -1120,7 +1120,7 @@ inline bool LiteNetLib::Utils::NetSerializer::Deserialize(::LiteNetLib::Utils::N
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetSerializer*>(),
                                                            { "Deserialize", { ::i2c::class_of<T>() }, { ::i2c::type_of<::LiteNetLib::Utils::NetDataReader*>(), ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(this, ___internal_method, reader, target);
 }
 template <typename T>
@@ -1129,7 +1129,7 @@ inline void LiteNetLib::Utils::NetSerializer::Serialize(::LiteNetLib::Utils::Net
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetSerializer*>(),
                                                            { "Serialize", { ::i2c::class_of<T>() }, { ::i2c::type_of<::LiteNetLib::Utils::NetDataWriter*>(), ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, writer, obj);
 }
 template <typename T>
@@ -1137,7 +1137,7 @@ template <typename T>
 inline ::ArrayW<uint8_t> LiteNetLib::Utils::NetSerializer::Serialize(T obj) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetSerializer*>(), { "Serialize", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::ArrayW<uint8_t>>(this, ___internal_method, obj);
 }
 inline ::LiteNetLib::Utils::NetSerializer* LiteNetLib::Utils::NetSerializer::New_ctor() {

@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/MinMaxSlider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__BaseField_1_def.hpp"
 #include "UnityEngine/UIElements/zzzz__BindingId_def.hpp"
 #include "UnityEngine/UIElements/zzzz__UxmlFactory_2_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -89,7 +89,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::MinMaxSlider_UxmlFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x7220d94, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7208018, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -135,7 +135,7 @@ public:
   /// @brief Field m_MinValue, offset 0x98, size 0x8
   __declspec(property(get = __cordl_internal_get_m_MinValue, put = __cordl_internal_set_m_MinValue)) ::UnityEngine::UIElements::UxmlFloatAttributeDescription* m_MinValue;
 
-  /// @brief Method Init, addr 0x7220fac, size 0x1e0, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x7208230, size 0x1e0, virtual true, abstract: false, final false
   inline void Init(::UnityEngine::UIElements::VisualElement* ve, ::UnityEngine::UIElements::IUxmlAttributes* bag, ::UnityEngine::UIElements::CreationContext cc);
 
   static inline ::UnityEngine::UIElements::MinMaxSlider_UxmlTraits* New_ctor();
@@ -164,7 +164,7 @@ public:
 
   constexpr void __cordl_internal_set_m_MinValue(::UnityEngine::UIElements::UxmlFloatAttributeDescription* value);
 
-  /// @brief Method .ctor, addr 0x7220dfc, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7208080, size 0x1b0, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -381,72 +381,72 @@ public:
 
   __declspec(property(get = get_value, put = set_value)) ::UnityEngine::Vector2 value;
 
-  /// @brief Method ClampValues, addr 0x721dbe8, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method ClampValues, addr 0x7204e6c, size 0x38, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 ClampValues(::UnityEngine::Vector2 valueToClamp);
 
-  /// @brief Method ComputeValueFromDraggingThumb, addr 0x7220100, size 0x1a0, virtual false, abstract: false, final false
+  /// @brief Method ComputeValueFromDraggingThumb, addr 0x7207384, size 0x1a0, virtual false, abstract: false, final false
   inline void ComputeValueFromDraggingThumb(float_t dragElementStartPos, float_t dragElementEndPos);
 
-  /// @brief Method ComputeValueFromKey, addr 0x721fb0c, size 0x564, virtual false, abstract: false, final false
+  /// @brief Method ComputeValueFromKey, addr 0x7206d90, size 0x564, virtual false, abstract: false, final false
   inline void ComputeValueFromKey(bool leftDirection, bool isShift, ::UnityEngine::UIElements::MinMaxSlider_DragState moveState);
 
-  /// @brief Method ComputeValueFromPosition, addr 0x721f648, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method ComputeValueFromPosition, addr 0x72068cc, size 0xa4, virtual false, abstract: false, final false
   inline float_t ComputeValueFromPosition(float_t positionToConvert);
 
-  /// @brief Method GetNavigationState, addr 0x721f81c, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method GetNavigationState, addr 0x7206aa0, size 0xb8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::MinMaxSlider_DragState GetNavigationState();
 
   /// [EventInterest(new[] { typeof(UnityEngine.UIElements.GeometryChangedEvent) })]
-  /// @brief Method HandleEventBubbleUp, addr 0x721f6ec, size 0x130, virtual true, abstract: false, final false
+  /// @brief Method HandleEventBubbleUp, addr 0x7206970, size 0x130, virtual true, abstract: false, final false
   inline void HandleEventBubbleUp(::UnityEngine::UIElements::EventBase* evt);
 
   static inline ::UnityEngine::UIElements::MinMaxSlider* New_ctor();
 
   static inline ::UnityEngine::UIElements::MinMaxSlider* New_ctor(::StringW label, float_t minValue, float_t maxValue, float_t minLimit, float_t maxLimit);
 
-  /// @brief Method OnBlur, addr 0x721fa14, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method OnBlur, addr 0x7206c98, size 0x8, virtual false, abstract: false, final false
   inline void OnBlur(::UnityEngine::UIElements::BlurEvent* evt);
 
-  /// @brief Method OnFocusIn, addr 0x721f9e8, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method OnFocusIn, addr 0x7206c6c, size 0x2c, virtual false, abstract: false, final false
   inline void OnFocusIn(::UnityEngine::UIElements::FocusInEvent* evt);
 
-  /// @brief Method OnNavigationMove, addr 0x721fa40, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method OnNavigationMove, addr 0x7206cc4, size 0xcc, virtual false, abstract: false, final false
   inline void OnNavigationMove(::UnityEngine::UIElements::NavigationMoveEvent* evt);
 
-  /// @brief Method OnNavigationSubmit, addr 0x721fa1c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method OnNavigationSubmit, addr 0x7206ca0, size 0x24, virtual false, abstract: false, final false
   inline void OnNavigationSubmit(::UnityEngine::UIElements::NavigationSubmitEvent* evt);
 
-  /// @brief Method RegisterEditingCallbacks, addr 0x722064c, size 0x140, virtual true, abstract: false, final false
+  /// @brief Method RegisterEditingCallbacks, addr 0x72078d0, size 0x140, virtual true, abstract: false, final false
   inline void RegisterEditingCallbacks();
 
-  /// @brief Method SetNavigationState, addr 0x721f8d4, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method SetNavigationState, addr 0x7206b58, size 0x114, virtual false, abstract: false, final false
   inline void SetNavigationState(::UnityEngine::UIElements::MinMaxSlider_DragState newState);
 
-  /// @brief Method SetSliderValueFromClick, addr 0x72202a0, size 0x3a8, virtual false, abstract: false, final false
+  /// @brief Method SetSliderValueFromClick, addr 0x7207524, size 0x3a8, virtual false, abstract: false, final false
   inline void SetSliderValueFromClick();
 
-  /// @brief Method SetSliderValueFromDrag, addr 0x7220070, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method SetSliderValueFromDrag, addr 0x72072f4, size 0x90, virtual false, abstract: false, final false
   inline void SetSliderValueFromDrag();
 
-  /// @brief Method SetValueWithoutNotify, addr 0x721deac, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method SetValueWithoutNotify, addr 0x7205130, size 0x98, virtual true, abstract: false, final false
   inline void SetValueWithoutNotify(::UnityEngine::Vector2 newValue);
 
-  /// @brief Method SliderLerpUnclamped, addr 0x721f638, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method SliderLerpUnclamped, addr 0x72068bc, size 0x10, virtual false, abstract: false, final false
   inline float_t SliderLerpUnclamped(float_t a, float_t b, float_t interpolant);
 
-  /// @brief Method SliderNormalizeValue, addr 0x721f628, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method SliderNormalizeValue, addr 0x72068ac, size 0x10, virtual false, abstract: false, final false
   inline float_t SliderNormalizeValue(float_t currentValue, float_t lowerValue, float_t higherValue);
 
-  /// @brief Method UnregisterEditingCallbacks, addr 0x722078c, size 0x140, virtual true, abstract: false, final false
+  /// @brief Method UnregisterEditingCallbacks, addr 0x7207a10, size 0x140, virtual true, abstract: false, final false
   inline void UnregisterEditingCallbacks();
 
-  /// @brief Method UpdateDragElementPosition, addr 0x721df44, size 0xa4c, virtual false, abstract: false, final false
+  /// @brief Method UpdateDragElementPosition, addr 0x72051c8, size 0xa4c, virtual false, abstract: false, final false
   inline void UpdateDragElementPosition();
 
-  /// @brief Method UpdateDragElementPosition, addr 0x721f57c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method UpdateDragElementPosition, addr 0x7206800, size 0xac, virtual false, abstract: false, final false
   inline void UpdateDragElementPosition(::UnityEngine::UIElements::GeometryChangedEvent* evt);
 
-  /// @brief Method UpdateMixedValueContent, addr 0x7220648, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method UpdateMixedValueContent, addr 0x72078cc, size 0x4, virtual true, abstract: false, final false
   inline void UpdateMixedValueContent();
 
   constexpr ::UnityEngine::UIElements::ClampedDragger_1<float_t>* const& __cordl_internal_get__clampedDragger_k__BackingField() const;
@@ -503,10 +503,10 @@ public:
 
   constexpr void __cordl_internal_set_m_ValueStartPos(::UnityEngine::Vector2 value);
 
-  /// @brief Method .ctor, addr 0x721ed50, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7205fd4, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x721ed70, size 0x80c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7205ff4, size 0x80c, virtual false, abstract: false, final false
   inline void _ctor(::StringW label, float_t minValue, float_t maxValue, float_t minLimit, float_t maxLimit);
 
   static inline ::StringW getStaticF_draggerUssClassName();
@@ -536,37 +536,37 @@ public:
   static inline ::StringW getStaticF_ussClassName();
 
   /// [CompilerGenerated]
-  /// @brief Method get_clampedDragger, addr 0x721da38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_clampedDragger, addr 0x7204cbc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::ClampedDragger_1<float_t>* get_clampedDragger();
 
   /// [CompilerGenerated]
-  /// @brief Method get_dragElement, addr 0x721da08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_dragElement, addr 0x7204c8c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::VisualElement* get_dragElement();
 
   /// [CompilerGenerated]
-  /// @brief Method get_dragMaxThumb, addr 0x721da28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_dragMaxThumb, addr 0x7204cac, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::VisualElement* get_dragMaxThumb();
 
   /// [CompilerGenerated]
-  /// @brief Method get_dragMinThumb, addr 0x721da18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_dragMinThumb, addr 0x7204c9c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::VisualElement* get_dragMinThumb();
 
-  /// @brief Method get_highLimit, addr 0x721e9f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_highLimit, addr 0x7205c7c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_highLimit();
 
-  /// @brief Method get_lowLimit, addr 0x721ea00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lowLimit, addr 0x7205c84, size 0x8, virtual false, abstract: false, final false
   inline float_t get_lowLimit();
 
-  /// @brief Method get_maxValue, addr 0x721dc20, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_maxValue, addr 0x7204ea4, size 0x20, virtual false, abstract: false, final false
   inline float_t get_maxValue();
 
-  /// @brief Method get_minValue, addr 0x721da48, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_minValue, addr 0x7204ccc, size 0x10, virtual false, abstract: false, final false
   inline float_t get_minValue();
 
-  /// @brief Method get_range, addr 0x721e990, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method get_range, addr 0x7205c14, size 0x68, virtual false, abstract: false, final false
   inline float_t get_range();
 
-  /// @brief Method get_value, addr 0x721ddd4, size 0x48, virtual true, abstract: false, final false
+  /// @brief Method get_value, addr 0x7205058, size 0x48, virtual true, abstract: false, final false
   inline ::UnityEngine::Vector2 get_value();
 
   static inline void setStaticF_draggerUssClassName(::StringW value);
@@ -596,34 +596,34 @@ public:
   static inline void setStaticF_ussClassName(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_clampedDragger, addr 0x721da40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_clampedDragger, addr 0x7204cc4, size 0x8, virtual false, abstract: false, final false
   inline void set_clampedDragger(::UnityEngine::UIElements::ClampedDragger_1<float_t>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_dragElement, addr 0x721da10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_dragElement, addr 0x7204c94, size 0x8, virtual false, abstract: false, final false
   inline void set_dragElement(::UnityEngine::UIElements::VisualElement* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_dragMaxThumb, addr 0x721da30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_dragMaxThumb, addr 0x7204cb4, size 0x8, virtual false, abstract: false, final false
   inline void set_dragMaxThumb(::UnityEngine::UIElements::VisualElement* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_dragMinThumb, addr 0x721da20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_dragMinThumb, addr 0x7204ca4, size 0x8, virtual false, abstract: false, final false
   inline void set_dragMinThumb(::UnityEngine::UIElements::VisualElement* value);
 
-  /// @brief Method set_highLimit, addr 0x721ebac, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method set_highLimit, addr 0x7205e30, size 0x1a4, virtual false, abstract: false, final false
   inline void set_highLimit(float_t value);
 
-  /// @brief Method set_lowLimit, addr 0x721ea08, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method set_lowLimit, addr 0x7205c8c, size 0x1a4, virtual false, abstract: false, final false
   inline void set_lowLimit(float_t value);
 
-  /// @brief Method set_maxValue, addr 0x721dc40, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method set_maxValue, addr 0x7204ec4, size 0x194, virtual false, abstract: false, final false
   inline void set_maxValue(float_t value);
 
-  /// @brief Method set_minValue, addr 0x721da58, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method set_minValue, addr 0x7204cdc, size 0x190, virtual false, abstract: false, final false
   inline void set_minValue(float_t value);
 
-  /// @brief Method set_value, addr 0x721de1c, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method set_value, addr 0x72050a0, size 0x90, virtual true, abstract: false, final false
   inline void set_value(::UnityEngine::Vector2 value);
 
 protected:

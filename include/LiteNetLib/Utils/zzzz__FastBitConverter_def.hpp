@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "LiteNetLib/Utils/FastBitConverter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -100,7 +100,7 @@ private:
 
 public:
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20637 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20635 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };
@@ -179,7 +179,7 @@ private:
 
 public:
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20638 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20636 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -201,37 +201,37 @@ public:
 
   using ConverterHelperFloat = ::LiteNetLib::Utils::FastBitConverter_ConverterHelperFloat;
 
-  /// @brief Method GetBytes, addr 0x5cf8ea4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetBytes, addr 0x5ce0ac4, size 0x8, virtual false, abstract: false, final false
   static inline void GetBytes(::ArrayW<uint8_t> bytes, int32_t startIndex, double_t value);
 
-  /// @brief Method GetBytes, addr 0x5cf8eac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetBytes, addr 0x5ce0acc, size 0x8, virtual false, abstract: false, final false
   static inline void GetBytes(::ArrayW<uint8_t> bytes, int32_t startIndex, float_t value);
 
-  /// @brief Method GetBytes, addr 0x5cf8eb4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetBytes, addr 0x5ce0ad4, size 0x4, virtual false, abstract: false, final false
   static inline void GetBytes(::ArrayW<uint8_t> bytes, int32_t startIndex, int16_t value);
 
-  /// @brief Method GetBytes, addr 0x5cf3950, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetBytes, addr 0x5cdb570, size 0x4, virtual false, abstract: false, final false
   static inline void GetBytes(::ArrayW<uint8_t> bytes, int32_t startIndex, int32_t value);
 
-  /// @brief Method GetBytes, addr 0x5cefc10, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetBytes, addr 0x5cd7830, size 0x4, virtual false, abstract: false, final false
   static inline void GetBytes(::ArrayW<uint8_t> bytes, int32_t startIndex, int64_t value);
 
-  /// @brief Method GetBytes, addr 0x5cf350c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetBytes, addr 0x5cdb12c, size 0x4, virtual false, abstract: false, final false
   static inline void GetBytes(::ArrayW<uint8_t> bytes, int32_t startIndex, uint16_t value);
 
-  /// @brief Method GetBytes, addr 0x5cf8eb8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetBytes, addr 0x5ce0ad8, size 0x4, virtual false, abstract: false, final false
   static inline void GetBytes(::ArrayW<uint8_t> bytes, int32_t startIndex, uint32_t value);
 
-  /// @brief Method GetBytes, addr 0x5cf8ebc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetBytes, addr 0x5ce0adc, size 0x4, virtual false, abstract: false, final false
   static inline void GetBytes(::ArrayW<uint8_t> bytes, int32_t startIndex, uint64_t value);
 
-  /// @brief Method WriteLittleEndian, addr 0x5cf8e5c, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method WriteLittleEndian, addr 0x5ce0a7c, size 0x48, virtual false, abstract: false, final false
   static inline void WriteLittleEndian(::ArrayW<uint8_t> buffer, int32_t offset, int16_t data);
 
-  /// @brief Method WriteLittleEndian, addr 0x5cf8ddc, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method WriteLittleEndian, addr 0x5ce09fc, size 0x80, virtual false, abstract: false, final false
   static inline void WriteLittleEndian(::ArrayW<uint8_t> buffer, int32_t offset, int32_t data);
 
-  /// @brief Method WriteLittleEndian, addr 0x5cf8cec, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method WriteLittleEndian, addr 0x5ce090c, size 0xf0, virtual false, abstract: false, final false
   static inline void WriteLittleEndian(::ArrayW<uint8_t> buffer, int32_t offset, uint64_t data);
 
 protected:
@@ -249,7 +249,7 @@ public:
   FastBitConverter(FastBitConverter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20639 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20637 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

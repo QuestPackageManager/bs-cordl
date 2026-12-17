@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Audio/ChannelBuffer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Span_1_def.hpp"
@@ -34,22 +34,22 @@ public:
 
   __declspec(property(get = get_frameCount)) int32_t frameCount;
 
-  /// @brief Method Clear, addr 0x6ee834c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x6ecf5c4, size 0x50, virtual false, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method .ctor, addr 0x6ee839c, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ecf614, size 0xb8, virtual false, abstract: false, final false
   inline void _ctor(::System::Span_1<float_t> buffer, int32_t channels);
 
-  /// @brief Method get_Item, addr 0x6ee82fc, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x6ecf574, size 0x28, virtual false, abstract: false, final false
   inline float_t get_Item(int32_t channel, int32_t frame);
 
-  /// @brief Method get_channelCount, addr 0x6ee82ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_channelCount, addr 0x6ecf564, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_channelCount();
 
-  /// @brief Method get_frameCount, addr 0x6ee82f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_frameCount, addr 0x6ecf56c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_frameCount();
 
-  /// @brief Method set_Item, addr 0x6ee8324, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method set_Item, addr 0x6ecf59c, size 0x28, virtual false, abstract: false, final false
   inline void set_Item(int32_t channel, int32_t frame, float_t value);
 
   // Ctor Parameters []
@@ -61,7 +61,7 @@ public:
   constexpr ChannelBuffer(::System::Span_1<float_t> Buffer, int32_t m_ChannelCount, int32_t m_FrameCount) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20396 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20394 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };

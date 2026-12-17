@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/StyleVariable.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__StyleValueHandle_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(StyleVariable)
@@ -30,10 +30,10 @@ namespace UnityEngine::UIElements {
 struct CORDL_TYPE StyleVariable {
 public:
   // Declarations
-  /// @brief Method GetHashCode, addr 0x71580ec, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x713f370, size 0x78, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method .ctor, addr 0x71580e0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x713f364, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW name, ::UnityEngine::UIElements::StyleSheet* sheet, ::ArrayW<::UnityEngine::UIElements::StyleValueHandle> handles);
 
   // Ctor Parameters []

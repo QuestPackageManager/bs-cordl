@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/InvalidDataContractException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Exception_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(InvalidDataContractException)
 namespace System::Runtime::Serialization {
 class SerializationInfo;
@@ -33,13 +33,13 @@ public:
 
   static inline ::System::Runtime::Serialization::InvalidDataContractException* New_ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x65bcb30, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65a3da8, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x65bcbf4, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65a3e6c, size 0x84, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x65bcb88, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65a3e00, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
 protected:
@@ -57,7 +57,7 @@ public:
   InvalidDataContractException(InvalidDataContractException const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16473 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16471 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

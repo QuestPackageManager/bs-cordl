@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/X509/X509CertificateParser.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X509CertificateParser)
 namespace Org::BouncyCastle::Asn1::X509 {
@@ -54,30 +54,30 @@ public:
   /// @brief Field sDataObjectCount, offset 0x18, size 0x4
   __declspec(property(get = __cordl_internal_get_sDataObjectCount, put = __cordl_internal_set_sDataObjectCount)) int32_t sDataObjectCount;
 
-  /// @brief Method CreateX509Certificate, addr 0x38fa848, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method CreateX509Certificate, addr 0x38e5060, size 0x5c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::X509::X509Certificate* CreateX509Certificate(::Org::BouncyCastle::Asn1::X509::X509CertificateStructure* c);
 
-  /// @brief Method GetCertificate, addr 0x38fa6b4, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method GetCertificate, addr 0x38e4ecc, size 0xe8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::X509Certificate* GetCertificate();
 
   static inline ::Org::BouncyCastle::X509::X509CertificateParser* New_ctor();
 
-  /// @brief Method ReadCertificate, addr 0x38fa918, size 0x2e4, virtual false, abstract: false, final false
+  /// @brief Method ReadCertificate, addr 0x38e5130, size 0x2e4, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::X509Certificate* ReadCertificate(::System::IO::Stream* inStream);
 
-  /// @brief Method ReadCertificate, addr 0x38fa8a4, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method ReadCertificate, addr 0x38e50bc, size 0x74, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::X509Certificate* ReadCertificate(::ArrayW<uint8_t> input);
 
-  /// @brief Method ReadCertificates, addr 0x38fac70, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method ReadCertificates, addr 0x38e5488, size 0x118, virtual false, abstract: false, final false
   inline ::System::Collections::ICollection* ReadCertificates(::System::IO::Stream* inStream);
 
-  /// @brief Method ReadCertificates, addr 0x38fabfc, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method ReadCertificates, addr 0x38e5414, size 0x74, virtual false, abstract: false, final false
   inline ::System::Collections::ICollection* ReadCertificates(::ArrayW<uint8_t> input);
 
-  /// @brief Method ReadDerCertificate, addr 0x38fa490, size 0x224, virtual false, abstract: false, final false
+  /// @brief Method ReadDerCertificate, addr 0x38e4ca8, size 0x224, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::X509Certificate* ReadDerCertificate(::Org::BouncyCastle::Asn1::Asn1InputStream* dIn);
 
-  /// @brief Method ReadPemCertificate, addr 0x38fa79c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method ReadPemCertificate, addr 0x38e4fb4, size 0xac, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::X509Certificate* ReadPemCertificate(::System::IO::Stream* inStream);
 
   constexpr ::System::IO::Stream* const& __cordl_internal_get_currentStream() const;
@@ -98,7 +98,7 @@ public:
 
   constexpr void __cordl_internal_set_sDataObjectCount(int32_t value);
 
-  /// @brief Method .ctor, addr 0x38fae1c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38e5634, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Org::BouncyCastle::X509::PemParser* getStaticF_PemCertParser();

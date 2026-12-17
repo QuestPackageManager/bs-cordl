@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MakeRunPackFileCommand.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapDifficulty_def.hpp"
 #include "GlobalNamespace/zzzz__MakeRunsongFileBaseCommand_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(MakeRunPackFileCommand)
 namespace GlobalNamespace {
@@ -58,7 +58,7 @@ public:
 
   static inline ::GlobalNamespace::MakeRunPackFileCommand___c__DisplayClass5_0* New_ctor();
 
-  /// @brief Method <TryGetLevelsToPlay>b__0, addr 0x358a880, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method <TryGetLevelsToPlay>b__0, addr 0x3575098, size 0xa8, virtual false, abstract: false, final false
   inline bool _TryGetLevelsToPlay_b__0(::GlobalNamespace::BeatmapLevel* beatmapLevel);
 
   constexpr ::GlobalNamespace::MakeRunPackFileCommand* const& __cordl_internal_get___4__this() const;
@@ -79,7 +79,7 @@ public:
 
   constexpr void __cordl_internal_set_difficulty(::GlobalNamespace::BeatmapDifficulty value);
 
-  /// @brief Method .ctor, addr 0x358a7c8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3574fe0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -97,7 +97,7 @@ public:
   MakeRunPackFileCommand___c__DisplayClass5_0(MakeRunPackFileCommand___c__DisplayClass5_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19788 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19786 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::GlobalNamespace::MakeRunPackFileCommand* _____4__this;
@@ -139,7 +139,7 @@ public:
 
   static inline ::GlobalNamespace::MakeRunPackFileCommand* New_ctor();
 
-  /// @brief Method TryGetLevelsToPlay, addr 0x358a1a4, size 0x624, virtual true, abstract: false, final false
+  /// @brief Method TryGetLevelsToPlay, addr 0x35749bc, size 0x624, virtual true, abstract: false, final false
   inline bool TryGetLevelsToPlay(int32_t desiredNumberOfLevels, ::StringW characteristic, ::GlobalNamespace::BeatmapDifficulty difficulty,
                                  ::by_ref<::System::Collections::Generic::List_1<::GlobalNamespace::ConsoleMessage>*> messages,
                                  ::by_ref<::System::Collections::Generic::List_1<::GlobalNamespace::BeatmapLevel*>*> levelsToPlay);
@@ -150,13 +150,13 @@ public:
 
   constexpr void __cordl_internal_set__packId(::GlobalNamespace::RequiredArgument_1<::StringW>* value);
 
-  /// @brief Method .ctor, addr 0x358a7cc, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3574fe4, size 0xb4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_commandName, addr 0x358a11c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_commandName, addr 0x3574934, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_commandName();
 
-  /// @brief Method get_description, addr 0x358a160, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_description, addr 0x3574978, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_description();
 
 protected:
@@ -174,7 +174,7 @@ public:
   MakeRunPackFileCommand(MakeRunPackFileCommand const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19789 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19787 };
 
   /// @brief Field _packId, offset: 0x70, size: 0x8, def value: None
   ::GlobalNamespace::RequiredArgument_1<::StringW>* ____packId;

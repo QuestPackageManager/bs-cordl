@@ -1,14 +1,14 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Bcpg/OpenPgp/PgpSignatureGenerator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Bcpg/zzzz__HashAlgorithmTag_def.hpp"
 #include "Org/BouncyCastle/Bcpg/zzzz__PublicKeyAlgorithmTag_def.hpp"
 #include "Org/BouncyCastle/Bcpg/zzzz__SignatureSubpacket_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PgpSignatureGenerator)
 namespace Org::BouncyCastle::Bcpg::OpenPgp {
@@ -94,56 +94,56 @@ public:
   /// @brief Field unhashed, offset 0x38, size 0x8
   __declspec(property(get = __cordl_internal_get_unhashed, put = __cordl_internal_set_unhashed)) ::ArrayW<::Org::BouncyCastle::Bcpg::SignatureSubpacket*> unhashed;
 
-  /// @brief Method Generate, addr 0x384f774, size 0x82c, virtual false, abstract: false, final false
+  /// @brief Method Generate, addr 0x3839f8c, size 0x82c, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Bcpg::OpenPgp::PgpSignature* Generate();
 
-  /// @brief Method GenerateCertification, addr 0x3844bc0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GenerateCertification, addr 0x382f3d8, size 0x44, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Bcpg::OpenPgp::PgpSignature* GenerateCertification(::StringW id, ::Org::BouncyCastle::Bcpg::OpenPgp::PgpPublicKey* pubKey);
 
-  /// @brief Method GenerateCertification, addr 0x3850798, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method GenerateCertification, addr 0x383afb0, size 0x30, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Bcpg::OpenPgp::PgpSignature* GenerateCertification(::Org::BouncyCastle::Bcpg::OpenPgp::PgpPublicKey* masterKey, ::Org::BouncyCastle::Bcpg::OpenPgp::PgpPublicKey* pubKey);
 
-  /// @brief Method GenerateCertification, addr 0x38507c8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method GenerateCertification, addr 0x383afe0, size 0x18, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Bcpg::OpenPgp::PgpSignature* GenerateCertification(::Org::BouncyCastle::Bcpg::OpenPgp::PgpPublicKey* pubKey);
 
-  /// @brief Method GenerateCertification, addr 0x38505c8, size 0x1d0, virtual false, abstract: false, final false
+  /// @brief Method GenerateCertification, addr 0x383ade0, size 0x1d0, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Bcpg::OpenPgp::PgpSignature* GenerateCertification(::Org::BouncyCastle::Bcpg::OpenPgp::PgpUserAttributeSubpacketVector* userAttributes,
                                                                                  ::Org::BouncyCastle::Bcpg::OpenPgp::PgpPublicKey* pubKey);
 
-  /// @brief Method GenerateOnePassVersion, addr 0x384f6ac, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method GenerateOnePassVersion, addr 0x3839ec4, size 0xc8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Bcpg::OpenPgp::PgpOnePassSignature* GenerateOnePassVersion(bool isNested);
 
-  /// @brief Method GetEncodedPublicKey, addr 0x38507e0, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method GetEncodedPublicKey, addr 0x383aff8, size 0xfc, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetEncodedPublicKey(::Org::BouncyCastle::Bcpg::OpenPgp::PgpPublicKey* pubKey);
 
-  /// @brief Method InitSign, addr 0x3844ab0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method InitSign, addr 0x382f2c8, size 0x8, virtual false, abstract: false, final false
   inline void InitSign(int32_t sigType, ::Org::BouncyCastle::Bcpg::OpenPgp::PgpPrivateKey* key);
 
-  /// @brief Method InitSign, addr 0x384f0ac, size 0x26c, virtual false, abstract: false, final false
+  /// @brief Method InitSign, addr 0x38398c4, size 0x26c, virtual false, abstract: false, final false
   inline void InitSign(int32_t sigType, ::Org::BouncyCastle::Bcpg::OpenPgp::PgpPrivateKey* key, ::Org::BouncyCastle::Security::SecureRandom* random);
 
   static inline ::Org::BouncyCastle::Bcpg::OpenPgp::PgpSignatureGenerator* New_ctor(::Org::BouncyCastle::Bcpg::PublicKeyAlgorithmTag keyAlgorithm,
                                                                                     ::Org::BouncyCastle::Bcpg::HashAlgorithmTag hashAlgorithm);
 
-  /// @brief Method SetHashedSubpackets, addr 0x3844ab8, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method SetHashedSubpackets, addr 0x382f2d0, size 0x84, virtual false, abstract: false, final false
   inline void SetHashedSubpackets(::Org::BouncyCastle::Bcpg::OpenPgp::PgpSignatureSubpacketVector* hashedPackets);
 
-  /// @brief Method SetUnhashedSubpackets, addr 0x3844b3c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method SetUnhashedSubpackets, addr 0x382f354, size 0x84, virtual false, abstract: false, final false
   inline void SetUnhashedSubpackets(::Org::BouncyCastle::Bcpg::OpenPgp::PgpSignatureSubpacketVector* unhashedPackets);
 
-  /// @brief Method Update, addr 0x384f500, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x3839d18, size 0x1ac, virtual false, abstract: false, final false
   inline void Update(::ArrayW<uint8_t> b, int32_t off, int32_t len);
 
-  /// @brief Method Update, addr 0x384f4e8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x3839d00, size 0x18, virtual false, abstract: false, final false
   inline void Update(/* [ParamArray] */ ::ArrayW<uint8_t> b);
 
-  /// @brief Method Update, addr 0x384f318, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x3839b30, size 0x14, virtual false, abstract: false, final false
   inline void Update(uint8_t b);
 
-  /// @brief Method UpdateWithIdData, addr 0x38504e0, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method UpdateWithIdData, addr 0x383acf8, size 0xe8, virtual false, abstract: false, final false
   inline void UpdateWithIdData(int32_t header, ::ArrayW<uint8_t> idBytes);
 
-  /// @brief Method UpdateWithPublicKey, addr 0x3850410, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method UpdateWithPublicKey, addr 0x383ac28, size 0xd0, virtual false, abstract: false, final false
   inline void UpdateWithPublicKey(::Org::BouncyCastle::Bcpg::OpenPgp::PgpPublicKey* key);
 
   constexpr ::Org::BouncyCastle::Crypto::IDigest* const& __cordl_internal_get_dig() const;
@@ -200,25 +200,25 @@ public:
 
   constexpr void __cordl_internal_set_unhashed(::ArrayW<::Org::BouncyCastle::Bcpg::SignatureSubpacket*> value);
 
-  /// @brief Method .ctor, addr 0x38449a4, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x382f1bc, size 0x10c, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Bcpg::PublicKeyAlgorithmTag keyAlgorithm, ::Org::BouncyCastle::Bcpg::HashAlgorithmTag hashAlgorithm);
 
-  /// @brief Method doCanonicalUpdateByte, addr 0x384f32c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method doCanonicalUpdateByte, addr 0x3839b44, size 0x64, virtual false, abstract: false, final false
   inline void doCanonicalUpdateByte(uint8_t b);
 
-  /// @brief Method doUpdateByte, addr 0x384f390, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method doUpdateByte, addr 0x3839ba8, size 0x138, virtual false, abstract: false, final false
   inline void doUpdateByte(uint8_t b);
 
-  /// @brief Method doUpdateCRLF, addr 0x384f4c8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method doUpdateCRLF, addr 0x3839ce0, size 0x20, virtual false, abstract: false, final false
   inline void doUpdateCRLF();
 
   static inline ::ArrayW<::Org::BouncyCastle::Bcpg::SignatureSubpacket*> getStaticF_EmptySignatureSubpackets();
 
-  /// @brief Method insertSubpacket, addr 0x384fff0, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method insertSubpacket, addr 0x383a808, size 0xbc, virtual false, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Bcpg::SignatureSubpacket*> insertSubpacket(::ArrayW<::Org::BouncyCastle::Bcpg::SignatureSubpacket*> packets,
                                                                                   ::Org::BouncyCastle::Bcpg::SignatureSubpacket* subpacket);
 
-  /// @brief Method packetPresent, addr 0x384ffa0, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method packetPresent, addr 0x383a7b8, size 0x50, virtual false, abstract: false, final false
   inline bool packetPresent(::ArrayW<::Org::BouncyCastle::Bcpg::SignatureSubpacket*> packets, ::Org::BouncyCastle::Bcpg::SignatureSubpacketTag type);
 
   static inline void setStaticF_EmptySignatureSubpackets(::ArrayW<::Org::BouncyCastle::Bcpg::SignatureSubpacket*> value);

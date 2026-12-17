@@ -15,7 +15,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::Audio::ProcessorHeader*, ::UnityEngine::Audio::ControlHeader*)>(
     &::UnityEngine::Audio::ScriptableProcessorBindings::QueueProcessorDispose)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x6ee8d88;
+  constexpr static std::size_t addrs = 0x6ed0000;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -31,7 +31,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::UnityEngine::Audio::ControlHeader*, ::by_ref<::Unity::Audio::Handle const>, void*, int32_t, int32_t, int64_t)>(
     &::UnityEngine::Audio::ScriptableProcessorBindings::AddDataToProcessorHandle)> {
   constexpr static std::size_t size = 0x74;
-  constexpr static std::size_t addrs = 0x6ee8cf0;
+  constexpr static std::size_t addrs = 0x6ecff68;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -50,7 +50,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::UnityEngine::Audio::AvailableData_ProcessorInstance_Element* (*)(::by_ref<::UnityEngine::Audio::RealtimeAccess const>, ::by_ref<::Unity::Audio::Handle const>)>(
         &::UnityEngine::Audio::ScriptableProcessorBindings::GetAvailableDataForRealtime)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x6ee9a68;
+  constexpr static std::size_t addrs = 0x6ed0ce0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -68,7 +68,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::UnityEngine::Audio::AvailableData_ProcessorInstance_Element* (*)(::UnityEngine::Audio::ControlHeader*, ::by_ref<::Unity::Audio::Handle const>)>(
         &::UnityEngine::Audio::ScriptableProcessorBindings::GetAvailableDataForControl)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x6ee8c1c;
+  constexpr static std::size_t addrs = 0x6ecfe94;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -84,7 +84,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::by_ref<::UnityEngine::Audio::RealtimeAccess const>, ::by_ref<::Unity::Audio::Handle const>, void*, int32_t, int32_t, int64_t)>(
     &::UnityEngine::Audio::ScriptableProcessorBindings::ReturnDataFromProcessor)> {
   constexpr static std::size_t size = 0x74;
-  constexpr static std::size_t addrs = 0x6ee97a0;
+  constexpr static std::size_t addrs = 0x6ed0a18;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -102,7 +102,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::by_ref<::Unity::Audio::Handle const>, ::by_ref<::UnityEngine::Audio::RealtimeContext const>)>(
     &::UnityEngine::Audio::ScriptableProcessorBindings::ValidateCanProcess)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x6ee9c08;
+  constexpr static std::size_t addrs = 0x6ed0e80;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -118,7 +118,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::Unity::Audio::Handle, ::UnityEngine::Audio::ControlHeader*)>(
     &::UnityEngine::Audio::ScriptableProcessorBindings::CheckProcessorExists)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x6ee85f4;
+  constexpr static std::size_t addrs = 0x6ecf86c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -133,7 +133,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::Unity::Audio::Handle, ::UnityEngine::Audio::ControlHeader*, ::by_ref<::UnityEngine::AudioConfiguration const>)>(
     &::UnityEngine::Audio::ScriptableProcessorBindings::PerformRecursiveConfigure)> {
   constexpr static std::size_t size = 0x58;
-  constexpr static std::size_t addrs = 0x6ee87f8;
+  constexpr static std::size_t addrs = 0x6ecfa70;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Audio::ScriptableProcessorBindings*>(),
@@ -150,7 +150,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::Unity::Audio::Handle, ::UnityEngine::Audio::ControlHeader*)>(
     &::UnityEngine::Audio::ScriptableProcessorBindings::PerformRecursiveUpdate)> {
   constexpr static std::size_t size = 0x50;
-  constexpr static std::size_t addrs = 0x6ee891c;
+  constexpr static std::size_t addrs = 0x6ecfb94;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -164,7 +164,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::UnityEngine::Audio::ControlHeader*)>(&::UnityEngine::Audio::ScriptableProcessorBindings::IsSystemWideReconfiguring)> {
   constexpr static std::size_t size = 0x3c;
-  constexpr static std::size_t addrs = 0x6ee888c;
+  constexpr static std::size_t addrs = 0x6ecfb04;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Audio::ScriptableProcessorBindings*>(),
@@ -179,7 +179,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::UnityEngine::Audio::ProcessorInstance_Response (*)(::UnityEngine::Audio::ProcessorHeader*, ::UnityEngine::Audio::ControlHeader*, ::UnityEngine::Audio::ProcessorInstance_Message*)>(
         &::UnityEngine::Audio::ScriptableProcessorBindings::SendMessageToProcessor)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x6eeaa34;
+  constexpr static std::size_t addrs = 0x6ed1cac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -197,7 +197,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Audio::ProcessorInstance_Response (*)(void*, void*, void*)>(
     &::UnityEngine::Audio::ScriptableProcessorBindings::SendMessageToProcessorInternal)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x6eeaa88;
+  constexpr static std::size_t addrs = 0x6ed1d00;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -211,7 +211,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::Unity::Audio::Handle, void*)>(&::UnityEngine::Audio::ScriptableProcessorBindings::PerformRecursiveUpdateInternal)> {
   constexpr static std::size_t size = 0x50;
-  constexpr static std::size_t addrs = 0x6eea9a8;
+  constexpr static std::size_t addrs = 0x6ed1c20;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -225,7 +225,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(void*)>(&::UnityEngine::Audio::ScriptableProcessorBindings::IsSystemWideReconfiguringInternal)> {
   constexpr static std::size_t size = 0x3c;
-  constexpr static std::size_t addrs = 0x6eea9f8;
+  constexpr static std::size_t addrs = 0x6ed1c70;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -239,7 +239,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::Unity::Audio::Handle, void*, ::by_ref<::UnityEngine::AudioConfiguration const>)>(
     &::UnityEngine::Audio::ScriptableProcessorBindings::PerformRecursiveConfigureInternal)> {
   constexpr static std::size_t size = 0x58;
-  constexpr static std::size_t addrs = 0x6eea950;
+  constexpr static std::size_t addrs = 0x6ed1bc8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -255,7 +255,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::by_ref<::Unity::Audio::Handle const>, void*)>(&::UnityEngine::Audio::ScriptableProcessorBindings::ValidateCanProcessInternal)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x6eea8b8;
+  constexpr static std::size_t addrs = 0x6ed1b30;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -269,7 +269,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(void*, void*)>(&::UnityEngine::Audio::ScriptableProcessorBindings::QueueProcessorDisposeInternal)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x6eea704;
+  constexpr static std::size_t addrs = 0x6ed197c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Audio::ScriptableProcessorBindings*>(),
@@ -283,7 +283,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void* (*)(void*, ::by_ref<::Unity::Audio::Handle const>)>(
     &::UnityEngine::Audio::ScriptableProcessorBindings::GetRealtimeDataElementListForProcessorInternal)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x6eea7bc;
+  constexpr static std::size_t addrs = 0x6ed1a34;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -298,7 +298,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void* (*)(void*, ::by_ref<::Unity::Audio::Handle const>)>(
     &::UnityEngine::Audio::ScriptableProcessorBindings::GetControlDataElementListForProcessorInternal)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x6eea800;
+  constexpr static std::size_t addrs = 0x6ed1a78;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -313,7 +313,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(void*, ::by_ref<::Unity::Audio::Handle const>, void*, int32_t, int32_t, int64_t)>(
     &::UnityEngine::Audio::ScriptableProcessorBindings::ReturnDataFromProcessorInternal)> {
   constexpr static std::size_t size = 0x74;
-  constexpr static std::size_t addrs = 0x6eea844;
+  constexpr static std::size_t addrs = 0x6ed1abc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -331,7 +331,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(void*, ::by_ref<::Unity::Audio::Handle const>, void*, int32_t, int32_t, int64_t)>(
     &::UnityEngine::Audio::ScriptableProcessorBindings::AddDataToProcessorHandleInternal)> {
   constexpr static std::size_t size = 0x74;
-  constexpr static std::size_t addrs = 0x6eea748;
+  constexpr static std::size_t addrs = 0x6ed19c0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -348,7 +348,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::Unity::Audio::Handle, void*)>(&::UnityEngine::Audio::ScriptableProcessorBindings::CheckProcessorExistsInternal)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x6eea8fc;
+  constexpr static std::size_t addrs = 0x6ed1b74;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -362,7 +362,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::UnityEngine::Audio::ScriptableProcessorBindings::ThrowScriptingExceptionForTest)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x6eeabb8;
+  constexpr static std::size_t addrs = 0x6ed1e30;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -376,7 +376,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::by_ref<::Unity::Audio::Handle const>, void*)>(
     &::UnityEngine::Audio::ScriptableProcessorBindings::PerformRecursiveUpdateInternal_Injected)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x6eeaadc;
+  constexpr static std::size_t addrs = 0x6ed1d54;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -391,7 +391,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::by_ref<::Unity::Audio::Handle const>, void*, ::by_ref<::UnityEngine::AudioConfiguration const>)>(
     &::UnityEngine::Audio::ScriptableProcessorBindings::PerformRecursiveConfigureInternal_Injected)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x6eeab20;
+  constexpr static std::size_t addrs = 0x6ed1d98;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -409,7 +409,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::by_ref<::Unity::Audio::Handle const>, void*)>(
     &::UnityEngine::Audio::ScriptableProcessorBindings::CheckProcessorExistsInternal_Injected)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x6eeab74;
+  constexpr static std::size_t addrs = 0x6ed1dec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

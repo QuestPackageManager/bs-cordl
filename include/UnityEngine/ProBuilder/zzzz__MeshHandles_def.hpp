@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/MeshHandles.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(MeshHandles)
 namespace System::Collections::Generic {
@@ -75,13 +75,13 @@ public:
 
   static inline ::UnityEngine::ProBuilder::MeshHandles___c* New_ctor();
 
-  /// @brief Method <CreateFaceMeshFromFaces>b__10_0, addr 0x6b1d1d4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method <CreateFaceMeshFromFaces>b__10_0, addr 0x6b0444c, size 0x18, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<int32_t>* _CreateFaceMeshFromFaces_b__10_0(::UnityEngine::ProBuilder::Face* x);
 
-  /// @brief Method <CreateFaceMesh>b__9_0, addr 0x6b1d1bc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method <CreateFaceMesh>b__9_0, addr 0x6b04434, size 0x18, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<int32_t>* _CreateFaceMesh_b__9_0(::UnityEngine::ProBuilder::Face* x);
 
-  /// @brief Method .ctor, addr 0x6b1d1b8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b04430, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::ProBuilder::MeshHandles___c* getStaticF___9();
@@ -111,7 +111,7 @@ public:
   MeshHandles___c(MeshHandles___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17313 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17311 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -155,40 +155,40 @@ public:
   /// @brief Field s_Vector4List, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_Vector4List, put = setStaticF_s_Vector4List)) ::System::Collections::Generic::List_1<::UnityEngine::Vector4>* s_Vector4List;
 
-  /// @brief Method CreateEdgeBillboardMesh, addr 0x6b129e8, size 0x8d8, virtual false, abstract: false, final false
+  /// @brief Method CreateEdgeBillboardMesh, addr 0x6af9c60, size 0x8d8, virtual false, abstract: false, final false
   static inline void CreateEdgeBillboardMesh(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::UnityEngine::Mesh* target);
 
-  /// @brief Method CreateEdgeBillboardMesh, addr 0x6b132c0, size 0xbc8, virtual false, abstract: false, final false
+  /// @brief Method CreateEdgeBillboardMesh, addr 0x6afa538, size 0xbc8, virtual false, abstract: false, final false
   static inline void CreateEdgeBillboardMesh(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::UnityEngine::Mesh* target,
                                              ::System::Collections::Generic::ICollection_1<::UnityEngine::ProBuilder::Edge>* edges);
 
-  /// @brief Method CreateEdgeMesh, addr 0x6b10b78, size 0x40c, virtual false, abstract: false, final false
+  /// @brief Method CreateEdgeMesh, addr 0x6af7df0, size 0x40c, virtual false, abstract: false, final false
   static inline void CreateEdgeMesh(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::UnityEngine::Mesh* target);
 
-  /// @brief Method CreateEdgeMesh, addr 0x6b10f84, size 0x2e4, virtual false, abstract: false, final false
+  /// @brief Method CreateEdgeMesh, addr 0x6af81fc, size 0x2e4, virtual false, abstract: false, final false
   static inline void CreateEdgeMesh(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::UnityEngine::Mesh* target, ::ArrayW<::UnityEngine::ProBuilder::Edge> edges);
 
-  /// @brief Method CreateFaceMesh, addr 0x6b108a8, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method CreateFaceMesh, addr 0x6af7b20, size 0x170, virtual false, abstract: false, final false
   static inline void CreateFaceMesh(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::UnityEngine::Mesh* target);
 
-  /// @brief Method CreateFaceMeshFromFaces, addr 0x6b10a18, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method CreateFaceMeshFromFaces, addr 0x6af7c90, size 0x160, virtual false, abstract: false, final false
   static inline void CreateFaceMeshFromFaces(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::System::Collections::Generic::IList_1<::UnityEngine::ProBuilder::Face*>* faces,
                                              ::UnityEngine::Mesh* target);
 
-  /// @brief Method CreatePointBillboardMesh, addr 0x6b116d0, size 0x9d0, virtual false, abstract: false, final false
+  /// @brief Method CreatePointBillboardMesh, addr 0x6af8948, size 0x9d0, virtual false, abstract: false, final false
   static inline void CreatePointBillboardMesh(::System::Collections::Generic::IList_1<::UnityEngine::Vector3>* positions, ::System::Collections::Generic::IList_1<int32_t>* indexes,
                                               ::UnityEngine::Mesh* target);
 
-  /// @brief Method CreatePointBillboardMesh, addr 0x6b120a0, size 0x948, virtual false, abstract: false, final false
+  /// @brief Method CreatePointBillboardMesh, addr 0x6af9318, size 0x948, virtual false, abstract: false, final false
   static inline void CreatePointBillboardMesh(::System::Collections::Generic::IList_1<::UnityEngine::Vector3>* positions, ::UnityEngine::Mesh* target);
 
-  /// @brief Method CreatePointMesh, addr 0x6b1151c, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method CreatePointMesh, addr 0x6af8794, size 0x1b4, virtual false, abstract: false, final false
   static inline void CreatePointMesh(::ArrayW<::UnityEngine::Vector3> positions, ::System::Collections::Generic::IList_1<int32_t>* indexes, ::UnityEngine::Mesh* target);
 
-  /// @brief Method CreateVertexMesh, addr 0x6b11268, size 0x1d0, virtual false, abstract: false, final false
+  /// @brief Method CreateVertexMesh, addr 0x6af84e0, size 0x1d0, virtual false, abstract: false, final false
   static inline void CreateVertexMesh(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::UnityEngine::Mesh* target);
 
-  /// @brief Method CreateVertexMesh, addr 0x6b11438, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method CreateVertexMesh, addr 0x6af86b0, size 0xe4, virtual false, abstract: false, final false
   static inline void CreateVertexMesh(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::UnityEngine::Mesh* target, ::System::Collections::Generic::IList_1<int32_t>* indexes);
 
   static inline ::UnityEngine::Vector2 getStaticF_k_Billboard0();
@@ -242,7 +242,7 @@ public:
   MeshHandles(MeshHandles const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17314 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17312 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

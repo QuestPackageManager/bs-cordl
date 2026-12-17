@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MockPlatformEntitlement.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__EntitlementStatus_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MockPlatformEntitlement)
 namespace GlobalNamespace {
 struct EntitlementStatus;
@@ -34,7 +34,7 @@ public:
 
   __declspec(property(get = get_status)) ::GlobalNamespace::EntitlementStatus status;
 
-  /// @brief Method GetIt, addr 0x39acb3c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GetIt, addr 0x3997354, size 0xc, virtual false, abstract: false, final false
   inline void GetIt();
 
   static inline ::GlobalNamespace::MockPlatformEntitlement* New_ctor(::StringW id, ::GlobalNamespace::EntitlementStatus status);
@@ -51,13 +51,13 @@ public:
 
   constexpr void __cordl_internal_set__status(::GlobalNamespace::EntitlementStatus value);
 
-  /// @brief Method .ctor, addr 0x39ac32c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3996b44, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW id, ::GlobalNamespace::EntitlementStatus status);
 
-  /// @brief Method get_id, addr 0x39ae564, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_id, addr 0x3998d7c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_id();
 
-  /// @brief Method get_status, addr 0x39ae56c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_status, addr 0x3998d84, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::EntitlementStatus get_status();
 
 protected:
@@ -75,7 +75,7 @@ public:
   MockPlatformEntitlement(MockPlatformEntitlement const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14225 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14223 };
 
   /// [SerializeField]
   /// @brief Field _id, offset: 0x10, size: 0x8, def value: None

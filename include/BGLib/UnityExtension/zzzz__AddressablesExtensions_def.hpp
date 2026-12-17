@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "BGLib/UnityExtension/AddressablesExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/ResourceManagement/AsyncOperations/zzzz__AsyncOperationHandle_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(AddressablesExtensions)
 namespace BGLib::UnityExtension {
 template <typename T> class AddressablesExtensions___c__DisplayClass4_0_1;
@@ -98,7 +98,7 @@ public:
   AddressablesExtensions___c__DisplayClass4_0_1(AddressablesExtensions___c__DisplayClass4_0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21423 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21421 };
 
   /// @brief Field asyncOperationHandle, offset: 0x10, size: 0x18, def value: None
   ::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle_1<T> ___asyncOperationHandle;
@@ -159,7 +159,7 @@ public:
   AddressablesExtensions(AddressablesExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21424 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21422 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

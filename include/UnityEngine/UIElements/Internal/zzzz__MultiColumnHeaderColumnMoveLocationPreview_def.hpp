@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Internal/MultiColumnHeaderColumnMoveLocationPreview.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__VisualElement_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MultiColumnHeaderColumnMoveLocationPreview)
 // Forward declare root types
 namespace UnityEngine::UIElements::Internal {
@@ -28,7 +28,7 @@ public:
 
   static inline ::UnityEngine::UIElements::Internal::MultiColumnHeaderColumnMoveLocationPreview* New_ctor();
 
-  /// @brief Method .ctor, addr 0x72106b4, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71f7938, size 0x100, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::StringW getStaticF_ussClassName();

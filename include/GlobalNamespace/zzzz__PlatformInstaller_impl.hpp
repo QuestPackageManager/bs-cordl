@@ -14,10 +14,10 @@
 template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformInstaller_Arguments::*)(
-    bool, ::OSCE::Analytics::AnalyticsManager*, ::OculusStudios::Platform::Core::IPlatform*, ::GlobalNamespace::MockPlatformAdditionalContentModelInitialDataSO*, uint64_t,
+    bool, ::OSCE::Analytics::AnalyticsManager*, ::OculusStudios::Platform::Core::IPlatform*, bool, ::GlobalNamespace::MockPlatformAdditionalContentModelInitialDataSO*, uint64_t,
     ::BeatSaber::GraphQL::GraphQLClientProviderInstallerSO*)>(&::GlobalNamespace::PlatformInstaller_Arguments::_ctor)> {
-  constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x3a30bf4;
+  constexpr static std::size_t size = 0x18;
+  constexpr static std::size_t addrs = 0x3a1b414;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -25,7 +25,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::
                                                 { ".ctor",
                                                   {},
                                                   { ::i2c::type_of<bool>(), ::i2c::type_of<::OSCE::Analytics::AnalyticsManager*>(), ::i2c::type_of<::OculusStudios::Platform::Core::IPlatform*>(),
-                                                    ::i2c::type_of<::GlobalNamespace::MockPlatformAdditionalContentModelInitialDataSO*>(), ::i2c::type_of<uint64_t>(),
+                                                    ::i2c::type_of<bool>(), ::i2c::type_of<::GlobalNamespace::MockPlatformAdditionalContentModelInitialDataSO*>(), ::i2c::type_of<uint64_t>(),
                                                     ::i2c::type_of<::BeatSaber::GraphQL::GraphQLClientProviderInstallerSO*>() } })));
     return ___internal_method;
   }
@@ -65,6 +65,18 @@ constexpr ::OculusStudios::Platform::Core::IPlatform* const& GlobalNamespace::Pl
 constexpr void GlobalNamespace::PlatformInstaller_Arguments::__cordl_internal_set_platform(::OculusStudios::Platform::Core::IPlatform* value) {
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
   this->___platform = value;
+}
+constexpr bool& GlobalNamespace::PlatformInstaller_Arguments::__cordl_internal_get_isPlatformPersisted() {
+  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
+  return this->___isPlatformPersisted;
+}
+constexpr bool const& GlobalNamespace::PlatformInstaller_Arguments::__cordl_internal_get_isPlatformPersisted() const {
+  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
+  return this->___isPlatformPersisted;
+}
+constexpr void GlobalNamespace::PlatformInstaller_Arguments::__cordl_internal_set_isPlatformPersisted(bool value) {
+  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
+  this->___isPlatformPersisted = value;
 }
 constexpr ::UnityW<::GlobalNamespace::MockPlatformAdditionalContentModelInitialDataSO>&
 GlobalNamespace::PlatformInstaller_Arguments::__cordl_internal_get_mockPlatformAdditionalContentModelInitialData() {
@@ -106,6 +118,7 @@ constexpr void GlobalNamespace::PlatformInstaller_Arguments::__cordl_internal_se
   this->___graphQLClientProviderInstaller = value;
 }
 inline void GlobalNamespace::PlatformInstaller_Arguments::_ctor(bool useMock, ::OSCE::Analytics::AnalyticsManager* analyticsManager, ::OculusStudios::Platform::Core::IPlatform* platform,
+                                                                bool isPlatformPersisted,
                                                                 ::GlobalNamespace::MockPlatformAdditionalContentModelInitialDataSO* mockPlatformAdditionalContentModelInitialData, uint64_t graphAppId,
                                                                 ::BeatSaber::GraphQL::GraphQLClientProviderInstallerSO* graphQLClientProviderInstaller) {
   static auto* ___internal_method = THROW_UNLESS(
@@ -113,17 +126,17 @@ inline void GlobalNamespace::PlatformInstaller_Arguments::_ctor(bool useMock, ::
                                               { ".ctor",
                                                 {},
                                                 { ::i2c::type_of<bool>(), ::i2c::type_of<::OSCE::Analytics::AnalyticsManager*>(), ::i2c::type_of<::OculusStudios::Platform::Core::IPlatform*>(),
-                                                  ::i2c::type_of<::GlobalNamespace::MockPlatformAdditionalContentModelInitialDataSO*>(), ::i2c::type_of<uint64_t>(),
+                                                  ::i2c::type_of<bool>(), ::i2c::type_of<::GlobalNamespace::MockPlatformAdditionalContentModelInitialDataSO*>(), ::i2c::type_of<uint64_t>(),
                                                   ::i2c::type_of<::BeatSaber::GraphQL::GraphQLClientProviderInstallerSO*>() } })));
-  return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, useMock, analyticsManager, platform, mockPlatformAdditionalContentModelInitialData, graphAppId,
+  return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, useMock, analyticsManager, platform, isPlatformPersisted, mockPlatformAdditionalContentModelInitialData, graphAppId,
                                                    graphQLClientProviderInstaller);
 }
 inline ::GlobalNamespace::PlatformInstaller_Arguments*
 GlobalNamespace::PlatformInstaller_Arguments::New_ctor(bool useMock, ::OSCE::Analytics::AnalyticsManager* analyticsManager, ::OculusStudios::Platform::Core::IPlatform* platform,
-                                                       ::GlobalNamespace::MockPlatformAdditionalContentModelInitialDataSO* mockPlatformAdditionalContentModelInitialData, uint64_t graphAppId,
-                                                       ::BeatSaber::GraphQL::GraphQLClientProviderInstallerSO* graphQLClientProviderInstaller) {
-  return THROW_UNLESS(::i2c::no_logger{}, ::i2c::new_ctor<::GlobalNamespace::PlatformInstaller_Arguments*>(useMock, analyticsManager, platform, mockPlatformAdditionalContentModelInitialData,
-                                                                                                           graphAppId, graphQLClientProviderInstaller));
+                                                       bool isPlatformPersisted, ::GlobalNamespace::MockPlatformAdditionalContentModelInitialDataSO* mockPlatformAdditionalContentModelInitialData,
+                                                       uint64_t graphAppId, ::BeatSaber::GraphQL::GraphQLClientProviderInstallerSO* graphQLClientProviderInstaller) {
+  return THROW_UNLESS(::i2c::no_logger{}, ::i2c::new_ctor<::GlobalNamespace::PlatformInstaller_Arguments*>(useMock, analyticsManager, platform, isPlatformPersisted,
+                                                                                                           mockPlatformAdditionalContentModelInitialData, graphAppId, graphQLClientProviderInstaller));
 }
 // Ctor Parameters []
 constexpr ::GlobalNamespace::PlatformInstaller_Arguments::PlatformInstaller_Arguments() {}
@@ -132,7 +145,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformInstaller::*)(::GlobalNamespace::PlatformInstaller_Arguments*)>(&::GlobalNamespace::PlatformInstaller::_ctor)> {
   constexpr static std::size_t size = 0x50;
-  constexpr static std::size_t addrs = 0x3a30438;
+  constexpr static std::size_t addrs = 0x3a1ac08;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -144,8 +157,8 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::
 template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformInstaller::*)()>(&::GlobalNamespace::PlatformInstaller::InstallBindings)> {
-  constexpr static std::size_t size = 0x3fc;
-  constexpr static std::size_t addrs = 0x3a30488;
+  constexpr static std::size_t size = 0x44c;
+  constexpr static std::size_t addrs = 0x3a1ac58;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -158,7 +171,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformInstaller::*)()>(&::GlobalNamespace::PlatformInstaller::BindAnalyticsModel)> {
   constexpr static std::size_t size = 0xdc;
-  constexpr static std::size_t addrs = 0x3a30884;
+  constexpr static std::size_t addrs = 0x3a1b0a4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformInstaller*>(), { "BindAnalyticsModel", {}, {} })));
@@ -170,7 +183,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformInstaller::*)()>(&::GlobalNamespace::PlatformInstaller::BindBeatmapDataAssetFileModel)> {
   constexpr static std::size_t size = 0xa8;
-  constexpr static std::size_t addrs = 0x3a309f4;
+  constexpr static std::size_t addrs = 0x3a1b214;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformInstaller*>(), { "BindBeatmapDataAssetFileModel", {}, {} })));
@@ -182,7 +195,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformInstaller::*)()>(&::GlobalNamespace::PlatformInstaller::BindAdditionalContentModel)> {
   constexpr static std::size_t size = 0x94;
-  constexpr static std::size_t addrs = 0x3a30960;
+  constexpr static std::size_t addrs = 0x3a1b180;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformInstaller*>(), { "BindAdditionalContentModel", {}, {} })));
@@ -194,7 +207,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformInstaller::*)()>(&::GlobalNamespace::PlatformInstaller::BindMockPlatformAdditionalContentModel)> {
   constexpr static std::size_t size = 0xd0;
-  constexpr static std::size_t addrs = 0x3a30a9c;
+  constexpr static std::size_t addrs = 0x3a1b2bc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -208,7 +221,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::BeatSaber::Analytics::Gameplay::GameplayEventsDispatcher* (
     ::GlobalNamespace::PlatformInstaller::*)(::BeatSaber::FeatureFlags::IFeatureFlagService*)>(&::GlobalNamespace::PlatformInstaller::_InstallBindings_b__3_0)> {
   constexpr static std::size_t size = 0x88;
-  constexpr static std::size_t addrs = 0x3a30b6c;
+  constexpr static std::size_t addrs = 0x3a1b38c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformInstaller*>(),

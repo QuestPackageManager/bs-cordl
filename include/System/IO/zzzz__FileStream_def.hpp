@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "System/IO/FileStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__FileAccess_def.hpp"
 #include "System/IO/zzzz__Stream_def.hpp"
 #include "System/zzzz__MulticastDelegate_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(FileStream)
 namespace Microsoft::Win32::SafeHandles {
@@ -82,18 +82,18 @@ namespace System::IO {
 class CORDL_TYPE FileStream_ReadDelegate : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x6071ddc, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x6059048, size 0x74, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count, ::System::AsyncCallback* callback, ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x6071fd4, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x6059240, size 0x24, virtual true, abstract: false, final false
   inline int32_t EndInvoke(::System::IAsyncResult* result);
 
-  /// @brief Method Invoke, addr 0x60737e4, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x605aa50, size 0x14, virtual true, abstract: false, final false
   inline int32_t Invoke(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
   static inline ::System::IO::FileStream_ReadDelegate* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x6071d5c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6058fc8, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -126,18 +126,18 @@ namespace System::IO {
 class CORDL_TYPE FileStream_WriteDelegate : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x6072a00, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x6059c6c, size 0x74, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count, ::System::AsyncCallback* callback, ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x6072be8, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x6059e54, size 0xc, virtual true, abstract: false, final false
   inline void EndInvoke(::System::IAsyncResult* result);
 
-  /// @brief Method Invoke, addr 0x60737f8, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x605aa64, size 0x14, virtual true, abstract: false, final false
   inline void Invoke(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
   static inline ::System::IO::FileStream_WriteDelegate* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x6072980, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6059bec, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -240,49 +240,49 @@ public:
   /// @brief Field safeHandle, offset 0x38, size 0x8
   __declspec(property(get = __cordl_internal_get_safeHandle, put = __cordl_internal_set_safeHandle)) ::Microsoft::Win32::SafeHandles::SafeFileHandle* safeHandle;
 
-  /// @brief Method BeginRead, addr 0x6071ac0, size 0x29c, virtual true, abstract: false, final false
+  /// @brief Method BeginRead, addr 0x6058d2c, size 0x29c, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginRead(::ArrayW<uint8_t> array, int32_t offset, int32_t numBytes, ::System::AsyncCallback* userCallback, ::System::Object* stateObject);
 
-  /// @brief Method BeginWrite, addr 0x60725d4, size 0x2dc, virtual true, abstract: false, final false
+  /// @brief Method BeginWrite, addr 0x6059840, size 0x2dc, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginWrite(::ArrayW<uint8_t> array, int32_t offset, int32_t numBytes, ::System::AsyncCallback* userCallback, ::System::Object* stateObject);
 
-  /// @brief Method Dispose, addr 0x607326c, size 0x338, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x605a4d8, size 0x338, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method EndRead, addr 0x6071e50, size 0x184, virtual true, abstract: false, final false
+  /// @brief Method EndRead, addr 0x60590bc, size 0x184, virtual true, abstract: false, final false
   inline int32_t EndRead(::System::IAsyncResult* asyncResult);
 
-  /// @brief Method EndWrite, addr 0x6072a74, size 0x174, virtual true, abstract: false, final false
+  /// @brief Method EndWrite, addr 0x6059ce0, size 0x174, virtual true, abstract: false, final false
   inline void EndWrite(::System::IAsyncResult* asyncResult);
 
-  /// @brief Method ExposeHandle, addr 0x6070b24, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method ExposeHandle, addr 0x6057d90, size 0x28, virtual false, abstract: false, final false
   inline void ExposeHandle();
 
-  /// @brief Method Finalize, addr 0x6073218, size 0x54, virtual true, abstract: false, final false
+  /// @brief Method Finalize, addr 0x605a484, size 0x54, virtual true, abstract: false, final false
   inline void Finalize();
 
-  /// @brief Method Flush, addr 0x60731b0, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method Flush, addr 0x605a41c, size 0x68, virtual true, abstract: false, final false
   inline void Flush();
 
-  /// @brief Method FlushAsync, addr 0x60735a8, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method FlushAsync, addr 0x605a814, size 0x68, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task* FlushAsync(::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method FlushBuffer, addr 0x60711b0, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method FlushBuffer, addr 0x605841c, size 0x1a4, virtual false, abstract: false, final false
   inline void FlushBuffer();
 
-  /// @brief Method FlushBufferIfDirty, addr 0x6070e3c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method FlushBufferIfDirty, addr 0x60580a8, size 0x10, virtual false, abstract: false, final false
   inline void FlushBufferIfDirty();
 
-  /// @brief Method GetSecureFileName, addr 0x606fd5c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method GetSecureFileName, addr 0x6056fc8, size 0x88, virtual false, abstract: false, final false
   inline ::StringW GetSecureFileName(::StringW filename);
 
-  /// @brief Method GetSecureFileName, addr 0x606fbb4, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method GetSecureFileName, addr 0x6056e20, size 0xb0, virtual false, abstract: false, final false
   inline ::StringW GetSecureFileName(::StringW filename, bool full);
 
-  /// @brief Method Init, addr 0x606eb90, size 0x2a8, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x6055dfc, size 0x2a8, virtual false, abstract: false, final false
   inline void Init(::Microsoft::Win32::SafeHandles::SafeFileHandle* safeHandle, ::System::IO::FileAccess access, bool ownsHandle, int32_t bufferSize, bool isAsync, bool isConsoleWrapper);
 
-  /// @brief Method InitBuffer, addr 0x6070890, size 0x294, virtual false, abstract: false, final false
+  /// @brief Method InitBuffer, addr 0x6057afc, size 0x294, virtual false, abstract: false, final false
   inline void InitBuffer(int32_t size, bool isZeroSize);
 
   /// @brief [Obsolete("Use FileStream(SafeFileHandle handle, FileAccess access, int bufferSize) instead")]
@@ -307,46 +307,46 @@ public:
 
   static inline ::System::IO::FileStream* New_ctor(::StringW path, ::System::IO::FileMode mode, ::System::IO::FileAccess access, ::System::IO::FileShare share, int32_t bufferSize, bool useAsync);
 
-  /// @brief Method Read, addr 0x607172c, size 0x244, virtual true, abstract: false, final false
+  /// @brief Method Read, addr 0x6058998, size 0x244, virtual true, abstract: false, final false
   inline int32_t Read(::ArrayW<uint8_t> array, int32_t offset, int32_t count);
 
-  /// @brief Method ReadAsync, addr 0x6073610, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method ReadAsync, addr 0x605a87c, size 0x4, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<int32_t>* ReadAsync(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count, ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method ReadByte, addr 0x6071354, size 0x138, virtual true, abstract: false, final false
+  /// @brief Method ReadByte, addr 0x60585c0, size 0x138, virtual true, abstract: false, final false
   inline int32_t ReadByte();
 
-  /// @brief Method ReadData, addr 0x607148c, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method ReadData, addr 0x60586f8, size 0x124, virtual false, abstract: false, final false
   inline int32_t ReadData(::System::Runtime::InteropServices::SafeHandle* safeHandle, ::ArrayW<uint8_t> buf, int32_t offset, int32_t count);
 
-  /// @brief Method ReadInternal, addr 0x6071970, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method ReadInternal, addr 0x6058bdc, size 0xa0, virtual false, abstract: false, final false
   inline int32_t ReadInternal(::ArrayW<uint8_t> dest, int32_t offset, int32_t count);
 
-  /// @brief Method ReadSegment, addr 0x6071a10, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method ReadSegment, addr 0x6058c7c, size 0xb0, virtual false, abstract: false, final false
   inline int32_t ReadSegment(::ArrayW<uint8_t> dest, int32_t dest_offset, int32_t count);
 
-  /// @brief Method RefillBuffer, addr 0x60715b0, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method RefillBuffer, addr 0x605881c, size 0x30, virtual false, abstract: false, final false
   inline void RefillBuffer();
 
-  /// @brief Method Seek, addr 0x6072bf4, size 0x264, virtual true, abstract: false, final false
+  /// @brief Method Seek, addr 0x6059e60, size 0x264, virtual true, abstract: false, final false
   inline int64_t Seek(int64_t offset, ::System::IO::SeekOrigin origin);
 
-  /// @brief Method SetLength, addr 0x6072e58, size 0x210, virtual true, abstract: false, final false
+  /// @brief Method SetLength, addr 0x605a0c4, size 0x210, virtual true, abstract: false, final false
   inline void SetLength(int64_t value);
 
-  /// @brief Method Write, addr 0x6071ff8, size 0x21c, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x6059264, size 0x21c, virtual true, abstract: false, final false
   inline void Write(::ArrayW<uint8_t> array, int32_t offset, int32_t count);
 
-  /// @brief Method WriteAsync, addr 0x6073614, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method WriteAsync, addr 0x605a880, size 0x4, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task* WriteAsync(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count, ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method WriteByte, addr 0x60715e0, size 0x14c, virtual true, abstract: false, final false
+  /// @brief Method WriteByte, addr 0x605884c, size 0x14c, virtual true, abstract: false, final false
   inline void WriteByte(uint8_t value);
 
-  /// @brief Method WriteInternal, addr 0x6072214, size 0x1e8, virtual false, abstract: false, final false
+  /// @brief Method WriteInternal, addr 0x6059480, size 0x1e8, virtual false, abstract: false, final false
   inline void WriteInternal(::ArrayW<uint8_t> src, int32_t offset, int32_t count);
 
-  /// @brief Method WriteSegment, addr 0x607255c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method WriteSegment, addr 0x60597c8, size 0x78, virtual false, abstract: false, final false
   inline int32_t WriteSegment(::ArrayW<uint8_t> src, int32_t src_offset, int32_t count);
 
   constexpr ::System::IO::FileAccess const& __cordl_internal_get_access() const;
@@ -440,63 +440,63 @@ public:
   constexpr void __cordl_internal_set_safeHandle(::Microsoft::Win32::SafeHandles::SafeFileHandle* value);
 
   /// [Obsolete("Use FileStream(SafeFileHandle handle, FileAccess access, int bufferSize) instead")]
-  /// @brief Method .ctor, addr 0x606e9f4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6055c60, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr handle, ::System::IO::FileAccess access, bool ownsHandle, int32_t bufferSize);
 
-  /// @brief Method .ctor, addr 0x606ea00, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6055c6c, size 0x190, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr handle, ::System::IO::FileAccess access, bool ownsHandle, int32_t bufferSize, bool isAsync, bool isConsoleWrapper);
 
-  /// @brief Method .ctor, addr 0x606ee38, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60560a4, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor(::StringW path, ::System::IO::FileMode mode, ::System::IO::FileAccess access);
 
-  /// @brief Method .ctor, addr 0x606ee7c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60560e8, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::StringW path, ::System::IO::FileMode mode, ::System::IO::FileAccess access, ::System::IO::FileShare share);
 
-  /// @brief Method .ctor, addr 0x606f570, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60567dc, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::StringW path, ::System::IO::FileMode mode, ::System::IO::FileAccess access, ::System::IO::FileShare share, int32_t bufferSize);
 
-  /// @brief Method .ctor, addr 0x606eea0, size 0x6d0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x605610c, size 0x6d0, virtual false, abstract: false, final false
   inline void _ctor(::StringW path, ::System::IO::FileMode mode, ::System::IO::FileAccess access, ::System::IO::FileShare share, int32_t bufferSize, bool anonymous, ::System::IO::FileOptions options);
 
-  /// @brief Method .ctor, addr 0x606ee64, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60560d0, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::StringW path, ::System::IO::FileMode mode, ::System::IO::FileAccess access, ::System::IO::FileShare share, int32_t bufferSize, bool isAsync, bool anonymous);
 
-  /// @brief Method .ctor, addr 0x606f5b8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6056824, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::StringW path, ::System::IO::FileMode mode, ::System::IO::FileAccess access, ::System::IO::FileShare share, int32_t bufferSize, ::System::IO::FileOptions options);
 
-  /// @brief Method .ctor, addr 0x606f590, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60567fc, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::StringW path, ::System::IO::FileMode mode, ::System::IO::FileAccess access, ::System::IO::FileShare share, int32_t bufferSize, bool useAsync);
 
   static inline ::ArrayW<uint8_t> getStaticF_buf_recycle();
 
   static inline ::System::Object* getStaticF_buf_recycle_lock();
 
-  /// @brief Method get_CanRead, addr 0x6070ca0, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method get_CanRead, addr 0x6057f0c, size 0x14, virtual true, abstract: false, final false
   inline bool get_CanRead();
 
-  /// @brief Method get_CanSeek, addr 0x6070cc8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanSeek, addr 0x6057f34, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanSeek();
 
-  /// @brief Method get_CanWrite, addr 0x6070cb4, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method get_CanWrite, addr 0x6057f20, size 0x14, virtual true, abstract: false, final false
   inline bool get_CanWrite();
 
-  /// @brief Method get_Length, addr 0x6070cd8, size 0x164, virtual true, abstract: false, final false
+  /// @brief Method get_Length, addr 0x6057f44, size 0x164, virtual true, abstract: false, final false
   inline int64_t get_Length();
 
-  /// @brief Method get_Name, addr 0x6070cd0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x6057f3c, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_Position, addr 0x6070f88, size 0x170, virtual true, abstract: false, final false
+  /// @brief Method get_Position, addr 0x60581f4, size 0x170, virtual true, abstract: false, final false
   inline int64_t get_Position();
 
-  /// @brief Method get_SafeFileHandle, addr 0x6071174, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method get_SafeFileHandle, addr 0x60583e0, size 0x3c, virtual true, abstract: false, final false
   inline ::Microsoft::Win32::SafeHandles::SafeFileHandle* get_SafeFileHandle();
 
   static inline void setStaticF_buf_recycle(::ArrayW<uint8_t> value);
 
   static inline void setStaticF_buf_recycle_lock(::System::Object* value);
 
-  /// @brief Method set_Position, addr 0x60710f8, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method set_Position, addr 0x6058364, size 0x7c, virtual true, abstract: false, final false
   inline void set_Position(int64_t value);
 
 protected:

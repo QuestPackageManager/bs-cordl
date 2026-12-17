@@ -61,7 +61,7 @@ inline ::System::Threading::Tasks::Task* OSCE::Web::AsyncRetry::RetryOn(int32_t 
                                                 { ::i2c::class_of<TException>() },
                                                 { ::i2c::type_of<int32_t>(), ::i2c::type_of<::System::Func_2<::System::Threading::CancellationToken, ::System::Threading::Tasks::Task*>*>(),
                                                   ::i2c::type_of<::System::Threading::CancellationToken>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TException>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TException>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task*>(nullptr, ___internal_method, maxTries, function, cancelToken);
 }
 // Ctor Parameters []

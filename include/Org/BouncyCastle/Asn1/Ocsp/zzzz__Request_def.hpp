@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/Ocsp/Request.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Encodable_def.hpp"
@@ -47,17 +47,17 @@ public:
   /// @brief Field singleRequestExtensions, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_singleRequestExtensions, put = __cordl_internal_set_singleRequestExtensions)) ::Org::BouncyCastle::Asn1::X509::X509Extensions* singleRequestExtensions;
 
-  /// @brief Method GetInstance, addr 0x370c60c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x36f6e24, size 0x14, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Ocsp::Request* GetInstance(::Org::BouncyCastle::Asn1::Asn1TaggedObject* obj, bool explicitly);
 
-  /// @brief Method GetInstance, addr 0x370c620, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x36f6e38, size 0x184, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Ocsp::Request* GetInstance(::System::Object* obj);
 
   static inline ::Org::BouncyCastle::Asn1::Ocsp::Request* New_ctor(::Org::BouncyCastle::Asn1::Ocsp::CertID* reqCert, ::Org::BouncyCastle::Asn1::X509::X509Extensions* singleRequestExtensions);
 
   static inline ::Org::BouncyCastle::Asn1::Ocsp::Request* New_ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method ToAsn1Object, addr 0x370c934, size 0x118, virtual true, abstract: false, final false
+  /// @brief Method ToAsn1Object, addr 0x36f714c, size 0x118, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ToAsn1Object();
 
   constexpr ::Org::BouncyCastle::Asn1::Ocsp::CertID* const& __cordl_internal_get_reqCert() const;
@@ -72,16 +72,16 @@ public:
 
   constexpr void __cordl_internal_set_singleRequestExtensions(::Org::BouncyCastle::Asn1::X509::X509Extensions* value);
 
-  /// @brief Method .ctor, addr 0x370c8cc, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36f70e4, size 0x58, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Ocsp::CertID* reqCert, ::Org::BouncyCastle::Asn1::X509::X509Extensions* singleRequestExtensions);
 
-  /// @brief Method .ctor, addr 0x370c7a4, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36f6fbc, size 0x128, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method get_ReqCert, addr 0x370c924, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ReqCert, addr 0x36f713c, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Ocsp::CertID* get_ReqCert();
 
-  /// @brief Method get_SingleRequestExtensions, addr 0x370c92c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SingleRequestExtensions, addr 0x36f7144, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::X509Extensions* get_SingleRequestExtensions();
 
 protected:

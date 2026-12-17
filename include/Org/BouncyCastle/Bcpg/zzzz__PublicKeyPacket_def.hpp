@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Bcpg/PublicKeyPacket.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Bcpg/zzzz__ContainedPacket_def.hpp"
 #include "Org/BouncyCastle/Bcpg/zzzz__PublicKeyAlgorithmTag_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PublicKeyPacket)
 namespace Org::BouncyCastle::Bcpg {
@@ -60,13 +60,13 @@ public:
   /// @brief Field version, offset 0x10, size 0x4
   __declspec(property(get = __cordl_internal_get_version, put = __cordl_internal_set_version)) int32_t version;
 
-  /// @brief Method Encode, addr 0x394f2f0, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method Encode, addr 0x3939b08, size 0x38, virtual true, abstract: false, final false
   inline void Encode(::Org::BouncyCastle::Bcpg::BcpgOutputStream* bcpgOut);
 
-  /// @brief Method GetEncodedContents, addr 0x394f188, size 0x168, virtual true, abstract: false, final false
+  /// @brief Method GetEncodedContents, addr 0x39399a0, size 0x168, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> GetEncodedContents();
 
-  /// @brief Method GetTime, addr 0x394f11c, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method GetTime, addr 0x3939934, size 0x64, virtual true, abstract: false, final false
   inline ::System::DateTime GetTime();
 
   static inline ::Org::BouncyCastle::Bcpg::PublicKeyPacket* New_ctor(::Org::BouncyCastle::Bcpg::PublicKeyAlgorithmTag algorithm, ::System::DateTime time, ::Org::BouncyCastle::Bcpg::IBcpgKey* key);
@@ -103,22 +103,22 @@ public:
 
   constexpr void __cordl_internal_set_version(int32_t value);
 
-  /// @brief Method .ctor, addr 0x394f058, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3939870, size 0xac, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Bcpg::PublicKeyAlgorithmTag algorithm, ::System::DateTime time, ::Org::BouncyCastle::Bcpg::IBcpgKey* key);
 
-  /// @brief Method .ctor, addr 0x394b51c, size 0x298, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3935d34, size 0x298, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Bcpg::BcpgInputStream* bcpgIn);
 
-  /// @brief Method get_Algorithm, addr 0x394f10c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Algorithm, addr 0x3939924, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Bcpg::PublicKeyAlgorithmTag get_Algorithm();
 
-  /// @brief Method get_Key, addr 0x394f180, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Key, addr 0x3939998, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Bcpg::IBcpgKey* get_Key();
 
-  /// @brief Method get_ValidDays, addr 0x394f114, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ValidDays, addr 0x393992c, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_ValidDays();
 
-  /// @brief Method get_Version, addr 0x394f104, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Version, addr 0x393991c, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_Version();
 
 protected:

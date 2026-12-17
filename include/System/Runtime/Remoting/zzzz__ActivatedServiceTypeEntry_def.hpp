@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/ActivatedServiceTypeEntry.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Remoting/zzzz__TypeEntry_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ActivatedServiceTypeEntry)
 namespace System {
 class Type;
@@ -31,7 +31,7 @@ public:
 
   static inline ::System::Runtime::Remoting::ActivatedServiceTypeEntry* New_ctor(::StringW typeName, ::StringW assemblyName);
 
-  /// @brief Method ToString, addr 0x5f75a1c, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x5f5cc88, size 0x10, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::System::Type* const& __cordl_internal_get_obj_type() const;
@@ -40,10 +40,10 @@ public:
 
   constexpr void __cordl_internal_set_obj_type(::System::Type* value);
 
-  /// @brief Method .ctor, addr 0x5f7592c, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f5cb98, size 0xe8, virtual false, abstract: false, final false
   inline void _ctor(::StringW typeName, ::StringW assemblyName);
 
-  /// @brief Method get_ObjectType, addr 0x5f75a14, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ObjectType, addr 0x5f5cc80, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* get_ObjectType();
 
 protected:

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MainEffectPostRenderPass.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/Rendering/RenderGraphModule/zzzz__TextureHandle_def.hpp"
 #include "UnityEngine/Rendering/Universal/zzzz__ScriptableRenderPass_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(MainEffectPostRenderPass)
 namespace GlobalNamespace {
@@ -116,7 +116,7 @@ public:
 
   constexpr void __cordl_internal_set_tempTextures(::ArrayW<::UnityEngine::Rendering::RenderGraphModule::TextureHandle> value);
 
-  /// @brief Method .ctor, addr 0x639d870, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6384ae8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -134,7 +134,7 @@ public:
   MainEffectPostRenderPass_PassData(MainEffectPostRenderPass_PassData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21189 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21187 };
 
   /// @brief Field effectContainer, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::GlobalNamespace::MainEffectContainerSO> ___effectContainer;
@@ -195,13 +195,13 @@ public:
 
   static inline ::GlobalNamespace::MainEffectPostRenderPass___c* New_ctor();
 
-  /// @brief Method <RecordRenderGraph>b__2_0, addr 0x639d8cc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method <RecordRenderGraph>b__2_0, addr 0x6384b44, size 0xc, virtual false, abstract: false, final false
   inline void _RecordRenderGraph_b__2_0(::GlobalNamespace::MainEffectPostRenderPass_PassData* data, ::UnityEngine::Rendering::RenderGraphModule::UnsafeGraphContext* context);
 
-  /// @brief Method <RecordRenderGraph>b__2_1, addr 0x639d8d8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method <RecordRenderGraph>b__2_1, addr 0x6384b50, size 0x10, virtual false, abstract: false, final false
   inline void _RecordRenderGraph_b__2_1(::GlobalNamespace::MainEffectPostRenderPass_PassData* data, ::UnityEngine::Rendering::RenderGraphModule::RasterGraphContext context);
 
-  /// @brief Method .ctor, addr 0x639d8c8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6384b40, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::MainEffectPostRenderPass___c* getStaticF___9();
@@ -235,7 +235,7 @@ public:
   MainEffectPostRenderPass___c(MainEffectPostRenderPass___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21190 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21188 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -254,18 +254,18 @@ public:
 
   using __c = ::GlobalNamespace::MainEffectPostRenderPass___c;
 
-  /// @brief Method ExecuteNoPostProcessPass, addr 0x639d834, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method ExecuteNoPostProcessPass, addr 0x6384aac, size 0x3c, virtual false, abstract: false, final false
   static inline void ExecuteNoPostProcessPass(::GlobalNamespace::MainEffectPostRenderPass_PassData* passData, ::UnityEngine::Rendering::RenderGraphModule::RasterGraphContext context);
 
-  /// @brief Method ExecutePyramidBloomPass, addr 0x639d5c0, size 0x274, virtual false, abstract: false, final false
+  /// @brief Method ExecutePyramidBloomPass, addr 0x6384838, size 0x274, virtual false, abstract: false, final false
   static inline void ExecutePyramidBloomPass(::GlobalNamespace::MainEffectPostRenderPass_PassData* passData, ::UnityEngine::Rendering::RenderGraphModule::UnsafeGraphContext* context);
 
   static inline ::GlobalNamespace::MainEffectPostRenderPass* New_ctor(::UnityEngine::Rendering::Universal::RenderPassEvent evt);
 
-  /// @brief Method RecordRenderGraph, addr 0x639c770, size 0xe50, virtual true, abstract: false, final false
+  /// @brief Method RecordRenderGraph, addr 0x63839e8, size 0xe50, virtual true, abstract: false, final false
   inline void RecordRenderGraph(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph, ::UnityEngine::Rendering::ContextContainer* frameData);
 
-  /// @brief Method .ctor, addr 0x639be68, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63830e0, size 0x30, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::Universal::RenderPassEvent evt);
 
 protected:
@@ -283,7 +283,7 @@ public:
   MainEffectPostRenderPass(MainEffectPostRenderPass const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21191 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21189 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

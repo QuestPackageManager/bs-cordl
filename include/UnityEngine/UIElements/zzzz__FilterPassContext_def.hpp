@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/FilterPassContext.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__FilterFunction_def.hpp"
@@ -37,37 +37,37 @@ public:
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_filterFunction, addr 0x7274240, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_filterFunction, addr 0x725b4c4, size 0x10, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::FilterFunction get_filterFunction();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_readsGamma, addr 0x7274260, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_readsGamma, addr 0x725b4e4, size 0x8, virtual false, abstract: false, final false
   inline bool get_readsGamma();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_scaledPixelsPerPoint, addr 0x7274278, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_scaledPixelsPerPoint, addr 0x725b4fc, size 0x8, virtual false, abstract: false, final false
   inline float_t get_scaledPixelsPerPoint();
 
   /// [CompilerGenerated]
-  /// @brief Method set_filterFunction, addr 0x7274250, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_filterFunction, addr 0x725b4d4, size 0x8, virtual false, abstract: false, final false
   inline void set_filterFunction(::UnityEngine::UIElements::FilterFunction value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_filterPassIndex, addr 0x7274258, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_filterPassIndex, addr 0x725b4dc, size 0x8, virtual false, abstract: false, final false
   inline void set_filterPassIndex(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_readsGamma, addr 0x7274268, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_readsGamma, addr 0x725b4ec, size 0x8, virtual false, abstract: false, final false
   inline void set_readsGamma(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_scaledPixelsPerPoint, addr 0x7274280, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_scaledPixelsPerPoint, addr 0x725b504, size 0x8, virtual false, abstract: false, final false
   inline void set_scaledPixelsPerPoint(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_writesGamma, addr 0x7274270, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_writesGamma, addr 0x725b4f4, size 0x8, virtual false, abstract: false, final false
   inline void set_writesGamma(bool value);
 
   // Ctor Parameters []

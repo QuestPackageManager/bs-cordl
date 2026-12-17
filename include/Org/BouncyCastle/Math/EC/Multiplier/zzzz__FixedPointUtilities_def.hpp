@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Math/EC/Multiplier/FixedPointUtilities.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(FixedPointUtilities)
 namespace Org::BouncyCastle::Math::EC::Multiplier {
@@ -53,15 +53,15 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Math::EC::Multiplier::IPreCompCallback"
   constexpr operator ::Org::BouncyCastle::Math::EC::Multiplier::IPreCompCallback*() noexcept;
 
-  /// @brief Method CheckExisting, addr 0x37bdf74, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method CheckExisting, addr 0x37a878c, size 0x38, virtual false, abstract: false, final false
   inline bool CheckExisting(::Org::BouncyCastle::Math::EC::Multiplier::FixedPointPreCompInfo* existingFP, int32_t n);
 
-  /// @brief Method CheckTable, addr 0x37bdfac, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method CheckTable, addr 0x37a87c4, size 0xbc, virtual false, abstract: false, final false
   inline bool CheckTable(::Org::BouncyCastle::Math::EC::ECLookupTable* table, int32_t n);
 
   static inline ::Org::BouncyCastle::Math::EC::Multiplier::FixedPointUtilities_FixedPointCallback* New_ctor(::Org::BouncyCastle::Math::EC::ECPoint* p);
 
-  /// @brief Method Precompute, addr 0x37bdb3c, size 0x438, virtual true, abstract: false, final true
+  /// @brief Method Precompute, addr 0x37a8354, size 0x438, virtual true, abstract: false, final true
   inline ::Org::BouncyCastle::Math::EC::Multiplier::PreCompInfo* Precompute(::Org::BouncyCastle::Math::EC::Multiplier::PreCompInfo* existing);
 
   constexpr ::Org::BouncyCastle::Math::EC::ECPoint* const& __cordl_internal_get_m_p() const;
@@ -70,7 +70,7 @@ public:
 
   constexpr void __cordl_internal_set_m_p(::Org::BouncyCastle::Math::EC::ECPoint* value);
 
-  /// @brief Method .ctor, addr 0x37bdac8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37a82e0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Math::EC::ECPoint* p);
 
   /// @brief Convert to "::Org::BouncyCastle::Math::EC::Multiplier::IPreCompCallback"
@@ -116,18 +116,18 @@ public:
   /// @brief Field PRECOMP_NAME, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_PRECOMP_NAME, put = setStaticF_PRECOMP_NAME)) ::StringW PRECOMP_NAME;
 
-  /// @brief Method GetCombSize, addr 0x37bd8a8, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method GetCombSize, addr 0x37a80c0, size 0x4c, virtual false, abstract: false, final false
   static inline int32_t GetCombSize(::Org::BouncyCastle::Math::EC::ECCurve* c);
 
-  /// @brief Method GetFixedPointPreCompInfo, addr 0x37bda4c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method GetFixedPointPreCompInfo, addr 0x37a8264, size 0x7c, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Math::EC::Multiplier::FixedPointPreCompInfo* GetFixedPointPreCompInfo(::Org::BouncyCastle::Math::EC::Multiplier::PreCompInfo* preCompInfo);
 
   static inline ::Org::BouncyCastle::Math::EC::Multiplier::FixedPointUtilities* New_ctor();
 
-  /// @brief Method Precompute, addr 0x37bd8f4, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method Precompute, addr 0x37a810c, size 0x114, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Math::EC::Multiplier::FixedPointPreCompInfo* Precompute(::Org::BouncyCastle::Math::EC::ECPoint* p);
 
-  /// @brief Method .ctor, addr 0x37bdb38, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37a8350, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::StringW getStaticF_PRECOMP_NAME();

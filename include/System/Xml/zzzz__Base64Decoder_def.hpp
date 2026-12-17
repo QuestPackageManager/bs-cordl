@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Base64Decoder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/zzzz__IncrementalReadDecoder_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Base64Decoder)
 namespace System {
@@ -53,24 +53,24 @@ public:
   /// @brief Field startIndex, offset 0x18, size 0x4
   __declspec(property(get = __cordl_internal_get_startIndex, put = __cordl_internal_set_startIndex)) int32_t startIndex;
 
-  /// @brief Method ConstructMapBase64, addr 0x65f70dc, size 0x324, virtual false, abstract: false, final false
+  /// @brief Method ConstructMapBase64, addr 0x65de354, size 0x324, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> ConstructMapBase64();
 
-  /// @brief Method Decode, addr 0x65f6b10, size 0x150, virtual true, abstract: false, final false
+  /// @brief Method Decode, addr 0x65ddd88, size 0x150, virtual true, abstract: false, final false
   inline int32_t Decode(::ArrayW<char16_t> chars, int32_t startPos, int32_t len);
 
-  /// @brief Method Decode, addr 0x65f6edc, size 0x14c, virtual true, abstract: false, final false
+  /// @brief Method Decode, addr 0x65de154, size 0x14c, virtual true, abstract: false, final false
   inline int32_t Decode(::StringW str, int32_t startPos, int32_t len);
 
-  /// @brief Method Decode, addr 0x65f6c60, size 0x27c, virtual false, abstract: false, final false
+  /// @brief Method Decode, addr 0x65dded8, size 0x27c, virtual false, abstract: false, final false
   inline void Decode(char16_t* pChars, char16_t* pCharsEndPos, uint8_t* pBytes, uint8_t* pBytesEndPos, ::by_ref<int32_t> charsDecoded, ::by_ref<int32_t> bytesDecoded);
 
   static inline ::System::Xml::Base64Decoder* New_ctor();
 
-  /// @brief Method Reset, addr 0x65f7028, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x65de2a0, size 0x8, virtual true, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method SetNextOutputBuffer, addr 0x65f7030, size 0xac, virtual true, abstract: false, final false
+  /// @brief Method SetNextOutputBuffer, addr 0x65de2a8, size 0xac, virtual true, abstract: false, final false
   inline void SetNextOutputBuffer(::System::Array* buffer, int32_t index, int32_t count);
 
   constexpr int32_t const& __cordl_internal_get_bits() const;
@@ -109,17 +109,17 @@ public:
 
   constexpr void __cordl_internal_set_startIndex(int32_t value);
 
-  /// @brief Method .ctor, addr 0x65f7400, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65de678, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::StringW getStaticF_CharsBase64();
 
   static inline ::ArrayW<uint8_t> getStaticF_MapBase64();
 
-  /// @brief Method get_DecodedCount, addr 0x65f6af4, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method get_DecodedCount, addr 0x65ddd6c, size 0xc, virtual true, abstract: false, final false
   inline int32_t get_DecodedCount();
 
-  /// @brief Method get_IsFull, addr 0x65f6b00, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method get_IsFull, addr 0x65ddd78, size 0x10, virtual true, abstract: false, final false
   inline bool get_IsFull();
 
   static inline void setStaticF_CharsBase64(::StringW value);
@@ -141,7 +141,7 @@ public:
   Base64Decoder(Base64Decoder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11214 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11212 };
 
   /// @brief Field buffer, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<uint8_t> ___buffer;

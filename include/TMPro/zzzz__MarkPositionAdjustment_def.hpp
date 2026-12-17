@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "TMPro/MarkPositionAdjustment.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cmath>
@@ -24,19 +24,19 @@ public:
 
   __declspec(property(get = get_yPositionAdjustment, put = set_yPositionAdjustment)) float_t yPositionAdjustment;
 
-  /// @brief Method .ctor, addr 0x6d8d30c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d74584, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(float_t x, float_t y);
 
-  /// @brief Method get_xPositionAdjustment, addr 0x6d8d2ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_xPositionAdjustment, addr 0x6d74564, size 0x8, virtual false, abstract: false, final false
   inline float_t get_xPositionAdjustment();
 
-  /// @brief Method get_yPositionAdjustment, addr 0x6d8d2fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_yPositionAdjustment, addr 0x6d74574, size 0x8, virtual false, abstract: false, final false
   inline float_t get_yPositionAdjustment();
 
-  /// @brief Method set_xPositionAdjustment, addr 0x6d8d2f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_xPositionAdjustment, addr 0x6d7456c, size 0x8, virtual false, abstract: false, final false
   inline void set_xPositionAdjustment(float_t value);
 
-  /// @brief Method set_yPositionAdjustment, addr 0x6d8d304, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_yPositionAdjustment, addr 0x6d7457c, size 0x8, virtual false, abstract: false, final false
   inline void set_yPositionAdjustment(float_t value);
 
   // Ctor Parameters []
@@ -48,7 +48,7 @@ public:
   constexpr MarkPositionAdjustment(float_t m_XPositionAdjustment, float_t m_YPositionAdjustment) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16130 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16128 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };

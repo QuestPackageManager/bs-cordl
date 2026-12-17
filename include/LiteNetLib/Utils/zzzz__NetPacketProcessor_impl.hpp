@@ -40,7 +40,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::LiteNetLib::Utils::NetPacketProcessor_SubscribeDelegate::*)(::System::Object*, ::System::IntPtr)>(
     &::LiteNetLib::Utils::NetPacketProcessor_SubscribeDelegate::_ctor)> {
   constexpr static std::size_t size = 0x148;
-  constexpr static std::size_t addrs = 0x5cfb9e0;
+  constexpr static std::size_t addrs = 0x5ce3600;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetPacketProcessor_SubscribeDelegate*>(),
@@ -54,7 +54,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::LiteNetLib::Utils::NetPacketProcessor_SubscribeDelegate::*)(::LiteNetLib::Utils::NetDataReader*, ::System::Object*)>(
     &::LiteNetLib::Utils::NetPacketProcessor_SubscribeDelegate::Invoke)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x5cfbb28;
+  constexpr static std::size_t addrs = 0x5ce3748;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetPacketProcessor_SubscribeDelegate*>(),
@@ -69,7 +69,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::IAsyncResult* (
                                                                                                                                               ::System::AsyncCallback*, ::System::Object*)>(
     &::LiteNetLib::Utils::NetPacketProcessor_SubscribeDelegate::BeginInvoke)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x5cfbb3c;
+  constexpr static std::size_t addrs = 0x5ce375c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetPacketProcessor_SubscribeDelegate*>(),
@@ -83,7 +83,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::LiteNetLib::Utils::NetPacketProcessor_SubscribeDelegate::*)(::System::IAsyncResult*)>(
     &::LiteNetLib::Utils::NetPacketProcessor_SubscribeDelegate::EndInvoke)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x5cfbb64;
+  constexpr static std::size_t addrs = 0x5ce3784;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetPacketProcessor_SubscribeDelegate*>(),
@@ -514,7 +514,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::LiteNetLib::Utils::NetPacketProcessor::*)()>(&::LiteNetLib::Utils::NetPacketProcessor::_ctor)> {
   constexpr static std::size_t size = 0xfc;
-  constexpr static std::size_t addrs = 0x5cfb4ec;
+  constexpr static std::size_t addrs = 0x5ce310c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetPacketProcessor*>(), { ".ctor", {}, {} })));
@@ -526,7 +526,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::LiteNetLib::Utils::NetPacketProcessor::*)(int32_t)>(&::LiteNetLib::Utils::NetPacketProcessor::_ctor)> {
   constexpr static std::size_t size = 0x108;
-  constexpr static std::size_t addrs = 0x5cfb5f0;
+  constexpr static std::size_t addrs = 0x5ce3210;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -540,7 +540,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::LiteNetLib::Utils::NetPacketProcessor_SubscribeDelegate* (::LiteNetLib::Utils::NetPacketProcessor::*)(::LiteNetLib::Utils::NetDataReader*)>(
     &::LiteNetLib::Utils::NetPacketProcessor::GetCallbackFromData)> {
   constexpr static std::size_t size = 0xd8;
-  constexpr static std::size_t addrs = 0x5cfb7a0;
+  constexpr static std::size_t addrs = 0x5ce33c0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -554,7 +554,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::LiteNetLib::Utils::NetPacketProcessor::*)(::LiteNetLib::Utils::NetDataReader*)>(
     &::LiteNetLib::Utils::NetPacketProcessor::ReadAllPackets)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x5cfb8e4;
+  constexpr static std::size_t addrs = 0x5ce3504;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -568,7 +568,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::LiteNetLib::Utils::NetPacketProcessor::*)(::LiteNetLib::Utils::NetDataReader*, ::System::Object*)>(
     &::LiteNetLib::Utils::NetPacketProcessor::ReadAllPackets)> {
   constexpr static std::size_t size = 0x58;
-  constexpr static std::size_t addrs = 0x5cfb940;
+  constexpr static std::size_t addrs = 0x5ce3560;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -582,7 +582,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::LiteNetLib::Utils::NetPacketProcessor::*)(::LiteNetLib::Utils::NetDataReader*)>(&::LiteNetLib::Utils::NetPacketProcessor::ReadPacket)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5cfb938;
+  constexpr static std::size_t addrs = 0x5ce3558;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -596,7 +596,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::LiteNetLib::Utils::NetPacketProcessor::*)(::LiteNetLib::Utils::NetDataReader*, ::System::Object*)>(
     &::LiteNetLib::Utils::NetPacketProcessor::ReadPacket)> {
   constexpr static std::size_t size = 0x48;
-  constexpr static std::size_t addrs = 0x5cfb998;
+  constexpr static std::size_t addrs = 0x5ce35b8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -655,7 +655,7 @@ inline void LiteNetLib::Utils::NetPacketProcessor::_ctor(int32_t maxStringLength
 template <typename T> inline uint64_t LiteNetLib::Utils::NetPacketProcessor::GetHash() {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::LiteNetLib::Utils::NetPacketProcessor*>(), 4 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<uint64_t>(this, ___internal_method);
 }
 inline ::LiteNetLib::Utils::NetPacketProcessor_SubscribeDelegate* LiteNetLib::Utils::NetPacketProcessor::GetCallbackFromData(::LiteNetLib::Utils::NetDataReader* reader) {
@@ -665,7 +665,7 @@ inline ::LiteNetLib::Utils::NetPacketProcessor_SubscribeDelegate* LiteNetLib::Ut
 template <typename T> inline void LiteNetLib::Utils::NetPacketProcessor::WriteHash(::LiteNetLib::Utils::NetDataWriter* writer) {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::LiteNetLib::Utils::NetPacketProcessor*>(), 6 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, writer);
 }
 template <typename T>
@@ -673,7 +673,7 @@ template <typename T>
 inline void LiteNetLib::Utils::NetPacketProcessor::RegisterNestedType() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetPacketProcessor*>(), { "RegisterNestedType", { ::i2c::class_of<T>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method);
 }
 template <typename T>
@@ -684,7 +684,7 @@ inline void LiteNetLib::Utils::NetPacketProcessor::RegisterNestedType(::System::
                                                                                                              { ::i2c::class_of<T>() },
                                                                                                              { ::i2c::type_of<::System::Action_2<::LiteNetLib::Utils::NetDataWriter*, T>*>(),
                                                                                                                ::i2c::type_of<::System::Func_2<::LiteNetLib::Utils::NetDataReader*, T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, writeDelegate, readDelegate);
 }
 template <typename T>
@@ -693,7 +693,7 @@ inline void LiteNetLib::Utils::NetPacketProcessor::RegisterNestedType(::System::
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetPacketProcessor*>(), { "RegisterNestedType", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Func_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, constructor);
 }
 inline void LiteNetLib::Utils::NetPacketProcessor::ReadAllPackets(::LiteNetLib::Utils::NetDataReader* reader) {
@@ -719,7 +719,7 @@ inline void LiteNetLib::Utils::NetPacketProcessor::Send(::LiteNetLib::NetPeer* p
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetPacketProcessor*>(),
                                        { "Send", { ::i2c::class_of<T>() }, { ::i2c::type_of<::LiteNetLib::NetPeer*>(), ::i2c::type_of<T>(), ::i2c::type_of<::LiteNetLib::DeliveryMethod>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, peer, packet, options);
 }
 template <typename T>
@@ -729,7 +729,7 @@ inline void LiteNetLib::Utils::NetPacketProcessor::SendNetSerializable(::LiteNet
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetPacketProcessor*>(),
                           { "SendNetSerializable", { ::i2c::class_of<T>() }, { ::i2c::type_of<::LiteNetLib::NetPeer*>(), ::i2c::type_of<T>(), ::i2c::type_of<::LiteNetLib::DeliveryMethod>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, peer, packet, options);
 }
 template <typename T>
@@ -739,7 +739,7 @@ inline void LiteNetLib::Utils::NetPacketProcessor::Send(::LiteNetLib::NetManager
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetPacketProcessor*>(),
                                        { "Send", { ::i2c::class_of<T>() }, { ::i2c::type_of<::LiteNetLib::NetManager*>(), ::i2c::type_of<T>(), ::i2c::type_of<::LiteNetLib::DeliveryMethod>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, manager, packet, options);
 }
 template <typename T>
@@ -749,7 +749,7 @@ inline void LiteNetLib::Utils::NetPacketProcessor::SendNetSerializable(::LiteNet
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetPacketProcessor*>(),
                           { "SendNetSerializable", { ::i2c::class_of<T>() }, { ::i2c::type_of<::LiteNetLib::NetManager*>(), ::i2c::type_of<T>(), ::i2c::type_of<::LiteNetLib::DeliveryMethod>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, manager, packet, options);
 }
 template <typename T>
@@ -758,7 +758,7 @@ inline void LiteNetLib::Utils::NetPacketProcessor::Write(::LiteNetLib::Utils::Ne
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetPacketProcessor*>(),
                                                            { "Write", { ::i2c::class_of<T>() }, { ::i2c::type_of<::LiteNetLib::Utils::NetDataWriter*>(), ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, writer, packet);
 }
 template <typename T>
@@ -767,7 +767,7 @@ inline void LiteNetLib::Utils::NetPacketProcessor::WriteNetSerializable(::LiteNe
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetPacketProcessor*>(),
                                                            { "WriteNetSerializable", { ::i2c::class_of<T>() }, { ::i2c::type_of<::LiteNetLib::Utils::NetDataWriter*>(), ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, writer, packet);
 }
 template <typename T>
@@ -775,7 +775,7 @@ template <typename T>
 inline ::ArrayW<uint8_t> LiteNetLib::Utils::NetPacketProcessor::Write(T packet) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetPacketProcessor*>(), { "Write", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::ArrayW<uint8_t>>(this, ___internal_method, packet);
 }
 template <typename T>
@@ -783,7 +783,7 @@ template <typename T>
 inline ::ArrayW<uint8_t> LiteNetLib::Utils::NetPacketProcessor::WriteNetSerializable(T packet) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetPacketProcessor*>(), { "WriteNetSerializable", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::ArrayW<uint8_t>>(this, ___internal_method, packet);
 }
 inline void LiteNetLib::Utils::NetPacketProcessor::ReadPacket(::LiteNetLib::Utils::NetDataReader* reader, ::System::Object* userData) {
@@ -798,7 +798,7 @@ inline void LiteNetLib::Utils::NetPacketProcessor::Subscribe(::System::Action_1<
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetPacketProcessor*>(),
                                                            { "Subscribe", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Action_1<T>*>(), ::i2c::type_of<::System::Func_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, onReceive, packetConstructor);
 }
 template <typename T, typename TUserData>
@@ -808,7 +808,7 @@ inline void LiteNetLib::Utils::NetPacketProcessor::Subscribe(::System::Action_2<
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetPacketProcessor*>(),
                           { "Subscribe", { ::i2c::class_of<T>(), ::i2c::class_of<TUserData>() }, { ::i2c::type_of<::System::Action_2<T, TUserData>*>(), ::i2c::type_of<::System::Func_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<TUserData>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<TUserData>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, onReceive, packetConstructor);
 }
 template <typename T>
@@ -817,7 +817,7 @@ inline void LiteNetLib::Utils::NetPacketProcessor::SubscribeReusable(::System::A
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetPacketProcessor*>(), { "SubscribeReusable", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Action_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, onReceive);
 }
 template <typename T, typename TUserData>
@@ -826,7 +826,7 @@ inline void LiteNetLib::Utils::NetPacketProcessor::SubscribeReusable(::System::A
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetPacketProcessor*>(),
                                                            { "SubscribeReusable", { ::i2c::class_of<T>(), ::i2c::class_of<TUserData>() }, { ::i2c::type_of<::System::Action_2<T, TUserData>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<TUserData>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<TUserData>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, onReceive);
 }
 template <typename T, typename TUserData>
@@ -836,7 +836,7 @@ inline void LiteNetLib::Utils::NetPacketProcessor::SubscribeNetSerializable(::Sy
                                                                                               { "SubscribeNetSerializable",
                                                                                                 { ::i2c::class_of<T>(), ::i2c::class_of<TUserData>() },
                                                                                                 { ::i2c::type_of<::System::Action_2<T, TUserData>*>(), ::i2c::type_of<::System::Func_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<TUserData>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<TUserData>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, onReceive, packetConstructor);
 }
 template <typename T>
@@ -845,7 +845,7 @@ inline void LiteNetLib::Utils::NetPacketProcessor::SubscribeNetSerializable(::Sy
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetPacketProcessor*>(),
                                               { "SubscribeNetSerializable", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Action_1<T>*>(), ::i2c::type_of<::System::Func_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, onReceive, packetConstructor);
 }
 template <typename T, typename TUserData>
@@ -854,7 +854,7 @@ inline void LiteNetLib::Utils::NetPacketProcessor::SubscribeNetSerializable(::Sy
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetPacketProcessor*>(),
                                               { "SubscribeNetSerializable", { ::i2c::class_of<T>(), ::i2c::class_of<TUserData>() }, { ::i2c::type_of<::System::Action_2<T, TUserData>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<TUserData>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<TUserData>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, onReceive);
 }
 template <typename T>
@@ -862,13 +862,13 @@ template <typename T>
 inline void LiteNetLib::Utils::NetPacketProcessor::SubscribeNetSerializable(::System::Action_1<T>* onReceive) {
   static auto* ___internal_method_base = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetPacketProcessor*>(),
                                                                                               { "SubscribeNetSerializable", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Action_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, onReceive);
 }
 template <typename T> inline bool LiteNetLib::Utils::NetPacketProcessor::RemoveSubscription() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::LiteNetLib::Utils::NetPacketProcessor*>(), { "RemoveSubscription", { ::i2c::class_of<T>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(this, ___internal_method);
 }
 inline ::LiteNetLib::Utils::NetPacketProcessor* LiteNetLib::Utils::NetPacketProcessor::New_ctor() {

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/DefaultEnvironmentEvents.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BasicBeatmapEventType_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__EnvironmentColorType_def.hpp"
 #include "GlobalNamespace/zzzz__IndexFilter_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(DefaultEnvironmentEvents)
@@ -111,16 +111,16 @@ public:
 
   constexpr void __cordl_internal_set__value(int32_t value);
 
-  /// @brief Method .ctor, addr 0x39ba388, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39a4ba0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_eventType, addr 0x39ba370, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_eventType, addr 0x39a4b88, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::BasicBeatmapEventType get_eventType();
 
-  /// @brief Method get_floatValue, addr 0x39ba380, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_floatValue, addr 0x39a4b98, size 0x8, virtual false, abstract: false, final false
   inline float_t get_floatValue();
 
-  /// @brief Method get_value, addr 0x39ba378, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_value, addr 0x39a4b90, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_value();
 
 protected:
@@ -138,7 +138,7 @@ public:
   DefaultEnvironmentEvents_BasicBeatmapEvent(DefaultEnvironmentEvents_BasicBeatmapEvent const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14285 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14283 };
 
   /// [SerializeField]
   /// @brief Field _eventType, offset: 0x10, size: 0x4, def value: None
@@ -208,16 +208,16 @@ public:
 
   constexpr void __cordl_internal_set__useDistribution(bool value);
 
-  /// @brief Method .ctor, addr 0x39ba3a4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39a4bbc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_distributionParam, addr 0x39ba394, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_distributionParam, addr 0x39a4bac, size 0x8, virtual false, abstract: false, final false
   inline float_t get_distributionParam();
 
-  /// @brief Method get_distributionParamType, addr 0x39ba39c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_distributionParamType, addr 0x39a4bb4, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::BeatmapEventDataBox_DistributionParamType get_distributionParamType();
 
-  /// @brief Method get_useDistribution, addr 0x39ba38c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_useDistribution, addr 0x39a4ba4, size 0x8, virtual false, abstract: false, final false
   inline bool get_useDistribution();
 
 protected:
@@ -235,7 +235,7 @@ public:
   DefaultEnvironmentEvents_LightGroupDistribution(DefaultEnvironmentEvents_LightGroupDistribution const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14286 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14284 };
 
   /// [SerializeField]
   /// @brief Field _useDistribution, offset: 0x10, size: 0x1, def value: None
@@ -336,25 +336,25 @@ public:
 
   constexpr void __cordl_internal_set__useFiltering(bool value);
 
-  /// @brief Method .ctor, addr 0x39ba3d8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39a4bf0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_alsoAffectType, addr 0x39ba3c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_alsoAffectType, addr 0x39a4bd8, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::IndexFilter_IndexFilterLimitAlsoAffectType get_alsoAffectType();
 
-  /// @brief Method get_chunks, addr 0x39ba3d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_chunks, addr 0x39a4be8, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_chunks();
 
-  /// @brief Method get_limit, addr 0x39ba3b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_limit, addr 0x39a4bd0, size 0x8, virtual false, abstract: false, final false
   inline float_t get_limit();
 
-  /// @brief Method get_randomType, addr 0x39ba3b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_randomType, addr 0x39a4bc8, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::IndexFilter_IndexFilterRandomType get_randomType();
 
-  /// @brief Method get_seed, addr 0x39ba3c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_seed, addr 0x39a4be0, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_seed();
 
-  /// @brief Method get_useFiltering, addr 0x39ba3a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_useFiltering, addr 0x39a4bc0, size 0x8, virtual false, abstract: false, final false
   inline bool get_useFiltering();
 
 protected:
@@ -372,7 +372,7 @@ public:
   DefaultEnvironmentEvents_LightGroupFiltering(DefaultEnvironmentEvents_LightGroupFiltering const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14287 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14285 };
 
   /// [SerializeField]
   /// @brief Field _useFiltering, offset: 0x10, size: 0x1, def value: None
@@ -678,73 +678,73 @@ public:
 
   constexpr void __cordl_internal_set__translationZDistribution(::GlobalNamespace::DefaultEnvironmentEvents_LightGroupDistribution* value);
 
-  /// @brief Method .ctor, addr 0x39ba48c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39a4ca4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_brightness, addr 0x39ba3ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_brightness, addr 0x39a4c04, size 0x8, virtual false, abstract: false, final false
   inline float_t get_brightness();
 
-  /// @brief Method get_brightnessDistribution, addr 0x39ba3f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_brightnessDistribution, addr 0x39a4c0c, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::DefaultEnvironmentEvents_LightGroupDistribution* get_brightnessDistribution();
 
-  /// @brief Method get_brightnessFiltering, addr 0x39ba3fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_brightnessFiltering, addr 0x39a4c14, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::DefaultEnvironmentEvents_LightGroupFiltering* get_brightnessFiltering();
 
-  /// @brief Method get_environmentColorType, addr 0x39ba3e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_environmentColorType, addr 0x39a4bfc, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::EnvironmentColorType get_environmentColorType();
 
-  /// @brief Method get_floatFxDistribution, addr 0x39ba47c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_floatFxDistribution, addr 0x39a4c94, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::DefaultEnvironmentEvents_LightGroupDistribution* get_floatFxDistribution();
 
-  /// @brief Method get_floatFxFiltering, addr 0x39ba484, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_floatFxFiltering, addr 0x39a4c9c, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::DefaultEnvironmentEvents_LightGroupFiltering* get_floatFxFiltering();
 
-  /// @brief Method get_floatFxValue, addr 0x39ba474, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_floatFxValue, addr 0x39a4c8c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_floatFxValue();
 
-  /// @brief Method get_lightGroup, addr 0x39ba3dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lightGroup, addr 0x39a4bf4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::LightGroupSO> get_lightGroup();
 
-  /// @brief Method get_rotationFiltering, addr 0x39ba434, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rotationFiltering, addr 0x39a4c4c, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::DefaultEnvironmentEvents_LightGroupFiltering* get_rotationFiltering();
 
-  /// @brief Method get_rotationX, addr 0x39ba404, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rotationX, addr 0x39a4c1c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_rotationX();
 
-  /// @brief Method get_rotationXDistribution, addr 0x39ba41c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rotationXDistribution, addr 0x39a4c34, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::DefaultEnvironmentEvents_LightGroupDistribution* get_rotationXDistribution();
 
-  /// @brief Method get_rotationY, addr 0x39ba40c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rotationY, addr 0x39a4c24, size 0x8, virtual false, abstract: false, final false
   inline float_t get_rotationY();
 
-  /// @brief Method get_rotationYDistribution, addr 0x39ba424, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rotationYDistribution, addr 0x39a4c3c, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::DefaultEnvironmentEvents_LightGroupDistribution* get_rotationYDistribution();
 
-  /// @brief Method get_rotationZ, addr 0x39ba414, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rotationZ, addr 0x39a4c2c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_rotationZ();
 
-  /// @brief Method get_rotationZDistribution, addr 0x39ba42c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rotationZDistribution, addr 0x39a4c44, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::DefaultEnvironmentEvents_LightGroupDistribution* get_rotationZDistribution();
 
-  /// @brief Method get_translationFiltering, addr 0x39ba46c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_translationFiltering, addr 0x39a4c84, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::DefaultEnvironmentEvents_LightGroupFiltering* get_translationFiltering();
 
-  /// @brief Method get_translationX, addr 0x39ba43c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_translationX, addr 0x39a4c54, size 0x8, virtual false, abstract: false, final false
   inline float_t get_translationX();
 
-  /// @brief Method get_translationXDistribution, addr 0x39ba454, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_translationXDistribution, addr 0x39a4c6c, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::DefaultEnvironmentEvents_LightGroupDistribution* get_translationXDistribution();
 
-  /// @brief Method get_translationY, addr 0x39ba444, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_translationY, addr 0x39a4c5c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_translationY();
 
-  /// @brief Method get_translationYDistribution, addr 0x39ba45c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_translationYDistribution, addr 0x39a4c74, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::DefaultEnvironmentEvents_LightGroupDistribution* get_translationYDistribution();
 
-  /// @brief Method get_translationZ, addr 0x39ba44c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_translationZ, addr 0x39a4c64, size 0x8, virtual false, abstract: false, final false
   inline float_t get_translationZ();
 
-  /// @brief Method get_translationZDistribution, addr 0x39ba464, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_translationZDistribution, addr 0x39a4c7c, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::DefaultEnvironmentEvents_LightGroupDistribution* get_translationZDistribution();
 
 protected:
@@ -762,7 +762,7 @@ public:
   DefaultEnvironmentEvents_LightGroupEvent(DefaultEnvironmentEvents_LightGroupEvent const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14288 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14286 };
 
   /// [SerializeField]
   /// @brief Field _lightGroup, offset: 0x10, size: 0x8, def value: None
@@ -949,16 +949,16 @@ public:
 
   constexpr void __cordl_internal_set__lightGroupEvents(::ArrayW<::GlobalNamespace::DefaultEnvironmentEvents_LightGroupEvent*> value);
 
-  /// @brief Method .ctor, addr 0x39ba36c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39a4b84, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_basicBeatmapEvents, addr 0x39ba324, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_basicBeatmapEvents, addr 0x39a4b3c, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::GlobalNamespace::DefaultEnvironmentEvents_BasicBeatmapEvent*> get_basicBeatmapEvents();
 
-  /// @brief Method get_isEmpty, addr 0x39ba334, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method get_isEmpty, addr 0x39a4b4c, size 0x38, virtual false, abstract: false, final false
   inline bool get_isEmpty();
 
-  /// @brief Method get_lightGroupEvents, addr 0x39ba32c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lightGroupEvents, addr 0x39a4b44, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::GlobalNamespace::DefaultEnvironmentEvents_LightGroupEvent*> get_lightGroupEvents();
 
 protected:
@@ -976,7 +976,7 @@ public:
   DefaultEnvironmentEvents(DefaultEnvironmentEvents const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14289 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14287 };
 
   /// [SerializeField]
   /// @brief Field _basicBeatmapEvents, offset: 0x10, size: 0x8, def value: None

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/UnityXRSystemState.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(UnityXRSystemState)
 namespace GlobalNamespace {
 class IXRSystemState;
@@ -53,48 +53,48 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IXRSystemState"
   constexpr operator ::GlobalNamespace::IXRSystemState*() noexcept;
 
-  /// @brief Method AddListener, addr 0x5e53b18, size 0x9c, virtual true, abstract: false, final true
+  /// @brief Method AddListener, addr 0x5e3ad84, size 0x9c, virtual true, abstract: false, final true
   inline void AddListener(::System::Action_1<::GlobalNamespace::XRSystemEventType>* listener, /* [ParamArray] */ ::ArrayW<::GlobalNamespace::XRSystemEventType> initialStateChecks);
 
-  /// @brief Method Awake, addr 0x5e53c90, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5e3aefc, size 0x80, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method HandleRemovedXRNode, addr 0x5e53e98, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method HandleRemovedXRNode, addr 0x5e3b104, size 0x30, virtual false, abstract: false, final false
   inline void HandleRemovedXRNode(::UnityEngine::XR::XRNodeState state);
 
-  /// @brief Method InvokeStateChangeEventIfFocusEventsAreEnabled, addr 0x5e53c30, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method InvokeStateChangeEventIfFocusEventsAreEnabled, addr 0x5e3ae9c, size 0x1c, virtual false, abstract: false, final false
   static inline void InvokeStateChangeEventIfFocusEventsAreEnabled(::System::Action_1<::GlobalNamespace::XRSystemEventType>* action, ::GlobalNamespace::XRSystemEventType eventType);
 
-  /// @brief Method IsAppFocusCurrentlyLost, addr 0x5e53c70, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method IsAppFocusCurrentlyLost, addr 0x5e3aedc, size 0x20, virtual true, abstract: false, final true
   inline bool IsAppFocusCurrentlyLost();
 
-  /// @brief Method IsCurrentStateMatchingEvent, addr 0x5e53bb4, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method IsCurrentStateMatchingEvent, addr 0x5e3ae20, size 0x7c, virtual false, abstract: false, final false
   inline bool IsCurrentStateMatchingEvent(::GlobalNamespace::XRSystemEventType eventType);
 
   static inline ::GlobalNamespace::UnityXRSystemState* New_ctor();
 
-  /// @brief Method OnApplicationPause, addr 0x5e53df8, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method OnApplicationPause, addr 0x5e3b064, size 0x30, virtual false, abstract: false, final false
   inline void OnApplicationPause(bool pauseStatus);
 
-  /// @brief Method RefreshControllersReference, addr 0x5e53c50, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method RefreshControllersReference, addr 0x5e3aebc, size 0x20, virtual true, abstract: false, final true
   inline void RefreshControllersReference();
 
-  /// @brief Method RemoveListener, addr 0x5e53c4c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method RemoveListener, addr 0x5e3aeb8, size 0x4, virtual true, abstract: false, final true
   inline void RemoveListener(::System::Action_1<::GlobalNamespace::XRSystemEventType>* listener);
 
-  /// @brief Method SetInputFocus, addr 0x5e53e28, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method SetInputFocus, addr 0x5e3b094, size 0x34, virtual false, abstract: false, final false
   inline void SetInputFocus(bool newInputFocus);
 
-  /// @brief Method SetUserPresence, addr 0x5e53e5c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method SetUserPresence, addr 0x5e3b0c8, size 0x3c, virtual false, abstract: false, final false
   inline void SetUserPresence(bool newUserPresence);
 
-  /// @brief Method Start, addr 0x5e53d10, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e3af7c, size 0xc, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x5e53df4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5e3b060, size 0x4, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdateUserPresence, addr 0x5e53d1c, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method UpdateUserPresence, addr 0x5e3af88, size 0xd8, virtual false, abstract: false, final false
   inline void UpdateUserPresence();
 
   constexpr bool const& __cordl_internal_get__hasInputFocus() const;
@@ -121,32 +121,32 @@ public:
 
   constexpr void __cordl_internal_set__userPresence(bool value);
 
-  /// @brief Method .ctor, addr 0x5e53ec8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e3b134, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add__onChangeStateEvent, addr 0x5e53978, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add__onChangeStateEvent, addr 0x5e3abe4, size 0xc0, virtual false, abstract: false, final false
   inline void add__onChangeStateEvent(::System::Action_1<::GlobalNamespace::XRSystemEventType>* value);
 
-  /// @brief Method get_hasHmdMounted, addr 0x5e53b10, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_hasHmdMounted, addr 0x5e3ad7c, size 0x8, virtual true, abstract: false, final true
   inline bool get_hasHmdMounted();
 
-  /// @brief Method get_hasInputFocus, addr 0x5e53af8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_hasInputFocus, addr 0x5e3ad64, size 0x8, virtual true, abstract: false, final true
   inline bool get_hasInputFocus();
 
   /// [CompilerGenerated]
-  /// @brief Method get_hasVrFocus, addr 0x5e53b00, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_hasVrFocus, addr 0x5e3ad6c, size 0x8, virtual true, abstract: false, final true
   inline bool get_hasVrFocus();
 
   /// @brief Convert to "::GlobalNamespace::IXRSystemState"
   constexpr ::GlobalNamespace::IXRSystemState* i___GlobalNamespace__IXRSystemState() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove__onChangeStateEvent, addr 0x5e53a38, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove__onChangeStateEvent, addr 0x5e3aca4, size 0xc0, virtual false, abstract: false, final false
   inline void remove__onChangeStateEvent(::System::Action_1<::GlobalNamespace::XRSystemEventType>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_hasVrFocus, addr 0x5e53b08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_hasVrFocus, addr 0x5e3ad74, size 0x8, virtual false, abstract: false, final false
   inline void set_hasVrFocus(bool value);
 
 protected:

@@ -266,7 +266,7 @@ System::Threading::Tasks::Task_1<TResult>::ContinueWith(::System::Func_2<::Syste
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::System::Threading::Tasks::Task_1<TResult>*>(),
                                        { "ContinueWith", { ::i2c::class_of<TNewResult>() }, { ::i2c::type_of<::System::Func_2<::System::Threading::Tasks::Task_1<TResult>*, TNewResult>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TNewResult>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TNewResult>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<TNewResult>*>(this, ___internal_method, continuationFunction);
 }
 template <typename TResult>
@@ -279,7 +279,7 @@ System::Threading::Tasks::Task_1<TResult>::ContinueWith(::System::Func_2<::Syste
                                                                                                 { ::i2c::class_of<TNewResult>() },
                                                                                                 { ::i2c::type_of<::System::Func_2<::System::Threading::Tasks::Task_1<TResult>*, TNewResult>*>(),
                                                                                                   ::i2c::type_of<::System::Threading::Tasks::TaskContinuationOptions>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TNewResult>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TNewResult>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<TNewResult>*>(this, ___internal_method, continuationFunction, continuationOptions);
 }
 template <typename TResult>
@@ -295,7 +295,7 @@ System::Threading::Tasks::Task_1<TResult>::ContinueWith(::System::Func_2<::Syste
                                          { ::i2c::class_of<TNewResult>() },
                                          { ::i2c::type_of<::System::Func_2<::System::Threading::Tasks::Task_1<TResult>*, TNewResult>*>(), ::i2c::type_of<::System::Threading::CancellationToken>(),
                                            ::i2c::type_of<::System::Threading::Tasks::TaskContinuationOptions>(), ::i2c::type_of<::System::Threading::Tasks::TaskScheduler*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TNewResult>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TNewResult>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<TNewResult>*>(this, ___internal_method, continuationFunction, cancellationToken, continuationOptions, scheduler);
 }
 template <typename TResult>
@@ -311,7 +311,7 @@ System::Threading::Tasks::Task_1<TResult>::ContinueWith(::System::Func_2<::Syste
                                          { ::i2c::class_of<TNewResult>() },
                                          { ::i2c::type_of<::System::Func_2<::System::Threading::Tasks::Task_1<TResult>*, TNewResult>*>(), ::i2c::type_of<::System::Threading::Tasks::TaskScheduler*>(),
                                            ::i2c::type_of<::System::Threading::CancellationToken>(), ::i2c::type_of<::System::Threading::Tasks::TaskContinuationOptions>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TNewResult>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TNewResult>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<TNewResult>*>(this, ___internal_method, continuationFunction, scheduler, cancellationToken, continuationOptions);
 }
 template <typename TResult> inline ::System::Threading::Tasks::Task_1<TResult>* System::Threading::Tasks::Task_1<TResult>::New_ctor() {

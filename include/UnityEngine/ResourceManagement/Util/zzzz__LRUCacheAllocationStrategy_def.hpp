@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ResourceManagement/Util/LRUCacheAllocationStrategy.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -55,18 +55,18 @@ public:
   /// @brief Convert operator to "::UnityEngine::ResourceManagement::Util::IAllocationStrategy"
   constexpr operator ::UnityEngine::ResourceManagement::Util::IAllocationStrategy*() noexcept;
 
-  /// @brief Method GetPool, addr 0x6d7d7fc, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method GetPool, addr 0x6d64a74, size 0x104, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::System::Object*>* GetPool();
 
-  /// @brief Method New, addr 0x6d7d9d4, size 0x15c, virtual true, abstract: false, final true
+  /// @brief Method New, addr 0x6d64c4c, size 0x15c, virtual true, abstract: false, final true
   inline ::System::Object* New(::System::Type* type, int32_t typeHash);
 
   static inline ::UnityEngine::ResourceManagement::Util::LRUCacheAllocationStrategy* New_ctor(int32_t poolMaxSize, int32_t poolCapacity, int32_t poolCacheMaxSize, int32_t initialPoolCacheCapacity);
 
-  /// @brief Method Release, addr 0x6d7db30, size 0x174, virtual true, abstract: false, final true
+  /// @brief Method Release, addr 0x6d64da8, size 0x174, virtual true, abstract: false, final true
   inline void Release(int32_t typeHash, ::System::Object* obj);
 
-  /// @brief Method ReleasePool, addr 0x6d7d900, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method ReleasePool, addr 0x6d64b78, size 0xd4, virtual false, abstract: false, final false
   inline void ReleasePool(::System::Collections::Generic::List_1<::System::Object*>* pool);
 
   constexpr ::System::Collections::Generic::Dictionary_2<int32_t, ::System::Collections::Generic::List_1<::System::Object*>*>* const& __cordl_internal_get_m_cache() const;
@@ -99,7 +99,7 @@ public:
 
   constexpr void __cordl_internal_set_m_poolMaxSize(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6d7d618, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d64890, size 0x1e4, virtual false, abstract: false, final false
   inline void _ctor(int32_t poolMaxSize, int32_t poolCapacity, int32_t poolCacheMaxSize, int32_t initialPoolCacheCapacity);
 
   /// @brief Convert to "::UnityEngine::ResourceManagement::Util::IAllocationStrategy"
@@ -120,7 +120,7 @@ public:
   LRUCacheAllocationStrategy(LRUCacheAllocationStrategy const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19209 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19207 };
 
   /// @brief Field m_poolMaxSize, offset: 0x10, size: 0x4, def value: None
   int32_t ___m_poolMaxSize;

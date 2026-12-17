@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputForUI/Event.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputForUI/zzzz__CommandEvent_def.hpp"
@@ -9,8 +9,8 @@ CORDL_MODULE_INIT
 #include "UnityEngine/InputForUI/zzzz__NavigationEvent_def.hpp"
 #include "UnityEngine/InputForUI/zzzz__PointerEvent_def.hpp"
 #include "UnityEngine/InputForUI/zzzz__TextInputEvent_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(Event)
@@ -150,7 +150,7 @@ public:
   static ::UnityEngine::InputForUI::Event_Type const TextInputEvent;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22578 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22494 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -185,7 +185,7 @@ public:
   Event_IMapFn_1(Event_IMapFn_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22579 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22495 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -215,7 +215,7 @@ public:
   constexpr Event_MapAsObject();
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22580 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22496 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x1 };
@@ -254,7 +254,7 @@ public:
   constexpr Event_MapAsEventSource();
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22581 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22497 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x1 };
@@ -293,7 +293,7 @@ public:
   constexpr Event_MapAsEventModifiers();
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22582 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22498 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x1 };
@@ -374,28 +374,28 @@ public:
   /// @brief Convert operator to "::UnityEngine::InputForUI::IEventProperties"
   constexpr operator ::UnityEngine::InputForUI::IEventProperties*();
 
-  /// @brief Method CompareType, addr 0x6ff6448, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method CompareType, addr 0x6fdd6cc, size 0xdc, virtual false, abstract: false, final false
   static inline int32_t CompareType(::UnityEngine::InputForUI::Event a, ::UnityEngine::InputForUI::Event b);
 
-  /// @brief Method Ensure, addr 0x6ff6688, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method Ensure, addr 0x6fdd90c, size 0x98, virtual false, abstract: false, final false
   inline void Ensure(::UnityEngine::InputForUI::Event_Type t);
 
-  /// @brief Method From, addr 0x6ff6f54, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method From, addr 0x6fde1d8, size 0x74, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputForUI::Event From(::UnityEngine::InputForUI::CommandEvent commandEvent);
 
-  /// @brief Method From, addr 0x6ff6e10, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method From, addr 0x6fde094, size 0x90, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputForUI::Event From(::UnityEngine::InputForUI::IMECompositionEvent imeCompositionEvent);
 
-  /// @brief Method From, addr 0x6ff6b3c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method From, addr 0x6fdddc0, size 0x88, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputForUI::Event From(::UnityEngine::InputForUI::KeyEvent keyEvent);
 
-  /// @brief Method From, addr 0x6ff703c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method From, addr 0x6fde2c0, size 0x90, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputForUI::Event From(::UnityEngine::InputForUI::NavigationEvent navigationEvent);
 
-  /// @brief Method From, addr 0x6ff6c3c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method From, addr 0x6fddec0, size 0x74, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputForUI::Event From(::UnityEngine::InputForUI::PointerEvent pointerEvent);
 
-  /// @brief Method From, addr 0x6ff6d28, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method From, addr 0x6fddfac, size 0x74, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputForUI::Event From(::UnityEngine::InputForUI::TextInputEvent textInputEvent);
 
   /// @brief Method Map, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -408,7 +408,7 @@ public:
     requires(::cordl_internals::type_constraint<TMapType, ::UnityEngine::InputForUI::Event_IMapFn_1<TOutputType>*>)
   inline TOutputType Map(TMapType fn);
 
-  /// @brief Method ToString, addr 0x6ff6720, size 0x190, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6fdd9a4, size 0x190, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::UnityEngine::InputForUI::CommandEvent const& __cordl_internal_get__commandEvent() const;
@@ -455,34 +455,34 @@ public:
 
   static inline ::ArrayW<::UnityEngine::InputForUI::Event_Type> getStaticF_TypesWithState();
 
-  /// @brief Method get_asCommandEvent, addr 0x6ff6fc8, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method get_asCommandEvent, addr 0x6fde24c, size 0x74, virtual false, abstract: false, final false
   inline ::UnityEngine::InputForUI::CommandEvent get_asCommandEvent();
 
-  /// @brief Method get_asIMECompositionEvent, addr 0x6ff6ea0, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method get_asIMECompositionEvent, addr 0x6fde124, size 0xb4, virtual false, abstract: false, final false
   inline ::UnityEngine::InputForUI::IMECompositionEvent get_asIMECompositionEvent();
 
-  /// @brief Method get_asKeyEvent, addr 0x6ff6bc4, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method get_asKeyEvent, addr 0x6fdde48, size 0x78, virtual false, abstract: false, final false
   inline ::UnityEngine::InputForUI::KeyEvent get_asKeyEvent();
 
-  /// @brief Method get_asNavigationEvent, addr 0x6ff70cc, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method get_asNavigationEvent, addr 0x6fde350, size 0x7c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputForUI::NavigationEvent get_asNavigationEvent();
 
-  /// @brief Method get_asObject, addr 0x6ff65a0, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method get_asObject, addr 0x6fdd824, size 0x74, virtual false, abstract: false, final false
   inline ::UnityEngine::InputForUI::IEventProperties* get_asObject();
 
-  /// @brief Method get_asPointerEvent, addr 0x6ff6cb0, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method get_asPointerEvent, addr 0x6fddf34, size 0x78, virtual false, abstract: false, final false
   inline ::UnityEngine::InputForUI::PointerEvent get_asPointerEvent();
 
-  /// @brief Method get_asTextInputEvent, addr 0x6ff6d9c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method get_asTextInputEvent, addr 0x6fde020, size 0x74, virtual false, abstract: false, final false
   inline ::UnityEngine::InputForUI::TextInputEvent get_asTextInputEvent();
 
-  /// @brief Method get_eventModifiers, addr 0x6ff6614, size 0x74, virtual true, abstract: false, final true
+  /// @brief Method get_eventModifiers, addr 0x6fdd898, size 0x74, virtual true, abstract: false, final true
   inline ::UnityEngine::InputForUI::EventModifiers get_eventModifiers();
 
-  /// @brief Method get_eventSource, addr 0x6ff6524, size 0x74, virtual true, abstract: false, final true
+  /// @brief Method get_eventSource, addr 0x6fdd7a8, size 0x74, virtual true, abstract: false, final true
   inline ::UnityEngine::InputForUI::EventSource get_eventSource();
 
-  /// @brief Method get_type, addr 0x6ff6598, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_type, addr 0x6fdd81c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputForUI::Event_Type get_type();
 
   /// @brief Convert to "::UnityEngine::InputForUI::IEventProperties"
@@ -608,7 +608,7 @@ private:
 
 public:
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22583 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22499 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x90 };

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Prng/DigestRandomGenerator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DigestRandomGenerator)
 namespace Org::BouncyCastle::Crypto::Prng {
@@ -45,33 +45,33 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::Prng::IRandomGenerator"
   constexpr operator ::Org::BouncyCastle::Crypto::Prng::IRandomGenerator*() noexcept;
 
-  /// @brief Method AddSeedMaterial, addr 0x36cdfa0, size 0xb4, virtual true, abstract: false, final true
+  /// @brief Method AddSeedMaterial, addr 0x36b87b8, size 0xb4, virtual true, abstract: false, final true
   inline void AddSeedMaterial(::ArrayW<uint8_t> inSeed);
 
-  /// @brief Method AddSeedMaterial, addr 0x36ce1d8, size 0xb4, virtual true, abstract: false, final true
+  /// @brief Method AddSeedMaterial, addr 0x36b89f0, size 0xb4, virtual true, abstract: false, final true
   inline void AddSeedMaterial(int64_t rSeed);
 
-  /// @brief Method CycleSeed, addr 0x36ce574, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method CycleSeed, addr 0x36b8d8c, size 0x34, virtual false, abstract: false, final false
   inline void CycleSeed();
 
-  /// @brief Method DigestAddCounter, addr 0x36ce28c, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method DigestAddCounter, addr 0x36b8aa4, size 0x10c, virtual false, abstract: false, final false
   inline void DigestAddCounter(int64_t seedVal);
 
-  /// @brief Method DigestDoFinal, addr 0x36ce11c, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method DigestDoFinal, addr 0x36b8934, size 0xbc, virtual false, abstract: false, final false
   inline void DigestDoFinal(::ArrayW<uint8_t> result);
 
-  /// @brief Method DigestUpdate, addr 0x36ce054, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method DigestUpdate, addr 0x36b886c, size 0xc8, virtual false, abstract: false, final false
   inline void DigestUpdate(::ArrayW<uint8_t> inSeed);
 
-  /// @brief Method GenerateState, addr 0x36ce500, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method GenerateState, addr 0x36b8d18, size 0x74, virtual false, abstract: false, final false
   inline void GenerateState();
 
   static inline ::Org::BouncyCastle::Crypto::Prng::DigestRandomGenerator* New_ctor(::Org::BouncyCastle::Crypto::IDigest* digest);
 
-  /// @brief Method NextBytes, addr 0x36ce398, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method NextBytes, addr 0x36b8bb0, size 0x18, virtual true, abstract: false, final true
   inline void NextBytes(::ArrayW<uint8_t> bytes);
 
-  /// @brief Method NextBytes, addr 0x36ce3b0, size 0x150, virtual true, abstract: false, final true
+  /// @brief Method NextBytes, addr 0x36b8bc8, size 0x150, virtual true, abstract: false, final true
   inline void NextBytes(::ArrayW<uint8_t> bytes, int32_t start, int32_t len);
 
   constexpr ::Org::BouncyCastle::Crypto::IDigest* const& __cordl_internal_get_digest() const;
@@ -104,7 +104,7 @@ public:
 
   constexpr void __cordl_internal_set_stateCounter(int64_t value);
 
-  /// @brief Method .ctor, addr 0x36cde3c, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36b8654, size 0x164, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::IDigest* digest);
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::Prng::IRandomGenerator"

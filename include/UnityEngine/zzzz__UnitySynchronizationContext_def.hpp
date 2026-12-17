@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UnitySynchronizationContext.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Threading/zzzz__SynchronizationContext_def.hpp"
@@ -44,10 +44,10 @@ namespace UnityEngine {
 struct CORDL_TYPE UnitySynchronizationContext_WorkRequest {
 public:
   // Declarations
-  /// @brief Method Invoke, addr 0x6f84958, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method Invoke, addr 0x6f6bbd0, size 0xcc, virtual false, abstract: false, final false
   inline void Invoke();
 
-  /// @brief Method .ctor, addr 0x6f84554, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f6b7cc, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Threading::SendOrPostCallback* callback, ::System::Object* state, ::System::Threading::ManualResetEvent* waitHandle);
 
   // Ctor Parameters []
@@ -61,7 +61,7 @@ public:
                                                     ::System::Threading::ManualResetEvent* m_WaitHandle) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9975 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9973 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -112,41 +112,41 @@ public:
   /// @brief Field m_TrackedCount, offset 0x2c, size 0x4
   __declspec(property(get = __cordl_internal_get_m_TrackedCount, put = __cordl_internal_set_m_TrackedCount)) int32_t m_TrackedCount;
 
-  /// @brief Method CreateCopy, addr 0x6f846f8, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method CreateCopy, addr 0x6f6b970, size 0x68, virtual true, abstract: false, final false
   inline ::System::Threading::SynchronizationContext* CreateCopy();
 
-  /// @brief Method Exec, addr 0x6f84760, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method Exec, addr 0x6f6b9d8, size 0x1f8, virtual false, abstract: false, final false
   inline void Exec();
 
   /// [RequiredByNativeCode]
-  /// @brief Method ExecutePendingTasks, addr 0x6f84ba4, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method ExecutePendingTasks, addr 0x6f6be1c, size 0xe4, virtual false, abstract: false, final false
   static inline bool ExecutePendingTasks(int64_t millisecondsTimeout);
 
   /// [RequiredByNativeCode]
-  /// @brief Method ExecuteTasks, addr 0x6f84b3c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method ExecuteTasks, addr 0x6f6bdb4, size 0x68, virtual false, abstract: false, final false
   static inline void ExecuteTasks();
 
-  /// @brief Method HasPendingTasks, addr 0x6f84a24, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method HasPendingTasks, addr 0x6f6bc9c, size 0x68, virtual false, abstract: false, final false
   inline bool HasPendingTasks();
 
   /// [RequiredByNativeCode]
-  /// @brief Method InitializeSynchronizationContext, addr 0x6f84a8c, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method InitializeSynchronizationContext, addr 0x6f6bd04, size 0xb0, virtual false, abstract: false, final false
   static inline void InitializeSynchronizationContext();
 
   static inline ::UnityEngine::UnitySynchronizationContext* New_ctor(int32_t mainThreadID);
 
   static inline ::UnityEngine::UnitySynchronizationContext* New_ctor(::System::Collections::Generic::List_1<::UnityEngine::UnitySynchronizationContext_WorkRequest>* queue, int32_t mainThreadID);
 
-  /// @brief Method OperationCompleted, addr 0x6f8457c, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method OperationCompleted, addr 0x6f6b7f4, size 0x1c, virtual true, abstract: false, final false
   inline void OperationCompleted();
 
-  /// @brief Method OperationStarted, addr 0x6f84560, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method OperationStarted, addr 0x6f6b7d8, size 0x1c, virtual true, abstract: false, final false
   inline void OperationStarted();
 
-  /// @brief Method Post, addr 0x6f84598, size 0x160, virtual true, abstract: false, final false
+  /// @brief Method Post, addr 0x6f6b810, size 0x160, virtual true, abstract: false, final false
   inline void Post(::System::Threading::SendOrPostCallback* callback, ::System::Object* state);
 
-  /// @brief Method Send, addr 0x6f84280, size 0x2d4, virtual true, abstract: false, final false
+  /// @brief Method Send, addr 0x6f6b4f8, size 0x2d4, virtual true, abstract: false, final false
   inline void Send(::System::Threading::SendOrPostCallback* callback, ::System::Object* state);
 
   constexpr ::System::Collections::Generic::List_1<::UnityEngine::UnitySynchronizationContext_WorkRequest>* const& __cordl_internal_get_m_AsyncWorkQueue() const;
@@ -173,13 +173,13 @@ public:
 
   constexpr void __cordl_internal_set_m_TrackedCount(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6f8414c, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f6b3c4, size 0xa8, virtual false, abstract: false, final false
   inline void _ctor(int32_t mainThreadID);
 
-  /// @brief Method .ctor, addr 0x6f841f4, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f6b46c, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::List_1<::UnityEngine::UnitySynchronizationContext_WorkRequest>* queue, int32_t mainThreadID);
 
-  /// @brief Method get_MainThreadId, addr 0x6f84144, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MainThreadId, addr 0x6f6b3bc, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_MainThreadId();
 
 protected:
@@ -197,7 +197,7 @@ public:
   UnitySynchronizationContext(UnitySynchronizationContext const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9976 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9974 };
 
   /// @brief Field m_AsyncWorkQueue, offset: 0x18, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<::UnityEngine::UnitySynchronizationContext_WorkRequest>* ___m_AsyncWorkQueue;

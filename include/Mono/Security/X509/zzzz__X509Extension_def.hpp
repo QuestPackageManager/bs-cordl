@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Mono/Security/X509/X509Extension.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X509Extension)
 namespace Mono::Security {
@@ -45,26 +45,26 @@ public:
   /// @brief Field extnValue, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_extnValue, put = __cordl_internal_set_extnValue)) ::Mono::Security::ASN1* extnValue;
 
-  /// @brief Method Decode, addr 0x5eecfcc, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Decode, addr 0x5ed4238, size 0x4, virtual true, abstract: false, final false
   inline void Decode();
 
-  /// @brief Method Encode, addr 0x5eecfd0, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Encode, addr 0x5ed423c, size 0x4, virtual true, abstract: false, final false
   inline void Encode();
 
-  /// @brief Method Equals, addr 0x5eecfe4, size 0x12c, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x5ed4250, size 0x12c, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetHashCode, addr 0x5eed110, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x5ed437c, size 0x1c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::Mono::Security::X509::X509Extension* New_ctor(::Mono::Security::ASN1* asn1);
 
   static inline ::Mono::Security::X509::X509Extension* New_ctor(::Mono::Security::X509::X509Extension* extension);
 
-  /// @brief Method ToString, addr 0x5eed36c, size 0xdc, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x5ed45d8, size 0xdc, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method WriteLine, addr 0x5eed12c, size 0x240, virtual false, abstract: false, final false
+  /// @brief Method WriteLine, addr 0x5ed4398, size 0x240, virtual false, abstract: false, final false
   inline void WriteLine(::System::Text::StringBuilder* sb, int32_t n, int32_t pos);
 
   constexpr bool const& __cordl_internal_get_extnCritical() const;
@@ -85,19 +85,19 @@ public:
 
   constexpr void __cordl_internal_set_extnValue(::Mono::Security::ASN1* value);
 
-  /// @brief Method .ctor, addr 0x5eecbac, size 0x2bc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ed3e18, size 0x2bc, virtual false, abstract: false, final false
   inline void _ctor(::Mono::Security::ASN1* asn1);
 
-  /// @brief Method .ctor, addr 0x5eece68, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ed40d4, size 0x138, virtual false, abstract: false, final false
   inline void _ctor(::Mono::Security::X509::X509Extension* extension);
 
-  /// @brief Method get_Critical, addr 0x5eecfdc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Critical, addr 0x5ed4248, size 0x8, virtual false, abstract: false, final false
   inline bool get_Critical();
 
-  /// @brief Method get_Oid, addr 0x5eecfd4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Oid, addr 0x5ed4240, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Oid();
 
-  /// @brief Method get_Value, addr 0x5eecfa0, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x5ed420c, size 0x2c, virtual false, abstract: false, final false
   inline ::Mono::Security::ASN1* get_Value();
 
 protected:
@@ -115,7 +115,7 @@ public:
   X509Extension(X509Extension const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20023 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20021 };
 
   /// @brief Field extnOid, offset: 0x10, size: 0x8, def value: None
   ::StringW ___extnOid;

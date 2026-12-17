@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/ComponentModel/AttributeProviderAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(AttributeProviderAttribute)
 // Forward declare root types
 namespace System::ComponentModel {
@@ -44,11 +44,11 @@ public:
   constexpr void __cordl_internal_set__TypeName_k__BackingField(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method get_PropertyName, addr 0x681ba14, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_PropertyName, addr 0x6802c8c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_PropertyName();
 
   /// [CompilerGenerated]
-  /// @brief Method get_TypeName, addr 0x681ba0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_TypeName, addr 0x6802c84, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_TypeName();
 
 protected:
@@ -66,7 +66,7 @@ public:
   AttributeProviderAttribute(AttributeProviderAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12182 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12180 };
 
   /// [CompilerGenerated]
   /// @brief Field <TypeName>k__BackingField, offset: 0x10, size: 0x8, def value: None

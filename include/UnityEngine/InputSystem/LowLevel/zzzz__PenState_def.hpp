@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/LowLevel/PenState.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Vector2_def.hpp"
@@ -58,7 +58,7 @@ public:
   /// @brief Convert operator to "::UnityEngine::InputSystem::LowLevel::IInputStateTypeInfo"
   constexpr operator ::UnityEngine::InputSystem::LowLevel::IInputStateTypeInfo*();
 
-  /// @brief Method WithButton, addr 0x6a180fc, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method WithButton, addr 0x69ff374, size 0x34, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::LowLevel::PenState WithButton(::UnityEngine::InputSystem::PenButton button, bool state);
 
   constexpr uint16_t const& __cordl_internal_get_buttons() const;
@@ -103,10 +103,10 @@ public:
 
   constexpr void __cordl_internal_set_twist(float_t value);
 
-  /// @brief Method get_Format, addr 0x6a180f0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_Format, addr 0x69ff368, size 0xc, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::Utilities::FourCC get_Format();
 
-  /// @brief Method get_format, addr 0x6a18130, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method get_format, addr 0x69ff3a8, size 0xc, virtual true, abstract: false, final true
   inline ::UnityEngine::InputSystem::Utilities::FourCC get_format();
 
   /// @brief Convert to "::UnityEngine::InputSystem::LowLevel::IInputStateTypeInfo"
@@ -259,7 +259,7 @@ private:
 
 public:
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10971 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10969 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x24 };

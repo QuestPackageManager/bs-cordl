@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Macs/CbcBlockCipherMac.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CbcBlockCipherMac)
 namespace Org::BouncyCastle::Crypto::Paddings {
@@ -54,16 +54,16 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::IMac"
   constexpr operator ::Org::BouncyCastle::Crypto::IMac*() noexcept;
 
-  /// @brief Method BlockUpdate, addr 0x3697e54, size 0x290, virtual true, abstract: false, final true
+  /// @brief Method BlockUpdate, addr 0x368266c, size 0x290, virtual true, abstract: false, final true
   inline void BlockUpdate(::ArrayW<uint8_t> input, int32_t inOff, int32_t len);
 
-  /// @brief Method DoFinal, addr 0x36980e4, size 0x2b8, virtual true, abstract: false, final true
+  /// @brief Method DoFinal, addr 0x36828fc, size 0x2b8, virtual true, abstract: false, final true
   inline int32_t DoFinal(::ArrayW<uint8_t> output, int32_t outOff);
 
-  /// @brief Method GetMacSize, addr 0x3697d34, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method GetMacSize, addr 0x368254c, size 0x8, virtual true, abstract: false, final true
   inline int32_t GetMacSize();
 
-  /// @brief Method Init, addr 0x3697bac, size 0xc4, virtual true, abstract: false, final true
+  /// @brief Method Init, addr 0x36823c4, size 0xc4, virtual true, abstract: false, final true
   inline void Init(::Org::BouncyCastle::Crypto::ICipherParameters* parameters);
 
   static inline ::Org::BouncyCastle::Crypto::Macs::CbcBlockCipherMac* New_ctor(::Org::BouncyCastle::Crypto::IBlockCipher* cipher);
@@ -75,10 +75,10 @@ public:
 
   static inline ::Org::BouncyCastle::Crypto::Macs::CbcBlockCipherMac* New_ctor(::Org::BouncyCastle::Crypto::IBlockCipher* cipher, ::Org::BouncyCastle::Crypto::Paddings::IBlockCipherPadding* padding);
 
-  /// @brief Method Reset, addr 0x3697c70, size 0xc4, virtual true, abstract: false, final true
+  /// @brief Method Reset, addr 0x3682488, size 0xc4, virtual true, abstract: false, final true
   inline void Reset();
 
-  /// @brief Method Update, addr 0x3697d3c, size 0x118, virtual true, abstract: false, final true
+  /// @brief Method Update, addr 0x3682554, size 0x118, virtual true, abstract: false, final true
   inline void Update(uint8_t input);
 
   constexpr ::ArrayW<uint8_t> const& __cordl_internal_get_buf() const;
@@ -111,19 +111,19 @@ public:
 
   constexpr void __cordl_internal_set_padding(::Org::BouncyCastle::Crypto::Paddings::IBlockCipherPadding* value);
 
-  /// @brief Method .ctor, addr 0x36976e8, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3681f00, size 0xc4, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::IBlockCipher* cipher);
 
-  /// @brief Method .ctor, addr 0x36979f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3682208, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::IBlockCipher* cipher, int32_t macSizeInBits);
 
-  /// @brief Method .ctor, addr 0x36977ac, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3681fc4, size 0x17c, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::IBlockCipher* cipher, int32_t macSizeInBits, ::Org::BouncyCastle::Crypto::Paddings::IBlockCipherPadding* padding);
 
-  /// @brief Method .ctor, addr 0x3697928, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3682140, size 0xc8, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::IBlockCipher* cipher, ::Org::BouncyCastle::Crypto::Paddings::IBlockCipherPadding* padding);
 
-  /// @brief Method get_AlgorithmName, addr 0x3697b08, size 0xa4, virtual true, abstract: false, final true
+  /// @brief Method get_AlgorithmName, addr 0x3682320, size 0xa4, virtual true, abstract: false, final true
   inline ::StringW get_AlgorithmName();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::IMac"

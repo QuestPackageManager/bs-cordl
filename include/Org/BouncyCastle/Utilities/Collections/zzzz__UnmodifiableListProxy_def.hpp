@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Utilities/Collections/UnmodifiableListProxy.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Utilities/Collections/zzzz__UnmodifiableList_def.hpp"
@@ -43,19 +43,19 @@ public:
   /// @brief Field l, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_l, put = __cordl_internal_set_l)) ::System::Collections::IList* l;
 
-  /// @brief Method Contains, addr 0x38da968, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method Contains, addr 0x38c5180, size 0xb8, virtual true, abstract: false, final false
   inline bool Contains(::System::Object* o);
 
-  /// @brief Method CopyTo, addr 0x38daa20, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method CopyTo, addr 0x38c5238, size 0xbc, virtual true, abstract: false, final false
   inline void CopyTo(::System::Array* array, int32_t index);
 
-  /// @brief Method GetEnumerator, addr 0x38dab84, size 0xa4, virtual true, abstract: false, final false
+  /// @brief Method GetEnumerator, addr 0x38c539c, size 0xa4, virtual true, abstract: false, final false
   inline ::System::Collections::IEnumerator* GetEnumerator();
 
-  /// @brief Method GetValue, addr 0x38daed8, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x38c56f0, size 0xb4, virtual true, abstract: false, final false
   inline ::System::Object* GetValue(int32_t i);
 
-  /// @brief Method IndexOf, addr 0x38dac28, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method IndexOf, addr 0x38c5440, size 0xb8, virtual true, abstract: false, final false
   inline int32_t IndexOf(::System::Object* o);
 
   static inline ::Org::BouncyCastle::Utilities::Collections::UnmodifiableListProxy* New_ctor(::System::Collections::IList* l);
@@ -66,19 +66,19 @@ public:
 
   constexpr void __cordl_internal_set_l(::System::Collections::IList* value);
 
-  /// @brief Method .ctor, addr 0x38d74f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38c1d10, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::IList* l);
 
-  /// @brief Method get_Count, addr 0x38daadc, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method get_Count, addr 0x38c52f4, size 0xa8, virtual true, abstract: false, final false
   inline int32_t get_Count();
 
-  /// @brief Method get_IsFixedSize, addr 0x38dace0, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method get_IsFixedSize, addr 0x38c54f8, size 0xa8, virtual true, abstract: false, final false
   inline bool get_IsFixedSize();
 
-  /// @brief Method get_IsSynchronized, addr 0x38dad88, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method get_IsSynchronized, addr 0x38c55a0, size 0xa8, virtual true, abstract: false, final false
   inline bool get_IsSynchronized();
 
-  /// @brief Method get_SyncRoot, addr 0x38dae30, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method get_SyncRoot, addr 0x38c5648, size 0xa8, virtual true, abstract: false, final false
   inline ::System::Object* get_SyncRoot();
 
 protected:

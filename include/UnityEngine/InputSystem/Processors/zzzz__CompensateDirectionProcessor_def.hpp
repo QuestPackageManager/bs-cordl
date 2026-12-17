@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Processors/CompensateDirectionProcessor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/zzzz__InputProcessor_1_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(CompensateDirectionProcessor)
 namespace UnityEngine::InputSystem {
 class InputControl;
@@ -35,16 +35,16 @@ public:
 
   static inline ::UnityEngine::InputSystem::Processors::CompensateDirectionProcessor* New_ctor();
 
-  /// @brief Method Process, addr 0x6a28104, size 0x214, virtual true, abstract: false, final false
+  /// @brief Method Process, addr 0x6a0f37c, size 0x214, virtual true, abstract: false, final false
   inline ::UnityEngine::Vector3 Process(::UnityEngine::Vector3 value, ::UnityEngine::InputSystem::InputControl* control);
 
-  /// @brief Method ToString, addr 0x6a28318, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6a0f590, size 0x44, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x6a28364, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a0f5dc, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_cachingPolicy, addr 0x6a2835c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_cachingPolicy, addr 0x6a0f5d4, size 0x8, virtual true, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputProcessor_CachingPolicy get_cachingPolicy();
 
 protected:
@@ -62,7 +62,7 @@ public:
   CompensateDirectionProcessor(CompensateDirectionProcessor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11048 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11046 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Zenject/ZenAutoInjecter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ZenAutoInjecter)
@@ -75,7 +75,7 @@ public:
   static ::Zenject::ZenAutoInjecter_ContainerSources const SearchHierarchy;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15736 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15734 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -108,17 +108,17 @@ public:
   /// @brief Field _hasInjected, offset 0x24, size 0x1
   __declspec(property(get = __cordl_internal_get__hasInjected, put = __cordl_internal_set__hasInjected)) bool _hasInjected;
 
-  /// @brief Method Awake, addr 0x737940c, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x7360694, size 0x48, virtual false, abstract: false, final false
   inline void Awake();
 
   /// [Inject]
-  /// @brief Method Construct, addr 0x73793cc, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method Construct, addr 0x7360654, size 0x40, virtual false, abstract: false, final false
   inline void Construct();
 
-  /// @brief Method GetContainerForCurrentScene, addr 0x7379598, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method GetContainerForCurrentScene, addr 0x7360820, size 0x94, virtual false, abstract: false, final false
   inline ::Zenject::DiContainer* GetContainerForCurrentScene();
 
-  /// @brief Method LookupContainer, addr 0x7379454, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method LookupContainer, addr 0x73606dc, size 0x144, virtual false, abstract: false, final false
   inline ::Zenject::DiContainer* LookupContainer();
 
   static inline ::Zenject::ZenAutoInjecter* New_ctor();
@@ -136,19 +136,19 @@ public:
   constexpr void __cordl_internal_set__hasInjected(bool value);
 
   /// [Preserve]
-  /// @brief Method __zenCreateInjectTypeInfo, addr 0x73796bc, size 0x22c, virtual false, abstract: false, final false
+  /// @brief Method __zenCreateInjectTypeInfo, addr 0x7360944, size 0x22c, virtual false, abstract: false, final false
   static inline ::Zenject::InjectTypeInfo* __zenCreateInjectTypeInfo();
 
-  /// @brief Method __zenInjectMethod0, addr 0x7379638, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method __zenInjectMethod0, addr 0x73608c0, size 0x84, virtual false, abstract: false, final false
   static inline void __zenInjectMethod0(::System::Object* P_0, ::ArrayW<::System::Object*> P_1);
 
-  /// @brief Method .ctor, addr 0x737962c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x73608b4, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_ContainerSource, addr 0x73793bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ContainerSource, addr 0x7360644, size 0x8, virtual false, abstract: false, final false
   inline ::Zenject::ZenAutoInjecter_ContainerSources get_ContainerSource();
 
-  /// @brief Method set_ContainerSource, addr 0x73793c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ContainerSource, addr 0x736064c, size 0x8, virtual false, abstract: false, final false
   inline void set_ContainerSource(::Zenject::ZenAutoInjecter_ContainerSources value);
 
 protected:
@@ -166,7 +166,7 @@ public:
   ZenAutoInjecter(ZenAutoInjecter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15737 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15735 };
 
   /// [SerializeField]
   /// @brief Field _containerSource, offset: 0x20, size: 0x4, def value: None

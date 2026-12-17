@@ -10,7 +10,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::SceneManagement::Scene, bool)>(&::GlobalNamespace::UnityScenesHelper::SetRootObjectsActive)> {
   constexpr static std::size_t size = 0xa0;
-  constexpr static std::size_t addrs = 0x35d7a10;
+  constexpr static std::size_t addrs = 0x35c2228;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -27,7 +27,7 @@ inline void GlobalNamespace::UnityScenesHelper::GetComponentsInScene(::UnityEngi
                                               { "GetComponentsInScene",
                                                 { ::i2c::class_of<T>() },
                                                 { ::i2c::type_of<::UnityEngine::SceneManagement::Scene>(), ::i2c::type_of<::System::Collections::Generic::List_1<T>*>(), ::i2c::type_of<bool>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, scene, components, includeInactive);
 }
 inline void GlobalNamespace::UnityScenesHelper::SetRootObjectsActive(::UnityEngine::SceneManagement::Scene scene, bool active) {

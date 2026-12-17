@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/LowLevelPhysics2D/PhysicsWorldDefinition.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/LowLevelPhysics2D/zzzz__PhysicsWorld_def.hpp"
@@ -25,13 +25,13 @@ namespace UnityEngine::LowLevelPhysics2D {
 struct CORDL_TYPE PhysicsWorldDefinition {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x7016160, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ffd3e4, size 0x38, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x700f73c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ff69c0, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(bool useSettings);
 
-  /// @brief Method get_defaultDefinition, addr 0x7016198, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method get_defaultDefinition, addr 0x6ffd41c, size 0x7c, virtual false, abstract: false, final false
   static inline ::UnityEngine::LowLevelPhysics2D::PhysicsWorldDefinition get_defaultDefinition();
 
   // Ctor Parameters []
@@ -69,7 +69,7 @@ public:
                                    ::UnityEngine::LowLevelPhysics2D::PhysicsWorld_DrawColors m_DrawColors) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21634 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21548 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x338 };

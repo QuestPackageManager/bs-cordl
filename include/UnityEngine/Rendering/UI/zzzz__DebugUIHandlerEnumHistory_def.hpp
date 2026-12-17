@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/UI/DebugUIHandlerEnumHistory.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/Rendering/UI/zzzz__DebugUIHandlerEnumField_def.hpp"
 #include "UnityEngine/UI/zzzz__Text_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(DebugUIHandlerEnumHistory)
@@ -70,26 +70,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x6c6f804, size 0xf0, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x6c56a7c, size 0xf0, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::UnityEngine::Rendering::UI::DebugUIHandlerEnumHistory__RefreshAfterSanitization_d__4* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x6c6f8f4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x6c56b6c, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x6c6f8fc, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x6c56b74, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x6c6f934, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x6c56bac, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x6c6f800, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x6c56a78, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -111,7 +111,7 @@ public:
   constexpr void __cordl_internal_set___4__this(::UnityW<::UnityEngine::Rendering::UI::DebugUIHandlerEnumHistory> value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x6c6f7f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c56a6c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -138,7 +138,7 @@ public:
   DebugUIHandlerEnumHistory__RefreshAfterSanitization_d__4(DebugUIHandlerEnumHistory__RefreshAfterSanitization_d__4 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9441 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9439 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -176,13 +176,13 @@ public:
   static inline ::UnityEngine::Rendering::UI::DebugUIHandlerEnumHistory* New_ctor();
 
   /// [IteratorStateMachine(typeof(UnityEngine.Rendering.UI.DebugUIHandlerEnumHistory::<RefreshAfterSanitization>d__4))]
-  /// @brief Method RefreshAfterSanitization, addr 0x6c6f7a0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method RefreshAfterSanitization, addr 0x6c56a18, size 0x54, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* RefreshAfterSanitization();
 
-  /// @brief Method SetWidget, addr 0x6c6f2f0, size 0x28c, virtual true, abstract: false, final false
+  /// @brief Method SetWidget, addr 0x6c56568, size 0x28c, virtual true, abstract: false, final false
   inline void SetWidget(::UnityEngine::Rendering::DebugUI_Widget* widget);
 
-  /// @brief Method UpdateValueLabel, addr 0x6c6f57c, size 0x224, virtual true, abstract: false, final false
+  /// @brief Method UpdateValueLabel, addr 0x6c567f4, size 0x224, virtual true, abstract: false, final false
   inline void UpdateValueLabel();
 
   constexpr ::ArrayW<::UnityW<::UnityEngine::UI::Text>> const& __cordl_internal_get_historyValues() const;
@@ -191,7 +191,7 @@ public:
 
   constexpr void __cordl_internal_set_historyValues(::ArrayW<::UnityW<::UnityEngine::UI::Text>> value);
 
-  /// @brief Method .ctor, addr 0x6c6f7fc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c56a74, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -209,7 +209,7 @@ public:
   DebugUIHandlerEnumHistory(DebugUIHandlerEnumHistory const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9442 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9440 };
 
   /// @brief Field k_XOffset offset 0xffffffff size 0x4
   static constexpr float_t k_XOffset{ static_cast<float_t>(230.0f) };

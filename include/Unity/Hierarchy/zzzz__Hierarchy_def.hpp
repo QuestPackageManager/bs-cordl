@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "Unity/Hierarchy/Hierarchy.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
 #include "System/zzzz__MulticastDelegate_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Hierarchy)
 namespace System {
@@ -82,7 +82,7 @@ namespace Unity::Hierarchy {
 class CORDL_TYPE Hierarchy_BindingsMarshaller : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method ConvertToUnmanaged, addr 0x6fd52c0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method ConvertToUnmanaged, addr 0x6fbc544, size 0x14, virtual false, abstract: false, final false
   static inline ::System::IntPtr ConvertToUnmanaged(::Unity::Hierarchy::Hierarchy* hierarchy);
 
 protected:
@@ -100,7 +100,7 @@ public:
   Hierarchy_BindingsMarshaller(Hierarchy_BindingsMarshaller const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22695 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22611 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -116,12 +116,12 @@ namespace Unity::Hierarchy {
 class CORDL_TYPE Hierarchy_HandlerCreatedEventHandler : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method Invoke, addr 0x6fd5418, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x6fbc69c, size 0x14, virtual true, abstract: false, final false
   inline void Invoke(::Unity::Hierarchy::HierarchyNodeTypeHandlerBase* handler);
 
   static inline ::Unity::Hierarchy::Hierarchy_HandlerCreatedEventHandler* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x6fd52d4, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fbc558, size 0x144, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -139,7 +139,7 @@ public:
   Hierarchy_HandlerCreatedEventHandler(Hierarchy_HandlerCreatedEventHandler const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22696 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22612 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -189,93 +189,93 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Add, addr 0x6fd44ec, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x6fbb770, size 0x4, virtual false, abstract: false, final false
   inline ::Unity::Hierarchy::HierarchyNode Add(/* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> parent);
 
   /// [FreeFunction("HierarchyBindings::AddNode", HasExplicitThis = true, IsThreadSafe = true, ThrowsException = true)]
-  /// @brief Method AddNode, addr 0x6fd44f0, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method AddNode, addr 0x6fbb774, size 0x70, virtual false, abstract: false, final false
   inline ::Unity::Hierarchy::HierarchyNode AddNode(/* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> parent);
 
-  /// @brief Method AddNode_Injected, addr 0x6fd4c50, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method AddNode_Injected, addr 0x6fbbed4, size 0x54, virtual false, abstract: false, final false
   static inline void AddNode_Injected(::System::IntPtr _unity_self, /* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> parent, ::by_ref<::Unity::Hierarchy::HierarchyNode> ret);
 
   /// [FreeFunction("HierarchyBindings::Create", IsThreadSafe = true)]
-  /// @brief Method Create, addr 0x6fd42a8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x6fbb52c, size 0x54, virtual false, abstract: false, final false
   static inline ::System::IntPtr Create(::System::IntPtr handlePtr, ::by_ref<::System::IntPtr> rootPtr, ::by_ref<::System::IntPtr> versionPtr);
 
   /// [RequiredByNativeCode]
-  /// @brief Method CreateHierarchy, addr 0x6fd50c0, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method CreateHierarchy, addr 0x6fbc344, size 0x70, virtual false, abstract: false, final false
   static inline ::System::IntPtr CreateHierarchy(::System::IntPtr nativePtr, ::System::IntPtr rootPtr, ::System::IntPtr versionPtr);
 
   /// [FreeFunction("HierarchyBindings::Destroy", IsThreadSafe = true)]
-  /// @brief Method Destroy, addr 0x6fd4410, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Destroy, addr 0x6fbb694, size 0x3c, virtual false, abstract: false, final false
   static inline void Destroy(::System::IntPtr nativePtr);
 
-  /// @brief Method Dispose, addr 0x6fd43a8, size 0x68, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6fbb62c, size 0x68, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x6fd4354, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x6fbb5d8, size 0x54, virtual false, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method EnumerateChildren, addr 0x6fd483c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method EnumerateChildren, addr 0x6fbbac0, size 0x34, virtual false, abstract: false, final false
   inline ::Unity::Hierarchy::HierarchyNodeChildren EnumerateChildren(/* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> node);
 
   /// [FreeFunction("HierarchyBindings::EnumerateChildrenPtr", HasExplicitThis = true, IsThreadSafe = true, ThrowsException = true)]
-  /// @brief Method EnumerateChildrenPtr, addr 0x6fd4870, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method EnumerateChildrenPtr, addr 0x6fbbaf4, size 0x58, virtual false, abstract: false, final false
   inline ::System::IntPtr EnumerateChildrenPtr(/* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> node);
 
-  /// @brief Method EnumerateChildrenPtr_Injected, addr 0x6fd4cf8, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method EnumerateChildrenPtr_Injected, addr 0x6fbbf7c, size 0x44, virtual false, abstract: false, final false
   static inline ::System::IntPtr EnumerateChildrenPtr_Injected(::System::IntPtr _unity_self, /* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> node);
 
-  /// @brief Method EnumerateNodeTypeHandlersBase, addr 0x6fd444c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method EnumerateNodeTypeHandlersBase, addr 0x6fbb6d0, size 0x4, virtual false, abstract: false, final false
   inline ::Unity::Hierarchy::HierarchyNodeTypeHandlerBaseEnumerable EnumerateNodeTypeHandlersBase();
 
   /// [NativeMethod(IsThreadSafe = true, ThrowsException = true)]
-  /// @brief Method Exists, addr 0x6fd4450, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method Exists, addr 0x6fbb6d4, size 0x58, virtual false, abstract: false, final false
   inline bool Exists(/* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> node);
 
-  /// @brief Method Exists_Injected, addr 0x6fd44a8, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method Exists_Injected, addr 0x6fbb72c, size 0x44, virtual false, abstract: false, final false
   static inline bool Exists_Injected(::System::IntPtr _unity_self, /* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> node);
 
-  /// @brief Method Finalize, addr 0x6fd430c, size 0x48, virtual true, abstract: false, final false
+  /// @brief Method Finalize, addr 0x6fbb590, size 0x48, virtual true, abstract: false, final false
   inline void Finalize();
 
-  /// @brief Method FromIntPtr, addr 0x6fd4b48, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method FromIntPtr, addr 0x6fbbdcc, size 0x88, virtual false, abstract: false, final false
   static inline ::Unity::Hierarchy::Hierarchy* FromIntPtr(::System::IntPtr handlePtr);
 
   /// [NativeMethod(IsThreadSafe = true, ThrowsException = true)]
-  /// @brief Method GetChildren, addr 0x6fd4690, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method GetChildren, addr 0x6fbb914, size 0x158, virtual false, abstract: false, final false
   inline ::ArrayW<::Unity::Hierarchy::HierarchyNode> GetChildren(/* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> node);
 
   /// [NativeMethod(IsThreadSafe = true, ThrowsException = true)]
-  /// @brief Method GetChildrenCount, addr 0x6fd48c8, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method GetChildrenCount, addr 0x6fbbb4c, size 0x58, virtual false, abstract: false, final false
   inline int32_t GetChildrenCount(/* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> node);
 
-  /// @brief Method GetChildrenCount_Injected, addr 0x6fd4920, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetChildrenCount_Injected, addr 0x6fbbba4, size 0x44, virtual false, abstract: false, final false
   static inline int32_t GetChildrenCount_Injected(::System::IntPtr _unity_self, /* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> node);
 
-  /// @brief Method GetChildren_Injected, addr 0x6fd47e8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method GetChildren_Injected, addr 0x6fbba6c, size 0x54, virtual false, abstract: false, final false
   static inline void GetChildren_Injected(::System::IntPtr _unity_self, /* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> node,
                                           ::by_ref<::UnityEngine::Bindings::BlittableArrayWrapper> ret);
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.HierarchyModule" })]
   /// [FreeFunction("HierarchyBindings::GetNodeTypeHandlersBaseCount", HasExplicitThis = true, IsThreadSafe = true)]
-  /// @brief Method GetNodeTypeHandlersBaseCount, addr 0x6fd3948, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method GetNodeTypeHandlersBaseCount, addr 0x6fbabcc, size 0x50, virtual false, abstract: false, final false
   inline int32_t GetNodeTypeHandlersBaseCount();
 
-  /// @brief Method GetNodeTypeHandlersBaseCount_Injected, addr 0x6fd4bd0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetNodeTypeHandlersBaseCount_Injected, addr 0x6fbbe54, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t GetNodeTypeHandlersBaseCount_Injected(::System::IntPtr _unity_self);
 
   /// [FreeFunction("HierarchyBindings::GetNodeTypeHandlersBaseSpan", HasExplicitThis = true, IsThreadSafe = true, ThrowsException = true)]
   /// [VisibleToOtherModules(new[] { "UnityEngine.HierarchyModule" })]
-  /// @brief Method GetNodeTypeHandlersBaseSpan, addr 0x6fd3998, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method GetNodeTypeHandlersBaseSpan, addr 0x6fbac1c, size 0xc8, virtual false, abstract: false, final false
   inline int32_t GetNodeTypeHandlersBaseSpan(::System::Span_1<::System::IntPtr> outHandlers);
 
-  /// @brief Method GetNodeTypeHandlersBaseSpan_Injected, addr 0x6fd4c0c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetNodeTypeHandlersBaseSpan_Injected, addr 0x6fbbe90, size 0x44, virtual false, abstract: false, final false
   static inline int32_t GetNodeTypeHandlersBaseSpan_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> outHandlers);
 
   /// [FreeFunction("HierarchyBindings::GetOrCreateProperty", HasExplicitThis = true, IsThreadSafe = true, ThrowsException = true)]
-  /// @brief Method GetOrCreateProperty, addr 0x6fd4d3c, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method GetOrCreateProperty, addr 0x6fbbfc0, size 0x170, virtual false, abstract: false, final false
   inline ::Unity::Hierarchy::HierarchyPropertyId GetOrCreateProperty(::StringW name, /* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyPropertyDescriptor const> descriptor);
 
   /// @brief Method GetOrCreatePropertyUnmanaged, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -283,28 +283,28 @@ public:
     requires(::cordl_internals::value_type_constraint<T> && ::cordl_internals::default_constructor_constraint<T>)
   inline ::Unity::Hierarchy::HierarchyPropertyUnmanaged_1<T> GetOrCreatePropertyUnmanaged(::StringW name, ::Unity::Hierarchy::HierarchyPropertyStorageType type);
 
-  /// @brief Method GetOrCreateProperty_Injected, addr 0x6fd4eac, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetOrCreateProperty_Injected, addr 0x6fbc130, size 0x5c, virtual false, abstract: false, final false
   static inline void GetOrCreateProperty_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> name,
                                                   /* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyPropertyDescriptor const> descriptor, ::by_ref<::Unity::Hierarchy::HierarchyPropertyId> ret);
 
   /// [NativeMethod(IsThreadSafe = true, ThrowsException = true)]
-  /// @brief Method GetParent, addr 0x6fd45cc, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method GetParent, addr 0x6fbb850, size 0x70, virtual false, abstract: false, final false
   inline ::Unity::Hierarchy::HierarchyNode GetParent(/* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> node);
 
-  /// @brief Method GetParent_Injected, addr 0x6fd463c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method GetParent_Injected, addr 0x6fbb8c0, size 0x54, virtual false, abstract: false, final false
   static inline void GetParent_Injected(::System::IntPtr _unity_self, /* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> node, ::by_ref<::Unity::Hierarchy::HierarchyNode> ret);
 
   /// [FreeFunction("HierarchyBindings::GetPropertyRaw", HasExplicitThis = true, IsThreadSafe = true, ThrowsException = true)]
-  /// @brief Method GetPropertyRaw, addr 0x6fd4ff4, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method GetPropertyRaw, addr 0x6fbc278, size 0x70, virtual false, abstract: false, final false
   inline void* GetPropertyRaw(/* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyPropertyId const> property, /* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> node,
                               ::by_ref<int32_t> size);
 
-  /// @brief Method GetPropertyRaw_Injected, addr 0x6fd5064, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetPropertyRaw_Injected, addr 0x6fbc2e8, size 0x5c, virtual false, abstract: false, final false
   static inline void* GetPropertyRaw_Injected(::System::IntPtr _unity_self, /* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyPropertyId const> property,
                                               /* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> node, ::by_ref<int32_t> size);
 
   /// [RequiredByNativeCode]
-  /// @brief Method InvokeHandlerCreated, addr 0x6fd5130, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method InvokeHandlerCreated, addr 0x6fbc3b4, size 0x190, virtual false, abstract: false, final false
   static inline void InvokeHandlerCreated(::System::IntPtr hierarchyPtr, ::System::IntPtr handlerPtr);
 
   static inline ::Unity::Hierarchy::Hierarchy* New_ctor();
@@ -312,44 +312,44 @@ public:
   static inline ::Unity::Hierarchy::Hierarchy* New_ctor(::System::IntPtr nativePtr, ::System::IntPtr rootPtr, ::System::IntPtr versionPtr);
 
   /// [FreeFunction("HierarchyBindings::SetNodeParent", HasExplicitThis = true, IsThreadSafe = true, ThrowsException = true)]
-  /// @brief Method SetNodeParent, addr 0x6fd4564, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method SetNodeParent, addr 0x6fbb7e8, size 0x68, virtual false, abstract: false, final false
   inline void SetNodeParent(/* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> node, /* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> parent);
 
-  /// @brief Method SetNodeParent_Injected, addr 0x6fd4ca4, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method SetNodeParent_Injected, addr 0x6fbbf28, size 0x54, virtual false, abstract: false, final false
   static inline void SetNodeParent_Injected(::System::IntPtr _unity_self, /* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> node,
                                             /* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> parent);
 
-  /// @brief Method SetParent, addr 0x6fd4560, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method SetParent, addr 0x6fbb7e4, size 0x4, virtual false, abstract: false, final false
   inline void SetParent(/* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> node, /* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> parent);
 
   /// [FreeFunction("HierarchyBindings::SetPropertyRaw", HasExplicitThis = true, IsThreadSafe = true, ThrowsException = true)]
-  /// @brief Method SetPropertyRaw, addr 0x6fd4f08, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method SetPropertyRaw, addr 0x6fbc18c, size 0x80, virtual false, abstract: false, final false
   inline void SetPropertyRaw(/* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyPropertyId const> property, /* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> node, void* ptr,
                              int32_t size);
 
-  /// @brief Method SetPropertyRaw_Injected, addr 0x6fd4f88, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method SetPropertyRaw_Injected, addr 0x6fbc20c, size 0x6c, virtual false, abstract: false, final false
   static inline void SetPropertyRaw_Injected(::System::IntPtr _unity_self, /* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyPropertyId const> property,
                                              /* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> node, void* ptr, int32_t size);
 
   /// [NativeMethod(IsThreadSafe = true, ThrowsException = true)]
-  /// @brief Method SetSortIndex, addr 0x6fd4964, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method SetSortIndex, addr 0x6fbbbe8, size 0x68, virtual false, abstract: false, final false
   inline void SetSortIndex(/* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> node, int32_t sortIndex);
 
-  /// @brief Method SetSortIndex_Injected, addr 0x6fd49cc, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method SetSortIndex_Injected, addr 0x6fbbc50, size 0x54, virtual false, abstract: false, final false
   static inline void SetSortIndex_Injected(::System::IntPtr _unity_self, /* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> node, int32_t sortIndex);
 
   /// [NativeMethod(IsThreadSafe = true, ThrowsException = true)]
-  /// @brief Method SortChildren, addr 0x6fd4a20, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method SortChildren, addr 0x6fbbca4, size 0x58, virtual false, abstract: false, final false
   inline void SortChildren(/* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> node);
 
-  /// @brief Method SortChildren_Injected, addr 0x6fd4a78, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method SortChildren_Injected, addr 0x6fbbcfc, size 0x44, virtual false, abstract: false, final false
   static inline void SortChildren_Injected(::System::IntPtr _unity_self, /* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> node);
 
   /// [NativeMethod(IsThreadSafe = true)]
-  /// @brief Method Update, addr 0x6fd4abc, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x6fbbd40, size 0x50, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method Update_Injected, addr 0x6fd4b0c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Update_Injected, addr 0x6fbbd90, size 0x3c, virtual false, abstract: false, final false
   static inline void Update_Injected(::System::IntPtr _unity_self);
 
   constexpr ::Unity::Hierarchy::Hierarchy_HandlerCreatedEventHandler* const& __cordl_internal_get_HandlerCreated() const;
@@ -382,26 +382,26 @@ public:
 
   constexpr void __cordl_internal_set_m_VersionPtr(::System::IntPtr value);
 
-  /// @brief Method .ctor, addr 0x6fd4230, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fbb4b4, size 0x78, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6fd42fc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fbb580, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr nativePtr, ::System::IntPtr rootPtr, ::System::IntPtr versionPtr);
 
-  /// @brief Method get_IsCreated, addr 0x6fd4180, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_IsCreated, addr 0x6fbb404, size 0x10, virtual false, abstract: false, final false
   inline bool get_IsCreated();
 
-  /// @brief Method get_Root, addr 0x6fd4190, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Root, addr 0x6fbb414, size 0x8, virtual false, abstract: false, final false
   inline ::by_ref<::Unity::Hierarchy::HierarchyNode> get_Root();
 
   /// [NativeMethod("UpdateNeeded", IsThreadSafe = true)]
-  /// @brief Method get_UpdateNeeded, addr 0x6fd4198, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_UpdateNeeded, addr 0x6fbb41c, size 0x50, virtual false, abstract: false, final false
   inline bool get_UpdateNeeded();
 
-  /// @brief Method get_UpdateNeeded_Injected, addr 0x6fd41e8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_UpdateNeeded_Injected, addr 0x6fbb46c, size 0x3c, virtual false, abstract: false, final false
   static inline bool get_UpdateNeeded_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_Version, addr 0x6fd4224, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_Version, addr 0x6fbb4a8, size 0xc, virtual false, abstract: false, final false
   inline int32_t get_Version();
 
   /// @brief Convert to "::System::IDisposable"
@@ -422,7 +422,7 @@ public:
   Hierarchy(Hierarchy const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22697 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22613 };
 
   /// @brief Field m_Ptr, offset: 0x10, size: 0x8, def value: None
   ::System::IntPtr ___m_Ptr;

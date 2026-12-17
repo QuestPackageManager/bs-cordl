@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/AuthenticationToken.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(AuthenticationToken)
@@ -110,7 +110,7 @@ public:
   static ::GlobalNamespace::AuthenticationToken_PlatformType const Test;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19428 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19426 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x1 };
@@ -142,31 +142,31 @@ public:
   /// @brief Convert operator to "::LiteNetLib::Utils::INetImmutableSerializable_1<::GlobalNamespace::AuthenticationToken>"
   constexpr operator ::LiteNetLib::Utils::INetImmutableSerializable_1<::GlobalNamespace::AuthenticationToken>*();
 
-  /// @brief Method CreateFromSerializedData, addr 0x35514c4, size 0x2c, virtual true, abstract: false, final true
+  /// @brief Method CreateFromSerializedData, addr 0x353bcdc, size 0x2c, virtual true, abstract: false, final true
   inline ::GlobalNamespace::AuthenticationToken CreateFromSerializedData(::LiteNetLib::Utils::NetDataReader* reader);
 
-  /// @brief Method Deserialize, addr 0x35514f0, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method Deserialize, addr 0x353bd08, size 0x104, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::AuthenticationToken Deserialize(::LiteNetLib::Utils::NetDataReader* reader);
 
-  /// @brief Method FromHex, addr 0x35513c8, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method FromHex, addr 0x353bbe0, size 0xfc, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> FromHex(::StringW str);
 
-  /// @brief Method FromUtf8, addr 0x3551398, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method FromUtf8, addr 0x353bbb0, size 0x30, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> FromUtf8(::StringW str);
 
-  /// @brief Method GetHexVal, addr 0x35516a0, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method GetHexVal, addr 0x353beb8, size 0xc0, virtual false, abstract: false, final false
   static inline uint8_t GetHexVal(char16_t c);
 
-  /// @brief Method Serialize, addr 0x3551308, size 0x90, virtual true, abstract: false, final true
+  /// @brief Method Serialize, addr 0x353bb20, size 0x90, virtual true, abstract: false, final true
   inline void Serialize(::LiteNetLib::Utils::NetDataWriter* writer);
 
-  /// @brief Method ToHex, addr 0x3551624, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method ToHex, addr 0x353be3c, size 0x7c, virtual false, abstract: false, final false
   static inline ::StringW ToHex(::ArrayW<uint8_t> bytes);
 
-  /// @brief Method ToUtf8, addr 0x35515f4, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method ToUtf8, addr 0x353be0c, size 0x30, virtual false, abstract: false, final false
   static inline ::StringW ToUtf8(::ArrayW<uint8_t> bytes);
 
-  /// @brief Method .ctor, addr 0x35512f8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x353bb10, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::AuthenticationToken_PlatformType platform, ::StringW userId, ::StringW userName, ::StringW sessionToken);
 
   /// @brief Convert to "::LiteNetLib::Utils::INetImmutableSerializable"
@@ -185,7 +185,7 @@ public:
   constexpr AuthenticationToken(::GlobalNamespace::AuthenticationToken_PlatformType platform, ::StringW userId, ::StringW userName, ::StringW sessionToken) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19429 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19427 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };

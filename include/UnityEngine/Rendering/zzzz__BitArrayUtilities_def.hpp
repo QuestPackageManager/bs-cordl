@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/BitArrayUtilities.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -20,40 +20,40 @@ namespace UnityEngine::Rendering {
 class CORDL_TYPE BitArrayUtilities : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method Get128, addr 0x6c11d30, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Get128, addr 0x6bf8fa8, size 0x14, virtual false, abstract: false, final false
   static inline bool Get128(uint32_t index, uint64_t data1, uint64_t data2);
 
-  /// @brief Method Get16, addr 0x6c0fd98, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Get16, addr 0x6bf7010, size 0x10, virtual false, abstract: false, final false
   static inline bool Get16(uint32_t index, uint16_t data);
 
-  /// @brief Method Get256, addr 0x6c11780, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Get256, addr 0x6bf89f8, size 0x3c, virtual false, abstract: false, final false
   static inline bool Get256(uint32_t index, uint64_t data1, uint64_t data2, uint64_t data3, uint64_t data4);
 
-  /// @brief Method Get32, addr 0x6c10374, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Get32, addr 0x6bf75ec, size 0xc, virtual false, abstract: false, final false
   static inline bool Get32(uint32_t index, uint32_t data);
 
-  /// @brief Method Get64, addr 0x6c108d4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Get64, addr 0x6bf7b4c, size 0xc, virtual false, abstract: false, final false
   static inline bool Get64(uint32_t index, uint64_t data);
 
-  /// @brief Method Get8, addr 0x6c0f82c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Get8, addr 0x6bf6aa4, size 0x10, virtual false, abstract: false, final false
   static inline bool Get8(uint32_t index, uint8_t data);
 
-  /// @brief Method Set128, addr 0x6c11d44, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Set128, addr 0x6bf8fbc, size 0x3c, virtual false, abstract: false, final false
   static inline void Set128(uint32_t index, ::by_ref<uint64_t> data1, ::by_ref<uint64_t> data2, bool value);
 
-  /// @brief Method Set16, addr 0x6c0fdcc, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method Set16, addr 0x6bf7044, size 0x24, virtual false, abstract: false, final false
   static inline void Set16(uint32_t index, ::by_ref<uint16_t> data, bool value);
 
-  /// @brief Method Set256, addr 0x6c117dc, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method Set256, addr 0x6bf8a54, size 0xa8, virtual false, abstract: false, final false
   static inline void Set256(uint32_t index, ::by_ref<uint64_t> data1, ::by_ref<uint64_t> data2, ::by_ref<uint64_t> data3, ::by_ref<uint64_t> data4, bool value);
 
-  /// @brief Method Set32, addr 0x6c103a4, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method Set32, addr 0x6bf761c, size 0x24, virtual false, abstract: false, final false
   static inline void Set32(uint32_t index, ::by_ref<uint32_t> data, bool value);
 
-  /// @brief Method Set64, addr 0x6c10904, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method Set64, addr 0x6bf7b7c, size 0x24, virtual false, abstract: false, final false
   static inline void Set64(uint32_t index, ::by_ref<uint64_t> data, bool value);
 
-  /// @brief Method Set8, addr 0x6c0f860, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method Set8, addr 0x6bf6ad8, size 0x24, virtual false, abstract: false, final false
   static inline void Set8(uint32_t index, ::by_ref<uint8_t> data, bool value);
 
 protected:
@@ -71,7 +71,7 @@ public:
   BitArrayUtilities(BitArrayUtilities const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9149 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9147 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/IO/TextWriter_NullTextWriter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__TextWriter_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TextWriter_NullTextWriter)
 namespace System::Text {
@@ -29,25 +29,25 @@ public:
 
   static inline ::GlobalNamespace::TextWriter_NullTextWriter* New_ctor();
 
-  /// @brief Method Write, addr 0x6059264, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x60404d0, size 0x4, virtual true, abstract: false, final false
   inline void Write(::ArrayW<char16_t> buffer, int32_t index, int32_t count);
 
-  /// @brief Method Write, addr 0x6059268, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x60404d4, size 0x4, virtual true, abstract: false, final false
   inline void Write(::StringW value);
 
-  /// @brief Method Write, addr 0x6059274, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x60404e0, size 0x4, virtual true, abstract: false, final false
   inline void Write(char16_t value);
 
-  /// @brief Method WriteLine, addr 0x605926c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method WriteLine, addr 0x60404d8, size 0x4, virtual true, abstract: false, final false
   inline void WriteLine();
 
-  /// @brief Method WriteLine, addr 0x6059270, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method WriteLine, addr 0x60404dc, size 0x4, virtual true, abstract: false, final false
   inline void WriteLine(::StringW value);
 
-  /// @brief Method .ctor, addr 0x60591c8, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6040434, size 0x94, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Encoding, addr 0x605925c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Encoding, addr 0x60404c8, size 0x8, virtual true, abstract: false, final false
   inline ::System::Text::Encoding* get_Encoding();
 
 protected:

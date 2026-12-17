@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Utilities/DelegateHelpers.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DelegateHelpers)
 namespace System {
 template <typename T> class Action_1;
@@ -44,7 +44,7 @@ namespace UnityEngine::InputSystem::Utilities {
 class CORDL_TYPE DelegateHelpers : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method InvokeCallbacksSafe, addr 0x6967da4, size 0x2d0, virtual false, abstract: false, final false
+  /// @brief Method InvokeCallbacksSafe, addr 0x694f01c, size 0x2d0, virtual false, abstract: false, final false
   static inline void InvokeCallbacksSafe(::by_ref<::UnityEngine::InputSystem::Utilities::CallbackArray_1<::System::Action*>> callbacks, ::Unity::Profiling::ProfilerMarker marker,
                                          ::StringW callbackName, ::System::Object* context);
 
@@ -88,7 +88,7 @@ public:
   DelegateHelpers(DelegateHelpers const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11130 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11128 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

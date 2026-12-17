@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Converters/XDocumentTypeWrapper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/Converters/zzzz__XObjectWrapper_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XDocumentTypeWrapper)
 namespace Newtonsoft::Json::Converters {
 class IXmlDocumentType;
@@ -61,23 +61,23 @@ public:
   constexpr void __cordl_internal_set__documentType(::System::Xml::Linq::XDocumentType* value);
 
   /// [NullableContext(1)]
-  /// @brief Method .ctor, addr 0x61f6c1c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61dde88, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Linq::XDocumentType* documentType);
 
-  /// @brief Method get_InternalSubset, addr 0x61f6c6c, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method get_InternalSubset, addr 0x61dded8, size 0x18, virtual true, abstract: false, final true
   inline ::StringW get_InternalSubset();
 
-  /// @brief Method get_LocalName, addr 0x61f6c84, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_LocalName, addr 0x61ddef0, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_LocalName();
 
   /// [NullableContext(1)]
-  /// @brief Method get_Name, addr 0x61f6c24, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method get_Name, addr 0x61dde90, size 0x18, virtual true, abstract: false, final true
   inline ::StringW get_Name();
 
-  /// @brief Method get_Public, addr 0x61f6c54, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method get_Public, addr 0x61ddec0, size 0x18, virtual true, abstract: false, final true
   inline ::StringW get_Public();
 
-  /// @brief Method get_System, addr 0x61f6c3c, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method get_System, addr 0x61ddea8, size 0x18, virtual true, abstract: false, final true
   inline ::StringW get_System();
 
   /// @brief Convert to "::Newtonsoft::Json::Converters::IXmlDocumentType"
@@ -101,7 +101,7 @@ public:
   XDocumentTypeWrapper(XDocumentTypeWrapper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13926 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13924 };
 
   /// [Nullable(1)]
   /// @brief Field _documentType, offset: 0x18, size: 0x8, def value: None

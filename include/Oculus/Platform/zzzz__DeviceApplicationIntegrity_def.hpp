@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Oculus/Platform/DeviceApplicationIntegrity.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DeviceApplicationIntegrity)
 namespace Oculus::Platform {
 template <typename T> class Request_1;
@@ -23,7 +23,7 @@ namespace Oculus::Platform {
 class CORDL_TYPE DeviceApplicationIntegrity : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetIntegrityToken, addr 0x623e5b4, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method GetIntegrityToken, addr 0x6225820, size 0x168, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::StringW>* GetIntegrityToken(::StringW challenge_nonce);
 
 protected:
@@ -41,7 +41,7 @@ public:
   DeviceApplicationIntegrity(DeviceApplicationIntegrity const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18531 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18529 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

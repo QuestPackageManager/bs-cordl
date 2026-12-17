@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/StandaloneMonobehaviorExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -33,11 +33,11 @@ class CORDL_TYPE StandaloneMonobehaviorExtensions : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method Dispatch, addr 0x35e32d0, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method Dispatch, addr 0x35cdae8, size 0xb0, virtual false, abstract: false, final false
   static inline void Dispatch(::GlobalNamespace::IStandaloneMonobehavior* standaloneMonoBehavior, ::System::Action* action);
 
   /// [Extension]
-  /// @brief Method DispatchAsync, addr 0x35e3380, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method DispatchAsync, addr 0x35cdb98, size 0xb4, virtual false, abstract: false, final false
   static inline ::System::Threading::Tasks::Task* DispatchAsync(::GlobalNamespace::IStandaloneMonobehavior* standaloneMonoBehavior, ::System::Func_1<::System::Threading::Tasks::Task*>* action);
 
 protected:
@@ -55,7 +55,7 @@ public:
   StandaloneMonobehaviorExtensions(StandaloneMonobehaviorExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18763 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18761 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

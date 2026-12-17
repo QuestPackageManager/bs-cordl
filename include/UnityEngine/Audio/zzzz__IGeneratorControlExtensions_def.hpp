@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Audio/IGeneratorControlExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
@@ -77,7 +77,7 @@ public:
                                                                    TUserControl UserControl) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20442 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20440 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x68 };
@@ -134,7 +134,7 @@ public:
   JobStruct_2_IGeneratorControlExtensions_ExecuteJobFunction(JobStruct_2_IGeneratorControlExtensions_ExecuteJobFunction const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20443 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20441 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -174,7 +174,7 @@ public:
   constexpr IGeneratorControlExtensions_JobStruct_2();
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20444 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20442 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x1 };
@@ -216,7 +216,7 @@ public:
   IGeneratorControlExtensions(IGeneratorControlExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20445 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20443 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

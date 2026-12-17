@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Properties/Internal/PropertyBagLazyInitialization.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -37,16 +37,16 @@ public:
                       put = setStaticF_s_LazyPropertyBagRegistrations)) ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Func_1<::Unity::Properties::IPropertyBag*>*>*
       s_LazyPropertyBagRegistrations;
 
-  /// @brief Method AddLazyRegistration, addr 0x7051210, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method AddLazyRegistration, addr 0x7038494, size 0xa8, virtual false, abstract: false, final false
   static inline void AddLazyRegistration(::System::Type* type, ::System::Func_1<::Unity::Properties::IPropertyBag*>* registration);
 
-  /// @brief Method HasLazyRegistration, addr 0x70512b8, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method HasLazyRegistration, addr 0x703853c, size 0xa0, virtual false, abstract: false, final false
   static inline bool HasLazyRegistration(::System::Type* type);
 
-  /// @brief Method RemoveRegistration, addr 0x70513f0, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method RemoveRegistration, addr 0x7038674, size 0x88, virtual false, abstract: false, final false
   static inline void RemoveRegistration(::System::Type* type);
 
-  /// @brief Method TryGetRegistrationDelegate, addr 0x7051358, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method TryGetRegistrationDelegate, addr 0x70385dc, size 0x98, virtual false, abstract: false, final false
   static inline bool TryGetRegistrationDelegate(::System::Type* type, ::by_ref<::System::Func_1<::Unity::Properties::IPropertyBag*>*> registrationDelegate);
 
   static inline ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Func_1<::Unity::Properties::IPropertyBag*>*>* getStaticF_s_LazyPropertyBagRegistrations();
@@ -68,7 +68,7 @@ public:
   PropertyBagLazyInitialization(PropertyBagLazyInitialization const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20905 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20903 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

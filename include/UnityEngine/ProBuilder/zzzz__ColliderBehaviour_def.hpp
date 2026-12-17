@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/ColliderBehaviour.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/ProBuilder/zzzz__EntityBehaviour_def.hpp"
@@ -26,18 +26,18 @@ namespace UnityEngine::ProBuilder {
 class CORDL_TYPE ColliderBehaviour : public ::UnityEngine::ProBuilder::EntityBehaviour {
 public:
   // Declarations
-  /// @brief Method Initialize, addr 0x6b010f8, size 0x11c, virtual true, abstract: false, final false
+  /// @brief Method Initialize, addr 0x6ae8370, size 0x11c, virtual true, abstract: false, final false
   inline void Initialize();
 
   static inline ::UnityEngine::ProBuilder::ColliderBehaviour* New_ctor();
 
-  /// @brief Method OnEnterPlayMode, addr 0x6b01300, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method OnEnterPlayMode, addr 0x6ae8578, size 0xb4, virtual true, abstract: false, final false
   inline void OnEnterPlayMode();
 
-  /// @brief Method OnSceneLoaded, addr 0x6b013b4, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method OnSceneLoaded, addr 0x6ae862c, size 0xb4, virtual true, abstract: false, final false
   inline void OnSceneLoaded(::UnityEngine::SceneManagement::Scene scene, ::UnityEngine::SceneManagement::LoadSceneMode mode);
 
-  /// @brief Method .ctor, addr 0x6b01468, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ae86e0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -55,7 +55,7 @@ public:
   ColliderBehaviour(ColliderBehaviour const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17283 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17281 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

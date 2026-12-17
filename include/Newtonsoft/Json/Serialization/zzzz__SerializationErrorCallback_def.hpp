@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Serialization/SerializationErrorCallback.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
@@ -37,20 +37,20 @@ namespace Newtonsoft::Json::Serialization {
 class CORDL_TYPE SerializationErrorCallback : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x6198640, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x617f8ac, size 0x9c, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(/* [Nullable(1)] */ ::System::Object* o, ::System::Runtime::Serialization::StreamingContext context,
                                              /* [Nullable(1)] */ ::Newtonsoft::Json::Serialization::ErrorContext* errorContext, ::System::AsyncCallback* callback, ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x61986dc, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x617f948, size 0xc, virtual true, abstract: false, final false
   inline void EndInvoke(::System::IAsyncResult* result);
 
   /// [NullableContext(1)]
-  /// @brief Method Invoke, addr 0x619862c, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x617f898, size 0x14, virtual true, abstract: false, final false
   inline void Invoke(::System::Object* o, ::System::Runtime::Serialization::StreamingContext context, ::Newtonsoft::Json::Serialization::ErrorContext* errorContext);
 
   static inline ::Newtonsoft::Json::Serialization::SerializationErrorCallback* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x61984e4, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x617f750, size 0x148, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -68,7 +68,7 @@ public:
   SerializationErrorCallback(SerializationErrorCallback const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13746 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13744 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/OutOfMemoryException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__SystemException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(OutOfMemoryException)
 namespace System::Runtime::Serialization {
 class SerializationInfo;
@@ -32,13 +32,13 @@ public:
 
   static inline ::System::OutOfMemoryException* New_ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x60c1144, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a83b0, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x60c0b54, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a7dc0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x60c0b30, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a7d9c, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
 protected:

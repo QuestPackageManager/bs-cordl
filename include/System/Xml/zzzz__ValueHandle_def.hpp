@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/ValueHandle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/zzzz__ValueHandleType_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ValueHandle)
@@ -78,150 +78,150 @@ public:
   /// @brief Field type, offset 0x18, size 0x4
   __declspec(property(get = __cordl_internal_get_type, put = __cordl_internal_set_type)) ::System::Xml::ValueHandleType type;
 
-  /// @brief Method Equals2, addr 0x655ffdc, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method Equals2, addr 0x6547254, size 0x138, virtual false, abstract: false, final false
   inline bool Equals2(::StringW str, bool checkLower);
 
-  /// @brief Method GetBase64, addr 0x655fd14, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method GetBase64, addr 0x6546f8c, size 0x30, virtual false, abstract: false, final false
   inline void GetBase64(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method GetChar, addr 0x6560d7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetChar, addr 0x6547ff4, size 0x8, virtual false, abstract: false, final false
   inline int32_t GetChar();
 
-  /// @brief Method GetCharText, addr 0x655fe18, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method GetCharText, addr 0x6547090, size 0xdc, virtual false, abstract: false, final false
   inline ::StringW GetCharText();
 
-  /// @brief Method GetCharsText, addr 0x655fd44, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method GetCharsText, addr 0x6546fbc, size 0x94, virtual false, abstract: false, final false
   inline ::StringW GetCharsText();
 
-  /// @brief Method GetDecimal, addr 0x655f578, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetDecimal, addr 0x65467f0, size 0x20, virtual false, abstract: false, final false
   inline ::System::Decimal GetDecimal();
 
-  /// @brief Method GetDictionaryString, addr 0x655fef4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetDictionaryString, addr 0x654716c, size 0x20, virtual false, abstract: false, final false
   inline ::System::Xml::XmlDictionaryString* GetDictionaryString();
 
-  /// @brief Method GetDouble, addr 0x655f238, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetDouble, addr 0x65464b0, size 0x20, virtual false, abstract: false, final false
   inline double_t GetDouble();
 
-  /// @brief Method GetEscapedCharsText, addr 0x655fdf8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetEscapedCharsText, addr 0x6547070, size 0x20, virtual false, abstract: false, final false
   inline ::StringW GetEscapedCharsText();
 
-  /// @brief Method GetGuid, addr 0x655f920, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetGuid, addr 0x6546b98, size 0x20, virtual false, abstract: false, final false
   inline ::System::Guid GetGuid();
 
-  /// @brief Method GetInt16, addr 0x655eda0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetInt16, addr 0x6546018, size 0x20, virtual false, abstract: false, final false
   inline int32_t GetInt16();
 
-  /// @brief Method GetInt32, addr 0x655edc0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetInt32, addr 0x6546038, size 0x20, virtual false, abstract: false, final false
   inline int32_t GetInt32();
 
-  /// @brief Method GetInt64, addr 0x655ede0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetInt64, addr 0x6546058, size 0x20, virtual false, abstract: false, final false
   inline int64_t GetInt64();
 
-  /// @brief Method GetInt8, addr 0x655e6cc, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method GetInt8, addr 0x6545944, size 0x28, virtual false, abstract: false, final false
   inline int32_t GetInt8();
 
-  /// @brief Method GetQNameDictionaryText, addr 0x655ff34, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method GetQNameDictionaryText, addr 0x65471ac, size 0xa8, virtual false, abstract: false, final false
   inline ::StringW GetQNameDictionaryText();
 
-  /// @brief Method GetSingle, addr 0x655f218, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetSingle, addr 0x6546490, size 0x20, virtual false, abstract: false, final false
   inline float_t GetSingle();
 
-  /// @brief Method GetString, addr 0x655e6f4, size 0x530, virtual false, abstract: false, final false
+  /// @brief Method GetString, addr 0x654596c, size 0x530, virtual false, abstract: false, final false
   inline ::StringW GetString();
 
-  /// @brief Method GetUInt64, addr 0x655ee00, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method GetUInt64, addr 0x6546078, size 0x1c, virtual false, abstract: false, final false
   inline uint64_t GetUInt64();
 
-  /// @brief Method GetUnicodeCharsText, addr 0x655fdd8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetUnicodeCharsText, addr 0x6547050, size 0x20, virtual false, abstract: false, final false
   inline ::StringW GetUnicodeCharsText();
 
-  /// @brief Method GetUniqueId, addr 0x655f760, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetUniqueId, addr 0x65469d8, size 0x20, virtual false, abstract: false, final false
   inline ::System::Xml::UniqueId* GetUniqueId();
 
-  /// @brief Method IsWhitespace, addr 0x655e200, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method IsWhitespace, addr 0x6545478, size 0x194, virtual false, abstract: false, final false
   inline bool IsWhitespace();
 
   static inline ::System::Xml::ValueHandle* New_ctor(::System::Xml::XmlBufferReader* bufferReader);
 
-  /// @brief Method SetCharValue, addr 0x655e1e0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method SetCharValue, addr 0x6545458, size 0x10, virtual false, abstract: false, final false
   inline void SetCharValue(int32_t ch);
 
-  /// @brief Method SetDictionaryValue, addr 0x655e1c4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method SetDictionaryValue, addr 0x654543c, size 0x10, virtual false, abstract: false, final false
   inline void SetDictionaryValue(int32_t key);
 
-  /// @brief Method SetQNameValue, addr 0x655e1f0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method SetQNameValue, addr 0x6545468, size 0x10, virtual false, abstract: false, final false
   inline void SetQNameValue(int32_t prefix, int32_t key);
 
-  /// @brief Method SetValue, addr 0x655e1bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetValue, addr 0x6545434, size 0x8, virtual false, abstract: false, final false
   inline void SetValue(::System::Xml::ValueHandleType type);
 
-  /// @brief Method SetValue, addr 0x655e1d4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method SetValue, addr 0x654544c, size 0xc, virtual false, abstract: false, final false
   inline void SetValue(::System::Xml::ValueHandleType type, int32_t offset, int32_t length);
 
-  /// @brief Method Sign, addr 0x6560114, size 0x1fc, virtual false, abstract: false, final false
+  /// @brief Method Sign, addr 0x654738c, size 0x1fc, virtual false, abstract: false, final false
   inline void Sign(::System::Xml::XmlSigningNodeWriter* writer);
 
-  /// @brief Method ToBoolean, addr 0x655e5c0, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method ToBoolean, addr 0x6545838, size 0x10c, virtual false, abstract: false, final false
   inline bool ToBoolean();
 
-  /// @brief Method ToByteArray, addr 0x655f944, size 0x3d0, virtual false, abstract: false, final false
+  /// @brief Method ToByteArray, addr 0x6546bbc, size 0x3d0, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> ToByteArray();
 
-  /// @brief Method ToDateTime, addr 0x655f598, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method ToDateTime, addr 0x6546810, size 0xf8, virtual false, abstract: false, final false
   inline ::System::DateTime ToDateTime();
 
-  /// @brief Method ToDecimal, addr 0x655f3c0, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method ToDecimal, addr 0x6546638, size 0x1b8, virtual false, abstract: false, final false
   inline ::System::Decimal ToDecimal();
 
-  /// @brief Method ToDouble, addr 0x655f258, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method ToDouble, addr 0x65464d0, size 0x168, virtual false, abstract: false, final false
   inline double_t ToDouble();
 
-  /// @brief Method ToGuid, addr 0x655f850, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method ToGuid, addr 0x6546ac8, size 0xd0, virtual false, abstract: false, final false
   inline ::System::Guid ToGuid();
 
-  /// @brief Method ToInt, addr 0x655ec24, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method ToInt, addr 0x6545e9c, size 0x17c, virtual false, abstract: false, final false
   inline int32_t ToInt();
 
-  /// @brief Method ToList, addr 0x655ff14, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method ToList, addr 0x654718c, size 0x20, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Object*> ToList();
 
-  /// @brief Method ToLong, addr 0x655ee1c, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method ToLong, addr 0x6546094, size 0x168, virtual false, abstract: false, final false
   inline int64_t ToLong();
 
-  /// @brief Method ToObject, addr 0x6560310, size 0x2ac, virtual false, abstract: false, final false
+  /// @brief Method ToObject, addr 0x6547588, size 0x2ac, virtual false, abstract: false, final false
   inline ::System::Object* ToObject();
 
-  /// @brief Method ToSingle, addr 0x655f098, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method ToSingle, addr 0x6546310, size 0x180, virtual false, abstract: false, final false
   inline float_t ToSingle();
 
-  /// @brief Method ToString, addr 0x655f940, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6546bb8, size 0x4, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method ToTimeSpan, addr 0x655f780, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method ToTimeSpan, addr 0x65469f8, size 0xd0, virtual false, abstract: false, final false
   inline ::System::TimeSpan ToTimeSpan();
 
-  /// @brief Method ToType, addr 0x655e394, size 0x22c, virtual false, abstract: false, final false
+  /// @brief Method ToType, addr 0x654560c, size 0x22c, virtual false, abstract: false, final false
   inline ::System::Type* ToType();
 
-  /// @brief Method ToULong, addr 0x655ef84, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method ToULong, addr 0x65461fc, size 0x114, virtual false, abstract: false, final false
   inline uint64_t ToULong();
 
-  /// @brief Method ToUniqueId, addr 0x655f690, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method ToUniqueId, addr 0x6546908, size 0xd0, virtual false, abstract: false, final false
   inline ::System::Xml::UniqueId* ToUniqueId();
 
-  /// @brief Method TryGetByteArrayLength, addr 0x6560d54, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method TryGetByteArrayLength, addr 0x6547fcc, size 0x28, virtual false, abstract: false, final false
   inline bool TryGetByteArrayLength(::by_ref<int32_t> length);
 
-  /// @brief Method TryGetDictionaryString, addr 0x6560d14, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method TryGetDictionaryString, addr 0x6547f8c, size 0x40, virtual false, abstract: false, final false
   inline bool TryGetDictionaryString(::by_ref<::System::Xml::XmlDictionaryString*> value);
 
-  /// @brief Method TryReadBase64, addr 0x65605bc, size 0x220, virtual false, abstract: false, final false
+  /// @brief Method TryReadBase64, addr 0x6547834, size 0x220, virtual false, abstract: false, final false
   inline bool TryReadBase64(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count, ::by_ref<int32_t> actual);
 
-  /// @brief Method TryReadChars, addr 0x65607dc, size 0x424, virtual false, abstract: false, final false
+  /// @brief Method TryReadChars, addr 0x6547a54, size 0x424, virtual false, abstract: false, final false
   inline bool TryReadChars(::ArrayW<char16_t> chars, int32_t offset, int32_t count, ::by_ref<int32_t> actual);
 
-  /// @brief Method TryReadUnicodeChars, addr 0x6560c00, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method TryReadUnicodeChars, addr 0x6547e78, size 0x114, virtual false, abstract: false, final false
   inline bool TryReadUnicodeChars(::ArrayW<char16_t> chars, int32_t offset, int32_t count, ::by_ref<int32_t> actual);
 
   constexpr ::System::Xml::XmlBufferReader* const& __cordl_internal_get_bufferReader() const;
@@ -248,14 +248,14 @@ public:
 
   constexpr void __cordl_internal_set_type(::System::Xml::ValueHandleType value);
 
-  /// @brief Method .ctor, addr 0x655e0dc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6545354, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::XmlBufferReader* bufferReader);
 
   static inline ::System::Text::Base64Encoding* getStaticF_base64Encoding();
 
   static inline ::ArrayW<::StringW> getStaticF_constStrings();
 
-  /// @brief Method get_Base64Encoding, addr 0x655e0e8, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method get_Base64Encoding, addr 0x6545360, size 0xd4, virtual false, abstract: false, final false
   static inline ::System::Text::Base64Encoding* get_Base64Encoding();
 
   static inline void setStaticF_base64Encoding(::System::Text::Base64Encoding* value);
@@ -277,7 +277,7 @@ public:
   ValueHandle(ValueHandle const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16350 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16348 };
 
   /// @brief Field bufferReader, offset: 0x10, size: 0x8, def value: None
   ::System::Xml::XmlBufferReader* ___bufferReader;

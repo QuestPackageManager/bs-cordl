@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PosesRecordingSaveData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(PosesRecordingSaveData)
 namespace GlobalNamespace {
@@ -111,7 +111,7 @@ public:
 
   constexpr void __cordl_internal_set_rotZ(float_t value);
 
-  /// @brief Method .ctor, addr 0x5d3d76c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d2502c, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(float_t posX, float_t posY, float_t posZ, float_t rotX, float_t rotY, float_t rotZ, float_t rotW);
 
 protected:
@@ -199,7 +199,7 @@ public:
 
   constexpr void __cordl_internal_set_time(float_t value);
 
-  /// @brief Method .ctor, addr 0x5d3d780, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d25040, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::GlobalNamespace::PosesRecordingSaveData_PoseSaveData*> poses, float_t time);
 
 protected:
@@ -289,7 +289,7 @@ public:
 
   constexpr void __cordl_internal_set_nearOffset(float_t value);
 
-  /// @brief Method .ctor, addr 0x5d3d78c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d2504c, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(float_t fieldOfVision, float_t nearClip, float_t farClip, float_t hmdOffset, float_t nearOffset);
 
 protected:
@@ -384,7 +384,7 @@ public:
 
   constexpr void __cordl_internal_set_objectIds(::ArrayW<::StringW> value);
 
-  /// @brief Method .ctor, addr 0x5d3d760, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d25020, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::StringW> objectIds, ::ArrayW<::GlobalNamespace::PosesRecordingSaveData_TransformsSaveKeyframe*> keyframes,
                     ::GlobalNamespace::PosesRecordingSaveData_ExternalCameraCalibrationSaveData* externalCameraCalibration);
 

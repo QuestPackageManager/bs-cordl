@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Mono/Security/Interface/MonoTlsProvider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MonoTlsProvider)
 namespace System::Security::Authentication {
 struct SslProtocols;
@@ -42,7 +42,7 @@ public:
 
   static inline ::Mono::Security::Interface::MonoTlsProvider* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5ef2b64, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ed9dd0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Method get_ID, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -81,7 +81,7 @@ public:
   MonoTlsProvider(MonoTlsProvider const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20049 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20047 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

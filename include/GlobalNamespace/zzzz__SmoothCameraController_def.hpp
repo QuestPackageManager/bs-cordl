@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SmoothCameraController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -35,24 +35,24 @@ public:
   /// @brief Field _smoothCamera, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get__smoothCamera, put = __cordl_internal_set__smoothCamera)) ::UnityW<::GlobalNamespace::SmoothCamera> _smoothCamera;
 
-  /// @brief Method ActivateSmoothCameraIfNeeded, addr 0x5e4fed8, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method ActivateSmoothCameraIfNeeded, addr 0x5e37144, size 0x98, virtual false, abstract: false, final false
   inline void ActivateSmoothCameraIfNeeded();
 
-  /// @brief Method HandleDidActivate, addr 0x5e4ff9c, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method HandleDidActivate, addr 0x5e37208, size 0x40, virtual false, abstract: false, final false
   inline void HandleDidActivate();
 
-  /// @brief Method HandleDidDeactivate, addr 0x5e4ffdc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method HandleDidDeactivate, addr 0x5e37248, size 0x4, virtual false, abstract: false, final false
   inline void HandleDidDeactivate();
 
   static inline ::GlobalNamespace::SmoothCameraController* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e4ff70, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5e371dc, size 0x4, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method SetOverrideWithExternalCamera, addr 0x5e4ff74, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method SetOverrideWithExternalCamera, addr 0x5e371e0, size 0x28, virtual false, abstract: false, final false
   inline void SetOverrideWithExternalCamera(bool isOverridden);
 
-  /// @brief Method Start, addr 0x5e4fed4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e37140, size 0x4, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr bool const& __cordl_internal_get__isOverriddenByExternalCamera() const;
@@ -73,7 +73,7 @@ public:
 
   constexpr void __cordl_internal_set__smoothCamera(::UnityW<::GlobalNamespace::SmoothCamera> value);
 
-  /// @brief Method .ctor, addr 0x5e4ffe0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e3724c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

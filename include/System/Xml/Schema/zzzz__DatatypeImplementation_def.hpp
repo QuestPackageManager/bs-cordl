@@ -1,14 +1,14 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/DatatypeImplementation.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__XmlSchemaDatatypeVariety_def.hpp"
 #include "System/Xml/Schema/zzzz__XmlSchemaDatatype_def.hpp"
 #include "System/Xml/Schema/zzzz__XmlSchemaSimpleType_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DatatypeImplementation)
 namespace System::Collections {
@@ -115,7 +115,7 @@ public:
   /// @brief Convert operator to "::System::IComparable"
   constexpr operator ::System::IComparable*() noexcept;
 
-  /// @brief Method CompareTo, addr 0x66279e0, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method CompareTo, addr 0x660ec58, size 0x38, virtual true, abstract: false, final true
   inline int32_t CompareTo(::System::Object* obj);
 
   static inline ::System::Xml::Schema::DatatypeImplementation_SchemaDatatypeMap* New_ctor(::StringW name, ::System::Xml::Schema::DatatypeImplementation* type);
@@ -140,22 +140,22 @@ public:
 
   constexpr void __cordl_internal_set_type(::System::Xml::Schema::DatatypeImplementation* value);
 
-  /// @brief Method .ctor, addr 0x662569c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x660c914, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW name, ::System::Xml::Schema::DatatypeImplementation* type);
 
-  /// @brief Method .ctor, addr 0x66256a4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x660c91c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW name, ::System::Xml::Schema::DatatypeImplementation* type, int32_t parentIndex);
 
-  /// @brief Method get_Name, addr 0x66279d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x660ec48, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ParentIndex, addr 0x66279d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ParentIndex, addr 0x660ec50, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_ParentIndex();
 
   /// @brief Convert to "::System::IComparable"
   constexpr ::System::IComparable* i___System__IComparable() noexcept;
 
-  /// @brief Method op_Explicit, addr 0x66279bc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Explicit, addr 0x660ec34, size 0x14, virtual false, abstract: false, final false
   static inline ::System::Xml::Schema::DatatypeImplementation* op_Explicit___System__Xml__Schema__DatatypeImplementation_(::System::Xml::Schema::DatatypeImplementation_SchemaDatatypeMap* sdm);
 
 protected:
@@ -173,7 +173,7 @@ public:
   DatatypeImplementation_SchemaDatatypeMap(DatatypeImplementation_SchemaDatatypeMap const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11584 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11582 };
 
   /// @brief Field name, offset: 0x10, size: 0x8, def value: None
   ::StringW ___name;
@@ -504,89 +504,89 @@ public:
   /// @brief Field yearMonthDurationType, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_yearMonthDurationType, put = setStaticF_yearMonthDurationType)) ::System::Xml::Schema::XmlSchemaSimpleType* yearMonthDurationType;
 
-  /// @brief Method Compare, addr 0x6627958, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method Compare, addr 0x660ebd0, size 0x60, virtual false, abstract: false, final false
   inline int32_t Compare(::ArrayW<uint8_t> value1, ::ArrayW<uint8_t> value2);
 
-  /// @brief Method CreateBuiltinTypes, addr 0x66256b0, size 0x7f8, virtual false, abstract: false, final false
+  /// @brief Method CreateBuiltinTypes, addr 0x660c928, size 0x7f8, virtual false, abstract: false, final false
   static inline void CreateBuiltinTypes();
 
-  /// @brief Method CreateValueConverter, addr 0x66270e0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method CreateValueConverter, addr 0x660e358, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::XmlValueConverter* CreateValueConverter(::System::Xml::Schema::XmlSchemaType* schemaType);
 
-  /// @brief Method DeriveByList, addr 0x6624bac, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method DeriveByList, addr 0x660be24, size 0x188, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaDatatype* DeriveByList(int32_t minSize, ::System::Xml::Schema::XmlSchemaType* schemaType);
 
-  /// @brief Method DeriveByList, addr 0x6626b4c, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method DeriveByList, addr 0x660ddc4, size 0xc, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaDatatype* DeriveByList(::System::Xml::Schema::XmlSchemaType* schemaType);
 
-  /// @brief Method DeriveByRestriction, addr 0x6626a60, size 0xec, virtual true, abstract: false, final false
+  /// @brief Method DeriveByRestriction, addr 0x660dcd8, size 0xec, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaDatatype* DeriveByRestriction(::System::Xml::Schema::XmlSchemaObjectCollection* facets, ::System::Xml::XmlNameTable* nameTable,
                                                                        ::System::Xml::Schema::XmlSchemaType* schemaType);
 
-  /// @brief Method DeriveByUnion, addr 0x6626c38, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method DeriveByUnion, addr 0x660deb0, size 0xb4, virtual false, abstract: false, final false
   static inline ::System::Xml::Schema::DatatypeImplementation* DeriveByUnion(::ArrayW<::System::Xml::Schema::XmlSchemaSimpleType*> types, ::System::Xml::Schema::XmlSchemaType* schemaType);
 
-  /// @brief Method FinishBuiltinType, addr 0x66262a4, size 0x200, virtual false, abstract: false, final false
+  /// @brief Method FinishBuiltinType, addr 0x660d51c, size 0x200, virtual false, abstract: false, final false
   static inline void FinishBuiltinType(::System::Xml::Schema::XmlSchemaSimpleType* derivedType, ::System::Xml::Schema::XmlSchemaSimpleType* baseType);
 
-  /// @brief Method FromTypeName, addr 0x6626124, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method FromTypeName, addr 0x660d39c, size 0xc4, virtual false, abstract: false, final false
   static inline ::System::Xml::Schema::DatatypeImplementation* FromTypeName(::StringW name);
 
-  /// @brief Method FromXdrName, addr 0x6626060, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method FromXdrName, addr 0x660d2d8, size 0xc4, virtual false, abstract: false, final false
   static inline ::System::Xml::Schema::DatatypeImplementation* FromXdrName(::StringW name);
 
-  /// @brief Method FromXmlTokenizedType, addr 0x6625f60, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method FromXmlTokenizedType, addr 0x660d1d8, size 0x80, virtual false, abstract: false, final false
   static inline ::System::Xml::Schema::DatatypeImplementation* FromXmlTokenizedType(::System::Xml::XmlTokenizedType token);
 
-  /// @brief Method FromXmlTokenizedTypeXsd, addr 0x6625fe0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method FromXmlTokenizedTypeXsd, addr 0x660d258, size 0x80, virtual false, abstract: false, final false
   static inline ::System::Xml::Schema::DatatypeImplementation* FromXmlTokenizedTypeXsd(::System::Xml::XmlTokenizedType token);
 
-  /// @brief Method GetBuiltInTypes, addr 0x66268bc, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetBuiltInTypes, addr 0x660db34, size 0x5c, virtual false, abstract: false, final false
   static inline ::ArrayW<::System::Xml::Schema::XmlSchemaSimpleType*> GetBuiltInTypes();
 
-  /// @brief Method GetNormalizedStringTypeV1Compat, addr 0x66265ec, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method GetNormalizedStringTypeV1Compat, addr 0x660d864, size 0x168, virtual false, abstract: false, final false
   static inline ::System::Xml::Schema::XmlSchemaSimpleType* GetNormalizedStringTypeV1Compat();
 
-  /// @brief Method GetPrimitiveTypeCode, addr 0x6626918, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method GetPrimitiveTypeCode, addr 0x660db90, size 0x148, virtual false, abstract: false, final false
   static inline ::System::Xml::Schema::XmlTypeCode GetPrimitiveTypeCode(::System::Xml::Schema::XmlTypeCode typeCode);
 
-  /// @brief Method GetSimpleTypeFromTypeCode, addr 0x66264a4, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method GetSimpleTypeFromTypeCode, addr 0x660d71c, size 0x80, virtual false, abstract: false, final false
   static inline ::System::Xml::Schema::XmlSchemaSimpleType* GetSimpleTypeFromTypeCode(::System::Xml::Schema::XmlTypeCode typeCode);
 
-  /// @brief Method GetSimpleTypeFromXsdType, addr 0x6626524, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method GetSimpleTypeFromXsdType, addr 0x660d79c, size 0xc8, virtual false, abstract: false, final false
   static inline ::System::Xml::Schema::XmlSchemaSimpleType* GetSimpleTypeFromXsdType(::System::Xml::XmlQualifiedName* qname);
 
-  /// @brief Method GetTokenTypeV1Compat, addr 0x6626754, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method GetTokenTypeV1Compat, addr 0x660d9cc, size 0x168, virtual false, abstract: false, final false
   static inline ::System::Xml::Schema::XmlSchemaSimpleType* GetTokenTypeV1Compat();
 
-  /// @brief Method GetTypeName, addr 0x66273f0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method GetTypeName, addr 0x660e668, size 0x64, virtual false, abstract: false, final false
   inline ::StringW GetTypeName();
 
-  /// @brief Method IsComparable, addr 0x6626ff0, size 0xf0, virtual true, abstract: false, final false
+  /// @brief Method IsComparable, addr 0x660e268, size 0xf0, virtual true, abstract: false, final false
   inline bool IsComparable(::System::Xml::Schema::XmlSchemaDatatype* dtype);
 
-  /// @brief Method IsDerivedFrom, addr 0x6626d58, size 0x1f8, virtual true, abstract: false, final false
+  /// @brief Method IsDerivedFrom, addr 0x660dfd0, size 0x1f8, virtual true, abstract: false, final false
   inline bool IsDerivedFrom(::System::Xml::Schema::XmlSchemaDatatype* datatype);
 
-  /// @brief Method IsEqual, addr 0x6626fcc, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method IsEqual, addr 0x660e244, size 0x24, virtual true, abstract: false, final false
   inline bool IsEqual(::System::Object* o1, ::System::Object* o2);
 
   static inline ::System::Xml::Schema::DatatypeImplementation* New_ctor();
 
-  /// @brief Method ParseValue, addr 0x6627228, size 0x1c8, virtual true, abstract: false, final false
+  /// @brief Method ParseValue, addr 0x660e4a0, size 0x1c8, virtual true, abstract: false, final false
   inline ::System::Object* ParseValue(::StringW s, ::System::Xml::XmlNameTable* nameTable, ::System::Xml::IXmlNamespaceResolver* nsmgr);
 
-  /// @brief Method ParseValue, addr 0x6627454, size 0x13c, virtual true, abstract: false, final false
+  /// @brief Method ParseValue, addr 0x660e6cc, size 0x13c, virtual true, abstract: false, final false
   inline ::System::Object* ParseValue(::StringW s, ::System::Xml::XmlNameTable* nameTable, ::System::Xml::IXmlNamespaceResolver* nsmgr, bool createAtomicValue);
 
-  /// @brief Method StartBuiltinType, addr 0x66261e8, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method StartBuiltinType, addr 0x660d460, size 0xbc, virtual false, abstract: false, final false
   static inline ::System::Xml::Schema::XmlSchemaSimpleType* StartBuiltinType(::System::Xml::XmlQualifiedName* qname, ::System::Xml::Schema::XmlSchemaDatatype* dataType);
 
-  /// @brief Method TryParseValue, addr 0x6627590, size 0x3c8, virtual true, abstract: false, final false
+  /// @brief Method TryParseValue, addr 0x660e808, size 0x3c8, virtual true, abstract: false, final false
   inline ::System::Exception* TryParseValue(::System::Object* value, ::System::Xml::XmlNameTable* nameTable, ::System::Xml::IXmlNamespaceResolver* namespaceResolver,
                                             ::by_ref<::System::Object*> typedValue);
 
-  /// @brief Method VerifySchemaValid, addr 0x6626d54, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method VerifySchemaValid, addr 0x660dfcc, size 0x4, virtual true, abstract: false, final false
   inline void VerifySchemaValid(::System::Xml::Schema::XmlSchemaObjectTable* notations, ::System::Xml::Schema::XmlSchemaObject* caller);
 
   constexpr ::System::Xml::Schema::DatatypeImplementation* const& __cordl_internal_get_baseType() const;
@@ -619,7 +619,7 @@ public:
 
   constexpr void __cordl_internal_set_variety(::System::Xml::Schema::XmlSchemaDatatypeVariety value);
 
-  /// @brief Method .ctor, addr 0x66279b8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x660ec30, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Xml::XmlQualifiedName* getStaticF_QnAnySimpleType();
@@ -794,49 +794,49 @@ public:
 
   static inline ::System::Xml::Schema::XmlSchemaSimpleType* getStaticF_yearMonthDurationType();
 
-  /// @brief Method get_AnySimpleType, addr 0x6625ea8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_AnySimpleType, addr 0x660d120, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::Xml::Schema::XmlSchemaSimpleType* get_AnySimpleType();
 
-  /// @brief Method get_Base, addr 0x6627218, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Base, addr 0x660e490, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::DatatypeImplementation* get_Base();
 
-  /// @brief Method get_BuiltInWhitespaceFacet, addr 0x6627220, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_BuiltInWhitespaceFacet, addr 0x660e498, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet();
 
-  /// @brief Method get_FacetsChecker, addr 0x66270e8, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method get_FacetsChecker, addr 0x660e360, size 0x5c, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::FacetsChecker* get_FacetsChecker();
 
-  /// @brief Method get_HasLexicalFacets, addr 0x66271c8, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method get_HasLexicalFacets, addr 0x660e440, size 0x28, virtual true, abstract: false, final false
   inline bool get_HasLexicalFacets();
 
-  /// @brief Method get_HasValueFacets, addr 0x66271f0, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method get_HasValueFacets, addr 0x660e468, size 0x28, virtual true, abstract: false, final false
   inline bool get_HasValueFacets();
 
   /// @brief Method get_ListValueType, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::System::Type* get_ListValueType();
 
-  /// @brief Method get_Restriction, addr 0x66271c0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Restriction, addr 0x660e438, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::RestrictionFacets* get_Restriction();
 
-  /// @brief Method get_TokenizedType, addr 0x6627178, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_TokenizedType, addr 0x660e3f0, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::XmlTokenizedType get_TokenizedType();
 
-  /// @brief Method get_TypeCode, addr 0x66271b8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_TypeCode, addr 0x660e430, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::XmlTypeCode get_TypeCode();
 
-  /// @brief Method get_UntypedAtomicType, addr 0x6625f04, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_UntypedAtomicType, addr 0x660d17c, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::Xml::Schema::XmlSchemaSimpleType* get_UntypedAtomicType();
 
   /// @brief Method get_ValidRestrictionFlags, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::System::Xml::Schema::RestrictionFlags get_ValidRestrictionFlags();
 
-  /// @brief Method get_ValueConverter, addr 0x6627144, size 0x34, virtual true, abstract: false, final false
+  /// @brief Method get_ValueConverter, addr 0x660e3bc, size 0x34, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::XmlValueConverter* get_ValueConverter();
 
-  /// @brief Method get_ValueType, addr 0x6627180, size 0x30, virtual true, abstract: false, final false
+  /// @brief Method get_ValueType, addr 0x660e3f8, size 0x30, virtual true, abstract: false, final false
   inline ::System::Type* get_ValueType();
 
-  /// @brief Method get_Variety, addr 0x66271b0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Variety, addr 0x660e428, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaDatatypeVariety get_Variety();
 
   static inline void setStaticF_QnAnySimpleType(::System::Xml::XmlQualifiedName* value);
@@ -1026,7 +1026,7 @@ public:
   DatatypeImplementation(DatatypeImplementation const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11585 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11583 };
 
   /// @brief Field variety, offset: 0x10, size: 0x4, def value: None
   ::System::Xml::Schema::XmlSchemaDatatypeVariety ___variety;

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/CommandBufferPool.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(CommandBufferPool)
 namespace UnityEngine::Rendering {
 class CommandBufferPool___c;
@@ -40,10 +40,10 @@ public:
 
   static inline ::UnityEngine::Rendering::CommandBufferPool___c* New_ctor();
 
-  /// @brief Method <.cctor>b__4_0, addr 0x6baa4f8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__4_0, addr 0x6b91770, size 0x18, virtual false, abstract: false, final false
   inline void __cctor_b__4_0(::UnityEngine::Rendering::CommandBuffer* x);
 
-  /// @brief Method .ctor, addr 0x6baa4f4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b9176c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Rendering::CommandBufferPool___c* getStaticF___9();
@@ -65,7 +65,7 @@ public:
   CommandBufferPool___c(CommandBufferPool___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8751 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8749 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -85,13 +85,13 @@ public:
   /// @brief Field s_BufferPool, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_BufferPool, put = setStaticF_s_BufferPool)) ::UnityEngine::Rendering::ObjectPool_1<::UnityEngine::Rendering::CommandBuffer*>* s_BufferPool;
 
-  /// @brief Method Get, addr 0x6baa1a8, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x6b91420, size 0xb4, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::CommandBuffer* Get();
 
-  /// @brief Method Get, addr 0x6baa25c, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x6b914d4, size 0xa0, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::CommandBuffer* Get(::StringW name);
 
-  /// @brief Method Release, addr 0x6baa2fc, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method Release, addr 0x6b91574, size 0x88, virtual false, abstract: false, final false
   static inline void Release(::UnityEngine::Rendering::CommandBuffer* buffer);
 
   static inline ::UnityEngine::Rendering::ObjectPool_1<::UnityEngine::Rendering::CommandBuffer*>* getStaticF_s_BufferPool();
@@ -113,7 +113,7 @@ public:
   CommandBufferPool(CommandBufferPool const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8752 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8750 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

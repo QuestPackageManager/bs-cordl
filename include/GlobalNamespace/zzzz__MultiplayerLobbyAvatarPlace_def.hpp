@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerLobbyAvatarPlace.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -36,7 +36,7 @@ public:
   // Declarations
   static inline ::GlobalNamespace::MultiplayerLobbyAvatarPlace_Pool* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5e358f8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e1ca68, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -73,10 +73,10 @@ public:
 
   static inline ::GlobalNamespace::MultiplayerLobbyAvatarPlace* New_ctor();
 
-  /// @brief Method SetPositionAndRotation, addr 0x5e3587c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method SetPositionAndRotation, addr 0x5e1c9ec, size 0x78, virtual false, abstract: false, final false
   inline void SetPositionAndRotation(::UnityEngine::Vector3 worldPos, ::UnityEngine::Quaternion rotation);
 
-  /// @brief Method .ctor, addr 0x5e358f4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e1ca64, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

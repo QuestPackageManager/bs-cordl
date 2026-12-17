@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/BindingResult.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__BindingStatus_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(BindingResult)
 namespace UnityEngine::UIElements {
@@ -29,15 +29,15 @@ public:
 
   __declspec(property(get = get_status)) ::UnityEngine::UIElements::BindingStatus status;
 
-  /// @brief Method .ctor, addr 0x70c4400, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70ab684, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::BindingStatus status, ::StringW message);
 
   /// [CompilerGenerated]
-  /// @brief Method get_message, addr 0x70c43f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_message, addr 0x70ab67c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_message();
 
   /// [CompilerGenerated]
-  /// @brief Method get_status, addr 0x70c43f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_status, addr 0x70ab674, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::BindingStatus get_status();
 
   // Ctor Parameters []

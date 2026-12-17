@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/TutorialSceneSetupData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__SceneSetupData_def.hpp"
@@ -34,7 +34,7 @@ public:
 
   constexpr void __cordl_internal_set_playerSpecificSettings(::GlobalNamespace::PlayerSpecificSettings* value);
 
-  /// @brief Method .ctor, addr 0x5d62010, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d498d0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::PlayerSpecificSettings* playerSpecificSettings);
 
 protected:

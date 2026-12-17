@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Utilities/Pack.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Pack)
 // Forward declare root types
@@ -21,153 +21,153 @@ namespace Org::BouncyCastle::Crypto::Utilities {
 class CORDL_TYPE Pack : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method BE_To_UInt16, addr 0x374afe8, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method BE_To_UInt16, addr 0x3735800, size 0x34, virtual false, abstract: false, final false
   static inline uint16_t BE_To_UInt16(::ArrayW<uint8_t> bs);
 
-  /// @brief Method BE_To_UInt16, addr 0x374b01c, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method BE_To_UInt16, addr 0x3735834, size 0x40, virtual false, abstract: false, final false
   static inline uint16_t BE_To_UInt16(::ArrayW<uint8_t> bs, int32_t off);
 
-  /// @brief Method BE_To_UInt32, addr 0x374b30c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method BE_To_UInt32, addr 0x3735b24, size 0x58, virtual false, abstract: false, final false
   static inline uint32_t BE_To_UInt32(::ArrayW<uint8_t> bs);
 
-  /// @brief Method BE_To_UInt32, addr 0x374b364, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method BE_To_UInt32, addr 0x3735b7c, size 0x74, virtual false, abstract: false, final false
   static inline uint32_t BE_To_UInt32(::ArrayW<uint8_t> bs, int32_t off);
 
-  /// @brief Method BE_To_UInt32, addr 0x374b44c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method BE_To_UInt32, addr 0x3735c64, size 0x88, virtual false, abstract: false, final false
   static inline void BE_To_UInt32(::ArrayW<uint8_t> bs, int32_t bsOff, ::ArrayW<uint32_t> ns, int32_t nsOff, int32_t nsLen);
 
-  /// @brief Method BE_To_UInt32, addr 0x374b3d8, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method BE_To_UInt32, addr 0x3735bf0, size 0x74, virtual false, abstract: false, final false
   static inline void BE_To_UInt32(::ArrayW<uint8_t> bs, int32_t off, ::ArrayW<uint32_t> ns);
 
-  /// @brief Method BE_To_UInt64, addr 0x374b75c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method BE_To_UInt64, addr 0x3735f74, size 0x34, virtual false, abstract: false, final false
   static inline uint64_t BE_To_UInt64(::ArrayW<uint8_t> bs);
 
-  /// @brief Method BE_To_UInt64, addr 0x374b790, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method BE_To_UInt64, addr 0x3735fa8, size 0x38, virtual false, abstract: false, final false
   static inline uint64_t BE_To_UInt64(::ArrayW<uint8_t> bs, int32_t off);
 
-  /// @brief Method BE_To_UInt64, addr 0x374b864, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method BE_To_UInt64, addr 0x373607c, size 0xac, virtual false, abstract: false, final false
   static inline void BE_To_UInt64(::ArrayW<uint8_t> bs, int32_t bsOff, ::ArrayW<uint64_t> ns, int32_t nsOff, int32_t nsLen);
 
-  /// @brief Method BE_To_UInt64, addr 0x374b7c8, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method BE_To_UInt64, addr 0x3735fe0, size 0x9c, virtual false, abstract: false, final false
   static inline void BE_To_UInt64(::ArrayW<uint8_t> bs, int32_t off, ::ArrayW<uint64_t> ns);
 
-  /// @brief Method LE_To_UInt16, addr 0x374b98c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method LE_To_UInt16, addr 0x37361a4, size 0x2c, virtual false, abstract: false, final false
   static inline uint16_t LE_To_UInt16(::ArrayW<uint8_t> bs);
 
-  /// @brief Method LE_To_UInt16, addr 0x374b9b8, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method LE_To_UInt16, addr 0x37361d0, size 0x40, virtual false, abstract: false, final false
   static inline uint16_t LE_To_UInt16(::ArrayW<uint8_t> bs, int32_t off);
 
-  /// @brief Method LE_To_UInt32, addr 0x374bde0, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method LE_To_UInt32, addr 0x37365f8, size 0xb4, virtual false, abstract: false, final false
   static inline ::ArrayW<uint32_t> LE_To_UInt32(::ArrayW<uint8_t> bs, int32_t off, int32_t count);
 
-  /// @brief Method LE_To_UInt32, addr 0x374bc20, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method LE_To_UInt32, addr 0x3736438, size 0x54, virtual false, abstract: false, final false
   static inline uint32_t LE_To_UInt32(::ArrayW<uint8_t> bs);
 
-  /// @brief Method LE_To_UInt32, addr 0x374bc74, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method LE_To_UInt32, addr 0x373648c, size 0x70, virtual false, abstract: false, final false
   static inline uint32_t LE_To_UInt32(::ArrayW<uint8_t> bs, int32_t off);
 
-  /// @brief Method LE_To_UInt32, addr 0x374bd58, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method LE_To_UInt32, addr 0x3736570, size 0x88, virtual false, abstract: false, final false
   static inline void LE_To_UInt32(::ArrayW<uint8_t> bs, int32_t bOff, ::ArrayW<uint32_t> ns, int32_t nOff, int32_t count);
 
-  /// @brief Method LE_To_UInt32, addr 0x374bce4, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method LE_To_UInt32, addr 0x37364fc, size 0x74, virtual false, abstract: false, final false
   static inline void LE_To_UInt32(::ArrayW<uint8_t> bs, int32_t off, ::ArrayW<uint32_t> ns);
 
-  /// @brief Method LE_To_UInt64, addr 0x374c110, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method LE_To_UInt64, addr 0x3736928, size 0x34, virtual false, abstract: false, final false
   static inline uint64_t LE_To_UInt64(::ArrayW<uint8_t> bs);
 
-  /// @brief Method LE_To_UInt64, addr 0x374c144, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method LE_To_UInt64, addr 0x373695c, size 0x38, virtual false, abstract: false, final false
   static inline uint64_t LE_To_UInt64(::ArrayW<uint8_t> bs, int32_t off);
 
-  /// @brief Method LE_To_UInt64, addr 0x374c218, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method LE_To_UInt64, addr 0x3736a30, size 0xac, virtual false, abstract: false, final false
   static inline void LE_To_UInt64(::ArrayW<uint8_t> bs, int32_t bsOff, ::ArrayW<uint64_t> ns, int32_t nsOff, int32_t nsLen);
 
-  /// @brief Method LE_To_UInt64, addr 0x374c17c, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method LE_To_UInt64, addr 0x3736994, size 0x9c, virtual false, abstract: false, final false
   static inline void LE_To_UInt64(::ArrayW<uint8_t> bs, int32_t off, ::ArrayW<uint64_t> ns);
 
   static inline ::Org::BouncyCastle::Crypto::Utilities::Pack* New_ctor();
 
-  /// @brief Method UInt16_To_BE, addr 0x374af6c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method UInt16_To_BE, addr 0x3735784, size 0x34, virtual false, abstract: false, final false
   static inline void UInt16_To_BE(uint16_t n, ::ArrayW<uint8_t> bs);
 
-  /// @brief Method UInt16_To_BE, addr 0x374afa0, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method UInt16_To_BE, addr 0x37357b8, size 0x48, virtual false, abstract: false, final false
   static inline void UInt16_To_BE(uint16_t n, ::ArrayW<uint8_t> bs, int32_t off);
 
-  /// @brief Method UInt16_To_LE, addr 0x374b910, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method UInt16_To_LE, addr 0x3736128, size 0x34, virtual false, abstract: false, final false
   static inline void UInt16_To_LE(uint16_t n, ::ArrayW<uint8_t> bs);
 
-  /// @brief Method UInt16_To_LE, addr 0x374b944, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method UInt16_To_LE, addr 0x373615c, size 0x48, virtual false, abstract: false, final false
   static inline void UInt16_To_LE(uint16_t n, ::ArrayW<uint8_t> bs, int32_t off);
 
-  /// @brief Method UInt32_To_BE, addr 0x374b05c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method UInt32_To_BE, addr 0x3735874, size 0x68, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> UInt32_To_BE(uint32_t n);
 
-  /// @brief Method UInt32_To_BE, addr 0x374b198, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method UInt32_To_BE, addr 0x37359b0, size 0x74, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> UInt32_To_BE(::ArrayW<uint32_t> ns);
 
-  /// @brief Method UInt32_To_BE, addr 0x374b144, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method UInt32_To_BE, addr 0x373595c, size 0x54, virtual false, abstract: false, final false
   static inline void UInt32_To_BE(uint32_t n, ::ArrayW<uint8_t> bs);
 
-  /// @brief Method UInt32_To_BE, addr 0x374b0c4, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method UInt32_To_BE, addr 0x37358dc, size 0x80, virtual false, abstract: false, final false
   static inline void UInt32_To_BE(uint32_t n, ::ArrayW<uint8_t> bs, int32_t off);
 
-  /// @brief Method UInt32_To_BE, addr 0x374b20c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method UInt32_To_BE, addr 0x3735a24, size 0x78, virtual false, abstract: false, final false
   static inline void UInt32_To_BE(::ArrayW<uint32_t> ns, ::ArrayW<uint8_t> bs, int32_t off);
 
-  /// @brief Method UInt32_To_BE, addr 0x374b284, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method UInt32_To_BE, addr 0x3735a9c, size 0x88, virtual false, abstract: false, final false
   static inline void UInt32_To_BE(::ArrayW<uint32_t> ns, int32_t nsOff, int32_t nsLen, ::ArrayW<uint8_t> bs, int32_t bsOff);
 
-  /// @brief Method UInt32_To_LE, addr 0x374b9f8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method UInt32_To_LE, addr 0x3736210, size 0x68, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> UInt32_To_LE(uint32_t n);
 
-  /// @brief Method UInt32_To_LE, addr 0x374bb34, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method UInt32_To_LE, addr 0x373634c, size 0x74, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> UInt32_To_LE(::ArrayW<uint32_t> ns);
 
-  /// @brief Method UInt32_To_LE, addr 0x374bae0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method UInt32_To_LE, addr 0x37362f8, size 0x54, virtual false, abstract: false, final false
   static inline void UInt32_To_LE(uint32_t n, ::ArrayW<uint8_t> bs);
 
-  /// @brief Method UInt32_To_LE, addr 0x374ba60, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method UInt32_To_LE, addr 0x3736278, size 0x80, virtual false, abstract: false, final false
   static inline void UInt32_To_LE(uint32_t n, ::ArrayW<uint8_t> bs, int32_t off);
 
-  /// @brief Method UInt32_To_LE, addr 0x374bba8, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method UInt32_To_LE, addr 0x37363c0, size 0x78, virtual false, abstract: false, final false
   static inline void UInt32_To_LE(::ArrayW<uint32_t> ns, ::ArrayW<uint8_t> bs, int32_t off);
 
-  /// @brief Method UInt64_To_BE, addr 0x374b4d4, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method UInt64_To_BE, addr 0x3735cec, size 0x7c, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> UInt64_To_BE(uint64_t n);
 
-  /// @brief Method UInt64_To_BE, addr 0x374b5b4, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method UInt64_To_BE, addr 0x3735dcc, size 0x74, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> UInt64_To_BE(::ArrayW<uint64_t> ns);
 
-  /// @brief Method UInt64_To_BE, addr 0x374b584, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method UInt64_To_BE, addr 0x3735d9c, size 0x30, virtual false, abstract: false, final false
   static inline void UInt64_To_BE(uint64_t n, ::ArrayW<uint8_t> bs);
 
-  /// @brief Method UInt64_To_BE, addr 0x374b550, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method UInt64_To_BE, addr 0x3735d68, size 0x34, virtual false, abstract: false, final false
   static inline void UInt64_To_BE(uint64_t n, ::ArrayW<uint8_t> bs, int32_t off);
 
-  /// @brief Method UInt64_To_BE, addr 0x374b628, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method UInt64_To_BE, addr 0x3735e40, size 0x94, virtual false, abstract: false, final false
   static inline void UInt64_To_BE(::ArrayW<uint64_t> ns, ::ArrayW<uint8_t> bs, int32_t off);
 
-  /// @brief Method UInt64_To_BE, addr 0x374b6bc, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method UInt64_To_BE, addr 0x3735ed4, size 0xa0, virtual false, abstract: false, final false
   static inline void UInt64_To_BE(::ArrayW<uint64_t> ns, int32_t nsOff, int32_t nsLen, ::ArrayW<uint8_t> bs, int32_t bsOff);
 
-  /// @brief Method UInt64_To_LE, addr 0x374be94, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method UInt64_To_LE, addr 0x37366ac, size 0x78, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> UInt64_To_LE(uint64_t n);
 
-  /// @brief Method UInt64_To_LE, addr 0x374bf68, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method UInt64_To_LE, addr 0x3736780, size 0x74, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> UInt64_To_LE(::ArrayW<uint64_t> ns);
 
-  /// @brief Method UInt64_To_LE, addr 0x374bf3c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method UInt64_To_LE, addr 0x3736754, size 0x2c, virtual false, abstract: false, final false
   static inline void UInt64_To_LE(uint64_t n, ::ArrayW<uint8_t> bs);
 
-  /// @brief Method UInt64_To_LE, addr 0x374bf0c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method UInt64_To_LE, addr 0x3736724, size 0x30, virtual false, abstract: false, final false
   static inline void UInt64_To_LE(uint64_t n, ::ArrayW<uint8_t> bs, int32_t off);
 
-  /// @brief Method UInt64_To_LE, addr 0x374bfdc, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method UInt64_To_LE, addr 0x37367f4, size 0x94, virtual false, abstract: false, final false
   static inline void UInt64_To_LE(::ArrayW<uint64_t> ns, ::ArrayW<uint8_t> bs, int32_t off);
 
-  /// @brief Method UInt64_To_LE, addr 0x374c070, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method UInt64_To_LE, addr 0x3736888, size 0xa0, virtual false, abstract: false, final false
   static inline void UInt64_To_LE(::ArrayW<uint64_t> ns, int32_t nsOff, int32_t nsLen, ::ArrayW<uint8_t> bs, int32_t bsOff);
 
-  /// @brief Method .ctor, addr 0x374af68, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3735780, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

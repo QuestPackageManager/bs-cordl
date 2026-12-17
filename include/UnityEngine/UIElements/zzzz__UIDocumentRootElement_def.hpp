@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIDocumentRootElement.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__TemplateContainer_def.hpp"
@@ -52,15 +52,15 @@ public:
 
   constexpr void __cordl_internal_set_document(::UnityW<::UnityEngine::UIElements::UIDocument> value);
 
-  /// @brief Method .ctor, addr 0x7286bd8, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x726de5c, size 0x98, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::UIDocument* document, ::UnityEngine::UIElements::VisualTreeAsset* sourceAsset);
 
   /// [CompilerGenerated]
-  /// @brief Method get_uiRenderer, addr 0x7286bc8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_uiRenderer, addr 0x726de4c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UIElements::UIRenderer> get_uiRenderer();
 
   /// [CompilerGenerated]
-  /// @brief Method set_uiRenderer, addr 0x7286bd0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_uiRenderer, addr 0x726de54, size 0x8, virtual false, abstract: false, final false
   inline void set_uiRenderer(::UnityEngine::UIElements::UIRenderer* value);
 
 protected:

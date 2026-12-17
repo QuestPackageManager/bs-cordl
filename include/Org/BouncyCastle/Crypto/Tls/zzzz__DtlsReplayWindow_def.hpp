@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Tls/DtlsReplayWindow.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -28,13 +28,13 @@ public:
 
   static inline ::Org::BouncyCastle::Crypto::Tls::DtlsReplayWindow* New_ctor();
 
-  /// @brief Method ReportAuthenticated, addr 0x36fa1b8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method ReportAuthenticated, addr 0x36e49d0, size 0xc0, virtual false, abstract: false, final false
   inline void ReportAuthenticated(int64_t seq);
 
-  /// @brief Method Reset, addr 0x36fbb18, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x36e6330, size 0x10, virtual false, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method ShouldDiscard, addr 0x36fa178, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method ShouldDiscard, addr 0x36e4990, size 0x38, virtual false, abstract: false, final false
   inline bool ShouldDiscard(int64_t seq);
 
   constexpr int64_t const& __cordl_internal_get_mBitmap() const;
@@ -49,7 +49,7 @@ public:
 
   constexpr void __cordl_internal_set_mLatestConfirmedSeq(int64_t value);
 
-  /// @brief Method .ctor, addr 0x36f8064, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36e287c, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

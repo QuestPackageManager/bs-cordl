@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Experimental/GlobalIllumination/Lightmapping.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Lightmapping)
 namespace System {
@@ -53,12 +53,12 @@ namespace UnityEngine::Experimental::GlobalIllumination {
 class CORDL_TYPE Lightmapping_RequestLightsDelegate : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method Invoke, addr 0x6fcbf08, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x6fb318c, size 0x14, virtual true, abstract: false, final false
   inline void Invoke(::ArrayW<::UnityEngine::Light*> requests, ::Unity::Collections::NativeArray_1<::UnityEngine::Experimental::GlobalIllumination::LightDataGI> lightsOutput);
 
   static inline ::UnityEngine::Experimental::GlobalIllumination::Lightmapping_RequestLightsDelegate* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x6fcbe88, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fb310c, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -76,7 +76,7 @@ public:
   Lightmapping_RequestLightsDelegate(Lightmapping_RequestLightsDelegate const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10527 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10525 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -97,10 +97,10 @@ public:
 
   static inline ::UnityEngine::Experimental::GlobalIllumination::Lightmapping___c* New_ctor();
 
-  /// @brief Method <.cctor>b__7_0, addr 0x6fcbf74, size 0x428, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__7_0, addr 0x6fb31f8, size 0x428, virtual false, abstract: false, final false
   inline void __cctor_b__7_0(::ArrayW<::UnityEngine::Light*> requests, ::Unity::Collections::NativeArray_1<::UnityEngine::Experimental::GlobalIllumination::LightDataGI> lightsOutput);
 
-  /// @brief Method .ctor, addr 0x6fcbf70, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fb31f4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Experimental::GlobalIllumination::Lightmapping___c* getStaticF___9();
@@ -122,7 +122,7 @@ public:
   Lightmapping___c(Lightmapping___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10528 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10526 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -149,19 +149,19 @@ public:
                       put = setStaticF_s_RequestLightsDelegate)) ::UnityEngine::Experimental::GlobalIllumination::Lightmapping_RequestLightsDelegate* s_RequestLightsDelegate;
 
   /// [RequiredByNativeCode]
-  /// @brief Method GetDelegate, addr 0x6fcbc4c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetDelegate, addr 0x6fb2ed0, size 0x5c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Experimental::GlobalIllumination::Lightmapping_RequestLightsDelegate* GetDelegate();
 
   /// [RequiredByNativeCode]
-  /// @brief Method RequestLights, addr 0x6fcbd08, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method RequestLights, addr 0x6fb2f8c, size 0xa8, virtual false, abstract: false, final false
   static inline void RequestLights(::ArrayW<::UnityEngine::Light*> lights, ::System::IntPtr outLightsPtr, int32_t outLightsCount);
 
   /// [RequiredByNativeCode]
-  /// @brief Method ResetDelegate, addr 0x6fcbca8, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method ResetDelegate, addr 0x6fb2f2c, size 0x60, virtual false, abstract: false, final false
   static inline void ResetDelegate();
 
   /// [RequiredByNativeCode]
-  /// @brief Method SetDelegate, addr 0x6fcbbd0, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method SetDelegate, addr 0x6fb2e54, size 0x7c, virtual false, abstract: false, final false
   static inline void SetDelegate(::UnityEngine::Experimental::GlobalIllumination::Lightmapping_RequestLightsDelegate* del);
 
   static inline ::UnityEngine::Experimental::GlobalIllumination::Lightmapping_RequestLightsDelegate* getStaticF_s_DefaultDelegate();
@@ -187,7 +187,7 @@ public:
   Lightmapping(Lightmapping const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10529 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10527 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

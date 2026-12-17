@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/QuestBoostController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__OVRPlugin_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -176,24 +176,24 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IPerformanceBoostController"
   constexpr operator ::GlobalNamespace::IPerformanceBoostController*() noexcept;
 
-  /// @brief Method AskForBoost, addr 0x5d4ccb4, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method AskForBoost, addr 0x5d34574, size 0xc, virtual true, abstract: false, final true
   inline void AskForBoost();
 
-  /// @brief Method Awake, addr 0x5d4ccc0, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5d34580, size 0xd0, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method EnableBoost, addr 0x5d4d1c0, size 0x3a4, virtual false, abstract: false, final false
+  /// @brief Method EnableBoost, addr 0x5d34a80, size 0x3a4, virtual false, abstract: false, final false
   inline void EnableBoost(::GlobalNamespace::QuestBoostController_BoostModeReason boostModeReason);
 
-  /// @brief Method GetMaxFrameTimeInHistory, addr 0x5d4d17c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetMaxFrameTimeInHistory, addr 0x5d34a3c, size 0x44, virtual false, abstract: false, final false
   inline double_t GetMaxFrameTimeInHistory();
 
   static inline ::GlobalNamespace::QuestBoostController* New_ctor();
 
-  /// @brief Method Update, addr 0x5d4cd90, size 0x234, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5d34650, size 0x234, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdateFrameTimeHistory, addr 0x5d4cfc4, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method UpdateFrameTimeHistory, addr 0x5d34884, size 0x1b8, virtual false, abstract: false, final false
   inline void UpdateFrameTimeHistory();
 
   constexpr bool const& __cordl_internal_get__boostEnabled() const;
@@ -244,7 +244,7 @@ public:
 
   constexpr void __cordl_internal_set_currentGPUPerformanceLevel(::GlobalNamespace::OVRPlugin_ProcessorPerformanceLevel value);
 
-  /// @brief Method .ctor, addr 0x5d4d564, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d34e24, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::BoolCvar* getStaticF__allowBoost();

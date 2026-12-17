@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Mono/Security/X509/X509Certificate.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__DateTime_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X509Certificate)
 namespace Mono::Security::X509 {
@@ -156,30 +156,30 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*() noexcept;
 
-  /// @brief Method GetObjectData, addr 0x5eeb87c, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method GetObjectData, addr 0x5ed2ae8, size 0x68, virtual true, abstract: false, final false
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method GetUnsignedBigInteger, addr 0x5eea7c0, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method GetUnsignedBigInteger, addr 0x5ed1a2c, size 0x98, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetUnsignedBigInteger(::ArrayW<uint8_t> integer);
 
   static inline ::Mono::Security::X509::X509Certificate* New_ctor(::ArrayW<uint8_t> data);
 
-  /// @brief Method PEM, addr 0x5eea628, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method PEM, addr 0x5ed1894, size 0x198, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> PEM(::StringW type, ::ArrayW<uint8_t> data);
 
-  /// @brief Method Parse, addr 0x5ee9d10, size 0x918, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x5ed0f7c, size 0x918, virtual false, abstract: false, final false
   inline void Parse(::ArrayW<uint8_t> data);
 
-  /// @brief Method VerifySignature, addr 0x5eeb5f0, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method VerifySignature, addr 0x5ed285c, size 0x188, virtual false, abstract: false, final false
   inline bool VerifySignature(::System::Security::Cryptography::AsymmetricAlgorithm* aa);
 
-  /// @brief Method VerifySignature, addr 0x5eeb3f4, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method VerifySignature, addr 0x5ed2660, size 0xd0, virtual false, abstract: false, final false
   inline bool VerifySignature(::System::Security::Cryptography::DSA* dsa);
 
-  /// @brief Method VerifySignature, addr 0x5eeb4c4, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method VerifySignature, addr 0x5ed2730, size 0x12c, virtual false, abstract: false, final false
   inline bool VerifySignature(::System::Security::Cryptography::RSA* rsa);
 
-  /// @brief Method WasCurrent, addr 0x5eeb318, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method WasCurrent, addr 0x5ed2584, size 0xdc, virtual false, abstract: false, final false
   inline bool WasCurrent(::System::DateTime instant);
 
   constexpr ::System::Security::Cryptography::DSA* const& __cordl_internal_get__dsa() const;
@@ -314,60 +314,60 @@ public:
 
   constexpr void __cordl_internal_set_version(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5ee026c, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ec74d8, size 0x198, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> data);
 
   static inline ::StringW getStaticF_encoding_error();
 
-  /// @brief Method get_DSA, addr 0x5ee3a7c, size 0x294, virtual false, abstract: false, final false
+  /// @brief Method get_DSA, addr 0x5ecace8, size 0x294, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::DSA* get_DSA();
 
-  /// @brief Method get_Extensions, addr 0x5eea868, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Extensions, addr 0x5ed1ad4, size 0x8, virtual false, abstract: false, final false
   inline ::Mono::Security::X509::X509ExtensionCollection* get_Extensions();
 
-  /// @brief Method get_Hash, addr 0x5eea870, size 0x240, virtual false, abstract: false, final false
+  /// @brief Method get_Hash, addr 0x5ed1adc, size 0x240, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> get_Hash();
 
-  /// @brief Method get_IsCurrent, addr 0x5eeb2b4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_IsCurrent, addr 0x5ed2520, size 0x64, virtual false, abstract: false, final false
   inline bool get_IsCurrent();
 
-  /// @brief Method get_IsSelfSigned, addr 0x5eeb778, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method get_IsSelfSigned, addr 0x5ed29e4, size 0x104, virtual false, abstract: false, final false
   inline bool get_IsSelfSigned();
 
-  /// @brief Method get_IssuerName, addr 0x5eeaab0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IssuerName, addr 0x5ed1d1c, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_IssuerName();
 
-  /// @brief Method get_KeyAlgorithm, addr 0x5eeaab8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_KeyAlgorithm, addr 0x5ed1d24, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_KeyAlgorithm();
 
-  /// @brief Method get_KeyAlgorithmParameters, addr 0x5eeaac0, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method get_KeyAlgorithmParameters, addr 0x5ed1d2c, size 0x74, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> get_KeyAlgorithmParameters();
 
-  /// @brief Method get_PublicKey, addr 0x5eeab3c, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method get_PublicKey, addr 0x5ed1da8, size 0x74, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> get_PublicKey();
 
-  /// @brief Method get_RSA, addr 0x5eeabb0, size 0x180, virtual true, abstract: false, final false
+  /// @brief Method get_RSA, addr 0x5ed1e1c, size 0x180, virtual true, abstract: false, final false
   inline ::System::Security::Cryptography::RSA* get_RSA();
 
-  /// @brief Method get_RawData, addr 0x5eead40, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method get_RawData, addr 0x5ed1fac, size 0x74, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> get_RawData();
 
-  /// @brief Method get_SerialNumber, addr 0x5eeadb4, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method get_SerialNumber, addr 0x5ed2020, size 0x74, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> get_SerialNumber();
 
-  /// @brief Method get_Signature, addr 0x5eeae28, size 0x46c, virtual true, abstract: false, final false
+  /// @brief Method get_Signature, addr 0x5ed2094, size 0x46c, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> get_Signature();
 
-  /// @brief Method get_SubjectName, addr 0x5eeb294, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_SubjectName, addr 0x5ed2500, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_SubjectName();
 
-  /// @brief Method get_ValidFrom, addr 0x5eeb29c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ValidFrom, addr 0x5ed2508, size 0x8, virtual true, abstract: false, final false
   inline ::System::DateTime get_ValidFrom();
 
-  /// @brief Method get_ValidUntil, addr 0x5eeb2a4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ValidUntil, addr 0x5ed2510, size 0x8, virtual true, abstract: false, final false
   inline ::System::DateTime get_ValidUntil();
 
-  /// @brief Method get_Version, addr 0x5eeb2ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Version, addr 0x5ed2518, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Version();
 
   /// @brief Convert to "::System::Runtime::Serialization::ISerializable"
@@ -375,13 +375,13 @@ public:
 
   static inline void setStaticF_encoding_error(::StringW value);
 
-  /// @brief Method set_DSA, addr 0x5eea858, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_DSA, addr 0x5ed1ac4, size 0x10, virtual false, abstract: false, final false
   inline void set_DSA(::System::Security::Cryptography::DSA* value);
 
-  /// @brief Method set_KeyAlgorithmParameters, addr 0x5eeab34, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_KeyAlgorithmParameters, addr 0x5ed1da0, size 0x8, virtual true, abstract: false, final false
   inline void set_KeyAlgorithmParameters(::ArrayW<uint8_t> value);
 
-  /// @brief Method set_RSA, addr 0x5eead30, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method set_RSA, addr 0x5ed1f9c, size 0x10, virtual true, abstract: false, final false
   inline void set_RSA(::System::Security::Cryptography::RSA* value);
 
 protected:
@@ -399,7 +399,7 @@ public:
   X509Certificate(X509Certificate const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20018 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20016 };
 
   /// @brief Field decoder, offset: 0x10, size: 0x8, def value: None
   ::Mono::Security::ASN1* ___decoder;

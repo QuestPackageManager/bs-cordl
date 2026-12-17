@@ -283,7 +283,7 @@ template <typename T>
 inline ::System::Collections::Generic::IEnumerable_1<T>* GlobalNamespace::IReadonlyBeatmapData::GetBeatmapDataItems(int32_t subtypeGroupIdentifier) {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::GlobalNamespace::IReadonlyBeatmapData*>(), 8 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<T>*>(this, ___internal_method, subtypeGroupIdentifier);
 }
 inline void GlobalNamespace::IReadonlyBeatmapData::add_beatmapEventDataWasInsertedEvent(

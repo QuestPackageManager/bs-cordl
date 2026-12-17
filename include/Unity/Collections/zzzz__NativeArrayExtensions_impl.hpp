@@ -27,7 +27,7 @@ inline bool Unity::Collections::NativeArrayExtensions::Contains(::Unity::Collect
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::NativeArrayExtensions*>(),
                                               { "Contains", { ::i2c::class_of<T>(), ::i2c::class_of<U>() }, { ::i2c::type_of<::Unity::Collections::NativeArray_1<T>>(), ::i2c::type_of<U>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, array, value);
 }
 template <typename T, typename U>
@@ -36,7 +36,7 @@ inline int32_t Unity::Collections::NativeArrayExtensions::IndexOf(::Unity::Colle
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::NativeArrayExtensions*>(),
                                               { "IndexOf", { ::i2c::class_of<T>(), ::i2c::class_of<U>() }, { ::i2c::type_of<::Unity::Collections::NativeArray_1<T>>(), ::i2c::type_of<U>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, array, value);
 }
 template <typename T, typename U>
@@ -46,7 +46,7 @@ inline bool Unity::Collections::NativeArrayExtensions::Contains(::Unity::Collect
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::Unity::Collections::NativeArrayExtensions*>(),
                                        { "Contains", { ::i2c::class_of<T>(), ::i2c::class_of<U>() }, { ::i2c::type_of<::Unity::Collections::NativeArray_1_ReadOnly<T>>(), ::i2c::type_of<U>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, array, value);
 }
 template <typename T, typename U>
@@ -56,7 +56,7 @@ inline int32_t Unity::Collections::NativeArrayExtensions::IndexOf(::Unity::Colle
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::Unity::Collections::NativeArrayExtensions*>(),
                                        { "IndexOf", { ::i2c::class_of<T>(), ::i2c::class_of<U>() }, { ::i2c::type_of<::Unity::Collections::NativeArray_1_ReadOnly<T>>(), ::i2c::type_of<U>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, array, value);
 }
 template <typename T, typename U>
@@ -65,7 +65,7 @@ inline bool Unity::Collections::NativeArrayExtensions::Contains(void* ptr, int32
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::NativeArrayExtensions*>(),
                                               { "Contains", { ::i2c::class_of<T>(), ::i2c::class_of<U>() }, { ::i2c::type_of<void*>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<U>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, ptr, length, value);
 }
 template <typename T, typename U>
@@ -74,7 +74,7 @@ inline int32_t Unity::Collections::NativeArrayExtensions::IndexOf(void* ptr, int
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::NativeArrayExtensions*>(),
                                               { "IndexOf", { ::i2c::class_of<T>(), ::i2c::class_of<U>() }, { ::i2c::type_of<void*>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<U>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, ptr, length, value);
 }
 template <typename T>
@@ -84,7 +84,7 @@ inline void Unity::Collections::NativeArrayExtensions::CopyFrom(::by_ref<::Unity
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::Unity::Collections::NativeArrayExtensions*>(),
                           { "CopyFrom", { ::i2c::class_of<T>() }, { ::i2c::type_of<::by_ref<::Unity::Collections::NativeArray_1<T>>>(), ::i2c::type_of<::Unity::Collections::NativeList_1<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, container, other);
 }
 template <typename T>
@@ -96,7 +96,7 @@ inline void Unity::Collections::NativeArrayExtensions::CopyFrom(::by_ref<::Unity
                                               { "CopyFrom",
                                                 { ::i2c::class_of<T>() },
                                                 { ::i2c::type_of<::by_ref<::Unity::Collections::NativeArray_1<T>>>(), ::i2c::type_of<::by_ref<::Unity::Collections::NativeHashSet_1<T> const>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, container, other);
 }
 template <typename T>
@@ -109,7 +109,7 @@ inline void Unity::Collections::NativeArrayExtensions::CopyFrom(::by_ref<::Unity
                           { "CopyFrom",
                             { ::i2c::class_of<T>() },
                             { ::i2c::type_of<::by_ref<::Unity::Collections::NativeArray_1<T>>>(), ::i2c::type_of<::by_ref<::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T> const>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, container, other);
 }
 template <typename T, typename U>
@@ -119,7 +119,7 @@ inline ::Unity::Collections::NativeArray_1<U> Unity::Collections::NativeArrayExt
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::NativeArrayExtensions*>(),
                                                            { "Reinterpret", { ::i2c::class_of<T>(), ::i2c::class_of<U>() }, { ::i2c::type_of<::Unity::Collections::NativeArray_1<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<::Unity::Collections::NativeArray_1<U>>(nullptr, ___internal_method, array);
 }
 template <typename T>
@@ -129,7 +129,7 @@ inline bool Unity::Collections::NativeArrayExtensions::ArraysEqual(::Unity::Coll
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::Unity::Collections::NativeArrayExtensions*>(),
                           { "ArraysEqual", { ::i2c::class_of<T>() }, { ::i2c::type_of<::Unity::Collections::NativeArray_1<T>>(), ::i2c::type_of<::Unity::Collections::NativeArray_1<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, container, other);
 }
 template <typename T, typename U>
@@ -139,7 +139,7 @@ inline void Unity::Collections::NativeArrayExtensions::CheckReinterpretSize(::by
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::NativeArrayExtensions*>(),
                                               { "CheckReinterpretSize", { ::i2c::class_of<T>(), ::i2c::class_of<U>() }, { ::i2c::type_of<::by_ref<::Unity::Collections::NativeArray_1<T>>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, array);
 }
 template <typename T>
@@ -152,7 +152,7 @@ inline void Unity::Collections::NativeArrayExtensions::Initialize(::by_ref<::Uni
                                                 { ::i2c::class_of<T>() },
                                                 { ::i2c::type_of<::by_ref<::Unity::Collections::NativeArray_1<T>>>(), ::i2c::type_of<int32_t>(),
                                                   ::i2c::type_of<::Unity::Collections::AllocatorManager_AllocatorHandle>(), ::i2c::type_of<::Unity::Collections::NativeArrayOptions>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, array, length, allocator, options);
 }
 template <typename T, typename U>
@@ -166,7 +166,7 @@ inline void Unity::Collections::NativeArrayExtensions::Initialize(::by_ref<::Uni
                                                                                                 { ::i2c::class_of<T>(), ::i2c::class_of<U>() },
                                                                                                 { ::i2c::type_of<::by_ref<::Unity::Collections::NativeArray_1<T>>>(), ::i2c::type_of<int32_t>(),
                                                                                                   ::i2c::type_of<::by_ref<U>>(), ::i2c::type_of<::Unity::Collections::NativeArrayOptions>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, array, length, allocator, options);
 }
 template <typename T>
@@ -175,7 +175,7 @@ inline void Unity::Collections::NativeArrayExtensions::DisposeCheckAllocator(::b
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::NativeArrayExtensions*>(),
                                                            { "DisposeCheckAllocator", { ::i2c::class_of<T>() }, { ::i2c::type_of<::by_ref<::Unity::Collections::NativeArray_1<T>>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, array);
 }
 // Ctor Parameters []

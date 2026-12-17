@@ -15,7 +15,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering::MetadataValue (::UnityEngine::Rendering::GPUInstanceDataBufferBuilder::*)(int32_t, int32_t, bool)>(
     &::UnityEngine::Rendering::GPUInstanceDataBufferBuilder::CreateMetadataValue)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x6c92c50;
+  constexpr static std::size_t addrs = 0x6c79ec8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -30,7 +30,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::GPUInstanceDataBufferBuilder::*)(
     int32_t, bool, int32_t, bool, ::UnityEngine::Rendering::InstanceType, ::UnityEngine::Rendering::InstanceComponentGroup)>(&::UnityEngine::Rendering::GPUInstanceDataBufferBuilder::AddComponent)> {
   constexpr static std::size_t size = 0x12c;
-  constexpr static std::size_t addrs = 0x6c92c6c;
+  constexpr static std::size_t addrs = 0x6c79ee4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -48,7 +48,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering::GPUInstanceDataBuffer* (
     ::UnityEngine::Rendering::GPUInstanceDataBufferBuilder::*)(::by_ref<::UnityEngine::Rendering::InstanceNumInfo const>)>(&::UnityEngine::Rendering::GPUInstanceDataBufferBuilder::Build)> {
   constexpr static std::size_t size = 0x88c;
-  constexpr static std::size_t addrs = 0x6c92d98;
+  constexpr static std::size_t addrs = 0x6c7a010;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::GPUInstanceDataBufferBuilder>(),
@@ -61,7 +61,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::GPUInstanceDataBufferBuilder::*)()>(&::UnityEngine::Rendering::GPUInstanceDataBufferBuilder::Dispose)> {
   constexpr static std::size_t size = 0x74;
-  constexpr static std::size_t addrs = 0x6c93624;
+  constexpr static std::size_t addrs = 0x6c7a89c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::GPUInstanceDataBufferBuilder>(), { "Dispose", {}, {} })));
@@ -84,7 +84,7 @@ inline void UnityEngine::Rendering::GPUInstanceDataBufferBuilder::AddComponent(i
                                                              { ::i2c::class_of<T>() },
                                                              { ::i2c::type_of<int32_t>(), ::i2c::type_of<bool>(), ::i2c::type_of<bool>(), ::i2c::type_of<::UnityEngine::Rendering::InstanceType>(),
                                                                ::i2c::type_of<::UnityEngine::Rendering::InstanceComponentGroup>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method, propertyID, isOverriden, isPerInstance, instanceType, componentGroup);
 }
 inline void UnityEngine::Rendering::GPUInstanceDataBufferBuilder::AddComponent(int32_t propertyID, bool isOverriden, int32_t byteSize, bool isPerInstance,

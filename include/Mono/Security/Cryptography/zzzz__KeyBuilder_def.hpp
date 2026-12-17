@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Mono/Security/Cryptography/KeyBuilder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(KeyBuilder)
 namespace System::Security::Cryptography {
@@ -27,12 +27,12 @@ public:
   /// @brief Field rng, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_rng, put = setStaticF_rng)) ::System::Security::Cryptography::RandomNumberGenerator* rng;
 
-  /// @brief Method Key, addr 0x5ef35c8, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method Key, addr 0x5eda834, size 0x74, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> Key(int32_t size);
 
   static inline ::System::Security::Cryptography::RandomNumberGenerator* getStaticF_rng();
 
-  /// @brief Method get_Rng, addr 0x5ef4574, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method get_Rng, addr 0x5edb7e0, size 0x6c, virtual false, abstract: false, final false
   static inline ::System::Security::Cryptography::RandomNumberGenerator* get_Rng();
 
   static inline void setStaticF_rng(::System::Security::Cryptography::RandomNumberGenerator* value);
@@ -52,7 +52,7 @@ public:
   KeyBuilder(KeyBuilder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20056 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20054 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

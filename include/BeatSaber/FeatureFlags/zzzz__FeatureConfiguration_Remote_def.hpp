@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/FeatureFlags/FeatureConfiguration_Remote.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatSaber/FeatureFlags/zzzz__FeatureConfiguration_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(FeatureConfiguration_Remote)
 // Forward declare root types
 namespace GlobalNamespace {
@@ -40,7 +40,7 @@ public:
 
   constexpr void __cordl_internal_set_feature(::StringW value);
 
-  /// @brief Method .ctor, addr 0x3534ea8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35286b0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW feature, bool defaultValue);
 
 protected:
@@ -58,7 +58,7 @@ public:
   FeatureConfiguration_Remote(FeatureConfiguration_Remote const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23815 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23731 };
 
   /// @brief Field feature, offset: 0x10, size: 0x8, def value: None
   ::StringW ___feature;

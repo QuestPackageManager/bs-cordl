@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LevelProductDataExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ILevelProductData_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(LevelProductDataExtensions)
 namespace GlobalNamespace {
 template <typename TLevelProductData> class ILevelPackProductData_1;
@@ -79,14 +79,14 @@ public:
   static inline ::GlobalNamespace::LevelProductDataExtensions___c* New_ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <GetDiscontinuedLevelIds>b__3_0, addr 0x39f6178, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method <GetDiscontinuedLevelIds>b__3_0, addr 0x39e0990, size 0xb0, virtual false, abstract: false, final false
   inline bool _GetDiscontinuedLevelIds_b__3_0(::GlobalNamespace::ILevelProductData* levelProductData);
 
   /// [NullableContext(0)]
-  /// @brief Method <GetDiscontinuedLevelIds>b__3_1, addr 0x39f6228, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method <GetDiscontinuedLevelIds>b__3_1, addr 0x39e0a40, size 0xa0, virtual false, abstract: false, final false
   inline ::StringW _GetDiscontinuedLevelIds_b__3_1(::GlobalNamespace::ILevelProductData* levelProductData);
 
-  /// @brief Method .ctor, addr 0x39f6174, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39e098c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::LevelProductDataExtensions___c* getStaticF___9();
@@ -116,7 +116,7 @@ public:
   LevelProductDataExtensions___c(LevelProductDataExtensions___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14605 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14603 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -183,7 +183,7 @@ public:
   LevelProductDataExtensions___c__0_1(LevelProductDataExtensions___c__0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14606 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14604 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -232,7 +232,7 @@ public:
   LevelProductDataExtensions___c__DisplayClass0_0_1(LevelProductDataExtensions___c__DisplayClass0_0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14607 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14605 };
 
   /// [Nullable(0)]
   /// @brief Field isLevelOwned, offset: 0x10, size: 0x8, def value: None
@@ -285,7 +285,7 @@ public:
   LevelProductDataExtensions___c__DisplayClass1_0_1(LevelProductDataExtensions___c__DisplayClass1_0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14608 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14606 };
 
   /// [Nullable(0)]
   /// @brief Field isLevelOwned, offset: 0x10, size: 0x8, def value: None
@@ -321,7 +321,7 @@ public:
                                                             ::System::Func_2<TLevelProductData, bool>* isLevelOwned);
 
   /// [Extension]
-  /// @brief Method GetDiscontinuedLevelIds, addr 0x39e3c98, size 0x2c8, virtual false, abstract: false, final false
+  /// @brief Method GetDiscontinuedLevelIds, addr 0x39ce4b0, size 0x2c8, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::IEnumerable_1<::StringW>*
   GetDiscontinuedLevelIds(/* [Nullable(new[] { 2, 1 })] */ ::GlobalNamespace::ILevelPackProductData_1<::GlobalNamespace::ILevelProductData*>* levelPackProductData);
 
@@ -333,7 +333,7 @@ public:
                                              ::System::Func_2<TLevelProductData, bool>* isLevelOwned);
 
   /// [Extension]
-  /// @brief Method IsDiscontinued, addr 0x39e3b9c, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method IsDiscontinued, addr 0x39ce3b4, size 0xb4, virtual false, abstract: false, final false
   static inline bool IsDiscontinued(/* [Nullable(new[] { 2, 1 })] */ ::GlobalNamespace::ILevelPackProductData_1<::GlobalNamespace::ILevelProductData*>* levelPackProductData);
 
 protected:
@@ -351,7 +351,7 @@ public:
   LevelProductDataExtensions(LevelProductDataExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14609 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14607 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

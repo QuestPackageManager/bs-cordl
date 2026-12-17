@@ -17,7 +17,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Unity::Properties::GetPropertyVisitor_PropertyContainer___c::*)()>(
     &::Unity::Properties::GetPropertyVisitor_PropertyContainer___c::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x7047e08;
+  constexpr static std::size_t addrs = 0x702f08c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Properties::GetPropertyVisitor_PropertyContainer___c*>(), { ".ctor", {}, {} })));
@@ -30,7 +30,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::Unity::Properties::PropertyContainer_GetPropertyVisitor* (::Unity::Properties::GetPropertyVisitor_PropertyContainer___c::*)()>(
     &::Unity::Properties::GetPropertyVisitor_PropertyContainer___c::__cctor_b__5_0)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x7047e0c;
+  constexpr static std::size_t addrs = 0x702f090;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -44,7 +44,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Unity::Properties::GetPropertyVisitor_PropertyContainer___c::*)(::Unity::Properties::PropertyContainer_GetPropertyVisitor*)>(
     &::Unity::Properties::GetPropertyVisitor_PropertyContainer___c::__cctor_b__5_1)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x7047e50;
+  constexpr static std::size_t addrs = 0x702f0d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -84,7 +84,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Unity::Properties::PropertyContainer_GetPropertyVisitor::*)()>(&::Unity::Properties::PropertyContainer_GetPropertyVisitor::Reset)> {
   constexpr static std::size_t size = 0x34;
-  constexpr static std::size_t addrs = 0x7047bbc;
+  constexpr static std::size_t addrs = 0x702ee40;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::Unity::Properties::PropertyContainer_GetPropertyVisitor*>(),
@@ -97,7 +97,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Unity::Properties::PropertyContainer_GetPropertyVisitor::*)()>(&::Unity::Properties::PropertyContainer_GetPropertyVisitor::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x7047c1c;
+  constexpr static std::size_t addrs = 0x702eea0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Properties::PropertyContainer_GetPropertyVisitor*>(), { ".ctor", {}, {} })));
@@ -133,7 +133,7 @@ template <typename TContainer, typename TValue>
 inline void Unity::Properties::PropertyContainer_GetPropertyVisitor::VisitPath(::Unity::Properties::Property_2<TContainer, TValue>* property, ::by_ref<TContainer> container, ::by_ref<TValue> value) {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::Unity::Properties::PropertyContainer_GetPropertyVisitor*>(), 7 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>(), ::i2c::class_of<TValue>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>(), ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, property, container, value);
 }
 inline void Unity::Properties::PropertyContainer_GetPropertyVisitor::_ctor() {
@@ -210,7 +210,7 @@ inline void Unity::Properties::PropertyContainer_GetValueVisitor_1<TSrcValue>::V
                                                                                          ::by_ref<TValue> value) {
   auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::Unity::Properties::PropertyContainer_GetValueVisitor_1<TSrcValue>*>(), 7 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>(), ::i2c::class_of<TValue>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>(), ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, property, container, value);
 }
 template <typename TSrcValue> inline void Unity::Properties::PropertyContainer_GetValueVisitor_1<TSrcValue>::_ctor() {
@@ -231,7 +231,7 @@ inline void Unity::Properties::PropertyContainer::Accept(::Unity::Properties::IP
                           { "Accept",
                             { ::i2c::class_of<TContainer>() },
                             { ::i2c::type_of<::Unity::Properties::IPropertyBagVisitor*>(), ::i2c::type_of<::by_ref<TContainer>>(), ::i2c::type_of<::Unity::Properties::VisitParameters>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, visitor, container, parameters);
 }
 template <typename TContainer>
@@ -242,7 +242,7 @@ inline bool Unity::Properties::PropertyContainer::TryAccept(::Unity::Properties:
                           { "TryAccept",
                             { ::i2c::class_of<TContainer>() },
                             { ::i2c::type_of<::Unity::Properties::IPropertyBagVisitor*>(), ::i2c::type_of<::by_ref<TContainer>>(), ::i2c::type_of<::Unity::Properties::VisitParameters>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, visitor, container, parameters);
 }
 template <typename TContainer>
@@ -254,7 +254,7 @@ inline bool Unity::Properties::PropertyContainer::TryAccept(::Unity::Properties:
                                                              { ::i2c::class_of<TContainer>() },
                                                              { ::i2c::type_of<::Unity::Properties::IPropertyBagVisitor*>(), ::i2c::type_of<::by_ref<TContainer>>(),
                                                                ::i2c::type_of<::by_ref<::Unity::Properties::VisitReturnCode>>(), ::i2c::type_of<::Unity::Properties::VisitParameters>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, visitor, container, returnCode, parameters);
 }
 template <typename TContainer>
@@ -266,7 +266,7 @@ inline bool Unity::Properties::PropertyContainer::TryGetProperty(::by_ref<TConta
                                                                                         { ::i2c::class_of<TContainer>() },
                                                                                         { ::i2c::type_of<::by_ref<TContainer>>(), ::i2c::type_of<::by_ref<::Unity::Properties::PropertyPath const>>(),
                                                                                           ::i2c::type_of<::by_ref<::Unity::Properties::IProperty*>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, container, path, property);
 }
 template <typename TContainer>
@@ -278,7 +278,7 @@ inline bool Unity::Properties::PropertyContainer::TryGetProperty(::by_ref<TConta
                                                              { ::i2c::class_of<TContainer>() },
                                                              { ::i2c::type_of<::by_ref<TContainer>>(), ::i2c::type_of<::by_ref<::Unity::Properties::PropertyPath const>>(),
                                                                ::i2c::type_of<::by_ref<::Unity::Properties::IProperty*>>(), ::i2c::type_of<::by_ref<::Unity::Properties::VisitReturnCode>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, container, path, property, returnCode);
 }
 template <typename TContainer, typename TValue> inline bool Unity::Properties::PropertyContainer::TryGetValue(::by_ref<TContainer> container, ::StringW name, ::by_ref<TValue> value) {
@@ -287,7 +287,7 @@ template <typename TContainer, typename TValue> inline bool Unity::Properties::P
                                                            { "TryGetValue",
                                                              { ::i2c::class_of<TContainer>(), ::i2c::class_of<TValue>() },
                                                              { ::i2c::type_of<::by_ref<TContainer>>(), ::i2c::type_of<::StringW>(), ::i2c::type_of<::by_ref<TValue>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>(), ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>(), ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, container, name, value);
 }
 template <typename TContainer, typename TValue>
@@ -299,7 +299,7 @@ inline bool Unity::Properties::PropertyContainer::TryGetValue(::by_ref<TContaine
                                                                                         { ::i2c::class_of<TContainer>(), ::i2c::class_of<TValue>() },
                                                                                         { ::i2c::type_of<::by_ref<TContainer>>(), ::i2c::type_of<::by_ref<::Unity::Properties::PropertyPath const>>(),
                                                                                           ::i2c::type_of<::by_ref<TValue>>(), ::i2c::type_of<::by_ref<::Unity::Properties::VisitReturnCode>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>(), ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>(), ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, container, path, value, returnCode);
 }
 // Ctor Parameters []

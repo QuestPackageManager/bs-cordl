@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/InputManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/Generic/zzzz__Dictionary_2_def.hpp"
@@ -24,8 +24,8 @@ CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/zzzz__InputControl_def.hpp"
 #include "UnityEngine/InputSystem/zzzz__InputDevice_def.hpp"
 #include "UnityEngine/InputSystem/zzzz__InputSettings_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -282,7 +282,7 @@ public:
   static ::UnityEngine::InputSystem::InputManager_DeviceDisableScope const TemporaryWhilePlayerIsInBackground;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10747 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10745 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -315,7 +315,7 @@ public:
   constexpr InputManager_AvailableDevice(::UnityEngine::InputSystem::Layouts::InputDeviceDescription description, int32_t deviceId, bool isNative, bool isRemoved) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10748 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10746 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x40 };
@@ -364,7 +364,7 @@ public:
                                                    int64_t monitorIndex, int32_t timerIndex) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10749 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10747 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x28 };
@@ -418,7 +418,7 @@ public:
                                                     uint32_t groupIndex) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10750 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10748 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };
@@ -458,25 +458,25 @@ public:
   // Declarations
   __declspec(property(get = get_count)) int32_t count;
 
-  /// @brief Method Add, addr 0x69dfae8, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x69c6d60, size 0x134, virtual false, abstract: false, final false
   inline void Add(::UnityEngine::InputSystem::InputControl* control, ::UnityEngine::InputSystem::LowLevel::IInputStateChangeMonitor* monitor, int64_t monitorIndex, uint32_t groupIndex);
 
-  /// @brief Method Clear, addr 0x69dfe94, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x69c710c, size 0x68, virtual false, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method CompactArrays, addr 0x69dfefc, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method CompactArrays, addr 0x69c7174, size 0x68, virtual false, abstract: false, final false
   inline void CompactArrays();
 
-  /// @brief Method Remove, addr 0x69dfc9c, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method Remove, addr 0x69c6f14, size 0xb4, virtual false, abstract: false, final false
   inline void Remove(::UnityEngine::InputSystem::LowLevel::IInputStateChangeMonitor* monitor, int64_t monitorIndex, bool deferRemoval);
 
-  /// @brief Method RemoveAt, addr 0x69dfdf0, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method RemoveAt, addr 0x69c7068, size 0xa4, virtual false, abstract: false, final false
   inline void RemoveAt(int32_t i);
 
-  /// @brief Method SortMonitorsByIndex, addr 0x69dff64, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method SortMonitorsByIndex, addr 0x69c71dc, size 0x168, virtual false, abstract: false, final false
   inline void SortMonitorsByIndex();
 
-  /// @brief Method get_count, addr 0x69dfae0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_count, addr 0x69c6d58, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_count();
 
   // Ctor Parameters []
@@ -492,7 +492,7 @@ public:
                                                       bool needToUpdateOrderingOfMonitors, bool needToCompactArrays) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10751 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10749 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x38 };
@@ -544,10 +544,10 @@ public:
 
   static inline ::UnityEngine::InputSystem::InputManager___c* New_ctor();
 
-  /// @brief Method <MakeDeviceNameUnique>b__191_0, addr 0x69e0124, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method <MakeDeviceNameUnique>b__191_0, addr 0x69c739c, size 0x24, virtual false, abstract: false, final false
   inline ::StringW _MakeDeviceNameUnique_b__191_0(::UnityEngine::InputSystem::InputDevice* x);
 
-  /// @brief Method .ctor, addr 0x69e0120, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69c7398, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::InputSystem::InputManager___c* getStaticF___9();
@@ -573,7 +573,7 @@ public:
   InputManager___c(InputManager___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10752 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10750 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -628,7 +628,7 @@ public:
   InputManager___c__85_1(InputManager___c__85_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10753 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10751 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -698,34 +698,34 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x69e0294, size 0x960, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x69c750c, size 0x960, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::UnityEngine::InputSystem::InputManager__ListControlLayouts_d__100* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerable<System.String>.GetEnumerator, addr 0x69e0dec, size 0xa0, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerable<System.String>.GetEnumerator, addr 0x69c8064, size 0xa0, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerator_1<::StringW>* System_Collections_Generic_IEnumerable_System_String__GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.String>.get_Current, addr 0x69e0da4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.String>.get_Current, addr 0x69c801c, size 0x8, virtual true, abstract: false, final true
   inline ::StringW System_Collections_Generic_IEnumerator_System_String__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x69e0e8c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x69c8104, size 0x4, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x69e0dac, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x69c8024, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x69e0de4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x69c805c, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x69e0168, size 0x12c, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x69c73e0, size 0x12c, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -793,26 +793,26 @@ public:
 
   constexpr void __cordl_internal_set_basedOn(::StringW value);
 
-  /// @brief Method <>m__Finally1, addr 0x69e0bf4, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method <>m__Finally1, addr 0x69c7e6c, size 0x48, virtual false, abstract: false, final false
   inline void __m__Finally1();
 
-  /// @brief Method <>m__Finally2, addr 0x69e0c3c, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method <>m__Finally2, addr 0x69c7eb4, size 0x48, virtual false, abstract: false, final false
   inline void __m__Finally2();
 
-  /// @brief Method <>m__Finally3, addr 0x69e0c84, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method <>m__Finally3, addr 0x69c7efc, size 0x48, virtual false, abstract: false, final false
   inline void __m__Finally3();
 
-  /// @brief Method <>m__Finally4, addr 0x69e0ccc, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method <>m__Finally4, addr 0x69c7f44, size 0x48, virtual false, abstract: false, final false
   inline void __m__Finally4();
 
-  /// @brief Method <>m__Finally5, addr 0x69e0d14, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method <>m__Finally5, addr 0x69c7f8c, size 0x48, virtual false, abstract: false, final false
   inline void __m__Finally5();
 
-  /// @brief Method <>m__Finally6, addr 0x69e0d5c, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method <>m__Finally6, addr 0x69c7fd4, size 0x48, virtual false, abstract: false, final false
   inline void __m__Finally6();
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x69e0148, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69c73c0, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerable_1<::StringW>"
@@ -845,7 +845,7 @@ public:
   InputManager__ListControlLayouts_d__100(InputManager__ListControlLayouts_d__100 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10754 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10752 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -1183,71 +1183,71 @@ public:
 
   __declspec(property(get = get_updateMask, put = set_updateMask)) ::UnityEngine::InputSystem::LowLevel::InputUpdateType updateMask;
 
-  /// @brief Method AddAvailableDevicesMatchingDescription, addr 0x69d54e8, size 0x368, virtual false, abstract: false, final false
+  /// @brief Method AddAvailableDevicesMatchingDescription, addr 0x69bc760, size 0x368, virtual false, abstract: false, final false
   inline void AddAvailableDevicesMatchingDescription(::UnityEngine::InputSystem::Layouts::InputDeviceMatcher matcher, ::UnityEngine::InputSystem::Utilities::InternedString layout);
 
-  /// @brief Method AddAvailableDevicesThatAreNowRecognized, addr 0x69d3880, size 0x244, virtual false, abstract: false, final false
+  /// @brief Method AddAvailableDevicesThatAreNowRecognized, addr 0x69baaf8, size 0x244, virtual false, abstract: false, final false
   inline void AddAvailableDevicesThatAreNowRecognized();
 
-  /// @brief Method AddDevice, addr 0x69d79b8, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method AddDevice, addr 0x69bec30, size 0x44, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputDevice* AddDevice(::UnityEngine::InputSystem::Layouts::InputDeviceDescription description);
 
-  /// @brief Method AddDevice, addr 0x69d7ba8, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method AddDevice, addr 0x69bee20, size 0xa0, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputDevice* AddDevice(::UnityEngine::InputSystem::Layouts::InputDeviceDescription description, ::UnityEngine::InputSystem::Utilities::InternedString layout,
                                                             ::StringW deviceName, int32_t deviceId, ::UnityEngine::InputSystem::InputDevice_DeviceFlags deviceFlags);
 
-  /// @brief Method AddDevice, addr 0x69d79fc, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method AddDevice, addr 0x69bec74, size 0x1ac, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputDevice* AddDevice(::UnityEngine::InputSystem::Layouts::InputDeviceDescription description, bool throwIfNoLayoutFound, ::StringW deviceName, int32_t deviceId,
                                                             ::UnityEngine::InputSystem::InputDevice_DeviceFlags deviceFlags);
 
-  /// @brief Method AddDevice, addr 0x69cd834, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method AddDevice, addr 0x69b4aac, size 0x13c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputDevice* AddDevice(::StringW layout, ::StringW name, ::UnityEngine::InputSystem::Utilities::InternedString variants);
 
-  /// @brief Method AddDevice, addr 0x69d6518, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method AddDevice, addr 0x69bd790, size 0x184, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputDevice* AddDevice(::UnityEngine::InputSystem::Utilities::InternedString layout, int32_t deviceId, ::StringW deviceName,
                                                             ::UnityEngine::InputSystem::Layouts::InputDeviceDescription deviceDescription,
                                                             ::UnityEngine::InputSystem::InputDevice_DeviceFlags deviceFlags, ::UnityEngine::InputSystem::Utilities::InternedString variants);
 
-  /// @brief Method AddDevice, addr 0x69d6fd4, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method AddDevice, addr 0x69be24c, size 0xb8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputDevice* AddDevice(::System::Type* type, ::StringW name);
 
-  /// @brief Method AddDevice, addr 0x69d5f0c, size 0x60c, virtual false, abstract: false, final false
+  /// @brief Method AddDevice, addr 0x69bd184, size 0x60c, virtual false, abstract: false, final false
   inline void AddDevice(::UnityEngine::InputSystem::InputDevice* device);
 
-  /// @brief Method AddDeviceUsage, addr 0x69cd970, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method AddDeviceUsage, addr 0x69b4be8, size 0x148, virtual false, abstract: false, final false
   inline void AddDeviceUsage(::UnityEngine::InputSystem::InputDevice* device, ::UnityEngine::InputSystem::Utilities::InternedString usage);
 
-  /// @brief Method AddStateChangeMonitor, addr 0x69df044, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method AddStateChangeMonitor, addr 0x69c62bc, size 0x15c, virtual false, abstract: false, final false
   inline void AddStateChangeMonitor(::UnityEngine::InputSystem::InputControl* control, ::UnityEngine::InputSystem::LowLevel::IInputStateChangeMonitor* monitor, int64_t monitorIndex,
                                     uint32_t groupIndex);
 
-  /// @brief Method AddStateChangeMonitorTimeout, addr 0x69df300, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method AddStateChangeMonitorTimeout, addr 0x69c6578, size 0x98, virtual false, abstract: false, final false
   inline void AddStateChangeMonitorTimeout(::UnityEngine::InputSystem::InputControl* control, ::UnityEngine::InputSystem::LowLevel::IInputStateChangeMonitor* monitor, double_t time,
                                            int64_t monitorIndex, int32_t timerIndex);
 
-  /// @brief Method ApplyActions, addr 0x69d3100, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method ApplyActions, addr 0x69ba378, size 0x88, virtual false, abstract: false, final false
   inline void ApplyActions();
 
-  /// @brief Method ApplySettings, addr 0x69d2b24, size 0x5cc, virtual false, abstract: false, final false
+  /// @brief Method ApplySettings, addr 0x69b9d9c, size 0x5cc, virtual false, abstract: false, final false
   inline void ApplySettings();
 
-  /// @brief Method AreMaximumEventBytesPerUpdateExceeded, addr 0x69de038, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method AreMaximumEventBytesPerUpdateExceeded, addr 0x69c52b0, size 0x140, virtual false, abstract: false, final false
   inline bool AreMaximumEventBytesPerUpdateExceeded(uint32_t totalEventBytesProcessed);
 
-  /// @brief Method AssignUniqueDeviceId, addr 0x69d724c, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method AssignUniqueDeviceId, addr 0x69be4c4, size 0x178, virtual false, abstract: false, final false
   inline void AssignUniqueDeviceId(::UnityEngine::InputSystem::InputDevice* device);
 
   /// [Conditional("UNITY_EDITOR")]
-  /// @brief Method CheckAllDevicesOptimizedControlsHaveValidState, addr 0x69de3e4, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method CheckAllDevicesOptimizedControlsHaveValidState, addr 0x69c565c, size 0x18c, virtual false, abstract: false, final false
   inline void CheckAllDevicesOptimizedControlsHaveValidState();
 
-  /// @brief Method Destroy, addr 0x69daf3c, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method Destroy, addr 0x69c21b4, size 0x118, virtual false, abstract: false, final false
   inline void Destroy();
 
-  /// @brief Method DontMakeCurrentlyUpdatingDeviceCurrent, addr 0x69de570, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method DontMakeCurrentlyUpdatingDeviceCurrent, addr 0x69c57e8, size 0x8, virtual false, abstract: false, final false
   inline void DontMakeCurrentlyUpdatingDeviceCurrent();
 
-  /// @brief Method EnableOrDisableDevice, addr 0x69d768c, size 0x32c, virtual false, abstract: false, final false
+  /// @brief Method EnableOrDisableDevice, addr 0x69be904, size 0x32c, virtual false, abstract: false, final false
   inline void EnableOrDisableDevice(::UnityEngine::InputSystem::InputDevice* device, bool enable, ::UnityEngine::InputSystem::InputManager_DeviceDisableScope scope);
 
   /// @brief Method ExecuteGlobalCommand, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -1256,19 +1256,19 @@ public:
              ::cordl_internals::default_constructor_constraint<TCommand>)
   inline int64_t ExecuteGlobalCommand(::by_ref<TCommand> command);
 
-  /// @brief Method FindOrRegisterDeviceLayoutForType, addr 0x69d6b00, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method FindOrRegisterDeviceLayoutForType, addr 0x69bdd78, size 0x84, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::InternedString FindOrRegisterDeviceLayoutForType(::System::Type* type);
 
-  /// @brief Method FireStateChangeNotifications, addr 0x69df5a8, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method FireStateChangeNotifications, addr 0x69c6820, size 0x140, virtual false, abstract: false, final false
   inline void FireStateChangeNotifications();
 
-  /// @brief Method FireStateChangeNotifications, addr 0x69deb50, size 0x4f4, virtual false, abstract: false, final false
+  /// @brief Method FireStateChangeNotifications, addr 0x69c5dc8, size 0x4f4, virtual false, abstract: false, final false
   inline void FireStateChangeNotifications(int32_t deviceIndex, double_t internalTime, ::UnityEngine::InputSystem::LowLevel::InputEvent* eventPtr);
 
-  /// @brief Method FlipBuffersForDeviceIfNecessary, addr 0x69de808, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method FlipBuffersForDeviceIfNecessary, addr 0x69c5a80, size 0xc0, virtual false, abstract: false, final false
   inline bool FlipBuffersForDeviceIfNecessary(::UnityEngine::InputSystem::InputDevice* device, ::UnityEngine::InputSystem::LowLevel::InputUpdateType updateType);
 
-  /// @brief Method FlushDisconnectedDevices, addr 0x69d7d64, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method FlushDisconnectedDevices, addr 0x69befdc, size 0x5c, virtual false, abstract: false, final false
   inline void FlushDisconnectedDevices();
 
   /// @brief Method GetControls, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -1276,93 +1276,93 @@ public:
     requires(::cordl_internals::type_constraint<TControl, ::UnityEngine::InputSystem::InputControl*>)
   inline int32_t GetControls(::StringW path, ::by_ref<::UnityEngine::InputSystem::InputControlList_1<TControl>> controls);
 
-  /// @brief Method GetDevice, addr 0x69d89cc, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method GetDevice, addr 0x69bfc44, size 0xa0, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputDevice* GetDevice(::StringW nameOrLayout);
 
-  /// @brief Method GetUnsupportedDevices, addr 0x69d8ab8, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method GetUnsupportedDevices, addr 0x69bfd30, size 0x1cc, virtual false, abstract: false, final false
   inline int32_t GetUnsupportedDevices(::System::Collections::Generic::List_1<::UnityEngine::InputSystem::Layouts::InputDeviceDescription>* descriptions);
 
-  /// @brief Method HasDevice, addr 0x69d6f80, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method HasDevice, addr 0x69be1f8, size 0x54, virtual false, abstract: false, final false
   inline bool HasDevice(::UnityEngine::InputSystem::InputDevice* device);
 
-  /// @brief Method Initialize, addr 0x69d8e44, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x69c00bc, size 0x4c, virtual false, abstract: false, final false
   inline void Initialize(::UnityEngine::InputSystem::LowLevel::IInputRuntime* runtime, ::UnityEngine::InputSystem::InputSettings* settings);
 
-  /// @brief Method InitializeActions, addr 0x69d8e90, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method InitializeActions, addr 0x69c0108, size 0x94, virtual false, abstract: false, final false
   inline void InitializeActions();
 
-  /// @brief Method InitializeData, addr 0x69d8f24, size 0x16c8, virtual false, abstract: false, final false
+  /// @brief Method InitializeData, addr 0x69c019c, size 0x16c8, virtual false, abstract: false, final false
   inline void InitializeData();
 
-  /// @brief Method InitializeDefaultState, addr 0x69dba1c, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method InitializeDefaultState, addr 0x69c2c94, size 0x1ac, virtual false, abstract: false, final false
   inline void InitializeDefaultState(::UnityEngine::InputSystem::InputDevice* device);
 
-  /// @brief Method InitializeDeviceState, addr 0x69d73c4, size 0x290, virtual false, abstract: false, final false
+  /// @brief Method InitializeDeviceState, addr 0x69be63c, size 0x290, virtual false, abstract: false, final false
   inline void InitializeDeviceState(::UnityEngine::InputSystem::InputDevice* device);
 
-  /// @brief Method InstallBeforeUpdateHookIfNecessary, addr 0x69d3b84, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method InstallBeforeUpdateHookIfNecessary, addr 0x69badfc, size 0x144, virtual false, abstract: false, final false
   inline void InstallBeforeUpdateHookIfNecessary();
 
-  /// @brief Method InstallGlobals, addr 0x69dad20, size 0x21c, virtual false, abstract: false, final false
+  /// @brief Method InstallGlobals, addr 0x69c1f98, size 0x21c, virtual false, abstract: false, final false
   inline void InstallGlobals();
 
-  /// @brief Method InstallRuntime, addr 0x69da5ec, size 0x734, virtual false, abstract: false, final false
+  /// @brief Method InstallRuntime, addr 0x69c1864, size 0x734, virtual false, abstract: false, final false
   inline void InstallRuntime(::UnityEngine::InputSystem::LowLevel::IInputRuntime* runtime);
 
-  /// @brief Method InvokeAfterUpdateCallback, addr 0x69dde8c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method InvokeAfterUpdateCallback, addr 0x69c5104, size 0xac, virtual false, abstract: false, final false
   inline void InvokeAfterUpdateCallback(::UnityEngine::InputSystem::LowLevel::InputUpdateType updateType);
 
-  /// @brief Method IsControlOrChildUsingLayoutRecursive, addr 0x69d507c, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method IsControlOrChildUsingLayoutRecursive, addr 0x69bc2f4, size 0x104, virtual false, abstract: false, final false
   inline bool IsControlOrChildUsingLayoutRecursive(::UnityEngine::InputSystem::InputControl* control, ::UnityEngine::InputSystem::Utilities::InternedString layout);
 
-  /// @brief Method IsControlUsingLayout, addr 0x69d4fb0, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method IsControlUsingLayout, addr 0x69bc228, size 0xcc, virtual false, abstract: false, final false
   inline bool IsControlUsingLayout(::UnityEngine::InputSystem::InputControl* control, ::UnityEngine::InputSystem::Utilities::InternedString layout);
 
-  /// @brief Method IsDeviceLayoutMarkedAsSupportedInSettings, addr 0x69d6b84, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method IsDeviceLayoutMarkedAsSupportedInSettings, addr 0x69bddfc, size 0x108, virtual false, abstract: false, final false
   inline bool IsDeviceLayoutMarkedAsSupportedInSettings(::UnityEngine::InputSystem::Utilities::InternedString layoutName);
 
   /// [IteratorStateMachine(typeof(UnityEngine.InputSystem.InputManager::<ListControlLayouts>d__100))]
-  /// @brief Method ListControlLayouts, addr 0x69d6c8c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method ListControlLayouts, addr 0x69bdf04, size 0x78, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::StringW>* ListControlLayouts(::StringW basedOn);
 
-  /// @brief Method MakeDeviceNameUnique, addr 0x69d708c, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method MakeDeviceNameUnique, addr 0x69be304, size 0x1c0, virtual false, abstract: false, final false
   inline void MakeDeviceNameUnique(::UnityEngine::InputSystem::InputDevice* device);
 
-  /// @brief Method MakeEscapedJsonString, addr 0x69dc2e4, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method MakeEscapedJsonString, addr 0x69c355c, size 0x18c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::JsonParser_JsonString MakeEscapedJsonString(::StringW theString);
 
-  /// @brief Method MakeStringWithEventsProcessedByDevice, addr 0x69de23c, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method MakeStringWithEventsProcessedByDevice, addr 0x69c54b4, size 0x1a8, virtual false, abstract: false, final false
   inline ::StringW MakeStringWithEventsProcessedByDevice();
 
   static inline ::UnityEngine::InputSystem::InputManager* New_ctor();
 
-  /// @brief Method NotifyUsageChanged, addr 0x69d6e78, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method NotifyUsageChanged, addr 0x69be0f0, size 0x108, virtual false, abstract: false, final false
   inline void NotifyUsageChanged(::UnityEngine::InputSystem::InputDevice* device);
 
-  /// @brief Method OnBeforeUpdate, addr 0x69dc474, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method OnBeforeUpdate, addr 0x69c36ec, size 0x210, virtual false, abstract: false, final false
   inline void OnBeforeUpdate(::UnityEngine::InputSystem::LowLevel::InputUpdateType updateType);
 
-  /// @brief Method OnFocusChanged, addr 0x69dc684, size 0x2bc, virtual false, abstract: false, final false
+  /// @brief Method OnFocusChanged, addr 0x69c38fc, size 0x2bc, virtual false, abstract: false, final false
   inline void OnFocusChanged(bool focus);
 
-  /// @brief Method OnNativeDeviceDiscovered, addr 0x69dbbc8, size 0x464, virtual false, abstract: false, final false
+  /// @brief Method OnNativeDeviceDiscovered, addr 0x69c2e40, size 0x464, virtual false, abstract: false, final false
   inline void OnNativeDeviceDiscovered(int32_t deviceId, ::StringW deviceDescriptor);
 
-  /// @brief Method OnUpdate, addr 0x69dc95c, size 0x117c, virtual false, abstract: false, final false
+  /// @brief Method OnUpdate, addr 0x69c3bd4, size 0x117c, virtual false, abstract: false, final false
   inline void OnUpdate(::UnityEngine::InputSystem::LowLevel::InputUpdateType updateType, ::by_ref<::UnityEngine::InputSystem::LowLevel::InputEventBuffer> eventBuffer);
 
-  /// @brief Method PerformLayoutPostRegistration, addr 0x69d4570, size 0x4cc, virtual false, abstract: false, final false
+  /// @brief Method PerformLayoutPostRegistration, addr 0x69bb7e8, size 0x4cc, virtual false, abstract: false, final false
   inline void PerformLayoutPostRegistration(::UnityEngine::InputSystem::Utilities::InternedString layoutName,
                                             ::UnityEngine::InputSystem::Utilities::InlinedArray_1<::UnityEngine::InputSystem::Utilities::InternedString> baseLayouts, bool isReplacement,
                                             bool isKnownToBeDeviceLayout, bool isOverride);
 
-  /// @brief Method ProcessStateChangeMonitorTimeouts, addr 0x69ddbb8, size 0x2d4, virtual false, abstract: false, final false
+  /// @brief Method ProcessStateChangeMonitorTimeouts, addr 0x69c4e30, size 0x2d4, virtual false, abstract: false, final false
   inline void ProcessStateChangeMonitorTimeouts();
 
-  /// @brief Method ProcessStateChangeMonitors, addr 0x69de5c4, size 0x244, virtual false, abstract: false, final false
+  /// @brief Method ProcessStateChangeMonitors, addr 0x69c583c, size 0x244, virtual false, abstract: false, final false
   inline bool ProcessStateChangeMonitors(int32_t deviceIndex, void* newStateFromEvent, void* oldStateOfDevice, uint32_t newStateSizeInBytes, uint32_t newStateOffsetInBytes);
 
-  /// @brief Method QueueEvent, addr 0x69d8c84, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method QueueEvent, addr 0x69bfefc, size 0xdc, virtual false, abstract: false, final false
   inline void QueueEvent(::UnityEngine::InputSystem::LowLevel::InputEvent* eventPtr);
 
   /// @brief Method QueueEvent, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -1371,40 +1371,40 @@ public:
              ::cordl_internals::default_constructor_constraint<TEvent>)
   inline void QueueEvent(::by_ref<TEvent> inputEvent);
 
-  /// @brief Method QueueEvent, addr 0x69cdb30, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method QueueEvent, addr 0x69b4da8, size 0x4, virtual false, abstract: false, final false
   inline void QueueEvent(::UnityEngine::InputSystem::LowLevel::InputEventPtr ptr);
 
-  /// @brief Method ReallocateStateBuffers, addr 0x69d31b4, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method ReallocateStateBuffers, addr 0x69ba42c, size 0x170, virtual false, abstract: false, final false
   inline void ReallocateStateBuffers();
 
-  /// @brief Method RecreateDevice, addr 0x69d5180, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method RecreateDevice, addr 0x69bc3f8, size 0x150, virtual false, abstract: false, final false
   inline void RecreateDevice(::UnityEngine::InputSystem::InputDevice* oldDevice, ::UnityEngine::InputSystem::Utilities::InternedString newLayout);
 
-  /// @brief Method RecreateDevicesUsingLayout, addr 0x69d4d38, size 0x278, virtual false, abstract: false, final false
+  /// @brief Method RecreateDevicesUsingLayout, addr 0x69bbfb0, size 0x278, virtual false, abstract: false, final false
   inline void RecreateDevicesUsingLayout(::UnityEngine::InputSystem::Utilities::InternedString layout, bool isKnownToBeDeviceLayout);
 
-  /// @brief Method RecreateDevicesUsingLayoutWithInferiorMatch, addr 0x69d52d0, size 0x218, virtual false, abstract: false, final false
+  /// @brief Method RecreateDevicesUsingLayoutWithInferiorMatch, addr 0x69bc548, size 0x218, virtual false, abstract: false, final false
   inline void RecreateDevicesUsingLayoutWithInferiorMatch(::UnityEngine::InputSystem::Layouts::InputDeviceMatcher deviceMatcher);
 
-  /// @brief Method RegisterControlLayout, addr 0x69cd30c, size 0x528, virtual false, abstract: false, final false
+  /// @brief Method RegisterControlLayout, addr 0x69b4584, size 0x528, virtual false, abstract: false, final false
   inline void RegisterControlLayout(::StringW json, ::StringW name, bool isOverride);
 
-  /// @brief Method RegisterControlLayout, addr 0x69d3fac, size 0x5c4, virtual false, abstract: false, final false
+  /// @brief Method RegisterControlLayout, addr 0x69bb224, size 0x5c4, virtual false, abstract: false, final false
   inline void RegisterControlLayout(::StringW name, ::System::Type* type);
 
-  /// @brief Method RegisterControlLayoutBuilder, addr 0x69d4b94, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method RegisterControlLayoutBuilder, addr 0x69bbe0c, size 0x1a4, virtual false, abstract: false, final false
   inline void RegisterControlLayoutBuilder(::System::Func_1<::UnityEngine::InputSystem::Layouts::InputControlLayout*>* method, ::StringW name, ::StringW baseLayout);
 
-  /// @brief Method RegisterControlLayoutMatcher, addr 0x69d4a3c, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method RegisterControlLayoutMatcher, addr 0x69bbcb4, size 0x158, virtual false, abstract: false, final false
   inline void RegisterControlLayoutMatcher(::StringW layoutName, ::UnityEngine::InputSystem::Layouts::InputDeviceMatcher matcher);
 
-  /// @brief Method RegisterControlLayoutMatcher, addr 0x69d5850, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method RegisterControlLayoutMatcher, addr 0x69bcac8, size 0x1e4, virtual false, abstract: false, final false
   inline void RegisterControlLayoutMatcher(::System::Type* type, ::UnityEngine::InputSystem::Layouts::InputDeviceMatcher matcher);
 
-  /// @brief Method RegisterCustomTypes, addr 0x69db664, size 0x2a0, virtual false, abstract: false, final false
+  /// @brief Method RegisterCustomTypes, addr 0x69c28dc, size 0x2a0, virtual false, abstract: false, final false
   inline bool RegisterCustomTypes();
 
-  /// @brief Method RegisterCustomTypes, addr 0x69db3f8, size 0x26c, virtual false, abstract: false, final false
+  /// @brief Method RegisterCustomTypes, addr 0x69c2670, size 0x26c, virtual false, abstract: false, final false
   static inline void RegisterCustomTypes(::ArrayW<::System::Type*> types);
 
   /// @brief Method RegisterPrecompiledLayout, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -1412,105 +1412,105 @@ public:
     requires(::cordl_internals::type_constraint<TDevice, ::UnityEngine::InputSystem::InputDevice*> && ::cordl_internals::default_constructor_constraint<TDevice>)
   inline void RegisterPrecompiledLayout(::StringW metadata);
 
-  /// @brief Method RemoveControlLayout, addr 0x69d669c, size 0x278, virtual false, abstract: false, final false
+  /// @brief Method RemoveControlLayout, addr 0x69bd914, size 0x278, virtual false, abstract: false, final false
   inline void RemoveControlLayout(::StringW name);
 
-  /// @brief Method RemoveDevice, addr 0x69ccd50, size 0x550, virtual false, abstract: false, final false
+  /// @brief Method RemoveDevice, addr 0x69b3fc8, size 0x550, virtual false, abstract: false, final false
   inline void RemoveDevice(::UnityEngine::InputSystem::InputDevice* device, bool keepOnListOfAvailableDevices);
 
-  /// @brief Method RemoveDeviceUsage, addr 0x69cdb34, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method RemoveDeviceUsage, addr 0x69b4dac, size 0x148, virtual false, abstract: false, final false
   inline void RemoveDeviceUsage(::UnityEngine::InputSystem::InputDevice* device, ::UnityEngine::InputSystem::Utilities::InternedString usage);
 
-  /// @brief Method RemoveStateChangeMonitor, addr 0x69df1a0, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method RemoveStateChangeMonitor, addr 0x69c6418, size 0x160, virtual false, abstract: false, final false
   inline void RemoveStateChangeMonitor(::UnityEngine::InputSystem::InputControl* control, ::UnityEngine::InputSystem::LowLevel::IInputStateChangeMonitor* monitor, int64_t monitorIndex);
 
-  /// @brief Method RemoveStateChangeMonitorTimeout, addr 0x69df398, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method RemoveStateChangeMonitorTimeout, addr 0x69c6610, size 0x120, virtual false, abstract: false, final false
   inline void RemoveStateChangeMonitorTimeout(::UnityEngine::InputSystem::LowLevel::IInputStateChangeMonitor* monitor, int64_t monitorIndex, int32_t timerIndex);
 
-  /// @brief Method RemoveStateChangeMonitors, addr 0x69d7c48, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method RemoveStateChangeMonitors, addr 0x69beec0, size 0x11c, virtual false, abstract: false, final false
   inline void RemoveStateChangeMonitors(::UnityEngine::InputSystem::InputDevice* device);
 
-  /// @brief Method ResetControlPathsRecursive, addr 0x69db934, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method ResetControlPathsRecursive, addr 0x69c2bac, size 0xe8, virtual false, abstract: false, final false
   static inline void ResetControlPathsRecursive(::UnityEngine::InputSystem::InputControl* control);
 
-  /// @brief Method ResetCurrentProcessedEventBytesForDevices, addr 0x69de178, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method ResetCurrentProcessedEventBytesForDevices, addr 0x69c53f0, size 0xc4, virtual false, abstract: false, final false
   inline void ResetCurrentProcessedEventBytesForDevices();
 
-  /// @brief Method ResetDevice, addr 0x69d7dc0, size 0x654, virtual false, abstract: false, final false
+  /// @brief Method ResetDevice, addr 0x69bf038, size 0x654, virtual false, abstract: false, final false
   inline void ResetDevice(::UnityEngine::InputSystem::InputDevice* device, bool alsoResetDontResetControls, ::System::Nullable_1<bool> issueResetCommand);
 
-  /// @brief Method RestoreDevicesAfterDomainReloadIfNecessary, addr 0x69dc02c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method RestoreDevicesAfterDomainReloadIfNecessary, addr 0x69c32a4, size 0x4, virtual false, abstract: false, final false
   inline void RestoreDevicesAfterDomainReloadIfNecessary();
 
-  /// @brief Method SetDeviceUsage, addr 0x69d6d04, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method SetDeviceUsage, addr 0x69bdf7c, size 0x174, virtual false, abstract: false, final false
   inline void SetDeviceUsage(::UnityEngine::InputSystem::InputDevice* device, ::UnityEngine::InputSystem::Utilities::InternedString usage);
 
-  /// @brief Method ShouldExitEarlyFromEventProcessing, addr 0x69ddbb0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ShouldExitEarlyFromEventProcessing, addr 0x69c4e28, size 0x8, virtual false, abstract: false, final false
   inline bool ShouldExitEarlyFromEventProcessing(::UnityEngine::InputSystem::LowLevel::InputUpdateType updateType);
 
-  /// @brief Method ShouldFlushEventBuffer, addr 0x69ddad8, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method ShouldFlushEventBuffer, addr 0x69c4d50, size 0xd8, virtual false, abstract: false, final false
   inline bool ShouldFlushEventBuffer();
 
-  /// @brief Method ShouldRunDeviceInBackground, addr 0x69d7654, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method ShouldRunDeviceInBackground, addr 0x69be8cc, size 0x38, virtual false, abstract: false, final false
   inline bool ShouldRunDeviceInBackground(::UnityEngine::InputSystem::InputDevice* device);
 
-  /// @brief Method ShouldRunUpdate, addr 0x69dc940, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method ShouldRunUpdate, addr 0x69c3bb8, size 0x1c, virtual false, abstract: false, final false
   inline bool ShouldRunUpdate(::UnityEngine::InputSystem::LowLevel::InputUpdateType updateType);
 
-  /// @brief Method SignalStateChangeMonitor, addr 0x69df4b8, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method SignalStateChangeMonitor, addr 0x69c6730, size 0xf0, virtual false, abstract: false, final false
   inline void SignalStateChangeMonitor(::UnityEngine::InputSystem::InputControl* control, ::UnityEngine::InputSystem::LowLevel::IInputStateChangeMonitor* monitor);
 
-  /// @brief Method SortStateChangeMonitorsIfNecessary, addr 0x69de578, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method SortStateChangeMonitorsIfNecessary, addr 0x69c57f0, size 0x4c, virtual false, abstract: false, final false
   inline void SortStateChangeMonitorsIfNecessary(int32_t deviceIndex);
 
-  /// @brief Method TryFindMatchingControlLayout, addr 0x69d5a34, size 0x4d8, virtual false, abstract: false, final false
+  /// @brief Method TryFindMatchingControlLayout, addr 0x69bccac, size 0x4d8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::InternedString TryFindMatchingControlLayout(::by_ref<::UnityEngine::InputSystem::Layouts::InputDeviceDescription> deviceDescription, int32_t deviceId);
 
-  /// @brief Method TryGetDevice, addr 0x69d8a6c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method TryGetDevice, addr 0x69bfce4, size 0x4c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputDevice* TryGetDevice(::System::Type* layoutType);
 
-  /// @brief Method TryGetDevice, addr 0x69d88bc, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method TryGetDevice, addr 0x69bfb34, size 0x110, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputDevice* TryGetDevice(::StringW nameOrLayout);
 
-  /// @brief Method TryGetDeviceById, addr 0x69ccbcc, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method TryGetDeviceById, addr 0x69b3e44, size 0x7c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputDevice* TryGetDeviceById(int32_t id);
 
-  /// @brief Method TryLoadControlLayout, addr 0x69cd2fc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method TryLoadControlLayout, addr 0x69b4574, size 0x10, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Layouts::InputControlLayout* TryLoadControlLayout(::UnityEngine::InputSystem::Utilities::InternedString name);
 
-  /// @brief Method TryLoadControlLayout, addr 0x69d6914, size 0x1ec, virtual false, abstract: false, final false
+  /// @brief Method TryLoadControlLayout, addr 0x69bdb8c, size 0x1ec, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Layouts::InputControlLayout* TryLoadControlLayout(::System::Type* type);
 
-  /// @brief Method TryMatchDisconnectedDevice, addr 0x69dc030, size 0x2b4, virtual false, abstract: false, final false
+  /// @brief Method TryMatchDisconnectedDevice, addr 0x69c32a8, size 0x2b4, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputDevice* TryMatchDisconnectedDevice(::StringW deviceDescriptor);
 
-  /// @brief Method UninstallGlobals, addr 0x69db054, size 0x3a4, virtual false, abstract: false, final false
+  /// @brief Method UninstallGlobals, addr 0x69c22cc, size 0x3a4, virtual false, abstract: false, final false
   inline void UninstallGlobals();
 
-  /// @brief Method Update, addr 0x69d8d60, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x69bffd8, size 0x2c, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method Update, addr 0x69d8d8c, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x69c0004, size 0xb8, virtual false, abstract: false, final false
   inline void Update(::UnityEngine::InputSystem::LowLevel::InputUpdateType updateType);
 
-  /// @brief Method UpdateState, addr 0x69ddf38, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method UpdateState, addr 0x69c51b0, size 0x100, virtual false, abstract: false, final false
   inline bool UpdateState(::UnityEngine::InputSystem::InputDevice* device, ::UnityEngine::InputSystem::LowLevel::InputEvent* eventPtr,
                           ::UnityEngine::InputSystem::LowLevel::InputUpdateType updateType);
 
-  /// @brief Method UpdateState, addr 0x69d8414, size 0x4a8, virtual false, abstract: false, final false
+  /// @brief Method UpdateState, addr 0x69bf68c, size 0x4a8, virtual false, abstract: false, final false
   inline bool UpdateState(::UnityEngine::InputSystem::InputDevice* device, ::UnityEngine::InputSystem::LowLevel::InputUpdateType updateType, void* statePtr, uint32_t stateOffsetInDevice,
                           uint32_t stateSize, double_t internalTime, ::UnityEngine::InputSystem::LowLevel::InputEventPtr eventPtr);
 
-  /// @brief Method WarnAboutDevicesFailingToRecreateAfterDomainReload, addr 0x69dc470, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method WarnAboutDevicesFailingToRecreateAfterDomainReload, addr 0x69c36e8, size 0x4, virtual false, abstract: false, final false
   inline void WarnAboutDevicesFailingToRecreateAfterDomainReload();
 
-  /// @brief Method WriteStateChange, addr 0x69de8c8, size 0x288, virtual false, abstract: false, final false
+  /// @brief Method WriteStateChange, addr 0x69c5b40, size 0x288, virtual false, abstract: false, final false
   inline void WriteStateChange(::UnityEngine::InputSystem::LowLevel::InputStateBuffers_DoubleBuffers buffers, int32_t deviceIndex,
                                ::by_ref<::UnityEngine::InputSystem::LowLevel::InputStateBlock> deviceStateBlock, uint32_t stateOffsetInDevice, void* statePtr, uint32_t stateSizeInBytes,
                                bool flippedBuffers);
 
   /// [CompilerGenerated]
-  /// @brief Method <TryFindMatchingControlLayout>b__97_0, addr 0x69dfa68, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method <TryFindMatchingControlLayout>b__97_0, addr 0x69c6ce0, size 0x78, virtual false, abstract: false, final false
   inline int64_t _TryFindMatchingControlLayout_b__97_0(::by_ref<::UnityEngine::InputSystem::LowLevel::InputDeviceCommand> commandRef);
 
   constexpr ::UnityW<::UnityEngine::InputSystem::InputActionAsset> const& __cordl_internal_get_m_Actions() const;
@@ -1803,37 +1803,37 @@ public:
 
   constexpr void __cordl_internal_set_m_UpdateMask(::UnityEngine::InputSystem::LowLevel::InputUpdateType value);
 
-  /// @brief Method .ctor, addr 0x69df6e8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69c6960, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method add_onActionsChange, addr 0x69d3e94, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method add_onActionsChange, addr 0x69bb10c, size 0x5c, virtual false, abstract: false, final false
   inline void add_onActionsChange(::System::Action* value);
 
-  /// @brief Method add_onAfterUpdate, addr 0x69d3d24, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method add_onAfterUpdate, addr 0x69baf9c, size 0x5c, virtual false, abstract: false, final false
   inline void add_onAfterUpdate(::System::Action* value);
 
-  /// @brief Method add_onBeforeUpdate, addr 0x69d3b20, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method add_onBeforeUpdate, addr 0x69bad98, size 0x64, virtual false, abstract: false, final false
   inline void add_onBeforeUpdate(::System::Action* value);
 
-  /// @brief Method add_onDeviceChange, addr 0x69ca950, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method add_onDeviceChange, addr 0x69b1bc8, size 0x5c, virtual false, abstract: false, final false
   inline void add_onDeviceChange(::System::Action_2<::UnityEngine::InputSystem::InputDevice*, ::UnityEngine::InputSystem::InputDeviceChange>* value);
 
-  /// @brief Method add_onDeviceCommand, addr 0x69d3764, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method add_onDeviceCommand, addr 0x69ba9dc, size 0x5c, virtual false, abstract: false, final false
   inline void add_onDeviceCommand(::UnityEngine::InputSystem::LowLevel::InputDeviceCommandDelegate* value);
 
-  /// @brief Method add_onDeviceStateChange, addr 0x69d36ac, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method add_onDeviceStateChange, addr 0x69ba924, size 0x5c, virtual false, abstract: false, final false
   inline void add_onDeviceStateChange(::System::Action_2<::UnityEngine::InputSystem::InputDevice*, ::UnityEngine::InputSystem::LowLevel::InputEventPtr>* value);
 
-  /// @brief Method add_onEvent, addr 0x69ca8f4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method add_onEvent, addr 0x69b1b6c, size 0x5c, virtual false, abstract: false, final false
   inline void add_onEvent(::System::Action_2<::UnityEngine::InputSystem::LowLevel::InputEventPtr, ::UnityEngine::InputSystem::InputDevice*>* value);
 
-  /// @brief Method add_onFindControlLayoutForDevice, addr 0x69d381c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method add_onFindControlLayoutForDevice, addr 0x69baa94, size 0x64, virtual false, abstract: false, final false
   inline void add_onFindControlLayoutForDevice(::UnityEngine::InputSystem::Layouts::InputDeviceFindControlLayoutDelegate* value);
 
-  /// @brief Method add_onLayoutChange, addr 0x69ca9ac, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method add_onLayoutChange, addr 0x69b1c24, size 0x5c, virtual false, abstract: false, final false
   inline void add_onLayoutChange(::System::Action_2<::StringW, ::UnityEngine::InputSystem::InputControlLayoutChange>* value);
 
-  /// @brief Method add_onSettingsChange, addr 0x69d3ddc, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method add_onSettingsChange, addr 0x69bb054, size 0x5c, virtual false, abstract: false, final false
   inline void add_onSettingsChange(::System::Action* value);
 
   static inline ::Unity::Profiling::ProfilerMarker getStaticF_k_InputAddDeviceMarker();
@@ -1862,91 +1862,91 @@ public:
 
   static inline ::Unity::Profiling::ProfilerMarker getStaticF_k_InputUpdateProfilerMarker();
 
-  /// @brief Method get_actions, addr 0x69d30f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_actions, addr 0x69ba368, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::InputSystem::InputActionAsset> get_actions();
 
-  /// @brief Method get_composites, addr 0x69d2870, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_composites, addr 0x69b9ae8, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::TypeTable get_composites();
 
-  /// @brief Method get_defaultUpdateType, addr 0x69d3324, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method get_defaultUpdateType, addr 0x69ba59c, size 0x30, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::LowLevel::InputUpdateType get_defaultUpdateType();
 
-  /// @brief Method get_devices, addr 0x69cc07c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_devices, addr 0x69b32f4, size 0x4c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<::UnityEngine::InputSystem::InputDevice*> get_devices();
 
-  /// @brief Method get_gameHasFocus, addr 0x69d3f5c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method get_gameHasFocus, addr 0x69bb1d4, size 0x30, virtual false, abstract: false, final false
   inline bool get_gameHasFocus();
 
-  /// @brief Method get_gameIsPlaying, addr 0x69d3f54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_gameIsPlaying, addr 0x69bb1cc, size 0x8, virtual false, abstract: false, final false
   inline bool get_gameIsPlaying();
 
-  /// @brief Method get_gameShouldGetInputRegardlessOfFocus, addr 0x69d3f8c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_gameShouldGetInputRegardlessOfFocus, addr 0x69bb204, size 0x20, virtual false, abstract: false, final false
   inline bool get_gameShouldGetInputRegardlessOfFocus();
 
-  /// @brief Method get_inputEventHandledPolicy, addr 0x69d361c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_inputEventHandledPolicy, addr 0x69ba894, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::LowLevel::InputEventHandledPolicy get_inputEventHandledPolicy();
 
-  /// @brief Method get_interactions, addr 0x69d2864, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_interactions, addr 0x69b9adc, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::TypeTable get_interactions();
 
-  /// @brief Method get_isProcessingEvents, addr 0x69d3f4c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isProcessingEvents, addr 0x69bb1c4, size 0x8, virtual false, abstract: false, final false
   inline bool get_isProcessingEvents();
 
-  /// @brief Method get_metrics, addr 0x69d287c, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method get_metrics, addr 0x69b9af4, size 0x1a4, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::LowLevel::InputMetrics get_metrics();
 
-  /// @brief Method get_optimizedControlsFeatureEnabled, addr 0x69db904, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_optimizedControlsFeatureEnabled, addr 0x69c2b7c, size 0x8, virtual false, abstract: false, final false
   inline bool get_optimizedControlsFeatureEnabled();
 
-  /// @brief Method get_paranoidReadValueCachingChecksEnabled, addr 0x69db924, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_paranoidReadValueCachingChecksEnabled, addr 0x69c2b9c, size 0x8, virtual false, abstract: false, final false
   inline bool get_paranoidReadValueCachingChecksEnabled();
 
-  /// @brief Method get_pollingFrequency, addr 0x69d3458, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method get_pollingFrequency, addr 0x69ba6d0, size 0xa8, virtual false, abstract: false, final false
   inline float_t get_pollingFrequency();
 
-  /// @brief Method get_processors, addr 0x69d2858, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_processors, addr 0x69b9ad0, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::TypeTable get_processors();
 
-  /// @brief Method get_readValueCachingFeatureEnabled, addr 0x69db914, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_readValueCachingFeatureEnabled, addr 0x69c2b8c, size 0x8, virtual false, abstract: false, final false
   inline bool get_readValueCachingFeatureEnabled();
 
-  /// @brief Method get_scrollDeltaBehavior, addr 0x69d3354, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_scrollDeltaBehavior, addr 0x69ba5cc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputSettings_ScrollDeltaBehavior get_scrollDeltaBehavior();
 
-  /// @brief Method get_settings, addr 0x69d2a20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_settings, addr 0x69b9c98, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::InputSystem::InputSettings> get_settings();
 
-  /// @brief Method get_updateMask, addr 0x69d3188, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_updateMask, addr 0x69ba400, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::LowLevel::InputUpdateType get_updateMask();
 
-  /// @brief Method remove_onActionsChange, addr 0x69d3ef0, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method remove_onActionsChange, addr 0x69bb168, size 0x5c, virtual false, abstract: false, final false
   inline void remove_onActionsChange(::System::Action* value);
 
-  /// @brief Method remove_onAfterUpdate, addr 0x69d3d80, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method remove_onAfterUpdate, addr 0x69baff8, size 0x5c, virtual false, abstract: false, final false
   inline void remove_onAfterUpdate(::System::Action* value);
 
-  /// @brief Method remove_onBeforeUpdate, addr 0x69d3cc8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method remove_onBeforeUpdate, addr 0x69baf40, size 0x5c, virtual false, abstract: false, final false
   inline void remove_onBeforeUpdate(::System::Action* value);
 
-  /// @brief Method remove_onDeviceChange, addr 0x69cac18, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method remove_onDeviceChange, addr 0x69b1e90, size 0x5c, virtual false, abstract: false, final false
   inline void remove_onDeviceChange(::System::Action_2<::UnityEngine::InputSystem::InputDevice*, ::UnityEngine::InputSystem::InputDeviceChange>* value);
 
-  /// @brief Method remove_onDeviceCommand, addr 0x69d37c0, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method remove_onDeviceCommand, addr 0x69baa38, size 0x5c, virtual false, abstract: false, final false
   inline void remove_onDeviceCommand(::UnityEngine::InputSystem::LowLevel::InputDeviceCommandDelegate* value);
 
-  /// @brief Method remove_onDeviceStateChange, addr 0x69d3708, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method remove_onDeviceStateChange, addr 0x69ba980, size 0x5c, virtual false, abstract: false, final false
   inline void remove_onDeviceStateChange(::System::Action_2<::UnityEngine::InputSystem::InputDevice*, ::UnityEngine::InputSystem::LowLevel::InputEventPtr>* value);
 
-  /// @brief Method remove_onEvent, addr 0x69cabbc, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method remove_onEvent, addr 0x69b1e34, size 0x5c, virtual false, abstract: false, final false
   inline void remove_onEvent(::System::Action_2<::UnityEngine::InputSystem::LowLevel::InputEventPtr, ::UnityEngine::InputSystem::InputDevice*>* value);
 
-  /// @brief Method remove_onFindControlLayoutForDevice, addr 0x69d3ac4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method remove_onFindControlLayoutForDevice, addr 0x69bad3c, size 0x5c, virtual false, abstract: false, final false
   inline void remove_onFindControlLayoutForDevice(::UnityEngine::InputSystem::Layouts::InputDeviceFindControlLayoutDelegate* value);
 
-  /// @brief Method remove_onLayoutChange, addr 0x69cac74, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method remove_onLayoutChange, addr 0x69b1eec, size 0x5c, virtual false, abstract: false, final false
   inline void remove_onLayoutChange(::System::Action_2<::StringW, ::UnityEngine::InputSystem::InputControlLayoutChange>* value);
 
-  /// @brief Method remove_onSettingsChange, addr 0x69d3e38, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method remove_onSettingsChange, addr 0x69bb0b0, size 0x5c, virtual false, abstract: false, final false
   inline void remove_onSettingsChange(::System::Action* value);
 
   static inline void setStaticF_k_InputAddDeviceMarker(::Unity::Profiling::ProfilerMarker value);
@@ -1975,31 +1975,31 @@ public:
 
   static inline void setStaticF_k_InputUpdateProfilerMarker(::Unity::Profiling::ProfilerMarker value);
 
-  /// @brief Method set_actions, addr 0x69d30f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_actions, addr 0x69ba370, size 0x8, virtual false, abstract: false, final false
   inline void set_actions(::UnityEngine::InputSystem::InputActionAsset* value);
 
-  /// @brief Method set_inputEventHandledPolicy, addr 0x69d3624, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method set_inputEventHandledPolicy, addr 0x69ba89c, size 0x88, virtual false, abstract: false, final false
   inline void set_inputEventHandledPolicy(::UnityEngine::InputSystem::LowLevel::InputEventHandledPolicy value);
 
-  /// @brief Method set_optimizedControlsFeatureEnabled, addr 0x69db90c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_optimizedControlsFeatureEnabled, addr 0x69c2b84, size 0x8, virtual false, abstract: false, final false
   inline void set_optimizedControlsFeatureEnabled(bool value);
 
-  /// @brief Method set_paranoidReadValueCachingChecksEnabled, addr 0x69db92c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_paranoidReadValueCachingChecksEnabled, addr 0x69c2ba4, size 0x8, virtual false, abstract: false, final false
   inline void set_paranoidReadValueCachingChecksEnabled(bool value);
 
-  /// @brief Method set_pollingFrequency, addr 0x69d3500, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method set_pollingFrequency, addr 0x69ba778, size 0x11c, virtual false, abstract: false, final false
   inline void set_pollingFrequency(float_t value);
 
-  /// @brief Method set_readValueCachingFeatureEnabled, addr 0x69db91c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_readValueCachingFeatureEnabled, addr 0x69c2b94, size 0x8, virtual false, abstract: false, final false
   inline void set_readValueCachingFeatureEnabled(bool value);
 
-  /// @brief Method set_scrollDeltaBehavior, addr 0x69d335c, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method set_scrollDeltaBehavior, addr 0x69ba5d4, size 0xfc, virtual false, abstract: false, final false
   inline void set_scrollDeltaBehavior(::UnityEngine::InputSystem::InputSettings_ScrollDeltaBehavior value);
 
-  /// @brief Method set_settings, addr 0x69d2a28, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method set_settings, addr 0x69b9ca0, size 0xfc, virtual false, abstract: false, final false
   inline void set_settings(::UnityEngine::InputSystem::InputSettings* value);
 
-  /// @brief Method set_updateMask, addr 0x69d3190, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method set_updateMask, addr 0x69ba408, size 0x24, virtual false, abstract: false, final false
   inline void set_updateMask(::UnityEngine::InputSystem::LowLevel::InputUpdateType value);
 
 protected:
@@ -2017,7 +2017,7 @@ public:
   InputManager(InputManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10755 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10753 };
 
   /// @brief Field m_CustomTypesRegistered, offset: 0x10, size: 0x1, def value: None
   bool ___m_CustomTypesRegistered;

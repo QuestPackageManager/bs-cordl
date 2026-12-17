@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/VFX/Utility/VFXLightBinder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/VFX/Utility/zzzz__VFXBinderBase_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(VFXLightBinder)
 namespace UnityEngine::VFX::Utility {
 class ExposedProperty;
@@ -58,15 +58,15 @@ public:
   /// @brief Field m_RadiusProperty, offset 0x38, size 0x8
   __declspec(property(get = __cordl_internal_get_m_RadiusProperty, put = __cordl_internal_set_m_RadiusProperty)) ::UnityEngine::VFX::Utility::ExposedProperty* m_RadiusProperty;
 
-  /// @brief Method IsValid, addr 0x6e60780, size 0x120, virtual true, abstract: false, final false
+  /// @brief Method IsValid, addr 0x6e479f8, size 0x120, virtual true, abstract: false, final false
   inline bool IsValid(::UnityEngine::VFX::VisualEffect* component);
 
   static inline ::UnityEngine::VFX::Utility::VFXLightBinder* New_ctor();
 
-  /// @brief Method ToString, addr 0x6e609d0, size 0x100, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6e47c48, size 0x100, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method UpdateBinding, addr 0x6e608a0, size 0x130, virtual true, abstract: false, final false
+  /// @brief Method UpdateBinding, addr 0x6e47b18, size 0x130, virtual true, abstract: false, final false
   inline void UpdateBinding(::UnityEngine::VFX::VisualEffect* component);
 
   constexpr bool const& __cordl_internal_get_BindBrightness() const;
@@ -111,25 +111,25 @@ public:
 
   constexpr void __cordl_internal_set_m_RadiusProperty(::UnityEngine::VFX::Utility::ExposedProperty* value);
 
-  /// @brief Method .ctor, addr 0x6e60ad0, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e47d48, size 0xb8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_BrightnessProperty, addr 0x6e60710, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_BrightnessProperty, addr 0x6e47988, size 0x18, virtual false, abstract: false, final false
   inline ::StringW get_BrightnessProperty();
 
-  /// @brief Method get_ColorProperty, addr 0x6e606d8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_ColorProperty, addr 0x6e47950, size 0x18, virtual false, abstract: false, final false
   inline ::StringW get_ColorProperty();
 
-  /// @brief Method get_RadiusProperty, addr 0x6e60748, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_RadiusProperty, addr 0x6e479c0, size 0x18, virtual false, abstract: false, final false
   inline ::StringW get_RadiusProperty();
 
-  /// @brief Method set_BrightnessProperty, addr 0x6e60728, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_BrightnessProperty, addr 0x6e479a0, size 0x20, virtual false, abstract: false, final false
   inline void set_BrightnessProperty(::StringW value);
 
-  /// @brief Method set_ColorProperty, addr 0x6e606f0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_ColorProperty, addr 0x6e47968, size 0x20, virtual false, abstract: false, final false
   inline void set_ColorProperty(::StringW value);
 
-  /// @brief Method set_RadiusProperty, addr 0x6e60760, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_RadiusProperty, addr 0x6e479d8, size 0x20, virtual false, abstract: false, final false
   inline void set_RadiusProperty(::StringW value);
 
 protected:
@@ -147,7 +147,7 @@ public:
   VFXLightBinder(VFXLightBinder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20324 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20322 };
 
   /// [VFXPropertyBinding(new[] { "UnityEngine.Color" })]
   /// [SerializeField]

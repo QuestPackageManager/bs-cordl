@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/UI/BaseInputOverride.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/EventSystems/zzzz__BaseInput_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(BaseInputOverride)
 // Forward declare root types
 namespace UnityEngine::InputSystem::UI {
@@ -33,11 +33,11 @@ public:
 
   constexpr void __cordl_internal_set__compositionString_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x69fbb38, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69e2db0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_compositionString, addr 0x69fbb30, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_compositionString, addr 0x69e2da8, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_compositionString();
 
 protected:
@@ -55,7 +55,7 @@ public:
   BaseInputOverride(BaseInputOverride const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10827 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10825 };
 
   /// [CompilerGenerated]
   /// @brief Field <compositionString>k__BackingField, offset: 0x20, size: 0x8, def value: None

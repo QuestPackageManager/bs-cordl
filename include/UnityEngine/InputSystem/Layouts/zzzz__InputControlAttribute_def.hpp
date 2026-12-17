@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Layouts/InputControlAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__PropertyAttribute_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(InputControlAttribute)
 namespace System {
@@ -281,191 +281,191 @@ public:
 
   constexpr void __cordl_internal_set__variants_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6a2955c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a107d4, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_alias, addr 0x6a2946c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_alias, addr 0x6a106e4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_alias();
 
   /// [CompilerGenerated]
-  /// @brief Method get_aliases, addr 0x6a2947c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_aliases, addr 0x6a106f4, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::StringW> get_aliases();
 
   /// [CompilerGenerated]
-  /// @brief Method get_arraySize, addr 0x6a294cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_arraySize, addr 0x6a10744, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_arraySize();
 
   /// [CompilerGenerated]
-  /// @brief Method get_bit, addr 0x6a2949c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bit, addr 0x6a10714, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_bit();
 
   /// [CompilerGenerated]
-  /// @brief Method get_defaultState, addr 0x6a2952c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_defaultState, addr 0x6a107a4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Object* get_defaultState();
 
   /// [CompilerGenerated]
-  /// @brief Method get_displayName, addr 0x6a294dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_displayName, addr 0x6a10754, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_displayName();
 
   /// [CompilerGenerated]
-  /// @brief Method get_dontReset, addr 0x6a2951c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_dontReset, addr 0x6a10794, size 0x8, virtual false, abstract: false, final false
   inline bool get_dontReset();
 
   /// [CompilerGenerated]
-  /// @brief Method get_format, addr 0x6a2941c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_format, addr 0x6a10694, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_format();
 
   /// [CompilerGenerated]
-  /// @brief Method get_layout, addr 0x6a293ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_layout, addr 0x6a10664, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_layout();
 
   /// [CompilerGenerated]
-  /// @brief Method get_maxValue, addr 0x6a2954c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_maxValue, addr 0x6a107c4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Object* get_maxValue();
 
   /// [CompilerGenerated]
-  /// @brief Method get_minValue, addr 0x6a2953c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_minValue, addr 0x6a107b4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Object* get_minValue();
 
   /// [CompilerGenerated]
-  /// @brief Method get_name, addr 0x6a2940c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_name, addr 0x6a10684, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_name();
 
   /// [CompilerGenerated]
-  /// @brief Method get_noisy, addr 0x6a294fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_noisy, addr 0x6a10774, size 0x8, virtual false, abstract: false, final false
   inline bool get_noisy();
 
   /// [CompilerGenerated]
-  /// @brief Method get_offset, addr 0x6a294ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_offset, addr 0x6a10724, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_offset();
 
   /// [CompilerGenerated]
-  /// @brief Method get_parameters, addr 0x6a2944c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_parameters, addr 0x6a106c4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_parameters();
 
   /// [CompilerGenerated]
-  /// @brief Method get_processors, addr 0x6a2945c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_processors, addr 0x6a106d4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_processors();
 
   /// [CompilerGenerated]
-  /// @brief Method get_shortDisplayName, addr 0x6a294ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_shortDisplayName, addr 0x6a10764, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_shortDisplayName();
 
   /// [CompilerGenerated]
-  /// @brief Method get_sizeInBits, addr 0x6a294bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_sizeInBits, addr 0x6a10734, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_sizeInBits();
 
   /// [CompilerGenerated]
-  /// @brief Method get_synthetic, addr 0x6a2950c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_synthetic, addr 0x6a10784, size 0x8, virtual false, abstract: false, final false
   inline bool get_synthetic();
 
   /// [CompilerGenerated]
-  /// @brief Method get_usage, addr 0x6a2942c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_usage, addr 0x6a106a4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_usage();
 
   /// [CompilerGenerated]
-  /// @brief Method get_usages, addr 0x6a2943c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_usages, addr 0x6a106b4, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::StringW> get_usages();
 
   /// [CompilerGenerated]
-  /// @brief Method get_useStateFrom, addr 0x6a2948c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_useStateFrom, addr 0x6a10704, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_useStateFrom();
 
   /// [CompilerGenerated]
-  /// @brief Method get_variants, addr 0x6a293fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_variants, addr 0x6a10674, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_variants();
 
   /// [CompilerGenerated]
-  /// @brief Method set_alias, addr 0x6a29474, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_alias, addr 0x6a106ec, size 0x8, virtual false, abstract: false, final false
   inline void set_alias(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_aliases, addr 0x6a29484, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_aliases, addr 0x6a106fc, size 0x8, virtual false, abstract: false, final false
   inline void set_aliases(::ArrayW<::StringW> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_arraySize, addr 0x6a294d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_arraySize, addr 0x6a1074c, size 0x8, virtual false, abstract: false, final false
   inline void set_arraySize(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_bit, addr 0x6a294a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_bit, addr 0x6a1071c, size 0x8, virtual false, abstract: false, final false
   inline void set_bit(uint32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_defaultState, addr 0x6a29534, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_defaultState, addr 0x6a107ac, size 0x8, virtual false, abstract: false, final false
   inline void set_defaultState(::System::Object* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_displayName, addr 0x6a294e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_displayName, addr 0x6a1075c, size 0x8, virtual false, abstract: false, final false
   inline void set_displayName(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_dontReset, addr 0x6a29524, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_dontReset, addr 0x6a1079c, size 0x8, virtual false, abstract: false, final false
   inline void set_dontReset(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_format, addr 0x6a29424, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_format, addr 0x6a1069c, size 0x8, virtual false, abstract: false, final false
   inline void set_format(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_layout, addr 0x6a293f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_layout, addr 0x6a1066c, size 0x8, virtual false, abstract: false, final false
   inline void set_layout(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_maxValue, addr 0x6a29554, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_maxValue, addr 0x6a107cc, size 0x8, virtual false, abstract: false, final false
   inline void set_maxValue(::System::Object* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_minValue, addr 0x6a29544, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_minValue, addr 0x6a107bc, size 0x8, virtual false, abstract: false, final false
   inline void set_minValue(::System::Object* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_name, addr 0x6a29414, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_name, addr 0x6a1068c, size 0x8, virtual false, abstract: false, final false
   inline void set_name(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_noisy, addr 0x6a29504, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_noisy, addr 0x6a1077c, size 0x8, virtual false, abstract: false, final false
   inline void set_noisy(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_offset, addr 0x6a294b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_offset, addr 0x6a1072c, size 0x8, virtual false, abstract: false, final false
   inline void set_offset(uint32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_parameters, addr 0x6a29454, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_parameters, addr 0x6a106cc, size 0x8, virtual false, abstract: false, final false
   inline void set_parameters(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_processors, addr 0x6a29464, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_processors, addr 0x6a106dc, size 0x8, virtual false, abstract: false, final false
   inline void set_processors(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_shortDisplayName, addr 0x6a294f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_shortDisplayName, addr 0x6a1076c, size 0x8, virtual false, abstract: false, final false
   inline void set_shortDisplayName(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_sizeInBits, addr 0x6a294c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_sizeInBits, addr 0x6a1073c, size 0x8, virtual false, abstract: false, final false
   inline void set_sizeInBits(uint32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_synthetic, addr 0x6a29514, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_synthetic, addr 0x6a1078c, size 0x8, virtual false, abstract: false, final false
   inline void set_synthetic(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_usage, addr 0x6a29434, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_usage, addr 0x6a106ac, size 0x8, virtual false, abstract: false, final false
   inline void set_usage(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_usages, addr 0x6a29444, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_usages, addr 0x6a106bc, size 0x8, virtual false, abstract: false, final false
   inline void set_usages(::ArrayW<::StringW> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_useStateFrom, addr 0x6a29494, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_useStateFrom, addr 0x6a1070c, size 0x8, virtual false, abstract: false, final false
   inline void set_useStateFrom(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_variants, addr 0x6a29404, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_variants, addr 0x6a1067c, size 0x8, virtual false, abstract: false, final false
   inline void set_variants(::StringW value);
 
 protected:
@@ -483,7 +483,7 @@ public:
   InputControlAttribute(InputControlAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11060 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11058 };
 
   /// [CompilerGenerated]
   /// @brief Field <layout>k__BackingField, offset: 0x18, size: 0x8, def value: None

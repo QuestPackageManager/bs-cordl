@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/Diagnostics/TraceUtility.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TraceUtility)
 namespace System::Collections::Generic {
@@ -36,13 +36,13 @@ public:
   /// @brief Field traceCodes, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_traceCodes, put = setStaticF_traceCodes)) ::System::Collections::Generic::Dictionary_2<int32_t, ::StringW>* traceCodes;
 
-  /// @brief Method Trace, addr 0x65e85a8, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method Trace, addr 0x65cf820, size 0x74, virtual false, abstract: false, final false
   static inline void Trace(::System::Diagnostics::TraceEventType severity, int32_t traceCode, ::StringW traceDescription);
 
-  /// @brief Method Trace, addr 0x65e861c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method Trace, addr 0x65cf894, size 0x84, virtual false, abstract: false, final false
   static inline void Trace(::System::Diagnostics::TraceEventType severity, int32_t traceCode, ::StringW traceDescription, ::System::Runtime::Diagnostics::TraceRecord* record);
 
-  /// @brief Method Trace, addr 0x65e86a0, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method Trace, addr 0x65cf918, size 0x1e0, virtual false, abstract: false, final false
   static inline void Trace(::System::Diagnostics::TraceEventType severity, int32_t traceCode, ::StringW traceDescription, ::System::Runtime::Diagnostics::TraceRecord* record,
                            ::System::Exception* exception);
 
@@ -65,7 +65,7 @@ public:
   TraceUtility(TraceUtility const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16583 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16581 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

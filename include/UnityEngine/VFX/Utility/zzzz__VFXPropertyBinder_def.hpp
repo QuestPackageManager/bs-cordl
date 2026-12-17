@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/VFX/Utility/VFXPropertyBinder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/Generic/zzzz__List_1_def.hpp"
@@ -197,7 +197,7 @@ public:
   VFXPropertyBinder__GetPropertyBinders_d__17_1(VFXPropertyBinder__GetPropertyBinders_d__17_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20342 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20340 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -253,10 +253,10 @@ public:
   inline T AddPropertyBinder();
 
   /// [Obsolete("Please use ClearPropertyBinders() instead")]
-  /// @brief Method ClearParameterBinders, addr 0x6e64ac4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method ClearParameterBinders, addr 0x6e4bd3c, size 0x4, virtual false, abstract: false, final false
   inline void ClearParameterBinders();
 
-  /// @brief Method ClearPropertyBinders, addr 0x6e64820, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method ClearPropertyBinders, addr 0x6e4ba98, size 0x98, virtual false, abstract: false, final false
   inline void ClearPropertyBinders();
 
   /// [Obsolete("Please use GetPropertyBinders<T>() instead")]
@@ -271,22 +271,22 @@ public:
     requires(::cordl_internals::type_constraint<T, ::UnityEngine::VFX::Utility::VFXBinderBase*>)
   inline ::System::Collections::Generic::IEnumerable_1<T>* GetPropertyBinders();
 
-  /// @brief Method LateUpdate, addr 0x6e648b8, size 0x20c, virtual false, abstract: false, final false
+  /// @brief Method LateUpdate, addr 0x6e4bb30, size 0x20c, virtual false, abstract: false, final false
   inline void LateUpdate();
 
   static inline ::UnityEngine::VFX::Utility::VFXPropertyBinder* New_ctor();
 
-  /// @brief Method OnEnable, addr 0x6e64698, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x6e4b910, size 0x4, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnValidate, addr 0x6e647a8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnValidate, addr 0x6e4ba20, size 0x4, virtual false, abstract: false, final false
   inline void OnValidate();
 
-  /// @brief Method Reload, addr 0x6e6469c, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method Reload, addr 0x6e4b914, size 0x10c, virtual false, abstract: false, final false
   inline void Reload();
 
   /// [Obsolete("Please use RemovePropertyBinder() instead")]
-  /// @brief Method RemoveParameterBinder, addr 0x6e64b7c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method RemoveParameterBinder, addr 0x6e4bdf4, size 0x4, virtual false, abstract: false, final false
   inline void RemoveParameterBinder(::UnityEngine::VFX::Utility::VFXBinderBase* binder);
 
   /// [Obsolete("Please use RemovePropertyBinders<T>() instead")]
@@ -295,7 +295,7 @@ public:
     requires(::cordl_internals::type_constraint<T, ::UnityEngine::VFX::Utility::VFXBinderBase*>)
   inline void RemoveParameterBinders();
 
-  /// @brief Method RemovePropertyBinder, addr 0x6e64ac8, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method RemovePropertyBinder, addr 0x6e4bd40, size 0xb4, virtual false, abstract: false, final false
   inline void RemovePropertyBinder(::UnityEngine::VFX::Utility::VFXBinderBase* binder);
 
   /// @brief Method RemovePropertyBinders, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -303,10 +303,10 @@ public:
     requires(::cordl_internals::type_constraint<T, ::UnityEngine::VFX::Utility::VFXBinderBase*>)
   inline void RemovePropertyBinders();
 
-  /// @brief Method Reset, addr 0x6e64808, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x6e4ba80, size 0x18, virtual false, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method SafeDestroy, addr 0x6e647ac, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method SafeDestroy, addr 0x6e4ba24, size 0x5c, virtual false, abstract: false, final false
   static inline void SafeDestroy(::UnityEngine::Object* toDelete);
 
   constexpr ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::VFX::Utility::VFXBinderBase>>* const& __cordl_internal_get_m_Bindings() const;
@@ -327,7 +327,7 @@ public:
 
   constexpr void __cordl_internal_set_m_VisualEffect(::UnityW<::UnityEngine::VFX::VisualEffect> value);
 
-  /// @brief Method .ctor, addr 0x6e64b80, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e4bdf8, size 0x80, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -345,7 +345,7 @@ public:
   VFXPropertyBinder(VFXPropertyBinder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20343 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20341 };
 
   /// [SerializeField]
   /// @brief Field m_ExecuteInEditor, offset: 0x20, size: 0x1, def value: None

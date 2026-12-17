@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LobbyPlayerPermissionsModel.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(LobbyPlayerPermissionsModel)
 namespace GlobalNamespace {
 class IBeatSaberMultiplayerSessionManager;
@@ -70,18 +70,18 @@ public:
   /// @brief Field permissionsChangedEvent, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_permissionsChangedEvent, put = __cordl_internal_set_permissionsChangedEvent)) ::System::Action* permissionsChangedEvent;
 
-  /// @brief Method Activate, addr 0x39ebcf8, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method Activate, addr 0x39d6510, size 0xf8, virtual false, abstract: false, final false
   inline void Activate();
 
-  /// @brief Method Deactivate, addr 0x39ebf9c, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method Deactivate, addr 0x39d67b4, size 0xf8, virtual false, abstract: false, final false
   inline void Deactivate();
 
-  /// @brief Method HandleMenuRpcManagerSetPlayersPermissionConfiguration, addr 0x39ec664, size 0x264, virtual false, abstract: false, final false
+  /// @brief Method HandleMenuRpcManagerSetPlayersPermissionConfiguration, addr 0x39d6e7c, size 0x264, virtual false, abstract: false, final false
   inline void HandleMenuRpcManagerSetPlayersPermissionConfiguration(::StringW userId, ::GlobalNamespace::PlayersLobbyPermissionConfigurationNetSerializable* playersLobbyPermissionConfiguration);
 
   static inline ::GlobalNamespace::LobbyPlayerPermissionsModel* New_ctor();
 
-  /// @brief Method SetPlayerPermissions, addr 0x39ec634, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method SetPlayerPermissions, addr 0x39d6e4c, size 0x30, virtual false, abstract: false, final false
   inline void SetPlayerPermissions(bool isPartyOwner, bool hasRecommendBeatmapPermission, bool hasRecommendModifiersPermission, bool hasKickVotePermission, bool hasInvitePermission);
 
   constexpr bool const& __cordl_internal_get__hasInvitePermission_k__BackingField() const;
@@ -132,55 +132,55 @@ public:
 
   constexpr void __cordl_internal_set_permissionsChangedEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x39ec8c8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39d70e0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_permissionsChangedEvent, addr 0x39ec4dc, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_permissionsChangedEvent, addr 0x39d6cf4, size 0xac, virtual false, abstract: false, final false
   inline void add_permissionsChangedEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method get_hasInvitePermission, addr 0x39ec4cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_hasInvitePermission, addr 0x39d6ce4, size 0x8, virtual false, abstract: false, final false
   inline bool get_hasInvitePermission();
 
   /// [CompilerGenerated]
-  /// @brief Method get_hasKickVotePermission, addr 0x39ec4bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_hasKickVotePermission, addr 0x39d6cd4, size 0x8, virtual false, abstract: false, final false
   inline bool get_hasKickVotePermission();
 
   /// [CompilerGenerated]
-  /// @brief Method get_hasRecommendBeatmapPermission, addr 0x39ec49c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_hasRecommendBeatmapPermission, addr 0x39d6cb4, size 0x8, virtual false, abstract: false, final false
   inline bool get_hasRecommendBeatmapPermission();
 
   /// [CompilerGenerated]
-  /// @brief Method get_hasRecommendModifiersPermission, addr 0x39ec4ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_hasRecommendModifiersPermission, addr 0x39d6cc4, size 0x8, virtual false, abstract: false, final false
   inline bool get_hasRecommendModifiersPermission();
 
   /// [CompilerGenerated]
-  /// @brief Method get_isPartyOwner, addr 0x39ec48c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isPartyOwner, addr 0x39d6ca4, size 0x8, virtual false, abstract: false, final false
   inline bool get_isPartyOwner();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_permissionsChangedEvent, addr 0x39ec588, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_permissionsChangedEvent, addr 0x39d6da0, size 0xac, virtual false, abstract: false, final false
   inline void remove_permissionsChangedEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_hasInvitePermission, addr 0x39ec4d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_hasInvitePermission, addr 0x39d6cec, size 0x8, virtual false, abstract: false, final false
   inline void set_hasInvitePermission(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_hasKickVotePermission, addr 0x39ec4c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_hasKickVotePermission, addr 0x39d6cdc, size 0x8, virtual false, abstract: false, final false
   inline void set_hasKickVotePermission(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_hasRecommendBeatmapPermission, addr 0x39ec4a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_hasRecommendBeatmapPermission, addr 0x39d6cbc, size 0x8, virtual false, abstract: false, final false
   inline void set_hasRecommendBeatmapPermission(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_hasRecommendModifiersPermission, addr 0x39ec4b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_hasRecommendModifiersPermission, addr 0x39d6ccc, size 0x8, virtual false, abstract: false, final false
   inline void set_hasRecommendModifiersPermission(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_isPartyOwner, addr 0x39ec494, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isPartyOwner, addr 0x39d6cac, size 0x8, virtual false, abstract: false, final false
   inline void set_isPartyOwner(bool value);
 
 protected:
@@ -198,7 +198,7 @@ public:
   LobbyPlayerPermissionsModel(LobbyPlayerPermissionsModel const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14572 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14570 };
 
   /// [Inject]
   /// @brief Field _menuRpcManager, offset: 0x10, size: 0x8, def value: None

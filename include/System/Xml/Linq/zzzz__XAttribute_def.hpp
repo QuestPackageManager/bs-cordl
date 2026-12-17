@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Linq/XAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Linq/zzzz__XObject_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XAttribute)
 namespace System::Xml::Linq {
 class XName;
@@ -49,17 +49,17 @@ public:
   /// @brief Field value, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get_value, put = __cordl_internal_set_value)) ::StringW value;
 
-  /// @brief Method GetPrefixOfNamespace, addr 0x6608cbc, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method GetPrefixOfNamespace, addr 0x65eff34, size 0x14c, virtual false, abstract: false, final false
   inline ::StringW GetPrefixOfNamespace(::System::Xml::Linq::XNamespace* ns);
 
   static inline ::System::Xml::Linq::XAttribute* New_ctor(::System::Xml::Linq::XName* name, ::System::Object* value);
 
   static inline ::System::Xml::Linq::XAttribute* New_ctor(::System::Xml::Linq::XAttribute* other);
 
-  /// @brief Method ToString, addr 0x660894c, size 0x370, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x65efbc4, size 0x370, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method ValidateAttribute, addr 0x66083a4, size 0x218, virtual false, abstract: false, final false
+  /// @brief Method ValidateAttribute, addr 0x65ef61c, size 0x218, virtual false, abstract: false, final false
   static inline void ValidateAttribute(::System::Xml::Linq::XName* name, ::StringW value);
 
   constexpr ::System::Xml::Linq::XName* const& __cordl_internal_get_name() const;
@@ -80,25 +80,25 @@ public:
 
   constexpr void __cordl_internal_set_value(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6607f44, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65ef1bc, size 0xa8, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Linq::XName* name, ::System::Object* value);
 
-  /// @brief Method .ctor, addr 0x66085bc, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65ef834, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Linq::XAttribute* other);
 
-  /// @brief Method get_IsNamespaceDeclaration, addr 0x6608618, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method get_IsNamespaceDeclaration, addr 0x65ef890, size 0xa0, virtual false, abstract: false, final false
   inline bool get_IsNamespaceDeclaration();
 
-  /// @brief Method get_Name, addr 0x66086d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x65ef948, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Linq::XName* get_Name();
 
-  /// @brief Method get_NodeType, addr 0x66086d8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_NodeType, addr 0x65ef950, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNodeType get_NodeType();
 
-  /// @brief Method get_Value, addr 0x66086e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x65ef958, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Value();
 
-  /// @brief Method set_Value, addr 0x66086e8, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method set_Value, addr 0x65ef960, size 0x10c, virtual false, abstract: false, final false
   inline void set_Value(::StringW value);
 
 protected:
@@ -116,7 +116,7 @@ public:
   XAttribute(XAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22803 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22719 };
 
   /// @brief Field next, offset: 0x20, size: 0x8, def value: None
   ::System::Xml::Linq::XAttribute* ___next;

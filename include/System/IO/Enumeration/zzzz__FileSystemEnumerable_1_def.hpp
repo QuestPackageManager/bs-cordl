@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/IO/Enumeration/FileSystemEnumerable_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/Enumeration/zzzz__FileSystemEnumerator_1_def.hpp"
 #include "System/zzzz__MulticastDelegate_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(FileSystemEnumerable_1)
 namespace System::Collections::Generic {
 template <typename T> class IEnumerable_1;

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Zenject/InjectTypeInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Zenject/zzzz__InjectableInfo_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(InjectTypeInfo)
 namespace System::Collections::Generic {
 template <typename T> class IEnumerable_1;
@@ -88,7 +88,7 @@ public:
 
   constexpr void __cordl_internal_set_Setter(::Zenject::ZenMemberSetterMethod* value);
 
-  /// @brief Method .ctor, addr 0x7318cd0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72fff58, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Zenject::ZenMemberSetterMethod* setter, ::Zenject::InjectableInfo* info);
 
 protected:
@@ -106,7 +106,7 @@ public:
   InjectTypeInfo_InjectMemberInfo(InjectTypeInfo_InjectMemberInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23464 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23380 };
 
   /// @brief Field Setter, offset: 0x10, size: 0x8, def value: None
   ::Zenject::ZenMemberSetterMethod* ___Setter;
@@ -152,7 +152,7 @@ public:
 
   constexpr void __cordl_internal_set_Parameters(::ArrayW<::Zenject::InjectableInfo*> value);
 
-  /// @brief Method .ctor, addr 0x7318cd8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72fff60, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Zenject::ZenFactoryMethod* factory, ::ArrayW<::Zenject::InjectableInfo*> parameters);
 
 protected:
@@ -170,7 +170,7 @@ public:
   InjectTypeInfo_InjectConstructorInfo(InjectTypeInfo_InjectConstructorInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23465 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23381 };
 
   /// @brief Field Factory, offset: 0x10, size: 0x8, def value: None
   ::Zenject::ZenFactoryMethod* ___Factory;
@@ -225,7 +225,7 @@ public:
 
   constexpr void __cordl_internal_set_Parameters(::ArrayW<::Zenject::InjectableInfo*> value);
 
-  /// @brief Method .ctor, addr 0x7318ce0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72fff68, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::Zenject::ZenInjectMethod* action, ::ArrayW<::Zenject::InjectableInfo*> parameters, ::StringW name);
 
 protected:
@@ -243,7 +243,7 @@ public:
   InjectTypeInfo_InjectMethodInfo(InjectTypeInfo_InjectMethodInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23466 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23382 };
 
   /// @brief Field Name, offset: 0x10, size: 0x8, def value: None
   ::StringW ___Name;
@@ -341,16 +341,16 @@ public:
 
   constexpr void __cordl_internal_set__BaseTypeInfo_k__BackingField(::Zenject::InjectTypeInfo* value);
 
-  /// @brief Method .ctor, addr 0x7318ac8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72ffd50, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* type, ::Zenject::InjectTypeInfo_InjectConstructorInfo* injectConstructor, ::ArrayW<::Zenject::InjectTypeInfo_InjectMethodInfo*> injectMethods,
                     ::ArrayW<::Zenject::InjectTypeInfo_InjectMemberInfo*> injectMembers);
 
   /// [CompilerGenerated]
-  /// @brief Method <get_AllInjectables>b__0, addr 0x7318ca8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <get_AllInjectables>b__0, addr 0x72fff30, size 0x14, virtual false, abstract: false, final false
   static inline ::Zenject::InjectableInfo* _get_AllInjectables_b__0(::Zenject::InjectTypeInfo_InjectMemberInfo* x);
 
   /// [CompilerGenerated]
-  /// @brief Method <get_AllInjectables>b__1, addr 0x7318cbc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <get_AllInjectables>b__1, addr 0x72fff44, size 0x14, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::IEnumerable_1<::Zenject::InjectableInfo*>* _get_AllInjectables_b__1(::Zenject::InjectTypeInfo_InjectMethodInfo* x);
 
   static inline ::System::Func_2<::Zenject::InjectTypeInfo_InjectMemberInfo*, ::Zenject::InjectableInfo*>* getStaticF_CS$__9__CachedAnonymousMethodDelegate2();
@@ -358,11 +358,11 @@ public:
   static inline ::System::Func_2<::Zenject::InjectTypeInfo_InjectMethodInfo*, ::System::Collections::Generic::IEnumerable_1<::Zenject::InjectableInfo*>*>*
   getStaticF_CS$__9__CachedAnonymousMethodDelegate3();
 
-  /// @brief Method get_AllInjectables, addr 0x7318ae4, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method get_AllInjectables, addr 0x72ffd6c, size 0x1c4, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::Zenject::InjectableInfo*>* get_AllInjectables();
 
   /// [CompilerGenerated]
-  /// @brief Method get_BaseTypeInfo, addr 0x7318ad4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BaseTypeInfo, addr 0x72ffd5c, size 0x8, virtual false, abstract: false, final false
   inline ::Zenject::InjectTypeInfo* get_BaseTypeInfo();
 
   static inline void setStaticF_CS$__9__CachedAnonymousMethodDelegate2(::System::Func_2<::Zenject::InjectTypeInfo_InjectMemberInfo*, ::Zenject::InjectableInfo*>* value);
@@ -371,7 +371,7 @@ public:
   setStaticF_CS$__9__CachedAnonymousMethodDelegate3(::System::Func_2<::Zenject::InjectTypeInfo_InjectMethodInfo*, ::System::Collections::Generic::IEnumerable_1<::Zenject::InjectableInfo*>*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_BaseTypeInfo, addr 0x7318adc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_BaseTypeInfo, addr 0x72ffd64, size 0x8, virtual false, abstract: false, final false
   inline void set_BaseTypeInfo(::Zenject::InjectTypeInfo* value);
 
 protected:
@@ -389,7 +389,7 @@ public:
   InjectTypeInfo(InjectTypeInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23467 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23383 };
 
   /// @brief Field Type, offset: 0x10, size: 0x8, def value: None
   ::System::Type* ___Type;

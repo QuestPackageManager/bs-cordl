@@ -118,28 +118,28 @@ template <typename TValue> constexpr ::UnityEngine::InputSystem::Utilities::Arra
 template <typename TValue> inline int32_t UnityEngine::InputSystem::Utilities::ArrayHelpers::LengthSafe(::ArrayW<TValue> array) {
   static auto* ___internal_method_base = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                                                                                               { "LengthSafe", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::ArrayW<TValue>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, array);
 }
 template <typename TValue> inline void UnityEngine::InputSystem::Utilities::ArrayHelpers::Clear(::ArrayW<TValue> array) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(), { "Clear", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::ArrayW<TValue>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, array);
 }
 template <typename TValue> inline void UnityEngine::InputSystem::Utilities::ArrayHelpers::Clear(::ArrayW<TValue> array, int32_t count) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                                                            { "Clear", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::ArrayW<TValue>>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, array, count);
 }
 template <typename TValue> inline void UnityEngine::InputSystem::Utilities::ArrayHelpers::Clear(::ArrayW<TValue> array, ::by_ref<int32_t> count) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                                                            { "Clear", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::ArrayW<TValue>>(), ::i2c::type_of<::by_ref<int32_t>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, array, count);
 }
 template <typename TValue> inline void UnityEngine::InputSystem::Utilities::ArrayHelpers::EnsureCapacity(::by_ref<::ArrayW<TValue>> array, int32_t count, int32_t capacity, int32_t capacityIncrement) {
@@ -148,7 +148,7 @@ template <typename TValue> inline void UnityEngine::InputSystem::Utilities::Arra
       (::i2c::find_method(
           ::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
           { "EnsureCapacity", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::by_ref<::ArrayW<TValue>>>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, array, count, capacity, capacityIncrement);
 }
 template <typename TValue>
@@ -158,14 +158,14 @@ inline void UnityEngine::InputSystem::Utilities::ArrayHelpers::DuplicateWithCapa
                                                            { "DuplicateWithCapacity",
                                                              { ::i2c::class_of<TValue>() },
                                                              { ::i2c::type_of<::by_ref<::ArrayW<TValue>>>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, array, count, capacity, capacityIncrement);
 }
 template <typename TValue> inline bool UnityEngine::InputSystem::Utilities::ArrayHelpers::Contains(::ArrayW<TValue> array, TValue value) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                                                            { "Contains", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::ArrayW<TValue>>(), ::i2c::type_of<TValue>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, array, value);
 }
 template <typename TValue>
@@ -174,7 +174,7 @@ inline bool UnityEngine::InputSystem::Utilities::ArrayHelpers::ContainsReference
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                                                            { "ContainsReference", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::ArrayW<TValue>>(), ::i2c::type_of<TValue>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, array, value);
 }
 template <typename TFirst, typename TSecond>
@@ -184,7 +184,7 @@ inline bool UnityEngine::InputSystem::Utilities::ArrayHelpers::ContainsReference
                                                                                               { "ContainsReference",
                                                                                                 { ::i2c::class_of<TFirst>(), ::i2c::class_of<TSecond>() },
                                                                                                 { ::i2c::type_of<::ArrayW<TFirst>>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<TSecond>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TFirst>(), ::i2c::class_of<TSecond>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TFirst>(), ::i2c::class_of<TSecond>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, array, count, value);
 }
 template <typename TFirst, typename TSecond>
@@ -195,7 +195,7 @@ inline bool UnityEngine::InputSystem::Utilities::ArrayHelpers::ContainsReference
                                                            { "ContainsReference",
                                                              { ::i2c::class_of<TFirst>(), ::i2c::class_of<TSecond>() },
                                                              { ::i2c::type_of<::ArrayW<TFirst>>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<TSecond>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TFirst>(), ::i2c::class_of<TSecond>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TFirst>(), ::i2c::class_of<TSecond>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, array, startIndex, count, value);
 }
 template <typename TFirst> inline bool UnityEngine::InputSystem::Utilities::ArrayHelpers::HaveDuplicateReferences(::ArrayW<TFirst> first, int32_t index, int32_t count) {
@@ -203,7 +203,7 @@ template <typename TFirst> inline bool UnityEngine::InputSystem::Utilities::Arra
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                                        { "HaveDuplicateReferences", { ::i2c::class_of<TFirst>() }, { ::i2c::type_of<::ArrayW<TFirst>>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TFirst>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TFirst>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, first, index, count);
 }
 template <typename TValue> inline bool UnityEngine::InputSystem::Utilities::ArrayHelpers::HaveEqualElements(::ArrayW<TValue> first, ::ArrayW<TValue> second, int32_t count) {
@@ -211,7 +211,7 @@ template <typename TValue> inline bool UnityEngine::InputSystem::Utilities::Arra
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                                        { "HaveEqualElements", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::ArrayW<TValue>>(), ::i2c::type_of<::ArrayW<TValue>>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, first, second, count);
 }
 template <typename TValue> inline int32_t UnityEngine::InputSystem::Utilities::ArrayHelpers::IndexOf(::ArrayW<TValue> array, TValue value, int32_t startIndex, int32_t count) {
@@ -219,14 +219,14 @@ template <typename TValue> inline int32_t UnityEngine::InputSystem::Utilities::A
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                           { "IndexOf", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::ArrayW<TValue>>(), ::i2c::type_of<TValue>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, array, value, startIndex, count);
 }
 template <typename TValue> inline int32_t UnityEngine::InputSystem::Utilities::ArrayHelpers::IndexOf(::ArrayW<TValue> array, ::System::Predicate_1<TValue>* predicate) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                                                            { "IndexOf", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::ArrayW<TValue>>(), ::i2c::type_of<::System::Predicate_1<TValue>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, array, predicate);
 }
 template <typename TValue>
@@ -236,7 +236,7 @@ inline int32_t UnityEngine::InputSystem::Utilities::ArrayHelpers::IndexOf(::Arra
                                               { "IndexOf",
                                                 { ::i2c::class_of<TValue>() },
                                                 { ::i2c::type_of<::ArrayW<TValue>>(), ::i2c::type_of<::System::Predicate_1<TValue>*>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, array, predicate, startIndex, count);
 }
 template <typename TFirst, typename TSecond>
@@ -246,7 +246,7 @@ inline int32_t UnityEngine::InputSystem::Utilities::ArrayHelpers::IndexOfReferen
                                                                                               { "IndexOfReference",
                                                                                                 { ::i2c::class_of<TFirst>(), ::i2c::class_of<TSecond>() },
                                                                                                 { ::i2c::type_of<::ArrayW<TFirst>>(), ::i2c::type_of<TSecond>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TFirst>(), ::i2c::class_of<TSecond>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TFirst>(), ::i2c::class_of<TSecond>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, array, value, count);
 }
 template <typename TFirst, typename TSecond>
@@ -257,7 +257,7 @@ inline int32_t UnityEngine::InputSystem::Utilities::ArrayHelpers::IndexOfReferen
                                                            { "IndexOfReference",
                                                              { ::i2c::class_of<TFirst>(), ::i2c::class_of<TSecond>() },
                                                              { ::i2c::type_of<::ArrayW<TFirst>>(), ::i2c::type_of<TSecond>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TFirst>(), ::i2c::class_of<TSecond>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TFirst>(), ::i2c::class_of<TSecond>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, array, value, startIndex, count);
 }
 template <typename TValue>
@@ -267,7 +267,7 @@ inline int32_t UnityEngine::InputSystem::Utilities::ArrayHelpers::IndexOfValue(:
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                           { "IndexOfValue", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::ArrayW<TValue>>(), ::i2c::type_of<TValue>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, array, value, startIndex, count);
 }
 template <typename TValue>
@@ -279,14 +279,14 @@ inline void UnityEngine::InputSystem::Utilities::ArrayHelpers::Resize(::by_ref<:
                                        { "Resize",
                                          { ::i2c::class_of<TValue>() },
                                          { ::i2c::type_of<::by_ref<::Unity::Collections::NativeArray_1<TValue>>>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<::Unity::Collections::Allocator>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, array, newSize, allocator);
 }
 template <typename TValue> inline int32_t UnityEngine::InputSystem::Utilities::ArrayHelpers::Append(::by_ref<::ArrayW<TValue>> array, TValue value) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                                                            { "Append", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::by_ref<::ArrayW<TValue>>>(), ::i2c::type_of<TValue>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, array, value);
 }
 template <typename TValue> inline int32_t UnityEngine::InputSystem::Utilities::ArrayHelpers::Append(::by_ref<::ArrayW<TValue>> array, ::System::Collections::Generic::IEnumerable_1<TValue>* values) {
@@ -294,14 +294,14 @@ template <typename TValue> inline int32_t UnityEngine::InputSystem::Utilities::A
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                           { "Append", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::by_ref<::ArrayW<TValue>>>(), ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TValue>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, array, values);
 }
 template <typename TValue> inline int32_t UnityEngine::InputSystem::Utilities::ArrayHelpers::AppendToImmutable(::by_ref<::ArrayW<TValue>> array, ::ArrayW<TValue> values) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                                               { "AppendToImmutable", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::by_ref<::ArrayW<TValue>>>(), ::i2c::type_of<::ArrayW<TValue>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, array, values);
 }
 template <typename TValue>
@@ -311,7 +311,7 @@ inline int32_t UnityEngine::InputSystem::Utilities::ArrayHelpers::AppendWithCapa
                                               { "AppendWithCapacity",
                                                 { ::i2c::class_of<TValue>() },
                                                 { ::i2c::type_of<::by_ref<::ArrayW<TValue>>>(), ::i2c::type_of<::by_ref<int32_t>>(), ::i2c::type_of<TValue>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, array, count, value, capacityIncrement);
 }
 template <typename TValue, typename TValues>
@@ -322,7 +322,7 @@ inline int32_t UnityEngine::InputSystem::Utilities::ArrayHelpers::AppendListWith
                                               { "AppendListWithCapacity",
                                                 { ::i2c::class_of<TValue>(), ::i2c::class_of<TValues>() },
                                                 { ::i2c::type_of<::by_ref<::ArrayW<TValue>>>(), ::i2c::type_of<::by_ref<int32_t>>(), ::i2c::type_of<TValues>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>(), ::i2c::class_of<TValues>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>(), ::i2c::class_of<TValues>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, array, length, values, capacityIncrement);
 }
 template <typename TValue>
@@ -335,14 +335,14 @@ inline int32_t UnityEngine::InputSystem::Utilities::ArrayHelpers::AppendWithCapa
                                                              { ::i2c::class_of<TValue>() },
                                                              { ::i2c::type_of<::by_ref<::Unity::Collections::NativeArray_1<TValue>>>(), ::i2c::type_of<::by_ref<int32_t>>(), ::i2c::type_of<TValue>(),
                                                                ::i2c::type_of<int32_t>(), ::i2c::type_of<::Unity::Collections::Allocator>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, array, count, value, capacityIncrement, allocator);
 }
 template <typename TValue> inline void UnityEngine::InputSystem::Utilities::ArrayHelpers::InsertAt(::by_ref<::ArrayW<TValue>> array, int32_t index, TValue value) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                                               { "InsertAt", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::by_ref<::ArrayW<TValue>>>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<TValue>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, array, index, value);
 }
 template <typename TValue>
@@ -353,7 +353,7 @@ inline void UnityEngine::InputSystem::Utilities::ArrayHelpers::InsertAtWithCapac
                           { "InsertAtWithCapacity",
                             { ::i2c::class_of<TValue>() },
                             { ::i2c::type_of<::by_ref<::ArrayW<TValue>>>(), ::i2c::type_of<::by_ref<int32_t>>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<TValue>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, array, count, index, value, capacityIncrement);
 }
 template <typename TValue> inline void UnityEngine::InputSystem::Utilities::ArrayHelpers::PutAtIfNotSet(::by_ref<::ArrayW<TValue>> array, int32_t index, ::System::Func_1<TValue>* valueFn) {
@@ -362,14 +362,14 @@ template <typename TValue> inline void UnityEngine::InputSystem::Utilities::Arra
                    (::i2c::find_method(
                        ::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                        { "PutAtIfNotSet", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::by_ref<::ArrayW<TValue>>>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<::System::Func_1<TValue>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, array, index, valueFn);
 }
 template <typename TValue> inline int32_t UnityEngine::InputSystem::Utilities::ArrayHelpers::GrowBy(::by_ref<::ArrayW<TValue>> array, int32_t count) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                                                            { "GrowBy", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::by_ref<::ArrayW<TValue>>>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, array, count);
 }
 template <typename TValue>
@@ -381,7 +381,7 @@ inline int32_t UnityEngine::InputSystem::Utilities::ArrayHelpers::GrowBy(::by_re
                                        { "GrowBy",
                                          { ::i2c::class_of<TValue>() },
                                          { ::i2c::type_of<::by_ref<::Unity::Collections::NativeArray_1<TValue>>>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<::Unity::Collections::Allocator>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, array, count, allocator);
 }
 template <typename TValue>
@@ -391,7 +391,7 @@ inline int32_t UnityEngine::InputSystem::Utilities::ArrayHelpers::GrowWithCapaci
                                               { "GrowWithCapacity",
                                                 { ::i2c::class_of<TValue>() },
                                                 { ::i2c::type_of<::by_ref<::ArrayW<TValue>>>(), ::i2c::type_of<::by_ref<int32_t>>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, array, count, growBy, capacityIncrement);
 }
 template <typename TValue>
@@ -404,14 +404,14 @@ inline int32_t UnityEngine::InputSystem::Utilities::ArrayHelpers::GrowWithCapaci
                                                              { ::i2c::class_of<TValue>() },
                                                              { ::i2c::type_of<::by_ref<::Unity::Collections::NativeArray_1<TValue>>>(), ::i2c::type_of<::by_ref<int32_t>>(), ::i2c::type_of<int32_t>(),
                                                                ::i2c::type_of<int32_t>(), ::i2c::type_of<::Unity::Collections::Allocator>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, array, count, growBy, capacityIncrement, allocator);
 }
 template <typename TValue> inline ::ArrayW<TValue> UnityEngine::InputSystem::Utilities::ArrayHelpers::Join(TValue value, /* [ParamArray] */ ::ArrayW<TValue> values) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                                                            { "Join", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<TValue>(), ::i2c::type_of<::ArrayW<TValue>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<::ArrayW<TValue>>(nullptr, ___internal_method, value, values);
 }
 template <typename TValue>
@@ -420,7 +420,7 @@ inline ::ArrayW<TValue> UnityEngine::InputSystem::Utilities::ArrayHelpers::Merge
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                                                            { "Merge", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::ArrayW<TValue>>(), ::i2c::type_of<::ArrayW<TValue>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<::ArrayW<TValue>>(nullptr, ___internal_method, first, second);
 }
 template <typename TValue>
@@ -432,14 +432,14 @@ inline ::ArrayW<TValue> UnityEngine::InputSystem::Utilities::ArrayHelpers::Merge
                           { "Merge",
                             { ::i2c::class_of<TValue>() },
                             { ::i2c::type_of<::ArrayW<TValue>>(), ::i2c::type_of<::ArrayW<TValue>>(), ::i2c::type_of<::System::Collections::Generic::IEqualityComparer_1<TValue>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<::ArrayW<TValue>>(nullptr, ___internal_method, first, second, comparer);
 }
 template <typename TValue> inline void UnityEngine::InputSystem::Utilities::ArrayHelpers::EraseAt(::by_ref<::ArrayW<TValue>> array, int32_t index) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                                                            { "EraseAt", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::by_ref<::ArrayW<TValue>>>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, array, index);
 }
 template <typename TValue> inline void UnityEngine::InputSystem::Utilities::ArrayHelpers::EraseAtWithCapacity(::ArrayW<TValue> array, ::by_ref<int32_t> count, int32_t index) {
@@ -447,7 +447,7 @@ template <typename TValue> inline void UnityEngine::InputSystem::Utilities::Arra
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                           { "EraseAtWithCapacity", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::ArrayW<TValue>>(), ::i2c::type_of<::by_ref<int32_t>>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, array, count, index);
 }
 template <typename TValue>
@@ -458,14 +458,14 @@ inline void UnityEngine::InputSystem::Utilities::ArrayHelpers::EraseAtWithCapaci
                                                            { "EraseAtWithCapacity",
                                                              { ::i2c::class_of<TValue>() },
                                                              { ::i2c::type_of<::Unity::Collections::NativeArray_1<TValue>>(), ::i2c::type_of<::by_ref<int32_t>>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, array, count, index);
 }
 template <typename TValue> inline bool UnityEngine::InputSystem::Utilities::ArrayHelpers::Erase(::by_ref<::ArrayW<TValue>> array, TValue value) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                                                            { "Erase", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::by_ref<::ArrayW<TValue>>>(), ::i2c::type_of<TValue>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, array, value);
 }
 template <typename TValue> inline void UnityEngine::InputSystem::Utilities::ArrayHelpers::EraseAtByMovingTail(::ArrayW<TValue> array, ::by_ref<int32_t> count, int32_t index) {
@@ -473,14 +473,14 @@ template <typename TValue> inline void UnityEngine::InputSystem::Utilities::Arra
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                           { "EraseAtByMovingTail", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::ArrayW<TValue>>(), ::i2c::type_of<::by_ref<int32_t>>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, array, count, index);
 }
 template <typename TValue> inline ::ArrayW<TValue> UnityEngine::InputSystem::Utilities::ArrayHelpers::Copy(::ArrayW<TValue> array) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(), { "Copy", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::ArrayW<TValue>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<::ArrayW<TValue>>(nullptr, ___internal_method, array);
 }
 template <typename TValue>
@@ -489,7 +489,7 @@ inline ::ArrayW<TValue> UnityEngine::InputSystem::Utilities::ArrayHelpers::Clone
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(), { "Clone", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::ArrayW<TValue>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<::ArrayW<TValue>>(nullptr, ___internal_method, array);
 }
 template <typename TOld, typename TNew> inline ::ArrayW<TNew> UnityEngine::InputSystem::Utilities::ArrayHelpers::Select(::ArrayW<TOld> array, ::System::Func_2<TOld, TNew>* converter) {
@@ -497,14 +497,14 @@ template <typename TOld, typename TNew> inline ::ArrayW<TNew> UnityEngine::Input
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                                        { "Select", { ::i2c::class_of<TOld>(), ::i2c::class_of<TNew>() }, { ::i2c::type_of<::ArrayW<TOld>>(), ::i2c::type_of<::System::Func_2<TOld, TNew>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TOld>(), ::i2c::class_of<TNew>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TOld>(), ::i2c::class_of<TNew>() }));
   return ::cordl_internals::RunMethodRethrow<::ArrayW<TNew>>(nullptr, ___internal_method, array, converter);
 }
 template <typename TValue> inline void UnityEngine::InputSystem::Utilities::ArrayHelpers::Swap(::by_ref<TValue> first, ::by_ref<TValue> second) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                                                            { "Swap", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::by_ref<TValue>>(), ::i2c::type_of<::by_ref<TValue>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, first, second);
 }
 template <typename TValue> inline void UnityEngine::InputSystem::Utilities::ArrayHelpers::MoveSlice(::ArrayW<TValue> array, int32_t sourceIndex, int32_t destinationIndex, int32_t count) {
@@ -512,7 +512,7 @@ template <typename TValue> inline void UnityEngine::InputSystem::Utilities::Arra
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                           { "MoveSlice", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::ArrayW<TValue>>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, array, sourceIndex, destinationIndex, count);
 }
 template <typename TValue>
@@ -522,14 +522,14 @@ inline void UnityEngine::InputSystem::Utilities::ArrayHelpers::EraseSliceWithCap
                                               { "EraseSliceWithCapacity",
                                                 { ::i2c::class_of<TValue>() },
                                                 { ::i2c::type_of<::by_ref<::ArrayW<TValue>>>(), ::i2c::type_of<::by_ref<int32_t>>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, array, length, index, count);
 }
 template <typename TValue> inline void UnityEngine::InputSystem::Utilities::ArrayHelpers::SwapElements(::ArrayW<TValue> array, int32_t index1, int32_t index2) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                                               { "SwapElements", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::ArrayW<TValue>>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, array, index1, index2);
 }
 template <typename TValue>
@@ -539,7 +539,7 @@ inline void UnityEngine::InputSystem::Utilities::ArrayHelpers::SwapElements(::Un
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::ArrayHelpers*>(),
                           { "SwapElements", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::Unity::Collections::NativeArray_1<TValue>>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, array, index1, index2);
 }
 // Ctor Parameters []

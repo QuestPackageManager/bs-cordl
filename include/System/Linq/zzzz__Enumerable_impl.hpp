@@ -90,7 +90,7 @@ template <typename TResult>
 inline ::System::Collections::Generic::IEnumerable_1<TResult>* System::Linq::Enumerable_Iterator_1<TSource>::Select(::System::Func_2<TSource, TResult>* selector) {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::System::Linq::Enumerable_Iterator_1<TSource>*>(), 14 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TResult>*>(this, ___internal_method, selector);
 }
 template <typename TSource> inline ::System::Collections::Generic::IEnumerable_1<TSource>* System::Linq::Enumerable_Iterator_1<TSource>::Where(::System::Func_2<TSource, bool>* predicate) {
@@ -224,7 +224,7 @@ template <typename TResult>
 inline ::System::Collections::Generic::IEnumerable_1<TResult>* System::Linq::Enumerable_WhereEnumerableIterator_1<TSource>::Select(::System::Func_2<TSource, TResult>* selector) {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::System::Linq::Enumerable_WhereEnumerableIterator_1<TSource>*>(), 14 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TResult>*>(this, ___internal_method, selector);
 }
 template <typename TSource>
@@ -297,7 +297,7 @@ template <typename TResult>
 inline ::System::Collections::Generic::IEnumerable_1<TResult>* System::Linq::Enumerable_WhereArrayIterator_1<TSource>::Select(::System::Func_2<TSource, TResult>* selector) {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::System::Linq::Enumerable_WhereArrayIterator_1<TSource>*>(), 14 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TResult>*>(this, ___internal_method, selector);
 }
 template <typename TSource> inline ::System::Collections::Generic::IEnumerable_1<TSource>* System::Linq::Enumerable_WhereArrayIterator_1<TSource>::Where(::System::Func_2<TSource, bool>* predicate) {
@@ -370,7 +370,7 @@ template <typename TResult>
 inline ::System::Collections::Generic::IEnumerable_1<TResult>* System::Linq::Enumerable_WhereListIterator_1<TSource>::Select(::System::Func_2<TSource, TResult>* selector) {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::System::Linq::Enumerable_WhereListIterator_1<TSource>*>(), 14 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TResult>*>(this, ___internal_method, selector);
 }
 template <typename TSource> inline ::System::Collections::Generic::IEnumerable_1<TSource>* System::Linq::Enumerable_WhereListIterator_1<TSource>::Where(::System::Func_2<TSource, bool>* predicate) {
@@ -475,7 +475,7 @@ template <typename TResult2>
 inline ::System::Collections::Generic::IEnumerable_1<TResult2>* System::Linq::Enumerable_WhereSelectEnumerableIterator_2<TSource, TResult>::Select(::System::Func_2<TResult, TResult2>* selector) {
   auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::System::Linq::Enumerable_WhereSelectEnumerableIterator_2<TSource, TResult>*>(), 14 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult2>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult2>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TResult2>*>(this, ___internal_method, selector);
 }
 template <typename TSource, typename TResult>
@@ -568,7 +568,7 @@ template <typename TResult2>
 inline ::System::Collections::Generic::IEnumerable_1<TResult2>* System::Linq::Enumerable_WhereSelectArrayIterator_2<TSource, TResult>::Select(::System::Func_2<TResult, TResult2>* selector) {
   auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::System::Linq::Enumerable_WhereSelectArrayIterator_2<TSource, TResult>*>(), 14 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult2>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult2>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TResult2>*>(this, ___internal_method, selector);
 }
 template <typename TSource, typename TResult>
@@ -668,7 +668,7 @@ template <typename TResult2>
 inline ::System::Collections::Generic::IEnumerable_1<TResult2>* System::Linq::Enumerable_WhereSelectListIterator_2<TSource, TResult>::Select(::System::Func_2<TResult, TResult2>* selector) {
   auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::System::Linq::Enumerable_WhereSelectListIterator_2<TSource, TResult>*>(), 14 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult2>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult2>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TResult2>*>(this, ___internal_method, selector);
 }
 template <typename TSource, typename TResult>
@@ -3683,7 +3683,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Linq::Enumerable__RangeIterator_d__115::*)(int32_t)>(&::System::Linq::Enumerable__RangeIterator_d__115::_ctor)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x63b6620;
+  constexpr static std::size_t addrs = 0x639d898;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -3696,7 +3696,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Linq::Enumerable__RangeIterator_d__115::*)()>(&::System::Linq::Enumerable__RangeIterator_d__115::System_IDisposable_Dispose)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x63b7cac;
+  constexpr static std::size_t addrs = 0x639ef24;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -3709,7 +3709,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Linq::Enumerable__RangeIterator_d__115::*)()>(&::System::Linq::Enumerable__RangeIterator_d__115::MoveNext)> {
   constexpr static std::size_t size = 0x60;
-  constexpr static std::size_t addrs = 0x63b7cb0;
+  constexpr static std::size_t addrs = 0x639ef28;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable__RangeIterator_d__115*>(), { "MoveNext", {}, {} })));
@@ -3722,7 +3722,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Linq::Enumerable__RangeIterator_d__115::*)()>(
     &::System::Linq::Enumerable__RangeIterator_d__115::System_Collections_Generic_IEnumerator_System_Int32__get_Current)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x63b7d10;
+  constexpr static std::size_t addrs = 0x639ef88;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -3736,7 +3736,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Linq::Enumerable__RangeIterator_d__115::*)()>(
     &::System::Linq::Enumerable__RangeIterator_d__115::System_Collections_IEnumerator_Reset)> {
   constexpr static std::size_t size = 0x38;
-  constexpr static std::size_t addrs = 0x63b7d18;
+  constexpr static std::size_t addrs = 0x639ef90;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -3750,7 +3750,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (::System::Linq::Enumerable__RangeIterator_d__115::*)()>(
     &::System::Linq::Enumerable__RangeIterator_d__115::System_Collections_IEnumerator_get_Current)> {
   constexpr static std::size_t size = 0x24;
-  constexpr static std::size_t addrs = 0x63b7d50;
+  constexpr static std::size_t addrs = 0x639efc8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -3764,7 +3764,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Collections::Generic::IEnumerator_1<int32_t>* (::System::Linq::Enumerable__RangeIterator_d__115::*)()>(
     &::System::Linq::Enumerable__RangeIterator_d__115::System_Collections_Generic_IEnumerable_System_Int32__GetEnumerator)> {
   constexpr static std::size_t size = 0xa0;
-  constexpr static std::size_t addrs = 0x63b7d74;
+  constexpr static std::size_t addrs = 0x639efec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -3779,7 +3779,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Collections::IEnumerator* (::System::Linq::Enumerable__RangeIterator_d__115::*)()>(
     &::System::Linq::Enumerable__RangeIterator_d__115::System_Collections_IEnumerable_GetEnumerator)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x63b7e14;
+  constexpr static std::size_t addrs = 0x639f08c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -3973,7 +3973,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Collections::Generic::IEnumerable_1<int32_t>* (*)(int32_t, int32_t)>(&::System::Linq::Enumerable::Range)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x63b6558;
+  constexpr static std::size_t addrs = 0x639d7d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -3986,7 +3986,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Collections::Generic::IEnumerable_1<int32_t>* (*)(int32_t, int32_t)>(&::System::Linq::Enumerable::RangeIterator)> {
   constexpr static std::size_t size = 0x7c;
-  constexpr static std::size_t addrs = 0x63b65a4;
+  constexpr static std::size_t addrs = 0x639d81c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -3999,7 +3999,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (*)(::System::Collections::Generic::IEnumerable_1<int32_t>*)>(&::System::Linq::Enumerable::Sum)> {
   constexpr static std::size_t size = 0x334;
-  constexpr static std::size_t addrs = 0x63b6640;
+  constexpr static std::size_t addrs = 0x639d8b8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -4012,7 +4012,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<float_t (*)(::System::Collections::Generic::IEnumerable_1<float_t>*)>(&::System::Linq::Enumerable::Sum)> {
   constexpr static std::size_t size = 0x2f0;
-  constexpr static std::size_t addrs = 0x63b6974;
+  constexpr static std::size_t addrs = 0x639dbec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -4025,7 +4025,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (*)(::System::Collections::Generic::IEnumerable_1<int32_t>*)>(&::System::Linq::Enumerable::Min)> {
   constexpr static std::size_t size = 0x310;
-  constexpr static std::size_t addrs = 0x63b6c64;
+  constexpr static std::size_t addrs = 0x639dedc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -4038,7 +4038,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<float_t (*)(::System::Collections::Generic::IEnumerable_1<float_t>*)>(&::System::Linq::Enumerable::Min)> {
   constexpr static std::size_t size = 0x32c;
-  constexpr static std::size_t addrs = 0x63b6f74;
+  constexpr static std::size_t addrs = 0x639e1ec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -4051,7 +4051,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (*)(::System::Collections::Generic::IEnumerable_1<int32_t>*)>(&::System::Linq::Enumerable::Max)> {
   constexpr static std::size_t size = 0x310;
-  constexpr static std::size_t addrs = 0x63b72a0;
+  constexpr static std::size_t addrs = 0x639e518;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -4064,7 +4064,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<float_t (*)(::System::Collections::Generic::IEnumerable_1<float_t>*)>(&::System::Linq::Enumerable::Max)> {
   constexpr static std::size_t size = 0x32c;
-  constexpr static std::size_t addrs = 0x63b75b0;
+  constexpr static std::size_t addrs = 0x639e828;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -4077,7 +4077,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<double_t (*)(::System::Collections::Generic::IEnumerable_1<int32_t>*)>(&::System::Linq::Enumerable::Average)> {
   constexpr static std::size_t size = 0x3d0;
-  constexpr static std::size_t addrs = 0x63b78dc;
+  constexpr static std::size_t addrs = 0x639eb54;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -4093,7 +4093,7 @@ inline ::System::Collections::Generic::IEnumerable_1<TSource>* System::Linq::Enu
       (::i2c::find_method(
           ::i2c::class_of<::System::Linq::Enumerable*>(),
           { "Where", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<::System::Func_2<TSource, bool>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TSource>*>(nullptr, ___internal_method, source, predicate);
 }
 template <typename TSource, typename TResult>
@@ -4104,7 +4104,7 @@ inline ::System::Collections::Generic::IEnumerable_1<TResult>* System::Linq::Enu
                                                            { "Select",
                                                              { ::i2c::class_of<TSource>(), ::i2c::class_of<TResult>() },
                                                              { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<::System::Func_2<TSource, TResult>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TResult>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TResult>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TResult>*>(nullptr, ___internal_method, source, selector);
 }
 template <typename TSource>
@@ -4113,7 +4113,7 @@ inline ::System::Func_2<TSource, bool>* System::Linq::Enumerable::CombinePredica
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(),
                           { "CombinePredicates", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Func_2<TSource, bool>*>(), ::i2c::type_of<::System::Func_2<TSource, bool>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Func_2<TSource, bool>*>(nullptr, ___internal_method, predicate1, predicate2);
 }
 template <typename TSource, typename TMiddle, typename TResult>
@@ -4124,7 +4124,7 @@ inline ::System::Func_2<TSource, TResult>* System::Linq::Enumerable::CombineSele
                                                                             { ::i2c::class_of<TSource>(), ::i2c::class_of<TMiddle>(), ::i2c::class_of<TResult>() },
                                                                             { ::i2c::type_of<::System::Func_2<TSource, TMiddle>*>(), ::i2c::type_of<::System::Func_2<TMiddle, TResult>*>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TMiddle>(), ::i2c::class_of<TResult>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TMiddle>(), ::i2c::class_of<TResult>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Func_2<TSource, TResult>*>(nullptr, ___internal_method, selector1, selector2);
 }
 template <typename TSource, typename TResult>
@@ -4136,7 +4136,7 @@ inline ::System::Collections::Generic::IEnumerable_1<TResult>* System::Linq::Enu
                                                                                          { ::i2c::class_of<TSource>(), ::i2c::class_of<TResult>() },
                                                                                          { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(),
                                                                                            ::i2c::type_of<::System::Func_2<TSource, ::System::Collections::Generic::IEnumerable_1<TResult>*>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TResult>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TResult>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TResult>*>(nullptr, ___internal_method, source, selector);
 }
 template <typename TSource, typename TResult>
@@ -4149,7 +4149,7 @@ System::Linq::Enumerable::SelectManyIterator(::System::Collections::Generic::IEn
                                                                                          { ::i2c::class_of<TSource>(), ::i2c::class_of<TResult>() },
                                                                                          { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(),
                                                                                            ::i2c::type_of<::System::Func_2<TSource, ::System::Collections::Generic::IEnumerable_1<TResult>*>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TResult>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TResult>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TResult>*>(nullptr, ___internal_method, source, selector);
 }
 template <typename TSource>
@@ -4157,7 +4157,7 @@ inline ::System::Collections::Generic::IEnumerable_1<TSource>* System::Linq::Enu
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(),
                                               { "Take", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TSource>*>(nullptr, ___internal_method, source, count);
 }
 template <typename TSource>
@@ -4166,7 +4166,7 @@ inline ::System::Collections::Generic::IEnumerable_1<TSource>* System::Linq::Enu
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(),
                                        { "TakeIterator", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TSource>*>(nullptr, ___internal_method, source, count);
 }
 template <typename TSource>
@@ -4174,7 +4174,7 @@ inline ::System::Collections::Generic::IEnumerable_1<TSource>* System::Linq::Enu
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(),
                                               { "Skip", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TSource>*>(nullptr, ___internal_method, source, count);
 }
 template <typename TSource>
@@ -4183,7 +4183,7 @@ inline ::System::Collections::Generic::IEnumerable_1<TSource>* System::Linq::Enu
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(),
                                        { "SkipIterator", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TSource>*>(nullptr, ___internal_method, source, count);
 }
 template <typename TSource, typename TKey>
@@ -4193,7 +4193,7 @@ inline ::System::Linq::IOrderedEnumerable_1<TSource>* System::Linq::Enumerable::
                                                            { "OrderBy",
                                                              { ::i2c::class_of<TSource>(), ::i2c::class_of<TKey>() },
                                                              { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<::System::Func_2<TSource, TKey>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TKey>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TKey>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Linq::IOrderedEnumerable_1<TSource>*>(nullptr, ___internal_method, source, keySelector);
 }
 template <typename TSource, typename TKey>
@@ -4205,7 +4205,7 @@ inline ::System::Linq::IOrderedEnumerable_1<TSource>* System::Linq::Enumerable::
                                                              { ::i2c::class_of<TSource>(), ::i2c::class_of<TKey>() },
                                                              { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<::System::Func_2<TSource, TKey>*>(),
                                                                ::i2c::type_of<::System::Collections::Generic::IComparer_1<TKey>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TKey>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TKey>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Linq::IOrderedEnumerable_1<TSource>*>(nullptr, ___internal_method, source, keySelector, comparer);
 }
 template <typename TSource, typename TKey>
@@ -4216,7 +4216,7 @@ inline ::System::Linq::IOrderedEnumerable_1<TSource>* System::Linq::Enumerable::
                                                            { "OrderByDescending",
                                                              { ::i2c::class_of<TSource>(), ::i2c::class_of<TKey>() },
                                                              { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<::System::Func_2<TSource, TKey>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TKey>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TKey>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Linq::IOrderedEnumerable_1<TSource>*>(nullptr, ___internal_method, source, keySelector);
 }
 template <typename TSource, typename TKey>
@@ -4226,7 +4226,7 @@ inline ::System::Linq::IOrderedEnumerable_1<TSource>* System::Linq::Enumerable::
                                                            { "ThenBy",
                                                              { ::i2c::class_of<TSource>(), ::i2c::class_of<TKey>() },
                                                              { ::i2c::type_of<::System::Linq::IOrderedEnumerable_1<TSource>*>(), ::i2c::type_of<::System::Func_2<TSource, TKey>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TKey>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TKey>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Linq::IOrderedEnumerable_1<TSource>*>(nullptr, ___internal_method, source, keySelector);
 }
 template <typename TSource, typename TKey>
@@ -4237,7 +4237,7 @@ inline ::System::Collections::Generic::IEnumerable_1<::System::Linq::IGrouping_2
                                                            { "GroupBy",
                                                              { ::i2c::class_of<TSource>(), ::i2c::class_of<TKey>() },
                                                              { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<::System::Func_2<TSource, TKey>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TKey>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TKey>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<::System::Linq::IGrouping_2<TKey, TSource>*>*>(nullptr, ___internal_method, source, keySelector);
 }
 template <typename TSource>
@@ -4248,7 +4248,7 @@ inline ::System::Collections::Generic::IEnumerable_1<TSource>* System::Linq::Enu
                                                                                                              { ::i2c::class_of<TSource>() },
                                                                                                              { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(),
                                                                                                                ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TSource>*>(nullptr, ___internal_method, first, second);
 }
 template <typename TSource>
@@ -4259,7 +4259,7 @@ inline ::System::Collections::Generic::IEnumerable_1<TSource>* System::Linq::Enu
                                                                                                              { ::i2c::class_of<TSource>() },
                                                                                                              { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(),
                                                                                                                ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TSource>*>(nullptr, ___internal_method, first, second);
 }
 template <typename TSource>
@@ -4267,7 +4267,7 @@ inline ::System::Collections::Generic::IEnumerable_1<TSource>* System::Linq::Enu
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(),
                                               { "Append", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<TSource>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TSource>*>(nullptr, ___internal_method, source, element);
 }
 template <typename TSource>
@@ -4276,7 +4276,7 @@ inline ::System::Collections::Generic::IEnumerable_1<TSource>* System::Linq::Enu
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(),
                           { "AppendIterator", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<TSource>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TSource>*>(nullptr, ___internal_method, source, element);
 }
 template <typename TFirst, typename TSecond, typename TResult>
@@ -4290,7 +4290,7 @@ inline ::System::Collections::Generic::IEnumerable_1<TResult>* System::Linq::Enu
                                                                                                                ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSecond>*>(),
                                                                                                                ::i2c::type_of<::System::Func_3<TFirst, TSecond, TResult>*>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TFirst>(), ::i2c::class_of<TSecond>(), ::i2c::class_of<TResult>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TFirst>(), ::i2c::class_of<TSecond>(), ::i2c::class_of<TResult>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TResult>*>(nullptr, ___internal_method, first, second, resultSelector);
 }
 template <typename TFirst, typename TSecond, typename TResult>
@@ -4304,14 +4304,14 @@ inline ::System::Collections::Generic::IEnumerable_1<TResult>* System::Linq::Enu
                                                                                                                ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSecond>*>(),
                                                                                                                ::i2c::type_of<::System::Func_3<TFirst, TSecond, TResult>*>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TFirst>(), ::i2c::class_of<TSecond>(), ::i2c::class_of<TResult>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TFirst>(), ::i2c::class_of<TSecond>(), ::i2c::class_of<TResult>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TResult>*>(nullptr, ___internal_method, first, second, resultSelector);
 }
 template <typename TSource> inline ::System::Collections::Generic::IEnumerable_1<TSource>* System::Linq::Enumerable::Distinct(::System::Collections::Generic::IEnumerable_1<TSource>* source) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(),
                                                            { "Distinct", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TSource>*>(nullptr, ___internal_method, source);
 }
 template <typename TSource>
@@ -4322,7 +4322,7 @@ inline ::System::Collections::Generic::IEnumerable_1<TSource>* System::Linq::Enu
                                                                                                              { ::i2c::class_of<TSource>() },
                                                                                                              { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(),
                                                                                                                ::i2c::type_of<::System::Collections::Generic::IEqualityComparer_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TSource>*>(nullptr, ___internal_method, source, comparer);
 }
 template <typename TSource>
@@ -4333,7 +4333,7 @@ inline ::System::Collections::Generic::IEnumerable_1<TSource>* System::Linq::Enu
                                                                                                              { ::i2c::class_of<TSource>() },
                                                                                                              { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(),
                                                                                                                ::i2c::type_of<::System::Collections::Generic::IEqualityComparer_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TSource>*>(nullptr, ___internal_method, source, comparer);
 }
 template <typename TSource>
@@ -4344,7 +4344,7 @@ inline ::System::Collections::Generic::IEnumerable_1<TSource>* System::Linq::Enu
                                                                                                              { ::i2c::class_of<TSource>() },
                                                                                                              { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(),
                                                                                                                ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TSource>*>(nullptr, ___internal_method, first, second);
 }
 template <typename TSource>
@@ -4357,7 +4357,7 @@ inline ::System::Collections::Generic::IEnumerable_1<TSource>* System::Linq::Enu
                                                                                                              { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(),
                                                                                                                ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(),
                                                                                                                ::i2c::type_of<::System::Collections::Generic::IEqualityComparer_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TSource>*>(nullptr, ___internal_method, first, second, comparer);
 }
 template <typename TSource>
@@ -4368,7 +4368,7 @@ inline ::System::Collections::Generic::IEnumerable_1<TSource>* System::Linq::Enu
                                                                                                              { ::i2c::class_of<TSource>() },
                                                                                                              { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(),
                                                                                                                ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TSource>*>(nullptr, ___internal_method, first, second);
 }
 template <typename TSource>
@@ -4381,7 +4381,7 @@ inline ::System::Collections::Generic::IEnumerable_1<TSource>* System::Linq::Enu
                                                                                                              { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(),
                                                                                                                ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(),
                                                                                                                ::i2c::type_of<::System::Collections::Generic::IEqualityComparer_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TSource>*>(nullptr, ___internal_method, first, second, comparer);
 }
 template <typename TSource>
@@ -4392,7 +4392,7 @@ inline ::System::Collections::Generic::IEnumerable_1<TSource>* System::Linq::Enu
                                                                                                              { ::i2c::class_of<TSource>() },
                                                                                                              { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(),
                                                                                                                ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TSource>*>(nullptr, ___internal_method, first, second);
 }
 template <typename TSource>
@@ -4405,21 +4405,21 @@ inline ::System::Collections::Generic::IEnumerable_1<TSource>* System::Linq::Enu
                                                                                                              { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(),
                                                                                                                ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(),
                                                                                                                ::i2c::type_of<::System::Collections::Generic::IEqualityComparer_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TSource>*>(nullptr, ___internal_method, first, second, comparer);
 }
 template <typename TSource> inline ::System::Collections::Generic::IEnumerable_1<TSource>* System::Linq::Enumerable::Reverse(::System::Collections::Generic::IEnumerable_1<TSource>* source) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(),
                                                            { "Reverse", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TSource>*>(nullptr, ___internal_method, source);
 }
 template <typename TSource> inline ::System::Collections::Generic::IEnumerable_1<TSource>* System::Linq::Enumerable::ReverseIterator(::System::Collections::Generic::IEnumerable_1<TSource>* source) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(),
                                                            { "ReverseIterator", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TSource>*>(nullptr, ___internal_method, source);
 }
 template <typename TSource>
@@ -4429,7 +4429,7 @@ inline bool System::Linq::Enumerable::SequenceEqual(::System::Collections::Gener
                                                                                                              { ::i2c::class_of<TSource>() },
                                                                                                              { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(),
                                                                                                                ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, first, second);
 }
 template <typename TSource>
@@ -4441,21 +4441,21 @@ inline bool System::Linq::Enumerable::SequenceEqual(::System::Collections::Gener
                                                                                                              { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(),
                                                                                                                ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(),
                                                                                                                ::i2c::type_of<::System::Collections::Generic::IEqualityComparer_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, first, second, comparer);
 }
 template <typename TSource> inline ::ArrayW<TSource> System::Linq::Enumerable::ToArray(::System::Collections::Generic::IEnumerable_1<TSource>* source) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(),
                                                            { "ToArray", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::ArrayW<TSource>>(nullptr, ___internal_method, source);
 }
 template <typename TSource> inline ::System::Collections::Generic::List_1<TSource>* System::Linq::Enumerable::ToList(::System::Collections::Generic::IEnumerable_1<TSource>* source) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(),
                                                            { "ToList", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::List_1<TSource>*>(nullptr, ___internal_method, source);
 }
 template <typename TSource, typename TKey>
@@ -4466,7 +4466,7 @@ inline ::System::Collections::Generic::Dictionary_2<TKey, TSource>* System::Linq
                                                            { "ToDictionary",
                                                              { ::i2c::class_of<TSource>(), ::i2c::class_of<TKey>() },
                                                              { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<::System::Func_2<TSource, TKey>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TKey>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TKey>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::Dictionary_2<TKey, TSource>*>(nullptr, ___internal_method, source, keySelector);
 }
 template <typename TSource, typename TKey, typename TElement>
@@ -4480,7 +4480,7 @@ inline ::System::Collections::Generic::Dictionary_2<TKey, TElement>* System::Lin
                                                                             { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(),
                                                                               ::i2c::type_of<::System::Func_2<TSource, TKey>*>(), ::i2c::type_of<::System::Func_2<TSource, TElement>*>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TKey>(), ::i2c::class_of<TElement>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TKey>(), ::i2c::class_of<TElement>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::Dictionary_2<TKey, TElement>*>(nullptr, ___internal_method, source, keySelector, elementSelector);
 }
 template <typename TSource, typename TKey, typename TElement>
@@ -4494,7 +4494,7 @@ System::Linq::Enumerable::ToDictionary(::System::Collections::Generic::IEnumerab
                                                 { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<::System::Func_2<TSource, TKey>*>(),
                                                   ::i2c::type_of<::System::Func_2<TSource, TElement>*>(), ::i2c::type_of<::System::Collections::Generic::IEqualityComparer_1<TKey>*>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TKey>(), ::i2c::class_of<TElement>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TKey>(), ::i2c::class_of<TElement>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::Dictionary_2<TKey, TElement>*>(nullptr, ___internal_method, source, keySelector, elementSelector, comparer);
 }
 template <typename TSource>
@@ -4503,7 +4503,7 @@ inline ::System::Collections::Generic::IEnumerable_1<TSource>* System::Linq::Enu
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(),
                           { "DefaultIfEmpty", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<TSource>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TSource>*>(nullptr, ___internal_method, source, defaultValue);
 }
 template <typename TSource>
@@ -4512,41 +4512,41 @@ inline ::System::Collections::Generic::IEnumerable_1<TSource>* System::Linq::Enu
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(),
                           { "DefaultIfEmptyIterator", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<TSource>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TSource>*>(nullptr, ___internal_method, source, defaultValue);
 }
 template <typename TResult> inline ::System::Collections::Generic::IEnumerable_1<TResult>* System::Linq::Enumerable::OfType(::System::Collections::IEnumerable* source) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(), { "OfType", { ::i2c::class_of<TResult>() }, { ::i2c::type_of<::System::Collections::IEnumerable*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TResult>*>(nullptr, ___internal_method, source);
 }
 template <typename TResult> inline ::System::Collections::Generic::IEnumerable_1<TResult>* System::Linq::Enumerable::OfTypeIterator(::System::Collections::IEnumerable* source) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(), { "OfTypeIterator", { ::i2c::class_of<TResult>() }, { ::i2c::type_of<::System::Collections::IEnumerable*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TResult>*>(nullptr, ___internal_method, source);
 }
 template <typename TResult> inline ::System::Collections::Generic::IEnumerable_1<TResult>* System::Linq::Enumerable::Cast(::System::Collections::IEnumerable* source) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(), { "Cast", { ::i2c::class_of<TResult>() }, { ::i2c::type_of<::System::Collections::IEnumerable*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TResult>*>(nullptr, ___internal_method, source);
 }
 template <typename TResult> inline ::System::Collections::Generic::IEnumerable_1<TResult>* System::Linq::Enumerable::CastIterator(::System::Collections::IEnumerable* source) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(), { "CastIterator", { ::i2c::class_of<TResult>() }, { ::i2c::type_of<::System::Collections::IEnumerable*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TResult>*>(nullptr, ___internal_method, source);
 }
 template <typename TSource> inline TSource System::Linq::Enumerable::First(::System::Collections::Generic::IEnumerable_1<TSource>* source) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(), { "First", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<TSource>(nullptr, ___internal_method, source);
 }
 template <typename TSource> inline TSource System::Linq::Enumerable::First(::System::Collections::Generic::IEnumerable_1<TSource>* source, ::System::Func_2<TSource, bool>* predicate) {
@@ -4555,14 +4555,14 @@ template <typename TSource> inline TSource System::Linq::Enumerable::First(::Sys
       (::i2c::find_method(
           ::i2c::class_of<::System::Linq::Enumerable*>(),
           { "First", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<::System::Func_2<TSource, bool>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<TSource>(nullptr, ___internal_method, source, predicate);
 }
 template <typename TSource> inline TSource System::Linq::Enumerable::FirstOrDefault(::System::Collections::Generic::IEnumerable_1<TSource>* source) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(),
                                                            { "FirstOrDefault", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<TSource>(nullptr, ___internal_method, source);
 }
 template <typename TSource> inline TSource System::Linq::Enumerable::FirstOrDefault(::System::Collections::Generic::IEnumerable_1<TSource>* source, ::System::Func_2<TSource, bool>* predicate) {
@@ -4571,21 +4571,21 @@ template <typename TSource> inline TSource System::Linq::Enumerable::FirstOrDefa
       (::i2c::find_method(
           ::i2c::class_of<::System::Linq::Enumerable*>(),
           { "FirstOrDefault", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<::System::Func_2<TSource, bool>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<TSource>(nullptr, ___internal_method, source, predicate);
 }
 template <typename TSource> inline TSource System::Linq::Enumerable::Last(::System::Collections::Generic::IEnumerable_1<TSource>* source) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(), { "Last", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<TSource>(nullptr, ___internal_method, source);
 }
 template <typename TSource> inline TSource System::Linq::Enumerable::LastOrDefault(::System::Collections::Generic::IEnumerable_1<TSource>* source) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(),
                                                            { "LastOrDefault", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<TSource>(nullptr, ___internal_method, source);
 }
 template <typename TSource> inline TSource System::Linq::Enumerable::LastOrDefault(::System::Collections::Generic::IEnumerable_1<TSource>* source, ::System::Func_2<TSource, bool>* predicate) {
@@ -4594,14 +4594,14 @@ template <typename TSource> inline TSource System::Linq::Enumerable::LastOrDefau
       (::i2c::find_method(
           ::i2c::class_of<::System::Linq::Enumerable*>(),
           { "LastOrDefault", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<::System::Func_2<TSource, bool>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<TSource>(nullptr, ___internal_method, source, predicate);
 }
 template <typename TSource> inline TSource System::Linq::Enumerable::Single(::System::Collections::Generic::IEnumerable_1<TSource>* source) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(),
                                                            { "Single", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<TSource>(nullptr, ___internal_method, source);
 }
 template <typename TSource> inline TSource System::Linq::Enumerable::Single(::System::Collections::Generic::IEnumerable_1<TSource>* source, ::System::Func_2<TSource, bool>* predicate) {
@@ -4610,14 +4610,14 @@ template <typename TSource> inline TSource System::Linq::Enumerable::Single(::Sy
       (::i2c::find_method(
           ::i2c::class_of<::System::Linq::Enumerable*>(),
           { "Single", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<::System::Func_2<TSource, bool>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<TSource>(nullptr, ___internal_method, source, predicate);
 }
 template <typename TSource> inline TSource System::Linq::Enumerable::SingleOrDefault(::System::Collections::Generic::IEnumerable_1<TSource>* source) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(),
                                                            { "SingleOrDefault", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<TSource>(nullptr, ___internal_method, source);
 }
 template <typename TSource> inline TSource System::Linq::Enumerable::SingleOrDefault(::System::Collections::Generic::IEnumerable_1<TSource>* source, ::System::Func_2<TSource, bool>* predicate) {
@@ -4626,7 +4626,7 @@ template <typename TSource> inline TSource System::Linq::Enumerable::SingleOrDef
       (::i2c::find_method(
           ::i2c::class_of<::System::Linq::Enumerable*>(),
           { "SingleOrDefault", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<::System::Func_2<TSource, bool>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<TSource>(nullptr, ___internal_method, source, predicate);
 }
 template <typename TSource> inline TSource System::Linq::Enumerable::ElementAt(::System::Collections::Generic::IEnumerable_1<TSource>* source, int32_t index) {
@@ -4634,7 +4634,7 @@ template <typename TSource> inline TSource System::Linq::Enumerable::ElementAt(:
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(),
                                        { "ElementAt", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<TSource>(nullptr, ___internal_method, source, index);
 }
 inline ::System::Collections::Generic::IEnumerable_1<int32_t>* System::Linq::Enumerable::Range(int32_t start, int32_t count) {
@@ -4649,14 +4649,14 @@ inline ::System::Collections::Generic::IEnumerable_1<int32_t>* System::Linq::Enu
 }
 template <typename TResult> inline ::System::Collections::Generic::IEnumerable_1<TResult>* System::Linq::Enumerable::Empty() {
   static auto* ___internal_method_base = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(), { "Empty", { ::i2c::class_of<TResult>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TResult>*>(nullptr, ___internal_method);
 }
 template <typename TSource> inline bool System::Linq::Enumerable::Any(::System::Collections::Generic::IEnumerable_1<TSource>* source) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(), { "Any", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, source);
 }
 template <typename TSource> inline bool System::Linq::Enumerable::Any(::System::Collections::Generic::IEnumerable_1<TSource>* source, ::System::Func_2<TSource, bool>* predicate) {
@@ -4665,7 +4665,7 @@ template <typename TSource> inline bool System::Linq::Enumerable::Any(::System::
                    (::i2c::find_method(
                        ::i2c::class_of<::System::Linq::Enumerable*>(),
                        { "Any", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<::System::Func_2<TSource, bool>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, source, predicate);
 }
 template <typename TSource> inline bool System::Linq::Enumerable::All(::System::Collections::Generic::IEnumerable_1<TSource>* source, ::System::Func_2<TSource, bool>* predicate) {
@@ -4674,14 +4674,14 @@ template <typename TSource> inline bool System::Linq::Enumerable::All(::System::
                    (::i2c::find_method(
                        ::i2c::class_of<::System::Linq::Enumerable*>(),
                        { "All", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<::System::Func_2<TSource, bool>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, source, predicate);
 }
 template <typename TSource> inline int32_t System::Linq::Enumerable::Count(::System::Collections::Generic::IEnumerable_1<TSource>* source) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(), { "Count", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, source);
 }
 template <typename TSource> inline int32_t System::Linq::Enumerable::Count(::System::Collections::Generic::IEnumerable_1<TSource>* source, ::System::Func_2<TSource, bool>* predicate) {
@@ -4690,7 +4690,7 @@ template <typename TSource> inline int32_t System::Linq::Enumerable::Count(::Sys
       (::i2c::find_method(
           ::i2c::class_of<::System::Linq::Enumerable*>(),
           { "Count", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<::System::Func_2<TSource, bool>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, source, predicate);
 }
 template <typename TSource> inline bool System::Linq::Enumerable::Contains(::System::Collections::Generic::IEnumerable_1<TSource>* source, TSource value) {
@@ -4698,7 +4698,7 @@ template <typename TSource> inline bool System::Linq::Enumerable::Contains(::Sys
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(),
                                        { "Contains", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<TSource>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, source, value);
 }
 template <typename TSource>
@@ -4708,7 +4708,7 @@ inline bool System::Linq::Enumerable::Contains(::System::Collections::Generic::I
                                                                                                 { ::i2c::class_of<TSource>() },
                                                                                                 { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<TSource>(),
                                                                                                   ::i2c::type_of<::System::Collections::Generic::IEqualityComparer_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, source, value, comparer);
 }
 template <typename TSource, typename TAccumulate>
@@ -4719,7 +4719,7 @@ inline TAccumulate System::Linq::Enumerable::Aggregate(::System::Collections::Ge
                                                                                          { ::i2c::class_of<TSource>(), ::i2c::class_of<TAccumulate>() },
                                                                                          { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<TAccumulate>(),
                                                                                            ::i2c::type_of<::System::Func_3<TAccumulate, TSource, TAccumulate>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TAccumulate>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TAccumulate>() }));
   return ::cordl_internals::RunMethodRethrow<TAccumulate>(nullptr, ___internal_method, source, seed, func);
 }
 inline int32_t System::Linq::Enumerable::Sum(::System::Collections::Generic::IEnumerable_1<int32_t>* source) {
@@ -4738,7 +4738,7 @@ template <typename TSource> inline int32_t System::Linq::Enumerable::Sum(::Syste
       (::i2c::find_method(
           ::i2c::class_of<::System::Linq::Enumerable*>(),
           { "Sum", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<::System::Func_2<TSource, int32_t>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, source, selector);
 }
 inline int32_t System::Linq::Enumerable::Min(::System::Collections::Generic::IEnumerable_1<int32_t>* source) {
@@ -4755,7 +4755,7 @@ template <typename TSource> inline TSource System::Linq::Enumerable::Min(::Syste
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(), { "Min", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<TSource>(nullptr, ___internal_method, source);
 }
 template <typename TSource, typename TResult>
@@ -4765,7 +4765,7 @@ inline TResult System::Linq::Enumerable::Min(::System::Collections::Generic::IEn
                                                            { "Min",
                                                              { ::i2c::class_of<TSource>(), ::i2c::class_of<TResult>() },
                                                              { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<::System::Func_2<TSource, TResult>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TResult>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TResult>() }));
   return ::cordl_internals::RunMethodRethrow<TResult>(nullptr, ___internal_method, source, selector);
 }
 inline int32_t System::Linq::Enumerable::Max(::System::Collections::Generic::IEnumerable_1<int32_t>* source) {
@@ -4782,7 +4782,7 @@ template <typename TSource> inline TSource System::Linq::Enumerable::Max(::Syste
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(), { "Max", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<TSource>(nullptr, ___internal_method, source);
 }
 template <typename TSource> inline int32_t System::Linq::Enumerable::Max(::System::Collections::Generic::IEnumerable_1<TSource>* source, ::System::Func_2<TSource, int32_t>* selector) {
@@ -4791,7 +4791,7 @@ template <typename TSource> inline int32_t System::Linq::Enumerable::Max(::Syste
       (::i2c::find_method(
           ::i2c::class_of<::System::Linq::Enumerable*>(),
           { "Max", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<::System::Func_2<TSource, int32_t>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, source, selector);
 }
 template <typename TSource, typename TResult>
@@ -4801,7 +4801,7 @@ inline TResult System::Linq::Enumerable::Max(::System::Collections::Generic::IEn
                                                            { "Max",
                                                              { ::i2c::class_of<TSource>(), ::i2c::class_of<TResult>() },
                                                              { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(), ::i2c::type_of<::System::Func_2<TSource, TResult>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TResult>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>(), ::i2c::class_of<TResult>() }));
   return ::cordl_internals::RunMethodRethrow<TResult>(nullptr, ___internal_method, source, selector);
 }
 inline double_t System::Linq::Enumerable::Average(::System::Collections::Generic::IEnumerable_1<int32_t>* source) {
@@ -4813,7 +4813,7 @@ template <typename TSource> inline ::System::Collections::Generic::HashSet_1<TSo
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Enumerable*>(),
                                                            { "ToHashSet", { ::i2c::class_of<TSource>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::HashSet_1<TSource>*>(nullptr, ___internal_method, source);
 }
 template <typename TSource>
@@ -4824,7 +4824,7 @@ inline ::System::Collections::Generic::HashSet_1<TSource>* System::Linq::Enumera
                                                                                                              { ::i2c::class_of<TSource>() },
                                                                                                              { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TSource>*>(),
                                                                                                                ::i2c::type_of<::System::Collections::Generic::IEqualityComparer_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::HashSet_1<TSource>*>(nullptr, ___internal_method, source, comparer);
 }
 // Ctor Parameters []

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/String.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -241,393 +241,393 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::StringW>"
   constexpr operator ::System::IEquatable_1<::StringW>*() noexcept;
 
-  /// @brief Method ArrayContains, addr 0x5f250f8, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method ArrayContains, addr 0x5f0c364, size 0x6c, virtual false, abstract: false, final false
   static inline bool ArrayContains(char16_t searchChar, ::ArrayW<char16_t> anyOf);
 
-  /// @brief Method CheckStringComparison, addr 0x5f1cb00, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method CheckStringComparison, addr 0x5f03d6c, size 0x20, virtual false, abstract: false, final false
   static inline void CheckStringComparison(::System::StringComparison comparisonType);
 
-  /// @brief Method Clone, addr 0x5f1eba4, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Clone, addr 0x5f05e10, size 0x4, virtual true, abstract: false, final true
   inline ::System::Object* Clone();
 
-  /// @brief Method Compare, addr 0x5f1cbc8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Compare, addr 0x5f03e34, size 0x8, virtual false, abstract: false, final false
   static inline int32_t Compare(::StringW strA, int32_t indexA, ::StringW strB, int32_t indexB, int32_t length);
 
-  /// @brief Method Compare, addr 0x5f1cd08, size 0x428, virtual false, abstract: false, final false
+  /// @brief Method Compare, addr 0x5f03f74, size 0x428, virtual false, abstract: false, final false
   static inline int32_t Compare(::StringW strA, int32_t indexA, ::StringW strB, int32_t indexB, int32_t length, ::System::StringComparison comparisonType);
 
-  /// @brief Method Compare, addr 0x5f1cbd0, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method Compare, addr 0x5f03e3c, size 0x138, virtual false, abstract: false, final false
   static inline int32_t Compare(::StringW strA, int32_t indexA, ::StringW strB, int32_t indexB, int32_t length, bool ignoreCase);
 
-  /// @brief Method Compare, addr 0x5f1c854, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Compare, addr 0x5f03ac0, size 0x8, virtual false, abstract: false, final false
   static inline int32_t Compare(::StringW strA, ::StringW strB);
 
-  /// @brief Method Compare, addr 0x5f1c85c, size 0x29c, virtual false, abstract: false, final false
+  /// @brief Method Compare, addr 0x5f03ac8, size 0x29c, virtual false, abstract: false, final false
   static inline int32_t Compare(::StringW strA, ::StringW strB, ::System::StringComparison comparisonType);
 
-  /// @brief Method Compare, addr 0x5f1cb20, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method Compare, addr 0x5f03d8c, size 0x98, virtual false, abstract: false, final false
   static inline int32_t Compare(::StringW strA, ::StringW strB, ::System::Globalization::CultureInfo* culture, ::System::Globalization::CompareOptions options);
 
-  /// @brief Method Compare, addr 0x5f1caf8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Compare, addr 0x5f03d64, size 0x8, virtual false, abstract: false, final false
   static inline int32_t Compare(::StringW strA, ::StringW strB, bool ignoreCase);
 
-  /// @brief Method Compare, addr 0x5f1cbb8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Compare, addr 0x5f03e24, size 0x10, virtual false, abstract: false, final false
   static inline int32_t Compare(::StringW strA, ::StringW strB, bool ignoreCase, ::System::Globalization::CultureInfo* culture);
 
-  /// @brief Method CompareOrdinal, addr 0x5f1d1f8, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method CompareOrdinal, addr 0x5f04464, size 0x1e0, virtual false, abstract: false, final false
   static inline int32_t CompareOrdinal(::StringW strA, int32_t indexA, ::StringW strB, int32_t indexB, int32_t length);
 
-  /// @brief Method CompareOrdinal, addr 0x5f1d130, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method CompareOrdinal, addr 0x5f0439c, size 0x44, virtual false, abstract: false, final false
   static inline int32_t CompareOrdinal(::StringW strA, ::StringW strB);
 
-  /// @brief Method CompareOrdinal, addr 0x5f1d174, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method CompareOrdinal, addr 0x5f043e0, size 0x84, virtual false, abstract: false, final false
   static inline int32_t CompareOrdinal(::System::ReadOnlySpan_1<char16_t> strA, ::System::ReadOnlySpan_1<char16_t> strB);
 
-  /// @brief Method CompareOrdinalHelper, addr 0x5f1c684, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method CompareOrdinalHelper, addr 0x5f038f0, size 0x38, virtual false, abstract: false, final false
   static inline int32_t CompareOrdinalHelper(::StringW strA, int32_t indexA, int32_t countA, ::StringW strB, int32_t indexB, int32_t countB);
 
-  /// @brief Method CompareOrdinalHelper, addr 0x5f1c6bc, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method CompareOrdinalHelper, addr 0x5f03928, size 0x198, virtual false, abstract: false, final false
   static inline int32_t CompareOrdinalHelper(::StringW strA, ::StringW strB);
 
-  /// @brief Method CompareTo, addr 0x5f1d44c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method CompareTo, addr 0x5f046b8, size 0x8, virtual true, abstract: false, final true
   inline int32_t CompareTo(::StringW strB);
 
-  /// @brief Method CompareTo, addr 0x5f1d3d8, size 0x74, virtual true, abstract: false, final true
+  /// @brief Method CompareTo, addr 0x5f04644, size 0x74, virtual true, abstract: false, final true
   inline int32_t CompareTo(::System::Object* value);
 
-  /// @brief Method Concat, addr 0x5f1fab4, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method Concat, addr 0x5f06d20, size 0x80, virtual false, abstract: false, final false
   static inline ::StringW Concat(::System::Object* arg0, ::System::Object* arg1);
 
-  /// @brief Method Concat, addr 0x5f1fb34, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method Concat, addr 0x5f06da0, size 0xb8, virtual false, abstract: false, final false
   static inline ::StringW Concat(::System::Object* arg0, ::System::Object* arg1, ::System::Object* arg2);
 
-  /// @brief Method Concat, addr 0x5f1fcac, size 0x1fc, virtual false, abstract: false, final false
+  /// @brief Method Concat, addr 0x5f06f18, size 0x1fc, virtual false, abstract: false, final false
   static inline ::StringW Concat(/* [ParamArray] */ ::ArrayW<::System::Object*> args);
 
-  /// @brief Method Concat, addr 0x5f1544c, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method Concat, addr 0x5efc6b8, size 0x94, virtual false, abstract: false, final false
   static inline ::StringW Concat(::StringW str0, ::StringW str1);
 
-  /// @brief Method Concat, addr 0x5f1fbec, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method Concat, addr 0x5f06e58, size 0xc0, virtual false, abstract: false, final false
   static inline ::StringW Concat(::StringW str0, ::StringW str1, ::StringW str2);
 
-  /// @brief Method Concat, addr 0x5f20364, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method Concat, addr 0x5f075d0, size 0x108, virtual false, abstract: false, final false
   static inline ::StringW Concat(::StringW str0, ::StringW str1, ::StringW str2, ::StringW str3);
 
-  /// @brief Method Concat, addr 0x5f2046c, size 0x200, virtual false, abstract: false, final false
+  /// @brief Method Concat, addr 0x5f076d8, size 0x200, virtual false, abstract: false, final false
   static inline ::StringW Concat(/* [ParamArray] */ ::ArrayW<::StringW> values);
 
-  /// @brief Method Concat, addr 0x5f1fea8, size 0x4bc, virtual false, abstract: false, final false
+  /// @brief Method Concat, addr 0x5f07114, size 0x4bc, virtual false, abstract: false, final false
   static inline ::StringW Concat(::System::Collections::Generic::IEnumerable_1<::StringW>* values);
 
-  /// @brief Method Contains, addr 0x5f24930, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x5f0bb9c, size 0x24, virtual false, abstract: false, final false
   inline bool Contains(::StringW value);
 
-  /// @brief Method Contains, addr 0x5f24964, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x5f0bbd0, size 0x24, virtual false, abstract: false, final false
   inline bool Contains(::StringW value, ::System::StringComparison comparisonType);
 
-  /// @brief Method Contains, addr 0x5f24988, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x5f0bbf4, size 0x24, virtual false, abstract: false, final false
   inline bool Contains(char16_t value);
 
-  /// @brief Method Contains, addr 0x5f249bc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x5f0bc28, size 0x18, virtual false, abstract: false, final false
   inline bool Contains(char16_t value, ::System::StringComparison comparisonType);
 
-  /// @brief Method Copy, addr 0x5f1eba8, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method Copy, addr 0x5f05e14, size 0xb0, virtual false, abstract: false, final false
   static inline ::StringW Copy(::StringW str);
 
-  /// @brief Method CopyTo, addr 0x5f1ec58, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method CopyTo, addr 0x5f05ec4, size 0x1a8, virtual false, abstract: false, final false
   inline void CopyTo(int32_t sourceIndex, ::ArrayW<char16_t> destination, int32_t destinationIndex, int32_t count);
 
   /// @brief Method Create, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename TState> static inline ::StringW Create(int32_t length, TState state, ::System::Buffers::SpanAction_2<char16_t, TState>* action);
 
-  /// @brief Method CreateFromChar, addr 0x5f1f05c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method CreateFromChar, addr 0x5f062c8, size 0x24, virtual false, abstract: false, final false
   static inline ::StringW CreateFromChar(char16_t c);
 
-  /// @brief Method CreateString, addr 0x5f262dc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method CreateString, addr 0x5f0d548, size 0xc, virtual false, abstract: false, final false
   inline ::StringW CreateString(char16_t c, int32_t count);
 
-  /// @brief Method CreateString, addr 0x5f1c648, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method CreateString, addr 0x5f038b4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW CreateString(::ArrayW<char16_t> val);
 
-  /// @brief Method CreateString, addr 0x5f262cc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method CreateString, addr 0x5f0d538, size 0x10, virtual false, abstract: false, final false
   inline ::StringW CreateString(::ArrayW<char16_t> val, int32_t startIndex, int32_t length);
 
-  /// @brief Method CreateString, addr 0x5f262fc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method CreateString, addr 0x5f0d568, size 0xc, virtual false, abstract: false, final false
   inline ::StringW CreateString(::System::ReadOnlySpan_1<char16_t> value);
 
-  /// @brief Method CreateString, addr 0x5f262bc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method CreateString, addr 0x5f0d528, size 0x10, virtual false, abstract: false, final false
   inline ::StringW CreateString(char16_t* value, int32_t startIndex, int32_t length);
 
-  /// @brief Method CreateString, addr 0x5f1e978, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method CreateString, addr 0x5f05be4, size 0x10, virtual false, abstract: false, final false
   inline ::StringW CreateString(int8_t* value, int32_t startIndex, int32_t length);
 
-  /// @brief Method CreateString, addr 0x5f262e8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method CreateString, addr 0x5f0d554, size 0x14, virtual false, abstract: false, final false
   inline ::StringW CreateString(int8_t* value, int32_t startIndex, int32_t length, ::System::Text::Encoding* enc);
 
-  /// @brief Method CreateStringForSByteConstructor, addr 0x5f1e760, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method CreateStringForSByteConstructor, addr 0x5f059cc, size 0x58, virtual false, abstract: false, final false
   static inline ::StringW CreateStringForSByteConstructor(uint8_t* pb, int32_t numBytes);
 
-  /// @brief Method CreateStringFromEncoding, addr 0x5f1efb8, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method CreateStringFromEncoding, addr 0x5f06224, size 0xa4, virtual false, abstract: false, final false
   static inline ::StringW CreateStringFromEncoding(uint8_t* bytes, int32_t byteLength, ::System::Text::Encoding* encoding);
 
-  /// @brief Method CreateTrimmedString, addr 0x5f24900, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method CreateTrimmedString, addr 0x5f0bb6c, size 0x30, virtual false, abstract: false, final false
   inline ::StringW CreateTrimmedString(int32_t start, int32_t end);
 
-  /// @brief Method Ctor, addr 0x5f1e990, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method Ctor, addr 0x5f05bfc, size 0xf0, virtual false, abstract: false, final false
   static inline ::StringW Ctor(char16_t c, int32_t count);
 
-  /// @brief Method Ctor, addr 0x5f1e4ac, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method Ctor, addr 0x5f05718, size 0x170, virtual false, abstract: false, final false
   static inline ::StringW Ctor(char16_t* ptr, int32_t startIndex, int32_t length);
 
-  /// @brief Method Ctor, addr 0x5f1e248, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method Ctor, addr 0x5f054b4, size 0x88, virtual false, abstract: false, final false
   static inline ::StringW Ctor(::ArrayW<char16_t> value);
 
-  /// @brief Method Ctor, addr 0x5f1e2fc, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method Ctor, addr 0x5f05568, size 0x1a8, virtual false, abstract: false, final false
   static inline ::StringW Ctor(::ArrayW<char16_t> value, int32_t startIndex, int32_t length);
 
-  /// @brief Method Ctor, addr 0x5f1ea88, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method Ctor, addr 0x5f05cf4, size 0xc4, virtual false, abstract: false, final false
   static inline ::StringW Ctor(::System::ReadOnlySpan_1<char16_t> value);
 
-  /// @brief Method Ctor, addr 0x5f1e624, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method Ctor, addr 0x5f05890, size 0x13c, virtual false, abstract: false, final false
   static inline ::StringW Ctor(int8_t* value, int32_t startIndex, int32_t length);
 
-  /// @brief Method Ctor, addr 0x5f1e7c0, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method Ctor, addr 0x5f05a2c, size 0x1b8, virtual false, abstract: false, final false
   static inline ::StringW Ctor(int8_t* value, int32_t startIndex, int32_t length, ::System::Text::Encoding* enc);
 
-  /// @brief Method EndsWith, addr 0x5f1d454, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method EndsWith, addr 0x5f046c0, size 0x8, virtual false, abstract: false, final false
   inline bool EndsWith(::StringW value);
 
-  /// @brief Method EndsWith, addr 0x5f1d45c, size 0x2c4, virtual false, abstract: false, final false
+  /// @brief Method EndsWith, addr 0x5f046c8, size 0x2c4, virtual false, abstract: false, final false
   inline bool EndsWith(::StringW value, ::System::StringComparison comparisonType);
 
-  /// @brief Method EndsWith, addr 0x5f1d720, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method EndsWith, addr 0x5f0498c, size 0x3c, virtual false, abstract: false, final false
   inline bool EndsWith(char16_t value);
 
-  /// @brief Method Equals, addr 0x5f1da80, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method Equals, addr 0x5f04cec, size 0x4c, virtual false, abstract: false, final false
   static inline bool Equals(::StringW a, ::StringW b);
 
-  /// @brief Method Equals, addr 0x5f1dacc, size 0x294, virtual false, abstract: false, final false
+  /// @brief Method Equals, addr 0x5f04d38, size 0x294, virtual false, abstract: false, final false
   static inline bool Equals(::StringW a, ::StringW b, ::System::StringComparison comparisonType);
 
-  /// @brief Method Equals, addr 0x5f1d75c, size 0x54, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x5f049c8, size 0x54, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x5f1d7b0, size 0x40, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x5f04a1c, size 0x40, virtual true, abstract: false, final true
   inline bool Equals(::StringW value);
 
-  /// @brief Method Equals, addr 0x5f1d7f0, size 0x290, virtual false, abstract: false, final false
+  /// @brief Method Equals, addr 0x5f04a5c, size 0x290, virtual false, abstract: false, final false
   inline bool Equals(::StringW value, ::System::StringComparison comparisonType);
 
-  /// @brief Method EqualsHelper, addr 0x5f1c650, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method EqualsHelper, addr 0x5f038bc, size 0x2c, virtual false, abstract: false, final false
   static inline bool EqualsHelper(::StringW strA, ::StringW strB);
 
-  /// @brief Method FastAllocateString, addr 0x5f1e2d0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method FastAllocateString, addr 0x5f0553c, size 0x4, virtual false, abstract: false, final false
   static inline ::StringW FastAllocateString(int32_t length);
 
-  /// @brief Method FillStringChecked, addr 0x5f1fa24, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method FillStringChecked, addr 0x5f06c90, size 0x90, virtual false, abstract: false, final false
   static inline void FillStringChecked(::StringW dest, int32_t destPos, ::StringW src);
 
-  /// @brief Method Format, addr 0x5f15fec, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Format, addr 0x5efd258, size 0x3c, virtual false, abstract: false, final false
   static inline ::StringW Format(::StringW format, ::System::Object* arg0);
 
-  /// @brief Method Format, addr 0x5f2076c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Format, addr 0x5f079d8, size 0x3c, virtual false, abstract: false, final false
   static inline ::StringW Format(::StringW format, ::System::Object* arg0, ::System::Object* arg1);
 
-  /// @brief Method Format, addr 0x5f207a8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Format, addr 0x5f07a14, size 0x3c, virtual false, abstract: false, final false
   static inline ::StringW Format(::StringW format, ::System::Object* arg0, ::System::Object* arg1, ::System::Object* arg2);
 
-  /// @brief Method Format, addr 0x5f207e4, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method Format, addr 0x5f07a50, size 0xcc, virtual false, abstract: false, final false
   static inline ::StringW Format(::StringW format, /* [ParamArray] */ ::ArrayW<::System::Object*> args);
 
-  /// @brief Method Format, addr 0x5f208b0, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method Format, addr 0x5f07b1c, size 0x4c, virtual false, abstract: false, final false
   static inline ::StringW Format(::System::IFormatProvider* provider, ::StringW format, ::System::Object* arg0);
 
-  /// @brief Method Format, addr 0x5f208fc, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method Format, addr 0x5f07b68, size 0x50, virtual false, abstract: false, final false
   static inline ::StringW Format(::System::IFormatProvider* provider, ::StringW format, ::System::Object* arg0, ::System::Object* arg1);
 
-  /// @brief Method Format, addr 0x5f2094c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Format, addr 0x5f07bb8, size 0x54, virtual false, abstract: false, final false
   static inline ::StringW Format(::System::IFormatProvider* provider, ::StringW format, ::System::Object* arg0, ::System::Object* arg1, ::System::Object* arg2);
 
-  /// @brief Method Format, addr 0x5f209a0, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method Format, addr 0x5f07c0c, size 0xc0, virtual false, abstract: false, final false
   static inline ::StringW Format(::System::IFormatProvider* provider, ::StringW format, /* [ParamArray] */ ::ArrayW<::System::Object*> args);
 
-  /// @brief Method FormatHelper, addr 0x5f2066c, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method FormatHelper, addr 0x5f078d8, size 0x100, virtual false, abstract: false, final false
   static inline ::StringW FormatHelper(::System::IFormatProvider* provider, ::StringW format, ::System::ParamsArray args);
 
-  /// @brief Method GetHashCode, addr 0x5f1dd7c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x5f04fe8, size 0x4, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetLegacyNonRandomizedHashCode, addr 0x5f1dd80, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method GetLegacyNonRandomizedHashCode, addr 0x5f04fec, size 0x50, virtual false, abstract: false, final false
   inline int32_t GetLegacyNonRandomizedHashCode();
 
-  /// @brief Method GetRawStringData, addr 0x5f1c67c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetRawStringData, addr 0x5f038e8, size 0x8, virtual false, abstract: false, final false
   inline ::by_ref<char16_t> GetRawStringData();
 
-  /// @brief Method GetTypeCode, addr 0x5f1f234, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method GetTypeCode, addr 0x5f064a0, size 0x8, virtual true, abstract: false, final true
   inline ::System::TypeCode GetTypeCode();
 
-  /// @brief Method IndexOf, addr 0x5f25184, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method IndexOf, addr 0x5f0c3f0, size 0x10, virtual false, abstract: false, final false
   inline int32_t IndexOf(::StringW value);
 
-  /// @brief Method IndexOf, addr 0x5f24954, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method IndexOf, addr 0x5f0bbc0, size 0x10, virtual false, abstract: false, final false
   inline int32_t IndexOf(::StringW value, ::System::StringComparison comparisonType);
 
-  /// @brief Method IndexOf, addr 0x5f25194, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method IndexOf, addr 0x5f0c400, size 0x10, virtual false, abstract: false, final false
   inline int32_t IndexOf(::StringW value, int32_t startIndex);
 
-  /// @brief Method IndexOf, addr 0x5f251a4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method IndexOf, addr 0x5f0c410, size 0x10, virtual false, abstract: false, final false
   inline int32_t IndexOf(::StringW value, int32_t startIndex, ::System::StringComparison comparisonType);
 
-  /// @brief Method IndexOf, addr 0x5f251b4, size 0x350, virtual false, abstract: false, final false
+  /// @brief Method IndexOf, addr 0x5f0c420, size 0x350, virtual false, abstract: false, final false
   inline int32_t IndexOf(::StringW value, int32_t startIndex, int32_t count, ::System::StringComparison comparisonType);
 
-  /// @brief Method IndexOf, addr 0x5f249ac, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method IndexOf, addr 0x5f0bc18, size 0x10, virtual false, abstract: false, final false
   inline int32_t IndexOf(char16_t value);
 
-  /// @brief Method IndexOf, addr 0x5f249d4, size 0x240, virtual false, abstract: false, final false
+  /// @brief Method IndexOf, addr 0x5f0bc40, size 0x240, virtual false, abstract: false, final false
   inline int32_t IndexOf(char16_t value, ::System::StringComparison comparisonType);
 
-  /// @brief Method IndexOf, addr 0x5f24c14, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method IndexOf, addr 0x5f0be80, size 0xc, virtual false, abstract: false, final false
   inline int32_t IndexOf(char16_t value, int32_t startIndex);
 
-  /// @brief Method IndexOf, addr 0x5f24c20, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method IndexOf, addr 0x5f0be8c, size 0xd8, virtual false, abstract: false, final false
   inline int32_t IndexOf(char16_t value, int32_t startIndex, int32_t count);
 
-  /// @brief Method IndexOfAny, addr 0x5f24cf8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method IndexOfAny, addr 0x5f0bf64, size 0xc, virtual false, abstract: false, final false
   inline int32_t IndexOfAny(::ArrayW<char16_t> anyOf);
 
-  /// @brief Method IndexOfAny, addr 0x5f24ed0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method IndexOfAny, addr 0x5f0c13c, size 0xc, virtual false, abstract: false, final false
   inline int32_t IndexOfAny(::ArrayW<char16_t> anyOf, int32_t startIndex);
 
-  /// @brief Method IndexOfAny, addr 0x5f24d04, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method IndexOfAny, addr 0x5f0bf70, size 0x1cc, virtual false, abstract: false, final false
   inline int32_t IndexOfAny(::ArrayW<char16_t> anyOf, int32_t startIndex, int32_t count);
 
-  /// @brief Method IndexOfAny, addr 0x5f24edc, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method IndexOfAny, addr 0x5f0c148, size 0x8c, virtual false, abstract: false, final false
   inline int32_t IndexOfAny(char16_t value1, char16_t value2, int32_t startIndex, int32_t count);
 
-  /// @brief Method IndexOfAny, addr 0x5f24f68, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method IndexOfAny, addr 0x5f0c1d4, size 0x64, virtual false, abstract: false, final false
   inline int32_t IndexOfAny(char16_t value1, char16_t value2, char16_t value3, int32_t startIndex, int32_t count);
 
-  /// @brief Method IndexOfCharArray, addr 0x5f24fcc, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method IndexOfCharArray, addr 0x5f0c238, size 0x12c, virtual false, abstract: false, final false
   inline int32_t IndexOfCharArray(::ArrayW<char16_t> anyOf, int32_t startIndex, int32_t count);
 
-  /// @brief Method IndexOfUnchecked, addr 0x5f25c50, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method IndexOfUnchecked, addr 0x5f0cebc, size 0xdc, virtual false, abstract: false, final false
   inline int32_t IndexOfUnchecked(::StringW value, int32_t startIndex, int32_t count);
 
-  /// @brief Method IndexOfUncheckedIgnoreCase, addr 0x5f25d2c, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method IndexOfUncheckedIgnoreCase, addr 0x5f0cf98, size 0x1c4, virtual false, abstract: false, final false
   inline int32_t IndexOfUncheckedIgnoreCase(::StringW value, int32_t startIndex, int32_t count);
 
-  /// @brief Method InitializeProbabilisticMap, addr 0x5f24170, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method InitializeProbabilisticMap, addr 0x5f0b3dc, size 0xe0, virtual false, abstract: false, final false
   static inline void InitializeProbabilisticMap(uint32_t* charMap, ::System::ReadOnlySpan_1<char16_t> anyOf);
 
-  /// @brief Method Insert, addr 0x5f20a60, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method Insert, addr 0x5f07ccc, size 0x1ac, virtual false, abstract: false, final false
   inline ::StringW Insert(int32_t startIndex, ::StringW value);
 
-  /// @brief Method Intern, addr 0x5f26308, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Intern, addr 0x5f0d574, size 0x54, virtual false, abstract: false, final false
   static inline ::StringW Intern(::StringW str);
 
-  /// @brief Method InternalIntern, addr 0x5f26194, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method InternalIntern, addr 0x5f0d400, size 0x4, virtual false, abstract: false, final false
   static inline ::StringW InternalIntern(::StringW str);
 
-  /// @brief Method InternalIsInterned, addr 0x5f26190, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method InternalIsInterned, addr 0x5f0d3fc, size 0x4, virtual false, abstract: false, final false
   static inline ::StringW InternalIsInterned(::StringW str);
 
-  /// @brief Method InternalSubString, addr 0x5f24268, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method InternalSubString, addr 0x5f0b4d4, size 0x74, virtual false, abstract: false, final false
   inline ::StringW InternalSubString(int32_t startIndex, int32_t length);
 
-  /// @brief Method IsCharBitSet, addr 0x5f24250, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method IsCharBitSet, addr 0x5f0b4bc, size 0x18, virtual false, abstract: false, final false
   static inline bool IsCharBitSet(uint32_t* charMap, uint8_t value);
 
-  /// @brief Method IsInterned, addr 0x5f2635c, size 0x208, virtual false, abstract: false, final false
+  /// @brief Method IsInterned, addr 0x5f0d5c8, size 0x208, virtual false, abstract: false, final false
   static inline ::StringW IsInterned(::StringW str);
 
   /// [NonVersionable]
-  /// @brief Method IsNullOrEmpty, addr 0x5f1ef18, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method IsNullOrEmpty, addr 0x5f06184, size 0x1c, virtual false, abstract: false, final false
   static inline bool IsNullOrEmpty(::StringW value);
 
-  /// @brief Method IsNullOrWhiteSpace, addr 0x5f1ef34, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method IsNullOrWhiteSpace, addr 0x5f061a0, size 0x84, virtual false, abstract: false, final false
   static inline bool IsNullOrWhiteSpace(::StringW value);
 
-  /// @brief Method Join, addr 0x5f210d0, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method Join, addr 0x5f0833c, size 0x38, virtual false, abstract: false, final false
   static inline ::StringW Join(::StringW separator, ::ArrayW<::StringW> value, int32_t startIndex, int32_t count);
 
-  /// @brief Method Join, addr 0x5f21074, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Join, addr 0x5f082e0, size 0x5c, virtual false, abstract: false, final false
   static inline ::StringW Join(::StringW separator, /* [ParamArray] */ ::ArrayW<::StringW> value);
 
-  /// @brief Method Join, addr 0x5f21108, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method Join, addr 0x5f08374, size 0x30, virtual false, abstract: false, final false
   static inline ::StringW Join(::StringW separator, /* [ParamArray] */ ::ArrayW<::System::Object*> values);
 
-  /// @brief Method Join, addr 0x5f212c8, size 0x4d4, virtual false, abstract: false, final false
+  /// @brief Method Join, addr 0x5f08534, size 0x4d4, virtual false, abstract: false, final false
   static inline ::StringW Join(::StringW separator, ::System::Collections::Generic::IEnumerable_1<::StringW>* values);
 
   /// @brief Method Join, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> static inline ::StringW Join(::StringW separator, ::System::Collections::Generic::IEnumerable_1<T>* values);
 
-  /// @brief Method Join, addr 0x5f20c88, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Join, addr 0x5f07ef4, size 0x28, virtual false, abstract: false, final false
   static inline ::StringW Join(char16_t separator, ::ArrayW<::StringW> value, int32_t startIndex, int32_t count);
 
-  /// @brief Method Join, addr 0x5f20c0c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Join, addr 0x5f07e78, size 0x7c, virtual false, abstract: false, final false
   static inline ::StringW Join(char16_t separator, /* [ParamArray] */ ::ArrayW<::StringW> value);
 
   /// @brief Method Join, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> static inline ::StringW Join(char16_t separator, ::System::Collections::Generic::IEnumerable_1<T>* values);
 
-  /// @brief Method JoinCore, addr 0x5f20cb0, size 0x3c4, virtual false, abstract: false, final false
+  /// @brief Method JoinCore, addr 0x5f07f1c, size 0x3c4, virtual false, abstract: false, final false
   static inline ::StringW JoinCore(char16_t* separator, int32_t separatorLength, ::ArrayW<::StringW> value, int32_t startIndex, int32_t count);
 
-  /// @brief Method JoinCore, addr 0x5f21138, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method JoinCore, addr 0x5f083a4, size 0x190, virtual false, abstract: false, final false
   static inline ::StringW JoinCore(char16_t* separator, int32_t separatorLength, ::ArrayW<::System::Object*> values);
 
   /// @brief Method JoinCore, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> static inline ::StringW JoinCore(char16_t* separator, int32_t separatorLength, ::System::Collections::Generic::IEnumerable_1<T>* values);
 
-  /// @brief Method LastIndexOf, addr 0x5f25878, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method LastIndexOf, addr 0x5f0cae4, size 0x10, virtual false, abstract: false, final false
   inline int32_t LastIndexOf(::StringW value);
 
-  /// @brief Method LastIndexOf, addr 0x5f25c2c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method LastIndexOf, addr 0x5f0ce98, size 0x10, virtual false, abstract: false, final false
   inline int32_t LastIndexOf(::StringW value, ::System::StringComparison comparisonType);
 
-  /// @brief Method LastIndexOf, addr 0x5f25c3c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method LastIndexOf, addr 0x5f0cea8, size 0xc, virtual false, abstract: false, final false
   inline int32_t LastIndexOf(::StringW value, int32_t startIndex, ::System::StringComparison comparisonType);
 
-  /// @brief Method LastIndexOf, addr 0x5f25888, size 0x3a4, virtual false, abstract: false, final false
+  /// @brief Method LastIndexOf, addr 0x5f0caf4, size 0x3a4, virtual false, abstract: false, final false
   inline int32_t LastIndexOf(::StringW value, int32_t startIndex, int32_t count, ::System::StringComparison comparisonType);
 
-  /// @brief Method LastIndexOf, addr 0x5f25504, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method LastIndexOf, addr 0x5f0c770, size 0x10, virtual false, abstract: false, final false
   inline int32_t LastIndexOf(char16_t value);
 
-  /// @brief Method LastIndexOf, addr 0x5f25514, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method LastIndexOf, addr 0x5f0c780, size 0x8, virtual false, abstract: false, final false
   inline int32_t LastIndexOf(char16_t value, int32_t startIndex);
 
-  /// @brief Method LastIndexOf, addr 0x5f2551c, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method LastIndexOf, addr 0x5f0c788, size 0xe4, virtual false, abstract: false, final false
   inline int32_t LastIndexOf(char16_t value, int32_t startIndex, int32_t count);
 
-  /// @brief Method LastIndexOfAny, addr 0x5f25600, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method LastIndexOfAny, addr 0x5f0c86c, size 0xc, virtual false, abstract: false, final false
   inline int32_t LastIndexOfAny(::ArrayW<char16_t> anyOf);
 
-  /// @brief Method LastIndexOfAny, addr 0x5f25744, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method LastIndexOfAny, addr 0x5f0c9b0, size 0x8, virtual false, abstract: false, final false
   inline int32_t LastIndexOfAny(::ArrayW<char16_t> anyOf, int32_t startIndex);
 
-  /// @brief Method LastIndexOfAny, addr 0x5f2560c, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method LastIndexOfAny, addr 0x5f0c878, size 0x138, virtual false, abstract: false, final false
   inline int32_t LastIndexOfAny(::ArrayW<char16_t> anyOf, int32_t startIndex, int32_t count);
 
-  /// @brief Method LastIndexOfCharArray, addr 0x5f2574c, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method LastIndexOfCharArray, addr 0x5f0c9b8, size 0x12c, virtual false, abstract: false, final false
   inline int32_t LastIndexOfCharArray(::ArrayW<char16_t> anyOf, int32_t startIndex, int32_t count);
 
-  /// @brief Method LastIndexOfUnchecked, addr 0x5f25ef0, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method LastIndexOfUnchecked, addr 0x5f0d15c, size 0xb8, virtual false, abstract: false, final false
   inline int32_t LastIndexOfUnchecked(::StringW value, int32_t startIndex, int32_t count);
 
-  /// @brief Method LastIndexOfUncheckedIgnoreCase, addr 0x5f25fa8, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method LastIndexOfUncheckedIgnoreCase, addr 0x5f0d214, size 0x198, virtual false, abstract: false, final false
   inline int32_t LastIndexOfUncheckedIgnoreCase(::StringW value, int32_t startIndex, int32_t count);
 
-  /// @brief Method MakeSeparatorList, addr 0x5f23ef4, size 0x270, virtual false, abstract: false, final false
+  /// @brief Method MakeSeparatorList, addr 0x5f0b160, size 0x270, virtual false, abstract: false, final false
   inline void MakeSeparatorList(::StringW separator, ::by_ref<::System::Collections::Generic::ValueListBuilder_1<int32_t>> sepListBuilder);
 
-  /// @brief Method MakeSeparatorList, addr 0x5f23bb4, size 0x340, virtual false, abstract: false, final false
+  /// @brief Method MakeSeparatorList, addr 0x5f0ae20, size 0x340, virtual false, abstract: false, final false
   inline void MakeSeparatorList(::ArrayW<::StringW> separators, ::by_ref<::System::Collections::Generic::ValueListBuilder_1<int32_t>> sepListBuilder,
                                 ::by_ref<::System::Collections::Generic::ValueListBuilder_1<int32_t>> lengthListBuilder);
 
-  /// @brief Method MakeSeparatorList, addr 0x5f22c50, size 0x49c, virtual false, abstract: false, final false
+  /// @brief Method MakeSeparatorList, addr 0x5f09ebc, size 0x49c, virtual false, abstract: false, final false
   inline void MakeSeparatorList(::System::ReadOnlySpan_1<char16_t> separators, ::by_ref<::System::Collections::Generic::ValueListBuilder_1<int32_t>> sepListBuilder);
 
   static inline ::System::String* New_ctor(char16_t c, int32_t count);
@@ -647,199 +647,199 @@ public:
   /// @brief [CLSCompliant(false)]
   static inline ::System::String* New_ctor(int8_t* value, int32_t startIndex, int32_t length, ::System::Text::Encoding* enc);
 
-  /// @brief Method Normalize, addr 0x5f1f9b8, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Normalize, addr 0x5f06c24, size 0x6c, virtual false, abstract: false, final false
   inline ::StringW Normalize(::System::Text::NormalizationForm normalizationForm);
 
-  /// @brief Method PadLeft, addr 0x5f2179c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method PadLeft, addr 0x5f08a08, size 0x8, virtual false, abstract: false, final false
   inline ::StringW PadLeft(int32_t totalWidth);
 
-  /// @brief Method PadLeft, addr 0x5f217a4, size 0x20c, virtual false, abstract: false, final false
+  /// @brief Method PadLeft, addr 0x5f08a10, size 0x20c, virtual false, abstract: false, final false
   inline ::StringW PadLeft(int32_t totalWidth, char16_t paddingChar);
 
-  /// @brief Method PadRight, addr 0x5f219b0, size 0x24c, virtual false, abstract: false, final false
+  /// @brief Method PadRight, addr 0x5f08c1c, size 0x24c, virtual false, abstract: false, final false
   inline ::StringW PadRight(int32_t totalWidth, char16_t paddingChar);
 
-  /// @brief Method Remove, addr 0x5f21dc4, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method Remove, addr 0x5f09030, size 0xb8, virtual false, abstract: false, final false
   inline ::StringW Remove(int32_t startIndex);
 
-  /// @brief Method Remove, addr 0x5f21bfc, size 0x1c8, virtual false, abstract: false, final false
+  /// @brief Method Remove, addr 0x5f08e68, size 0x1c8, virtual false, abstract: false, final false
   inline ::StringW Remove(int32_t startIndex, int32_t count);
 
-  /// @brief Method Replace, addr 0x5f21fc8, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method Replace, addr 0x5f09234, size 0xfc, virtual false, abstract: false, final false
   inline ::StringW Replace(char16_t oldChar, char16_t newChar);
 
-  /// @brief Method Replace, addr 0x5f220c4, size 0x314, virtual false, abstract: false, final false
+  /// @brief Method Replace, addr 0x5f09330, size 0x314, virtual false, abstract: false, final false
   inline ::StringW Replace(::StringW oldValue, ::StringW newValue);
 
-  /// @brief Method ReplaceHelper, addr 0x5f223d8, size 0x330, virtual false, abstract: false, final false
+  /// @brief Method ReplaceHelper, addr 0x5f09644, size 0x330, virtual false, abstract: false, final false
   inline ::StringW ReplaceHelper(int32_t oldValueLength, ::StringW newValue, ::System::ReadOnlySpan_1<int32_t> indices);
 
-  /// @brief Method SetCharBit, addr 0x5f25164, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method SetCharBit, addr 0x5f0c3d0, size 0x20, virtual false, abstract: false, final false
   static inline void SetCharBit(uint32_t* charMap, uint8_t value);
 
-  /// @brief Method Split, addr 0x5f239ac, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Split, addr 0x5f0ac18, size 0x14, virtual false, abstract: false, final false
   inline ::ArrayW<::StringW> Split(::ArrayW<::StringW> separator, ::System::StringSplitOptions options);
 
-  /// @brief Method Split, addr 0x5f22b58, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Split, addr 0x5f09dc4, size 0x7c, virtual false, abstract: false, final false
   inline ::ArrayW<::StringW> Split(::ArrayW<char16_t> separator, int32_t count);
 
-  /// @brief Method Split, addr 0x5f22bd4, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Split, addr 0x5f09e40, size 0x7c, virtual false, abstract: false, final false
   inline ::ArrayW<::StringW> Split(::ArrayW<char16_t> separator, ::System::StringSplitOptions options);
 
-  /// @brief Method Split, addr 0x5f22ae0, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method Split, addr 0x5f09d4c, size 0x78, virtual false, abstract: false, final false
   inline ::ArrayW<::StringW> Split(/* [ParamArray] */ ::ArrayW<char16_t> separator);
 
-  /// @brief Method Split, addr 0x5f23504, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method Split, addr 0x5f0a770, size 0x30, virtual false, abstract: false, final false
   inline ::ArrayW<::StringW> Split(::StringW separator, ::System::StringSplitOptions options);
 
-  /// @brief Method Split, addr 0x5f22708, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method Split, addr 0x5f09974, size 0x68, virtual false, abstract: false, final false
   inline ::ArrayW<::StringW> Split(char16_t separator, ::System::StringSplitOptions options);
 
-  /// @brief Method SplitInternal, addr 0x5f239c0, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method SplitInternal, addr 0x5f0ac2c, size 0x1f4, virtual false, abstract: false, final false
   inline ::ArrayW<::StringW> SplitInternal(::StringW separator, int32_t count, ::System::StringSplitOptions options);
 
-  /// @brief Method SplitInternal, addr 0x5f23534, size 0x478, virtual false, abstract: false, final false
+  /// @brief Method SplitInternal, addr 0x5f0a7a0, size 0x478, virtual false, abstract: false, final false
   inline ::ArrayW<::StringW> SplitInternal(::StringW separator, ::ArrayW<::StringW> separators, int32_t count, ::System::StringSplitOptions options);
 
-  /// @brief Method SplitInternal, addr 0x5f22770, size 0x370, virtual false, abstract: false, final false
+  /// @brief Method SplitInternal, addr 0x5f099dc, size 0x370, virtual false, abstract: false, final false
   inline ::ArrayW<::StringW> SplitInternal(::System::ReadOnlySpan_1<char16_t> separators, int32_t count, ::System::StringSplitOptions options);
 
-  /// @brief Method SplitKeepEmptyEntries, addr 0x5f230ec, size 0x1bc, virtual false, abstract: false, final false
+  /// @brief Method SplitKeepEmptyEntries, addr 0x5f0a358, size 0x1bc, virtual false, abstract: false, final false
   inline ::ArrayW<::StringW> SplitKeepEmptyEntries(::System::ReadOnlySpan_1<int32_t> sepList, ::System::ReadOnlySpan_1<int32_t> lengthList, int32_t defaultLength, int32_t count);
 
-  /// @brief Method SplitOmitEmptyEntries, addr 0x5f232a8, size 0x25c, virtual false, abstract: false, final false
+  /// @brief Method SplitOmitEmptyEntries, addr 0x5f0a514, size 0x25c, virtual false, abstract: false, final false
   inline ::ArrayW<::StringW> SplitOmitEmptyEntries(::System::ReadOnlySpan_1<int32_t> sepList, ::System::ReadOnlySpan_1<int32_t> lengthList, int32_t defaultLength, int32_t count);
 
-  /// @brief Method StartsWith, addr 0x5f1ddd0, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method StartsWith, addr 0x5f0503c, size 0x58, virtual false, abstract: false, final false
   inline bool StartsWith(::StringW value);
 
-  /// @brief Method StartsWith, addr 0x5f1de28, size 0x2dc, virtual false, abstract: false, final false
+  /// @brief Method StartsWith, addr 0x5f05094, size 0x2dc, virtual false, abstract: false, final false
   inline bool StartsWith(::StringW value, ::System::StringComparison comparisonType);
 
-  /// @brief Method StartsWith, addr 0x5f1e104, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method StartsWith, addr 0x5f05370, size 0x11c, virtual false, abstract: false, final false
   inline bool StartsWith(::StringW value, bool ignoreCase, ::System::Globalization::CultureInfo* culture);
 
-  /// @brief Method StartsWith, addr 0x5f1e220, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method StartsWith, addr 0x5f0548c, size 0x20, virtual false, abstract: false, final false
   inline bool StartsWith(char16_t value);
 
-  /// @brief Method StartsWithOrdinalUnchecked, addr 0x5f26140, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method StartsWithOrdinalUnchecked, addr 0x5f0d3ac, size 0x50, virtual false, abstract: false, final false
   inline bool StartsWithOrdinalUnchecked(::StringW value);
 
-  /// @brief Method Substring, addr 0x5f24164, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Substring, addr 0x5f0b3d0, size 0xc, virtual false, abstract: false, final false
   inline ::StringW Substring(int32_t startIndex);
 
-  /// @brief Method Substring, addr 0x5f21e7c, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method Substring, addr 0x5f090e8, size 0x14c, virtual false, abstract: false, final false
   inline ::StringW Substring(int32_t startIndex, int32_t length);
 
-  /// @brief Method System.Collections.Generic.IEnumerable<System.Char>.GetEnumerator, addr 0x5f1f088, size 0x58, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerable<System.Char>.GetEnumerator, addr 0x5f062f4, size 0x58, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerator_1<char16_t>* System_Collections_Generic_IEnumerable_System_Char__GetEnumerator();
 
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x5f1f0e0, size 0x58, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x5f0634c, size 0x58, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
-  /// @brief Method System.IConvertible.ToBoolean, addr 0x5f1f23c, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToBoolean, addr 0x5f064a8, size 0x6c, virtual true, abstract: false, final true
   inline bool System_IConvertible_ToBoolean(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToByte, addr 0x5f1f384, size 0x88, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToByte, addr 0x5f065f0, size 0x88, virtual true, abstract: false, final true
   inline uint8_t System_IConvertible_ToByte(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToChar, addr 0x5f1f2a8, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToChar, addr 0x5f06514, size 0x6c, virtual true, abstract: false, final true
   inline char16_t System_IConvertible_ToChar(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToDateTime, addr 0x5f1f8d8, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToDateTime, addr 0x5f06b44, size 0x6c, virtual true, abstract: false, final true
   inline ::System::DateTime System_IConvertible_ToDateTime(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToDecimal, addr 0x5f1f86c, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToDecimal, addr 0x5f06ad8, size 0x6c, virtual true, abstract: false, final true
   inline ::System::Decimal System_IConvertible_ToDecimal(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToDouble, addr 0x5f1f7e0, size 0x8c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToDouble, addr 0x5f06a4c, size 0x8c, virtual true, abstract: false, final true
   inline double_t System_IConvertible_ToDouble(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToInt16, addr 0x5f1f40c, size 0x8c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToInt16, addr 0x5f06678, size 0x8c, virtual true, abstract: false, final true
   inline int16_t System_IConvertible_ToInt16(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToInt32, addr 0x5f1f524, size 0x8c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToInt32, addr 0x5f06790, size 0x8c, virtual true, abstract: false, final true
   inline int32_t System_IConvertible_ToInt32(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToInt64, addr 0x5f1f63c, size 0x8c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToInt64, addr 0x5f068a8, size 0x8c, virtual true, abstract: false, final true
   inline int64_t System_IConvertible_ToInt64(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToSByte, addr 0x5f1f314, size 0x70, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToSByte, addr 0x5f06580, size 0x70, virtual true, abstract: false, final true
   inline int8_t System_IConvertible_ToSByte(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToSingle, addr 0x5f1f754, size 0x8c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToSingle, addr 0x5f069c0, size 0x8c, virtual true, abstract: false, final true
   inline float_t System_IConvertible_ToSingle(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToType, addr 0x5f1f944, size 0x74, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToType, addr 0x5f06bb0, size 0x74, virtual true, abstract: false, final true
   inline ::System::Object* System_IConvertible_ToType(::System::Type* type, ::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToUInt16, addr 0x5f1f498, size 0x8c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToUInt16, addr 0x5f06704, size 0x8c, virtual true, abstract: false, final true
   inline uint16_t System_IConvertible_ToUInt16(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToUInt32, addr 0x5f1f5b0, size 0x8c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToUInt32, addr 0x5f0681c, size 0x8c, virtual true, abstract: false, final true
   inline uint32_t System_IConvertible_ToUInt32(::System::IFormatProvider* provider);
 
-  /// @brief Method System.IConvertible.ToUInt64, addr 0x5f1f6c8, size 0x8c, virtual true, abstract: false, final true
+  /// @brief Method System.IConvertible.ToUInt64, addr 0x5f06934, size 0x8c, virtual true, abstract: false, final true
   inline uint64_t System_IConvertible_ToUInt64(::System::IFormatProvider* provider);
 
-  /// @brief Method ToCharArray, addr 0x5f1ee00, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method ToCharArray, addr 0x5f0606c, size 0x118, virtual false, abstract: false, final false
   inline ::ArrayW<char16_t> ToCharArray();
 
-  /// @brief Method ToLower, addr 0x5f242dc, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method ToLower, addr 0x5f0b548, size 0x80, virtual false, abstract: false, final false
   inline ::StringW ToLower();
 
-  /// @brief Method ToLower, addr 0x5f2435c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method ToLower, addr 0x5f0b5c8, size 0x84, virtual false, abstract: false, final false
   inline ::StringW ToLower(::System::Globalization::CultureInfo* culture);
 
-  /// @brief Method ToLowerInvariant, addr 0x5f243e0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method ToLowerInvariant, addr 0x5f0b64c, size 0x80, virtual false, abstract: false, final false
   inline ::StringW ToLowerInvariant();
 
-  /// @brief Method ToString, addr 0x5f1f080, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x5f062ec, size 0x4, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method ToString, addr 0x5f1f084, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method ToString, addr 0x5f062f0, size 0x4, virtual true, abstract: false, final true
   inline ::StringW ToString(::System::IFormatProvider* provider);
 
-  /// @brief Method ToUpper, addr 0x5f24460, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method ToUpper, addr 0x5f0b6cc, size 0x80, virtual false, abstract: false, final false
   inline ::StringW ToUpper();
 
-  /// @brief Method ToUpper, addr 0x5f244e0, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method ToUpper, addr 0x5f0b74c, size 0x84, virtual false, abstract: false, final false
   inline ::StringW ToUpper(::System::Globalization::CultureInfo* culture);
 
-  /// @brief Method ToUpperInvariant, addr 0x5f24564, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method ToUpperInvariant, addr 0x5f0b7d0, size 0x80, virtual false, abstract: false, final false
   inline ::StringW ToUpperInvariant();
 
-  /// @brief Method Trim, addr 0x5f245e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Trim, addr 0x5f0b850, size 0x8, virtual false, abstract: false, final false
   inline ::StringW Trim();
 
-  /// @brief Method Trim, addr 0x5f246f8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Trim, addr 0x5f0b964, size 0x20, virtual false, abstract: false, final false
   inline ::StringW Trim(char16_t trimChar);
 
-  /// @brief Method Trim, addr 0x5f2482c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method Trim, addr 0x5f0ba98, size 0x2c, virtual false, abstract: false, final false
   inline ::StringW Trim(/* [ParamArray] */ ::ArrayW<char16_t> trimChars);
 
-  /// @brief Method TrimEnd, addr 0x5f248ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method TrimEnd, addr 0x5f0bb18, size 0x8, virtual false, abstract: false, final false
   inline ::StringW TrimEnd();
 
-  /// @brief Method TrimEnd, addr 0x5f248b4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method TrimEnd, addr 0x5f0bb20, size 0x20, virtual false, abstract: false, final false
   inline ::StringW TrimEnd(char16_t trimChar);
 
-  /// @brief Method TrimEnd, addr 0x5f248d4, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method TrimEnd, addr 0x5f0bb40, size 0x2c, virtual false, abstract: false, final false
   inline ::StringW TrimEnd(/* [ParamArray] */ ::ArrayW<char16_t> trimChars);
 
-  /// @brief Method TrimHelper, addr 0x5f24718, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method TrimHelper, addr 0x5f0b984, size 0x114, virtual false, abstract: false, final false
   inline ::StringW TrimHelper(char16_t* trimChars, int32_t trimCharsLength, ::System::String_TrimType trimType);
 
-  /// @brief Method TrimStart, addr 0x5f24858, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method TrimStart, addr 0x5f0bac4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW TrimStart();
 
-  /// @brief Method TrimStart, addr 0x5f24860, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method TrimStart, addr 0x5f0bacc, size 0x20, virtual false, abstract: false, final false
   inline ::StringW TrimStart(char16_t trimChar);
 
-  /// @brief Method TrimStart, addr 0x5f24880, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method TrimStart, addr 0x5f0baec, size 0x2c, virtual false, abstract: false, final false
   inline ::StringW TrimStart(/* [ParamArray] */ ::ArrayW<char16_t> trimChars);
 
-  /// @brief Method TrimWhiteSpaceHelper, addr 0x5f245ec, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method TrimWhiteSpaceHelper, addr 0x5f0b858, size 0x10c, virtual false, abstract: false, final false
   inline ::StringW TrimWhiteSpaceHelper(::System::String_TrimType trimType);
 
   constexpr char16_t const& __cordl_internal_get__firstChar() const;
@@ -854,52 +854,52 @@ public:
 
   constexpr void __cordl_internal_set__stringLength(int32_t value);
 
-  /// @brief Method bzero, addr 0x5f26260, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method bzero, addr 0x5f0d4cc, size 0xc, virtual false, abstract: false, final false
   static inline void _cordl_bzero(uint8_t* dest, int32_t len);
 
-  /// @brief Method .ctor, addr 0x5f1e988, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f05bf4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(char16_t c, int32_t count);
 
-  /// @brief Method .ctor, addr 0x5f1e240, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f054ac, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<char16_t> value);
 
-  /// @brief Method .ctor, addr 0x5f1e2f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f05560, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<char16_t> value, int32_t startIndex, int32_t length);
 
-  /// @brief Method .ctor, addr 0x5f1ea80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f05cec, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::ReadOnlySpan_1<char16_t> value);
 
   /// [CLSCompliant(false)]
-  /// @brief Method .ctor, addr 0x5f1e4a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f05710, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(char16_t* value, int32_t startIndex, int32_t length);
 
   /// [CLSCompliant(false)]
-  /// @brief Method .ctor, addr 0x5f1e61c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f05888, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int8_t* value, int32_t startIndex, int32_t length);
 
   /// [CLSCompliant(false)]
-  /// @brief Method .ctor, addr 0x5f1e7b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f05a24, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int8_t* value, int32_t startIndex, int32_t length, ::System::Text::Encoding* enc);
 
-  /// @brief Method bzero_aligned_1, addr 0x5f2626c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method bzero_aligned_1, addr 0x5f0d4d8, size 0x8, virtual false, abstract: false, final false
   static inline void bzero_aligned_1(uint8_t* dest, int32_t len);
 
-  /// @brief Method bzero_aligned_2, addr 0x5f26274, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method bzero_aligned_2, addr 0x5f0d4e0, size 0x8, virtual false, abstract: false, final false
   static inline void bzero_aligned_2(uint8_t* dest, int32_t len);
 
-  /// @brief Method bzero_aligned_4, addr 0x5f2627c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method bzero_aligned_4, addr 0x5f0d4e8, size 0x8, virtual false, abstract: false, final false
   static inline void bzero_aligned_4(uint8_t* dest, int32_t len);
 
-  /// @brief Method bzero_aligned_8, addr 0x5f26284, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method bzero_aligned_8, addr 0x5f0d4f0, size 0x8, virtual false, abstract: false, final false
   static inline void bzero_aligned_8(uint8_t* dest, int32_t len);
 
   static inline ::StringW getStaticF_Empty();
 
   /// [Intrinsic]
-  /// @brief Method get_Chars, addr 0x5f19a54, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_Chars, addr 0x5f00cc0, size 0x28, virtual false, abstract: false, final false
   inline char16_t get_Chars(int32_t index);
 
-  /// @brief Method get_Length, addr 0x5f25c48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Length, addr 0x5f0ceb4, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Length();
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerable_1<char16_t>"
@@ -923,39 +923,39 @@ public:
   /// @brief Convert to "::System::IEquatable_1<::StringW>"
   constexpr ::System::IEquatable_1<::StringW>* i___System__IEquatable_1___StringW_() noexcept;
 
-  /// @brief Method memcpy, addr 0x5f26258, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method memcpy, addr 0x5f0d4c4, size 0x8, virtual false, abstract: false, final false
   static inline void memcpy(uint8_t* dest, uint8_t* src, int32_t size);
 
-  /// @brief Method memcpy_aligned_1, addr 0x5f2628c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method memcpy_aligned_1, addr 0x5f0d4f8, size 0xc, virtual false, abstract: false, final false
   static inline void memcpy_aligned_1(uint8_t* dest, uint8_t* src, int32_t size);
 
-  /// @brief Method memcpy_aligned_2, addr 0x5f26298, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method memcpy_aligned_2, addr 0x5f0d504, size 0xc, virtual false, abstract: false, final false
   static inline void memcpy_aligned_2(uint8_t* dest, uint8_t* src, int32_t size);
 
-  /// @brief Method memcpy_aligned_4, addr 0x5f262a4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method memcpy_aligned_4, addr 0x5f0d510, size 0xc, virtual false, abstract: false, final false
   static inline void memcpy_aligned_4(uint8_t* dest, uint8_t* src, int32_t size);
 
-  /// @brief Method memcpy_aligned_8, addr 0x5f262b0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method memcpy_aligned_8, addr 0x5f0d51c, size 0xc, virtual false, abstract: false, final false
   static inline void memcpy_aligned_8(uint8_t* dest, uint8_t* src, int32_t size);
 
-  /// @brief Method memset, addr 0x5f26198, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method memset, addr 0x5f0d404, size 0xc0, virtual false, abstract: false, final false
   static inline void memset(uint8_t* dest, int32_t val, int32_t len);
 
-  /// @brief Method op_Equality, addr 0x5f1dd60, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x5f04fcc, size 0x4, virtual false, abstract: false, final false
   static inline bool op_Equality(::StringW a, ::StringW b);
 
-  /// @brief Method op_Implicit, addr 0x5f1eb4c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x5f05db8, size 0x58, virtual false, abstract: false, final false
   static inline ::System::ReadOnlySpan_1<char16_t> op_Implicit___System__ReadOnlySpan_1_char16_t_(::StringW value);
 
-  /// @brief Method op_Inequality, addr 0x5f1dd64, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x5f04fd0, size 0x18, virtual false, abstract: false, final false
   static inline bool op_Inequality(::StringW a, ::StringW b);
 
   static inline void setStaticF_Empty(::StringW value);
 
-  /// @brief Method wcslen, addr 0x5f1f138, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method wcslen, addr 0x5f063a4, size 0xfc, virtual false, abstract: false, final false
   static inline int32_t wcslen(char16_t* ptr);
 
-  /// @brief Method wstrcpy, addr 0x5f1e2d4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method wstrcpy, addr 0x5f05540, size 0x20, virtual false, abstract: false, final false
   static inline void wstrcpy(char16_t* dmem, char16_t* smem, int32_t charCount);
 
 protected:

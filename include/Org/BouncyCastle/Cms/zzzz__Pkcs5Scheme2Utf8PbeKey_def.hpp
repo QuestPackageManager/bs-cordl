@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Cms/Pkcs5Scheme2Utf8PbeKey.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Cms/zzzz__CmsPbeKey_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Pkcs5Scheme2Utf8PbeKey)
 namespace Org::BouncyCastle::Asn1::X509 {
@@ -28,7 +28,7 @@ namespace Org::BouncyCastle::Cms {
 class CORDL_TYPE Pkcs5Scheme2Utf8PbeKey : public ::Org::BouncyCastle::Cms::CmsPbeKey {
 public:
   // Declarations
-  /// @brief Method GetEncoded, addr 0x3983230, size 0x138, virtual true, abstract: false, final false
+  /// @brief Method GetEncoded, addr 0x396da48, size 0x138, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Parameters::KeyParameter* GetEncoded(::StringW algorithmOid);
 
   static inline ::Org::BouncyCastle::Cms::Pkcs5Scheme2Utf8PbeKey* New_ctor(::ArrayW<char16_t> password, ::Org::BouncyCastle::Asn1::X509::AlgorithmIdentifier* keyDerivationAlgorithm);
@@ -41,18 +41,18 @@ public:
   /// @brief [Obsolete("Use version taking \'char[]\' instead")]
   static inline ::Org::BouncyCastle::Cms::Pkcs5Scheme2Utf8PbeKey* New_ctor(::StringW password, ::ArrayW<uint8_t> salt, int32_t iterationCount);
 
-  /// @brief Method .ctor, addr 0x398322c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x396da44, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<char16_t> password, ::Org::BouncyCastle::Asn1::X509::AlgorithmIdentifier* keyDerivationAlgorithm);
 
-  /// @brief Method .ctor, addr 0x39831ec, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x396da04, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<char16_t> password, ::ArrayW<uint8_t> salt, int32_t iterationCount);
 
   /// [Obsolete("Use version taking \'char[]\' instead")]
-  /// @brief Method .ctor, addr 0x39831f0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x396da08, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor(::StringW password, ::Org::BouncyCastle::Asn1::X509::AlgorithmIdentifier* keyDerivationAlgorithm);
 
   /// [Obsolete("Use version taking \'char[]\' instead")]
-  /// @brief Method .ctor, addr 0x39831a8, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x396d9c0, size 0x44, virtual false, abstract: false, final false
   inline void _ctor(::StringW password, ::ArrayW<uint8_t> salt, int32_t iterationCount);
 
 protected:

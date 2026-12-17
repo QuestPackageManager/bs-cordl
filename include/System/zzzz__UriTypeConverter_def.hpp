@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/UriTypeConverter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/ComponentModel/zzzz__TypeConverter_def.hpp"
@@ -31,25 +31,25 @@ namespace System {
 class CORDL_TYPE UriTypeConverter : public ::System::ComponentModel::TypeConverter {
 public:
   // Declarations
-  /// @brief Method CanConvert, addr 0x67e0234, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method CanConvert, addr 0x67c74ac, size 0xa8, virtual false, abstract: false, final false
   inline bool CanConvert(::System::Type* type);
 
-  /// @brief Method CanConvertFrom, addr 0x67e02dc, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method CanConvertFrom, addr 0x67c7554, size 0x74, virtual true, abstract: false, final false
   inline bool CanConvertFrom(::System::ComponentModel::ITypeDescriptorContext* context, ::System::Type* sourceType);
 
-  /// @brief Method CanConvertTo, addr 0x67e0350, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method CanConvertTo, addr 0x67c75c8, size 0x3c, virtual true, abstract: false, final false
   inline bool CanConvertTo(::System::ComponentModel::ITypeDescriptorContext* context, ::System::Type* destinationType);
 
-  /// @brief Method ConvertFrom, addr 0x67e038c, size 0x18c, virtual true, abstract: false, final false
+  /// @brief Method ConvertFrom, addr 0x67c7604, size 0x18c, virtual true, abstract: false, final false
   inline ::System::Object* ConvertFrom(::System::ComponentModel::ITypeDescriptorContext* context, ::System::Globalization::CultureInfo* culture, ::System::Object* value);
 
-  /// @brief Method ConvertTo, addr 0x67e0518, size 0x1a4, virtual true, abstract: false, final false
+  /// @brief Method ConvertTo, addr 0x67c7790, size 0x1a4, virtual true, abstract: false, final false
   inline ::System::Object* ConvertTo(::System::ComponentModel::ITypeDescriptorContext* context, ::System::Globalization::CultureInfo* culture, ::System::Object* value,
                                      ::System::Type* destinationType);
 
   static inline ::System::UriTypeConverter* New_ctor();
 
-  /// @brief Method .ctor, addr 0x67e0230, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67c74a8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -67,7 +67,7 @@ public:
   UriTypeConverter(UriTypeConverter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12031 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12029 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

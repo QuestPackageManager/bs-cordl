@@ -8,7 +8,7 @@ inline ::UnityEngine::Rendering::AsyncRequestNativeArrayData UnityEngine::Render
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::AsyncRequestNativeArrayData>(),
                                                            { "CreateAndCheckAccess", { ::i2c::class_of<T>() }, { ::i2c::type_of<::Unity::Collections::NativeArray_1<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::UnityEngine::Rendering::AsyncRequestNativeArrayData>(nullptr, ___internal_method, array);
 }
 // Ctor Parameters [CppParam { name: "nativeArrayBuffer", ty: "void*", modifiers: "", def_value: Some("{}"), comment: None }, CppParam { name: "lengthInBytes", ty: "int64_t", modifiers: "", def_value:

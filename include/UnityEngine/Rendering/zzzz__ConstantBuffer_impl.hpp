@@ -14,7 +14,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::UnityEngine::Rendering::ConstantBuffer::ReleaseAll)> {
   constexpr static std::size_t size = 0x19c;
-  constexpr static std::size_t addrs = 0x6baa510;
+  constexpr static std::size_t addrs = 0x6b91788;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ConstantBuffer*>(), { "ReleaseAll", {}, {} })));
@@ -26,7 +26,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::Rendering::ConstantBufferBase*)>(&::UnityEngine::Rendering::ConstantBuffer::Register)> {
   constexpr static std::size_t size = 0xd4;
-  constexpr static std::size_t addrs = 0x6baa6ac;
+  constexpr static std::size_t addrs = 0x6b91924;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -40,7 +40,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::ConstantBuffer::*)()>(&::UnityEngine::Rendering::ConstantBuffer::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6baa780;
+  constexpr static std::size_t addrs = 0x6b919f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ConstantBuffer*>(), { ".ctor", {}, {} })));
@@ -63,7 +63,7 @@ inline void UnityEngine::Rendering::ConstantBuffer::PushGlobal(::UnityEngine::Re
       (::i2c::find_method(
           ::i2c::class_of<::UnityEngine::Rendering::ConstantBuffer*>(),
           { "PushGlobal", { ::i2c::class_of<CBType>() }, { ::i2c::type_of<::UnityEngine::Rendering::CommandBuffer*>(), ::i2c::type_of<::by_ref<CBType const>>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, cmd, data, shaderId);
 }
 template <typename CBType>
@@ -74,7 +74,7 @@ inline void UnityEngine::Rendering::ConstantBuffer::PushGlobal(::UnityEngine::Re
       (::i2c::find_method(
           ::i2c::class_of<::UnityEngine::Rendering::ConstantBuffer*>(),
           { "PushGlobal", { ::i2c::class_of<CBType>() }, { ::i2c::type_of<::UnityEngine::Rendering::BaseCommandBuffer*>(), ::i2c::type_of<::by_ref<CBType const>>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, cmd, data, shaderId);
 }
 template <typename CBType>
@@ -83,7 +83,7 @@ inline void UnityEngine::Rendering::ConstantBuffer::PushGlobal(/* [IsReadOnly] *
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ConstantBuffer*>(),
                                                            { "PushGlobal", { ::i2c::class_of<CBType>() }, { ::i2c::type_of<::by_ref<CBType const>>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, data, shaderId);
 }
 template <typename CBType>
@@ -95,7 +95,7 @@ inline void UnityEngine::Rendering::ConstantBuffer::Push(::UnityEngine::Renderin
                                                                                                 { ::i2c::class_of<CBType>() },
                                                                                                 { ::i2c::type_of<::UnityEngine::Rendering::CommandBuffer*>(), ::i2c::type_of<::by_ref<CBType const>>(),
                                                                                                   ::i2c::type_of<::UnityEngine::ComputeShader*>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, cmd, data, cs, shaderId);
 }
 template <typename CBType>
@@ -108,7 +108,7 @@ inline void UnityEngine::Rendering::ConstantBuffer::Push(::UnityEngine::Renderin
                                                              { ::i2c::class_of<CBType>() },
                                                              { ::i2c::type_of<::UnityEngine::Rendering::IComputeCommandBuffer*>(), ::i2c::type_of<::by_ref<CBType const>>(),
                                                                ::i2c::type_of<::UnityEngine::ComputeShader*>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, cmd, data, cs, shaderId);
 }
 template <typename CBType>
@@ -118,7 +118,7 @@ inline void UnityEngine::Rendering::ConstantBuffer::Push(/* [IsReadOnly] */ ::by
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ConstantBuffer*>(),
                           { "Push", { ::i2c::class_of<CBType>() }, { ::i2c::type_of<::by_ref<CBType const>>(), ::i2c::type_of<::UnityEngine::ComputeShader*>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, data, cs, shaderId);
 }
 template <typename CBType>
@@ -129,7 +129,7 @@ inline void UnityEngine::Rendering::ConstantBuffer::Push(::UnityEngine::Renderin
                                                                                                 { ::i2c::class_of<CBType>() },
                                                                                                 { ::i2c::type_of<::UnityEngine::Rendering::CommandBuffer*>(), ::i2c::type_of<::by_ref<CBType const>>(),
                                                                                                   ::i2c::type_of<::UnityEngine::Material*>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, cmd, data, mat, shaderId);
 }
 template <typename CBType>
@@ -142,7 +142,7 @@ inline void UnityEngine::Rendering::ConstantBuffer::Push(::UnityEngine::Renderin
                                                                                           { ::i2c::class_of<CBType>() },
                                                                                           { ::i2c::type_of<::UnityEngine::Rendering::BaseCommandBuffer*>(), ::i2c::type_of<::by_ref<CBType const>>(),
                                                                                             ::i2c::type_of<::UnityEngine::Material*>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, cmd, data, mat, shaderId);
 }
 template <typename CBType>
@@ -152,7 +152,7 @@ inline void UnityEngine::Rendering::ConstantBuffer::Push(/* [IsReadOnly] */ ::by
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ConstantBuffer*>(),
                           { "Push", { ::i2c::class_of<CBType>() }, { ::i2c::type_of<::by_ref<CBType const>>(), ::i2c::type_of<::UnityEngine::Material*>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, data, mat, shaderId);
 }
 template <typename CBType>
@@ -162,7 +162,7 @@ inline void UnityEngine::Rendering::ConstantBuffer::UpdateData(::UnityEngine::Re
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ConstantBuffer*>(),
                                        { "UpdateData", { ::i2c::class_of<CBType>() }, { ::i2c::type_of<::UnityEngine::Rendering::CommandBuffer*>(), ::i2c::type_of<::by_ref<CBType const>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, cmd, data);
 }
 template <typename CBType>
@@ -172,7 +172,7 @@ inline void UnityEngine::Rendering::ConstantBuffer::UpdateData(::UnityEngine::Re
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ConstantBuffer*>(),
                                        { "UpdateData", { ::i2c::class_of<CBType>() }, { ::i2c::type_of<::UnityEngine::Rendering::BaseCommandBuffer*>(), ::i2c::type_of<::by_ref<CBType const>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, cmd, data);
 }
 template <typename CBType>
@@ -181,7 +181,7 @@ inline void UnityEngine::Rendering::ConstantBuffer::UpdateData(/* [IsReadOnly] *
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ConstantBuffer*>(), { "UpdateData", { ::i2c::class_of<CBType>() }, { ::i2c::type_of<::by_ref<CBType const>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, data);
 }
 template <typename CBType>
@@ -190,7 +190,7 @@ inline void UnityEngine::Rendering::ConstantBuffer::SetGlobal(::UnityEngine::Ren
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ConstantBuffer*>(),
                                                            { "SetGlobal", { ::i2c::class_of<CBType>() }, { ::i2c::type_of<::UnityEngine::Rendering::CommandBuffer*>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, cmd, shaderId);
 }
 template <typename CBType>
@@ -199,7 +199,7 @@ inline void UnityEngine::Rendering::ConstantBuffer::SetGlobal(::UnityEngine::Ren
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ConstantBuffer*>(),
                                               { "SetGlobal", { ::i2c::class_of<CBType>() }, { ::i2c::type_of<::UnityEngine::Rendering::BaseCommandBuffer*>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, cmd, shaderId);
 }
 template <typename CBType>
@@ -207,7 +207,7 @@ template <typename CBType>
 inline void UnityEngine::Rendering::ConstantBuffer::SetGlobal(int32_t shaderId) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ConstantBuffer*>(), { "SetGlobal", { ::i2c::class_of<CBType>() }, { ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, shaderId);
 }
 template <typename CBType>
@@ -218,7 +218,7 @@ inline void UnityEngine::Rendering::ConstantBuffer::Set(::UnityEngine::Rendering
       (::i2c::find_method(
           ::i2c::class_of<::UnityEngine::Rendering::ConstantBuffer*>(),
           { "Set", { ::i2c::class_of<CBType>() }, { ::i2c::type_of<::UnityEngine::Rendering::CommandBuffer*>(), ::i2c::type_of<::UnityEngine::ComputeShader*>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, cmd, cs, shaderId);
 }
 template <typename CBType>
@@ -229,7 +229,7 @@ inline void UnityEngine::Rendering::ConstantBuffer::Set(::UnityEngine::Rendering
                                               { "Set",
                                                 { ::i2c::class_of<CBType>() },
                                                 { ::i2c::type_of<::UnityEngine::Rendering::IComputeCommandBuffer*>(), ::i2c::type_of<::UnityEngine::ComputeShader*>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, cmd, cs, shaderId);
 }
 template <typename CBType>
@@ -238,7 +238,7 @@ inline void UnityEngine::Rendering::ConstantBuffer::Set(::UnityEngine::ComputeSh
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ConstantBuffer*>(),
                                                            { "Set", { ::i2c::class_of<CBType>() }, { ::i2c::type_of<::UnityEngine::ComputeShader*>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, cs, shaderId);
 }
 template <typename CBType>
@@ -247,7 +247,7 @@ inline void UnityEngine::Rendering::ConstantBuffer::Set(::UnityEngine::Material*
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::ConstantBuffer*>(),
                                                            { "Set", { ::i2c::class_of<CBType>() }, { ::i2c::type_of<::UnityEngine::Material*>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<CBType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, mat, shaderId);
 }
 inline void UnityEngine::Rendering::ConstantBuffer::ReleaseAll() {

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SR.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SR)
 namespace System {
 class Object;
@@ -23,8 +23,11 @@ namespace GlobalNamespace {
 class CORDL_TYPE SR : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method Format, addr 0x654af08, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method Format, addr 0x65ef054, size 0xa4, virtual false, abstract: false, final false
   static inline ::StringW Format(::StringW resourceFormat, ::System::Object* p1);
+
+  /// @brief Method Format, addr 0x65ef0f8, size 0xac, virtual false, abstract: false, final false
+  static inline ::StringW Format(::StringW resourceFormat, ::System::Object* p1, ::System::Object* p2);
 
 protected:
   // Ctor Parameters []
@@ -41,7 +44,7 @@ public:
   SR(SR const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22662 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22715 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

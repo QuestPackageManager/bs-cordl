@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Pkcs/Pkcs8EncryptedPrivateKeyInfoBuilder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Pkcs8EncryptedPrivateKeyInfoBuilder)
 namespace Org::BouncyCastle::Asn1::Pkcs {
@@ -33,7 +33,7 @@ public:
   /// @brief Field privateKeyInfo, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_privateKeyInfo, put = __cordl_internal_set_privateKeyInfo)) ::Org::BouncyCastle::Asn1::Pkcs::PrivateKeyInfo* privateKeyInfo;
 
-  /// @brief Method Build, addr 0x386aed4, size 0x3fc, virtual false, abstract: false, final false
+  /// @brief Method Build, addr 0x38556ec, size 0x3fc, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Pkcs::Pkcs8EncryptedPrivateKeyInfo* Build(::Org::BouncyCastle::Crypto::ICipherBuilder* encryptor);
 
   static inline ::Org::BouncyCastle::Pkcs::Pkcs8EncryptedPrivateKeyInfoBuilder* New_ctor(::ArrayW<uint8_t> privateKeyInfo);
@@ -46,10 +46,10 @@ public:
 
   constexpr void __cordl_internal_set_privateKeyInfo(::Org::BouncyCastle::Asn1::Pkcs::PrivateKeyInfo* value);
 
-  /// @brief Method .ctor, addr 0x386aeac, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38556c4, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> privateKeyInfo);
 
-  /// @brief Method .ctor, addr 0x386aecc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38556e4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Pkcs::PrivateKeyInfo* privateKeyInfo);
 
 protected:

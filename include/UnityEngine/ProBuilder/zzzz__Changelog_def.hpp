@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/Changelog.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Changelog)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -34,7 +34,7 @@ public:
   /// @brief Field m_Entries, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_m_Entries, put = __cordl_internal_set_m_Entries)) ::System::Collections::Generic::List_1<::UnityEngine::ProBuilder::ChangelogEntry*>* m_Entries;
 
-  /// @brief Method CreateEntry, addr 0x6b00c60, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method CreateEntry, addr 0x6ae7ed8, size 0x168, virtual false, abstract: false, final false
   inline ::UnityEngine::ProBuilder::ChangelogEntry* CreateEntry(::StringW version, ::StringW contents);
 
   static inline ::UnityEngine::ProBuilder::Changelog* New_ctor(::StringW log);
@@ -45,10 +45,10 @@ public:
 
   constexpr void __cordl_internal_set_m_Entries(::System::Collections::Generic::List_1<::UnityEngine::ProBuilder::ChangelogEntry*>* value);
 
-  /// @brief Method .ctor, addr 0x6b00970, size 0x2f0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ae7be8, size 0x2f0, virtual false, abstract: false, final false
   inline void _ctor(::StringW log);
 
-  /// @brief Method get_entries, addr 0x6b008f8, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method get_entries, addr 0x6ae7b70, size 0x78, virtual false, abstract: false, final false
   inline ::System::Collections::ObjectModel::ReadOnlyCollection_1<::UnityEngine::ProBuilder::ChangelogEntry*>* get_entries();
 
 protected:
@@ -66,7 +66,7 @@ public:
   Changelog(Changelog const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17280 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17278 };
 
   /// @brief Field k_ChangelogEntryPattern offset 0xffffffff size 0x8
   static constexpr ::ConstString k_ChangelogEntryPattern{ u"(##\\s\\[[0-9]+\\.[0-9]+\\.[0-9]+(\\-[a-zA-Z]+(\\.[0-9]+)*)*\\])" };

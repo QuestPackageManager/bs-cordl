@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PerformanceToolLauncher.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -128,10 +128,10 @@ public:
 
   static inline ::GlobalNamespace::PerformanceToolLauncher___c__DisplayClass3_0* New_ctor();
 
-  /// @brief Method <Run>g__HandleSongControllerSongDidFinish|1, addr 0x5d4cbc8, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method <Run>g__HandleSongControllerSongDidFinish|1, addr 0x5d34488, size 0xec, virtual false, abstract: false, final false
   inline void _Run_g__HandleSongControllerSongDidFinish_1();
 
-  /// @brief Method <Run>g__HandleSongControllerSongDidStart|0, addr 0x5d4cb24, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method <Run>g__HandleSongControllerSongDidStart|0, addr 0x5d343e4, size 0xa4, virtual false, abstract: false, final false
   inline void _Run_g__HandleSongControllerSongDidStart_0();
 
   constexpr ::UnityW<::GlobalNamespace::PerformanceRecorder> const& __cordl_internal_get_recorder() const;
@@ -146,7 +146,7 @@ public:
 
   constexpr void __cordl_internal_set_songController(::UnityW<::GlobalNamespace::SongController> value);
 
-  /// @brief Method .ctor, addr 0x5d4cb1c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d343dc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -197,7 +197,7 @@ public:
   __declspec(property(get = __cordl_internal_get__assets, put = __cordl_internal_set__assets)) ::GlobalNamespace::PerformanceToolLauncher_Assets _assets;
 
   /// [Inject]
-  /// @brief Method Initialize, addr 0x5d4c708, size 0x2a4, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x5d33fc8, size 0x2a4, virtual false, abstract: false, final false
   inline void Initialize(::GlobalNamespace::SettingsManager* settingsManager, ::GlobalNamespace::PlayerDataModel* playerDataModel, /* [Inject(Id = "MainCamera")] */ ::UnityEngine::Camera* mainCamera,
                          ::BeatSaber::Automation::RecPlayBehaviourState* recPlayState, ::GlobalNamespace::SongController* songController, ::GlobalNamespace::AudioTimeSyncController* timeSync,
                          ::GlobalNamespace::IGamePause* gamePause, ::GlobalNamespace::GameplayCoreSceneSetupData* sceneSetupData,
@@ -206,7 +206,7 @@ public:
 
   static inline ::GlobalNamespace::PerformanceToolLauncher* New_ctor();
 
-  /// @brief Method Run, addr 0x5d4c9ac, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method Run, addr 0x5d3426c, size 0x170, virtual false, abstract: false, final false
   static inline void Run(::GlobalNamespace::PerformanceRecorder* recorder, ::GlobalNamespace::SongController* songController);
 
   constexpr ::GlobalNamespace::PerformanceToolLauncher_Assets const& __cordl_internal_get__assets() const;
@@ -215,7 +215,7 @@ public:
 
   constexpr void __cordl_internal_set__assets(::GlobalNamespace::PerformanceToolLauncher_Assets value);
 
-  /// @brief Method .ctor, addr 0x5d4cb20, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d343e0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

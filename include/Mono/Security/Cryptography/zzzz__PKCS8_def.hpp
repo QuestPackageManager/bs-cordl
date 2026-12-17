@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Mono/Security/Cryptography/PKCS8.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PKCS8)
 namespace Mono::Security::Cryptography {
@@ -69,32 +69,32 @@ public:
   /// @brief Field _version, offset 0x10, size 0x4
   __declspec(property(get = __cordl_internal_get__version, put = __cordl_internal_set__version)) int32_t _version;
 
-  /// @brief Method Decode, addr 0x5ef6e44, size 0x264, virtual false, abstract: false, final false
+  /// @brief Method Decode, addr 0x5ede0b0, size 0x264, virtual false, abstract: false, final false
   inline void Decode(::ArrayW<uint8_t> data);
 
-  /// @brief Method DecodeDSA, addr 0x5ef7844, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method DecodeDSA, addr 0x5edeab0, size 0x11c, virtual false, abstract: false, final false
   static inline ::System::Security::Cryptography::DSA* DecodeDSA(::ArrayW<uint8_t> privateKey, ::System::Security::Cryptography::DSAParameters dsaParameters);
 
-  /// @brief Method DecodeRSA, addr 0x5ef7274, size 0x3dc, virtual false, abstract: false, final false
+  /// @brief Method DecodeRSA, addr 0x5ede4e0, size 0x3dc, virtual false, abstract: false, final false
   static inline ::System::Security::Cryptography::RSA* DecodeRSA(::ArrayW<uint8_t> keypair);
 
-  /// @brief Method Encode, addr 0x5ef79ac, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method Encode, addr 0x5edec18, size 0x12c, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> Encode(::System::Security::Cryptography::AsymmetricAlgorithm* aa);
 
-  /// @brief Method Encode, addr 0x5ef7960, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method Encode, addr 0x5edebcc, size 0x4c, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> Encode(::System::Security::Cryptography::DSA* dsa);
 
-  /// @brief Method Encode, addr 0x5ef7650, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method Encode, addr 0x5ede8bc, size 0x1f4, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> Encode(::System::Security::Cryptography::RSA* rsa);
 
   static inline ::Mono::Security::Cryptography::PKCS8_PrivateKeyInfo* New_ctor();
 
   static inline ::Mono::Security::Cryptography::PKCS8_PrivateKeyInfo* New_ctor(::ArrayW<uint8_t> data);
 
-  /// @brief Method Normalize, addr 0x5ef71c4, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method Normalize, addr 0x5ede430, size 0xb0, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> Normalize(::ArrayW<uint8_t> bigInt, int32_t length);
 
-  /// @brief Method RemoveLeadingZero, addr 0x5ef7124, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method RemoveLeadingZero, addr 0x5ede390, size 0xa0, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> RemoveLeadingZero(::ArrayW<uint8_t> bigInt);
 
   constexpr ::StringW const& __cordl_internal_get__algorithm() const;
@@ -121,16 +121,16 @@ public:
 
   constexpr void __cordl_internal_set__version(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5ef6dbc, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ede028, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5ef6e1c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ede088, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> data);
 
-  /// @brief Method get_Algorithm, addr 0x5ef70a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Algorithm, addr 0x5ede314, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Algorithm();
 
-  /// @brief Method get_PrivateKey, addr 0x5ef70b0, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method get_PrivateKey, addr 0x5ede31c, size 0x74, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> get_PrivateKey();
 
 protected:
@@ -148,7 +148,7 @@ public:
   PKCS8_PrivateKeyInfo(PKCS8_PrivateKeyInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20062 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20060 };
 
   /// @brief Field _version, offset: 0x10, size: 0x4, def value: None
   int32_t ____version;
@@ -203,7 +203,7 @@ public:
   /// @brief Field _salt, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get__salt, put = __cordl_internal_set__salt)) ::ArrayW<uint8_t> _salt;
 
-  /// @brief Method Decode, addr 0x5ef7ae0, size 0x2a0, virtual false, abstract: false, final false
+  /// @brief Method Decode, addr 0x5eded4c, size 0x2a0, virtual false, abstract: false, final false
   inline void Decode(::ArrayW<uint8_t> data);
 
   static inline ::Mono::Security::Cryptography::PKCS8_EncryptedPrivateKeyInfo* New_ctor();
@@ -234,22 +234,22 @@ public:
 
   constexpr void __cordl_internal_set__salt(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x5ef7ad8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5eded44, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5ef7adc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5eded48, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> data);
 
-  /// @brief Method get_Algorithm, addr 0x5ef7d80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Algorithm, addr 0x5edefec, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Algorithm();
 
-  /// @brief Method get_EncryptedData, addr 0x5ef7d88, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method get_EncryptedData, addr 0x5edeff4, size 0x74, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> get_EncryptedData();
 
-  /// @brief Method get_IterationCount, addr 0x5ef7eb0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IterationCount, addr 0x5edf11c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_IterationCount();
 
-  /// @brief Method get_Salt, addr 0x5ef7dfc, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method get_Salt, addr 0x5edf068, size 0xb4, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> get_Salt();
 
 protected:
@@ -267,7 +267,7 @@ public:
   PKCS8_EncryptedPrivateKeyInfo(PKCS8_EncryptedPrivateKeyInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20063 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20061 };
 
   /// @brief Field _algorithm, offset: 0x10, size: 0x8, def value: None
   ::StringW ____algorithm;
@@ -321,7 +321,7 @@ public:
   PKCS8(PKCS8 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20064 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20062 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

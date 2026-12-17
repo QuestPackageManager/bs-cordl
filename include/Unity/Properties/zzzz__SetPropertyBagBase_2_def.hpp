@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Unity/Properties/SetPropertyBagBase_2.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Unity/Properties/zzzz__PropertyBag_1_def.hpp"
 #include "Unity/Properties/zzzz__Property_2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SetPropertyBagBase_2)
 namespace System::Collections::Generic {
@@ -151,7 +151,7 @@ public:
   SetPropertyBagBase_2_SetElementProperty(SetPropertyBagBase_2_SetElementProperty const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20815 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20813 };
 
   /// @brief Field m_Value, offset: 0x18, size: 0x8, def value: None
   TElement ___m_Value;
@@ -329,7 +329,7 @@ public:
   SetPropertyBagBase_2__GetPropertiesEnumerable_d__4(SetPropertyBagBase_2__GetPropertiesEnumerable_d__4 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20816 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20814 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -462,7 +462,7 @@ public:
   SetPropertyBagBase_2(SetPropertyBagBase_2 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20817 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20815 };
 
   /// @brief Field m_Property, offset: 0x18, size: 0x8, def value: None
   ::Unity::Properties::SetPropertyBagBase_2_SetElementProperty<TSet, TElement>* ___m_Property;

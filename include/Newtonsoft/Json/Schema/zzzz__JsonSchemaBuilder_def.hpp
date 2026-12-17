@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Schema/JsonSchemaBuilder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/Schema/zzzz__JsonSchemaType_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(JsonSchemaBuilder)
 namespace Newtonsoft::Json::Linq {
 class JObject;
@@ -65,7 +65,7 @@ public:
 
   static inline ::Newtonsoft::Json::Schema::JsonSchemaBuilder___c__DisplayClass23_0* New_ctor();
 
-  /// @brief Method <MapType>b__0, addr 0x61b9724, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method <MapType>b__0, addr 0x61a0990, size 0x58, virtual false, abstract: false, final false
   inline bool _MapType_b__0(::System::Collections::Generic::KeyValuePair_2<::StringW, ::Newtonsoft::Json::Schema::JsonSchemaType> kv);
 
   constexpr ::Newtonsoft::Json::Schema::JsonSchemaType const& __cordl_internal_get_type() const;
@@ -74,7 +74,7 @@ public:
 
   constexpr void __cordl_internal_set_type(::Newtonsoft::Json::Schema::JsonSchemaType value);
 
-  /// @brief Method .ctor, addr 0x61b9720, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61a098c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -92,7 +92,7 @@ public:
   JsonSchemaBuilder___c__DisplayClass23_0(JsonSchemaBuilder___c__DisplayClass23_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13789 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13787 };
 
   /// @brief Field type, offset: 0x10, size: 0x4, def value: None
   ::Newtonsoft::Json::Schema::JsonSchemaType ___type;
@@ -133,54 +133,54 @@ public:
   /// @brief Field _stack, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__stack, put = __cordl_internal_set__stack)) ::System::Collections::Generic::IList_1<::Newtonsoft::Json::Schema::JsonSchema*>* _stack;
 
-  /// @brief Method BuildSchema, addr 0x61b5b64, size 0x3b8, virtual false, abstract: false, final false
+  /// @brief Method BuildSchema, addr 0x619cdd0, size 0x3b8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Schema::JsonSchema* BuildSchema(::Newtonsoft::Json::Linq::JToken* token);
 
-  /// @brief Method MapType, addr 0x61b9468, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method MapType, addr 0x61a06d4, size 0x16c, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Schema::JsonSchemaType MapType(::StringW type);
 
-  /// @brief Method MapType, addr 0x61b95d4, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method MapType, addr 0x61a0840, size 0x14c, virtual false, abstract: false, final false
   static inline ::StringW MapType(::Newtonsoft::Json::Schema::JsonSchemaType type);
 
   static inline ::Newtonsoft::Json::Schema::JsonSchemaBuilder* New_ctor(::Newtonsoft::Json::Schema::JsonSchemaResolver* resolver);
 
-  /// @brief Method Pop, addr 0x61b59fc, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method Pop, addr 0x619cc68, size 0x160, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Schema::JsonSchema* Pop();
 
-  /// @brief Method ProcessAdditionalItems, addr 0x61b8a98, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method ProcessAdditionalItems, addr 0x619fd04, size 0xb8, virtual false, abstract: false, final false
   inline void ProcessAdditionalItems(::Newtonsoft::Json::Linq::JToken* token);
 
-  /// @brief Method ProcessAdditionalProperties, addr 0x61b89e0, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method ProcessAdditionalProperties, addr 0x619fc4c, size 0xb8, virtual false, abstract: false, final false
   inline void ProcessAdditionalProperties(::Newtonsoft::Json::Linq::JToken* token);
 
-  /// @brief Method ProcessEnum, addr 0x61b8b50, size 0x47c, virtual false, abstract: false, final false
+  /// @brief Method ProcessEnum, addr 0x619fdbc, size 0x47c, virtual false, abstract: false, final false
   inline void ProcessEnum(::Newtonsoft::Json::Linq::JToken* token);
 
-  /// @brief Method ProcessExtends, addr 0x61b8fcc, size 0x49c, virtual false, abstract: false, final false
+  /// @brief Method ProcessExtends, addr 0x61a0238, size 0x49c, virtual false, abstract: false, final false
   inline void ProcessExtends(::Newtonsoft::Json::Linq::JToken* token);
 
-  /// @brief Method ProcessItems, addr 0x61b84c0, size 0x520, virtual false, abstract: false, final false
+  /// @brief Method ProcessItems, addr 0x619f72c, size 0x520, virtual false, abstract: false, final false
   inline void ProcessItems(::Newtonsoft::Json::Linq::JToken* token);
 
-  /// @brief Method ProcessProperties, addr 0x61b7ec4, size 0x5fc, virtual false, abstract: false, final false
+  /// @brief Method ProcessProperties, addr 0x619f130, size 0x5fc, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IDictionary_2<::StringW, ::Newtonsoft::Json::Schema::JsonSchema*>* ProcessProperties(::Newtonsoft::Json::Linq::JToken* token);
 
-  /// @brief Method ProcessSchemaProperties, addr 0x61b68c4, size 0x1070, virtual false, abstract: false, final false
+  /// @brief Method ProcessSchemaProperties, addr 0x619db30, size 0x1070, virtual false, abstract: false, final false
   inline void ProcessSchemaProperties(::Newtonsoft::Json::Linq::JObject* schemaObject);
 
-  /// @brief Method ProcessType, addr 0x61b7934, size 0x590, virtual false, abstract: false, final false
+  /// @brief Method ProcessType, addr 0x619eba0, size 0x590, virtual false, abstract: false, final false
   inline ::System::Nullable_1<::Newtonsoft::Json::Schema::JsonSchemaType> ProcessType(::Newtonsoft::Json::Linq::JToken* token);
 
-  /// @brief Method Push, addr 0x61b5844, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method Push, addr 0x619cab0, size 0x1b8, virtual false, abstract: false, final false
   inline void Push(::Newtonsoft::Json::Schema::JsonSchema* value);
 
-  /// @brief Method Read, addr 0x61b4274, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method Read, addr 0x619b4e0, size 0xe0, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Schema::JsonSchema* Read(::Newtonsoft::Json::JsonReader* reader);
 
-  /// @brief Method ResolveReferences, addr 0x61b5f1c, size 0x8c0, virtual false, abstract: false, final false
+  /// @brief Method ResolveReferences, addr 0x619d188, size 0x8c0, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Schema::JsonSchema* ResolveReferences(::Newtonsoft::Json::Schema::JsonSchema* schema);
 
-  /// @brief Method UnescapeReference, addr 0x61b67dc, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method UnescapeReference, addr 0x619da48, size 0xe8, virtual false, abstract: false, final false
   inline ::StringW UnescapeReference(::StringW reference);
 
   constexpr ::Newtonsoft::Json::Schema::JsonSchema* const& __cordl_internal_get__currentSchema() const;
@@ -213,10 +213,10 @@ public:
 
   constexpr void __cordl_internal_set__stack(::System::Collections::Generic::IList_1<::Newtonsoft::Json::Schema::JsonSchema*>* value);
 
-  /// @brief Method .ctor, addr 0x61b4188, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x619b3f4, size 0xec, virtual false, abstract: false, final false
   inline void _ctor(::Newtonsoft::Json::Schema::JsonSchemaResolver* resolver);
 
-  /// @brief Method get_CurrentSchema, addr 0x61b5b5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CurrentSchema, addr 0x619cdc8, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Schema::JsonSchema* get_CurrentSchema();
 
 protected:
@@ -234,7 +234,7 @@ public:
   JsonSchemaBuilder(JsonSchemaBuilder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13790 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13788 };
 
   /// @brief Field _stack, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::IList_1<::Newtonsoft::Json::Schema::JsonSchema*>* ____stack;

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/StyleValueHandle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__StyleValueType_def.hpp"
@@ -36,30 +36,30 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::UIElements::StyleValueHandle>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::UIElements::StyleValueHandle>*();
 
-  /// @brief Method Equals, addr 0x7157e5c, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x713f0e0, size 0x8c, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x7157e34, size 0x28, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x713f0b8, size 0x28, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::UIElements::StyleValueHandle other);
 
-  /// @brief Method GetHashCode, addr 0x7157ee8, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x713f16c, size 0x7c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method IsVarFunction, addr 0x7157e10, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method IsVarFunction, addr 0x713f094, size 0x24, virtual false, abstract: false, final false
   inline bool IsVarFunction();
 
   /// [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule" })]
-  /// @brief Method .ctor, addr 0x7157274, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x713e4f8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t valueIndex, ::UnityEngine::UIElements::StyleValueType valueType);
 
-  /// @brief Method get_valueType, addr 0x715726c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_valueType, addr 0x713e4f0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleValueType get_valueType();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::UIElements::StyleValueHandle>"
   constexpr ::System::IEquatable_1<::UnityEngine::UIElements::StyleValueHandle>* i___System__IEquatable_1___UnityEngine__UIElements__StyleValueHandle_();
 
   /// [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule" })]
-  /// @brief Method set_valueType, addr 0x7157e08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_valueType, addr 0x713f08c, size 0x8, virtual false, abstract: false, final false
   inline void set_valueType(::UnityEngine::UIElements::StyleValueType value);
 
   // Ctor Parameters []

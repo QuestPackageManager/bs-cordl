@@ -1,9 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Collections/Concurrent/CDSCollectionETWBCLProvider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Diagnostics/Tracing/zzzz__EventSource_def.hpp"
+#include <cstdint>
 CORDL_MODULE_EXPORT(CDSCollectionETWBCLProvider)
 // Forward declare root types
 namespace System::Collections::Concurrent {
@@ -23,17 +24,13 @@ public:
   /// @brief Field Log, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_Log, put = setStaticF_Log)) ::System::Collections::Concurrent::CDSCollectionETWBCLProvider* Log;
 
-  /// [Event(5, Level = (System.Diagnostics.Tracing.EventLevel)5)]
-  /// @brief Method ConcurrentBag_TryPeekSteals, addr 0x6859358, size 0x4, virtual false, abstract: false, final false
-  inline void ConcurrentBag_TryPeekSteals();
-
-  /// [Event(4, Level = (System.Diagnostics.Tracing.EventLevel)5)]
-  /// @brief Method ConcurrentBag_TryTakeSteals, addr 0x6859354, size 0x4, virtual false, abstract: false, final false
-  inline void ConcurrentBag_TryTakeSteals();
+  /// [Event(3, Level = (System.Diagnostics.Tracing.EventLevel)3)]
+  /// @brief Method ConcurrentDictionary_AcquiringAllLocks, addr 0x602f6d0, size 0x4, virtual false, abstract: false, final false
+  inline void ConcurrentDictionary_AcquiringAllLocks(int32_t numOfBuckets);
 
   static inline ::System::Collections::Concurrent::CDSCollectionETWBCLProvider* New_ctor();
 
-  /// @brief Method .ctor, addr 0x685934c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x602f6cc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Collections::Concurrent::CDSCollectionETWBCLProvider* getStaticF_Log();
@@ -55,7 +52,7 @@ public:
   CDSCollectionETWBCLProvider(CDSCollectionETWBCLProvider const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12328 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 3739 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

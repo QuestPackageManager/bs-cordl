@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/ArgumentException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__SystemException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ArgumentException)
 namespace System::Runtime::Serialization {
 class SerializationInfo;
@@ -34,7 +34,7 @@ public:
   /// @brief Field _paramName, offset 0x90, size 0x8
   __declspec(property(get = __cordl_internal_get__paramName, put = __cordl_internal_set__paramName)) ::StringW _paramName;
 
-  /// @brief Method GetObjectData, addr 0x60036b8, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method GetObjectData, addr 0x5fea924, size 0xc0, virtual true, abstract: false, final false
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
   static inline ::System::ArgumentException* New_ctor();
@@ -55,25 +55,25 @@ public:
 
   constexpr void __cordl_internal_set__paramName(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6003568, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fea7d4, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6003624, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fea890, size 0x94, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x60022cc, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fe9538, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x60035c8, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fea834, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::System::Exception* innerException);
 
-  /// @brief Method .ctor, addr 0x5ffbbc0, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fe2e2c, size 0x34, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::StringW paramName);
 
-  /// @brief Method .ctor, addr 0x60035ec, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fea858, size 0x38, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::StringW paramName, ::System::Exception* innerException);
 
-  /// @brief Method get_Message, addr 0x6003778, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method get_Message, addr 0x5fea9e4, size 0x9c, virtual true, abstract: false, final false
   inline ::StringW get_Message();
 
 protected:

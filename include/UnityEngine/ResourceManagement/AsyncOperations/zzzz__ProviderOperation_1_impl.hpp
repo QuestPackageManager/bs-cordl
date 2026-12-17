@@ -318,7 +318,7 @@ template <typename TObject> inline int32_t UnityEngine::ResourceManagement::Asyn
 template <typename TObject> template <typename TDepObject> inline TDepObject UnityEngine::ResourceManagement::AsyncOperations::ProviderOperation_1<TObject>::GetDependency(int32_t index) {
   static auto* ___internal_method_base = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::ResourceManagement::AsyncOperations::ProviderOperation_1<TObject>*>(),
                                                                                               { "GetDependency", { ::i2c::class_of<TDepObject>() }, { ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDepObject>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDepObject>() }));
   return ::cordl_internals::RunMethodRethrow<TDepObject>(this, ___internal_method, index);
 }
 template <typename TObject> inline void UnityEngine::ResourceManagement::AsyncOperations::ProviderOperation_1<TObject>::SetProgressCallback(::System::Func_1<float_t>* callback) {
@@ -332,7 +332,7 @@ inline void UnityEngine::ResourceManagement::AsyncOperations::ProviderOperation_
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::ResourceManagement::AsyncOperations::ProviderOperation_1<TObject>*>(),
                                               { "ProviderCompleted", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>(), ::i2c::type_of<bool>(), ::i2c::type_of<::System::Exception*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, result, status, e);
 }
 template <typename TObject> inline float_t UnityEngine::ResourceManagement::AsyncOperations::ProviderOperation_1<TObject>::get_Progress() {

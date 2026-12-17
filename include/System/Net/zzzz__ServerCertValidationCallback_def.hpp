@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Net/ServerCertValidationCallback.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/Security/zzzz__SslPolicyErrors_def.hpp"
@@ -95,7 +95,7 @@ public:
 
   constexpr void __cordl_internal_set_sslPolicyErrors(::System::Net::Security::SslPolicyErrors value);
 
-  /// @brief Method .ctor, addr 0x688c7e4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6873a5c, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* request, ::System::Security::Cryptography::X509Certificates::X509Certificate* certificate, ::System::Security::Cryptography::X509Certificates::X509Chain* chain,
                     ::System::Net::Security::SslPolicyErrors sslPolicyErrors);
 
@@ -114,7 +114,7 @@ public:
   ServerCertValidationCallback_CallbackContext(ServerCertValidationCallback_CallbackContext const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12511 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12509 };
 
   /// @brief Field request, offset: 0x10, size: 0x8, def value: None
   ::System::Object* ___request;
@@ -165,10 +165,10 @@ public:
   __declspec(property(get = __cordl_internal_get_m_ValidationCallback,
                       put = __cordl_internal_set_m_ValidationCallback)) ::System::Net::Security::RemoteCertificateValidationCallback* m_ValidationCallback;
 
-  /// @brief Method Callback, addr 0x688c5d0, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method Callback, addr 0x6873848, size 0xb8, virtual false, abstract: false, final false
   inline void Callback(::System::Object* state);
 
-  /// @brief Method Invoke, addr 0x688c688, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method Invoke, addr 0x6873900, size 0x15c, virtual false, abstract: false, final false
   inline bool Invoke(::System::Object* request, ::System::Security::Cryptography::X509Certificates::X509Certificate* certificate, ::System::Security::Cryptography::X509Certificates::X509Chain* chain,
                      ::System::Net::Security::SslPolicyErrors sslPolicyErrors);
 
@@ -186,10 +186,10 @@ public:
 
   constexpr void __cordl_internal_set_m_ValidationCallback(::System::Net::Security::RemoteCertificateValidationCallback* value);
 
-  /// @brief Method .ctor, addr 0x688c558, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68737d0, size 0x70, virtual false, abstract: false, final false
   inline void _ctor(::System::Net::Security::RemoteCertificateValidationCallback* validationCallback);
 
-  /// @brief Method get_ValidationCallback, addr 0x688c5c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ValidationCallback, addr 0x6873840, size 0x8, virtual false, abstract: false, final false
   inline ::System::Net::Security::RemoteCertificateValidationCallback* get_ValidationCallback();
 
 protected:
@@ -207,7 +207,7 @@ public:
   ServerCertValidationCallback(ServerCertValidationCallback const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12512 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12510 };
 
   /// @brief Field m_ValidationCallback, offset: 0x10, size: 0x8, def value: None
   ::System::Net::Security::RemoteCertificateValidationCallback* ___m_ValidationCallback;

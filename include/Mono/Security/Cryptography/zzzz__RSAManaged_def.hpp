@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Mono/Security/Cryptography/RSAManaged.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/zzzz__RSA_def.hpp"
 #include "System/zzzz__MulticastDelegate_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RSAManaged)
 namespace Mono::Math {
@@ -46,12 +46,12 @@ namespace Mono::Security::Cryptography {
 class CORDL_TYPE RSAManaged_KeyGeneratedEventHandler : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method Invoke, addr 0x5f14f04, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x5efc170, size 0x14, virtual true, abstract: false, final false
   inline void Invoke(::System::Object* sender, ::System::EventArgs* e);
 
   static inline ::Mono::Security::Cryptography::RSAManaged_KeyGeneratedEventHandler* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x5f14dbc, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5efc028, size 0x148, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -129,30 +129,30 @@ public:
   /// @brief Field qInv, offset 0x50, size 0x8
   __declspec(property(get = __cordl_internal_get_qInv, put = __cordl_internal_set_qInv)) ::Mono::Math::BigInteger* qInv;
 
-  /// @brief Method Dispose, addr 0x5f14388, size 0x208, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x5efb5f4, size 0x208, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method EncryptValue, addr 0x5f13638, size 0x114, virtual true, abstract: false, final false
+  /// @brief Method EncryptValue, addr 0x5efa8a4, size 0x114, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> EncryptValue(::ArrayW<uint8_t> rgb);
 
-  /// @brief Method ExportParameters, addr 0x5f13ae8, size 0x32c, virtual true, abstract: false, final false
+  /// @brief Method ExportParameters, addr 0x5efad54, size 0x32c, virtual true, abstract: false, final false
   inline ::System::Security::Cryptography::RSAParameters ExportParameters(bool includePrivateParameters);
 
-  /// @brief Method Finalize, addr 0x5f12bcc, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method Finalize, addr 0x5ef9e38, size 0x50, virtual true, abstract: false, final false
   inline void Finalize();
 
-  /// @brief Method GenerateKeyPair, addr 0x5f12c1c, size 0x26c, virtual false, abstract: false, final false
+  /// @brief Method GenerateKeyPair, addr 0x5ef9e88, size 0x26c, virtual false, abstract: false, final false
   inline void GenerateKeyPair();
 
-  /// @brief Method GetPaddedValue, addr 0x5f139d8, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method GetPaddedValue, addr 0x5efac44, size 0xbc, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetPaddedValue(::Mono::Math::BigInteger* value, int32_t length);
 
-  /// @brief Method ImportParameters, addr 0x5f13f54, size 0x434, virtual true, abstract: false, final false
+  /// @brief Method ImportParameters, addr 0x5efb1c0, size 0x434, virtual true, abstract: false, final false
   inline void ImportParameters(::System::Security::Cryptography::RSAParameters parameters);
 
   static inline ::Mono::Security::Cryptography::RSAManaged* New_ctor(int32_t keySize);
 
-  /// @brief Method ToXmlString, addr 0x5f146e8, size 0x6d4, virtual true, abstract: false, final false
+  /// @brief Method ToXmlString, addr 0x5efb954, size 0x6d4, virtual true, abstract: false, final false
   inline ::StringW ToXmlString(bool includePrivateParameters);
 
   constexpr ::Mono::Security::Cryptography::RSAManaged_KeyGeneratedEventHandler* const& __cordl_internal_get_KeyGenerated() const;
@@ -233,21 +233,21 @@ public:
 
   constexpr void __cordl_internal_set_qInv(::Mono::Math::BigInteger* value);
 
-  /// @brief Method .ctor, addr 0x5f12b04, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ef9d70, size 0xc8, virtual false, abstract: false, final false
   inline void _ctor(int32_t keySize);
 
   /// [CompilerGenerated]
-  /// @brief Method add_KeyGenerated, addr 0x5f14590, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_KeyGenerated, addr 0x5efb7fc, size 0xac, virtual false, abstract: false, final false
   inline void add_KeyGenerated(::Mono::Security::Cryptography::RSAManaged_KeyGeneratedEventHandler* value);
 
-  /// @brief Method get_KeySize, addr 0x5f13444, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method get_KeySize, addr 0x5efa6b0, size 0x94, virtual true, abstract: false, final false
   inline int32_t get_KeySize();
 
-  /// @brief Method get_PublicOnly, addr 0x5f134d8, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_PublicOnly, addr 0x5efa744, size 0xa4, virtual false, abstract: false, final false
   inline bool get_PublicOnly();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_KeyGenerated, addr 0x5f1463c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_KeyGenerated, addr 0x5efb8a8, size 0xac, virtual false, abstract: false, final false
   inline void remove_KeyGenerated(::Mono::Security::Cryptography::RSAManaged_KeyGeneratedEventHandler* value);
 
 protected:

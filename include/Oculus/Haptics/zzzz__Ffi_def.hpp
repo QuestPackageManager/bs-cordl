@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Oculus/Haptics/Ffi.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -185,7 +185,7 @@ public:
   static ::Oculus::Haptics::Ffi_Result const Success;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23729 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23645 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -217,7 +217,7 @@ public:
   constexpr Ffi_SdkVersion(uint16_t major, uint16_t minor, uint16_t patch) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23730 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23646 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x6 };
@@ -286,7 +286,7 @@ public:
   static ::Oculus::Haptics::Ffi_Controller const Right;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23731 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23647 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -353,7 +353,7 @@ public:
   static ::Oculus::Haptics::Ffi_LogLevel const Warn;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23732 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23648 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -376,18 +376,18 @@ namespace Oculus::Haptics {
 class CORDL_TYPE Ffi_LogCallback : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x6209bb8, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x61f0e24, size 0x94, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(::Oculus::Haptics::Ffi_LogLevel level, ::StringW message, ::System::AsyncCallback* callback, ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x6209c4c, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x61f0eb8, size 0xc, virtual true, abstract: false, final false
   inline void EndInvoke(::System::IAsyncResult* result);
 
-  /// @brief Method Invoke, addr 0x6209ba4, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x61f0e10, size 0x14, virtual true, abstract: false, final false
   inline void Invoke(::Oculus::Haptics::Ffi_LogLevel level, ::StringW message);
 
   static inline ::Oculus::Haptics::Ffi_LogCallback* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x6209b38, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61f0da4, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -405,7 +405,7 @@ public:
   Ffi_LogCallback(Ffi_LogCallback const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23733 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23649 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -420,19 +420,19 @@ namespace Oculus::Haptics {
 class CORDL_TYPE Ffi_HapticsSdkPlayCallback : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x6209c6c, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x61f0ed8, size 0xd4, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(::System::IntPtr context, ::Oculus::Haptics::Ffi_Controller controller, float_t duration, float_t amplitude, ::System::AsyncCallback* callback,
                                              ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x6209d40, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x61f0fac, size 0xc, virtual true, abstract: false, final false
   inline void EndInvoke(::System::IAsyncResult* result);
 
-  /// @brief Method Invoke, addr 0x6209c58, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x61f0ec4, size 0x14, virtual true, abstract: false, final false
   inline void Invoke(::System::IntPtr context, ::Oculus::Haptics::Ffi_Controller controller, float_t duration, float_t amplitude);
 
   static inline ::Oculus::Haptics::Ffi_HapticsSdkPlayCallback* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x6208580, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61ef7ec, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -450,7 +450,7 @@ public:
   Ffi_HapticsSdkPlayCallback(Ffi_HapticsSdkPlayCallback const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23734 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23650 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -474,7 +474,7 @@ public:
   constexpr Ffi_NullBackendStatistics(int64_t stream_count, int64_t play_call_count) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23735 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23651 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -516,117 +516,117 @@ public:
 
   using SdkVersion = ::Oculus::Haptics::Ffi_SdkVersion;
 
-  /// @brief Method Failed, addr 0x6208818, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Failed, addr 0x61efa84, size 0x8, virtual false, abstract: false, final false
   static inline bool Failed(::Oculus::Haptics::Ffi_Result result);
 
   static inline ::Oculus::Haptics::Ffi* New_ctor();
 
-  /// @brief Method Succeeded, addr 0x6208574, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Succeeded, addr 0x61ef7e0, size 0xc, virtual false, abstract: false, final false
   static inline bool Succeeded(::Oculus::Haptics::Ffi_Result result);
 
-  /// @brief Method .ctor, addr 0x6209b34, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61f0da0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method clip_duration, addr 0x6208cf0, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method clip_duration, addr 0x61eff5c, size 0x84, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result clip_duration(int32_t clipId, ::by_ref<float_t> clip_duration);
 
-  /// @brief Method create_player, addr 0x62088e8, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method create_player, addr 0x61efb54, size 0x7c, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result create_player(::by_ref<int32_t> player_id);
 
-  /// @brief Method error_message, addr 0x6208678, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method error_message, addr 0x61ef8e4, size 0x110, virtual false, abstract: false, final false
   static inline ::StringW error_message();
 
-  /// @brief Method get_null_backend_statistics, addr 0x6209ad0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_null_backend_statistics, addr 0x61f0d3c, size 0x64, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_NullBackendStatistics get_null_backend_statistics();
 
-  /// @brief Method haptics_sdk_error_message, addr 0x62098f0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method haptics_sdk_error_message, addr 0x61f0b5c, size 0x64, virtual false, abstract: false, final false
   static inline ::System::IntPtr haptics_sdk_error_message();
 
-  /// @brief Method haptics_sdk_error_message_length, addr 0x6209954, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method haptics_sdk_error_message_length, addr 0x61f0bc0, size 0x64, virtual false, abstract: false, final false
   static inline int32_t haptics_sdk_error_message_length();
 
   /// [NullableContext(2)]
-  /// @brief Method initialize_logging, addr 0x6209760, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method initialize_logging, addr 0x61f09cc, size 0x80, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result initialize_logging(::Oculus::Haptics::Ffi_LogCallback* logCallback);
 
   /// [NullableContext(2)]
-  /// @brief Method initialize_with_callback_backend, addr 0x62085ec, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method initialize_with_callback_backend, addr 0x61ef858, size 0x8c, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result initialize_with_callback_backend(::System::IntPtr context, ::Oculus::Haptics::Ffi_HapticsSdkPlayCallback* playCallback);
 
-  /// @brief Method initialize_with_null_backend, addr 0x620988c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method initialize_with_null_backend, addr 0x61f0af8, size 0x64, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result initialize_with_null_backend();
 
-  /// @brief Method initialize_with_ovr_plugin, addr 0x6208460, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method initialize_with_ovr_plugin, addr 0x61ef6cc, size 0x114, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result initialize_with_ovr_plugin(::StringW game_engine_name, ::StringW game_engine_version, ::StringW game_engine_haptics_sdk_version);
 
-  /// @brief Method initialize_with_ovr_plugin_bytes, addr 0x62097e0, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method initialize_with_ovr_plugin_bytes, addr 0x61f0a4c, size 0xac, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result initialize_with_ovr_plugin_bytes(::ArrayW<uint8_t> game_engine_name, ::ArrayW<uint8_t> game_engine_version,
                                                                                ::ArrayW<uint8_t> game_engine_haptics_sdk_version);
 
-  /// @brief Method initialized, addr 0x6208788, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method initialized, addr 0x61ef9f4, size 0x90, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result initialized(::by_ref<bool> initialized);
 
-  /// @brief Method load_clip, addr 0x6208820, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method load_clip, addr 0x61efa8c, size 0x4c, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result load_clip(::StringW data, ::by_ref<int32_t> clip_id_out);
 
-  /// @brief Method load_clip_bytes, addr 0x6209a34, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method load_clip_bytes, addr 0x61f0ca0, size 0x9c, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result load_clip_bytes(::ArrayW<uint8_t> data, uint32_t data_length, ::by_ref<int32_t> clip_id_out);
 
-  /// @brief Method player_amplitude, addr 0x6208f1c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method player_amplitude, addr 0x61f0188, size 0x84, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result player_amplitude(int32_t playerId, ::by_ref<float_t> amplitude);
 
-  /// @brief Method player_frequency_shift, addr 0x620902c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method player_frequency_shift, addr 0x61f0298, size 0x84, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result player_frequency_shift(int32_t playerId, ::by_ref<float_t> frequency_shift);
 
-  /// @brief Method player_looping_enabled, addr 0x6208df8, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method player_looping_enabled, addr 0x61f0064, size 0x98, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result player_looping_enabled(int32_t playerId, ::by_ref<bool> looping_enabled);
 
-  /// @brief Method player_pause, addr 0x6208af0, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method player_pause, addr 0x61efd5c, size 0x7c, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result player_pause(int32_t playerId);
 
-  /// @brief Method player_play, addr 0x6208a6c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method player_play, addr 0x61efcd8, size 0x84, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result player_play(int32_t playerId, ::Oculus::Haptics::Ffi_Controller controller);
 
-  /// @brief Method player_priority, addr 0x6209400, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method player_priority, addr 0x61f066c, size 0x84, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result player_priority(int32_t playerId, ::by_ref<uint32_t> priority);
 
-  /// @brief Method player_resume, addr 0x6208b6c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method player_resume, addr 0x61efdd8, size 0x7c, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result player_resume(int32_t playerId);
 
-  /// @brief Method player_seek, addr 0x6208c64, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method player_seek, addr 0x61efed0, size 0x8c, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result player_seek(int32_t playerId, float_t time);
 
-  /// @brief Method player_set_amplitude, addr 0x6208e90, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method player_set_amplitude, addr 0x61f00fc, size 0x8c, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result player_set_amplitude(int32_t playerId, float_t amplitude);
 
-  /// @brief Method player_set_clip, addr 0x6208964, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method player_set_clip, addr 0x61efbd0, size 0x84, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result player_set_clip(int32_t playerId, int32_t clipId);
 
-  /// @brief Method player_set_frequency_shift, addr 0x6208fa0, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method player_set_frequency_shift, addr 0x61f020c, size 0x8c, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result player_set_frequency_shift(int32_t playerId, float_t amount);
 
-  /// @brief Method player_set_looping_enabled, addr 0x6208d74, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method player_set_looping_enabled, addr 0x61effe0, size 0x84, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result player_set_looping_enabled(int32_t playerId, bool enabled);
 
-  /// @brief Method player_set_priority, addr 0x620937c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method player_set_priority, addr 0x61f05e8, size 0x84, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result player_set_priority(int32_t playerId, uint32_t priority);
 
-  /// @brief Method player_stop, addr 0x6208be8, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method player_stop, addr 0x61efe54, size 0x7c, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result player_stop(int32_t playerId);
 
-  /// @brief Method release_clip, addr 0x620886c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method release_clip, addr 0x61efad8, size 0x7c, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result release_clip(int32_t clipId);
 
-  /// @brief Method release_player, addr 0x6209484, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method release_player, addr 0x61f06f0, size 0x7c, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result release_player(int32_t playerId);
 
-  /// @brief Method set_suspended, addr 0x62099b8, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method set_suspended, addr 0x61f0c24, size 0x7c, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result set_suspended(bool suspended);
 
-  /// @brief Method uninitialize, addr 0x6209648, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method uninitialize, addr 0x61f08b4, size 0x64, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_Result uninitialize();
 
-  /// @brief Method version, addr 0x62096fc, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method version, addr 0x61f0968, size 0x64, virtual false, abstract: false, final false
   static inline ::Oculus::Haptics::Ffi_SdkVersion version();
 
 protected:
@@ -650,7 +650,7 @@ public:
   static constexpr ::ConstString NativeLibName{ u"haptics_sdk" };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23736 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23652 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "HMUI/CustomFormatRangeValuesSlider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__RangeValuesTextSlider_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(CustomFormatRangeValuesSlider)
 // Forward declare root types
@@ -26,7 +26,7 @@ public:
 
   static inline ::HMUI::CustomFormatRangeValuesSlider* New_ctor();
 
-  /// @brief Method TextForValue, addr 0x5ccca44, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method TextForValue, addr 0x5cb4664, size 0x5c, virtual true, abstract: false, final false
   inline ::StringW TextForValue(float_t value);
 
   constexpr ::StringW const& __cordl_internal_get__formatString() const;
@@ -35,7 +35,7 @@ public:
 
   constexpr void __cordl_internal_set__formatString(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5cccaa0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cb46c0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -53,7 +53,7 @@ public:
   CustomFormatRangeValuesSlider(CustomFormatRangeValuesSlider const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19656 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19654 };
 
   /// [SerializeField]
   /// @brief Field _formatString, offset: 0x170, size: 0x8, def value: None

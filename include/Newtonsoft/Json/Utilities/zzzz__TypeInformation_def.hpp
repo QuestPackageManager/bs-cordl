@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Utilities/TypeInformation.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/Utilities/zzzz__PrimitiveTypeCode_def.hpp"
@@ -53,15 +53,15 @@ public:
 
   constexpr void __cordl_internal_set__Type_k__BackingField(::System::Type* value);
 
-  /// @brief Method .ctor, addr 0x61739c0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x615ac2c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* type, ::Newtonsoft::Json::Utilities::PrimitiveTypeCode typeCode);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Type, addr 0x61739b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Type, addr 0x615ac1c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* get_Type();
 
   /// [CompilerGenerated]
-  /// @brief Method get_TypeCode, addr 0x61739b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_TypeCode, addr 0x615ac24, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Utilities::PrimitiveTypeCode get_TypeCode();
 
 protected:
@@ -79,7 +79,7 @@ public:
   TypeInformation(TypeInformation const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13627 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13625 };
 
   /// [CompilerGenerated]
   /// @brief Field <Type>k__BackingField, offset: 0x10, size: 0x8, def value: None

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/JsonDictionaryAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/zzzz__JsonContainerAttribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(JsonDictionaryAttribute)
 // Forward declare root types
 namespace Newtonsoft::Json {
@@ -26,11 +26,11 @@ public:
   /// @brief [NullableContext(1)]
   static inline ::Newtonsoft::Json::JsonDictionaryAttribute* New_ctor(::StringW id);
 
-  /// @brief Method .ctor, addr 0x612d7b0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6114a1c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [NullableContext(1)]
-  /// @brief Method .ctor, addr 0x612d7b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6114a20, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW id);
 
 protected:
@@ -48,7 +48,7 @@ public:
   JsonDictionaryAttribute(JsonDictionaryAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13499 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13497 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

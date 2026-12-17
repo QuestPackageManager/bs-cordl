@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Dynamic/ConvertBinder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Dynamic/zzzz__DynamicMetaObjectBinder_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(ConvertBinder)
 namespace System::Dynamic {
 class DynamicMetaObject;
@@ -31,10 +31,10 @@ public:
   /// @brief Field <Type>k__BackingField, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get__Type_k__BackingField, put = __cordl_internal_set__Type_k__BackingField)) ::System::Type* _Type_k__BackingField;
 
-  /// @brief Method Bind, addr 0x641bcf8, size 0xb8, virtual true, abstract: false, final true
+  /// @brief Method Bind, addr 0x6402f70, size 0xb8, virtual true, abstract: false, final true
   inline ::System::Dynamic::DynamicMetaObject* Bind(::System::Dynamic::DynamicMetaObject* target, ::ArrayW<::System::Dynamic::DynamicMetaObject*> args);
 
-  /// @brief Method FallbackConvert, addr 0x641bce8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method FallbackConvert, addr 0x6402f60, size 0x10, virtual false, abstract: false, final false
   inline ::System::Dynamic::DynamicMetaObject* FallbackConvert(::System::Dynamic::DynamicMetaObject* target);
 
   /// @brief Method FallbackConvert, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -47,7 +47,7 @@ public:
   constexpr void __cordl_internal_set__Type_k__BackingField(::System::Type* value);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Type, addr 0x641bce0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Type, addr 0x6402f58, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* get_Type();
 
 protected:
@@ -65,7 +65,7 @@ public:
   ConvertBinder(ConvertBinder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17208 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17206 };
 
   /// [CompilerGenerated]
   /// @brief Field <Type>k__BackingField, offset: 0x18, size: 0x8, def value: None

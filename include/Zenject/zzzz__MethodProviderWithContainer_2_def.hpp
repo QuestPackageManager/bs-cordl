@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Zenject/MethodProviderWithContainer_2.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -101,7 +101,7 @@ public:
   MethodProviderWithContainer_2(MethodProviderWithContainer_2 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15589 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15587 };
 
   /// @brief Field _method, offset: 0x10, size: 0x8, def value: None
   ::System::Func_3<::Zenject::DiContainer*, TParam1, TValue>* ____method;

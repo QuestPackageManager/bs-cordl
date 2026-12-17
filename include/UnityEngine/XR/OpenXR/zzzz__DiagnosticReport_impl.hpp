@@ -8,7 +8,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::UnityEngine::XR::OpenXR::DiagnosticReport::StartReport)> {
   constexpr static std::size_t size = 0x64;
-  constexpr static std::size_t addrs = 0x6e6e224;
+  constexpr static std::size_t addrs = 0x6e5549c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::DiagnosticReport*>(), { "StartReport", {}, {} })));
@@ -20,7 +20,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint64_t (*)(::StringW)>(&::UnityEngine::XR::OpenXR::DiagnosticReport::GetSection)> {
   constexpr static std::size_t size = 0x90;
-  constexpr static std::size_t addrs = 0x6e6cae0;
+  constexpr static std::size_t addrs = 0x6e53d58;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -33,7 +33,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(uint64_t, ::StringW, ::StringW)>(&::UnityEngine::XR::OpenXR::DiagnosticReport::AddSectionEntry)> {
   constexpr static std::size_t size = 0xbc;
-  constexpr static std::size_t addrs = 0x6e6c05c;
+  constexpr static std::size_t addrs = 0x6e532d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -47,7 +47,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(uint64_t)>(&::UnityEngine::XR::OpenXR::DiagnosticReport::AddSectionBreak)> {
   constexpr static std::size_t size = 0x74;
-  constexpr static std::size_t addrs = 0x6e6cb70;
+  constexpr static std::size_t addrs = 0x6e53de8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -60,7 +60,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::StringW, ::StringW)>(&::UnityEngine::XR::OpenXR::DiagnosticReport::AddEventEntry)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x6e6e288;
+  constexpr static std::size_t addrs = 0x6e55500;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -74,7 +74,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::UnityEngine::XR::OpenXR::DiagnosticReport::Internal_DumpReport)> {
   constexpr static std::size_t size = 0x64;
-  constexpr static std::size_t addrs = 0x6e6e334;
+  constexpr static std::size_t addrs = 0x6e555ac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::DiagnosticReport*>(), { "Internal_DumpReport", {}, {} })));
@@ -86,7 +86,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::StringW)>(&::UnityEngine::XR::OpenXR::DiagnosticReport::Internal_DumpReport)> {
   constexpr static std::size_t size = 0x90;
-  constexpr static std::size_t addrs = 0x6e6e398;
+  constexpr static std::size_t addrs = 0x6e55610;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -99,7 +99,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::IntPtr (*)()>(&::UnityEngine::XR::OpenXR::DiagnosticReport::Internal_GenerateReport)> {
   constexpr static std::size_t size = 0x64;
-  constexpr static std::size_t addrs = 0x6e6e428;
+  constexpr static std::size_t addrs = 0x6e556a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::DiagnosticReport*>(), { "Internal_GenerateReport", {}, {} })));
@@ -111,7 +111,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::System::IntPtr)>(&::UnityEngine::XR::OpenXR::DiagnosticReport::Internal_ReleaseReport)> {
   constexpr static std::size_t size = 0x7c;
-  constexpr static std::size_t addrs = 0x6e6e48c;
+  constexpr static std::size_t addrs = 0x6e55704;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -124,7 +124,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (*)()>(&::UnityEngine::XR::OpenXR::DiagnosticReport::GenerateReport)> {
   constexpr static std::size_t size = 0x90;
-  constexpr static std::size_t addrs = 0x6e6e508;
+  constexpr static std::size_t addrs = 0x6e55780;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::DiagnosticReport*>(), { "GenerateReport", {}, {} })));
@@ -136,7 +136,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::StringW)>(&::UnityEngine::XR::OpenXR::DiagnosticReport::DumpReport)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e6e598;
+  constexpr static std::size_t addrs = 0x6e55810;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -149,7 +149,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::DiagnosticReport::*)()>(&::UnityEngine::XR::OpenXR::DiagnosticReport::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e6e59c;
+  constexpr static std::size_t addrs = 0x6e55814;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::DiagnosticReport*>(), { ".ctor", {}, {} })));

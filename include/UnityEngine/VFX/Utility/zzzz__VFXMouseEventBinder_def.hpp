@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/VFX/Utility/VFXMouseEventBinder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/VFX/Utility/zzzz__VFXEventBinderBase_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(VFXMouseEventBinder)
@@ -96,7 +96,7 @@ public:
   static ::UnityEngine::VFX::Utility::VFXMouseEventBinder_Activation const OnMouseUp;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20301 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20299 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -152,56 +152,56 @@ public:
   /// @brief Field position, offset 0x40, size 0x8
   __declspec(property(get = __cordl_internal_get_position, put = __cordl_internal_set_position)) ::UnityEngine::VFX::Utility::ExposedProperty* position;
 
-  /// @brief Method Awake, addr 0x6e5bc08, size 0x2d0, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x6e42e80, size 0x2d0, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method DoOnMouseDown, addr 0x6e5c310, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method DoOnMouseDown, addr 0x6e43588, size 0xb8, virtual false, abstract: false, final false
   inline void DoOnMouseDown();
 
-  /// @brief Method DoOnMouseDrag, addr 0x6e5c52c, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method DoOnMouseDrag, addr 0x6e437a4, size 0xb8, virtual false, abstract: false, final false
   inline void DoOnMouseDrag();
 
-  /// @brief Method DoOnMouseEnter, addr 0x6e5c5e4, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method DoOnMouseEnter, addr 0x6e4385c, size 0xb8, virtual false, abstract: false, final false
   inline void DoOnMouseEnter();
 
-  /// @brief Method DoOnMouseExit, addr 0x6e5c070, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method DoOnMouseExit, addr 0x6e432e8, size 0xb8, virtual false, abstract: false, final false
   inline void DoOnMouseExit();
 
-  /// @brief Method DoOnMouseOver, addr 0x6e5bfb8, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method DoOnMouseOver, addr 0x6e43230, size 0xb8, virtual false, abstract: false, final false
   inline void DoOnMouseOver();
 
-  /// @brief Method DoOnMouseUp, addr 0x6e5c478, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method DoOnMouseUp, addr 0x6e436f0, size 0xb4, virtual false, abstract: false, final false
   inline void DoOnMouseUp();
 
-  /// @brief Method GetMousePosition, addr 0x6e5bb68, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method GetMousePosition, addr 0x6e42de0, size 0xa0, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector2 GetMousePosition();
 
   static inline ::UnityEngine::VFX::Utility::VFXMouseEventBinder* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x6e5c2d0, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x6e43548, size 0x40, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x6e5c288, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x6e43500, size 0x44, virtual true, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method RayCastAndTriggerEvent, addr 0x6e5c1a8, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method RayCastAndTriggerEvent, addr 0x6e43420, size 0xe0, virtual false, abstract: false, final false
   inline void RayCastAndTriggerEvent(::System::Action* trigger);
 
-  /// @brief Method RayCastDrag, addr 0x6e5c128, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method RayCastDrag, addr 0x6e433a0, size 0x80, virtual false, abstract: false, final false
   inline void RayCastDrag();
 
-  /// @brief Method RaycastMainCamera, addr 0x6e5bed8, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method RaycastMainCamera, addr 0x6e43150, size 0xe0, virtual false, abstract: false, final false
   inline void RaycastMainCamera();
 
-  /// @brief Method SetEventAttribute, addr 0x6e5ba5c, size 0x10c, virtual true, abstract: false, final false
+  /// @brief Method SetEventAttribute, addr 0x6e42cd4, size 0x10c, virtual true, abstract: false, final false
   inline void SetEventAttribute(::ArrayW<::System::Object*> parameters);
 
   /// [CompilerGenerated]
-  /// @brief Method <Awake>b__12_0, addr 0x6e5c74c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method <Awake>b__12_0, addr 0x6e439c4, size 0x80, virtual false, abstract: false, final false
   inline void _Awake_b__12_0(::UnityEngine::InputSystem::InputAction_CallbackContext ctx);
 
   /// [CompilerGenerated]
-  /// @brief Method <Awake>b__12_1, addr 0x6e5c7cc, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method <Awake>b__12_1, addr 0x6e43a44, size 0x80, virtual false, abstract: false, final false
   inline void _Awake_b__12_1(::UnityEngine::InputSystem::InputAction_CallbackContext ctx);
 
   constexpr bool const& __cordl_internal_get_RaycastMousePosition() const;
@@ -264,7 +264,7 @@ public:
 
   constexpr void __cordl_internal_set_position(::UnityEngine::VFX::Utility::ExposedProperty* value);
 
-  /// @brief Method .ctor, addr 0x6e5c69c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e43914, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -282,7 +282,7 @@ public:
   VFXMouseEventBinder(VFXMouseEventBinder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20302 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20300 };
 
   /// @brief Field activation, offset: 0x38, size: 0x4, def value: None
   ::UnityEngine::VFX::Utility::VFXMouseEventBinder_Activation ___activation;

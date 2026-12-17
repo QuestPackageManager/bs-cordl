@@ -1,14 +1,14 @@
 #pragma once
 // IWYU pragma private; include "System/TimeZoneInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__DateTime_def.hpp"
 #include "System/zzzz__DayOfWeek_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "System/zzzz__TimeSpan_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(TimeZoneInfo)
@@ -144,7 +144,7 @@ namespace System {
 struct CORDL_TYPE TimeZoneInfo_TZifType {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x5ffadc0, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fe202c, size 0x148, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> data, int32_t index);
 
   // Ctor Parameters []
@@ -248,7 +248,7 @@ namespace System {
 struct CORDL_TYPE TimeZoneInfo_TZifHead {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x5ffac10, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fe1e7c, size 0x1b0, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> data, int32_t index);
 
   // Ctor Parameters []
@@ -344,52 +344,52 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*();
 
-  /// @brief Method CreateFixedDateRule, addr 0x5ff6500, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method CreateFixedDateRule, addr 0x5fdd76c, size 0x60, virtual false, abstract: false, final false
   static inline ::System::TimeZoneInfo_TransitionTime CreateFixedDateRule(::System::DateTime timeOfDay, int32_t month, int32_t day);
 
-  /// @brief Method CreateFloatingDateRule, addr 0x5ffa0f4, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method CreateFloatingDateRule, addr 0x5fe1360, size 0x68, virtual false, abstract: false, final false
   static inline ::System::TimeZoneInfo_TransitionTime CreateFloatingDateRule(::System::DateTime timeOfDay, int32_t month, int32_t week, ::System::DayOfWeek dayOfWeek);
 
-  /// @brief Method Equals, addr 0x6000d28, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x5fe7f94, size 0x94, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x5fffe68, size 0xdc, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x5fe70d4, size 0xdc, virtual true, abstract: false, final true
   inline bool Equals(::System::TimeZoneInfo_TransitionTime other);
 
-  /// @brief Method GetHashCode, addr 0x6000dbc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x5fe8028, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method System.Runtime.Serialization.IDeserializationCallback.OnDeserialization, addr 0x60010e4, size 0xf0, virtual true, abstract: false, final true
+  /// @brief Method System.Runtime.Serialization.IDeserializationCallback.OnDeserialization, addr 0x5fe8350, size 0xf0, virtual true, abstract: false, final true
   inline void System_Runtime_Serialization_IDeserializationCallback_OnDeserialization(::System::Object* sender);
 
-  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x60011d4, size 0x1b0, virtual true, abstract: false, final true
+  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x5fe8440, size 0x1b0, virtual true, abstract: false, final true
   inline void System_Runtime_Serialization_ISerializable_GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method ValidateTransitionTime, addr 0x6000e34, size 0x2b0, virtual false, abstract: false, final false
+  /// @brief Method ValidateTransitionTime, addr 0x5fe80a0, size 0x2b0, virtual false, abstract: false, final false
   static inline void ValidateTransitionTime(::System::DateTime timeOfDay, int32_t month, int32_t week, int32_t day, ::System::DayOfWeek dayOfWeek);
 
-  /// @brief Method .ctor, addr 0x6001384, size 0x338, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fe85f0, size 0x338, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x6000dc4, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fe8030, size 0x70, virtual false, abstract: false, final false
   inline void _ctor(::System::DateTime timeOfDay, int32_t month, int32_t week, int32_t day, ::System::DayOfWeek dayOfWeek, bool isFixedDateRule);
 
-  /// @brief Method get_Day, addr 0x6000d10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Day, addr 0x5fe7f7c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Day();
 
-  /// @brief Method get_DayOfWeek, addr 0x6000d18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DayOfWeek, addr 0x5fe7f84, size 0x8, virtual false, abstract: false, final false
   inline ::System::DayOfWeek get_DayOfWeek();
 
-  /// @brief Method get_IsFixedDateRule, addr 0x6000d20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsFixedDateRule, addr 0x5fe7f8c, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsFixedDateRule();
 
-  /// @brief Method get_Month, addr 0x6000d00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Month, addr 0x5fe7f6c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Month();
 
-  /// @brief Method get_TimeOfDay, addr 0x6000cf8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_TimeOfDay, addr 0x5fe7f64, size 0x8, virtual false, abstract: false, final false
   inline ::System::DateTime get_TimeOfDay();
 
-  /// @brief Method get_Week, addr 0x6000d08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Week, addr 0x5fe7f74, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Week();
 
   /// @brief Convert to "::System::IEquatable_1<::System::TimeZoneInfo_TransitionTime>"
@@ -401,7 +401,7 @@ public:
   /// @brief Convert to "::System::Runtime::Serialization::ISerializable"
   constexpr ::System::Runtime::Serialization::ISerializable* i___System__Runtime__Serialization__ISerializable();
 
-  /// @brief Method op_Inequality, addr 0x5fffe34, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x5fe70a0, size 0x34, virtual false, abstract: false, final false
   static inline bool op_Inequality(::System::TimeZoneInfo_TransitionTime t1, ::System::TimeZoneInfo_TransitionTime t2);
 
   // Ctor Parameters []
@@ -509,25 +509,25 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*() noexcept;
 
-  /// @brief Method CreateAdjustmentRule, addr 0x5ff6560, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method CreateAdjustmentRule, addr 0x5fdd7cc, size 0x118, virtual false, abstract: false, final false
   static inline ::System::TimeZoneInfo_AdjustmentRule* CreateAdjustmentRule(::System::DateTime dateStart, ::System::DateTime dateEnd, ::System::TimeSpan daylightDelta,
                                                                             ::System::TimeZoneInfo_TransitionTime daylightTransitionStart, ::System::TimeZoneInfo_TransitionTime daylightTransitionEnd);
 
-  /// @brief Method CreateAdjustmentRule, addr 0x5ff8f64, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method CreateAdjustmentRule, addr 0x5fe01d0, size 0xf8, virtual false, abstract: false, final false
   static inline ::System::TimeZoneInfo_AdjustmentRule* CreateAdjustmentRule(::System::DateTime dateStart, ::System::DateTime dateEnd, ::System::TimeSpan daylightDelta,
                                                                             ::System::TimeZoneInfo_TransitionTime daylightTransitionStart, ::System::TimeZoneInfo_TransitionTime daylightTransitionEnd,
                                                                             ::System::TimeSpan baseUtcOffsetDelta, bool noDaylightTransitions);
 
-  /// @brief Method Equals, addr 0x5ffcc00, size 0x154, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x5fe3e6c, size 0x154, virtual true, abstract: false, final true
   inline bool Equals(::System::TimeZoneInfo_AdjustmentRule* other);
 
-  /// @brief Method GetHashCode, addr 0x5ffff44, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x5fe71b0, size 0x5c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method IsEndDateMarkerForEndOfYear, addr 0x5ffe194, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method IsEndDateMarkerForEndOfYear, addr 0x5fe5400, size 0x120, virtual false, abstract: false, final false
   inline bool IsEndDateMarkerForEndOfYear();
 
-  /// @brief Method IsStartDateMarkerForBeginningOfYear, addr 0x5ffe074, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method IsStartDateMarkerForBeginningOfYear, addr 0x5fe52e0, size 0x120, virtual false, abstract: false, final false
   inline bool IsStartDateMarkerForBeginningOfYear();
 
   static inline ::System::TimeZoneInfo_AdjustmentRule* New_ctor();
@@ -538,13 +538,13 @@ public:
 
   static inline ::System::TimeZoneInfo_AdjustmentRule* New_ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method System.Runtime.Serialization.IDeserializationCallback.OnDeserialization, addr 0x6000570, size 0x118, virtual true, abstract: false, final true
+  /// @brief Method System.Runtime.Serialization.IDeserializationCallback.OnDeserialization, addr 0x5fe77dc, size 0x118, virtual true, abstract: false, final true
   inline void System_Runtime_Serialization_IDeserializationCallback_OnDeserialization(::System::Object* sender);
 
-  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x6000688, size 0x248, virtual true, abstract: false, final true
+  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x5fe78f4, size 0x248, virtual true, abstract: false, final true
   inline void System_Runtime_Serialization_ISerializable_GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method ValidateAdjustmentRule, addr 0x600005c, size 0x4d8, virtual false, abstract: false, final false
+  /// @brief Method ValidateAdjustmentRule, addr 0x5fe72c8, size 0x4d8, virtual false, abstract: false, final false
   static inline void ValidateAdjustmentRule(::System::DateTime dateStart, ::System::DateTime dateEnd, ::System::TimeSpan daylightDelta, ::System::TimeZoneInfo_TransitionTime daylightTransitionStart,
                                             ::System::TimeZoneInfo_TransitionTime daylightTransitionEnd, bool noDaylightTransitions);
 
@@ -590,38 +590,38 @@ public:
 
   constexpr void __cordl_internal_set__noDaylightTransitions(bool value);
 
-  /// @brief Method .ctor, addr 0x6000cbc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fe7f28, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5ffffa0, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fe720c, size 0xbc, virtual false, abstract: false, final false
   inline void _ctor(::System::DateTime dateStart, ::System::DateTime dateEnd, ::System::TimeSpan daylightDelta, ::System::TimeZoneInfo_TransitionTime daylightTransitionStart,
                     ::System::TimeZoneInfo_TransitionTime daylightTransitionEnd, ::System::TimeSpan baseUtcOffsetDelta, bool noDaylightTransitions);
 
-  /// @brief Method .ctor, addr 0x60008d0, size 0x3ec, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fe7b3c, size 0x3ec, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method get_BaseUtcOffsetDelta, addr 0x5fffe24, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BaseUtcOffsetDelta, addr 0x5fe7090, size 0x8, virtual false, abstract: false, final false
   inline ::System::TimeSpan get_BaseUtcOffsetDelta();
 
-  /// @brief Method get_DateEnd, addr 0x5fffdec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DateEnd, addr 0x5fe7058, size 0x8, virtual false, abstract: false, final false
   inline ::System::DateTime get_DateEnd();
 
-  /// @brief Method get_DateStart, addr 0x5fffde4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DateStart, addr 0x5fe7050, size 0x8, virtual false, abstract: false, final false
   inline ::System::DateTime get_DateStart();
 
-  /// @brief Method get_DaylightDelta, addr 0x5fffdf4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DaylightDelta, addr 0x5fe7060, size 0x8, virtual false, abstract: false, final false
   inline ::System::TimeSpan get_DaylightDelta();
 
-  /// @brief Method get_DaylightTransitionEnd, addr 0x5fffe10, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_DaylightTransitionEnd, addr 0x5fe707c, size 0x14, virtual false, abstract: false, final false
   inline ::System::TimeZoneInfo_TransitionTime get_DaylightTransitionEnd();
 
-  /// @brief Method get_DaylightTransitionStart, addr 0x5fffdfc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_DaylightTransitionStart, addr 0x5fe7068, size 0x14, virtual false, abstract: false, final false
   inline ::System::TimeZoneInfo_TransitionTime get_DaylightTransitionStart();
 
-  /// @brief Method get_HasDaylightSaving, addr 0x5ffbc00, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method get_HasDaylightSaving, addr 0x5fe2e6c, size 0x160, virtual false, abstract: false, final false
   inline bool get_HasDaylightSaving();
 
-  /// @brief Method get_NoDaylightTransitions, addr 0x5fffe2c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_NoDaylightTransitions, addr 0x5fe7098, size 0x8, virtual false, abstract: false, final false
   inline bool get_NoDaylightTransitions();
 
   /// @brief Convert to "::System::IEquatable_1<::System::TimeZoneInfo_AdjustmentRule*>"
@@ -703,10 +703,10 @@ public:
   /// @brief Field _localTimeZone, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__localTimeZone, put = __cordl_internal_set__localTimeZone)) ::System::TimeZoneInfo* _localTimeZone;
 
-  /// @brief Method CreateLocal, addr 0x60016bc, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method CreateLocal, addr 0x5fe8928, size 0x180, virtual false, abstract: false, final false
   inline ::System::TimeZoneInfo* CreateLocal();
 
-  /// @brief Method GetCorrespondingKind, addr 0x5ffb3cc, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method GetCorrespondingKind, addr 0x5fe2638, size 0x90, virtual false, abstract: false, final false
   inline ::System::DateTimeKind GetCorrespondingKind(::System::TimeZoneInfo* timeZone);
 
   static inline ::System::TimeZoneInfo_CachedData* New_ctor();
@@ -717,10 +717,10 @@ public:
 
   constexpr void __cordl_internal_set__localTimeZone(::System::TimeZoneInfo* value);
 
-  /// @brief Method .ctor, addr 0x5fffda4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fe7010, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Local, addr 0x5ffb338, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_Local, addr 0x5fe25a4, size 0x18, virtual false, abstract: false, final false
   inline ::System::TimeZoneInfo* get_Local();
 
 protected:
@@ -779,7 +779,7 @@ public:
 
   static inline ::System::TimeZoneInfo___c__DisplayClass16_0* New_ctor();
 
-  /// @brief Method <FindTimeZoneId>b__0, addr 0x600183c, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method <FindTimeZoneId>b__0, addr 0x5fe8aa8, size 0x108, virtual false, abstract: false, final false
   inline bool _FindTimeZoneId_b__0(::StringW filePath);
 
   constexpr ::ArrayW<uint8_t> const& __cordl_internal_get_buffer() const;
@@ -818,7 +818,7 @@ public:
 
   constexpr void __cordl_internal_set_timeZoneDirectory(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5ff7844, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fdeab0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -905,25 +905,25 @@ public:
 
   static inline ::System::TimeZoneInfo___c* New_ctor();
 
-  /// @brief Method <CreateLocalUnity>b__161_0, addr 0x6001ad8, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method <CreateLocalUnity>b__161_0, addr 0x5fe8d44, size 0x88, virtual false, abstract: false, final false
   inline int32_t _CreateLocalUnity_b__161_0(::System::TimeZoneInfo_AdjustmentRule* rule1, ::System::TimeZoneInfo_AdjustmentRule* rule2);
 
-  /// @brief Method <TZif_ParsePosixDate>b__37_0, addr 0x6001ab0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method <TZif_ParsePosixDate>b__37_0, addr 0x5fe8d1c, size 0x18, virtual false, abstract: false, final false
   inline bool _TZif_ParsePosixDate_b__37_0(char16_t c);
 
-  /// @brief Method <TZif_ParsePosixName>b__34_0, addr 0x60019ac, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method <TZif_ParsePosixName>b__34_0, addr 0x5fe8c18, size 0x44, virtual false, abstract: false, final false
   inline bool _TZif_ParsePosixName_b__34_0(char16_t c);
 
-  /// @brief Method <TZif_ParsePosixName>b__34_1, addr 0x600199c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method <TZif_ParsePosixName>b__34_1, addr 0x5fe8c08, size 0x10, virtual false, abstract: false, final false
   inline bool _TZif_ParsePosixName_b__34_1(char16_t c);
 
-  /// @brief Method <TZif_ParsePosixOffset>b__35_0, addr 0x6001a54, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method <TZif_ParsePosixOffset>b__35_0, addr 0x5fe8cc0, size 0x5c, virtual false, abstract: false, final false
   inline bool _TZif_ParsePosixOffset_b__35_0(char16_t c);
 
-  /// @brief Method <TZif_ParsePosixTime>b__38_0, addr 0x6001ac8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method <TZif_ParsePosixTime>b__38_0, addr 0x5fe8d34, size 0x10, virtual false, abstract: false, final false
   inline bool _TZif_ParsePosixTime_b__38_0(char16_t c);
 
-  /// @brief Method .ctor, addr 0x6001998, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fe8c04, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::TimeZoneInfo___c* getStaticF___9();
@@ -1059,160 +1059,160 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*() noexcept;
 
-  /// @brief Method CheckIsDst, addr 0x5ffe2b4, size 0x250, virtual false, abstract: false, final false
+  /// @brief Method CheckIsDst, addr 0x5fe5520, size 0x250, virtual false, abstract: false, final false
   static inline bool CheckIsDst(::System::DateTime startTime, ::System::DateTime time, ::System::DateTime endTime, bool ignoreYearAdjustment, ::System::TimeZoneInfo_AdjustmentRule* rule);
 
-  /// @brief Method CompareAdjustmentRuleToDateTime, addr 0x5ffd9a4, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method CompareAdjustmentRuleToDateTime, addr 0x5fe4c10, size 0x1b0, virtual false, abstract: false, final false
   inline int32_t CompareAdjustmentRuleToDateTime(::System::TimeZoneInfo_AdjustmentRule* rule, ::System::TimeZoneInfo_AdjustmentRule* previousRule, ::System::DateTime dateTime,
                                                  ::System::DateTime dateOnly, bool dateTimeisUtc);
 
-  /// @brief Method CompareTimeZoneFile, addr 0x5ff7848, size 0x39c, virtual false, abstract: false, final false
+  /// @brief Method CompareTimeZoneFile, addr 0x5fdeab4, size 0x39c, virtual false, abstract: false, final false
   static inline bool CompareTimeZoneFile(::StringW filePath, ::ArrayW<uint8_t> buffer, ::ArrayW<uint8_t> rawData);
 
-  /// @brief Method ConvertFromUtc, addr 0x5ffdd10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ConvertFromUtc, addr 0x5fe4f7c, size 0x8, virtual false, abstract: false, final false
   inline ::System::DateTime ConvertFromUtc(::System::DateTime dateTime, ::System::TimeSpan daylightDelta, ::System::TimeSpan baseUtcOffsetDelta);
 
-  /// @brief Method ConvertTime, addr 0x5ffb45c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method ConvertTime, addr 0x5fe26c8, size 0x8c, virtual false, abstract: false, final false
   static inline ::System::DateTime ConvertTime(::System::DateTime dateTime, ::System::TimeZoneInfo* sourceTimeZone, ::System::TimeZoneInfo* destinationTimeZone, ::System::TimeZoneInfoOptions flags);
 
-  /// @brief Method ConvertTime, addr 0x5ffb6f8, size 0x458, virtual false, abstract: false, final false
+  /// @brief Method ConvertTime, addr 0x5fe2964, size 0x458, virtual false, abstract: false, final false
   static inline ::System::DateTime ConvertTime(::System::DateTime dateTime, ::System::TimeZoneInfo* sourceTimeZone, ::System::TimeZoneInfo* destinationTimeZone, ::System::TimeZoneInfoOptions flags,
                                                ::System::TimeZoneInfo_CachedData* cachedData);
 
-  /// @brief Method ConvertTimeToUtc, addr 0x5ffc824, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method ConvertTimeToUtc, addr 0x5fe3a90, size 0xf8, virtual false, abstract: false, final false
   static inline ::System::DateTime ConvertTimeToUtc(::System::DateTime dateTime, ::System::TimeZoneInfoOptions flags);
 
-  /// @brief Method ConvertToFromUtc, addr 0x5ffdb5c, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method ConvertToFromUtc, addr 0x5fe4dc8, size 0x1b4, virtual false, abstract: false, final false
   inline ::System::DateTime ConvertToFromUtc(::System::DateTime dateTime, ::System::TimeSpan daylightDelta, ::System::TimeSpan baseUtcOffsetDelta, bool convertToUtc);
 
-  /// @brief Method ConvertToUtc, addr 0x5ffdb54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ConvertToUtc, addr 0x5fe4dc0, size 0x8, virtual false, abstract: false, final false
   inline ::System::DateTime ConvertToUtc(::System::DateTime dateTime, ::System::TimeSpan daylightDelta, ::System::TimeSpan baseUtcOffsetDelta);
 
-  /// @brief Method ConvertUtcToTimeZone, addr 0x5ffc600, size 0x224, virtual false, abstract: false, final false
+  /// @brief Method ConvertUtcToTimeZone, addr 0x5fe386c, size 0x224, virtual false, abstract: false, final false
   static inline ::System::DateTime ConvertUtcToTimeZone(int64_t ticks, ::System::TimeZoneInfo* destinationTimeZone, ::by_ref<bool> isAmbiguousLocalDst);
 
-  /// @brief Method CreateAdjustmentRule, addr 0x5fff3c0, size 0x87c, virtual false, abstract: false, final false
+  /// @brief Method CreateAdjustmentRule, addr 0x5fe662c, size 0x87c, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::List_1<::System::TimeZoneInfo_AdjustmentRule*>* CreateAdjustmentRule(int32_t year, ::by_ref<::ArrayW<int64_t>> data,
                                                                                                                      ::by_ref<::ArrayW<::StringW>> names);
 
-  /// @brief Method CreateCustomTimeZone, addr 0x5ffcea8, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method CreateCustomTimeZone, addr 0x5fe4114, size 0x98, virtual false, abstract: false, final false
   static inline ::System::TimeZoneInfo* CreateCustomTimeZone(::StringW id, ::System::TimeSpan baseUtcOffset, ::StringW displayName, ::StringW standardDisplayName);
 
-  /// @brief Method CreateCustomTimeZone, addr 0x5ffcf40, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method CreateCustomTimeZone, addr 0x5fe41ac, size 0x108, virtual false, abstract: false, final false
   static inline ::System::TimeZoneInfo* CreateCustomTimeZone(::StringW id, ::System::TimeSpan baseUtcOffset, ::StringW displayName, ::StringW standardDisplayName, ::StringW daylightDisplayName,
                                                              ::ArrayW<::System::TimeZoneInfo_AdjustmentRule*> adjustmentRules, bool disableDaylightSavingTime);
 
-  /// @brief Method CreateLocalUnity, addr 0x5ff7da0, size 0x4e8, virtual false, abstract: false, final false
+  /// @brief Method CreateLocalUnity, addr 0x5fdf00c, size 0x4e8, virtual false, abstract: false, final false
   static inline ::System::TimeZoneInfo* CreateLocalUnity();
 
-  /// @brief Method EnumerateFilesRecursively, addr 0x5ff72a4, size 0x5a0, virtual false, abstract: false, final false
+  /// @brief Method EnumerateFilesRecursively, addr 0x5fde510, size 0x5a0, virtual false, abstract: false, final false
   static inline void EnumerateFilesRecursively(::StringW path, ::System::Predicate_1<::StringW>* condition);
 
-  /// @brief Method Equals, addr 0x5ffcadc, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x5fe3d48, size 0x70, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x5ffc91c, size 0x50, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x5fe3b88, size 0x50, virtual true, abstract: false, final true
   inline bool Equals(::System::TimeZoneInfo* other);
 
-  /// @brief Method FindTimeZoneId, addr 0x5ff6e90, size 0x294, virtual false, abstract: false, final false
+  /// @brief Method FindTimeZoneId, addr 0x5fde0fc, size 0x294, virtual false, abstract: false, final false
   static inline ::StringW FindTimeZoneId(::ArrayW<uint8_t> rawData);
 
-  /// @brief Method FindTimeZoneIdUsingReadLink, addr 0x5ff6d74, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method FindTimeZoneIdUsingReadLink, addr 0x5fddfe0, size 0x11c, virtual false, abstract: false, final false
   static inline ::StringW FindTimeZoneIdUsingReadLink(::StringW tzFilePath);
 
-  /// @brief Method GetAdjustmentRuleForTime, addr 0x5ffd7f0, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method GetAdjustmentRuleForTime, addr 0x5fe4a5c, size 0x1b4, virtual false, abstract: false, final false
   inline ::System::TimeZoneInfo_AdjustmentRule* GetAdjustmentRuleForTime(::System::DateTime dateTime, bool dateTimeisUtc, ::by_ref<::System::Nullable_1<int32_t>> ruleIndex);
 
-  /// @brief Method GetAdjustmentRuleForTime, addr 0x5ffbbf4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GetAdjustmentRuleForTime, addr 0x5fe2e60, size 0xc, virtual false, abstract: false, final false
   inline ::System::TimeZoneInfo_AdjustmentRule* GetAdjustmentRuleForTime(::System::DateTime dateTime, ::by_ref<::System::Nullable_1<int32_t>> ruleIndex);
 
-  /// @brief Method GetAdjustmentRules, addr 0x5ff6094, size 0x46c, virtual false, abstract: false, final false
+  /// @brief Method GetAdjustmentRules, addr 0x5fdd300, size 0x46c, virtual false, abstract: false, final false
   inline ::ArrayW<::System::TimeZoneInfo_AdjustmentRule*> GetAdjustmentRules();
 
-  /// @brief Method GetDateTimeNowUtcOffsetFromUtc, addr 0x5ff82c4, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method GetDateTimeNowUtcOffsetFromUtc, addr 0x5fdf530, size 0x78, virtual false, abstract: false, final false
   static inline ::System::TimeSpan GetDateTimeNowUtcOffsetFromUtc(::System::DateTime time, ::by_ref<bool> isAmbiguousLocalDst);
 
-  /// @brief Method GetDaylightSavingsEndOffsetFromUtc, addr 0x5ffe98c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method GetDaylightSavingsEndOffsetFromUtc, addr 0x5fe5bf8, size 0x84, virtual false, abstract: false, final false
   inline ::System::TimeSpan GetDaylightSavingsEndOffsetFromUtc(::System::TimeSpan baseUtcOffset, ::System::TimeZoneInfo_AdjustmentRule* rule);
 
-  /// @brief Method GetDaylightSavingsStartOffsetFromUtc, addr 0x5ffe8b4, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method GetDaylightSavingsStartOffsetFromUtc, addr 0x5fe5b20, size 0xd8, virtual false, abstract: false, final false
   inline ::System::TimeSpan GetDaylightSavingsStartOffsetFromUtc(::System::TimeSpan baseUtcOffset, ::System::TimeZoneInfo_AdjustmentRule* rule, ::System::Nullable_1<int32_t> ruleIndex);
 
-  /// @brief Method GetDaylightTime, addr 0x5ffbd60, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method GetDaylightTime, addr 0x5fe2fcc, size 0x11c, virtual false, abstract: false, final false
   inline ::System::Globalization::DaylightTimeStruct GetDaylightTime(int32_t year, ::System::TimeZoneInfo_AdjustmentRule* rule, ::System::Nullable_1<int32_t> ruleIndex);
 
-  /// @brief Method GetDirectoryEntryFullPath, addr 0x5ff7124, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method GetDirectoryEntryFullPath, addr 0x5fde390, size 0x180, virtual false, abstract: false, final false
   static inline ::StringW GetDirectoryEntryFullPath(::by_ref<::GlobalNamespace::Sys_Interop_DirectoryEntry> dirent, ::StringW currentPath);
 
-  /// @brief Method GetHashCode, addr 0x5ffcb4c, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x5fe3db8, size 0xb4, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetIsAmbiguousTime, addr 0x5ffe504, size 0x3b0, virtual false, abstract: false, final false
+  /// @brief Method GetIsAmbiguousTime, addr 0x5fe5770, size 0x3b0, virtual false, abstract: false, final false
   static inline bool GetIsAmbiguousTime(::System::DateTime time, ::System::TimeZoneInfo_AdjustmentRule* rule, ::System::Globalization::DaylightTimeStruct daylightTime);
 
-  /// @brief Method GetIsDaylightSavings, addr 0x5ffc234, size 0x3cc, virtual false, abstract: false, final false
+  /// @brief Method GetIsDaylightSavings, addr 0x5fe34a0, size 0x3cc, virtual false, abstract: false, final false
   static inline bool GetIsDaylightSavings(::System::DateTime time, ::System::TimeZoneInfo_AdjustmentRule* rule, ::System::Globalization::DaylightTimeStruct daylightTime,
                                           ::System::TimeZoneInfoOptions flags);
 
-  /// @brief Method GetIsDaylightSavingsFromUtc, addr 0x5ffea10, size 0x7bc, virtual false, abstract: false, final false
+  /// @brief Method GetIsDaylightSavingsFromUtc, addr 0x5fe5c7c, size 0x7bc, virtual false, abstract: false, final false
   static inline bool GetIsDaylightSavingsFromUtc(::System::DateTime time, int32_t year, ::System::TimeSpan utc, ::System::TimeZoneInfo_AdjustmentRule* rule, ::System::Nullable_1<int32_t> ruleIndex,
                                                  ::by_ref<bool> isAmbiguousLocalDst, ::System::TimeZoneInfo* zone);
 
-  /// @brief Method GetIsInvalidTime, addr 0x5ffbe7c, size 0x3b8, virtual false, abstract: false, final false
+  /// @brief Method GetIsInvalidTime, addr 0x5fe30e8, size 0x3b8, virtual false, abstract: false, final false
   static inline bool GetIsInvalidTime(::System::DateTime time, ::System::TimeZoneInfo_AdjustmentRule* rule, ::System::Globalization::DaylightTimeStruct daylightTime);
 
-  /// @brief Method GetLocalTimeZone, addr 0x5ff6678, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method GetLocalTimeZone, addr 0x5fdd8e4, size 0x50, virtual false, abstract: false, final false
   static inline ::System::TimeZoneInfo* GetLocalTimeZone(::System::TimeZoneInfo_CachedData* cachedData);
 
-  /// @brief Method GetLocalTimeZoneFromTzFile, addr 0x5ff66c8, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method GetLocalTimeZoneFromTzFile, addr 0x5fdd934, size 0x16c, virtual false, abstract: false, final false
   static inline ::System::TimeZoneInfo* GetLocalTimeZoneFromTzFile();
 
-  /// @brief Method GetLocalUtcOffset, addr 0x5ffb2a0, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method GetLocalUtcOffset, addr 0x5fe250c, size 0x98, virtual false, abstract: false, final false
   static inline ::System::TimeSpan GetLocalUtcOffset(::System::DateTime dateTime, ::System::TimeZoneInfoOptions flags);
 
-  /// @brief Method GetPreviousAdjustmentRule, addr 0x5ffaf78, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method GetPreviousAdjustmentRule, addr 0x5fe21e4, size 0x104, virtual false, abstract: false, final false
   inline ::System::TimeZoneInfo_AdjustmentRule* GetPreviousAdjustmentRule(::System::TimeZoneInfo_AdjustmentRule* rule, ::System::Nullable_1<int32_t> ruleIndex);
 
-  /// @brief Method GetTimeZoneDirectory, addr 0x5ff6c18, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method GetTimeZoneDirectory, addr 0x5fdde84, size 0x15c, virtual false, abstract: false, final false
   static inline ::StringW GetTimeZoneDirectory();
 
-  /// @brief Method GetTimeZoneDirectoryUnity, addr 0x5fff3ac, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetTimeZoneDirectoryUnity, addr 0x5fe6618, size 0x14, virtual false, abstract: false, final false
   static inline ::StringW GetTimeZoneDirectoryUnity();
 
-  /// @brief Method GetTimeZoneFromTzData, addr 0x5ff7be4, size 0x1bc, virtual false, abstract: false, final false
+  /// @brief Method GetTimeZoneFromTzData, addr 0x5fdee50, size 0x1bc, virtual false, abstract: false, final false
   static inline ::System::TimeZoneInfo* GetTimeZoneFromTzData(::ArrayW<uint8_t> rawData, ::StringW id);
 
-  /// @brief Method GetTzEnvironmentVariable, addr 0x5ff69fc, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method GetTzEnvironmentVariable, addr 0x5fddc68, size 0x84, virtual false, abstract: false, final false
   static inline ::StringW GetTzEnvironmentVariable();
 
-  /// @brief Method GetUtcOffset, addr 0x5fff2e0, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method GetUtcOffset, addr 0x5fe654c, size 0xcc, virtual false, abstract: false, final false
   static inline ::System::TimeSpan GetUtcOffset(::System::TimeSpan baseUtcOffset, ::System::TimeZoneInfo_AdjustmentRule* adjustmentRule);
 
-  /// @brief Method GetUtcOffset, addr 0x5ffb07c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method GetUtcOffset, addr 0x5fe22e8, size 0x78, virtual false, abstract: false, final false
   inline ::System::TimeSpan GetUtcOffset(::System::DateTime dateTime);
 
-  /// @brief Method GetUtcOffset, addr 0x5ffb350, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method GetUtcOffset, addr 0x5fe25bc, size 0x7c, virtual false, abstract: false, final false
   inline ::System::TimeSpan GetUtcOffset(::System::DateTime dateTime, ::System::TimeZoneInfoOptions flags);
 
-  /// @brief Method GetUtcOffset, addr 0x5ffb0f4, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method GetUtcOffset, addr 0x5fe2360, size 0x1ac, virtual false, abstract: false, final false
   inline ::System::TimeSpan GetUtcOffset(::System::DateTime dateTime, ::System::TimeZoneInfoOptions flags, ::System::TimeZoneInfo_CachedData* cachedData);
 
-  /// @brief Method GetUtcOffset, addr 0x5ffb558, size 0x1a0, virtual false, abstract: false, final false
+  /// @brief Method GetUtcOffset, addr 0x5fe27c4, size 0x1a0, virtual false, abstract: false, final false
   static inline ::System::TimeSpan GetUtcOffset(::System::DateTime time, ::System::TimeZoneInfo* zone, ::System::TimeZoneInfoOptions flags);
 
-  /// @brief Method GetUtcOffsetFromUtc, addr 0x5ffb4e8, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method GetUtcOffsetFromUtc, addr 0x5fe2754, size 0x70, virtual false, abstract: false, final false
   static inline ::System::TimeSpan GetUtcOffsetFromUtc(::System::DateTime time, ::System::TimeZoneInfo* zone);
 
-  /// @brief Method GetUtcOffsetFromUtc, addr 0x5ffdd18, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method GetUtcOffsetFromUtc, addr 0x5fe4f84, size 0x84, virtual false, abstract: false, final false
   static inline ::System::TimeSpan GetUtcOffsetFromUtc(::System::DateTime time, ::System::TimeZoneInfo* zone, ::by_ref<bool> isDaylightSavings);
 
-  /// @brief Method GetUtcOffsetFromUtc, addr 0x5ff83bc, size 0x2f4, virtual false, abstract: false, final false
+  /// @brief Method GetUtcOffsetFromUtc, addr 0x5fdf628, size 0x2f4, virtual false, abstract: false, final false
   static inline ::System::TimeSpan GetUtcOffsetFromUtc(::System::DateTime time, ::System::TimeZoneInfo* zone, ::by_ref<bool> isDaylightSavings, ::by_ref<bool> isAmbiguousLocalDst);
 
-  /// @brief Method HasSameRules, addr 0x5ffc96c, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method HasSameRules, addr 0x5fe3bd8, size 0x170, virtual false, abstract: false, final false
   inline bool HasSameRules(::System::TimeZoneInfo* other);
 
-  /// @brief Method IsValidAdjustmentRuleOffest, addr 0x5ff905c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method IsValidAdjustmentRuleOffest, addr 0x5fe02c8, size 0x78, virtual false, abstract: false, final false
   static inline bool IsValidAdjustmentRuleOffest(::System::TimeSpan baseUtcOffset, ::System::TimeZoneInfo_AdjustmentRule* adjustmentRule);
 
   static inline ::System::TimeZoneInfo* New_ctor();
@@ -1224,108 +1224,108 @@ public:
 
   static inline ::System::TimeZoneInfo* New_ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method NormalizeAdjustmentRuleOffset, addr 0x5ff90d4, size 0x230, virtual false, abstract: false, final false
+  /// @brief Method NormalizeAdjustmentRuleOffset, addr 0x5fe0340, size 0x230, virtual false, abstract: false, final false
   static inline void NormalizeAdjustmentRuleOffset(::System::TimeSpan baseUtcOffset, ::by_ref<::System::TimeZoneInfo_AdjustmentRule*> adjustmentRule);
 
-  /// @brief Method ParseTimeOfDay, addr 0x5ff9c9c, size 0x270, virtual false, abstract: false, final false
+  /// @brief Method ParseTimeOfDay, addr 0x5fe0f08, size 0x270, virtual false, abstract: false, final false
   static inline ::System::DateTime ParseTimeOfDay(::StringW time);
 
-  /// @brief Method System.Runtime.Serialization.IDeserializationCallback.OnDeserialization, addr 0x5ffd048, size 0x1fc, virtual true, abstract: false, final true
+  /// @brief Method System.Runtime.Serialization.IDeserializationCallback.OnDeserialization, addr 0x5fe42b4, size 0x1fc, virtual true, abstract: false, final true
   inline void System_Runtime_Serialization_IDeserializationCallback_OnDeserialization(::System::Object* sender);
 
-  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x5ffd244, size 0x1dc, virtual true, abstract: false, final true
+  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x5fe44b0, size 0x1dc, virtual true, abstract: false, final true
   inline void System_Runtime_Serialization_ISerializable_GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method TZif_CalculateTransitionOffsetFromBase, addr 0x5ff8e38, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method TZif_CalculateTransitionOffsetFromBase, addr 0x5fe00a4, size 0x12c, virtual false, abstract: false, final false
   static inline ::System::TimeSpan TZif_CalculateTransitionOffsetFromBase(::System::TimeSpan transitionOffset, ::System::TimeSpan timeZoneBaseUtcOffset);
 
-  /// @brief Method TZif_CreateAdjustmentRuleForPosixFormat, addr 0x5ff9304, size 0x3b8, virtual false, abstract: false, final false
+  /// @brief Method TZif_CreateAdjustmentRuleForPosixFormat, addr 0x5fe0570, size 0x3b8, virtual false, abstract: false, final false
   static inline ::System::TimeZoneInfo_AdjustmentRule* TZif_CreateAdjustmentRuleForPosixFormat(::StringW posixFormat, ::System::DateTime startTransitionDate, ::System::TimeSpan timeZoneBaseUtcOffset);
 
-  /// @brief Method TZif_CreateTransitionTimeFromPosixRule, addr 0x5ff9a90, size 0x20c, virtual false, abstract: false, final false
+  /// @brief Method TZif_CreateTransitionTimeFromPosixRule, addr 0x5fe0cfc, size 0x20c, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<::System::TimeZoneInfo_TransitionTime> TZif_CreateTransitionTimeFromPosixRule(::StringW date, ::StringW time);
 
-  /// @brief Method TZif_GenerateAdjustmentRule, addr 0x5ff86b0, size 0x6e8, virtual false, abstract: false, final false
+  /// @brief Method TZif_GenerateAdjustmentRule, addr 0x5fdf91c, size 0x6e8, virtual false, abstract: false, final false
   static inline void TZif_GenerateAdjustmentRule(::by_ref<int32_t> index, ::System::TimeSpan timeZoneBaseUtcOffset,
                                                  ::System::Collections::Generic::List_1<::System::TimeZoneInfo_AdjustmentRule*>* rulesList, ::ArrayW<::System::DateTime> dts,
                                                  ::ArrayW<uint8_t> typeOfLocalTime, ::ArrayW<::System::TimeZoneInfo_TZifType> transitionTypes, ::ArrayW<bool> StandardTime, ::ArrayW<bool> GmtTime,
                                                  ::StringW futureTransitionsPosixFormat);
 
-  /// @brief Method TZif_GenerateAdjustmentRules, addr 0x5ff5be4, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method TZif_GenerateAdjustmentRules, addr 0x5fdce50, size 0x158, virtual false, abstract: false, final false
   static inline void TZif_GenerateAdjustmentRules(::by_ref<::ArrayW<::System::TimeZoneInfo_AdjustmentRule*>> rules, ::System::TimeSpan baseUtcOffset, ::ArrayW<::System::DateTime> dts,
                                                   ::ArrayW<uint8_t> typeOfLocalTime, ::ArrayW<::System::TimeZoneInfo_TZifType> transitionType, ::ArrayW<bool> StandardTime, ::ArrayW<bool> GmtTime,
                                                   ::StringW futureTransitionsPosixFormat);
 
-  /// @brief Method TZif_GetEarlyDateTransitionType, addr 0x5ff8d98, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method TZif_GetEarlyDateTransitionType, addr 0x5fe0004, size 0xa0, virtual false, abstract: false, final false
   static inline ::System::TimeZoneInfo_TZifType TZif_GetEarlyDateTransitionType(::ArrayW<::System::TimeZoneInfo_TZifType> transitionTypes);
 
-  /// @brief Method TZif_GetZoneAbbreviation, addr 0x5ff5b80, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method TZif_GetZoneAbbreviation, addr 0x5fdcdec, size 0x64, virtual false, abstract: false, final false
   static inline ::StringW TZif_GetZoneAbbreviation(::StringW zoneAbbreviations, int32_t index);
 
-  /// @brief Method TZif_ParseJulianDay, addr 0x5ffa15c, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method TZif_ParseJulianDay, addr 0x5fe13c8, size 0x1b0, virtual false, abstract: false, final false
   static inline void TZif_ParseJulianDay(::StringW date, ::by_ref<int32_t> month, ::by_ref<int32_t> day);
 
-  /// @brief Method TZif_ParseMDateRule, addr 0x5ff9f0c, size 0x1e8, virtual false, abstract: false, final false
+  /// @brief Method TZif_ParseMDateRule, addr 0x5fe1178, size 0x1e8, virtual false, abstract: false, final false
   static inline bool TZif_ParseMDateRule(::StringW dateRule, ::by_ref<int32_t> month, ::by_ref<int32_t> week, ::by_ref<::System::DayOfWeek> dayOfWeek);
 
-  /// @brief Method TZif_ParseOffsetString, addr 0x5ff98b8, size 0x1d8, virtual false, abstract: false, final false
+  /// @brief Method TZif_ParseOffsetString, addr 0x5fe0b24, size 0x1d8, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<::System::TimeSpan> TZif_ParseOffsetString(::StringW offset);
 
-  /// @brief Method TZif_ParsePosixDate, addr 0x5ffa7f0, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method TZif_ParsePosixDate, addr 0x5fe1a5c, size 0x114, virtual false, abstract: false, final false
   static inline ::StringW TZif_ParsePosixDate(::StringW posixFormat, ::by_ref<int32_t> index);
 
-  /// @brief Method TZif_ParsePosixDateTime, addr 0x5ffa664, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method TZif_ParsePosixDateTime, addr 0x5fe18d0, size 0xe8, virtual false, abstract: false, final false
   static inline void TZif_ParsePosixDateTime(::StringW posixFormat, ::by_ref<int32_t> index, ::by_ref<::StringW> date, ::by_ref<::StringW> time);
 
-  /// @brief Method TZif_ParsePosixFormat, addr 0x5ff96bc, size 0x1fc, virtual false, abstract: false, final false
+  /// @brief Method TZif_ParsePosixFormat, addr 0x5fe0928, size 0x1fc, virtual false, abstract: false, final false
   static inline bool TZif_ParsePosixFormat(::StringW posixFormat, ::by_ref<::StringW> standardName, ::by_ref<::StringW> standardOffset, ::by_ref<::StringW> daylightSavingsName,
                                            ::by_ref<::StringW> daylightSavingsOffset, ::by_ref<::StringW> start, ::by_ref<::StringW> startTime, ::by_ref<::StringW> end, ::by_ref<::StringW> endTime);
 
-  /// @brief Method TZif_ParsePosixName, addr 0x5ffa30c, size 0x244, virtual false, abstract: false, final false
+  /// @brief Method TZif_ParsePosixName, addr 0x5fe1578, size 0x244, virtual false, abstract: false, final false
   static inline ::StringW TZif_ParsePosixName(::StringW posixFormat, ::by_ref<int32_t> index);
 
-  /// @brief Method TZif_ParsePosixOffset, addr 0x5ffa550, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method TZif_ParsePosixOffset, addr 0x5fe17bc, size 0x114, virtual false, abstract: false, final false
   static inline ::StringW TZif_ParsePosixOffset(::StringW posixFormat, ::by_ref<int32_t> index);
 
-  /// @brief Method TZif_ParsePosixString, addr 0x5ffa74c, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method TZif_ParsePosixString, addr 0x5fe19b8, size 0xa4, virtual false, abstract: false, final false
   static inline ::StringW TZif_ParsePosixString(::StringW posixFormat, ::by_ref<int32_t> index, ::System::Func_2<char16_t, bool>* breakCondition);
 
-  /// @brief Method TZif_ParsePosixTime, addr 0x5ffa904, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method TZif_ParsePosixTime, addr 0x5fe1b70, size 0x114, virtual false, abstract: false, final false
   static inline ::StringW TZif_ParsePosixTime(::StringW posixFormat, ::by_ref<int32_t> index);
 
-  /// @brief Method TZif_ParseRaw, addr 0x5ff566c, size 0x514, virtual false, abstract: false, final false
+  /// @brief Method TZif_ParseRaw, addr 0x5fdc8d8, size 0x514, virtual false, abstract: false, final false
   static inline void TZif_ParseRaw(::ArrayW<uint8_t> data, ::by_ref<::System::TimeZoneInfo_TZifHead> t, ::by_ref<::ArrayW<::System::DateTime>> dts, ::by_ref<::ArrayW<uint8_t>> typeOfLocalTime,
                                    ::by_ref<::ArrayW<::System::TimeZoneInfo_TZifType>> transitionType, ::by_ref<::StringW> zoneAbbreviations, ::by_ref<::ArrayW<bool>> StandardTime,
                                    ::by_ref<::ArrayW<bool>> GmtTime, ::by_ref<::StringW> futureTransitionsPosixFormat);
 
-  /// @brief Method TZif_ToInt32, addr 0x5ffaa18, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method TZif_ToInt32, addr 0x5fe1c84, size 0x30, virtual false, abstract: false, final false
   static inline int32_t TZif_ToInt32(::ArrayW<uint8_t> value, int32_t startIndex);
 
-  /// @brief Method TZif_ToInt64, addr 0x5ffaa48, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method TZif_ToInt64, addr 0x5fe1cb4, size 0x30, virtual false, abstract: false, final false
   static inline int64_t TZif_ToInt64(::ArrayW<uint8_t> value, int32_t startIndex);
 
-  /// @brief Method TZif_ToUnixTime, addr 0x5ffaa78, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method TZif_ToUnixTime, addr 0x5fe1ce4, size 0x9c, virtual false, abstract: false, final false
   static inline int64_t TZif_ToUnixTime(::ArrayW<uint8_t> value, int32_t startIndex, ::System::TimeZoneInfo_TZVersion version);
 
-  /// @brief Method TZif_UnixTimeToDateTime, addr 0x5ffab14, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method TZif_UnixTimeToDateTime, addr 0x5fe1d80, size 0xfc, virtual false, abstract: false, final false
   static inline ::System::DateTime TZif_UnixTimeToDateTime(int64_t unixTime);
 
-  /// @brief Method ToString, addr 0x5ffcd54, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x5fe3fc0, size 0x20, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method TransitionTimeToDateTime, addr 0x5ffdd9c, size 0x2d8, virtual false, abstract: false, final false
+  /// @brief Method TransitionTimeToDateTime, addr 0x5fe5008, size 0x2d8, virtual false, abstract: false, final false
   static inline ::System::DateTime TransitionTimeToDateTime(int32_t year, ::System::TimeZoneInfo_TransitionTime transitionTime);
 
-  /// @brief Method TryGetLocalTzFile, addr 0x5ff6834, size 0x1c8, virtual false, abstract: false, final false
+  /// @brief Method TryGetLocalTzFile, addr 0x5fddaa0, size 0x1c8, virtual false, abstract: false, final false
   static inline bool TryGetLocalTzFile(::by_ref<::ArrayW<uint8_t>> rawData, ::by_ref<::StringW> id);
 
-  /// @brief Method TryLoadTzFile, addr 0x5ff6a80, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method TryLoadTzFile, addr 0x5fddcec, size 0x198, virtual false, abstract: false, final false
   static inline bool TryLoadTzFile(::StringW tzFilePath, ::by_ref<::ArrayW<uint8_t>> rawData, ::by_ref<::StringW> id);
 
-  /// @brief Method UtcOffsetOutOfRange, addr 0x5fff1cc, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method UtcOffsetOutOfRange, addr 0x5fe6438, size 0xdc, virtual false, abstract: false, final false
   static inline bool UtcOffsetOutOfRange(::System::TimeSpan offset);
 
-  /// @brief Method ValidateTimeZoneInfo, addr 0x5ff5d3c, size 0x358, virtual false, abstract: false, final false
+  /// @brief Method ValidateTimeZoneInfo, addr 0x5fdcfa8, size 0x358, virtual false, abstract: false, final false
   static inline void ValidateTimeZoneInfo(::StringW id, ::System::TimeSpan baseUtcOffset, ::ArrayW<::System::TimeZoneInfo_AdjustmentRule*> adjustmentRules, ::by_ref<bool> adjustmentRulesSupportDst);
 
   constexpr ::ArrayW<::System::TimeZoneInfo_AdjustmentRule*> const& __cordl_internal_get__adjustmentRules() const;
@@ -1370,17 +1370,17 @@ public:
 
   constexpr void __cordl_internal_set__supportsDaylightSavingTime(bool value);
 
-  /// @brief Method .ctor, addr 0x5fffda8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fe7014, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5ff51bc, size 0x4b0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fdc428, size 0x4b0, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> data, ::StringW id, bool dstDisabled);
 
-  /// @brief Method .ctor, addr 0x5ffcdd0, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fe403c, size 0xd8, virtual false, abstract: false, final false
   inline void _ctor(::StringW id, ::System::TimeSpan baseUtcOffset, ::StringW displayName, ::StringW standardDisplayName, ::StringW daylightDisplayName,
                     ::ArrayW<::System::TimeZoneInfo_AdjustmentRule*> adjustmentRules, bool disableDaylightSavingTime);
 
-  /// @brief Method .ctor, addr 0x5ffd420, size 0x3d0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fe468c, size 0x3d0, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
   static inline ::System::TimeSpan getStaticF_MaxOffset();
@@ -1395,25 +1395,25 @@ public:
 
   static inline ::System::TimeZoneInfo* getStaticF_s_utcTimeZone();
 
-  /// @brief Method get_BaseUtcOffset, addr 0x5ffaf68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BaseUtcOffset, addr 0x5fe21d4, size 0x8, virtual false, abstract: false, final false
   inline ::System::TimeSpan get_BaseUtcOffset();
 
-  /// @brief Method get_DaylightName, addr 0x5ffaf48, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_DaylightName, addr 0x5fe21b4, size 0x20, virtual false, abstract: false, final false
   inline ::StringW get_DaylightName();
 
-  /// @brief Method get_DisplayName, addr 0x5ffaf08, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_DisplayName, addr 0x5fe2174, size 0x20, virtual false, abstract: false, final false
   inline ::StringW get_DisplayName();
 
-  /// @brief Method get_Local, addr 0x5ff833c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_Local, addr 0x5fdf5a8, size 0x80, virtual false, abstract: false, final false
   static inline ::System::TimeZoneInfo* get_Local();
 
-  /// @brief Method get_StandardName, addr 0x5ffaf28, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_StandardName, addr 0x5fe2194, size 0x20, virtual false, abstract: false, final false
   inline ::StringW get_StandardName();
 
-  /// @brief Method get_SupportsDaylightSavingTime, addr 0x5ffaf70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SupportsDaylightSavingTime, addr 0x5fe21dc, size 0x8, virtual false, abstract: false, final false
   inline bool get_SupportsDaylightSavingTime();
 
-  /// @brief Method get_Utc, addr 0x5ffcd74, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_Utc, addr 0x5fe3fe0, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::TimeZoneInfo* get_Utc();
 
   /// @brief Convert to "::System::IEquatable_1<::System::TimeZoneInfo*>"

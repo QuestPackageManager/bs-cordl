@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/TypeHandleRef.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -38,16 +38,16 @@ public:
 
   constexpr void __cordl_internal_set_value(::System::RuntimeTypeHandle value);
 
-  /// @brief Method .ctor, addr 0x65ab628, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65928a0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x65ac25c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65934d4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::RuntimeTypeHandle value);
 
-  /// @brief Method get_Value, addr 0x65ae6b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x6595930, size 0x8, virtual false, abstract: false, final false
   inline ::System::RuntimeTypeHandle get_Value();
 
-  /// @brief Method set_Value, addr 0x65ae6c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Value, addr 0x6595938, size 0x8, virtual false, abstract: false, final false
   inline void set_Value(::System::RuntimeTypeHandle value);
 
 protected:
@@ -65,7 +65,7 @@ public:
   TypeHandleRef(TypeHandleRef const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16439 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16437 };
 
   /// @brief Field value, offset: 0x10, size: 0x8, def value: None
   ::System::RuntimeTypeHandle ___value;

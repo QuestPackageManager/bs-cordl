@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Net/HeaderParser.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(HeaderParser)
 namespace System {
 struct IntPtr;
@@ -27,12 +27,12 @@ namespace System::Net {
 class CORDL_TYPE HeaderParser : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method Invoke, addr 0x687ad38, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x6861fb0, size 0x14, virtual true, abstract: false, final false
   inline ::ArrayW<::StringW> Invoke(::StringW value);
 
   static inline ::System::Net::HeaderParser* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x687acbc, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6861f34, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -50,7 +50,7 @@ public:
   HeaderParser(HeaderParser const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12466 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12464 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

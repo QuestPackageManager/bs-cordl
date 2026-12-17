@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Mono/Security/Interface/MonoTlsConnectionInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Mono/Security/Interface/zzzz__CipherSuiteCode_def.hpp"
 #include "Mono/Security/Interface/zzzz__TlsProtocols_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MonoTlsConnectionInfo)
 namespace Mono::Security::Interface {
 struct CipherSuiteCode;
@@ -48,7 +48,7 @@ public:
 
   static inline ::Mono::Security::Interface::MonoTlsConnectionInfo* New_ctor();
 
-  /// @brief Method ToString, addr 0x5ef2958, size 0xe0, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x5ed9bc4, size 0xe0, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::Mono::Security::Interface::CipherSuiteCode const& __cordl_internal_get__CipherSuiteCode_k__BackingField() const;
@@ -69,27 +69,27 @@ public:
 
   constexpr void __cordl_internal_set__ProtocolVersion_k__BackingField(::Mono::Security::Interface::TlsProtocols value);
 
-  /// @brief Method .ctor, addr 0x5ef2a38, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ed9ca4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_CipherSuiteCode, addr 0x5ef2930, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CipherSuiteCode, addr 0x5ed9b9c, size 0x8, virtual false, abstract: false, final false
   inline ::Mono::Security::Interface::CipherSuiteCode get_CipherSuiteCode();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ProtocolVersion, addr 0x5ef2940, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ProtocolVersion, addr 0x5ed9bac, size 0x8, virtual false, abstract: false, final false
   inline ::Mono::Security::Interface::TlsProtocols get_ProtocolVersion();
 
   /// [CompilerGenerated]
-  /// @brief Method set_CipherSuiteCode, addr 0x5ef2938, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CipherSuiteCode, addr 0x5ed9ba4, size 0x8, virtual false, abstract: false, final false
   inline void set_CipherSuiteCode(::Mono::Security::Interface::CipherSuiteCode value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_PeerDomainName, addr 0x5ef2950, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_PeerDomainName, addr 0x5ed9bbc, size 0x8, virtual false, abstract: false, final false
   inline void set_PeerDomainName(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ProtocolVersion, addr 0x5ef2948, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ProtocolVersion, addr 0x5ed9bb4, size 0x8, virtual false, abstract: false, final false
   inline void set_ProtocolVersion(::Mono::Security::Interface::TlsProtocols value);
 
 protected:
@@ -107,7 +107,7 @@ public:
   MonoTlsConnectionInfo(MonoTlsConnectionInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20045 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20043 };
 
   /// [CompilerGenerated]
   /// @brief Field <CipherSuiteCode>k__BackingField, offset: 0x10, size: 0x2, def value: None

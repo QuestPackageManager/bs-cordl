@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRExternalComposition.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__OVRComposition_def.hpp"
 #include "UnityEngine/zzzz__RenderTexture_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(OVRExternalComposition)
@@ -111,40 +111,40 @@ public:
   /// @brief Field skipFrame, offset 0x68, size 0x1
   __declspec(property(get = __cordl_internal_get_skipFrame, put = __cordl_internal_set_skipFrame)) bool skipFrame;
 
-  /// @brief Method CacheAudioData, addr 0x624dbf0, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method CacheAudioData, addr 0x6234e5c, size 0x160, virtual false, abstract: false, final false
   inline void CacheAudioData(::ArrayW<float_t> data, int32_t channels);
 
-  /// @brief Method CastMrcFrame, addr 0x624c6bc, size 0x238, virtual false, abstract: false, final false
+  /// @brief Method CastMrcFrame, addr 0x6233928, size 0x238, virtual false, abstract: false, final false
   inline int32_t CastMrcFrame(int32_t castTextureIndex);
 
-  /// @brief Method Cleanup, addr 0x624d9cc, size 0x224, virtual true, abstract: false, final false
+  /// @brief Method Cleanup, addr 0x6234c38, size 0x224, virtual true, abstract: false, final false
   inline void Cleanup();
 
-  /// @brief Method CleanupAudioFilter, addr 0x624c560, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method CleanupAudioFilter, addr 0x62337cc, size 0x15c, virtual false, abstract: false, final false
   inline void CleanupAudioFilter();
 
-  /// @brief Method CompositionMethod, addr 0x624adb4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method CompositionMethod, addr 0x6232020, size 0x8, virtual true, abstract: false, final false
   inline ::GlobalNamespace::OVRManager_CompositionMethod CompositionMethod();
 
-  /// @brief Method DisplayRefreshRateChanged, addr 0x624dd50, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method DisplayRefreshRateChanged, addr 0x6234fbc, size 0x14, virtual false, abstract: false, final false
   inline void DisplayRefreshRateChanged(float_t fromRefreshRate, float_t toRefreshRate);
 
-  /// @brief Method GetAndResetAudioData, addr 0x624c8f4, size 0x1fc, virtual false, abstract: false, final false
+  /// @brief Method GetAndResetAudioData, addr 0x6233b60, size 0x1fc, virtual false, abstract: false, final false
   inline void GetAndResetAudioData(::by_ref<::ArrayW<float_t>> audioData, ::by_ref<int32_t> audioFrames, ::by_ref<int32_t> channels);
 
   static inline ::GlobalNamespace::OVRExternalComposition* New_ctor(::UnityEngine::GameObject* parentObject, ::UnityEngine::Camera* mainCamera,
                                                                     ::GlobalNamespace::OVRMixedRealityCaptureConfiguration* configuration);
 
-  /// @brief Method RefreshAudioFilter, addr 0x624bf64, size 0x5fc, virtual false, abstract: false, final false
+  /// @brief Method RefreshAudioFilter, addr 0x62331d0, size 0x5fc, virtual false, abstract: false, final false
   inline void RefreshAudioFilter(::UnityEngine::Camera* mainCamera);
 
-  /// @brief Method RefreshCameraObjects, addr 0x624b3d4, size 0xb90, virtual false, abstract: false, final false
+  /// @brief Method RefreshCameraObjects, addr 0x6232640, size 0xb90, virtual false, abstract: false, final false
   inline void RefreshCameraObjects(::UnityEngine::GameObject* parentObject, ::UnityEngine::Camera* mainCamera, ::GlobalNamespace::OVRMixedRealityCaptureConfiguration* configuration);
 
-  /// @brief Method SetCameraTargetTexture, addr 0x624caf0, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method SetCameraTargetTexture, addr 0x6233d5c, size 0x1cc, virtual false, abstract: false, final false
   inline void SetCameraTargetTexture(int32_t drawTextureIndex);
 
-  /// @brief Method Update, addr 0x624ccbc, size 0xd10, virtual true, abstract: false, final false
+  /// @brief Method Update, addr 0x6233f28, size 0xd10, virtual true, abstract: false, final false
   inline void Update(::UnityEngine::GameObject* gameObject, ::UnityEngine::Camera* mainCamera, ::GlobalNamespace::OVRMixedRealityCaptureConfiguration* configuration,
                      ::GlobalNamespace::OVRManager_TrackingOrigin trackingOrigin);
 
@@ -268,7 +268,7 @@ public:
 
   constexpr void __cordl_internal_set_skipFrame(bool value);
 
-  /// @brief Method .ctor, addr 0x624adbc, size 0x618, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6232028, size 0x618, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::GameObject* parentObject, ::UnityEngine::Camera* mainCamera, ::GlobalNamespace::OVRMixedRealityCaptureConfiguration* configuration);
 
 protected:
@@ -286,7 +286,7 @@ public:
   OVRExternalComposition(OVRExternalComposition const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7172 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7170 };
 
   /// @brief Field previousMainCameraObject, offset: 0x40, size: 0x8, def value: None
   ::UnityW<::UnityEngine::GameObject> ___previousMainCameraObject;

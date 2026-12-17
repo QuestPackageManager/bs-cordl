@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Diagnostics/TraceFilter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TraceFilter)
 namespace System::Diagnostics {
@@ -31,7 +31,7 @@ namespace System::Diagnostics {
 class CORDL_TYPE TraceFilter : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method ShouldTrace, addr 0x67fdda8, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method ShouldTrace, addr 0x67e5020, size 0x30, virtual false, abstract: false, final false
   inline bool ShouldTrace(::System::Diagnostics::TraceEventCache* cache, ::StringW source, ::System::Diagnostics::TraceEventType eventType, int32_t id, ::StringW formatOrMessage);
 
   /// @brief Method ShouldTrace, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -53,7 +53,7 @@ public:
   TraceFilter(TraceFilter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12078 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12076 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

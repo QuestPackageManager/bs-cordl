@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BGLib/JsonExtension/ColorConverter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/zzzz__JsonConverter_1_def.hpp"
@@ -39,14 +39,14 @@ public:
   // Declarations
   static inline ::BGLib::JsonExtension::ColorConverter* New_ctor();
 
-  /// @brief Method ReadJson, addr 0x35c5158, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method ReadJson, addr 0x35af970, size 0xbc, virtual true, abstract: false, final false
   inline ::UnityEngine::Color ReadJson(::Newtonsoft::Json::JsonReader* reader, ::System::Type* objectType, ::UnityEngine::Color existingValue, bool hasExistingValue,
                                        ::Newtonsoft::Json::JsonSerializer* serializer);
 
-  /// @brief Method WriteJson, addr 0x35c5214, size 0x198, virtual true, abstract: false, final false
+  /// @brief Method WriteJson, addr 0x35afa2c, size 0x198, virtual true, abstract: false, final false
   inline void WriteJson(::Newtonsoft::Json::JsonWriter* writer, ::UnityEngine::Color value, ::Newtonsoft::Json::JsonSerializer* serializer);
 
-  /// @brief Method .ctor, addr 0x35c53ac, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35afbc4, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -64,7 +64,7 @@ public:
   ColorConverter(ColorConverter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24236 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24152 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

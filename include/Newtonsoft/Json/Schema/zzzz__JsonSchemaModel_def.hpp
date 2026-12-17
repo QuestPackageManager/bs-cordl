@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Schema/JsonSchemaModel.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/Schema/zzzz__JsonSchemaType_def.hpp"
 #include "System/zzzz__Nullable_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(JsonSchemaModel)
@@ -172,10 +172,10 @@ public:
   /// @brief Field <UniqueItems>k__BackingField, offset 0xa3, size 0x1
   __declspec(property(get = __cordl_internal_get__UniqueItems_k__BackingField, put = __cordl_internal_set__UniqueItems_k__BackingField)) bool _UniqueItems_k__BackingField;
 
-  /// @brief Method Combine, addr 0x61bbbe0, size 0x37c, virtual false, abstract: false, final false
+  /// @brief Method Combine, addr 0x61a2e4c, size 0x37c, virtual false, abstract: false, final false
   static inline void Combine(::Newtonsoft::Json::Schema::JsonSchemaModel* model, ::Newtonsoft::Json::Schema::JsonSchema* schema);
 
-  /// @brief Method Create, addr 0x61bb8fc, size 0x2e4, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x61a2b68, size 0x2e4, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::Schema::JsonSchemaModel* Create(::System::Collections::Generic::IList_1<::Newtonsoft::Json::Schema::JsonSchema*>* schemata);
 
   static inline ::Newtonsoft::Json::Schema::JsonSchemaModel* New_ctor();
@@ -318,191 +318,191 @@ public:
 
   constexpr void __cordl_internal_set__UniqueItems_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x61bb8e4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61a2b50, size 0x18, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_AdditionalItems, addr 0x61bb874, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AdditionalItems, addr 0x61a2ae0, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Schema::JsonSchemaModel* get_AdditionalItems();
 
   /// [CompilerGenerated]
-  /// @brief Method get_AdditionalProperties, addr 0x61bb864, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AdditionalProperties, addr 0x61a2ad0, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Schema::JsonSchemaModel* get_AdditionalProperties();
 
   /// [CompilerGenerated]
-  /// @brief Method get_AllowAdditionalItems, addr 0x61bb8a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AllowAdditionalItems, addr 0x61a2b10, size 0x8, virtual false, abstract: false, final false
   inline bool get_AllowAdditionalItems();
 
   /// [CompilerGenerated]
-  /// @brief Method get_AllowAdditionalProperties, addr 0x61bb894, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AllowAdditionalProperties, addr 0x61a2b00, size 0x8, virtual false, abstract: false, final false
   inline bool get_AllowAdditionalProperties();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Disallow, addr 0x61bb8d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Disallow, addr 0x61a2b40, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Schema::JsonSchemaType get_Disallow();
 
   /// [CompilerGenerated]
-  /// @brief Method get_DivisibleBy, addr 0x61bb7a8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_DivisibleBy, addr 0x61a2a14, size 0xc, virtual false, abstract: false, final false
   inline ::System::Nullable_1<double_t> get_DivisibleBy();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Enum, addr 0x61bb8c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Enum, addr 0x61a2b30, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IList_1<::Newtonsoft::Json::Linq::JToken*>* get_Enum();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ExclusiveMaximum, addr 0x61bb7f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ExclusiveMaximum, addr 0x61a2a60, size 0x8, virtual false, abstract: false, final false
   inline bool get_ExclusiveMaximum();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ExclusiveMinimum, addr 0x61bb7e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ExclusiveMinimum, addr 0x61a2a50, size 0x8, virtual false, abstract: false, final false
   inline bool get_ExclusiveMinimum();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Items, addr 0x61bb834, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Items, addr 0x61a2aa0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IList_1<::Newtonsoft::Json::Schema::JsonSchemaModel*>* get_Items();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Maximum, addr 0x61bb7d0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_Maximum, addr 0x61a2a3c, size 0xc, virtual false, abstract: false, final false
   inline ::System::Nullable_1<double_t> get_Maximum();
 
   /// [CompilerGenerated]
-  /// @brief Method get_MaximumItems, addr 0x61bb814, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MaximumItems, addr 0x61a2a80, size 0x8, virtual false, abstract: false, final false
   inline ::System::Nullable_1<int32_t> get_MaximumItems();
 
   /// [CompilerGenerated]
-  /// @brief Method get_MaximumLength, addr 0x61bb798, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MaximumLength, addr 0x61a2a04, size 0x8, virtual false, abstract: false, final false
   inline ::System::Nullable_1<int32_t> get_MaximumLength();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Minimum, addr 0x61bb7bc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_Minimum, addr 0x61a2a28, size 0xc, virtual false, abstract: false, final false
   inline ::System::Nullable_1<double_t> get_Minimum();
 
   /// [CompilerGenerated]
-  /// @brief Method get_MinimumItems, addr 0x61bb804, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MinimumItems, addr 0x61a2a70, size 0x8, virtual false, abstract: false, final false
   inline ::System::Nullable_1<int32_t> get_MinimumItems();
 
   /// [CompilerGenerated]
-  /// @brief Method get_MinimumLength, addr 0x61bb788, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MinimumLength, addr 0x61a29f4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Nullable_1<int32_t> get_MinimumLength();
 
   /// [CompilerGenerated]
-  /// @brief Method get_PatternProperties, addr 0x61bb854, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_PatternProperties, addr 0x61a2ac0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IDictionary_2<::StringW, ::Newtonsoft::Json::Schema::JsonSchemaModel*>* get_PatternProperties();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Patterns, addr 0x61bb824, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Patterns, addr 0x61a2a90, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IList_1<::StringW>* get_Patterns();
 
   /// [CompilerGenerated]
-  /// @brief Method get_PositionalItemsValidation, addr 0x61bb884, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_PositionalItemsValidation, addr 0x61a2af0, size 0x8, virtual false, abstract: false, final false
   inline bool get_PositionalItemsValidation();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Properties, addr 0x61bb844, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Properties, addr 0x61a2ab0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IDictionary_2<::StringW, ::Newtonsoft::Json::Schema::JsonSchemaModel*>* get_Properties();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Required, addr 0x61bb768, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Required, addr 0x61a29d4, size 0x8, virtual false, abstract: false, final false
   inline bool get_Required();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Type, addr 0x61bb778, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Type, addr 0x61a29e4, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Schema::JsonSchemaType get_Type();
 
   /// [CompilerGenerated]
-  /// @brief Method get_UniqueItems, addr 0x61bb8b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_UniqueItems, addr 0x61a2b20, size 0x8, virtual false, abstract: false, final false
   inline bool get_UniqueItems();
 
   /// [CompilerGenerated]
-  /// @brief Method set_AdditionalItems, addr 0x61bb87c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_AdditionalItems, addr 0x61a2ae8, size 0x8, virtual false, abstract: false, final false
   inline void set_AdditionalItems(::Newtonsoft::Json::Schema::JsonSchemaModel* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_AdditionalProperties, addr 0x61bb86c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_AdditionalProperties, addr 0x61a2ad8, size 0x8, virtual false, abstract: false, final false
   inline void set_AdditionalProperties(::Newtonsoft::Json::Schema::JsonSchemaModel* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_AllowAdditionalItems, addr 0x61bb8ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_AllowAdditionalItems, addr 0x61a2b18, size 0x8, virtual false, abstract: false, final false
   inline void set_AllowAdditionalItems(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_AllowAdditionalProperties, addr 0x61bb89c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_AllowAdditionalProperties, addr 0x61a2b08, size 0x8, virtual false, abstract: false, final false
   inline void set_AllowAdditionalProperties(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Disallow, addr 0x61bb8dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Disallow, addr 0x61a2b48, size 0x8, virtual false, abstract: false, final false
   inline void set_Disallow(::Newtonsoft::Json::Schema::JsonSchemaType value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_DivisibleBy, addr 0x61bb7b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_DivisibleBy, addr 0x61a2a20, size 0x8, virtual false, abstract: false, final false
   inline void set_DivisibleBy(::System::Nullable_1<double_t> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Enum, addr 0x61bb8cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Enum, addr 0x61a2b38, size 0x8, virtual false, abstract: false, final false
   inline void set_Enum(::System::Collections::Generic::IList_1<::Newtonsoft::Json::Linq::JToken*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ExclusiveMaximum, addr 0x61bb7fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ExclusiveMaximum, addr 0x61a2a68, size 0x8, virtual false, abstract: false, final false
   inline void set_ExclusiveMaximum(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ExclusiveMinimum, addr 0x61bb7ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ExclusiveMinimum, addr 0x61a2a58, size 0x8, virtual false, abstract: false, final false
   inline void set_ExclusiveMinimum(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Items, addr 0x61bb83c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Items, addr 0x61a2aa8, size 0x8, virtual false, abstract: false, final false
   inline void set_Items(::System::Collections::Generic::IList_1<::Newtonsoft::Json::Schema::JsonSchemaModel*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Maximum, addr 0x61bb7dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Maximum, addr 0x61a2a48, size 0x8, virtual false, abstract: false, final false
   inline void set_Maximum(::System::Nullable_1<double_t> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_MaximumItems, addr 0x61bb81c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_MaximumItems, addr 0x61a2a88, size 0x8, virtual false, abstract: false, final false
   inline void set_MaximumItems(::System::Nullable_1<int32_t> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_MaximumLength, addr 0x61bb7a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_MaximumLength, addr 0x61a2a0c, size 0x8, virtual false, abstract: false, final false
   inline void set_MaximumLength(::System::Nullable_1<int32_t> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Minimum, addr 0x61bb7c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Minimum, addr 0x61a2a34, size 0x8, virtual false, abstract: false, final false
   inline void set_Minimum(::System::Nullable_1<double_t> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_MinimumItems, addr 0x61bb80c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_MinimumItems, addr 0x61a2a78, size 0x8, virtual false, abstract: false, final false
   inline void set_MinimumItems(::System::Nullable_1<int32_t> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_MinimumLength, addr 0x61bb790, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_MinimumLength, addr 0x61a29fc, size 0x8, virtual false, abstract: false, final false
   inline void set_MinimumLength(::System::Nullable_1<int32_t> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_PatternProperties, addr 0x61bb85c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_PatternProperties, addr 0x61a2ac8, size 0x8, virtual false, abstract: false, final false
   inline void set_PatternProperties(::System::Collections::Generic::IDictionary_2<::StringW, ::Newtonsoft::Json::Schema::JsonSchemaModel*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Patterns, addr 0x61bb82c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Patterns, addr 0x61a2a98, size 0x8, virtual false, abstract: false, final false
   inline void set_Patterns(::System::Collections::Generic::IList_1<::StringW>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_PositionalItemsValidation, addr 0x61bb88c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_PositionalItemsValidation, addr 0x61a2af8, size 0x8, virtual false, abstract: false, final false
   inline void set_PositionalItemsValidation(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Properties, addr 0x61bb84c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Properties, addr 0x61a2ab8, size 0x8, virtual false, abstract: false, final false
   inline void set_Properties(::System::Collections::Generic::IDictionary_2<::StringW, ::Newtonsoft::Json::Schema::JsonSchemaModel*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Required, addr 0x61bb770, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Required, addr 0x61a29dc, size 0x8, virtual false, abstract: false, final false
   inline void set_Required(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Type, addr 0x61bb780, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Type, addr 0x61a29ec, size 0x8, virtual false, abstract: false, final false
   inline void set_Type(::Newtonsoft::Json::Schema::JsonSchemaType value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_UniqueItems, addr 0x61bb8bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_UniqueItems, addr 0x61a2b28, size 0x8, virtual false, abstract: false, final false
   inline void set_UniqueItems(bool value);
 
 protected:
@@ -520,7 +520,7 @@ public:
   JsonSchemaModel(JsonSchemaModel const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13796 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13794 };
 
   /// [CompilerGenerated]
   /// @brief Field <Required>k__BackingField, offset: 0x10, size: 0x1, def value: None

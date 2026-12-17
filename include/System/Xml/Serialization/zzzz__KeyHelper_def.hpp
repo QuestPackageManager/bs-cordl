@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Serialization/KeyHelper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(KeyHelper)
 namespace System::Text {
@@ -27,22 +27,22 @@ namespace System::Xml::Serialization {
 class CORDL_TYPE KeyHelper : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method AddField, addr 0x6750cac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method AddField, addr 0x6737f24, size 0x8, virtual false, abstract: false, final false
   static inline void AddField(::System::Text::StringBuilder* sb, int32_t n, ::StringW val);
 
-  /// @brief Method AddField, addr 0x6750cb4, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method AddField, addr 0x6737f2c, size 0xf4, virtual false, abstract: false, final false
   static inline void AddField(::System::Text::StringBuilder* sb, int32_t n, ::StringW val, ::StringW def);
 
-  /// @brief Method AddField, addr 0x6750edc, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method AddField, addr 0x6738154, size 0xdc, virtual false, abstract: false, final false
   static inline void AddField(::System::Text::StringBuilder* sb, int32_t n, ::System::Type* val);
 
-  /// @brief Method AddField, addr 0x6750da8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method AddField, addr 0x6738020, size 0x8, virtual false, abstract: false, final false
   static inline void AddField(::System::Text::StringBuilder* sb, int32_t n, bool val);
 
-  /// @brief Method AddField, addr 0x6750db0, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method AddField, addr 0x6738028, size 0x58, virtual false, abstract: false, final false
   static inline void AddField(::System::Text::StringBuilder* sb, int32_t n, bool val, bool def);
 
-  /// @brief Method AddField, addr 0x6750e08, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method AddField, addr 0x6738080, size 0xd4, virtual false, abstract: false, final false
   static inline void AddField(::System::Text::StringBuilder* sb, int32_t n, int32_t val, int32_t def);
 
 protected:
@@ -60,7 +60,7 @@ public:
   KeyHelper(KeyHelper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11459 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11457 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/AnimationState.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -35,7 +35,7 @@ namespace UnityEngine {
 class CORDL_TYPE AnimationState_BindingsMarshaller : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method ConvertToNative, addr 0x6ec55c4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method ConvertToNative, addr 0x6eac83c, size 0x14, virtual false, abstract: false, final false
   static inline ::System::IntPtr ConvertToNative(::UnityEngine::AnimationState* animationState);
 
 protected:
@@ -53,7 +53,7 @@ public:
   AnimationState_BindingsMarshaller(AnimationState_BindingsMarshaller const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20925 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20923 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -82,31 +82,31 @@ public:
 
   static inline ::UnityEngine::AnimationState* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6ec55c0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6eac838, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_clip, addr 0x6ec49dc, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method get_clip, addr 0x6eabc54, size 0x13c, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::AnimationClip> get_clip();
 
-  /// @brief Method get_clip_Injected, addr 0x6ec5584, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_clip_Injected, addr 0x6eac7fc, size 0x3c, virtual false, abstract: false, final false
   static inline ::System::IntPtr get_clip_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method set_normalizedTime, addr 0x6ec542c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method set_normalizedTime, addr 0x6eac6a4, size 0x60, virtual false, abstract: false, final false
   inline void set_normalizedTime(float_t value);
 
-  /// @brief Method set_normalizedTime_Injected, addr 0x6ec548c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method set_normalizedTime_Injected, addr 0x6eac704, size 0x4c, virtual false, abstract: false, final false
   static inline void set_normalizedTime_Injected(::System::IntPtr _unity_self, float_t value);
 
-  /// @brief Method set_speed, addr 0x6ec54d8, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method set_speed, addr 0x6eac750, size 0x60, virtual false, abstract: false, final false
   inline void set_speed(float_t value);
 
-  /// @brief Method set_speed_Injected, addr 0x6ec5538, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method set_speed_Injected, addr 0x6eac7b0, size 0x4c, virtual false, abstract: false, final false
   static inline void set_speed_Injected(::System::IntPtr _unity_self, float_t value);
 
-  /// @brief Method set_time, addr 0x6ec5380, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method set_time, addr 0x6eac5f8, size 0x60, virtual false, abstract: false, final false
   inline void set_time(float_t value);
 
-  /// @brief Method set_time_Injected, addr 0x6ec53e0, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method set_time_Injected, addr 0x6eac658, size 0x4c, virtual false, abstract: false, final false
   static inline void set_time_Injected(::System::IntPtr _unity_self, float_t value);
 
 protected:
@@ -124,7 +124,7 @@ public:
   AnimationState(AnimationState const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20926 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20924 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

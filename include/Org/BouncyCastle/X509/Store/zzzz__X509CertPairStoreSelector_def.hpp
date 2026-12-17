@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/X509/Store/X509CertPairStoreSelector.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -55,13 +55,13 @@ public:
   /// @brief Convert operator to "::System::ICloneable"
   constexpr operator ::System::ICloneable*() noexcept;
 
-  /// @brief Method Clone, addr 0x38f188c, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method Clone, addr 0x38dc0a4, size 0x5c, virtual true, abstract: false, final true
   inline ::System::Object* Clone();
 
-  /// @brief Method CloneSelector, addr 0x38f1634, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method CloneSelector, addr 0x38dbe4c, size 0x90, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::X509::Store::X509CertStoreSelector* CloneSelector(::Org::BouncyCastle::X509::Store::X509CertStoreSelector* s);
 
-  /// @brief Method Match, addr 0x38f1764, size 0x128, virtual true, abstract: false, final true
+  /// @brief Method Match, addr 0x38dbf7c, size 0x128, virtual true, abstract: false, final true
   inline bool Match(::System::Object* obj);
 
   static inline ::Org::BouncyCastle::X509::Store::X509CertPairStoreSelector* New_ctor();
@@ -86,19 +86,19 @@ public:
 
   constexpr void __cordl_internal_set_reverseSelector(::Org::BouncyCastle::X509::Store::X509CertStoreSelector* value);
 
-  /// @brief Method .ctor, addr 0x38f16c4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38dbedc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x38f16c8, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38dbee0, size 0x44, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::X509::Store::X509CertPairStoreSelector* o);
 
-  /// @brief Method get_CertPair, addr 0x38f171c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CertPair, addr 0x38dbf34, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::X509CertificatePair* get_CertPair();
 
-  /// @brief Method get_ForwardSelector, addr 0x38f170c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ForwardSelector, addr 0x38dbf24, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::Store::X509CertStoreSelector* get_ForwardSelector();
 
-  /// @brief Method get_ReverseSelector, addr 0x38f1714, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ReverseSelector, addr 0x38dbf2c, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::Store::X509CertStoreSelector* get_ReverseSelector();
 
   /// @brief Convert to "::Org::BouncyCastle::X509::Store::IX509Selector"
@@ -107,13 +107,13 @@ public:
   /// @brief Convert to "::System::ICloneable"
   constexpr ::System::ICloneable* i___System__ICloneable() noexcept;
 
-  /// @brief Method set_CertPair, addr 0x38f1724, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CertPair, addr 0x38dbf3c, size 0x8, virtual false, abstract: false, final false
   inline void set_CertPair(::Org::BouncyCastle::X509::X509CertificatePair* value);
 
-  /// @brief Method set_ForwardSelector, addr 0x38f172c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_ForwardSelector, addr 0x38dbf44, size 0x1c, virtual false, abstract: false, final false
   inline void set_ForwardSelector(::Org::BouncyCastle::X509::Store::X509CertStoreSelector* value);
 
-  /// @brief Method set_ReverseSelector, addr 0x38f1748, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_ReverseSelector, addr 0x38dbf60, size 0x1c, virtual false, abstract: false, final false
   inline void set_ReverseSelector(::Org::BouncyCastle::X509::Store::X509CertStoreSelector* value);
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PerlinNoise.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(PerlinNoise)
@@ -28,27 +28,27 @@ public:
   /// @brief Field permutation, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_permutation, put = setStaticF_permutation)) ::ArrayW<int32_t> permutation;
 
-  /// @brief Method Fade, addr 0x5ca3980, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method Fade, addr 0x5c8b5a0, size 0x2c, virtual false, abstract: false, final false
   static inline float_t Fade(float_t t);
 
-  /// @brief Method Grad3D, addr 0x5ca39c4, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method Grad3D, addr 0x5c8b5e4, size 0x74, virtual false, abstract: false, final false
   static inline float_t Grad3D(int32_t hash, float_t x, float_t y, float_t z);
 
-  /// @brief Method Inc, addr 0x5ca39ac, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Inc, addr 0x5c8b5cc, size 0x18, virtual false, abstract: false, final false
   static inline int32_t Inc(int32_t num, int32_t repeat);
 
-  /// @brief Method Lerp, addr 0x5ca3a38, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Lerp, addr 0x5c8b658, size 0x10, virtual false, abstract: false, final false
   static inline float_t Lerp(float_t a, float_t b, float_t x);
 
   static inline ::GlobalNamespace::PerlinNoise* New_ctor();
 
-  /// @brief Method OctavePerlin3D, addr 0x5ca3354, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method OctavePerlin3D, addr 0x5c8af74, size 0xe8, virtual false, abstract: false, final false
   static inline float_t OctavePerlin3D(float_t x, float_t y, float_t z, int32_t octaves, float_t persistence, int32_t repeat);
 
-  /// @brief Method Perlin3D, addr 0x5ca343c, size 0x544, virtual false, abstract: false, final false
+  /// @brief Method Perlin3D, addr 0x5c8b05c, size 0x544, virtual false, abstract: false, final false
   static inline float_t Perlin3D(float_t x, float_t y, float_t z, int32_t repeat);
 
-  /// @brief Method .ctor, addr 0x5ca3a48, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5c8b668, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<int32_t> getStaticF_p();
@@ -74,7 +74,7 @@ public:
   PerlinNoise(PerlinNoise const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22197 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22113 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

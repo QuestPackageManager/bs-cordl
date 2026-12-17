@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Utilities/TakeNObservable_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -96,7 +96,7 @@ public:
   TakeNObservable_1_Take(TakeNObservable_1_Take const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11158 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11156 };
 
   /// @brief Field m_Observer, offset: 0x10, size: 0x8, def value: None
   ::System::IObserver_1<TValue>* ___m_Observer;
@@ -166,7 +166,7 @@ public:
   TakeNObservable_1(TakeNObservable_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11159 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11157 };
 
   /// @brief Field m_Source, offset: 0x10, size: 0x8, def value: None
   ::System::IObservable_1<TValue>* ___m_Source;

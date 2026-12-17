@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/Messaging/LogicalCallContext.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(LogicalCallContext)
 namespace System::Collections {
@@ -60,19 +60,19 @@ public:
 
   __declspec(property(get = get_IsNull)) bool IsNull;
 
-  /// @brief Method Clone, addr 0x5f82060, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Clone, addr 0x5f692cc, size 0x6c, virtual false, abstract: false, final false
   inline ::System::Runtime::Remoting::Messaging::LogicalCallContext* Clone();
 
-  /// @brief Method GetData, addr 0x5f931f0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method GetData, addr 0x5f7a45c, size 0x10, virtual false, abstract: false, final false
   inline ::System::Object* GetData(::StringW name);
 
-  /// @brief Method .ctor, addr 0x5f94508, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f7b774, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Remoting::Messaging::LogicalCallContext* ctx);
 
-  /// @brief Method get_HasInfo, addr 0x5f94510, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_HasInfo, addr 0x5f7b77c, size 0x10, virtual false, abstract: false, final false
   inline bool get_HasInfo();
 
-  /// @brief Method get_IsNull, addr 0x5f8204c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_IsNull, addr 0x5f692b8, size 0x10, virtual false, abstract: false, final false
   inline bool get_IsNull();
 
   // Ctor Parameters []
@@ -139,16 +139,16 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*() noexcept;
 
-  /// @brief Method Clone, addr 0x5f93d64, size 0x618, virtual true, abstract: false, final true
+  /// @brief Method Clone, addr 0x5f7afd0, size 0x618, virtual true, abstract: false, final true
   inline ::System::Object* Clone();
 
-  /// @brief Method GetData, addr 0x5f94454, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method GetData, addr 0x5f7b6c0, size 0x2c, virtual false, abstract: false, final false
   inline ::System::Object* GetData(::StringW name);
 
-  /// @brief Method GetObjectData, addr 0x5f9399c, size 0x39c, virtual true, abstract: false, final true
+  /// @brief Method GetObjectData, addr 0x5f7ac08, size 0x39c, virtual true, abstract: false, final true
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method Merge, addr 0x5f82378, size 0x228, virtual false, abstract: false, final false
+  /// @brief Method Merge, addr 0x5f695e4, size 0x228, virtual false, abstract: false, final false
   inline void Merge(::System::Runtime::Remoting::Messaging::LogicalCallContext* lc);
 
   static inline ::System::Runtime::Remoting::Messaging::LogicalCallContext* New_ctor();
@@ -156,7 +156,7 @@ public:
   static inline ::System::Runtime::Remoting::Messaging::LogicalCallContext* New_ctor(::System::Runtime::Serialization::SerializationInfo* info,
                                                                                      ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method SetData, addr 0x5f93294, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method SetData, addr 0x5f7a500, size 0x9c, virtual false, abstract: false, final false
   inline void SetData(::StringW name, ::System::Object* data);
 
   constexpr ::System::Collections::Hashtable* const& __cordl_internal_get_m_Datastore() const;
@@ -189,21 +189,21 @@ public:
 
   constexpr void __cordl_internal_set_m_SecurityData(::System::Runtime::Remoting::Messaging::CallContextSecurityData* value);
 
-  /// @brief Method .ctor, addr 0x5f93620, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f7a88c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5f93624, size 0x30c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f7a890, size 0x30c, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
   static inline ::System::Type* getStaticF_s_callContextType();
 
-  /// @brief Method get_Datastore, addr 0x5f93930, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method get_Datastore, addr 0x5f7ab9c, size 0x6c, virtual false, abstract: false, final false
   inline ::System::Collections::Hashtable* get_Datastore();
 
-  /// @brief Method get_HasInfo, addr 0x5f82318, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_HasInfo, addr 0x5f69584, size 0x60, virtual false, abstract: false, final false
   inline bool get_HasInfo();
 
-  /// @brief Method get_HasUserData, addr 0x5f93d38, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_HasUserData, addr 0x5f7afa4, size 0x2c, virtual false, abstract: false, final false
   inline bool get_HasUserData();
 
   /// @brief Convert to "::System::ICloneable"

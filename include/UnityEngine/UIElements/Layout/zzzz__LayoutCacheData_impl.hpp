@@ -7,7 +7,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::UIElements::Layout::LayoutCacheData::*)()>(&::UnityEngine::UIElements::Layout::LayoutCacheData::ToString)> {
   constexpr static std::size_t size = 0x15c;
-  constexpr static std::size_t addrs = 0x71d651c;
+  constexpr static std::size_t addrs = 0x71bd7a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -20,7 +20,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::UIElements::Layout::LayoutCacheData::*)()>(&::UnityEngine::UIElements::Layout::LayoutCacheData::MeasurementCacheCount)> {
   constexpr static std::size_t size = 0x90;
-  constexpr static std::size_t addrs = 0x71d6678;
+  constexpr static std::size_t addrs = 0x71bd8fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -33,7 +33,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::Layout::LayoutCacheData::*)()>(&::UnityEngine::UIElements::Layout::LayoutCacheData::ClearCachedMeasurements)> {
   constexpr static std::size_t size = 0xb4;
-  constexpr static std::size_t addrs = 0x71d58ec;
+  constexpr static std::size_t addrs = 0x71bcb70;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -46,7 +46,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(void*)>(&::UnityEngine::UIElements::Layout::LayoutCacheData::ClearCachedMeasurements)> {
   constexpr static std::size_t size = 0x3c;
-  constexpr static std::size_t addrs = 0x71d6708;
+  constexpr static std::size_t addrs = 0x71bd98c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

@@ -16,7 +16,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry___c::*)()>(
     &::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry___c::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x5ec4f44;
+  constexpr static std::size_t addrs = 0x5eac1b0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry___c*>(), { ".ctor", {}, {} })));
@@ -29,7 +29,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry___c::*)(::System::Object*)>(
     &::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry___c::_InitGizmos_b__3_0)> {
   constexpr static std::size_t size = 0xa8;
-  constexpr static std::size_t addrs = 0x5ec4f48;
+  constexpr static std::size_t addrs = 0x5eac1b4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -44,7 +44,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry___c::*)(::System::Object*)>(
     &::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry___c::_InitGizmos_b__3_1)> {
   constexpr static std::size_t size = 0xb4;
-  constexpr static std::size_t addrs = 0x5ec4ff0;
+  constexpr static std::size_t addrs = 0x5eac25c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -59,7 +59,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry___c::*)(::System::Object*)>(
     &::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry___c::_InitGizmos_b__3_2)> {
   constexpr static std::size_t size = 0xbc;
-  constexpr static std::size_t addrs = 0x5ec50a4;
+  constexpr static std::size_t addrs = 0x5eac310;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -74,7 +74,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry___c::*)(::System::Object*)>(
     &::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry___c::_InitGizmos_b__3_3)> {
   constexpr static std::size_t size = 0xe8;
-  constexpr static std::size_t addrs = 0x5ec5160;
+  constexpr static std::size_t addrs = 0x5eac3cc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -89,7 +89,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry___c::*)(::System::Object*)>(
     &::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry___c::_InitGizmos_b__3_4)> {
   constexpr static std::size_t size = 0x11c;
-  constexpr static std::size_t addrs = 0x5ec5248;
+  constexpr static std::size_t addrs = 0x5eac4b4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -104,7 +104,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry___c::*)(::System::Object*)>(
     &::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry___c::_InitGizmos_b__3_5)> {
   constexpr static std::size_t size = 0x118;
-  constexpr static std::size_t addrs = 0x5ec5364;
+  constexpr static std::size_t addrs = 0x5eac5d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -119,7 +119,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry___c::*)(::System::Object*)>(
     &::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry___c::_InitGizmos_b__3_6)> {
   constexpr static std::size_t size = 0x10c;
-  constexpr static std::size_t addrs = 0x5ec547c;
+  constexpr static std::size_t addrs = 0x5eac6e8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -134,7 +134,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry___c::*)(::System::Object*)>(
     &::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry___c::_InitGizmos_b__3_7)> {
   constexpr static std::size_t size = 0x104;
-  constexpr static std::size_t addrs = 0x5ec5588;
+  constexpr static std::size_t addrs = 0x5eac7f4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -149,7 +149,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry___c::*)(::System::Object*)>(
     &::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry___c::_InitGizmos_b__3_8)> {
   constexpr static std::size_t size = 0x134;
-  constexpr static std::size_t addrs = 0x5ec568c;
+  constexpr static std::size_t addrs = 0x5eac8f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -164,7 +164,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry___c::*)(::System::Object*)>(
     &::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry___c::_InitGizmos_b__3_9)> {
   constexpr static std::size_t size = 0x134;
-  constexpr static std::size_t addrs = 0x5ec57c0;
+  constexpr static std::size_t addrs = 0x5eaca2c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -324,7 +324,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry::Init)> {
   constexpr static std::size_t size = 0x88;
-  constexpr static std::size_t addrs = 0x5ec43e4;
+  constexpr static std::size_t addrs = 0x5eab650;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry*>(), { "Init", {}, {} })));
@@ -337,7 +337,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::Meta::XR::ImmersiveDebugger::DebugGizmoType, ::System::Type*, ::System::Action_1<::System::Object*>*)>(
     &::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry::RegisterGizmoType)> {
   constexpr static std::size_t size = 0xc4;
-  constexpr static std::size_t addrs = 0x5ec446c;
+  constexpr static std::size_t addrs = 0x5eab6d8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -354,7 +354,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry::InitGizmos)> {
   constexpr static std::size_t size = 0x90c;
-  constexpr static std::size_t addrs = 0x5ec4530;
+  constexpr static std::size_t addrs = 0x5eab79c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry*>(), { "InitGizmos", {}, {} })));
@@ -367,7 +367,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::System::Type*, ::Meta::XR::ImmersiveDebugger::DebugGizmoType)>(
     &::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry::IsValidDataTypeForGizmoType)> {
   constexpr static std::size_t size = 0x178;
-  constexpr static std::size_t addrs = 0x5eb81f4;
+  constexpr static std::size_t addrs = 0x5e9f460;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -382,7 +382,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::Meta::XR::ImmersiveDebugger::DebugGizmoType, ::System::Object*)>(
     &::Meta::XR::ImmersiveDebugger::Gizmo::GizmoTypesRegistry::RenderGizmo)> {
   constexpr static std::size_t size = 0xf8;
-  constexpr static std::size_t addrs = 0x5ec3e2c;
+  constexpr static std::size_t addrs = 0x5eab098;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

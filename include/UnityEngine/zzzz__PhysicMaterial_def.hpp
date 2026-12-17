@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/PhysicMaterial.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__PhysicMaterialCombine_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(PhysicMaterial)
 namespace UnityEngine {
@@ -100,58 +100,58 @@ public:
 
   constexpr void __cordl_internal_set__staticFriction_k__BackingField(float_t value);
 
-  /// @brief Method .ctor, addr 0x703d598, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x702481c, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x703d5f0, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7024874, size 0x58, virtual false, abstract: false, final false
   inline void _ctor(::StringW name);
 
   /// [CompilerGenerated]
-  /// @brief Method get_bounceCombine, addr 0x703d688, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bounceCombine, addr 0x702490c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::PhysicMaterialCombine get_bounceCombine();
 
   /// [CompilerGenerated]
-  /// @brief Method get_bounciness, addr 0x703d648, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bounciness, addr 0x70248cc, size 0x8, virtual false, abstract: false, final false
   inline float_t get_bounciness();
 
   /// [CompilerGenerated]
-  /// @brief Method get_bouncyness, addr 0x703d698, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bouncyness, addr 0x702491c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_bouncyness();
 
   /// [CompilerGenerated]
-  /// @brief Method get_dynamicFriction, addr 0x703d658, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_dynamicFriction, addr 0x70248dc, size 0x8, virtual false, abstract: false, final false
   inline float_t get_dynamicFriction();
 
   /// [CompilerGenerated]
-  /// @brief Method get_frictionCombine, addr 0x703d678, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_frictionCombine, addr 0x70248fc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::PhysicMaterialCombine get_frictionCombine();
 
   /// [CompilerGenerated]
-  /// @brief Method get_staticFriction, addr 0x703d668, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_staticFriction, addr 0x70248ec, size 0x8, virtual false, abstract: false, final false
   inline float_t get_staticFriction();
 
   /// [CompilerGenerated]
-  /// @brief Method set_bounceCombine, addr 0x703d690, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_bounceCombine, addr 0x7024914, size 0x8, virtual false, abstract: false, final false
   inline void set_bounceCombine(::UnityEngine::PhysicMaterialCombine value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_bounciness, addr 0x703d650, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_bounciness, addr 0x70248d4, size 0x8, virtual false, abstract: false, final false
   inline void set_bounciness(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_bouncyness, addr 0x703d6a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_bouncyness, addr 0x7024924, size 0x8, virtual false, abstract: false, final false
   inline void set_bouncyness(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_dynamicFriction, addr 0x703d660, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_dynamicFriction, addr 0x70248e4, size 0x8, virtual false, abstract: false, final false
   inline void set_dynamicFriction(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_frictionCombine, addr 0x703d680, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_frictionCombine, addr 0x7024904, size 0x8, virtual false, abstract: false, final false
   inline void set_frictionCombine(::UnityEngine::PhysicMaterialCombine value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_staticFriction, addr 0x703d670, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_staticFriction, addr 0x70248f4, size 0x8, virtual false, abstract: false, final false
   inline void set_staticFriction(float_t value);
 
 protected:
@@ -169,7 +169,7 @@ public:
   PhysicMaterial(PhysicMaterial const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19129 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19127 };
 
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]
   /// [CompilerGenerated]

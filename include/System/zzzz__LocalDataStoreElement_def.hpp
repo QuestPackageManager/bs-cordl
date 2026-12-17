@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/LocalDataStoreElement.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -47,16 +47,16 @@ public:
 
   constexpr void __cordl_internal_set_m_value(::System::Object* value);
 
-  /// @brief Method .ctor, addr 0x60c73a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60ae614, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int64_t cookie);
 
-  /// @brief Method get_Cookie, addr 0x60c73c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Cookie, addr 0x60ae62c, size 0x8, virtual false, abstract: false, final false
   inline int64_t get_Cookie();
 
-  /// @brief Method get_Value, addr 0x60c73b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x60ae61c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Object* get_Value();
 
-  /// @brief Method set_Value, addr 0x60c73b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Value, addr 0x60ae624, size 0x8, virtual false, abstract: false, final false
   inline void set_Value(::System::Object* value);
 
 protected:

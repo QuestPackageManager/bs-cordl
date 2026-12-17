@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/X509Certificates/X509Certificate2Impl.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/X509Certificates/zzzz__X509CertificateImpl_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X509Certificate2Impl)
 namespace System::Collections::Generic {
@@ -68,7 +68,7 @@ public:
   /// @brief Method AppendPrivateKeyInfo, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void AppendPrivateKeyInfo(::System::Text::StringBuilder* sb);
 
-  /// @brief Method CopyWithPrivateKey, addr 0x680e8d0, size 0xb8, virtual true, abstract: false, final true
+  /// @brief Method CopyWithPrivateKey, addr 0x67f5b48, size 0xb8, virtual true, abstract: false, final true
   inline ::System::Security::Cryptography::X509Certificates::X509CertificateImpl* CopyWithPrivateKey(::System::Security::Cryptography::RSA* privateKey);
 
   /// @brief Method GetNameInfo, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -79,7 +79,7 @@ public:
   /// @brief Method Verify, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline bool Verify(::System::Security::Cryptography::X509Certificates::X509Certificate2* thisCertificate);
 
-  /// @brief Method .ctor, addr 0x680e988, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67f5c00, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Method get_Extensions, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -121,7 +121,7 @@ public:
   X509Certificate2Impl(X509Certificate2Impl const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12135 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12133 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

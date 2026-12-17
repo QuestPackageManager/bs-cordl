@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "MS/Internal/Xml/XPath/Operand.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "MS/Internal/Xml/XPath/zzzz__AstNode_def.hpp"
 #include "System/Xml/XPath/zzzz__XPathResultType_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(Operand)
 namespace MS::Internal::Xml::XPath {
@@ -57,16 +57,16 @@ public:
 
   constexpr void __cordl_internal_set__val(::System::Object* value);
 
-  /// @brief Method .ctor, addr 0x66dbcc8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66c2f40, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::StringW val);
 
-  /// @brief Method .ctor, addr 0x66dbcd8, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66c2f50, size 0x34, virtual false, abstract: false, final false
   inline void _ctor(double_t val);
 
-  /// @brief Method get_ReturnType, addr 0x66dbd14, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ReturnType, addr 0x66c2f8c, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::XPath::XPathResultType get_ReturnType();
 
-  /// @brief Method get_Type, addr 0x66dbd0c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Type, addr 0x66c2f84, size 0x8, virtual true, abstract: false, final false
   inline ::MS::Internal::Xml::XPath::AstNode_AstType get_Type();
 
 protected:
@@ -84,7 +84,7 @@ public:
   Operand(Operand const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11842 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11840 };
 
   /// @brief Field _type, offset: 0x10, size: 0x4, def value: None
   ::System::Xml::XPath::XPathResultType ____type;

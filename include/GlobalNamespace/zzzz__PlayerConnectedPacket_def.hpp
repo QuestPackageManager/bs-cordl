@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PlayerConnectedPacket.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PlayerConnectedPacket)
 namespace GlobalNamespace {
@@ -57,18 +57,18 @@ public:
   /// @brief Convert operator to "::LiteNetLib::Utils::INetSerializable"
   constexpr operator ::LiteNetLib::Utils::INetSerializable*() noexcept;
 
-  /// @brief Method Deserialize, addr 0x35ddc80, size 0x78, virtual true, abstract: false, final true
+  /// @brief Method Deserialize, addr 0x35c8498, size 0x78, virtual true, abstract: false, final true
   inline void Deserialize(::LiteNetLib::Utils::NetDataReader* reader);
 
-  /// @brief Method Init, addr 0x35ddd50, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x35c8568, size 0x14, virtual false, abstract: false, final false
   inline ::GlobalNamespace::PlayerConnectedPacket* Init(uint8_t connectionId, ::StringW userId, ::StringW userName, bool isConnectionOwner, ::StringW compatibilityVersion);
 
   static inline ::GlobalNamespace::PlayerConnectedPacket* New_ctor();
 
-  /// @brief Method Release, addr 0x35ddcf8, size 0x58, virtual true, abstract: false, final true
+  /// @brief Method Release, addr 0x35c8510, size 0x58, virtual true, abstract: false, final true
   inline void Release();
 
-  /// @brief Method Serialize, addr 0x35ddc10, size 0x70, virtual true, abstract: false, final true
+  /// @brief Method Serialize, addr 0x35c8428, size 0x70, virtual true, abstract: false, final true
   inline void Serialize(::LiteNetLib::Utils::NetDataWriter* writer);
 
   constexpr ::StringW const& __cordl_internal_get_compatibilityVersion() const;
@@ -101,10 +101,10 @@ public:
 
   constexpr void __cordl_internal_set_userName(::StringW value);
 
-  /// @brief Method .ctor, addr 0x35ddd64, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35c857c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_pool, addr 0x35ddbcc, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_pool, addr 0x35c83e4, size 0x44, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::PacketPool_1<::GlobalNamespace::PlayerConnectedPacket*>* get_pool();
 
   /// @brief Convert to "::GlobalNamespace::IPoolablePacket"
@@ -128,7 +128,7 @@ public:
   PlayerConnectedPacket(PlayerConnectedPacket const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18701 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18699 };
 
   /// @brief Field remoteConnectionId, offset: 0x10, size: 0x1, def value: None
   uint8_t ___remoteConnectionId;

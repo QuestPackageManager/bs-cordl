@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Data/DataColumnCollection.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Data/zzzz__DataColumn_def.hpp"
 #include "System/Data/zzzz__InternalDataCollectionBase_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DataColumnCollection)
 namespace System::Collections::Generic {
@@ -97,84 +97,84 @@ public:
   /// @brief Field _table, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__table, put = __cordl_internal_set__table)) ::System::Data::DataTable* _table;
 
-  /// @brief Method Add, addr 0x647a118, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x6461390, size 0xc, virtual false, abstract: false, final false
   inline void Add(::System::Data::DataColumn* column);
 
-  /// @brief Method AddAt, addr 0x647a124, size 0x250, virtual false, abstract: false, final false
+  /// @brief Method AddAt, addr 0x646139c, size 0x250, virtual false, abstract: false, final false
   inline void AddAt(int32_t index, ::System::Data::DataColumn* column);
 
-  /// @brief Method AddColumnsImplementingIChangeTrackingList, addr 0x647bb30, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method AddColumnsImplementingIChangeTrackingList, addr 0x6462da8, size 0xcc, virtual false, abstract: false, final false
   inline void AddColumnsImplementingIChangeTrackingList(::System::Data::DataColumn* dataColumn);
 
-  /// @brief Method ArrayAdd, addr 0x647a6b4, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method ArrayAdd, addr 0x646192c, size 0x6c, virtual false, abstract: false, final false
   inline void ArrayAdd(::System::Data::DataColumn* column);
 
-  /// @brief Method ArrayAdd, addr 0x647a674, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method ArrayAdd, addr 0x64618ec, size 0x40, virtual false, abstract: false, final false
   inline void ArrayAdd(int32_t index, ::System::Data::DataColumn* column);
 
-  /// @brief Method ArrayRemove, addr 0x647aabc, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method ArrayRemove, addr 0x6461d34, size 0x134, virtual false, abstract: false, final false
   inline void ArrayRemove(::System::Data::DataColumn* column);
 
-  /// @brief Method AssignName, addr 0x647acf8, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method AssignName, addr 0x6461f70, size 0xa4, virtual false, abstract: false, final false
   inline ::StringW AssignName();
 
-  /// @brief Method BaseAdd, addr 0x647a39c, size 0x2d8, virtual false, abstract: false, final false
+  /// @brief Method BaseAdd, addr 0x6461614, size 0x2d8, virtual false, abstract: false, final false
   inline void BaseAdd(::System::Data::DataColumn* column);
 
-  /// @brief Method BaseGroupSwitch, addr 0x647b10c, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method BaseGroupSwitch, addr 0x6462384, size 0x1e4, virtual false, abstract: false, final false
   inline void BaseGroupSwitch(::ArrayW<::System::Data::DataColumn*> oldArray, int32_t oldLength, ::ArrayW<::System::Data::DataColumn*> newArray, int32_t newLength);
 
-  /// @brief Method BaseRemove, addr 0x647b2f0, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method BaseRemove, addr 0x6462568, size 0xb8, virtual false, abstract: false, final false
   inline void BaseRemove(::System::Data::DataColumn* column);
 
-  /// @brief Method CanRegisterName, addr 0x647c18c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method CanRegisterName, addr 0x6463404, size 0x78, virtual false, abstract: false, final false
   inline bool CanRegisterName(::StringW name);
 
-  /// @brief Method CanRemove, addr 0x647b3a8, size 0x644, virtual false, abstract: false, final false
+  /// @brief Method CanRemove, addr 0x6462620, size 0x644, virtual false, abstract: false, final false
   inline bool CanRemove(::System::Data::DataColumn* column, bool fThrowException);
 
-  /// @brief Method CheckIChangeTracking, addr 0x647aa7c, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method CheckIChangeTracking, addr 0x6461cf4, size 0x40, virtual false, abstract: false, final false
   inline void CheckIChangeTracking(::System::Data::DataColumn* column);
 
-  /// @brief Method Clear, addr 0x647bbfc, size 0x314, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x6462e74, size 0x314, virtual false, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method Contains, addr 0x647bf10, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x6463188, size 0x98, virtual false, abstract: false, final false
   inline bool Contains(::StringW name);
 
-  /// @brief Method Contains, addr 0x647bfa8, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x6463220, size 0xa8, virtual false, abstract: false, final false
   inline bool Contains(::StringW name, bool caseSensitive);
 
-  /// @brief Method IndexOf, addr 0x647c050, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method IndexOf, addr 0x64632c8, size 0x100, virtual false, abstract: false, final false
   inline int32_t IndexOf(::StringW columnName);
 
-  /// @brief Method IndexOfCaseInsensitive, addr 0x6479f18, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method IndexOfCaseInsensitive, addr 0x6461190, size 0x154, virtual false, abstract: false, final false
   inline int32_t IndexOfCaseInsensitive(::StringW name);
 
-  /// @brief Method MakeName, addr 0x647ad9c, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method MakeName, addr 0x6462014, size 0xd4, virtual false, abstract: false, final false
   inline ::StringW MakeName(int32_t index);
 
   static inline ::System::Data::DataColumnCollection* New_ctor(::System::Data::DataTable* table);
 
-  /// @brief Method OnCollectionChanged, addr 0x647a720, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method OnCollectionChanged, addr 0x6461998, size 0xac, virtual false, abstract: false, final false
   inline void OnCollectionChanged(::System::ComponentModel::CollectionChangeEventArgs* ccevent);
 
-  /// @brief Method OnCollectionChanging, addr 0x647a374, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method OnCollectionChanging, addr 0x64615ec, size 0x28, virtual false, abstract: false, final false
   inline void OnCollectionChanging(::System::ComponentModel::CollectionChangeEventArgs* ccevent);
 
-  /// @brief Method OnColumnPropertyChanged, addr 0x647c150, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method OnColumnPropertyChanged, addr 0x64633c8, size 0x3c, virtual false, abstract: false, final false
   inline void OnColumnPropertyChanged(::System::ComponentModel::CollectionChangeEventArgs* ccevent);
 
-  /// @brief Method RegisterColumnName, addr 0x647ae70, size 0x1d8, virtual false, abstract: false, final false
+  /// @brief Method RegisterColumnName, addr 0x64620e8, size 0x1d8, virtual false, abstract: false, final false
   inline void RegisterColumnName(::StringW name, ::System::Data::DataColumn* column);
 
-  /// @brief Method Remove, addr 0x647c204, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method Remove, addr 0x646347c, size 0x110, virtual false, abstract: false, final false
   inline void Remove(::System::Data::DataColumn* column);
 
-  /// @brief Method RemoveColumnsImplementingIChangeTrackingList, addr 0x647abf0, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method RemoveColumnsImplementingIChangeTrackingList, addr 0x6461e68, size 0x108, virtual false, abstract: false, final false
   inline void RemoveColumnsImplementingIChangeTrackingList(::System::Data::DataColumn* dataColumn);
 
-  /// @brief Method UnregisterName, addr 0x647b048, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method UnregisterName, addr 0x64622c0, size 0xc4, virtual false, abstract: false, final false
   inline void UnregisterName(::StringW name);
 
   constexpr ::System::ComponentModel::CollectionChangeEventHandler* const& __cordl_internal_get_CollectionChanged() const;
@@ -249,44 +249,44 @@ public:
 
   constexpr void __cordl_internal_set__table(::System::Data::DataTable* value);
 
-  /// @brief Method .ctor, addr 0x6479af0, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6460d68, size 0x17c, virtual false, abstract: false, final false
   inline void _ctor(::System::Data::DataTable* table);
 
   /// [CompilerGenerated]
-  /// @brief Method add_CollectionChanged, addr 0x647a7cc, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_CollectionChanged, addr 0x6461a44, size 0xac, virtual false, abstract: false, final false
   inline void add_CollectionChanged(::System::ComponentModel::CollectionChangeEventHandler* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_ColumnPropertyChanged, addr 0x647a924, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_ColumnPropertyChanged, addr 0x6461b9c, size 0xac, virtual false, abstract: false, final false
   inline void add_ColumnPropertyChanged(::System::ComponentModel::CollectionChangeEventHandler* value);
 
-  /// @brief Method get_ColumnsImplementingIChangeTracking, addr 0x6479c74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ColumnsImplementingIChangeTracking, addr 0x6460eec, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Data::DataColumn*> get_ColumnsImplementingIChangeTracking();
 
-  /// @brief Method get_ColumnsImplementingIChangeTrackingCount, addr 0x6479c7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ColumnsImplementingIChangeTrackingCount, addr 0x6460ef4, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_ColumnsImplementingIChangeTrackingCount();
 
-  /// @brief Method get_ColumnsImplementingIRevertibleChangeTrackingCount, addr 0x6479c84, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ColumnsImplementingIRevertibleChangeTrackingCount, addr 0x6460efc, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_ColumnsImplementingIRevertibleChangeTrackingCount();
 
-  /// @brief Method get_Item, addr 0x6479c8c, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x6460f04, size 0x140, virtual false, abstract: false, final false
   inline ::System::Data::DataColumn* get_Item(int32_t index);
 
-  /// @brief Method get_Item, addr 0x6479dcc, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x6461044, size 0x14c, virtual false, abstract: false, final false
   inline ::System::Data::DataColumn* get_Item(::StringW name);
 
-  /// @brief Method get_Item, addr 0x647a06c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x64612e4, size 0xac, virtual false, abstract: false, final false
   inline ::System::Data::DataColumn* get_Item(::StringW name, ::StringW ns);
 
-  /// @brief Method get_List, addr 0x6479c6c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_List, addr 0x6460ee4, size 0x8, virtual true, abstract: false, final false
   inline ::System::Collections::ArrayList* get_List();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_CollectionChanged, addr 0x647a878, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_CollectionChanged, addr 0x6461af0, size 0xac, virtual false, abstract: false, final false
   inline void remove_CollectionChanged(::System::ComponentModel::CollectionChangeEventHandler* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_ColumnPropertyChanged, addr 0x647a9d0, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_ColumnPropertyChanged, addr 0x6461c48, size 0xac, virtual false, abstract: false, final false
   inline void remove_ColumnPropertyChanged(::System::ComponentModel::CollectionChangeEventHandler* value);
 
 protected:
@@ -304,7 +304,7 @@ public:
   DataColumnCollection(DataColumnCollection const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14013 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14011 };
 
   /// @brief Field _table, offset: 0x10, size: 0x8, def value: None
   ::System::Data::DataTable* ____table;

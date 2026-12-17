@@ -24,7 +24,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::Unity::Properties::Internal::ReflectedPropertyBagProvider* (*)()>(
     &::Unity::Properties::Internal::PropertyBagStore::get_ReflectedPropertyBagProvider)> {
   constexpr static std::size_t size = 0xa8;
-  constexpr static std::size_t addrs = 0x705151c;
+  constexpr static std::size_t addrs = 0x70387a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -37,7 +37,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::Unity::Properties::Internal::PropertyBagStore::CreatePropertyBagProvider)> {
   constexpr static std::size_t size = 0x84;
-  constexpr static std::size_t addrs = 0x704e444;
+  constexpr static std::size_t addrs = 0x70356c8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -50,7 +50,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::Unity::Properties::IPropertyBag* (*)(::System::Type*)>(&::Unity::Properties::Internal::PropertyBagStore::GetPropertyBag)> {
   constexpr static std::size_t size = 0x270;
-  constexpr static std::size_t addrs = 0x704b79c;
+  constexpr static std::size_t addrs = 0x7032a20;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -96,13 +96,13 @@ template <typename TContainer> inline void Unity::Properties::Internal::Property
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Properties::Internal::PropertyBagStore*>(),
                                                            { "AddPropertyBag", { ::i2c::class_of<TContainer>() }, { ::i2c::type_of<::Unity::Properties::IPropertyBag_1<TContainer>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, propertyBag);
 }
 template <typename TContainer> inline ::Unity::Properties::IPropertyBag_1<TContainer>* Unity::Properties::Internal::PropertyBagStore::GetPropertyBag() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Properties::Internal::PropertyBagStore*>(), { "GetPropertyBag", { ::i2c::class_of<TContainer>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>() }));
   return ::cordl_internals::RunMethodRethrow<::Unity::Properties::IPropertyBag_1<TContainer>*>(nullptr, ___internal_method);
 }
 inline ::Unity::Properties::IPropertyBag* Unity::Properties::Internal::PropertyBagStore::GetPropertyBag(::System::Type* type) {
@@ -115,7 +115,7 @@ template <typename TValue> inline bool Unity::Properties::Internal::PropertyBagS
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::Unity::Properties::Internal::PropertyBagStore*>(),
                           { "TryGetPropertyBagForValue", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::by_ref<TValue>>(), ::i2c::type_of<::by_ref<::Unity::Properties::IPropertyBag*>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, value, propertyBag);
 }
 // Ctor Parameters []

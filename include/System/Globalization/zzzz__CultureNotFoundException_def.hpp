@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Globalization/CultureNotFoundException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__ArgumentException_def.hpp"
 #include "System/zzzz__Nullable_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CultureNotFoundException)
 namespace System::Runtime::Serialization {
@@ -45,7 +45,7 @@ public:
   /// @brief Field _invalidCultureName, offset 0x98, size 0x8
   __declspec(property(get = __cordl_internal_get__invalidCultureName, put = __cordl_internal_set__invalidCultureName)) ::StringW _invalidCultureName;
 
-  /// @brief Method GetObjectData, addr 0x5fee11c, size 0x14c, virtual true, abstract: false, final false
+  /// @brief Method GetObjectData, addr 0x5fd5388, size 0x14c, virtual true, abstract: false, final false
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
   static inline ::System::Globalization::CultureNotFoundException* New_ctor();
@@ -66,28 +66,28 @@ public:
 
   constexpr void __cordl_internal_set__invalidCultureName(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5fede00, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fd506c, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5fededc, size 0x240, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fd5148, size 0x240, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x5fedea4, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fd5110, size 0x38, virtual false, abstract: false, final false
   inline void _ctor(::StringW paramName, ::StringW message);
 
-  /// @brief Method get_DefaultMessage, addr 0x5fede60, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_DefaultMessage, addr 0x5fd50cc, size 0x44, virtual false, abstract: false, final false
   static inline ::StringW get_DefaultMessage();
 
-  /// @brief Method get_FormatedInvalidCultureId, addr 0x5fee278, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method get_FormatedInvalidCultureId, addr 0x5fd54e4, size 0x14c, virtual false, abstract: false, final false
   inline ::StringW get_FormatedInvalidCultureId();
 
-  /// @brief Method get_InvalidCultureId, addr 0x5fee268, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_InvalidCultureId, addr 0x5fd54d4, size 0x8, virtual true, abstract: false, final false
   inline ::System::Nullable_1<int32_t> get_InvalidCultureId();
 
-  /// @brief Method get_InvalidCultureName, addr 0x5fee270, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_InvalidCultureName, addr 0x5fd54dc, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_InvalidCultureName();
 
-  /// @brief Method get_Message, addr 0x5fee3c4, size 0xc8, virtual true, abstract: false, final false
+  /// @brief Method get_Message, addr 0x5fd5630, size 0xc8, virtual true, abstract: false, final false
   inline ::StringW get_Message();
 
 protected:

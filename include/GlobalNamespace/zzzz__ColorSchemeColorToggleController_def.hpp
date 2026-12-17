@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ColorSchemeColorToggleController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UI/zzzz__Graphic_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(ColorSchemeColorToggleController)
 namespace UnityEngine::UI {
 class Toggle;
@@ -51,16 +51,16 @@ public:
 
   constexpr void __cordl_internal_set__toggle(::UnityW<::UnityEngine::UI::Toggle> value);
 
-  /// @brief Method .ctor, addr 0x5d74294, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d5bb58, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_color, addr 0x5d741d0, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method get_color, addr 0x5d5ba94, size 0x38, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_color();
 
-  /// @brief Method get_toggle, addr 0x5d741c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_toggle, addr 0x5d5ba8c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UI::Toggle> get_toggle();
 
-  /// @brief Method set_color, addr 0x5d74208, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method set_color, addr 0x5d5bacc, size 0x8c, virtual false, abstract: false, final false
   inline void set_color(::UnityEngine::Color value);
 
 protected:

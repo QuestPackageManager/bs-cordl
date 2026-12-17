@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/FixupHolder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -52,7 +52,7 @@ public:
 
   constexpr void __cordl_internal_set_m_id(int64_t value);
 
-  /// @brief Method .ctor, addr 0x5fa7e20, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f8f08c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(int64_t id, ::System::Object* fixupInfo, int32_t fixupType);
 
 protected:

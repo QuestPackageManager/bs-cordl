@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/DefaultExecutionOrder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
@@ -35,10 +35,10 @@ public:
 
   constexpr void __cordl_internal_set_m_Order(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6f72f78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f5a1f0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t order);
 
-  /// @brief Method get_order, addr 0x6f72da0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_order, addr 0x6f5a018, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_order();
 
 protected:
@@ -56,7 +56,7 @@ public:
   DefaultExecutionOrder(DefaultExecutionOrder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9905 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9903 };
 
   /// @brief Field m_Order, offset: 0x10, size: 0x4, def value: None
   int32_t ___m_Order;

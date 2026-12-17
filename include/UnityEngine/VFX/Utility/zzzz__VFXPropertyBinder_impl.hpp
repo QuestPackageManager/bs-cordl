@@ -187,7 +187,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::Utility::VFXPropertyBinder::*)()>(&::UnityEngine::VFX::Utility::VFXPropertyBinder::OnEnable)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e64698;
+  constexpr static std::size_t addrs = 0x6e4b910;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::Utility::VFXPropertyBinder*>(), { "OnEnable", {}, {} })));
@@ -199,7 +199,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::Utility::VFXPropertyBinder::*)()>(&::UnityEngine::VFX::Utility::VFXPropertyBinder::OnValidate)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e647a8;
+  constexpr static std::size_t addrs = 0x6e4ba20;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::Utility::VFXPropertyBinder*>(), { "OnValidate", {}, {} })));
@@ -211,7 +211,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::Object*)>(&::UnityEngine::VFX::Utility::VFXPropertyBinder::SafeDestroy)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x6e647ac;
+  constexpr static std::size_t addrs = 0x6e4ba24;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -224,7 +224,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::Utility::VFXPropertyBinder::*)()>(&::UnityEngine::VFX::Utility::VFXPropertyBinder::Reload)> {
   constexpr static std::size_t size = 0x10c;
-  constexpr static std::size_t addrs = 0x6e6469c;
+  constexpr static std::size_t addrs = 0x6e4b914;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::Utility::VFXPropertyBinder*>(), { "Reload", {}, {} })));
@@ -236,7 +236,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::Utility::VFXPropertyBinder::*)()>(&::UnityEngine::VFX::Utility::VFXPropertyBinder::Reset)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x6e64808;
+  constexpr static std::size_t addrs = 0x6e4ba80;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::Utility::VFXPropertyBinder*>(), { "Reset", {}, {} })));
@@ -248,7 +248,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::Utility::VFXPropertyBinder::*)()>(&::UnityEngine::VFX::Utility::VFXPropertyBinder::LateUpdate)> {
   constexpr static std::size_t size = 0x20c;
-  constexpr static std::size_t addrs = 0x6e648b8;
+  constexpr static std::size_t addrs = 0x6e4bb30;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::Utility::VFXPropertyBinder*>(), { "LateUpdate", {}, {} })));
@@ -260,7 +260,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::Utility::VFXPropertyBinder::*)()>(&::UnityEngine::VFX::Utility::VFXPropertyBinder::ClearPropertyBinders)> {
   constexpr static std::size_t size = 0x98;
-  constexpr static std::size_t addrs = 0x6e64820;
+  constexpr static std::size_t addrs = 0x6e4ba98;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::Utility::VFXPropertyBinder*>(), { "ClearPropertyBinders", {}, {} })));
@@ -272,7 +272,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::Utility::VFXPropertyBinder::*)()>(&::UnityEngine::VFX::Utility::VFXPropertyBinder::ClearParameterBinders)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e64ac4;
+  constexpr static std::size_t addrs = 0x6e4bd3c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::Utility::VFXPropertyBinder*>(), { "ClearParameterBinders", {}, {} })));
@@ -285,7 +285,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::Utility::VFXPropertyBinder::*)(::UnityEngine::VFX::Utility::VFXBinderBase*)>(
     &::UnityEngine::VFX::Utility::VFXPropertyBinder::RemovePropertyBinder)> {
   constexpr static std::size_t size = 0xb4;
-  constexpr static std::size_t addrs = 0x6e64ac8;
+  constexpr static std::size_t addrs = 0x6e4bd40;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::Utility::VFXPropertyBinder*>(),
@@ -299,7 +299,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::Utility::VFXPropertyBinder::*)(::UnityEngine::VFX::Utility::VFXBinderBase*)>(
     &::UnityEngine::VFX::Utility::VFXPropertyBinder::RemoveParameterBinder)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e64b7c;
+  constexpr static std::size_t addrs = 0x6e4bdf4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::Utility::VFXPropertyBinder*>(),
@@ -312,7 +312,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::VFX::Utility::VFXPropertyBinder::*)()>(&::UnityEngine::VFX::Utility::VFXPropertyBinder::_ctor)> {
   constexpr static std::size_t size = 0x80;
-  constexpr static std::size_t addrs = 0x6e64b80;
+  constexpr static std::size_t addrs = 0x6e4bdf8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::Utility::VFXPropertyBinder*>(), { ".ctor", {}, {} })));
@@ -385,7 +385,7 @@ template <typename T>
 inline T UnityEngine::VFX::Utility::VFXPropertyBinder::AddPropertyBinder() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::Utility::VFXPropertyBinder*>(), { "AddPropertyBinder", { ::i2c::class_of<T>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(this, ___internal_method);
 }
 template <typename T>
@@ -393,7 +393,7 @@ template <typename T>
 inline T UnityEngine::VFX::Utility::VFXPropertyBinder::AddParameterBinder() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::Utility::VFXPropertyBinder*>(), { "AddParameterBinder", { ::i2c::class_of<T>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(this, ___internal_method);
 }
 inline void UnityEngine::VFX::Utility::VFXPropertyBinder::ClearPropertyBinders() {
@@ -419,7 +419,7 @@ template <typename T>
 inline void UnityEngine::VFX::Utility::VFXPropertyBinder::RemovePropertyBinders() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::Utility::VFXPropertyBinder*>(), { "RemovePropertyBinders", { ::i2c::class_of<T>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method);
 }
 template <typename T>
@@ -427,7 +427,7 @@ template <typename T>
 inline void UnityEngine::VFX::Utility::VFXPropertyBinder::RemoveParameterBinders() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::Utility::VFXPropertyBinder*>(), { "RemoveParameterBinders", { ::i2c::class_of<T>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method);
 }
 template <typename T>
@@ -435,7 +435,7 @@ template <typename T>
 inline ::System::Collections::Generic::IEnumerable_1<T>* UnityEngine::VFX::Utility::VFXPropertyBinder::GetPropertyBinders() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::Utility::VFXPropertyBinder*>(), { "GetPropertyBinders", { ::i2c::class_of<T>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<T>*>(this, ___internal_method);
 }
 template <typename T>
@@ -443,7 +443,7 @@ template <typename T>
 inline ::System::Collections::Generic::IEnumerable_1<T>* UnityEngine::VFX::Utility::VFXPropertyBinder::GetParameterBinders() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::VFX::Utility::VFXPropertyBinder*>(), { "GetParameterBinders", { ::i2c::class_of<T>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<T>*>(this, ___internal_method);
 }
 inline void UnityEngine::VFX::Utility::VFXPropertyBinder::_ctor() {

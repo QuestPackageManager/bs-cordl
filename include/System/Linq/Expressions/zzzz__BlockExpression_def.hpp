@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/BlockExpression.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/zzzz__Expression_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BlockExpression)
 namespace System::Collections::ObjectModel {
@@ -54,47 +54,47 @@ public:
 
   __declspec(property(get = get_Variables)) ::System::Collections::ObjectModel::ReadOnlyCollection_1<::System::Linq::Expressions::ParameterExpression*>* Variables;
 
-  /// @brief Method Accept, addr 0x63d1e40, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method Accept, addr 0x63b90b8, size 0x24, virtual true, abstract: false, final false
   inline ::System::Linq::Expressions::Expression* Accept(::System::Linq::Expressions::ExpressionVisitor* visitor);
 
   /// [ExcludeFromCodeCoverage]
-  /// @brief Method GetExpression, addr 0x63d1eac, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method GetExpression, addr 0x63b9124, size 0x28, virtual true, abstract: false, final false
   inline ::System::Linq::Expressions::Expression* GetExpression(int32_t index);
 
   /// [ExcludeFromCodeCoverage]
-  /// @brief Method GetOrMakeExpressions, addr 0x63d1efc, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method GetOrMakeExpressions, addr 0x63b9174, size 0x28, virtual true, abstract: false, final false
   inline ::System::Collections::ObjectModel::ReadOnlyCollection_1<::System::Linq::Expressions::Expression*>* GetOrMakeExpressions();
 
-  /// @brief Method GetOrMakeVariables, addr 0x63d1f24, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method GetOrMakeVariables, addr 0x63b919c, size 0x5c, virtual true, abstract: false, final false
   inline ::System::Collections::ObjectModel::ReadOnlyCollection_1<::System::Linq::Expressions::ParameterExpression*>* GetOrMakeVariables();
 
   static inline ::System::Linq::Expressions::BlockExpression* New_ctor();
 
-  /// @brief Method ReturnReadOnlyExpressions, addr 0x63d1fa8, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method ReturnReadOnlyExpressions, addr 0x63b9220, size 0x138, virtual false, abstract: false, final false
   static inline ::System::Collections::ObjectModel::ReadOnlyCollection_1<::System::Linq::Expressions::Expression*>* ReturnReadOnlyExpressions(::System::Linq::Expressions::BlockExpression* provider,
                                                                                                                                               ::by_ref<::System::Object*> collection);
 
   /// [ExcludeFromCodeCoverage]
-  /// @brief Method Rewrite, addr 0x63d1f80, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method Rewrite, addr 0x63b91f8, size 0x28, virtual true, abstract: false, final false
   inline ::System::Linq::Expressions::BlockExpression* Rewrite(::System::Collections::ObjectModel::ReadOnlyCollection_1<::System::Linq::Expressions::ParameterExpression*>* variables,
                                                                ::ArrayW<::System::Linq::Expressions::Expression*> args);
 
-  /// @brief Method .ctor, addr 0x63d1de8, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63b9060, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_ExpressionCount, addr 0x63d1ed4, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method get_ExpressionCount, addr 0x63b914c, size 0x28, virtual true, abstract: false, final false
   inline int32_t get_ExpressionCount();
 
-  /// @brief Method get_Expressions, addr 0x63d1dcc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_Expressions, addr 0x63b9044, size 0xc, virtual false, abstract: false, final false
   inline ::System::Collections::ObjectModel::ReadOnlyCollection_1<::System::Linq::Expressions::Expression*>* get_Expressions();
 
-  /// @brief Method get_NodeType, addr 0x63d1e64, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_NodeType, addr 0x63b90dc, size 0x8, virtual true, abstract: false, final true
   inline ::System::Linq::Expressions::ExpressionType get_NodeType();
 
-  /// @brief Method get_Type, addr 0x63d1e6c, size 0x40, virtual true, abstract: false, final false
+  /// @brief Method get_Type, addr 0x63b90e4, size 0x40, virtual true, abstract: false, final false
   inline ::System::Type* get_Type();
 
-  /// @brief Method get_Variables, addr 0x63d1dd8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_Variables, addr 0x63b9050, size 0x10, virtual false, abstract: false, final false
   inline ::System::Collections::ObjectModel::ReadOnlyCollection_1<::System::Linq::Expressions::ParameterExpression*>* get_Variables();
 
 protected:
@@ -112,7 +112,7 @@ public:
   BlockExpression(BlockExpression const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16701 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16699 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

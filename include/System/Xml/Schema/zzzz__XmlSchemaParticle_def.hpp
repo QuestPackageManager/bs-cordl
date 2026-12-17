@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlSchemaParticle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__XmlSchemaAnnotated_def.hpp"
 #include "System/zzzz__Decimal_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(XmlSchemaParticle)
@@ -77,7 +77,7 @@ public:
   static ::System::Xml::Schema::XmlSchemaParticle_Occurs const None;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11777 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11775 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -132,7 +132,7 @@ public:
   /// @brief Field minOccurs, offset 0x50, size 0x10
   __declspec(property(get = __cordl_internal_get_minOccurs, put = __cordl_internal_set_minOccurs)) ::System::Decimal minOccurs;
 
-  /// @brief Method GetQualifiedName, addr 0x6698e38, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method GetQualifiedName, addr 0x66800b0, size 0x188, virtual false, abstract: false, final false
   inline ::System::Xml::XmlQualifiedName* GetQualifiedName();
 
   static inline ::System::Xml::Schema::XmlSchemaParticle* New_ctor();
@@ -155,41 +155,41 @@ public:
 
   constexpr void __cordl_internal_set_minOccurs(::System::Decimal value);
 
-  /// @brief Method .ctor, addr 0x6698fc0, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6680238, size 0x70, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Xml::Schema::XmlSchemaParticle* getStaticF_Empty();
 
-  /// @brief Method get_IsEmpty, addr 0x6698db4, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method get_IsEmpty, addr 0x668002c, size 0x70, virtual true, abstract: false, final false
   inline bool get_IsEmpty();
 
-  /// @brief Method get_MaxOccurs, addr 0x6698c44, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_MaxOccurs, addr 0x667febc, size 0xc, virtual false, abstract: false, final false
   inline ::System::Decimal get_MaxOccurs();
 
-  /// @brief Method get_MaxOccursString, addr 0x6698854, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method get_MaxOccursString, addr 0x667facc, size 0xe4, virtual false, abstract: false, final false
   inline ::StringW get_MaxOccursString();
 
-  /// @brief Method get_MinOccurs, addr 0x6698b0c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_MinOccurs, addr 0x667fd84, size 0xc, virtual false, abstract: false, final false
   inline ::System::Decimal get_MinOccurs();
 
-  /// @brief Method get_MinOccursString, addr 0x669867c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method get_MinOccursString, addr 0x667f8f4, size 0x7c, virtual false, abstract: false, final false
   inline ::StringW get_MinOccursString();
 
-  /// @brief Method get_NameString, addr 0x6698e24, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method get_NameString, addr 0x668009c, size 0x14, virtual true, abstract: false, final false
   inline ::StringW get_NameString();
 
   static inline void setStaticF_Empty(::System::Xml::Schema::XmlSchemaParticle* value);
 
-  /// @brief Method set_MaxOccurs, addr 0x6698c50, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method set_MaxOccurs, addr 0x667fec8, size 0x164, virtual false, abstract: false, final false
   inline void set_MaxOccurs(::System::Decimal value);
 
-  /// @brief Method set_MaxOccursString, addr 0x6698938, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method set_MaxOccursString, addr 0x667fbb0, size 0x1d4, virtual false, abstract: false, final false
   inline void set_MaxOccursString(::StringW value);
 
-  /// @brief Method set_MinOccurs, addr 0x6698b18, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method set_MinOccurs, addr 0x667fd90, size 0x12c, virtual false, abstract: false, final false
   inline void set_MinOccurs(::System::Decimal value);
 
-  /// @brief Method set_MinOccursString, addr 0x66986f8, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method set_MinOccursString, addr 0x667f970, size 0x15c, virtual false, abstract: false, final false
   inline void set_MinOccursString(::StringW value);
 
 protected:
@@ -207,7 +207,7 @@ public:
   XmlSchemaParticle(XmlSchemaParticle const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11779 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11777 };
 
   /// @brief Field minOccurs, offset: 0x50, size: 0x10, def value: None
   ::System::Decimal ___minOccurs;

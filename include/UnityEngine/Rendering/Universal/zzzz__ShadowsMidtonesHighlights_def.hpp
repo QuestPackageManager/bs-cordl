@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/ShadowsMidtonesHighlights.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__VolumeComponent_def.hpp"
@@ -54,11 +54,11 @@ public:
   /// @brief Convert operator to "::UnityEngine::Rendering::IPostProcessComponent"
   constexpr operator ::UnityEngine::Rendering::IPostProcessComponent*() noexcept;
 
-  /// @brief Method IsActive, addr 0x6cfc9c8, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method IsActive, addr 0x6ce3c40, size 0xac, virtual true, abstract: false, final true
   inline bool IsActive();
 
   /// [Obsolete("Unused. #from(2023.1)")]
-  /// @brief Method IsTileCompatible, addr 0x6cfca74, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method IsTileCompatible, addr 0x6ce3cec, size 0x8, virtual true, abstract: false, final true
   inline bool IsTileCompatible();
 
   static inline ::UnityEngine::Rendering::Universal::ShadowsMidtonesHighlights* New_ctor();
@@ -105,7 +105,7 @@ public:
 
   constexpr void __cordl_internal_set_shadowsStart(::UnityEngine::Rendering::MinFloatParameter* value);
 
-  /// @brief Method .ctor, addr 0x6cfca7c, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ce3cf4, size 0x178, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::UnityEngine::Rendering::IPostProcessComponent"
@@ -126,7 +126,7 @@ public:
   ShadowsMidtonesHighlights(ShadowsMidtonesHighlights const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13056 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13054 };
 
   /// @brief Field shadows, offset: 0x38, size: 0x8, def value: None
   ::UnityEngine::Rendering::Vector4Parameter* ___shadows;

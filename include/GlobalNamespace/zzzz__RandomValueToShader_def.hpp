@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/RandomValueToShader.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__PersistentScriptableObject_def.hpp"
@@ -34,10 +34,10 @@ public:
 
   static inline ::GlobalNamespace::RandomValueToShader* New_ctor();
 
-  /// @brief Method SetRandom, addr 0x5cb4d3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetRandom, addr 0x5c9c95c, size 0x8, virtual false, abstract: false, final false
   inline void SetRandom(::GlobalNamespace::IRandom* random);
 
-  /// @brief Method SetRandomValueToShaders, addr 0x5cb4c14, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method SetRandomValueToShaders, addr 0x5c9c834, size 0x124, virtual false, abstract: false, final false
   inline void SetRandomValueToShaders();
 
   constexpr int32_t const& __cordl_internal_get__lastFrameNum() const;
@@ -52,7 +52,7 @@ public:
 
   constexpr void __cordl_internal_set__random(::GlobalNamespace::IRandom* value);
 
-  /// @brief Method .ctor, addr 0x5cb4d44, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5c9c964, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline int32_t getStaticF__randomValueID();
@@ -74,7 +74,7 @@ public:
   RandomValueToShader(RandomValueToShader const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19881 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19879 };
 
   /// @brief Field _random, offset: 0x18, size: 0x8, def value: None
   ::GlobalNamespace::IRandom* ____random;

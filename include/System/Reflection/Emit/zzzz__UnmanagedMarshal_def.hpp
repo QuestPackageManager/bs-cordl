@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Reflection/Emit/UnmanagedMarshal.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -23,7 +23,7 @@ public:
   // Declarations
   static inline ::System::Reflection::Emit::UnmanagedMarshal* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5fe8aa8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fcfd14, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerModeSelectionViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__ViewController_def.hpp"
@@ -84,7 +84,7 @@ public:
   static ::GlobalNamespace::MultiplayerModeSelectionViewController_MenuButton const QuickPlay;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7105 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7103 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -135,31 +135,31 @@ public:
                       put = __cordl_internal_set_didFinishEvent)) ::System::Action_2<::UnityW<::GlobalNamespace::MultiplayerModeSelectionViewController>,
                                                                                      ::GlobalNamespace::MultiplayerModeSelectionViewController_MenuButton>* didFinishEvent;
 
-  /// @brief Method DidActivate, addr 0x5db88ec, size 0x388, virtual true, abstract: false, final false
+  /// @brief Method DidActivate, addr 0x5d9fa58, size 0x388, virtual true, abstract: false, final false
   inline void DidActivate(bool firstActivation, bool addedToHierarchy, bool screenSystemEnabling);
 
-  /// @brief Method HandleMenuButton, addr 0x5db8f24, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method HandleMenuButton, addr 0x5da0090, size 0x28, virtual false, abstract: false, final false
   inline void HandleMenuButton(::GlobalNamespace::MultiplayerModeSelectionViewController_MenuButton menuButton);
 
   static inline ::GlobalNamespace::MultiplayerModeSelectionViewController* New_ctor();
 
-  /// @brief Method SetData, addr 0x5db8c74, size 0x2b0, virtual false, abstract: false, final false
+  /// @brief Method SetData, addr 0x5d9fde0, size 0x2b0, virtual false, abstract: false, final false
   inline void SetData(::GlobalNamespace::MultiplayerStatusData* multiplayerStatusData);
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__11_0, addr 0x5db8f50, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__11_0, addr 0x5da00bc, size 0x24, virtual false, abstract: false, final false
   inline void _DidActivate_b__11_0();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__11_1, addr 0x5db8f74, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__11_1, addr 0x5da00e0, size 0x24, virtual false, abstract: false, final false
   inline void _DidActivate_b__11_1();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__11_2, addr 0x5db8f98, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__11_2, addr 0x5da0104, size 0x24, virtual false, abstract: false, final false
   inline void _DidActivate_b__11_2();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__11_3, addr 0x5db8fbc, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__11_3, addr 0x5da0128, size 0x24, virtual false, abstract: false, final false
   inline void _DidActivate_b__11_3();
 
   constexpr ::UnityW<::UnityEngine::UI::Button> const& __cordl_internal_get__createServerButton() const;
@@ -213,15 +213,15 @@ public:
   constexpr void __cordl_internal_set_didFinishEvent(
       ::System::Action_2<::UnityW<::GlobalNamespace::MultiplayerModeSelectionViewController>, ::GlobalNamespace::MultiplayerModeSelectionViewController_MenuButton>* value);
 
-  /// @brief Method .ctor, addr 0x5db8f4c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5da00b8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didFinishEvent, addr 0x5db876c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didFinishEvent, addr 0x5d9f8d8, size 0xc0, virtual false, abstract: false, final false
   inline void add_didFinishEvent(::System::Action_2<::UnityW<::GlobalNamespace::MultiplayerModeSelectionViewController>, ::GlobalNamespace::MultiplayerModeSelectionViewController_MenuButton>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didFinishEvent, addr 0x5db882c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didFinishEvent, addr 0x5d9f998, size 0xc0, virtual false, abstract: false, final false
   inline void
   remove_didFinishEvent(::System::Action_2<::UnityW<::GlobalNamespace::MultiplayerModeSelectionViewController>, ::GlobalNamespace::MultiplayerModeSelectionViewController_MenuButton>* value);
 
@@ -240,7 +240,7 @@ public:
   MultiplayerModeSelectionViewController(MultiplayerModeSelectionViewController const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7106 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7104 };
 
   /// [SerializeField]
   /// @brief Field _quickPlayButton, offset: 0x78, size: 0x8, def value: None

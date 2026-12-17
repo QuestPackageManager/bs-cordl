@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/DecalEntityChunk.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Collections/zzzz__NativeArray_1_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/Universal/zzzz__DecalChunk_def.hpp"
 #include "UnityEngine/Rendering/Universal/zzzz__DecalEntity_def.hpp"
 #include "UnityEngine/Rendering/Universal/zzzz__DecalProjector_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DecalEntityChunk)
 namespace UnityEngine {
@@ -42,18 +42,18 @@ public:
   /// @brief Field transformAccessArray, offset 0x48, size 0x8
   __declspec(property(get = __cordl_internal_get_transformAccessArray, put = __cordl_internal_set_transformAccessArray)) ::UnityEngine::Jobs::TransformAccessArray transformAccessArray;
 
-  /// @brief Method Dispose, addr 0x6cd1534, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x6cb87ac, size 0x6c, virtual true, abstract: false, final false
   inline void Dispose();
 
   static inline ::UnityEngine::Rendering::Universal::DecalEntityChunk* New_ctor();
 
-  /// @brief Method Push, addr 0x6cd13bc, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method Push, addr 0x6cb8634, size 0x10, virtual true, abstract: false, final false
   inline void Push();
 
-  /// @brief Method RemoveAtSwapBack, addr 0x6cd13cc, size 0xcc, virtual true, abstract: false, final false
+  /// @brief Method RemoveAtSwapBack, addr 0x6cb8644, size 0xcc, virtual true, abstract: false, final false
   inline void RemoveAtSwapBack(int32_t entityIndex);
 
-  /// @brief Method SetCapacity, addr 0x6cd1498, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method SetCapacity, addr 0x6cb8710, size 0x9c, virtual true, abstract: false, final false
   inline void SetCapacity(int32_t newCapacity);
 
   constexpr ::Unity::Collections::NativeArray_1<::UnityEngine::Rendering::Universal::DecalEntity> const& __cordl_internal_get_decalEntities() const;
@@ -80,7 +80,7 @@ public:
 
   constexpr void __cordl_internal_set_transformAccessArray(::UnityEngine::Jobs::TransformAccessArray value);
 
-  /// @brief Method .ctor, addr 0x6cd15a0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cb8818, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -98,7 +98,7 @@ public:
   DecalEntityChunk(DecalEntityChunk const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12922 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12920 };
 
   /// @brief Field material, offset: 0x28, size: 0x8, def value: None
   ::UnityW<::UnityEngine::Material> ___material;

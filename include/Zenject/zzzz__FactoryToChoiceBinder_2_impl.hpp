@@ -23,7 +23,7 @@ template <typename TConcrete>
 inline ::Zenject::FactoryFromBinder_2<TParam1, TConcrete>* Zenject::FactoryToChoiceBinder_2<TParam1, TContract>::To() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Zenject::FactoryToChoiceBinder_2<TParam1, TContract>*>(), { "To", { ::i2c::class_of<TConcrete>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TConcrete>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TConcrete>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::FactoryFromBinder_2<TParam1, TConcrete>*>(this, ___internal_method);
 }
 template <typename TParam1, typename TContract>

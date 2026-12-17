@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CompositeLogger.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(CompositeLogger)
 namespace GlobalNamespace {
 class IBeatSaberLogger;
@@ -38,31 +38,31 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IBeatSaberLogger"
   constexpr operator ::GlobalNamespace::IBeatSaberLogger*() noexcept;
 
-  /// @brief Method AddLogger, addr 0x5d38410, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method AddLogger, addr 0x5d1fcd0, size 0xb4, virtual false, abstract: false, final false
   inline void AddLogger(::GlobalNamespace::IBeatSaberLogger* logger);
 
-  /// @brief Method Log, addr 0x5d384c4, size 0x180, virtual true, abstract: false, final true
+  /// @brief Method Log, addr 0x5d1fd84, size 0x180, virtual true, abstract: false, final true
   inline void Log(::StringW message);
 
-  /// @brief Method Log, addr 0x5d38644, size 0x18c, virtual true, abstract: false, final true
+  /// @brief Method Log, addr 0x5d1ff04, size 0x18c, virtual true, abstract: false, final true
   inline void Log(::StringW message, ::System::Object* context);
 
-  /// @brief Method LogError, addr 0x5d38ae0, size 0x184, virtual true, abstract: false, final true
+  /// @brief Method LogError, addr 0x5d203a0, size 0x184, virtual true, abstract: false, final true
   inline void LogError(::StringW message);
 
-  /// @brief Method LogError, addr 0x5d38c64, size 0x18c, virtual true, abstract: false, final true
+  /// @brief Method LogError, addr 0x5d20524, size 0x18c, virtual true, abstract: false, final true
   inline void LogError(::StringW message, ::System::Object* context);
 
-  /// @brief Method LogException, addr 0x5d38df0, size 0x184, virtual true, abstract: false, final true
+  /// @brief Method LogException, addr 0x5d206b0, size 0x184, virtual true, abstract: false, final true
   inline void LogException(::System::Exception* exception);
 
-  /// @brief Method LogException, addr 0x5d38f74, size 0x18c, virtual true, abstract: false, final true
+  /// @brief Method LogException, addr 0x5d20834, size 0x18c, virtual true, abstract: false, final true
   inline void LogException(::System::Exception* exception, ::System::Object* context);
 
-  /// @brief Method LogWarning, addr 0x5d387d0, size 0x184, virtual true, abstract: false, final true
+  /// @brief Method LogWarning, addr 0x5d20090, size 0x184, virtual true, abstract: false, final true
   inline void LogWarning(::StringW message);
 
-  /// @brief Method LogWarning, addr 0x5d38954, size 0x18c, virtual true, abstract: false, final true
+  /// @brief Method LogWarning, addr 0x5d20214, size 0x18c, virtual true, abstract: false, final true
   inline void LogWarning(::StringW message, ::System::Object* context);
 
   static inline ::GlobalNamespace::CompositeLogger* New_ctor(::System::Collections::Generic::List_1<::GlobalNamespace::IBeatSaberLogger*>* loggers);
@@ -73,7 +73,7 @@ public:
 
   constexpr void __cordl_internal_set__loggers(::System::Collections::Generic::List_1<::GlobalNamespace::IBeatSaberLogger*>* value);
 
-  /// @brief Method .ctor, addr 0x5d38408, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d1fcc8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::List_1<::GlobalNamespace::IBeatSaberLogger*>* loggers);
 
   /// @brief Convert to "::GlobalNamespace::IBeatSaberLogger"

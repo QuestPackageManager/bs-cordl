@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MenuShockwave.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__Signal_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__ParticleSystem_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(MenuShockwave)
 namespace UnityEngine {
 class ParticleSystem;
@@ -43,21 +43,21 @@ public:
   /// @brief Field _vrPointer, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get__vrPointer, put = __cordl_internal_set__vrPointer)) ::UnityW<::VRUIControls::VRPointer> _vrPointer;
 
-  /// @brief Method Awake, addr 0x5e5fad4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5e46d40, size 0x10, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method HandleButtonClickEvent, addr 0x5e5fd04, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method HandleButtonClickEvent, addr 0x5e46f70, size 0x28, virtual false, abstract: false, final false
   inline void HandleButtonClickEvent();
 
   static inline ::GlobalNamespace::MenuShockwave* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5e5fc00, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5e46e6c, size 0x104, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5e5fae4, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5e46d50, size 0x11c, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method SpawnShockwave, addr 0x5e5fd2c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method SpawnShockwave, addr 0x5e46f98, size 0x88, virtual false, abstract: false, final false
   inline void SpawnShockwave(::UnityEngine::Vector3 pos);
 
   constexpr ::ArrayW<::UnityW<::GlobalNamespace::Signal>> const& __cordl_internal_get__buttonClickEvents() const;
@@ -84,7 +84,7 @@ public:
 
   constexpr void __cordl_internal_set__vrPointer(::UnityW<::VRUIControls::VRPointer> value);
 
-  /// @brief Method .ctor, addr 0x5e5fdb4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e47020, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

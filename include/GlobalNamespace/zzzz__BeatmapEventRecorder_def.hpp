@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatmapEventRecorder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(BeatmapEventRecorder)
@@ -129,27 +129,27 @@ public:
   /// @brief Field _samples, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__samples, put = __cordl_internal_set__samples)) ::System::Collections::Generic::List_1<::GlobalNamespace::BeatmapEventRecorder_EventCounts>* _samples;
 
-  /// @brief Method Begin, addr 0x5d40224, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Begin, addr 0x5d27ae4, size 0x4, virtual false, abstract: false, final false
   inline void Begin(::GlobalNamespace::BeatmapCallbacksController* callbackController);
 
-  /// @brief Method CaptureFrame, addr 0x5d402e4, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method CaptureFrame, addr 0x5d27ba4, size 0xec, virtual false, abstract: false, final false
   inline void CaptureFrame();
 
-  /// @brief Method ClearCallbacks, addr 0x5d40474, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method ClearCallbacks, addr 0x5d27d34, size 0x30, virtual false, abstract: false, final false
   inline void ClearCallbacks();
 
-  /// @brief Method Finish, addr 0x5d403d0, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method Finish, addr 0x5d27c90, size 0xa4, virtual false, abstract: false, final false
   inline ::ArrayW<::GlobalNamespace::BeatmapEventRecorder_EventCounts> Finish();
 
-  /// @brief Method GenerateTableReport, addr 0x5d404a4, size 0x540, virtual false, abstract: false, final false
+  /// @brief Method GenerateTableReport, addr 0x5d27d64, size 0x540, virtual false, abstract: false, final false
   static inline ::StringW GenerateTableReport(::ArrayW<::GlobalNamespace::BeatmapEventRecorder_EventCounts> samples);
 
-  /// @brief Method HandleBeatmapEvent, addr 0x5d409e4, size 0x2cc, virtual false, abstract: false, final false
+  /// @brief Method HandleBeatmapEvent, addr 0x5d282a4, size 0x2cc, virtual false, abstract: false, final false
   inline void HandleBeatmapEvent(::GlobalNamespace::BeatmapEventData* data);
 
   static inline ::GlobalNamespace::BeatmapEventRecorder* New_ctor(int32_t initialFrameCapacity);
 
-  /// @brief Method SetupCallbacks, addr 0x5d40228, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method SetupCallbacks, addr 0x5d27ae8, size 0xbc, virtual false, abstract: false, final false
   inline void SetupCallbacks(::GlobalNamespace::BeatmapCallbacksController* callbackController);
 
   constexpr ::GlobalNamespace::BeatmapCallbacksController* const& __cordl_internal_get__callbackController() const;
@@ -182,7 +182,7 @@ public:
 
   constexpr void __cordl_internal_set__samples(::System::Collections::Generic::List_1<::GlobalNamespace::BeatmapEventRecorder_EventCounts>* value);
 
-  /// @brief Method .ctor, addr 0x5d401a0, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d27a60, size 0x84, virtual false, abstract: false, final false
   inline void _ctor(int32_t initialFrameCapacity);
 
 protected:

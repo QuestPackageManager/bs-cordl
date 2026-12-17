@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ResultObjectiveListItem.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ResultObjectiveListItem)
 namespace TMPro {
 class TextMeshProUGUI;
@@ -95,31 +95,31 @@ public:
 
   constexpr void __cordl_internal_set__valueText(::UnityW<::TMPro::TextMeshProUGUI> value);
 
-  /// @brief Method .ctor, addr 0x5dc4c44, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dabdb4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method set_conditionText, addr 0x5dc4b9c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_conditionText, addr 0x5dabd0c, size 0x20, virtual false, abstract: false, final false
   inline void set_conditionText(::StringW value);
 
-  /// @brief Method set_hideConditionText, addr 0x5dc4bbc, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method set_hideConditionText, addr 0x5dabd2c, size 0x34, virtual false, abstract: false, final false
   inline void set_hideConditionText(bool value);
 
-  /// @brief Method set_hideValueText, addr 0x5dc4c10, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method set_hideValueText, addr 0x5dabd80, size 0x34, virtual false, abstract: false, final false
   inline void set_hideValueText(bool value);
 
-  /// @brief Method set_icon, addr 0x5dc4b4c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_icon, addr 0x5dabcbc, size 0x18, virtual false, abstract: false, final false
   inline void set_icon(::UnityEngine::Sprite* value);
 
-  /// @brief Method set_iconColor, addr 0x5dc4b2c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_iconColor, addr 0x5dabc9c, size 0x20, virtual false, abstract: false, final false
   inline void set_iconColor(::UnityEngine::Color value);
 
-  /// @brief Method set_iconGlow, addr 0x5dc4b64, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_iconGlow, addr 0x5dabcd4, size 0x18, virtual false, abstract: false, final false
   inline void set_iconGlow(::UnityEngine::Sprite* value);
 
-  /// @brief Method set_title, addr 0x5dc4b7c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_title, addr 0x5dabcec, size 0x20, virtual false, abstract: false, final false
   inline void set_title(::StringW value);
 
-  /// @brief Method set_valueText, addr 0x5dc4bf0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_valueText, addr 0x5dabd60, size 0x20, virtual false, abstract: false, final false
   inline void set_valueText(::StringW value);
 
 protected:
@@ -137,7 +137,7 @@ public:
   ResultObjectiveListItem(ResultObjectiveListItem const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7142 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7140 };
 
   /// [SerializeField]
   /// @brief Field _icon, offset: 0x20, size: 0x8, def value: None

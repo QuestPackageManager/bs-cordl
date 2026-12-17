@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/RecordingConverter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(RecordingConverter)
 namespace GlobalNamespace {
 class IBeatSaberLogger;
@@ -31,7 +31,7 @@ public:
 
   static inline ::GlobalNamespace::RecordingConverter* New_ctor(/* [Inject(Id = "RecordingTool")] */ ::GlobalNamespace::IBeatSaberLogger* logger);
 
-  /// @brief Method SaveToOldFormat, addr 0x5d3e9c8, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method SaveToOldFormat, addr 0x5d26288, size 0x100, virtual false, abstract: false, final false
   inline void SaveToOldFormat(::StringW path, ::GlobalNamespace::PosesRecordingData* data);
 
   constexpr ::GlobalNamespace::IBeatSaberLogger* const& __cordl_internal_get__logger() const;
@@ -40,7 +40,7 @@ public:
 
   constexpr void __cordl_internal_set__logger(::GlobalNamespace::IBeatSaberLogger* value);
 
-  /// @brief Method .ctor, addr 0x5d3d8c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d25184, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(/* [Inject(Id = "RecordingTool")] */ ::GlobalNamespace::IBeatSaberLogger* logger);
 
 protected:

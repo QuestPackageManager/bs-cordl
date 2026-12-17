@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ILevelPackProductData_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ILevelPackProductData_1)
 namespace GlobalNamespace {
 struct ProductDisplayMode;
@@ -47,7 +47,7 @@ public:
   ILevelPackProductData_1(ILevelPackProductData_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14602 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14600 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

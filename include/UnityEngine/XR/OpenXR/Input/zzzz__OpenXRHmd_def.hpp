@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/Input/OpenXRHmd.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/XR/zzzz__XRHMD_def.hpp"
@@ -32,7 +32,7 @@ public:
   /// @brief [InputControl]
   __declspec(property(get = get_userPresence, put = set_userPresence)) ::UnityEngine::InputSystem::Controls::ButtonControl* userPresence;
 
-  /// @brief Method FinishSetup, addr 0x6e76500, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method FinishSetup, addr 0x6e5d778, size 0x7c, virtual true, abstract: false, final false
   inline void FinishSetup();
 
   static inline ::UnityEngine::XR::OpenXR::Input::OpenXRHmd* New_ctor();
@@ -43,15 +43,15 @@ public:
 
   constexpr void __cordl_internal_set__userPresence_k__BackingField(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
-  /// @brief Method .ctor, addr 0x6e7657c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e5d7f4, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_userPresence, addr 0x6e764f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_userPresence, addr 0x6e5d768, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_userPresence();
 
   /// [CompilerGenerated]
-  /// @brief Method set_userPresence, addr 0x6e764f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_userPresence, addr 0x6e5d770, size 0x8, virtual false, abstract: false, final false
   inline void set_userPresence(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
 protected:
@@ -69,7 +69,7 @@ public:
   OpenXRHmd(OpenXRHmd const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17530 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17528 };
 
   /// [CompilerGenerated]
   /// @brief Field <userPresence>k__BackingField, offset: 0x1d8, size: 0x8, def value: None

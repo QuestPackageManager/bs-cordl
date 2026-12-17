@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Interop/UnsafeNativeMethods.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(UnsafeNativeMethods)
@@ -146,7 +146,7 @@ private:
 
 public:
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22096 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22012 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -165,12 +165,12 @@ namespace System::Runtime::Interop {
 class CORDL_TYPE UnsafeNativeMethods_EtwEnableCallback : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method Invoke, addr 0x65efb40, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x65d6db8, size 0x18, virtual true, abstract: false, final false
   inline void Invoke(::by_ref<::System::Guid const> sourceId, int32_t isEnabled, uint8_t level, int64_t matchAnyKeywords, int64_t matchAllKeywords, void* filterData, void* callbackContext);
 
   static inline ::System::Runtime::Interop::UnsafeNativeMethods_EtwEnableCallback* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x65efac0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65d6d38, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -188,7 +188,7 @@ public:
   UnsafeNativeMethods_EtwEnableCallback(UnsafeNativeMethods_EtwEnableCallback const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22097 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22013 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -207,27 +207,27 @@ public:
 
   using EventData = ::System::Runtime::Interop::UnsafeNativeMethods_EventData;
 
-  /// @brief Method EventActivityIdControl, addr 0x65ef900, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method EventActivityIdControl, addr 0x65d6b78, size 0x84, virtual false, abstract: false, final false
   static inline uint32_t EventActivityIdControl(int32_t ControlCode, ::by_ref<::System::Guid> ActivityId);
 
-  /// @brief Method EventEnabled, addr 0x65ef7d4, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method EventEnabled, addr 0x65d6a4c, size 0x8c, virtual false, abstract: false, final false
   static inline bool EventEnabled(int64_t registrationHandle, ::by_ref<::System::Runtime::Diagnostics::EventDescriptor const> eventDescriptor);
 
-  /// @brief Method EventRegister, addr 0x65ef6ac, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method EventRegister, addr 0x65d6924, size 0xa8, virtual false, abstract: false, final false
   static inline uint32_t EventRegister(::by_ref<::System::Guid const> providerId, ::System::Runtime::Interop::UnsafeNativeMethods_EtwEnableCallback* enableCallback, void* callbackContext,
                                        ::by_ref<int64_t> registrationHandle);
 
-  /// @brief Method EventUnregister, addr 0x65ef754, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method EventUnregister, addr 0x65d69cc, size 0x80, virtual false, abstract: false, final false
   static inline uint32_t EventUnregister(int64_t registrationHandle);
 
-  /// @brief Method EventWrite, addr 0x65ef860, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method EventWrite, addr 0x65d6ad8, size 0xa0, virtual false, abstract: false, final false
   static inline uint32_t EventWrite(int64_t registrationHandle, ::by_ref<::System::Runtime::Diagnostics::EventDescriptor const> eventDescriptor, uint32_t userDataCount,
                                     ::System::Runtime::Interop::UnsafeNativeMethods_EventData* userData);
 
-  /// @brief Method RegisterEventSource, addr 0x65ef500, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method RegisterEventSource, addr 0x65d6778, size 0x11c, virtual false, abstract: false, final false
   static inline ::System::Runtime::Interop::SafeEventLogWriteHandle* RegisterEventSource(::StringW uncServerName, ::StringW sourceName);
 
-  /// @brief Method ReportEvent, addr 0x65ef984, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method ReportEvent, addr 0x65d6bfc, size 0x13c, virtual false, abstract: false, final false
   static inline bool ReportEvent(::System::Runtime::InteropServices::SafeHandle* hEventLog, uint16_t type, uint16_t category, uint32_t eventID, ::ArrayW<uint8_t> userSID, uint16_t numStrings,
                                  uint32_t dataLen, ::System::Runtime::InteropServices::HandleRef strings, ::ArrayW<uint8_t> rawData);
 
@@ -246,7 +246,7 @@ public:
   UnsafeNativeMethods(UnsafeNativeMethods const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22098 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22014 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

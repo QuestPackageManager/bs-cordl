@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/AttachmentIndexArray.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -28,20 +28,20 @@ public:
 
   __declspec(property(get = get_Length)) int32_t Length;
 
-  /// @brief Method .ctor, addr 0x6fb9dec, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fa1070, size 0x90, virtual false, abstract: false, final false
   inline void _ctor(int32_t numAttachments);
 
   static inline ::UnityEngine::Rendering::AttachmentIndexArray getStaticF_Emtpy();
 
-  /// @brief Method get_Item, addr 0x6fb9e7c, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x6fa1100, size 0xb0, virtual false, abstract: false, final false
   inline int32_t get_Item(int32_t index);
 
-  /// @brief Method get_Length, addr 0x6fb9fdc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Length, addr 0x6fa1260, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Length();
 
   static inline void setStaticF_Emtpy(::UnityEngine::Rendering::AttachmentIndexArray value);
 
-  /// @brief Method set_Item, addr 0x6fb9f2c, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method set_Item, addr 0x6fa11b0, size 0xb0, virtual false, abstract: false, final false
   inline void set_Item(int32_t index, int32_t value);
 
   // Ctor Parameters []
@@ -56,7 +56,7 @@ public:
   constexpr AttachmentIndexArray(int32_t a0, int32_t a1, int32_t a2, int32_t a3, int32_t a4, int32_t a5, int32_t a6, int32_t a7, int32_t activeAttachments) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10401 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10399 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x24 };

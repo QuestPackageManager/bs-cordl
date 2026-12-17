@@ -12,7 +12,7 @@ inline ::ArrayW<T> Unity::Collections::NotBurstCompatible::Extensions::ToArray(:
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::NotBurstCompatible::Extensions*>(),
                                                            { "ToArray", { ::i2c::class_of<T>() }, { ::i2c::type_of<::Unity::Collections::NativeHashSet_1<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::ArrayW<T>>(nullptr, ___internal_method, set);
 }
 template <typename T>
@@ -21,7 +21,7 @@ inline ::ArrayW<T> Unity::Collections::NotBurstCompatible::Extensions::ToArray(:
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::NotBurstCompatible::Extensions*>(),
                                                            { "ToArray", { ::i2c::class_of<T>() }, { ::i2c::type_of<::Unity::Collections::NativeParallelHashSet_1<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::ArrayW<T>>(nullptr, ___internal_method, set);
 }
 template <typename T>
@@ -30,7 +30,7 @@ inline ::ArrayW<T> Unity::Collections::NotBurstCompatible::Extensions::ToArrayNB
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::NotBurstCompatible::Extensions*>(),
                                                            { "ToArrayNBC", { ::i2c::class_of<T>() }, { ::i2c::type_of<::Unity::Collections::NativeList_1<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::ArrayW<T>>(nullptr, ___internal_method, list);
 }
 template <typename T>
@@ -39,7 +39,7 @@ inline void Unity::Collections::NotBurstCompatible::Extensions::CopyFromNBC(::Un
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::NotBurstCompatible::Extensions*>(),
                                                            { "CopyFromNBC", { ::i2c::class_of<T>() }, { ::i2c::type_of<::Unity::Collections::NativeList_1<T>>(), ::i2c::type_of<::ArrayW<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, list, array);
 }
 // Ctor Parameters []

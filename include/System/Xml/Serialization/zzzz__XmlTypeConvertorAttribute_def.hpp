@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Serialization/XmlTypeConvertorAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlTypeConvertorAttribute)
 // Forward declare root types
 namespace System::Xml::Serialization {
@@ -34,15 +34,15 @@ public:
 
   constexpr void __cordl_internal_set__Method_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6751fb8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6739230, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW method);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Method, addr 0x6751fa8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Method, addr 0x6739220, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Method();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Method, addr 0x6751fb0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Method, addr 0x6739228, size 0x8, virtual false, abstract: false, final false
   inline void set_Method(::StringW value);
 
 protected:
@@ -60,7 +60,7 @@ public:
   XmlTypeConvertorAttribute(XmlTypeConvertorAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11464 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11462 };
 
   /// [CompilerGenerated]
   /// @brief Field <Method>k__BackingField, offset: 0x10, size: 0x8, def value: None

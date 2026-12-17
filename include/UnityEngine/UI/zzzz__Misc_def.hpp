@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UI/Misc.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -22,10 +22,10 @@ namespace UnityEngine::UI {
 class CORDL_TYPE Misc : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method Destroy, addr 0x72d7de0, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method Destroy, addr 0x72bf064, size 0x148, virtual false, abstract: false, final false
   static inline void Destroy(::UnityEngine::Object* obj);
 
-  /// @brief Method DestroyImmediate, addr 0x72d7f28, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method DestroyImmediate, addr 0x72bf1ac, size 0xb4, virtual false, abstract: false, final false
   static inline void DestroyImmediate(::UnityEngine::Object* obj);
 
 protected:
@@ -43,7 +43,7 @@ public:
   Misc(Misc const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18020 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18018 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

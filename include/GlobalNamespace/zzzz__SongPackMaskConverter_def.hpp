@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SongPackMaskConverter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/zzzz__JsonConverter_def.hpp"
@@ -34,18 +34,18 @@ namespace GlobalNamespace {
 class CORDL_TYPE SongPackMaskConverter : public ::Newtonsoft::Json::JsonConverter {
 public:
   // Declarations
-  /// @brief Method CanConvert, addr 0x3a3df64, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method CanConvert, addr 0x3a289dc, size 0x70, virtual true, abstract: false, final false
   inline bool CanConvert(::System::Type* objectType);
 
   static inline ::GlobalNamespace::SongPackMaskConverter* New_ctor();
 
-  /// @brief Method ReadJson, addr 0x3a3dfd4, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method ReadJson, addr 0x3a28a4c, size 0x9c, virtual true, abstract: false, final false
   inline ::System::Object* ReadJson(::Newtonsoft::Json::JsonReader* reader, ::System::Type* objectType, ::System::Object* existingValue, ::Newtonsoft::Json::JsonSerializer* serializer);
 
-  /// @brief Method WriteJson, addr 0x3a3e070, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method WriteJson, addr 0x3a28ae8, size 0xb4, virtual true, abstract: false, final false
   inline void WriteJson(::Newtonsoft::Json::JsonWriter* writer, ::System::Object* value, ::Newtonsoft::Json::JsonSerializer* serializer);
 
-  /// @brief Method .ctor, addr 0x3a3e124, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a28b9c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -63,7 +63,7 @@ public:
   SongPackMaskConverter(SongPackMaskConverter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22069 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21985 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

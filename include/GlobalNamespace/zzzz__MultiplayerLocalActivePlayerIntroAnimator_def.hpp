@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerLocalActivePlayerIntroAnimator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -29,10 +29,10 @@ public:
 
   static inline ::GlobalNamespace::MultiplayerLocalActivePlayerIntroAnimator* New_ctor();
 
-  /// @brief Method SetAfterIntroValues, addr 0x5e2015c, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method SetAfterIntroValues, addr 0x5e072cc, size 0x48, virtual false, abstract: false, final false
   inline void SetAfterIntroValues();
 
-  /// @brief Method SetBeforeIntroValues, addr 0x5e20144, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method SetBeforeIntroValues, addr 0x5e072b4, size 0x18, virtual false, abstract: false, final false
   inline void SetBeforeIntroValues();
 
   constexpr ::UnityW<::UnityEngine::Playables::PlayableDirector> const& __cordl_internal_get__introPlayableDirector() const;
@@ -41,7 +41,7 @@ public:
 
   constexpr void __cordl_internal_set__introPlayableDirector(::UnityW<::UnityEngine::Playables::PlayableDirector> value);
 
-  /// @brief Method .ctor, addr 0x5e201a4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e07314, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

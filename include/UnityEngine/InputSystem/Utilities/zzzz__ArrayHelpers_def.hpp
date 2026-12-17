@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Utilities/ArrayHelpers.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/Generic/zzzz__IReadOnlyList_1_def.hpp"
 #include "System/zzzz__ICloneable_def.hpp"
 #include "System/zzzz__IEquatable_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ArrayHelpers)
 namespace System::Collections::Generic {
@@ -104,7 +104,7 @@ public:
   ArrayHelpers___c__DisplayClass33_0_1(ArrayHelpers___c__DisplayClass33_0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11122 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11120 };
 
   /// @brief Field secondValue, offset: 0x10, size: 0x8, def value: None
   TValue ___secondValue;
@@ -152,7 +152,7 @@ public:
   ArrayHelpers___c__DisplayClass34_0_1(ArrayHelpers___c__DisplayClass34_0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11123 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11121 };
 
   /// @brief Field comparer, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::IEqualityComparer_1<TValue>* ___comparer;
@@ -213,7 +213,7 @@ public:
   ArrayHelpers___c__DisplayClass34_1_1(ArrayHelpers___c__DisplayClass34_1_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11124 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11122 };
 
   /// @brief Field secondValue, offset: 0x10, size: 0x8, def value: None
   TValue ___secondValue;
@@ -447,7 +447,7 @@ public:
   ArrayHelpers(ArrayHelpers const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11125 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11123 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

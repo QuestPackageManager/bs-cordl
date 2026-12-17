@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SyncText.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -32,18 +32,18 @@ public:
   /// @brief Field _textComponent, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get__textComponent, put = __cordl_internal_set__textComponent)) ::UnityW<::TMPro::TMP_Text> _textComponent;
 
-  /// @brief Method HandleTextChanged, addr 0x5e0624c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method HandleTextChanged, addr 0x5ded3bc, size 0x8c, virtual false, abstract: false, final false
   inline void HandleTextChanged(::UnityEngine::Object* obj);
 
   static inline ::GlobalNamespace::SyncText* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5e06174, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5ded2e4, size 0xd8, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5e05ea0, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5ded010, size 0xe0, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method UpdateText, addr 0x5e05f80, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method UpdateText, addr 0x5ded0f0, size 0x1f4, virtual false, abstract: false, final false
   inline void UpdateText();
 
   constexpr ::UnityW<::TMPro::TMP_Text> const& __cordl_internal_get__otherTextComponent() const;
@@ -58,7 +58,7 @@ public:
 
   constexpr void __cordl_internal_set__textComponent(::UnityW<::TMPro::TMP_Text> value);
 
-  /// @brief Method .ctor, addr 0x5e062d8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ded448, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

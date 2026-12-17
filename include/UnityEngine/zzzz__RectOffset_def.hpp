@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/RectOffset.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RectOffset)
 namespace System {
@@ -45,7 +45,7 @@ namespace UnityEngine {
 class CORDL_TYPE RectOffset_BindingsMarshaller : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method ConvertToNative, addr 0x6f140e8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method ConvertToNative, addr 0x6efb360, size 0x14, virtual false, abstract: false, final false
   static inline ::System::IntPtr ConvertToNative(::UnityEngine::RectOffset* rectOffset);
 
 protected:
@@ -63,7 +63,7 @@ public:
   RectOffset_BindingsMarshaller(RectOffset_BindingsMarshaller const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9700 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9698 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -107,18 +107,18 @@ public:
   /// @brief Convert operator to "::System::IFormattable"
   constexpr operator ::System::IFormattable*() noexcept;
 
-  /// @brief Method Destroy, addr 0x6f13720, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method Destroy, addr 0x6efa998, size 0x4c, virtual false, abstract: false, final false
   inline void Destroy();
 
-  /// @brief Method Finalize, addr 0x6f13698, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method Finalize, addr 0x6efa910, size 0x88, virtual true, abstract: false, final false
   inline void Finalize();
 
   /// [ThreadAndSerializationSafe]
-  /// @brief Method InternalCreate, addr 0x6f13668, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method InternalCreate, addr 0x6efa8e0, size 0x28, virtual false, abstract: false, final false
   static inline ::System::IntPtr InternalCreate();
 
   /// [ThreadAndSerializationSafe]
-  /// @brief Method InternalDestroy, addr 0x6f13cc8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method InternalDestroy, addr 0x6efaf40, size 0x3c, virtual false, abstract: false, final false
   static inline void InternalDestroy(::System::IntPtr ptr);
 
   static inline ::UnityEngine::RectOffset* New_ctor();
@@ -128,16 +128,16 @@ public:
   /// @brief [VisibleToOtherModules(new[] { "UnityEngine.IMGUIModule" })]
   static inline ::UnityEngine::RectOffset* New_ctor(::System::Object* sourceStyle, ::System::IntPtr source);
 
-  /// @brief Method Remove, addr 0x6f1401c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method Remove, addr 0x6efb294, size 0x78, virtual false, abstract: false, final false
   inline ::UnityEngine::Rect Remove(::UnityEngine::Rect rect);
 
-  /// @brief Method Remove_Injected, addr 0x6f14094, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Remove_Injected, addr 0x6efb30c, size 0x54, virtual false, abstract: false, final false
   static inline void Remove_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Rect const> rect, ::by_ref<::UnityEngine::Rect> ret);
 
-  /// @brief Method ToString, addr 0x6f13958, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6efabd0, size 0x10, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method ToString, addr 0x6f13968, size 0x220, virtual true, abstract: false, final true
+  /// @brief Method ToString, addr 0x6efabe0, size 0x220, virtual true, abstract: false, final true
   inline ::StringW ToString(::StringW format, ::System::IFormatProvider* formatProvider);
 
   constexpr ::System::IntPtr const& __cordl_internal_get_m_Ptr() const;
@@ -152,77 +152,77 @@ public:
 
   constexpr void __cordl_internal_set_m_SourceStyle(::System::Object* value);
 
-  /// @brief Method .ctor, addr 0x6f13628, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6efa8a0, size 0x40, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6f1376c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6efa9e4, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor(int32_t left, int32_t right, int32_t top, int32_t bottom);
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.IMGUIModule" })]
-  /// @brief Method .ctor, addr 0x6f13690, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6efa908, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* sourceStyle, ::System::IntPtr source);
 
-  /// @brief Method get_bottom, addr 0x6f13c78, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_bottom, addr 0x6efaef0, size 0x50, virtual false, abstract: false, final false
   inline int32_t get_bottom();
 
-  /// @brief Method get_bottom_Injected, addr 0x6f13e84, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_bottom_Injected, addr 0x6efb0fc, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_bottom_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_horizontal, addr 0x6f13f04, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_horizontal, addr 0x6efb17c, size 0x50, virtual false, abstract: false, final false
   inline int32_t get_horizontal();
 
-  /// @brief Method get_horizontal_Injected, addr 0x6f13f54, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_horizontal_Injected, addr 0x6efb1cc, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_horizontal_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_left, addr 0x6f13b88, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_left, addr 0x6efae00, size 0x50, virtual false, abstract: false, final false
   inline int32_t get_left();
 
-  /// @brief Method get_left_Injected, addr 0x6f13d04, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_left_Injected, addr 0x6efaf7c, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_left_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_right, addr 0x6f13bd8, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_right, addr 0x6efae50, size 0x50, virtual false, abstract: false, final false
   inline int32_t get_right();
 
-  /// @brief Method get_right_Injected, addr 0x6f13d84, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_right_Injected, addr 0x6efaffc, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_right_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_top, addr 0x6f13c28, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_top, addr 0x6efaea0, size 0x50, virtual false, abstract: false, final false
   inline int32_t get_top();
 
-  /// @brief Method get_top_Injected, addr 0x6f13e04, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_top_Injected, addr 0x6efb07c, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_top_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_vertical, addr 0x6f13f90, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_vertical, addr 0x6efb208, size 0x50, virtual false, abstract: false, final false
   inline int32_t get_vertical();
 
-  /// @brief Method get_vertical_Injected, addr 0x6f13fe0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_vertical_Injected, addr 0x6efb258, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_vertical_Injected(::System::IntPtr _unity_self);
 
   /// @brief Convert to "::System::IFormattable"
   constexpr ::System::IFormattable* i___System__IFormattable() noexcept;
 
-  /// @brief Method set_bottom, addr 0x6f13900, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method set_bottom, addr 0x6efab78, size 0x58, virtual false, abstract: false, final false
   inline void set_bottom(int32_t value);
 
-  /// @brief Method set_bottom_Injected, addr 0x6f13ec0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_bottom_Injected, addr 0x6efb138, size 0x44, virtual false, abstract: false, final false
   static inline void set_bottom_Injected(::System::IntPtr _unity_self, int32_t value);
 
-  /// @brief Method set_left, addr 0x6f137f8, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method set_left, addr 0x6efaa70, size 0x58, virtual false, abstract: false, final false
   inline void set_left(int32_t value);
 
-  /// @brief Method set_left_Injected, addr 0x6f13d40, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_left_Injected, addr 0x6efafb8, size 0x44, virtual false, abstract: false, final false
   static inline void set_left_Injected(::System::IntPtr _unity_self, int32_t value);
 
-  /// @brief Method set_right, addr 0x6f13850, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method set_right, addr 0x6efaac8, size 0x58, virtual false, abstract: false, final false
   inline void set_right(int32_t value);
 
-  /// @brief Method set_right_Injected, addr 0x6f13dc0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_right_Injected, addr 0x6efb038, size 0x44, virtual false, abstract: false, final false
   static inline void set_right_Injected(::System::IntPtr _unity_self, int32_t value);
 
-  /// @brief Method set_top, addr 0x6f138a8, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method set_top, addr 0x6efab20, size 0x58, virtual false, abstract: false, final false
   inline void set_top(int32_t value);
 
-  /// @brief Method set_top_Injected, addr 0x6f13e40, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_top_Injected, addr 0x6efb0b8, size 0x44, virtual false, abstract: false, final false
   static inline void set_top_Injected(::System::IntPtr _unity_self, int32_t value);
 
 protected:
@@ -240,7 +240,7 @@ public:
   RectOffset(RectOffset const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9701 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9699 };
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.IMGUIModule" })]
   /// @brief Field m_Ptr, offset: 0x10, size: 0x8, def value: None

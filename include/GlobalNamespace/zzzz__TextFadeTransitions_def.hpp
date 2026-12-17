@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/TextFadeTransitions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -120,21 +120,21 @@ public:
   /// @brief Field _textLabel, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get__textLabel, put = __cordl_internal_set__textLabel)) ::UnityW<::TMPro::TextMeshProUGUI> _textLabel;
 
-  /// @brief Method Awake, addr 0x5e50f0c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5e38178, size 0x80, virtual false, abstract: false, final false
   inline void Awake();
 
   static inline ::GlobalNamespace::TextFadeTransitions* New_ctor();
 
-  /// @brief Method RefreshState, addr 0x5e51064, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method RefreshState, addr 0x5e382d0, size 0x174, virtual false, abstract: false, final false
   inline void RefreshState();
 
-  /// @brief Method RefreshTextAlpha, addr 0x5e50f8c, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method RefreshTextAlpha, addr 0x5e381f8, size 0xd4, virtual false, abstract: false, final false
   inline void RefreshTextAlpha();
 
-  /// @brief Method ShowText, addr 0x5e511d8, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method ShowText, addr 0x5e38444, size 0x80, virtual false, abstract: false, final false
   inline void ShowText(::StringW text, float_t delay);
 
-  /// @brief Method Update, addr 0x5e51060, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5e382cc, size 0x4, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::UnityW<::UnityEngine::CanvasGroup> const& __cordl_internal_get__canvasGroup() const;
@@ -179,7 +179,7 @@ public:
 
   constexpr void __cordl_internal_set__textLabel(::UnityW<::TMPro::TextMeshProUGUI> value);
 
-  /// @brief Method .ctor, addr 0x5e51258, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e384c4, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

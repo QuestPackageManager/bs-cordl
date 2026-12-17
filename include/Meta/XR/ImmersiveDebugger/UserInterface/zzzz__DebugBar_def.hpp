@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/UserInterface/DebugBar.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Meta/XR/ImmersiveDebugger/UserInterface/Generic/zzzz__OverlayCanvasPanel_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DebugBar)
 namespace Meta::XR::ImmersiveDebugger::UserInterface::Generic {
 class Controller;
@@ -68,19 +68,19 @@ public:
 
   static inline ::Meta::XR::ImmersiveDebugger::UserInterface::DebugBar* New_ctor();
 
-  /// @brief Method OnPanelVisibilityChanged, addr 0x5ea2254, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method OnPanelVisibilityChanged, addr 0x5e894c0, size 0xe8, virtual false, abstract: false, final false
   inline void OnPanelVisibilityChanged(::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Controller* controller);
 
-  /// @brief Method RegisterControl, addr 0x5ea203c, size 0x218, virtual false, abstract: false, final false
+  /// @brief Method RegisterControl, addr 0x5e892a8, size 0x218, virtual false, abstract: false, final false
   inline ::UnityW<::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Toggle> RegisterControl(::StringW buttonName, ::UnityEngine::Texture2D* icon, ::System::Action* callback);
 
-  /// @brief Method RegisterPanel, addr 0x5ea1c3c, size 0x340, virtual false, abstract: false, final false
+  /// @brief Method RegisterPanel, addr 0x5e88ea8, size 0x340, virtual false, abstract: false, final false
   inline void RegisterPanel(::Meta::XR::ImmersiveDebugger::UserInterface::DebugPanel* panel);
 
-  /// @brief Method Setup, addr 0x5ea19a0, size 0x29c, virtual true, abstract: false, final false
+  /// @brief Method Setup, addr 0x5e88c0c, size 0x29c, virtual true, abstract: false, final false
   inline void Setup(::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Controller* owner);
 
-  /// @brief Method Update, addr 0x5ea233c, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5e895a8, size 0x138, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::UnityW<::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Flex> const& __cordl_internal_get__buttonsAnchor() const;
@@ -117,7 +117,7 @@ public:
 
   constexpr void __cordl_internal_set__time(::UnityW<::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Label> value);
 
-  /// @brief Method .ctor, addr 0x5ea2474, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e896e0, size 0xfc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -135,7 +135,7 @@ public:
   DebugBar(DebugBar const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18939 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18937 };
 
   /// @brief Field _panels, offset: 0xc8, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<::UnityW<::Meta::XR::ImmersiveDebugger::UserInterface::DebugPanel>>* ____panels;

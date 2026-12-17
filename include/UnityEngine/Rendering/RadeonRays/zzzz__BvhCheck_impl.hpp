@@ -20,7 +20,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::RadeonRays::BvhCheck_VertexBuffers::*)()>(
     &::UnityEngine::Rendering::RadeonRays::BvhCheck_VertexBuffers::_ctor)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6e38a6c;
+  constexpr static std::size_t addrs = 0x6e1fce4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::RadeonRays::BvhCheck_VertexBuffers*>(), { ".ctor", {}, {} })));
@@ -138,7 +138,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::RadeonRays::BvhCheck_VertexBuffersCPU::*)()>(
     &::UnityEngine::Rendering::RadeonRays::BvhCheck_VertexBuffersCPU::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e39490;
+  constexpr static std::size_t addrs = 0x6e20708;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::RadeonRays::BvhCheck_VertexBuffersCPU*>(), { ".ctor", {}, {} })));
@@ -205,7 +205,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering::RadeonRays::BvhCheck_VertexBuffers* (*)(::UnityEngine::Rendering::RadeonRays::MeshBuildInfo)>(
     &::UnityEngine::Rendering::RadeonRays::BvhCheck::Convert)> {
   constexpr static std::size_t size = 0x98;
-  constexpr static std::size_t addrs = 0x6e389d4;
+  constexpr static std::size_t addrs = 0x6e1fc4c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::RadeonRays::BvhCheck*>(),
@@ -218,7 +218,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<double_t (*)(::UnityEngine::Rendering::RadeonRays::AABB*)>(&::UnityEngine::Rendering::RadeonRays::BvhCheck::SurfaceArea)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x6e38a78;
+  constexpr static std::size_t addrs = 0x6e1fcf0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::RadeonRays::BvhCheck*>(),
@@ -232,7 +232,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<double_t (*)(uint32_t, ::UnityEngine::Rendering::RadeonRays::AABB*, ::UnityEngine::Rendering::RadeonRays::AABB*)>(
     &::UnityEngine::Rendering::RadeonRays::BvhCheck::NodeSahCost)> {
   constexpr static std::size_t size = 0x50;
-  constexpr static std::size_t addrs = 0x6e38abc;
+  constexpr static std::size_t addrs = 0x6e1fd34;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -249,7 +249,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<double_t (*)(::UnityEngine::Rendering::RadeonRays::BvhCheck_VertexBuffers*, ::UnityEngine::Rendering::RadeonRays::BottomLevelLevelAccelStruct,
                                                                     uint32_t)>(&::UnityEngine::Rendering::RadeonRays::BvhCheck::CheckConsistency)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x6e38b20;
+  constexpr static std::size_t addrs = 0x6e1fd98;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -266,7 +266,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<double_t (*)(::UnityEngine::GraphicsBuffer*, uint32_t, uint32_t)>(&::UnityEngine::Rendering::RadeonRays::BvhCheck::CheckConsistency)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x6e38c28;
+  constexpr static std::size_t addrs = 0x6e1fea0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -281,7 +281,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<double_t (*)(::UnityEngine::Rendering::RadeonRays::BvhCheck_VertexBuffers*, ::UnityEngine::GraphicsBuffer*, uint32_t,
                                                                     ::UnityEngine::GraphicsBuffer*, uint32_t, uint32_t)>(&::UnityEngine::Rendering::RadeonRays::BvhCheck::CheckConsistency)> {
   constexpr static std::size_t size = 0xec;
-  constexpr static std::size_t addrs = 0x6e38b3c;
+  constexpr static std::size_t addrs = 0x6e1fdb4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -298,7 +298,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (*)(uint32_t, int32_t, int32_t)>(&::UnityEngine::Rendering::RadeonRays::BvhCheck::ExtractBits)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x6e38f94;
+  constexpr static std::size_t addrs = 0x6e2020c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -312,7 +312,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(uint32_t)>(&::UnityEngine::Rendering::RadeonRays::BvhCheck::IsLeafNode)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e38b0c;
+  constexpr static std::size_t addrs = 0x6e1fd84;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -325,7 +325,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint32_t (*)(uint32_t)>(&::UnityEngine::Rendering::RadeonRays::BvhCheck::GetLeafNodeFirstPrim)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e38fb0;
+  constexpr static std::size_t addrs = 0x6e20228;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -338,7 +338,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint32_t (*)(uint32_t)>(&::UnityEngine::Rendering::RadeonRays::BvhCheck::GetLeafNodePrimCount)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6e38b14;
+  constexpr static std::size_t addrs = 0x6e1fd8c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -353,7 +353,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<double_t (*)(::UnityEngin
                                                                     ::UnityEngine::GraphicsBuffer*, uint32_t, ::UnityEngine::Rendering::RadeonRays::BvhHeader, uint32_t)>(
     &::UnityEngine::Rendering::RadeonRays::BvhCheck::CheckConsistency)> {
   constexpr static std::size_t size = 0x350;
-  constexpr static std::size_t addrs = 0x6e38c44;
+  constexpr static std::size_t addrs = 0x6e1febc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -371,7 +371,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::Unity::Mathematics::uint3 (*)(::ArrayW<uint32_t>, uint32_t)>(&::UnityEngine::Rendering::RadeonRays::BvhCheck::GetFaceIndices)> {
   constexpr static std::size_t size = 0x58;
-  constexpr static std::size_t addrs = 0x6e3934c;
+  constexpr static std::size_t addrs = 0x6e205c4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::RadeonRays::BvhCheck*>(),
@@ -384,7 +384,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::Unity::Mathematics::float3 (*)(::ArrayW<float_t>, uint32_t, uint32_t)>(&::UnityEngine::Rendering::RadeonRays::BvhCheck::GetVertex)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x6e393a4;
+  constexpr static std::size_t addrs = 0x6e2061c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -399,7 +399,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering::RadeonRays::BvhCheck_Triangle (*)(::ArrayW<float_t>, uint32_t, ::Unity::Mathematics::uint3)>(
     &::UnityEngine::Rendering::RadeonRays::BvhCheck::GetTriangle)> {
   constexpr static std::size_t size = 0x98;
-  constexpr static std::size_t addrs = 0x6e393f8;
+  constexpr static std::size_t addrs = 0x6e20670;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -414,7 +414,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering::RadeonRays::BvhCheck_VertexBuffersCPU* (*)(::UnityEngine::Rendering::RadeonRays::BvhCheck_VertexBuffers*)>(
     &::UnityEngine::Rendering::RadeonRays::BvhCheck::DownloadVertexData)> {
   constexpr static std::size_t size = 0x1b8;
-  constexpr static std::size_t addrs = 0x6e38fc0;
+  constexpr static std::size_t addrs = 0x6e20238;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -430,7 +430,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::UnityEngine::Rendering::RadeonRays::AABB* (*)(::UnityEngine::Rendering::RadeonRays::BvhCheck_VertexBuffersCPU*, ::ArrayW<::UnityEngine::Rendering::RadeonRays::BvhNode>,
                                                                 ::ArrayW<::Unity::Mathematics::uint4>, uint32_t, bool)>(&::UnityEngine::Rendering::RadeonRays::BvhCheck::GetAabb)> {
   constexpr static std::size_t size = 0x1d4;
-  constexpr static std::size_t addrs = 0x6e39178;
+  constexpr static std::size_t addrs = 0x6e203f0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -448,7 +448,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::RadeonRays::BvhCheck::*)()>(&::UnityEngine::Rendering::RadeonRays::BvhCheck::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e39494;
+  constexpr static std::size_t addrs = 0x6e2070c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::RadeonRays::BvhCheck*>(), { ".ctor", {}, {} })));

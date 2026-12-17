@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/DerGeneralizedTime.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DerGeneralizedTime)
 namespace Org::BouncyCastle::Asn1 {
@@ -44,34 +44,34 @@ public:
   /// @brief Field time, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_time, put = __cordl_internal_set_time)) ::StringW time;
 
-  /// @brief Method Asn1Equals, addr 0x393fa90, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method Asn1Equals, addr 0x392a2a8, size 0xa8, virtual true, abstract: false, final false
   inline bool Asn1Equals(::Org::BouncyCastle::Asn1::Asn1Object* asn1Object);
 
-  /// @brief Method Asn1GetHashCode, addr 0x393fb38, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Asn1GetHashCode, addr 0x392a350, size 0x14, virtual true, abstract: false, final false
   inline int32_t Asn1GetHashCode();
 
-  /// @brief Method CalculateGmtOffset, addr 0x393f3a8, size 0x2ec, virtual false, abstract: false, final false
+  /// @brief Method CalculateGmtOffset, addr 0x3929bc0, size 0x2ec, virtual false, abstract: false, final false
   inline ::StringW CalculateGmtOffset();
 
-  /// @brief Method Convert, addr 0x393f694, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method Convert, addr 0x3929eac, size 0x98, virtual false, abstract: false, final false
   static inline ::StringW Convert(int32_t time);
 
-  /// @brief Method Encode, addr 0x393fa60, size 0x30, virtual true, abstract: false, final false
+  /// @brief Method Encode, addr 0x392a278, size 0x30, virtual true, abstract: false, final false
   inline void Encode(::Org::BouncyCastle::Asn1::DerOutputStream* derOut);
 
-  /// @brief Method FString, addr 0x393f760, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method FString, addr 0x3929f78, size 0x8c, virtual false, abstract: false, final false
   inline ::StringW FString(int32_t count);
 
-  /// @brief Method GetInstance, addr 0x393ebac, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x39293c4, size 0x130, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::DerGeneralizedTime* GetInstance(::Org::BouncyCastle::Asn1::Asn1TaggedObject* obj, bool isExplicit);
 
-  /// @brief Method GetInstance, addr 0x393eaac, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x39292c4, size 0x100, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::DerGeneralizedTime* GetInstance(::System::Object* obj);
 
-  /// @brief Method GetOctets, addr 0x393fa54, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GetOctets, addr 0x392a26c, size 0xc, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetOctets();
 
-  /// @brief Method GetTime, addr 0x393f134, size 0x274, virtual false, abstract: false, final false
+  /// @brief Method GetTime, addr 0x392994c, size 0x274, virtual false, abstract: false, final false
   inline ::StringW GetTime();
 
   static inline ::Org::BouncyCastle::Asn1::DerGeneralizedTime* New_ctor(::ArrayW<uint8_t> bytes);
@@ -80,10 +80,10 @@ public:
 
   static inline ::Org::BouncyCastle::Asn1::DerGeneralizedTime* New_ctor(::System::DateTime time);
 
-  /// @brief Method ParseDateString, addr 0x393f7ec, size 0x268, virtual false, abstract: false, final false
+  /// @brief Method ParseDateString, addr 0x392a004, size 0x268, virtual false, abstract: false, final false
   inline ::System::DateTime ParseDateString(::StringW s, ::StringW format, bool makeUniversal);
 
-  /// @brief Method ToDateTime, addr 0x393eddc, size 0x2c4, virtual false, abstract: false, final false
+  /// @brief Method ToDateTime, addr 0x39295f4, size 0x2c4, virtual false, abstract: false, final false
   inline ::System::DateTime ToDateTime();
 
   constexpr ::StringW const& __cordl_internal_get_time() const;
@@ -92,19 +92,19 @@ public:
 
   constexpr void __cordl_internal_set_time(::StringW value);
 
-  /// @brief Method .ctor, addr 0x3934998, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x391f1b0, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> bytes);
 
-  /// @brief Method .ctor, addr 0x393ecdc, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39294f4, size 0x100, virtual false, abstract: false, final false
   inline void _ctor(::StringW time);
 
-  /// @brief Method .ctor, addr 0x393f0a0, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39298b8, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor(::System::DateTime time);
 
-  /// @brief Method get_HasFractionalSeconds, addr 0x393f72c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method get_HasFractionalSeconds, addr 0x3929f44, size 0x34, virtual false, abstract: false, final false
   inline bool get_HasFractionalSeconds();
 
-  /// @brief Method get_TimeString, addr 0x393f12c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_TimeString, addr 0x3929944, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_TimeString();
 
 protected:

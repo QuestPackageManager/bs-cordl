@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/Asn1Null.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Asn1Null)
 // Forward declare root types
 namespace Org::BouncyCastle::Asn1 {
@@ -22,10 +22,10 @@ public:
   // Declarations
   static inline ::Org::BouncyCastle::Asn1::Asn1Null* New_ctor();
 
-  /// @brief Method ToString, addr 0x3934c24, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x391f43c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x3934c20, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x391f438, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

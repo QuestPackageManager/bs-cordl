@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatmapObjectsInstaller.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__MonoInstaller_def.hpp"
@@ -75,7 +75,7 @@ public:
   /// @brief Field _sliderShortPrefab, offset 0x58, size 0x8
   __declspec(property(get = __cordl_internal_get__sliderShortPrefab, put = __cordl_internal_set__sliderShortPrefab)) ::UnityW<::GlobalNamespace::SliderController> _sliderShortPrefab;
 
-  /// @brief Method InstallBindings, addr 0x5e53f9c, size 0x440, virtual true, abstract: false, final false
+  /// @brief Method InstallBindings, addr 0x5e3b208, size 0x440, virtual true, abstract: false, final false
   inline void InstallBindings();
 
   static inline ::GlobalNamespace::BeatmapObjectsInstaller* New_ctor();
@@ -146,7 +146,7 @@ public:
 
   constexpr void __cordl_internal_set__sliderShortPrefab(::UnityW<::GlobalNamespace::SliderController> value);
 
-  /// @brief Method .ctor, addr 0x5e543dc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e3b648, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

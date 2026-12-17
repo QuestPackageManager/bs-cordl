@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/Management/XRManagementAnalytics.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(XRManagementAnalytics)
@@ -41,7 +41,7 @@ public:
   constexpr XRManagementAnalytics_BuildEvent(::StringW buildGuid, ::StringW buildTarget, ::StringW buildTargetGroup, ::ArrayW<::StringW> assigned_loaders) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23901 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23817 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };
@@ -81,7 +81,7 @@ public:
   // Declarations
   using BuildEvent = ::UnityEngine::XR::Management::XRManagementAnalytics_BuildEvent;
 
-  /// @brief Method Initialize, addr 0x6e65d58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x6e4cfd0, size 0x8, virtual false, abstract: false, final false
   static inline bool Initialize();
 
 protected:
@@ -99,7 +99,7 @@ public:
   XRManagementAnalytics(XRManagementAnalytics const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23902 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23818 };
 
   /// @brief Field kEventBuild offset 0xffffffff size 0x8
   static constexpr ::ConstString kEventBuild{ u"xrmanagment_build" };

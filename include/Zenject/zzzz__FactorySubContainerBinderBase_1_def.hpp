@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Zenject/FactorySubContainerBinderBase_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Zenject/zzzz__InstallerBase_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(FactorySubContainerBinderBase_1)
 namespace System {
 template <typename T, typename TResult> class Func_2;
@@ -153,7 +153,7 @@ public:
   FactorySubContainerBinderBase_1___c__DisplayClass23_0(FactorySubContainerBinderBase_1___c__DisplayClass23_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15209 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15207 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::Zenject::FactorySubContainerBinderBase_1<TContract>* _____4__this;
@@ -235,7 +235,7 @@ public:
   FactorySubContainerBinderBase_1___c__DisplayClass25_0(FactorySubContainerBinderBase_1___c__DisplayClass25_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15210 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15208 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::Zenject::FactorySubContainerBinderBase_1<TContract>* _____4__this;
@@ -326,7 +326,7 @@ public:
   FactorySubContainerBinderBase_1___c__DisplayClass27_0(FactorySubContainerBinderBase_1___c__DisplayClass27_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15211 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15209 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::Zenject::FactorySubContainerBinderBase_1<TContract>* _____4__this;
@@ -420,7 +420,7 @@ public:
   FactorySubContainerBinderBase_1___c__DisplayClass29_0(FactorySubContainerBinderBase_1___c__DisplayClass29_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15212 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15210 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::Zenject::FactorySubContainerBinderBase_1<TContract>* _____4__this;
@@ -599,7 +599,7 @@ public:
   FactorySubContainerBinderBase_1(FactorySubContainerBinderBase_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15213 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15211 };
 
   /// [CompilerGenerated]
   /// @brief Field <BindContainer>k__BackingField, offset: 0x10, size: 0x8, def value: None

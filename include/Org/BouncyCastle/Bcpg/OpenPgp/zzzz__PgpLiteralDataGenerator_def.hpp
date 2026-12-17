@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Bcpg/OpenPgp/PgpLiteralDataGenerator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PgpLiteralDataGenerator)
 namespace Org::BouncyCastle::Bcpg::OpenPgp {
@@ -46,23 +46,23 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Bcpg::OpenPgp::IStreamGenerator"
   constexpr operator ::Org::BouncyCastle::Bcpg::OpenPgp::IStreamGenerator*() noexcept;
 
-  /// @brief Method Close, addr 0x3836518, size 0x40, virtual true, abstract: false, final true
+  /// @brief Method Close, addr 0x3820d30, size 0x40, virtual true, abstract: false, final true
   inline void Close();
 
   static inline ::Org::BouncyCastle::Bcpg::OpenPgp::PgpLiteralDataGenerator* New_ctor();
 
   static inline ::Org::BouncyCastle::Bcpg::OpenPgp::PgpLiteralDataGenerator* New_ctor(bool oldFormat);
 
-  /// @brief Method Open, addr 0x3836494, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method Open, addr 0x3820cac, size 0x84, virtual false, abstract: false, final false
   inline ::System::IO::Stream* Open(::System::IO::Stream* outStr, char16_t format, ::System::IO::FileInfo* file);
 
-  /// @brief Method Open, addr 0x3836110, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method Open, addr 0x3820928, size 0x1cc, virtual false, abstract: false, final false
   inline ::System::IO::Stream* Open(::System::IO::Stream* outStr, char16_t format, ::StringW name, int64_t length, ::System::DateTime modificationTime);
 
-  /// @brief Method Open, addr 0x38362dc, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method Open, addr 0x3820af4, size 0x1b8, virtual false, abstract: false, final false
   inline ::System::IO::Stream* Open(::System::IO::Stream* outStr, char16_t format, ::StringW name, ::System::DateTime modificationTime, ::ArrayW<uint8_t> buffer);
 
-  /// @brief Method WriteHeader, addr 0x3835fc8, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method WriteHeader, addr 0x38207e0, size 0x148, virtual false, abstract: false, final false
   inline void WriteHeader(::Org::BouncyCastle::Bcpg::BcpgOutputStream* outStr, char16_t format, ::ArrayW<uint8_t> encName, int64_t modificationTime);
 
   constexpr bool const& __cordl_internal_get_oldFormat() const;
@@ -77,10 +77,10 @@ public:
 
   constexpr void __cordl_internal_set_pkOut(::Org::BouncyCastle::Bcpg::BcpgOutputStream* value);
 
-  /// @brief Method .ctor, addr 0x3835fbc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38207d4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x3835fc0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38207d8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(bool oldFormat);
 
   /// @brief Convert to "::Org::BouncyCastle::Bcpg::OpenPgp::IStreamGenerator"

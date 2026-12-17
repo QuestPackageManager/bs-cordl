@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Collections/CaseInsensitiveComparer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -38,7 +38,7 @@ public:
   /// @brief Convert operator to "::System::Collections::IComparer"
   constexpr operator ::System::Collections::IComparer*() noexcept;
 
-  /// @brief Method Compare, addr 0x6039be4, size 0xe0, virtual true, abstract: false, final true
+  /// @brief Method Compare, addr 0x6020e50, size 0xe0, virtual true, abstract: false, final true
   inline int32_t Compare(::System::Object* a, ::System::Object* b);
 
   static inline ::System::Collections::CaseInsensitiveComparer* New_ctor();
@@ -51,10 +51,10 @@ public:
 
   constexpr void __cordl_internal_set__compareInfo(::System::Globalization::CompareInfo* value);
 
-  /// @brief Method .ctor, addr 0x6039afc, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6020d68, size 0x74, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6039b70, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6020ddc, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(::System::Globalization::CultureInfo* culture);
 
   /// @brief Convert to "::System::Collections::IComparer"

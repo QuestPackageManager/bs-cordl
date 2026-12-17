@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/InteropServices/SafeBuffer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Microsoft/Win32/SafeHandles/zzzz__SafeHandleZeroOrMinusOneIsInvalid_def.hpp"
@@ -31,13 +31,13 @@ public:
   __declspec(property(get = __cordl_internal_get__numBytes, put = __cordl_internal_set__numBytes)) ::System::UIntPtr _numBytes;
 
   /// [CLSCompliant(false)]
-  /// @brief Method AcquirePointer, addr 0x5fc09c8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method AcquirePointer, addr 0x5fa7c34, size 0xc0, virtual false, abstract: false, final false
   inline void AcquirePointer(::by_ref<uint8_t*> pointer);
 
-  /// @brief Method NotInitialized, addr 0x5fc0a88, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method NotInitialized, addr 0x5fa7cf4, size 0x80, virtual false, abstract: false, final false
   static inline ::System::InvalidOperationException* NotInitialized();
 
-  /// @brief Method ReleasePointer, addr 0x5fc0bc4, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method ReleasePointer, addr 0x5fa7e30, size 0xa4, virtual false, abstract: false, final false
   inline void ReleasePointer();
 
   constexpr ::System::UIntPtr const& __cordl_internal_get__numBytes() const;

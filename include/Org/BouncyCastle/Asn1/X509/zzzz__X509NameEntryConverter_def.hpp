@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/X509/X509NameEntryConverter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X509NameEntryConverter)
 namespace Org::BouncyCastle::Asn1 {
@@ -27,10 +27,10 @@ namespace Org::BouncyCastle::Asn1::X509 {
 class CORDL_TYPE X509NameEntryConverter : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method CanBePrintable, addr 0x391c2d4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method CanBePrintable, addr 0x3906aec, size 0xc, virtual false, abstract: false, final false
   inline bool CanBePrintable(::StringW str);
 
-  /// @brief Method ConvertHexEncoded, addr 0x391c250, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method ConvertHexEncoded, addr 0x3906a68, size 0x84, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ConvertHexEncoded(::StringW hexString, int32_t offset);
 
   /// @brief Method GetConvertedValue, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -38,7 +38,7 @@ public:
 
   static inline ::Org::BouncyCastle::Asn1::X509::X509NameEntryConverter* New_ctor();
 
-  /// @brief Method .ctor, addr 0x391c2e0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3906af8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

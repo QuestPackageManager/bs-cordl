@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/GameplaySetupViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__ViewController_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(GameplaySetupViewController)
 namespace BeatSaber::Analytics::Settings {
@@ -110,7 +110,7 @@ public:
 
   constexpr void __cordl_internal_set_title(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5d9c720, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d83d5c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW title, ::GlobalNamespace::IRefreshable* refreshable, ::UnityEngine::GameObject* gameObject);
 
 protected:
@@ -128,7 +128,7 @@ public:
   GameplaySetupViewController_Panel(GameplaySetupViewController_Panel const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7035 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7033 };
 
   /// @brief Field title, offset: 0x10, size: 0x8, def value: None
   ::StringW ___title;
@@ -223,42 +223,42 @@ public:
 
   __declspec(property(get = get_playerSettings)) ::GlobalNamespace::PlayerSpecificSettings* playerSettings;
 
-  /// @brief Method DidActivate, addr 0x5d9bfc8, size 0x24c, virtual true, abstract: false, final false
+  /// @brief Method DidActivate, addr 0x5d83604, size 0x24c, virtual true, abstract: false, final false
   inline void DidActivate(bool firstActivation, bool addedToHierarchy, bool screenSystemEnabling);
 
-  /// @brief Method DidDeactivate, addr 0x5d9c2c0, size 0xe4, virtual true, abstract: false, final false
+  /// @brief Method DidDeactivate, addr 0x5d838fc, size 0xe4, virtual true, abstract: false, final false
   inline void DidDeactivate(bool removedFromHierarchy, bool screenSystemDisabling);
 
-  /// @brief Method HandleGameplayModifiersPanelControllerDidChangeGameplayModifiers, addr 0x5d9c5f4, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method HandleGameplayModifiersPanelControllerDidChangeGameplayModifiers, addr 0x5d83c30, size 0x4c, virtual false, abstract: false, final false
   inline void HandleGameplayModifiersPanelControllerDidChangeGameplayModifiers();
 
-  /// @brief Method HandlePlayerSettingsPanelControllerDidChangePlayerSettings, addr 0x5d9c5c4, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method HandlePlayerSettingsPanelControllerDidChangePlayerSettings, addr 0x5d83c00, size 0x30, virtual false, abstract: false, final false
   inline void HandlePlayerSettingsPanelControllerDidChangePlayerSettings();
 
-  /// @brief Method HandleSelectionSegmentedControlDidSelectCell, addr 0x5d9c500, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method HandleSelectionSegmentedControlDidSelectCell, addr 0x5d83b3c, size 0x8, virtual false, abstract: false, final false
   inline void HandleSelectionSegmentedControlDidSelectCell(::HMUI::SegmentedControl* segmentedControl, int32_t cellIdx);
 
-  /// @brief Method Init, addr 0x5d9b7b4, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5d82df0, size 0x90, virtual false, abstract: false, final false
   inline void Init();
 
   static inline ::GlobalNamespace::GameplaySetupViewController* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5d9c3a4, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5d839e0, size 0x15c, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method RefreshActivePanel, addr 0x5d9c640, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method RefreshActivePanel, addr 0x5d83c7c, size 0xe0, virtual false, abstract: false, final false
   inline void RefreshActivePanel();
 
-  /// @brief Method RefreshContent, addr 0x5d9b85c, size 0x6bc, virtual false, abstract: false, final false
+  /// @brief Method RefreshContent, addr 0x5d82e98, size 0x6bc, virtual false, abstract: false, final false
   inline void RefreshContent();
 
-  /// @brief Method SetActivePanel, addr 0x5d9c508, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method SetActivePanel, addr 0x5d83b44, size 0xbc, virtual false, abstract: false, final false
   inline void SetActivePanel(int32_t panelIdx);
 
-  /// @brief Method SetIsInteractable, addr 0x5d9bf18, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method SetIsInteractable, addr 0x5d83554, size 0x90, virtual false, abstract: false, final false
   inline void SetIsInteractable(bool interactable);
 
-  /// @brief Method Setup, addr 0x5d8e12c, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method Setup, addr 0x5d759f0, size 0xa0, virtual false, abstract: false, final false
   inline void Setup(bool showModifiers, bool showEnvironmentOverrideSettings, bool showColorSchemesSettings, bool showMultiplayer,
                     ::GlobalNamespace::PlayerSettingsPanelController_PlayerSettingsPanelLayout playerSettingsPanelLayout);
 
@@ -352,19 +352,19 @@ public:
 
   constexpr void __cordl_internal_set__showMultiplayer(bool value);
 
-  /// @brief Method .ctor, addr 0x5d9c72c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d83d68, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_colorSchemesSettings, addr 0x5d8e014, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_colorSchemesSettings, addr 0x5d758d8, size 0x24, virtual false, abstract: false, final false
   inline ::GlobalNamespace::ColorSchemesSettings* get_colorSchemesSettings();
 
-  /// @brief Method get_environmentOverrideSettings, addr 0x5d8dff0, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_environmentOverrideSettings, addr 0x5d758b4, size 0x24, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OverrideEnvironmentSettings* get_environmentOverrideSettings();
 
-  /// @brief Method get_gameplayModifiers, addr 0x5d8d55c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_gameplayModifiers, addr 0x5d74e20, size 0x18, virtual false, abstract: false, final false
   inline ::GlobalNamespace::GameplayModifiers* get_gameplayModifiers();
 
-  /// @brief Method get_playerSettings, addr 0x5d8d50c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_playerSettings, addr 0x5d74dd0, size 0x14, virtual false, abstract: false, final false
   inline ::GlobalNamespace::PlayerSpecificSettings* get_playerSettings();
 
 protected:
@@ -382,7 +382,7 @@ public:
   GameplaySetupViewController(GameplaySetupViewController const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7036 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7034 };
 
   /// @brief Field kButtonColorsLocalizationKey offset 0xffffffff size 0x8
   static constexpr ::ConstString kButtonColorsLocalizationKey{ u"BUTTON_COLORS" };

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "JetBrains/Annotations/NotifyPropertyChangedInvocatorAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(NotifyPropertyChangedInvocatorAttribute)
 // Forward declare root types
 namespace JetBrains::Annotations {
@@ -37,18 +37,18 @@ public:
 
   constexpr void __cordl_internal_set__ParameterName_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x7318d30, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72fffb8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x7318d34, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72fffbc, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(/* [NotNull] */ ::StringW parameterName);
 
   /// [CompilerGenerated]
-  /// @brief Method get_ParameterName, addr 0x7318d3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ParameterName, addr 0x72fffc4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_ParameterName();
 
   /// [CompilerGenerated]
-  /// @brief Method set_ParameterName, addr 0x7318d44, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ParameterName, addr 0x72fffcc, size 0x8, virtual false, abstract: false, final false
   inline void set_ParameterName(::StringW value);
 
 protected:
@@ -66,7 +66,7 @@ public:
   NotifyPropertyChangedInvocatorAttribute(NotifyPropertyChangedInvocatorAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23491 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23407 };
 
   /// [CompilerGenerated]
   /// @brief Field <ParameterName>k__BackingField, offset: 0x10, size: 0x8, def value: None

@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/IConnectedPlayer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(IConnectedPlayer)
 namespace GlobalNamespace {
@@ -91,7 +91,7 @@ public:
   IConnectedPlayer(IConnectedPlayer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18741 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18739 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/FloatField.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__TextValueFieldTraits_2_def.hpp"
 #include "UnityEngine/UIElements/zzzz__TextValueField_1_def.hpp"
 #include "UnityEngine/UIElements/zzzz__UxmlFactory_2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(FloatField)
@@ -60,7 +60,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::FloatField_UxmlFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x71f1fd8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d925c, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -96,7 +96,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::FloatField_UxmlTraits* New_ctor();
 
-  /// @brief Method .ctor, addr 0x71f2040, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d92c4, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -133,24 +133,24 @@ public:
 
   __declspec(property(get = get_parentFloatField)) ::UnityEngine::UIElements::FloatField* parentFloatField;
 
-  /// @brief Method ApplyInputDeviceDelta, addr 0x71f21b0, size 0x274, virtual true, abstract: false, final false
+  /// @brief Method ApplyInputDeviceDelta, addr 0x71d9434, size 0x274, virtual true, abstract: false, final false
   inline void ApplyInputDeviceDelta(::UnityEngine::Vector3 delta, ::UnityEngine::UIElements::DeltaSpeed speed, float_t startValue);
 
   static inline ::UnityEngine::UIElements::FloatField_FloatInput* New_ctor();
 
-  /// @brief Method StringToValue, addr 0x71f2480, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method StringToValue, addr 0x71d9704, size 0x2c, virtual true, abstract: false, final false
   inline float_t StringToValue(::StringW str);
 
-  /// @brief Method ValueToString, addr 0x71f2424, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method ValueToString, addr 0x71d96a8, size 0x5c, virtual true, abstract: false, final false
   inline ::StringW ValueToString(float_t v);
 
-  /// @brief Method .ctor, addr 0x71f1de0, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d9064, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_allowedCharacters, addr 0x71f2108, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method get_allowedCharacters, addr 0x71d938c, size 0xa8, virtual true, abstract: false, final false
   inline ::StringW get_allowedCharacters();
 
-  /// @brief Method get_parentFloatField, addr 0x71f208c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method get_parentFloatField, addr 0x71d9310, size 0x7c, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::FloatField* get_parentFloatField();
 
 protected:
@@ -201,29 +201,29 @@ public:
   /// @brief Field ussClassName, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_ussClassName, put = setStaticF_ussClassName)) ::StringW ussClassName;
 
-  /// @brief Method ApplyInputDeviceDelta, addr 0x71f1ea0, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method ApplyInputDeviceDelta, addr 0x71d9124, size 0x5c, virtual true, abstract: false, final false
   inline void ApplyInputDeviceDelta(::UnityEngine::Vector3 delta, ::UnityEngine::UIElements::DeltaSpeed speed, float_t startValue);
 
-  /// @brief Method CanTryParse, addr 0x71f1e7c, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method CanTryParse, addr 0x71d9100, size 0x24, virtual true, abstract: false, final false
   inline bool CanTryParse(::StringW textString);
 
   static inline ::UnityEngine::UIElements::FloatField* New_ctor();
 
   static inline ::UnityEngine::UIElements::FloatField* New_ctor(::StringW label, int32_t maxLength);
 
-  /// @brief Method StringToValue, addr 0x71f1a88, size 0x110, virtual true, abstract: false, final false
+  /// @brief Method StringToValue, addr 0x71d8d0c, size 0x110, virtual true, abstract: false, final false
   inline float_t StringToValue(::StringW str);
 
-  /// @brief Method UpdateValueFromText, addr 0x71f1b98, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method UpdateValueFromText, addr 0x71d8e1c, size 0xbc, virtual true, abstract: false, final false
   inline void UpdateValueFromText();
 
-  /// @brief Method ValueToString, addr 0x71f19c8, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method ValueToString, addr 0x71d8c4c, size 0xc0, virtual true, abstract: false, final false
   inline ::StringW ValueToString(float_t v);
 
-  /// @brief Method .ctor, addr 0x71f1c54, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d8ed8, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x71f1c60, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d8ee4, size 0x180, virtual false, abstract: false, final false
   inline void _ctor(::StringW label, int32_t maxLength);
 
   static inline ::StringW getStaticF_inputUssClassName();
@@ -232,7 +232,7 @@ public:
 
   static inline ::StringW getStaticF_ussClassName();
 
-  /// @brief Method get_floatInput, addr 0x71f1938, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method get_floatInput, addr 0x71d8bbc, size 0x90, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::FloatField_FloatInput* get_floatInput();
 
   static inline void setStaticF_inputUssClassName(::StringW value);

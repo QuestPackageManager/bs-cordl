@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Text/EncoderExceptionFallbackBuffer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Text/zzzz__EncoderFallbackBuffer_def.hpp"
@@ -22,24 +22,24 @@ public:
   // Declarations
   __declspec(property(get = get_Remaining)) int32_t Remaining;
 
-  /// @brief Method Fallback, addr 0x5f28754, size 0xa0, virtual true, abstract: false, final false
+  /// @brief Method Fallback, addr 0x5f0f9c0, size 0xa0, virtual true, abstract: false, final false
   inline bool Fallback(char16_t charUnknown, int32_t index);
 
-  /// @brief Method Fallback, addr 0x5f28830, size 0x218, virtual true, abstract: false, final false
+  /// @brief Method Fallback, addr 0x5f0fa9c, size 0x218, virtual true, abstract: false, final false
   inline bool Fallback(char16_t charUnknownHigh, char16_t charUnknownLow, int32_t index);
 
-  /// @brief Method GetNextChar, addr 0x5f28bf0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetNextChar, addr 0x5f0fe5c, size 0x8, virtual true, abstract: false, final false
   inline char16_t GetNextChar();
 
-  /// @brief Method MovePrevious, addr 0x5f28bf8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method MovePrevious, addr 0x5f0fe64, size 0x8, virtual true, abstract: false, final false
   inline bool MovePrevious();
 
   static inline ::System::Text::EncoderExceptionFallbackBuffer* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5f286e0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f0f94c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Remaining, addr 0x5f28c00, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Remaining, addr 0x5f0fe6c, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_Remaining();
 
 protected:

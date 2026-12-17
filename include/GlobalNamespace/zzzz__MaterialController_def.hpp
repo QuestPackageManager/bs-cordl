@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MaterialController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__Renderer_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(MaterialController)
 namespace UnityEngine {
 class Material;
@@ -34,7 +34,7 @@ public:
 
   static inline ::GlobalNamespace::MaterialController* New_ctor();
 
-  /// @brief Method OnValidate, addr 0x5cbea0c, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method OnValidate, addr 0x5ca662c, size 0x38, virtual false, abstract: false, final false
   inline void OnValidate();
 
   constexpr ::UnityW<::UnityEngine::Material> const& __cordl_internal_get__material() const;
@@ -49,10 +49,10 @@ public:
 
   constexpr void __cordl_internal_set__renderers(::ArrayW<::UnityW<::UnityEngine::Renderer>> value);
 
-  /// @brief Method .ctor, addr 0x5cbea44, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca6664, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_material, addr 0x5cbea04, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_material, addr 0x5ca6624, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> get_material();
 
 protected:
@@ -70,7 +70,7 @@ public:
   MaterialController(MaterialController const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19962 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19960 };
 
   /// [SerializeField]
   /// @brief Field _material, offset: 0x20, size: 0x8, def value: None

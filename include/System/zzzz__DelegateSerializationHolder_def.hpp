@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/DelegateSerializationHolder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DelegateSerializationHolder)
 namespace System::Runtime::Serialization {
@@ -68,7 +68,7 @@ public:
   /// @brief Field type, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_type, put = __cordl_internal_set_type)) ::StringW type;
 
-  /// @brief Method DeserializeDelegate, addr 0x60e8f4c, size 0x260, virtual false, abstract: false, final false
+  /// @brief Method DeserializeDelegate, addr 0x60d01b8, size 0x260, virtual false, abstract: false, final false
   inline ::System::Delegate* DeserializeDelegate(::System::Runtime::Serialization::SerializationInfo* info, int32_t index);
 
   static inline ::System::DelegateSerializationHolder_DelegateEntry* New_ctor(::System::Delegate* del, ::StringW targetLabel);
@@ -115,7 +115,7 @@ public:
 
   constexpr void __cordl_internal_set_type(::StringW value);
 
-  /// @brief Method .ctor, addr 0x60e91ac, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60d0418, size 0x124, virtual false, abstract: false, final false
   inline void _ctor(::System::Delegate* del, ::StringW targetLabel);
 
 protected:
@@ -194,13 +194,13 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*() noexcept;
 
-  /// @brief Method GetDelegateData, addr 0x60e8904, size 0x25c, virtual false, abstract: false, final false
+  /// @brief Method GetDelegateData, addr 0x60cfb70, size 0x25c, virtual false, abstract: false, final false
   static inline void GetDelegateData(::System::Delegate* instance, ::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext ctx);
 
-  /// @brief Method GetObjectData, addr 0x60e92d0, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method GetObjectData, addr 0x60d053c, size 0x38, virtual true, abstract: false, final true
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method GetRealObject, addr 0x60e9308, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method GetRealObject, addr 0x60d0574, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* GetRealObject(::System::Runtime::Serialization::StreamingContext context);
 
   static inline ::System::DelegateSerializationHolder* New_ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext ctx);
@@ -211,7 +211,7 @@ public:
 
   constexpr void __cordl_internal_set__delegate(::System::Delegate* value);
 
-  /// @brief Method .ctor, addr 0x60e8d54, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60cffc0, size 0x1f8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext ctx);
 
   /// @brief Convert to "::System::Runtime::Serialization::IObjectReference"

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/NativeTypes/XrSpatialPolygon2DDataEXT.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/XR/OpenXR/NativeTypes/zzzz__XrPosef_def.hpp"
@@ -42,24 +42,24 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialPolygon2DDataEXT>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialPolygon2DDataEXT>*();
 
-  /// @brief Method Equals, addr 0x6e86804, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6e6da7c, size 0x94, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x6e86784, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6e6d9fc, size 0x80, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialPolygon2DDataEXT other);
 
-  /// @brief Method GetHashCode, addr 0x6e86898, size 0xac, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6e6db10, size 0xac, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method .ctor, addr 0x6e86764, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e6d9dc, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::XR::OpenXR::NativeTypes::XrPosef origin, ::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBufferEXT vertexBuffer);
 
   /// [CompilerGenerated]
-  /// @brief Method get_origin, addr 0x6e86744, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_origin, addr 0x6e6d9bc, size 0x14, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::NativeTypes::XrPosef get_origin();
 
   /// [CompilerGenerated]
-  /// @brief Method get_vertexBuffer, addr 0x6e86758, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_vertexBuffer, addr 0x6e6d9d0, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBufferEXT get_vertexBuffer();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialPolygon2DDataEXT>"
@@ -75,7 +75,7 @@ public:
                                       ::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialBufferEXT _vertexBuffer_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17637 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17635 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };

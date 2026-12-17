@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/JsonPosition.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/zzzz__JsonContainerType_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(JsonPosition)
@@ -46,23 +46,23 @@ public:
   /// @brief Field SpecialCharacters, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_SpecialCharacters, put = setStaticF_SpecialCharacters)) ::ArrayW<char16_t> SpecialCharacters;
 
-  /// @brief Method BuildPath, addr 0x612e2c8, size 0x2d4, virtual false, abstract: false, final false
+  /// @brief Method BuildPath, addr 0x6115534, size 0x2d4, virtual false, abstract: false, final false
   static inline ::StringW BuildPath(::System::Collections::Generic::List_1<::Newtonsoft::Json::JsonPosition>* positions, ::System::Nullable_1<::Newtonsoft::Json::JsonPosition> currentPosition);
 
-  /// @brief Method CalculateLength, addr 0x612e004, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method CalculateLength, addr 0x6115270, size 0x94, virtual false, abstract: false, final false
   inline int32_t CalculateLength();
 
-  /// @brief Method FormatMessage, addr 0x612da24, size 0x328, virtual false, abstract: false, final false
+  /// @brief Method FormatMessage, addr 0x6114c90, size 0x328, virtual false, abstract: false, final false
   static inline ::StringW FormatMessage(/* [Nullable(2)] */ ::Newtonsoft::Json::IJsonLineInfo* lineInfo, ::StringW path, ::StringW message);
 
-  /// @brief Method TypeHasIndex, addr 0x612dff4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method TypeHasIndex, addr 0x6115260, size 0x10, virtual false, abstract: false, final false
   static inline bool TypeHasIndex(::Newtonsoft::Json::JsonContainerType type);
 
   /// [NullableContext(2)]
-  /// @brief Method WriteTo, addr 0x612e098, size 0x230, virtual false, abstract: false, final false
+  /// @brief Method WriteTo, addr 0x6115304, size 0x230, virtual false, abstract: false, final false
   inline void WriteTo(/* [Nullable(1)] */ ::System::Text::StringBuilder* sb, ::by_ref<::System::IO::StringWriter*> writer, ::by_ref<::ArrayW<char16_t>> buffer);
 
-  /// @brief Method .ctor, addr 0x612df74, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61151e0, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::Newtonsoft::Json::JsonContainerType type);
 
   static inline ::ArrayW<char16_t> getStaticF_SpecialCharacters();
@@ -79,7 +79,7 @@ public:
   constexpr JsonPosition(::Newtonsoft::Json::JsonContainerType Type, int32_t Position, ::StringW PropertyName, bool HasIndex) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13506 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13504 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };

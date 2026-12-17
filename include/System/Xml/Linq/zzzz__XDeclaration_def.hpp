@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Linq/XDeclaration.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XDeclaration)
 // Forward declare root types
 namespace System::Xml::Linq {
@@ -39,7 +39,7 @@ public:
 
   static inline ::System::Xml::Linq::XDeclaration* New_ctor(::StringW version, ::StringW encoding, ::StringW standalone);
 
-  /// @brief Method ToString, addr 0x660cba8, size 0x180, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x65f3e20, size 0x180, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::StringW const& __cordl_internal_get__encoding() const;
@@ -60,25 +60,25 @@ public:
 
   constexpr void __cordl_internal_set__version(::StringW value);
 
-  /// @brief Method .ctor, addr 0x660cb1c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65f3d94, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Linq::XDeclaration* other);
 
-  /// @brief Method .ctor, addr 0x660cb10, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65f3d88, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW version, ::StringW encoding, ::StringW standalone);
 
-  /// @brief Method get_Encoding, addr 0x660cb80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Encoding, addr 0x65f3df8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Encoding();
 
-  /// @brief Method get_Standalone, addr 0x660cb90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Standalone, addr 0x65f3e08, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Standalone();
 
-  /// @brief Method get_Version, addr 0x660cba0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Version, addr 0x65f3e18, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Version();
 
-  /// @brief Method set_Encoding, addr 0x660cb88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Encoding, addr 0x65f3e00, size 0x8, virtual false, abstract: false, final false
   inline void set_Encoding(::StringW value);
 
-  /// @brief Method set_Standalone, addr 0x660cb98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Standalone, addr 0x65f3e10, size 0x8, virtual false, abstract: false, final false
   inline void set_Standalone(::StringW value);
 
 protected:
@@ -96,7 +96,7 @@ public:
   XDeclaration(XDeclaration const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22809 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22725 };
 
   /// @brief Field _version, offset: 0x10, size: 0x8, def value: None
   ::StringW ____version;

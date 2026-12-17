@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Mono/Globalization/Unicode/TailoringInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -58,7 +58,7 @@ public:
 
   constexpr void __cordl_internal_set_TailoringIndex(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5f0517c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5eec3e8, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(int32_t lcid, int32_t tailoringIndex, int32_t tailoringCount, bool frenchSort);
 
 protected:

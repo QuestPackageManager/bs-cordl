@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/ComponentModel/EditorBrowsableAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/ComponentModel/zzzz__EditorBrowsableState_def.hpp"
@@ -31,10 +31,10 @@ public:
   /// @brief Field browsableState, offset 0x10, size 0x4
   __declspec(property(get = __cordl_internal_get_browsableState, put = __cordl_internal_set_browsableState)) ::System::ComponentModel::EditorBrowsableState browsableState;
 
-  /// @brief Method Equals, addr 0x6818e58, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x68000d0, size 0x8c, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetHashCode, addr 0x6818ee4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x680015c, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::System::ComponentModel::EditorBrowsableAttribute* New_ctor(::System::ComponentModel::EditorBrowsableState state);
@@ -45,7 +45,7 @@ public:
 
   constexpr void __cordl_internal_set_browsableState(::System::ComponentModel::EditorBrowsableState value);
 
-  /// @brief Method .ctor, addr 0x6818e50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68000c8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::ComponentModel::EditorBrowsableState state);
 
 protected:
@@ -63,7 +63,7 @@ public:
   EditorBrowsableAttribute(EditorBrowsableAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12158 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12156 };
 
   /// @brief Field browsableState, offset: 0x10, size: 0x4, def value: None
   ::System::ComponentModel::EditorBrowsableState ___browsableState;

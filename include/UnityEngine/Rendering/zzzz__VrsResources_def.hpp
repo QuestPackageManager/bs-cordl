@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/VrsResources.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Vector2Int_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(VrsResources)
 namespace System {
@@ -84,27 +84,27 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method AllocFragmentSizeBuffer, addr 0x6c2e7ec, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method AllocFragmentSizeBuffer, addr 0x6c15a64, size 0x1e4, virtual false, abstract: false, final false
   inline void AllocFragmentSizeBuffer();
 
-  /// @brief Method Dispose, addr 0x6c2b7fc, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6c12a74, size 0x4, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method DisposeResources, addr 0x6c2e44c, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method DisposeResources, addr 0x6c156c4, size 0xa8, virtual false, abstract: false, final false
   inline void DisposeResources();
 
-  /// @brief Method Finalize, addr 0x6c2e3b0, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method Finalize, addr 0x6c15628, size 0x9c, virtual true, abstract: false, final false
   inline void Finalize();
 
-  /// @brief Method InitComputeShader, addr 0x6c2e4f4, size 0x2f8, virtual false, abstract: false, final false
+  /// @brief Method InitComputeShader, addr 0x6c1576c, size 0x2f8, virtual false, abstract: false, final false
   inline bool InitComputeShader(::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources* resources);
 
-  /// @brief Method InitializeResources, addr 0x6c2e338, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method InitializeResources, addr 0x6c155b0, size 0x78, virtual false, abstract: false, final false
   inline void InitializeResources(::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources* resources);
 
   static inline ::UnityEngine::Rendering::VrsResources* New_ctor(::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources* resources);
 
-  /// @brief Method TryFindKernel, addr 0x6c2e9d0, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method TryFindKernel, addr 0x6c15c48, size 0x4c, virtual false, abstract: false, final false
   static inline int32_t TryFindKernel(::UnityEngine::ComputeShader* computeShader, ::StringW name);
 
   constexpr ::UnityEngine::GraphicsBuffer* const& __cordl_internal_get_conversionLutBuffer() const;
@@ -173,10 +173,10 @@ public:
 
   constexpr void __cordl_internal_set_visualizationProfilingSampler(::UnityEngine::Rendering::ProfilingSampler* value);
 
-  /// @brief Method .ctor, addr 0x6c2b6b0, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c12928, size 0xc8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources* resources);
 
-  /// @brief Method get_visualizationMaterial, addr 0x6c2cc10, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method get_visualizationMaterial, addr 0x6c13e88, size 0xb0, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> get_visualizationMaterial();
 
   /// @brief Convert to "::System::IDisposable"
@@ -197,7 +197,7 @@ public:
   VrsResources(VrsResources const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9273 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9271 };
 
   /// @brief Field conversionProfilingSampler, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Rendering::ProfilingSampler* ___conversionProfilingSampler;

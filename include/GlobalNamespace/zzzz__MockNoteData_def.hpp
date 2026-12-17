@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MockNoteData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ColorType_def.hpp"
@@ -75,7 +75,7 @@ public:
 
   __declspec(property(get = get_time, put = set_time)) float_t time;
 
-  /// @brief Method Mirror, addr 0x5ed7384, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method Mirror, addr 0x5ebe5f0, size 0x58, virtual true, abstract: false, final false
   inline void Mirror(int32_t lineCount);
 
   static inline ::GlobalNamespace::MockNoteData* New_ctor();
@@ -122,63 +122,63 @@ public:
 
   constexpr void __cordl_internal_set__time_k__BackingField(float_t value);
 
-  /// @brief Method .ctor, addr 0x5ed73dc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ebe648, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_colorType, addr 0x5ed7344, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_colorType, addr 0x5ebe5b0, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::ColorType get_colorType();
 
   /// [CompilerGenerated]
-  /// @brief Method get_cutDirection, addr 0x5ed7354, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_cutDirection, addr 0x5ebe5c0, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::NoteCutDirection get_cutDirection();
 
   /// [CompilerGenerated]
-  /// @brief Method get_duration, addr 0x5ed7374, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_duration, addr 0x5ebe5e0, size 0x8, virtual false, abstract: false, final false
   inline float_t get_duration();
 
   /// [CompilerGenerated]
-  /// @brief Method get_gameplayType, addr 0x5ed7334, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_gameplayType, addr 0x5ebe5a0, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::NoteData_GameplayType get_gameplayType();
 
   /// [CompilerGenerated]
-  /// @brief Method get_lineIndex, addr 0x5ed7324, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lineIndex, addr 0x5ebe590, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_lineIndex();
 
   /// [CompilerGenerated]
-  /// @brief Method get_noteLineLayer, addr 0x5ed7364, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_noteLineLayer, addr 0x5ebe5d0, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::NoteLineLayer get_noteLineLayer();
 
   /// [CompilerGenerated]
-  /// @brief Method get_time, addr 0x5ed7314, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_time, addr 0x5ebe580, size 0x8, virtual false, abstract: false, final false
   inline float_t get_time();
 
   /// [CompilerGenerated]
-  /// @brief Method set_colorType, addr 0x5ed734c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_colorType, addr 0x5ebe5b8, size 0x8, virtual false, abstract: false, final false
   inline void set_colorType(::GlobalNamespace::ColorType value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_cutDirection, addr 0x5ed735c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_cutDirection, addr 0x5ebe5c8, size 0x8, virtual false, abstract: false, final false
   inline void set_cutDirection(::GlobalNamespace::NoteCutDirection value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_duration, addr 0x5ed737c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_duration, addr 0x5ebe5e8, size 0x8, virtual false, abstract: false, final false
   inline void set_duration(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_gameplayType, addr 0x5ed733c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_gameplayType, addr 0x5ebe5a8, size 0x8, virtual false, abstract: false, final false
   inline void set_gameplayType(::GlobalNamespace::NoteData_GameplayType value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_lineIndex, addr 0x5ed732c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_lineIndex, addr 0x5ebe598, size 0x8, virtual false, abstract: false, final false
   inline void set_lineIndex(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_noteLineLayer, addr 0x5ed736c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_noteLineLayer, addr 0x5ebe5d8, size 0x8, virtual false, abstract: false, final false
   inline void set_noteLineLayer(::GlobalNamespace::NoteLineLayer value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_time, addr 0x5ed731c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_time, addr 0x5ebe588, size 0x8, virtual false, abstract: false, final false
   inline void set_time(float_t value);
 
 protected:
@@ -196,7 +196,7 @@ public:
   MockNoteData(MockNoteData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23098 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23014 };
 
   /// [CompilerGenerated]
   /// @brief Field <time>k__BackingField, offset: 0x10, size: 0x4, def value: None

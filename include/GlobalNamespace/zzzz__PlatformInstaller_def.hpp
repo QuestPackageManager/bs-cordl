@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PlatformInstaller.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -50,15 +50,18 @@ public:
   /// @brief Field analyticsManager, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_analyticsManager, put = __cordl_internal_set_analyticsManager)) ::UnityW<::OSCE::Analytics::AnalyticsManager> analyticsManager;
 
-  /// @brief Field graphAppId, offset 0x30, size 0x8
+  /// @brief Field graphAppId, offset 0x38, size 0x8
   __declspec(property(get = __cordl_internal_get_graphAppId, put = __cordl_internal_set_graphAppId)) uint64_t graphAppId;
 
-  /// @brief Field graphQLClientProviderInstaller, offset 0x38, size 0x8
+  /// @brief Field graphQLClientProviderInstaller, offset 0x40, size 0x8
   __declspec(property(get = __cordl_internal_get_graphQLClientProviderInstaller,
                       put = __cordl_internal_set_graphQLClientProviderInstaller)) ::UnityW<::BeatSaber::GraphQL::GraphQLClientProviderInstallerSO>
       graphQLClientProviderInstaller;
 
-  /// @brief Field mockPlatformAdditionalContentModelInitialData, offset 0x28, size 0x8
+  /// @brief Field isPlatformPersisted, offset 0x28, size 0x1
+  __declspec(property(get = __cordl_internal_get_isPlatformPersisted, put = __cordl_internal_set_isPlatformPersisted)) bool isPlatformPersisted;
+
+  /// @brief Field mockPlatformAdditionalContentModelInitialData, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get_mockPlatformAdditionalContentModelInitialData,
                       put = __cordl_internal_set_mockPlatformAdditionalContentModelInitialData)) ::UnityW<::GlobalNamespace::MockPlatformAdditionalContentModelInitialDataSO>
       mockPlatformAdditionalContentModelInitialData;
@@ -70,6 +73,7 @@ public:
   __declspec(property(get = __cordl_internal_get_useMock, put = __cordl_internal_set_useMock)) bool useMock;
 
   static inline ::GlobalNamespace::PlatformInstaller_Arguments* New_ctor(bool useMock, ::OSCE::Analytics::AnalyticsManager* analyticsManager, ::OculusStudios::Platform::Core::IPlatform* platform,
+                                                                         bool isPlatformPersisted,
                                                                          ::GlobalNamespace::MockPlatformAdditionalContentModelInitialDataSO* mockPlatformAdditionalContentModelInitialData,
                                                                          uint64_t graphAppId, ::BeatSaber::GraphQL::GraphQLClientProviderInstallerSO* graphQLClientProviderInstaller);
 
@@ -84,6 +88,10 @@ public:
   constexpr ::UnityW<::BeatSaber::GraphQL::GraphQLClientProviderInstallerSO> const& __cordl_internal_get_graphQLClientProviderInstaller() const;
 
   constexpr ::UnityW<::BeatSaber::GraphQL::GraphQLClientProviderInstallerSO>& __cordl_internal_get_graphQLClientProviderInstaller();
+
+  constexpr bool const& __cordl_internal_get_isPlatformPersisted() const;
+
+  constexpr bool& __cordl_internal_get_isPlatformPersisted();
 
   constexpr ::UnityW<::GlobalNamespace::MockPlatformAdditionalContentModelInitialDataSO> const& __cordl_internal_get_mockPlatformAdditionalContentModelInitialData() const;
 
@@ -103,14 +111,16 @@ public:
 
   constexpr void __cordl_internal_set_graphQLClientProviderInstaller(::UnityW<::BeatSaber::GraphQL::GraphQLClientProviderInstallerSO> value);
 
+  constexpr void __cordl_internal_set_isPlatformPersisted(bool value);
+
   constexpr void __cordl_internal_set_mockPlatformAdditionalContentModelInitialData(::UnityW<::GlobalNamespace::MockPlatformAdditionalContentModelInitialDataSO> value);
 
   constexpr void __cordl_internal_set_platform(::OculusStudios::Platform::Core::IPlatform* value);
 
   constexpr void __cordl_internal_set_useMock(bool value);
 
-  /// @brief Method .ctor, addr 0x3a30bf4, size 0x14, virtual false, abstract: false, final false
-  inline void _ctor(bool useMock, ::OSCE::Analytics::AnalyticsManager* analyticsManager, ::OculusStudios::Platform::Core::IPlatform* platform,
+  /// @brief Method .ctor, addr 0x3a1b414, size 0x18, virtual false, abstract: false, final false
+  inline void _ctor(bool useMock, ::OSCE::Analytics::AnalyticsManager* analyticsManager, ::OculusStudios::Platform::Core::IPlatform* platform, bool isPlatformPersisted,
                     ::GlobalNamespace::MockPlatformAdditionalContentModelInitialDataSO* mockPlatformAdditionalContentModelInitialData, uint64_t graphAppId,
                     ::BeatSaber::GraphQL::GraphQLClientProviderInstallerSO* graphQLClientProviderInstaller);
 
@@ -129,7 +139,7 @@ public:
   PlatformInstaller_Arguments(PlatformInstaller_Arguments const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21854 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21768 };
 
   /// @brief Field useMock, offset: 0x10, size: 0x1, def value: None
   bool ___useMock;
@@ -140,13 +150,16 @@ public:
   /// @brief Field platform, offset: 0x20, size: 0x8, def value: None
   ::OculusStudios::Platform::Core::IPlatform* ___platform;
 
-  /// @brief Field mockPlatformAdditionalContentModelInitialData, offset: 0x28, size: 0x8, def value: None
+  /// @brief Field isPlatformPersisted, offset: 0x28, size: 0x1, def value: None
+  bool ___isPlatformPersisted;
+
+  /// @brief Field mockPlatformAdditionalContentModelInitialData, offset: 0x30, size: 0x8, def value: None
   ::UnityW<::GlobalNamespace::MockPlatformAdditionalContentModelInitialDataSO> ___mockPlatformAdditionalContentModelInitialData;
 
-  /// @brief Field graphAppId, offset: 0x30, size: 0x8, def value: None
+  /// @brief Field graphAppId, offset: 0x38, size: 0x8, def value: None
   uint64_t ___graphAppId;
 
-  /// @brief Field graphQLClientProviderInstaller, offset: 0x38, size: 0x8, def value: None
+  /// @brief Field graphQLClientProviderInstaller, offset: 0x40, size: 0x8, def value: None
   ::UnityW<::BeatSaber::GraphQL::GraphQLClientProviderInstallerSO> ___graphQLClientProviderInstaller;
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
@@ -158,13 +171,15 @@ static_assert(offsetof(::GlobalNamespace::PlatformInstaller_Arguments, ___analyt
 
 static_assert(offsetof(::GlobalNamespace::PlatformInstaller_Arguments, ___platform) == 0x20, "Offset mismatch!");
 
-static_assert(offsetof(::GlobalNamespace::PlatformInstaller_Arguments, ___mockPlatformAdditionalContentModelInitialData) == 0x28, "Offset mismatch!");
+static_assert(offsetof(::GlobalNamespace::PlatformInstaller_Arguments, ___isPlatformPersisted) == 0x28, "Offset mismatch!");
 
-static_assert(offsetof(::GlobalNamespace::PlatformInstaller_Arguments, ___graphAppId) == 0x30, "Offset mismatch!");
+static_assert(offsetof(::GlobalNamespace::PlatformInstaller_Arguments, ___mockPlatformAdditionalContentModelInitialData) == 0x30, "Offset mismatch!");
 
-static_assert(offsetof(::GlobalNamespace::PlatformInstaller_Arguments, ___graphQLClientProviderInstaller) == 0x38, "Offset mismatch!");
+static_assert(offsetof(::GlobalNamespace::PlatformInstaller_Arguments, ___graphAppId) == 0x38, "Offset mismatch!");
 
-static_assert(sizeof(::GlobalNamespace::PlatformInstaller_Arguments) == 0x40, "Size mismatch!");
+static_assert(offsetof(::GlobalNamespace::PlatformInstaller_Arguments, ___graphQLClientProviderInstaller) == 0x40, "Offset mismatch!");
+
+static_assert(sizeof(::GlobalNamespace::PlatformInstaller_Arguments) == 0x48, "Size mismatch!");
 
 } // namespace GlobalNamespace
 // Dependencies Zenject.Installer`2<TParam1, TDerived>
@@ -179,25 +194,25 @@ public:
   /// @brief Field _arguments, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get__arguments, put = __cordl_internal_set__arguments)) ::GlobalNamespace::PlatformInstaller_Arguments* _arguments;
 
-  /// @brief Method BindAdditionalContentModel, addr 0x3a30960, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method BindAdditionalContentModel, addr 0x3a1b180, size 0x94, virtual false, abstract: false, final false
   inline void BindAdditionalContentModel();
 
-  /// @brief Method BindAnalyticsModel, addr 0x3a30884, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method BindAnalyticsModel, addr 0x3a1b0a4, size 0xdc, virtual false, abstract: false, final false
   inline void BindAnalyticsModel();
 
-  /// @brief Method BindBeatmapDataAssetFileModel, addr 0x3a309f4, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method BindBeatmapDataAssetFileModel, addr 0x3a1b214, size 0xa8, virtual false, abstract: false, final false
   inline void BindBeatmapDataAssetFileModel();
 
-  /// @brief Method BindMockPlatformAdditionalContentModel, addr 0x3a30a9c, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method BindMockPlatformAdditionalContentModel, addr 0x3a1b2bc, size 0xd0, virtual false, abstract: false, final false
   inline void BindMockPlatformAdditionalContentModel();
 
-  /// @brief Method InstallBindings, addr 0x3a30488, size 0x3fc, virtual true, abstract: false, final false
+  /// @brief Method InstallBindings, addr 0x3a1ac58, size 0x44c, virtual true, abstract: false, final false
   inline void InstallBindings();
 
   static inline ::GlobalNamespace::PlatformInstaller* New_ctor(::GlobalNamespace::PlatformInstaller_Arguments* arguments);
 
   /// [CompilerGenerated]
-  /// @brief Method <InstallBindings>b__3_0, addr 0x3a30b6c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method <InstallBindings>b__3_0, addr 0x3a1b38c, size 0x88, virtual false, abstract: false, final false
   inline ::BeatSaber::Analytics::Gameplay::GameplayEventsDispatcher* _InstallBindings_b__3_0(::BeatSaber::FeatureFlags::IFeatureFlagService* featureFlagService);
 
   constexpr ::GlobalNamespace::PlatformInstaller_Arguments* const& __cordl_internal_get__arguments() const;
@@ -206,7 +221,7 @@ public:
 
   constexpr void __cordl_internal_set__arguments(::GlobalNamespace::PlatformInstaller_Arguments* value);
 
-  /// @brief Method .ctor, addr 0x3a30438, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a1ac08, size 0x50, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::PlatformInstaller_Arguments* arguments);
 
 protected:
@@ -224,7 +239,7 @@ public:
   PlatformInstaller(PlatformInstaller const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21855 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21769 };
 
   /// @brief Field _arguments, offset: 0x18, size: 0x8, def value: None
   ::GlobalNamespace::PlatformInstaller_Arguments* ____arguments;

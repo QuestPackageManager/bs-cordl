@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CubemapTest.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -53,10 +53,10 @@ public:
 
   static inline ::GlobalNamespace::CubemapTest* New_ctor();
 
-  /// @brief Method Start, addr 0x5d375e8, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5d1eea8, size 0x80, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x5d37668, size 0x25c, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5d1ef28, size 0x25c, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::UnityW<::UnityEngine::Camera> const& __cordl_internal_get__camera() const;
@@ -95,7 +95,7 @@ public:
 
   constexpr void __cordl_internal_set__flatMaterial(::UnityW<::UnityEngine::Material> value);
 
-  /// @brief Method .ctor, addr 0x5d378c4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d1f184, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline int32_t getStaticF__cubePropertyId();

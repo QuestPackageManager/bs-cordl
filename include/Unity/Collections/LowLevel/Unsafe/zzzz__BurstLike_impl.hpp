@@ -18,7 +18,7 @@ template <typename TContext>
 inline ::Unity::Collections::LowLevel::Unsafe::BurstLike_SharedStatic_1<T> Unity::Collections::LowLevel::Unsafe::BurstLike_SharedStatic_1<T>::GetOrCreate(uint32_t alignment) {
   static auto* ___internal_method_base = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::BurstLike_SharedStatic_1<T>>(),
                                                                                               { "GetOrCreate", { ::i2c::class_of<TContext>() }, { ::i2c::type_of<uint32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContext>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContext>() }));
   return ::cordl_internals::RunMethodRethrow<::Unity::Collections::LowLevel::Unsafe::BurstLike_SharedStatic_1<T>>(nullptr, ___internal_method, alignment);
 }
 // Ctor Parameters [CppParam { name: "_buffer", ty: "void*", modifiers: "", def_value: Some("{}"), comment: None }]
@@ -33,7 +33,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void* (*)(int64_t, int64_t, uint32_t, uint32_t)>(
     &::Unity::Collections::LowLevel::Unsafe::BurstLike_SharedStatic::GetOrCreateSharedStaticInternal)> {
   constexpr static std::size_t size = 0x60;
-  constexpr static std::size_t addrs = 0x6eef794;
+  constexpr static std::size_t addrs = 0x6ed6a0c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

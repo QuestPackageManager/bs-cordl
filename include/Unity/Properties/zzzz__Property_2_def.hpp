@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Unity/Properties/Property_2.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Property_2)
 namespace System::Collections::Generic {
 template <typename T> class IEnumerable_1;
@@ -162,7 +162,7 @@ public:
   Property_2(Property_2 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20770 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20768 };
 
   /// @brief Field m_Attributes, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<::System::Attribute*>* ___m_Attributes;

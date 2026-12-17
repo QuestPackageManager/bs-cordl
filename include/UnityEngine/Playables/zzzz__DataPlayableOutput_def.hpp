@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Playables/DataPlayableOutput.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Playables/zzzz__PlayableOutputHandle_def.hpp"
@@ -39,14 +39,14 @@ public:
   /// @brief Convert operator to "::UnityEngine::Playables::IPlayableOutput"
   constexpr operator ::UnityEngine::Playables::IPlayableOutput*();
 
-  /// @brief Method GetHandle, addr 0x6fce718, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method GetHandle, addr 0x6fb599c, size 0xc, virtual true, abstract: false, final true
   inline ::UnityEngine::Playables::PlayableOutputHandle GetHandle();
 
   /// [RequiredByNativeCode]
-  /// @brief Method Internal_CallOnPlayerChanged, addr 0x6fce724, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method Internal_CallOnPlayerChanged, addr 0x6fb59a8, size 0x184, virtual false, abstract: false, final false
   static inline void Internal_CallOnPlayerChanged(::UnityEngine::Playables::PlayableOutputHandle handle, ::System::Object* previousPlayer, ::System::Object* currentPlayer);
 
-  /// @brief Method .ctor, addr 0x6fce604, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fb5888, size 0x114, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Playables::PlayableOutputHandle handle);
 
   /// @brief Convert to "::UnityEngine::Playables::IPlayableOutput"
@@ -60,7 +60,7 @@ public:
   constexpr DataPlayableOutput(::UnityEngine::Playables::PlayableOutputHandle m_Handle) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23266 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23182 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

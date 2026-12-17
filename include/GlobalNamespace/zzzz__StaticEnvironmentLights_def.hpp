@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/StaticEnvironmentLights.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Color_def.hpp"
 #include "UnityEngine/zzzz__Material_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(StaticEnvironmentLights)
 // Forward declare root types
 namespace GlobalNamespace {
@@ -29,7 +29,7 @@ public:
   /// @brief Field _materials, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get__materials, put = __cordl_internal_set__materials)) ::ArrayW<::UnityW<::UnityEngine::Material>> _materials;
 
-  /// @brief Method Awake, addr 0x5e00b08, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5de7c78, size 0x84, virtual false, abstract: false, final false
   inline void Awake();
 
   static inline ::GlobalNamespace::StaticEnvironmentLights* New_ctor();
@@ -46,7 +46,7 @@ public:
 
   constexpr void __cordl_internal_set__materials(::ArrayW<::UnityW<::UnityEngine::Material>> value);
 
-  /// @brief Method .ctor, addr 0x5e00b8c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5de7cfc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

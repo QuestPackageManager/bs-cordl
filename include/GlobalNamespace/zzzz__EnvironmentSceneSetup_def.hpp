@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/EnvironmentSceneSetup.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__MonoInstaller_def.hpp"
@@ -35,7 +35,7 @@ public:
   /// @brief Field trackLaneYPositionPropertyId, offset 0xffffffff, size 0x4
   __declspec(property(get = getStaticF_trackLaneYPositionPropertyId, put = setStaticF_trackLaneYPositionPropertyId)) int32_t trackLaneYPositionPropertyId;
 
-  /// @brief Method InstallBindings, addr 0x5d5f5fc, size 0x1c4, virtual true, abstract: false, final false
+  /// @brief Method InstallBindings, addr 0x5d46ebc, size 0x1c4, virtual true, abstract: false, final false
   inline void InstallBindings();
 
   static inline ::GlobalNamespace::EnvironmentSceneSetup* New_ctor();
@@ -52,7 +52,7 @@ public:
 
   constexpr void __cordl_internal_set__sceneSetupData(::GlobalNamespace::EnvironmentSceneSetupData* value);
 
-  /// @brief Method .ctor, addr 0x5d5f7c0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d47080, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline int32_t getStaticF_trackLaneYPositionPropertyId();

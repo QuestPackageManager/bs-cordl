@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/UserInterface/Generic/LayoutStyle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Meta/XR/ImmersiveDebugger/UserInterface/Generic/zzzz__Style_def.hpp"
@@ -83,7 +83,7 @@ public:
   static ::Meta::XR::ImmersiveDebugger::UserInterface::Generic::LayoutStyle_Layout const Fixed;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18994 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18992 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -146,7 +146,7 @@ public:
   static ::Meta::XR::ImmersiveDebugger::UserInterface::Generic::LayoutStyle_Direction const Up;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18995 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18993 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -227,13 +227,13 @@ public:
 
   static inline ::Meta::XR::ImmersiveDebugger::UserInterface::Generic::LayoutStyle* New_ctor();
 
-  /// @brief Method SetHeight, addr 0x5eb5570, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method SetHeight, addr 0x5e9c7dc, size 0x28, virtual false, abstract: false, final false
   inline bool SetHeight(float_t height);
 
-  /// @brief Method SetIndent, addr 0x5eb55c0, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method SetIndent, addr 0x5e9c82c, size 0x40, virtual false, abstract: false, final false
   inline bool SetIndent(float_t value);
 
-  /// @brief Method SetWidth, addr 0x5eb5598, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method SetWidth, addr 0x5e9c804, size 0x28, virtual false, abstract: false, final false
   inline bool SetWidth(float_t width);
 
   constexpr bool const& __cordl_internal_get_adaptHeight() const;
@@ -314,25 +314,25 @@ public:
 
   constexpr void __cordl_internal_set_useBottomRightMargin(bool value);
 
-  /// @brief Method .ctor, addr 0x5eb5600, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e9c86c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_BottomMargin, addr 0x5eb554c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_BottomMargin, addr 0x5e9c7b8, size 0x1c, virtual false, abstract: false, final false
   inline float_t get_BottomMargin();
 
-  /// @brief Method get_BottomRightMargin, addr 0x5eafd40, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_BottomRightMargin, addr 0x5e96fac, size 0x2c, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_BottomRightMargin();
 
-  /// @brief Method get_LeftMargin, addr 0x5eb5520, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_LeftMargin, addr 0x5e9c78c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_LeftMargin();
 
-  /// @brief Method get_RightMargin, addr 0x5eb5530, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_RightMargin, addr 0x5e9c79c, size 0x1c, virtual false, abstract: false, final false
   inline float_t get_RightMargin();
 
-  /// @brief Method get_TopLeftMargin, addr 0x5eb5568, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_TopLeftMargin, addr 0x5e9c7d4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_TopLeftMargin();
 
-  /// @brief Method get_TopMargin, addr 0x5eb5528, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_TopMargin, addr 0x5e9c794, size 0x8, virtual false, abstract: false, final false
   inline float_t get_TopMargin();
 
 protected:
@@ -350,7 +350,7 @@ public:
   LayoutStyle(LayoutStyle const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18996 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18994 };
 
   /// @brief Field flexDirection, offset: 0x1c, size: 0x4, def value: None
   ::Meta::XR::ImmersiveDebugger::UserInterface::Generic::LayoutStyle_Direction ___flexDirection;

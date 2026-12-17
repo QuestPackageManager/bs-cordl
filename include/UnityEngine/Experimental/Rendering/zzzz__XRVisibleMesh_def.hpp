@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Experimental/Rendering/XRVisibleMesh.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -53,25 +53,25 @@ public:
   /// @brief Field m_Pass, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_m_Pass, put = __cordl_internal_set_m_Pass)) ::UnityEngine::Experimental::Rendering::XRPass* m_Pass;
 
-  /// @brief Method CreateVisibleMeshCombined, addr 0x6b9fe78, size 0x354, virtual false, abstract: false, final false
+  /// @brief Method CreateVisibleMeshCombined, addr 0x6b870f0, size 0x354, virtual false, abstract: false, final false
   inline void CreateVisibleMeshCombined();
 
-  /// @brief Method Dispose, addr 0x6b9c618, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x6b83890, size 0xa4, virtual false, abstract: false, final false
   inline void Dispose();
 
-  /// @brief Method IsVisibleMeshSupported, addr 0x6b9fd3c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method IsVisibleMeshSupported, addr 0x6b86fb4, size 0x44, virtual false, abstract: false, final false
   inline bool IsVisibleMeshSupported();
 
   static inline ::UnityEngine::Experimental::Rendering::XRVisibleMesh* New_ctor(::UnityEngine::Experimental::Rendering::XRPass* xrPass);
 
-  /// @brief Method RenderVisibleMeshCustomMaterial, addr 0x6b9d0fc, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method RenderVisibleMeshCustomMaterial, addr 0x6b84374, size 0x178, virtual false, abstract: false, final false
   inline void RenderVisibleMeshCustomMaterial(::UnityEngine::Rendering::CommandBuffer* cmd, float_t occlusionMeshScale, ::UnityEngine::Material* material,
                                               ::UnityEngine::MaterialPropertyBlock* materialBlock, int32_t shaderPass, bool yFlip);
 
-  /// @brief Method TryGetVisibleMeshCombinedHashCode, addr 0x6b9fd80, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method TryGetVisibleMeshCombinedHashCode, addr 0x6b86ff8, size 0xf8, virtual false, abstract: false, final false
   inline bool TryGetVisibleMeshCombinedHashCode(::by_ref<int32_t> hashCode);
 
-  /// @brief Method UpdateCombinedMesh, addr 0x6b9d7fc, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method UpdateCombinedMesh, addr 0x6b84a74, size 0xd4, virtual false, abstract: false, final false
   inline void UpdateCombinedMesh();
 
   constexpr ::UnityW<::UnityEngine::Mesh> const& __cordl_internal_get_m_CombinedMesh() const;
@@ -92,12 +92,12 @@ public:
 
   constexpr void __cordl_internal_set_m_Pass(::UnityEngine::Experimental::Rendering::XRPass* value);
 
-  /// @brief Method .ctor, addr 0x6b9c280, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b834f8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Experimental::Rendering::XRPass* xrPass);
 
   static inline ::UnityEngine::Rendering::ProfilingSampler* getStaticF_k_VisibleMeshProfilingSampler();
 
-  /// @brief Method get_hasValidVisibleMesh, addr 0x6b9cfb0, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method get_hasValidVisibleMesh, addr 0x6b84228, size 0xb8, virtual false, abstract: false, final false
   inline bool get_hasValidVisibleMesh();
 
   static inline void setStaticF_k_VisibleMeshProfilingSampler(::UnityEngine::Rendering::ProfilingSampler* value);
@@ -117,7 +117,7 @@ public:
   XRVisibleMesh(XRVisibleMesh const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8734 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8732 };
 
   /// @brief Field m_Pass, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Experimental::Rendering::XRPass* ___m_Pass;

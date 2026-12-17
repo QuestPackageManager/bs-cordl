@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/SortColumnDescription.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__SortDirection_def.hpp"
 #include "UnityEngine/UIElements/zzzz__UxmlObjectFactory_2_def.hpp"
 #include "UnityEngine/UIElements/zzzz__UxmlObjectTraits_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SortColumnDescription)
 namespace System {
@@ -124,7 +124,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::SortColumnDescription_UxmlObjectFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x7230a28, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7217cac, size 0x74, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -288,7 +288,7 @@ public:
 
   static inline ::UnityEngine::UIElements::SortColumnDescription* New_ctor(::StringW columnName, ::UnityEngine::UIElements::SortDirection direction);
 
-  /// @brief Method NotifyPropertyChanged, addr 0x7230424, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method NotifyPropertyChanged, addr 0x72176a8, size 0x4c, virtual false, abstract: false, final false
   inline void NotifyPropertyChanged(/* [IsReadOnly] */ ::by_ref<::UnityEngine::UIElements::BindingId const> property);
 
   constexpr ::UnityEngine::UIElements::Column* const& __cordl_internal_get__column_k__BackingField() const;
@@ -327,21 +327,21 @@ public:
 
   constexpr void __cordl_internal_set_propertyChanged(::System::EventHandler_1<::UnityEngine::UIElements::BindablePropertyChangedEventArgs>* value);
 
-  /// @brief Method .ctor, addr 0x72307a8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7217a2c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x72307b4, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7217a38, size 0x30, virtual false, abstract: false, final false
   inline void _ctor(int32_t columnIndex, ::UnityEngine::UIElements::SortDirection direction);
 
-  /// @brief Method .ctor, addr 0x72307e4, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7217a68, size 0x30, virtual false, abstract: false, final false
   inline void _ctor(::StringW columnName, ::UnityEngine::UIElements::SortDirection direction);
 
   /// [CompilerGenerated]
-  /// @brief Method add_changed, addr 0x7230628, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_changed, addr 0x72178ac, size 0xc0, virtual false, abstract: false, final false
   inline void add_changed(::System::Action_1<::UnityEngine::UIElements::SortColumnDescription*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_propertyChanged, addr 0x72301d0, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_propertyChanged, addr 0x7217454, size 0xc0, virtual true, abstract: false, final true
   inline void add_propertyChanged(::System::EventHandler_1<::UnityEngine::UIElements::BindablePropertyChangedEventArgs>* value);
 
   static inline ::UnityEngine::UIElements::BindingId getStaticF_columnIndexProperty();
@@ -351,27 +351,27 @@ public:
   static inline ::UnityEngine::UIElements::BindingId getStaticF_directionProperty();
 
   /// [CompilerGenerated]
-  /// @brief Method get_column, addr 0x7230544, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_column, addr 0x72177c8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::Column* get_column();
 
-  /// @brief Method get_columnIndex, addr 0x7230470, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_columnIndex, addr 0x72176f4, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_columnIndex();
 
-  /// @brief Method get_columnName, addr 0x7230350, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_columnName, addr 0x72175d4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_columnName();
 
-  /// @brief Method get_direction, addr 0x7230554, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_direction, addr 0x72177d8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::SortDirection get_direction();
 
   /// @brief Convert to "::UnityEngine::UIElements::INotifyBindablePropertyChanged"
   constexpr ::UnityEngine::UIElements::INotifyBindablePropertyChanged* i___UnityEngine__UIElements__INotifyBindablePropertyChanged() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_changed, addr 0x72306e8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_changed, addr 0x721796c, size 0xc0, virtual false, abstract: false, final false
   inline void remove_changed(::System::Action_1<::UnityEngine::UIElements::SortColumnDescription*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_propertyChanged, addr 0x7230290, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_propertyChanged, addr 0x7217514, size 0xc0, virtual true, abstract: false, final true
   inline void remove_propertyChanged(::System::EventHandler_1<::UnityEngine::UIElements::BindablePropertyChangedEventArgs>* value);
 
   static inline void setStaticF_columnIndexProperty(::UnityEngine::UIElements::BindingId value);
@@ -381,16 +381,16 @@ public:
   static inline void setStaticF_directionProperty(::UnityEngine::UIElements::BindingId value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_column, addr 0x723054c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_column, addr 0x72177d0, size 0x8, virtual false, abstract: false, final false
   inline void set_column(::UnityEngine::UIElements::Column* value);
 
-  /// @brief Method set_columnIndex, addr 0x7230478, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method set_columnIndex, addr 0x72176fc, size 0xcc, virtual false, abstract: false, final false
   inline void set_columnIndex(int32_t value);
 
-  /// @brief Method set_columnName, addr 0x7230358, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method set_columnName, addr 0x72175dc, size 0xcc, virtual false, abstract: false, final false
   inline void set_columnName(::StringW value);
 
-  /// @brief Method set_direction, addr 0x723055c, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method set_direction, addr 0x72177e0, size 0xcc, virtual false, abstract: false, final false
   inline void set_direction(::UnityEngine::UIElements::SortDirection value);
 
 protected:

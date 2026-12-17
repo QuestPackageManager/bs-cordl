@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Experimental/Rendering/XRLayout.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -35,24 +35,24 @@ public:
   __declspec(property(get = __cordl_internal_get_m_ActivePasses, put = __cordl_internal_set_m_ActivePasses)) ::System::Collections::Generic::List_1<
       ::System::ValueTuple_2<::UnityW<::UnityEngine::Camera>, ::UnityEngine::Experimental::Rendering::XRPass*>>* m_ActivePasses;
 
-  /// @brief Method AddCamera, addr 0x6b98a44, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method AddCamera, addr 0x6b7fcbc, size 0x1b8, virtual false, abstract: false, final false
   inline void AddCamera(::UnityEngine::Camera* camera, bool enableXR);
 
-  /// @brief Method AddPass, addr 0x6b9927c, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method AddPass, addr 0x6b804f4, size 0xdc, virtual false, abstract: false, final false
   inline void AddPass(::UnityEngine::Camera* camera, ::UnityEngine::Experimental::Rendering::XRPass* xrPass);
 
-  /// @brief Method Clear, addr 0x6b996c4, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x6b8093c, size 0x144, virtual false, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method GetActivePasses, addr 0x6b996bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetActivePasses, addr 0x6b80934, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::System::ValueTuple_2<::UnityW<::UnityEngine::Camera>, ::UnityEngine::Experimental::Rendering::XRPass*>>* GetActivePasses();
 
-  /// @brief Method LogDebugInfo, addr 0x6b99808, size 0x47c, virtual false, abstract: false, final false
+  /// @brief Method LogDebugInfo, addr 0x6b80a80, size 0x47c, virtual false, abstract: false, final false
   inline void LogDebugInfo();
 
   static inline ::UnityEngine::Experimental::Rendering::XRLayout* New_ctor();
 
-  /// @brief Method ReconfigurePass, addr 0x6b99358, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method ReconfigurePass, addr 0x6b805d0, size 0x98, virtual false, abstract: false, final false
   inline void ReconfigurePass(::UnityEngine::Experimental::Rendering::XRPass* xrPass, ::UnityEngine::Camera* camera);
 
   constexpr ::System::Collections::Generic::List_1<::System::ValueTuple_2<::UnityW<::UnityEngine::Camera>, ::UnityEngine::Experimental::Rendering::XRPass*>>* const&
@@ -63,7 +63,7 @@ public:
   constexpr void
   __cordl_internal_set_m_ActivePasses(::System::Collections::Generic::List_1<::System::ValueTuple_2<::UnityW<::UnityEngine::Camera>, ::UnityEngine::Experimental::Rendering::XRPass*>>* value);
 
-  /// @brief Method .ctor, addr 0x6b99dc8, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b81040, size 0x74, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -81,7 +81,7 @@ public:
   XRLayout(XRLayout const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8724 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8722 };
 
   /// @brief Field m_ActivePasses, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<::System::ValueTuple_2<::UnityW<::UnityEngine::Camera>, ::UnityEngine::Experimental::Rendering::XRPass*>>* ___m_ActivePasses;

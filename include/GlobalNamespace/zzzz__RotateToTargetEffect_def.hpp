@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/RotateToTargetEffect.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__FloatFxGroupEffectTarget_def.hpp"
@@ -41,21 +41,21 @@ public:
   /// @brief Field _transform, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get__transform, put = __cordl_internal_set__transform)) ::UnityW<::UnityEngine::Transform> _transform;
 
-  /// @brief Method Awake, addr 0x5df0094, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5dd7204, size 0x4, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method CaptureStartRotationIfNeeded, addr 0x5df0098, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method CaptureStartRotationIfNeeded, addr 0x5dd7208, size 0x11c, virtual false, abstract: false, final false
   inline void CaptureStartRotationIfNeeded();
 
   static inline ::GlobalNamespace::RotateToTargetEffect* New_ctor();
 
-  /// @brief Method Rotate, addr 0x5df01b8, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method Rotate, addr 0x5dd7328, size 0x60, virtual false, abstract: false, final false
   inline void Rotate(float_t value);
 
-  /// @brief Method SetValue, addr 0x5df01b4, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x5dd7324, size 0x4, virtual true, abstract: false, final false
   inline void SetValue(int32_t groupId, int32_t elementId, float_t value);
 
-  /// @brief Method TriggerValue, addr 0x5df0218, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method TriggerValue, addr 0x5dd7388, size 0x4, virtual true, abstract: false, final false
   inline void TriggerValue(int32_t groupId, int32_t elementId, float_t value);
 
   constexpr bool const& __cordl_internal_get__hasCapturedStartRotation() const;
@@ -88,7 +88,7 @@ public:
 
   constexpr void __cordl_internal_set__transform(::UnityW<::UnityEngine::Transform> value);
 
-  /// @brief Method .ctor, addr 0x5df021c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dd738c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "HMUI/EmptyBoxGraphic.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UI/zzzz__Graphic_def.hpp"
@@ -28,10 +28,10 @@ public:
 
   static inline ::HMUI::EmptyBoxGraphic* New_ctor();
 
-  /// @brief Method OnDrawGizmosSelected, addr 0x5ccf94c, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method OnDrawGizmosSelected, addr 0x5cb756c, size 0x178, virtual false, abstract: false, final false
   inline void OnDrawGizmosSelected();
 
-  /// @brief Method OnPopulateMesh, addr 0x5ccf674, size 0x2d8, virtual true, abstract: false, final false
+  /// @brief Method OnPopulateMesh, addr 0x5cb7294, size 0x2d8, virtual true, abstract: false, final false
   inline void OnPopulateMesh(::UnityEngine::UI::VertexHelper* vh);
 
   constexpr float_t const& __cordl_internal_get__depth() const;
@@ -40,7 +40,7 @@ public:
 
   constexpr void __cordl_internal_set__depth(float_t value);
 
-  /// @brief Method .ctor, addr 0x5ccfac4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cb76e4, size 0x64, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -58,7 +58,7 @@ public:
   EmptyBoxGraphic(EmptyBoxGraphic const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19665 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19663 };
 
   /// [SerializeField]
   /// @brief Field _depth, offset: 0xa4, size: 0x4, def value: None

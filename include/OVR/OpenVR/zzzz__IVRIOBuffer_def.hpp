@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "OVR/OpenVR/IVRIOBuffer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(IVRIOBuffer)
@@ -81,19 +81,19 @@ namespace OVR::OpenVR {
 class CORDL_TYPE IVRIOBuffer__Open : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x6298a0c, size 0xe4, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x627fc78, size 0xe4, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(::StringW pchPath, ::OVR::OpenVR::EIOBufferMode mode, uint32_t unElementSize, uint32_t unElements, ::by_ref<uint64_t> pulBuffer,
                                              ::System::AsyncCallback* callback, ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x6298af0, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x627fd5c, size 0x24, virtual true, abstract: false, final false
   inline ::OVR::OpenVR::EIOBufferError EndInvoke(::by_ref<uint64_t> pulBuffer, ::System::IAsyncResult* result);
 
-  /// @brief Method Invoke, addr 0x62989f8, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x627fc64, size 0x14, virtual true, abstract: false, final false
   inline ::OVR::OpenVR::EIOBufferError Invoke(::StringW pchPath, ::OVR::OpenVR::EIOBufferMode mode, uint32_t unElementSize, uint32_t unElements, ::by_ref<uint64_t> pulBuffer);
 
   static inline ::OVR::OpenVR::IVRIOBuffer__Open* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x6298978, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x627fbe4, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -111,7 +111,7 @@ public:
   IVRIOBuffer__Open(IVRIOBuffer__Open const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8485 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8483 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -127,18 +127,18 @@ namespace OVR::OpenVR {
 class CORDL_TYPE IVRIOBuffer__Close : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x6298b94, size 0x54, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x627fe00, size 0x54, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(uint64_t ulBuffer, ::System::AsyncCallback* callback, ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x6298be8, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x627fe54, size 0x24, virtual true, abstract: false, final false
   inline ::OVR::OpenVR::EIOBufferError EndInvoke(::System::IAsyncResult* result);
 
-  /// @brief Method Invoke, addr 0x6298b80, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x627fdec, size 0x14, virtual true, abstract: false, final false
   inline ::OVR::OpenVR::EIOBufferError Invoke(uint64_t ulBuffer);
 
   static inline ::OVR::OpenVR::IVRIOBuffer__Close* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x6298b14, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x627fd80, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -156,7 +156,7 @@ public:
   IVRIOBuffer__Close(IVRIOBuffer__Close const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8486 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8484 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -172,18 +172,18 @@ namespace OVR::OpenVR {
 class CORDL_TYPE IVRIOBuffer__Read : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x6298c8c, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x627fef8, size 0xa8, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(uint64_t ulBuffer, ::System::IntPtr pDst, uint32_t unBytes, ::by_ref<uint32_t> punRead, ::System::AsyncCallback* callback, ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x6298d34, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x627ffa0, size 0x24, virtual true, abstract: false, final false
   inline ::OVR::OpenVR::EIOBufferError EndInvoke(::by_ref<uint32_t> punRead, ::System::IAsyncResult* result);
 
-  /// @brief Method Invoke, addr 0x6298c78, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x627fee4, size 0x14, virtual true, abstract: false, final false
   inline ::OVR::OpenVR::EIOBufferError Invoke(uint64_t ulBuffer, ::System::IntPtr pDst, uint32_t unBytes, ::by_ref<uint32_t> punRead);
 
   static inline ::OVR::OpenVR::IVRIOBuffer__Read* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x6298c0c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x627fe78, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -201,7 +201,7 @@ public:
   IVRIOBuffer__Read(IVRIOBuffer__Read const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8487 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8485 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -217,18 +217,18 @@ namespace OVR::OpenVR {
 class CORDL_TYPE IVRIOBuffer__Write : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x6298dd8, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x6280044, size 0x90, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(uint64_t ulBuffer, ::System::IntPtr pSrc, uint32_t unBytes, ::System::AsyncCallback* callback, ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x6298e68, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x62800d4, size 0x24, virtual true, abstract: false, final false
   inline ::OVR::OpenVR::EIOBufferError EndInvoke(::System::IAsyncResult* result);
 
-  /// @brief Method Invoke, addr 0x6298dc4, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x6280030, size 0x14, virtual true, abstract: false, final false
   inline ::OVR::OpenVR::EIOBufferError Invoke(uint64_t ulBuffer, ::System::IntPtr pSrc, uint32_t unBytes);
 
   static inline ::OVR::OpenVR::IVRIOBuffer__Write* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x6298d58, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x627ffc4, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -246,7 +246,7 @@ public:
   IVRIOBuffer__Write(IVRIOBuffer__Write const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8488 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8486 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -262,18 +262,18 @@ namespace OVR::OpenVR {
 class CORDL_TYPE IVRIOBuffer__PropertyContainer : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x6298f0c, size 0x54, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x6280178, size 0x54, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(uint64_t ulBuffer, ::System::AsyncCallback* callback, ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x6298f60, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x62801cc, size 0x24, virtual true, abstract: false, final false
   inline uint64_t EndInvoke(::System::IAsyncResult* result);
 
-  /// @brief Method Invoke, addr 0x6298ef8, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x6280164, size 0x14, virtual true, abstract: false, final false
   inline uint64_t Invoke(uint64_t ulBuffer);
 
   static inline ::OVR::OpenVR::IVRIOBuffer__PropertyContainer* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x6298e8c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x62800f8, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -291,7 +291,7 @@ public:
   IVRIOBuffer__PropertyContainer(IVRIOBuffer__PropertyContainer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8489 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8487 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -328,7 +328,7 @@ public:
                         ::OVR::OpenVR::IVRIOBuffer__PropertyContainer* PropertyContainer) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8490 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8488 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x28 };

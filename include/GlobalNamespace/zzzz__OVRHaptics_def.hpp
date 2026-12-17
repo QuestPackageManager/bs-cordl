@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRHaptics.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(OVRHaptics)
@@ -81,7 +81,7 @@ public:
   /// @brief Field <SampleSizeInBytes>k__BackingField, offset 0xffffffff, size 0x4
   __declspec(property(get = getStaticF__SampleSizeInBytes_k__BackingField, put = setStaticF__SampleSizeInBytes_k__BackingField)) int32_t _SampleSizeInBytes_k__BackingField;
 
-  /// @brief Method Load, addr 0x62adb04, size 0x240, virtual false, abstract: false, final false
+  /// @brief Method Load, addr 0x6294d70, size 0x240, virtual false, abstract: false, final false
   static inline void Load();
 
   static inline int32_t getStaticF__MaximumBufferSamplesCount_k__BackingField();
@@ -97,27 +97,27 @@ public:
   static inline int32_t getStaticF__SampleSizeInBytes_k__BackingField();
 
   /// [CompilerGenerated]
-  /// @brief Method get_MaximumBufferSamplesCount, addr 0x62aedcc, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_MaximumBufferSamplesCount, addr 0x6296038, size 0x5c, virtual false, abstract: false, final false
   static inline int32_t get_MaximumBufferSamplesCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_MinimumBufferSamplesCount, addr 0x62aec54, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_MinimumBufferSamplesCount, addr 0x6295ec0, size 0x5c, virtual false, abstract: false, final false
   static inline int32_t get_MinimumBufferSamplesCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_MinimumSafeSamplesQueued, addr 0x62aeb98, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_MinimumSafeSamplesQueued, addr 0x6295e04, size 0x5c, virtual false, abstract: false, final false
   static inline int32_t get_MinimumSafeSamplesQueued();
 
   /// [CompilerGenerated]
-  /// @brief Method get_OptimalBufferSamplesCount, addr 0x62aed10, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_OptimalBufferSamplesCount, addr 0x6295f7c, size 0x5c, virtual false, abstract: false, final false
   static inline int32_t get_OptimalBufferSamplesCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SampleRateHz, addr 0x62aea20, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_SampleRateHz, addr 0x6295c8c, size 0x5c, virtual false, abstract: false, final false
   static inline int32_t get_SampleRateHz();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SampleSizeInBytes, addr 0x62aeadc, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_SampleSizeInBytes, addr 0x6295d48, size 0x5c, virtual false, abstract: false, final false
   static inline int32_t get_SampleSizeInBytes();
 
   static inline void setStaticF__MaximumBufferSamplesCount_k__BackingField(int32_t value);
@@ -133,27 +133,27 @@ public:
   static inline void setStaticF__SampleSizeInBytes_k__BackingField(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_MaximumBufferSamplesCount, addr 0x62aee28, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method set_MaximumBufferSamplesCount, addr 0x6296094, size 0x60, virtual false, abstract: false, final false
   static inline void set_MaximumBufferSamplesCount(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_MinimumBufferSamplesCount, addr 0x62aecb0, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method set_MinimumBufferSamplesCount, addr 0x6295f1c, size 0x60, virtual false, abstract: false, final false
   static inline void set_MinimumBufferSamplesCount(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_MinimumSafeSamplesQueued, addr 0x62aebf4, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method set_MinimumSafeSamplesQueued, addr 0x6295e60, size 0x60, virtual false, abstract: false, final false
   static inline void set_MinimumSafeSamplesQueued(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_OptimalBufferSamplesCount, addr 0x62aed6c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method set_OptimalBufferSamplesCount, addr 0x6295fd8, size 0x60, virtual false, abstract: false, final false
   static inline void set_OptimalBufferSamplesCount(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_SampleRateHz, addr 0x62aea7c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method set_SampleRateHz, addr 0x6295ce8, size 0x60, virtual false, abstract: false, final false
   static inline void set_SampleRateHz(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_SampleSizeInBytes, addr 0x62aeb38, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method set_SampleSizeInBytes, addr 0x6295da4, size 0x60, virtual false, abstract: false, final false
   static inline void set_SampleSizeInBytes(int32_t value);
 
 protected:
@@ -171,7 +171,7 @@ public:
   OVRHaptics_Config(OVRHaptics_Config const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7304 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7302 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -189,18 +189,18 @@ public:
   /// @brief Field m_output, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_m_output, put = __cordl_internal_set_m_output)) ::GlobalNamespace::OVRHaptics_OVRHapticsOutput* m_output;
 
-  /// @brief Method Clear, addr 0x62af59c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x6296808, size 0x14, virtual false, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method Mix, addr 0x62af0ac, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Mix, addr 0x6296318, size 0x14, virtual false, abstract: false, final false
   inline void Mix(::GlobalNamespace::OVRHapticsClip* clip);
 
   static inline ::GlobalNamespace::OVRHaptics_OVRHapticsChannel* New_ctor(uint32_t outputIndex);
 
-  /// @brief Method Preempt, addr 0x62aee8c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Preempt, addr 0x62960f8, size 0x14, virtual false, abstract: false, final false
   inline void Preempt(::GlobalNamespace::OVRHapticsClip* clip);
 
-  /// @brief Method Queue, addr 0x62aefbc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Queue, addr 0x6296228, size 0x14, virtual false, abstract: false, final false
   inline void Queue(::GlobalNamespace::OVRHapticsClip* clip);
 
   constexpr ::GlobalNamespace::OVRHaptics_OVRHapticsOutput* const& __cordl_internal_get_m_output() const;
@@ -209,7 +209,7 @@ public:
 
   constexpr void __cordl_internal_set_m_output(::GlobalNamespace::OVRHaptics_OVRHapticsOutput* value);
 
-  /// @brief Method .ctor, addr 0x62adec8, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6295134, size 0x90, virtual false, abstract: false, final false
   inline void _ctor(uint32_t outputIndex);
 
 protected:
@@ -227,7 +227,7 @@ public:
   OVRHaptics_OVRHapticsChannel(OVRHaptics_OVRHapticsChannel const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7305 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7303 };
 
   /// @brief Field m_output, offset: 0x10, size: 0x8, def value: None
   ::GlobalNamespace::OVRHaptics_OVRHapticsOutput* ___m_output;
@@ -271,23 +271,23 @@ public:
 
   constexpr void __cordl_internal_set__ReadCount_k__BackingField(int32_t value);
 
-  /// @brief Method .ctor, addr 0x62af628, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6296894, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::OVRHapticsClip* clip);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Clip, addr 0x62af860, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Clip, addr 0x6296acc, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRHapticsClip* get_Clip();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ReadCount, addr 0x62af850, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ReadCount, addr 0x6296abc, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_ReadCount();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Clip, addr 0x62af868, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Clip, addr 0x6296ad4, size 0x8, virtual false, abstract: false, final false
   inline void set_Clip(::GlobalNamespace::OVRHapticsClip* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ReadCount, addr 0x62af858, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ReadCount, addr 0x6296ac4, size 0x8, virtual false, abstract: false, final false
   inline void set_ReadCount(int32_t value);
 
 protected:
@@ -305,7 +305,7 @@ public:
   OVRHapticsOutput_OVRHaptics_ClipPlaybackTracker(OVRHapticsOutput_OVRHaptics_ClipPlaybackTracker const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7306 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7304 };
 
   /// [CompilerGenerated]
   /// @brief Field <ReadCount>k__BackingField, offset: 0x10, size: 0x4, def value: None
@@ -365,21 +365,21 @@ public:
   /// @brief Field m_prevSamplesQueuedTime, offset 0x18, size 0x4
   __declspec(property(get = __cordl_internal_get_m_prevSamplesQueuedTime, put = __cordl_internal_set_m_prevSamplesQueuedTime)) float_t m_prevSamplesQueuedTime;
 
-  /// @brief Method Clear, addr 0x62af5b0, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x629681c, size 0x78, virtual false, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method Mix, addr 0x62af0c0, size 0x4dc, virtual false, abstract: false, final false
+  /// @brief Method Mix, addr 0x629632c, size 0x4dc, virtual false, abstract: false, final false
   inline void Mix(::GlobalNamespace::OVRHapticsClip* clip);
 
   static inline ::GlobalNamespace::OVRHaptics_OVRHapticsOutput* New_ctor(uint32_t controller);
 
-  /// @brief Method Preempt, addr 0x62aeea0, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method Preempt, addr 0x629610c, size 0x11c, virtual false, abstract: false, final false
   inline void Preempt(::GlobalNamespace::OVRHapticsClip* clip);
 
-  /// @brief Method Process, addr 0x62ae03c, size 0x9e4, virtual false, abstract: false, final false
+  /// @brief Method Process, addr 0x62952a8, size 0x9e4, virtual false, abstract: false, final false
   inline void Process();
 
-  /// @brief Method Queue, addr 0x62aefd0, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method Queue, addr 0x629623c, size 0xdc, virtual false, abstract: false, final false
   inline void Queue(::GlobalNamespace::OVRHapticsClip* clip);
 
   constexpr int32_t const& __cordl_internal_get_PrevSampleRateHz() const;
@@ -442,7 +442,7 @@ public:
 
   constexpr void __cordl_internal_set_m_prevSamplesQueuedTime(float_t value);
 
-  /// @brief Method .ctor, addr 0x62add44, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6294fb0, size 0x184, virtual false, abstract: false, final false
   inline void _ctor(uint32_t controller);
 
 protected:
@@ -460,7 +460,7 @@ public:
   OVRHaptics_OVRHapticsOutput(OVRHaptics_OVRHapticsOutput const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7307 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7305 };
 
   /// @brief Field m_lowLatencyMode, offset: 0x10, size: 0x1, def value: None
   bool ___m_lowLatencyMode;
@@ -544,7 +544,7 @@ public:
   /// @brief Field m_outputs, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_m_outputs, put = setStaticF_m_outputs)) ::ArrayW<::GlobalNamespace::OVRHaptics_OVRHapticsOutput*> m_outputs;
 
-  /// @brief Method Process, addr 0x62adf58, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method Process, addr 0x62951c4, size 0xe4, virtual false, abstract: false, final false
   static inline void Process();
 
   static inline ::ArrayW<::GlobalNamespace::OVRHaptics_OVRHapticsChannel*> getStaticF_Channels();
@@ -578,7 +578,7 @@ public:
   OVRHaptics(OVRHaptics const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7308 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7306 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

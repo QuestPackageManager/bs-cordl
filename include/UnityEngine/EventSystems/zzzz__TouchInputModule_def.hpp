@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/EventSystems/TouchInputModule.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/EventSystems/zzzz__PointerInputModule_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(TouchInputModule)
 namespace UnityEngine::EventSystems {
 class PointerEventData;
@@ -43,36 +43,36 @@ public:
   /// @brief Field m_MousePosition, offset 0x70, size 0x8
   __declspec(property(get = __cordl_internal_get_m_MousePosition, put = __cordl_internal_set_m_MousePosition)) ::UnityEngine::Vector2 m_MousePosition;
 
-  /// @brief Method DeactivateModule, addr 0x72fbe8c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method DeactivateModule, addr 0x72e3110, size 0x4, virtual true, abstract: false, final false
   inline void DeactivateModule();
 
-  /// @brief Method FakeTouches, addr 0x72fb4f8, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method FakeTouches, addr 0x72e277c, size 0x12c, virtual false, abstract: false, final false
   inline void FakeTouches();
 
-  /// @brief Method IsModuleSupported, addr 0x72fb3bc, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method IsModuleSupported, addr 0x72e2640, size 0x38, virtual true, abstract: false, final false
   inline bool IsModuleSupported();
 
   static inline ::UnityEngine::EventSystems::TouchInputModule* New_ctor();
 
-  /// @brief Method Process, addr 0x72fb4d0, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method Process, addr 0x72e2754, size 0x28, virtual true, abstract: false, final false
   inline void Process();
 
-  /// @brief Method ProcessTouchEvents, addr 0x72fb624, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method ProcessTouchEvents, addr 0x72e28a8, size 0x164, virtual false, abstract: false, final false
   inline void ProcessTouchEvents();
 
-  /// @brief Method ProcessTouchPress, addr 0x72fb788, size 0x704, virtual false, abstract: false, final false
+  /// @brief Method ProcessTouchPress, addr 0x72e2a0c, size 0x704, virtual false, abstract: false, final false
   inline void ProcessTouchPress(::UnityEngine::EventSystems::PointerEventData* pointerEvent, bool pressed, bool released);
 
-  /// @brief Method ShouldActivateModule, addr 0x72fb3f4, size 0xac, virtual true, abstract: false, final false
+  /// @brief Method ShouldActivateModule, addr 0x72e2678, size 0xac, virtual true, abstract: false, final false
   inline bool ShouldActivateModule();
 
-  /// @brief Method ToString, addr 0x72fbe90, size 0x21c, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x72e3114, size 0x21c, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method UpdateModule, addr 0x72fb250, size 0x16c, virtual true, abstract: false, final false
+  /// @brief Method UpdateModule, addr 0x72e24d4, size 0x16c, virtual true, abstract: false, final false
   inline void UpdateModule();
 
-  /// @brief Method UseFakeInput, addr 0x72fb4a0, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method UseFakeInput, addr 0x72e2724, size 0x30, virtual false, abstract: false, final false
   inline bool UseFakeInput();
 
   constexpr bool const& __cordl_internal_get_m_ForceModuleActive() const;
@@ -99,19 +99,19 @@ public:
 
   constexpr void __cordl_internal_set_m_MousePosition(::UnityEngine::Vector2 value);
 
-  /// @brief Method .ctor, addr 0x72fb22c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72e24b0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_allowActivationOnStandalone, addr 0x72fb230, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_allowActivationOnStandalone, addr 0x72e24b4, size 0x8, virtual false, abstract: false, final false
   inline bool get_allowActivationOnStandalone();
 
-  /// @brief Method get_forceModuleActive, addr 0x72fb240, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_forceModuleActive, addr 0x72e24c4, size 0x8, virtual false, abstract: false, final false
   inline bool get_forceModuleActive();
 
-  /// @brief Method set_allowActivationOnStandalone, addr 0x72fb238, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_allowActivationOnStandalone, addr 0x72e24bc, size 0x8, virtual false, abstract: false, final false
   inline void set_allowActivationOnStandalone(bool value);
 
-  /// @brief Method set_forceModuleActive, addr 0x72fb248, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_forceModuleActive, addr 0x72e24cc, size 0x8, virtual false, abstract: false, final false
   inline void set_forceModuleActive(bool value);
 
 protected:
@@ -129,7 +129,7 @@ public:
   TouchInputModule(TouchInputModule const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18127 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18125 };
 
   /// @brief Field m_LastMousePosition, offset: 0x68, size: 0x8, def value: None
   ::UnityEngine::Vector2 ___m_LastMousePosition;

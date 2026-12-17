@@ -17,7 +17,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::XR::Management::XRLoaderHelper::*)()>(&::UnityEngine::XR::Management::XRLoaderHelper::Deinitialize)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x6e65c5c;
+  constexpr static std::size_t addrs = 0x6e4ced4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -30,7 +30,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::Management::XRLoaderHelper::*)()>(&::UnityEngine::XR::Management::XRLoaderHelper::_ctor)> {
   constexpr static std::size_t size = 0xa0;
-  constexpr static std::size_t addrs = 0x6e65cb8;
+  constexpr static std::size_t addrs = 0x6e4cf30;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::Management::XRLoaderHelper*>(), { ".ctor", {}, {} })));
@@ -56,7 +56,7 @@ template <typename T>
 inline T UnityEngine::XR::Management::XRLoaderHelper::GetLoadedSubsystem() {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::UnityEngine::XR::Management::XRLoaderHelper*>(), 8 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(this, ___internal_method);
 }
 template <typename T>
@@ -64,7 +64,7 @@ template <typename T>
 inline void UnityEngine::XR::Management::XRLoaderHelper::StartSubsystem() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::Management::XRLoaderHelper*>(), { "StartSubsystem", { ::i2c::class_of<T>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method);
 }
 template <typename T>
@@ -72,7 +72,7 @@ template <typename T>
 inline void UnityEngine::XR::Management::XRLoaderHelper::StopSubsystem() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::Management::XRLoaderHelper*>(), { "StopSubsystem", { ::i2c::class_of<T>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method);
 }
 template <typename T>
@@ -80,7 +80,7 @@ template <typename T>
 inline void UnityEngine::XR::Management::XRLoaderHelper::DestroySubsystem() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::Management::XRLoaderHelper*>(), { "DestroySubsystem", { ::i2c::class_of<T>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method);
 }
 template <typename TDescriptor, typename TSubsystem>
@@ -91,7 +91,7 @@ inline void UnityEngine::XR::Management::XRLoaderHelper::CreateSubsystem(::Syste
                                                            { "CreateSubsystem",
                                                              { ::i2c::class_of<TDescriptor>(), ::i2c::class_of<TSubsystem>() },
                                                              { ::i2c::type_of<::System::Collections::Generic::List_1<TDescriptor>*>(), ::i2c::type_of<::StringW>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDescriptor>(), ::i2c::class_of<TSubsystem>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDescriptor>(), ::i2c::class_of<TSubsystem>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, descriptors, id);
 }
 template <typename TDescriptor, typename TSubsystem>
@@ -102,7 +102,7 @@ inline void UnityEngine::XR::Management::XRLoaderHelper::CreateIntegratedSubsyst
                                                            { "CreateIntegratedSubsystem",
                                                              { ::i2c::class_of<TDescriptor>(), ::i2c::class_of<TSubsystem>() },
                                                              { ::i2c::type_of<::System::Collections::Generic::List_1<TDescriptor>*>(), ::i2c::type_of<::StringW>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDescriptor>(), ::i2c::class_of<TSubsystem>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDescriptor>(), ::i2c::class_of<TSubsystem>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, descriptors, id);
 }
 template <typename TDescriptor, typename TSubsystem>
@@ -113,7 +113,7 @@ inline void UnityEngine::XR::Management::XRLoaderHelper::CreateStandaloneSubsyst
                                                            { "CreateStandaloneSubsystem",
                                                              { ::i2c::class_of<TDescriptor>(), ::i2c::class_of<TSubsystem>() },
                                                              { ::i2c::type_of<::System::Collections::Generic::List_1<TDescriptor>*>(), ::i2c::type_of<::StringW>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDescriptor>(), ::i2c::class_of<TSubsystem>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDescriptor>(), ::i2c::class_of<TSubsystem>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, descriptors, id);
 }
 inline bool UnityEngine::XR::Management::XRLoaderHelper::Deinitialize() {

@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Destinations/Destination.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatSaber/Destinations/zzzz__DestinationFlags_def.hpp"
 #include "BeatSaber/Destinations/zzzz__DestinationTarget_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Destination)
 namespace BeatSaber::Destinations {
 struct DestinationFlags;
@@ -108,18 +108,18 @@ public:
 
   constexpr void __cordl_internal_set_stage(::BeatSaber::Destinations::DestinationTarget value);
 
-  /// @brief Method .ctor, addr 0x352ab58, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x351e360, size 0x110, virtual false, abstract: false, final false
   inline void _ctor(::BeatSaber::Destinations::DestinationTarget stage, ::BeatSaber::Destinations::LevelStartDestinationParameters* levelStartDestination,
                     /* [Nullable(new[] { 2, 1 })] */ ::ArrayW<::StringW> arguments, ::BeatSaber::Destinations::DestinationFlags destinationFlags,
                     ::BeatSaber::Destinations::MissionDestinationParameters* missionDestinationParameters, ::GlobalNamespace::GameplayAdditionalInformation* gameplayAdditionalInformation);
 
-  /// @brief Method get_shouldLoadHealthWarning, addr 0x352ac74, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_shouldLoadHealthWarning, addr 0x351e47c, size 0xc, virtual false, abstract: false, final false
   inline bool get_shouldLoadHealthWarning();
 
-  /// @brief Method get_shouldLoadMenu, addr 0x352ac68, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_shouldLoadMenu, addr 0x351e470, size 0xc, virtual false, abstract: false, final false
   inline bool get_shouldLoadMenu();
 
-  /// @brief Method get_shouldMockOnlineServices, addr 0x352ac80, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_shouldMockOnlineServices, addr 0x351e488, size 0xc, virtual false, abstract: false, final false
   inline bool get_shouldMockOnlineServices();
 
 protected:
@@ -137,7 +137,7 @@ public:
   Destination(Destination const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23924 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23840 };
 
   /// @brief Field stage, offset: 0x10, size: 0x4, def value: None
   ::BeatSaber::Destinations::DestinationTarget ___stage;

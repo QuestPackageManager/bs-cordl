@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Zenject/BindSignalToBinder_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(BindSignalToBinder_1)
 namespace System {
 template <typename T> class Action_1;
@@ -143,7 +143,7 @@ public:
   BindSignalToBinder_1___c__DisplayClass6_0(BindSignalToBinder_1___c__DisplayClass6_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15017 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15015 };
 
   /// @brief Field callback, offset: 0x10, size: 0x8, def value: None
   ::System::Action_1<TSignal>* ___callback;
@@ -201,7 +201,7 @@ public:
   BindSignalToBinder_1___c__DisplayClass7_0(BindSignalToBinder_1___c__DisplayClass7_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15018 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15016 };
 
   /// @brief Field callback, offset: 0x10, size: 0x8, def value: None
   ::System::Action* ___callback;
@@ -259,7 +259,7 @@ public:
   BindSignalToBinder_1___c__DisplayClass8_0_1(BindSignalToBinder_1___c__DisplayClass8_0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15019 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15017 };
 
   /// @brief Field handler, offset: 0x10, size: 0x8, def value: None
   ::System::Action_2<TObject, TSignal>* ___handler;
@@ -327,7 +327,7 @@ public:
   BindSignalToBinder_1___c__DisplayClass8_1_1(BindSignalToBinder_1___c__DisplayClass8_1_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15020 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15018 };
 
   /// @brief Field x, offset: 0x10, size: 0x8, def value: None
   TObject ___x;
@@ -388,7 +388,7 @@ public:
   BindSignalToBinder_1___c__DisplayClass9_0_1(BindSignalToBinder_1___c__DisplayClass9_0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15021 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15019 };
 
   /// @brief Field handlerGetter, offset: 0x10, size: 0x8, def value: None
   ::System::Func_2<TObject, ::System::Action*>* ___handlerGetter;
@@ -456,7 +456,7 @@ public:
   BindSignalToBinder_1___c__DisplayClass9_1_1(BindSignalToBinder_1___c__DisplayClass9_1_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15022 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15020 };
 
   /// @brief Field x, offset: 0x10, size: 0x8, def value: None
   TObject ___x;
@@ -563,7 +563,7 @@ public:
   BindSignalToBinder_1(BindSignalToBinder_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15023 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15021 };
 
   /// @brief Field _container, offset: 0x10, size: 0x8, def value: None
   ::Zenject::DiContainer* ____container;

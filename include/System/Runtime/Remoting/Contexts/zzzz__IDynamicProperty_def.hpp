@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/Contexts/IDynamicProperty.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(IDynamicProperty)
 // Forward declare root types
 namespace System::Runtime::Remoting::Contexts {

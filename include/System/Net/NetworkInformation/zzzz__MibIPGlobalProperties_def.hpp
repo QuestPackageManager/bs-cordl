@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Net/NetworkInformation/MibIPGlobalProperties.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/NetworkInformation/zzzz__UnixIPGlobalProperties_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MibIPGlobalProperties)
 // Forward declare root types
 namespace System::Net::NetworkInformation {
@@ -80,7 +80,7 @@ public:
 
   constexpr void __cordl_internal_set_UdpFile(::StringW value);
 
-  /// @brief Method .ctor, addr 0x67bc08c, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67a3304, size 0x168, virtual false, abstract: false, final false
   inline void _ctor(::StringW procDir);
 
   static inline ::ArrayW<char16_t> getStaticF_wsChars();
@@ -102,7 +102,7 @@ public:
   MibIPGlobalProperties(MibIPGlobalProperties const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12653 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12651 };
 
   /// @brief Field StatisticsFile, offset: 0x10, size: 0x8, def value: None
   ::StringW ___StatisticsFile;

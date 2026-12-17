@@ -247,7 +247,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::MainThreadDispatcher::*)(::System::Action*)>(&::GlobalNamespace::MainThreadDispatcher::DispatchOnMainThread)> {
   constexpr static std::size_t size = 0x64;
-  constexpr static std::size_t addrs = 0x5c9ed44;
+  constexpr static std::size_t addrs = 0x5c86964;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -260,7 +260,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::MainThreadDispatcher::*)()>(&::GlobalNamespace::MainThreadDispatcher::Tick)> {
   constexpr static std::size_t size = 0x114;
-  constexpr static std::size_t addrs = 0x5c9eda8;
+  constexpr static std::size_t addrs = 0x5c869c8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::MainThreadDispatcher*>(), { "Tick", {}, {} })));
@@ -272,7 +272,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::MainThreadDispatcher::*)()>(&::GlobalNamespace::MainThreadDispatcher::_ctor)> {
   constexpr static std::size_t size = 0x74;
-  constexpr static std::size_t addrs = 0x5c9eebc;
+  constexpr static std::size_t addrs = 0x5c86adc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::MainThreadDispatcher*>(), { ".ctor", {}, {} })));
@@ -300,7 +300,7 @@ template <typename A> inline void GlobalNamespace::MainThreadDispatcher::Dispatc
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::MainThreadDispatcher*>(),
                                                            { "DispatchOnMainThread", { ::i2c::class_of<A>() }, { ::i2c::type_of<::System::Action_1<A>*>(), ::i2c::type_of<A>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<A>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<A>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, action, firstParameter);
 }
 template <typename A, typename B> inline void GlobalNamespace::MainThreadDispatcher::DispatchOnMainThread(::System::Action_2<A, B>* action, A firstParameter, B secondParameter) {
@@ -308,7 +308,7 @@ template <typename A, typename B> inline void GlobalNamespace::MainThreadDispatc
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::GlobalNamespace::MainThreadDispatcher*>(),
                           { "DispatchOnMainThread", { ::i2c::class_of<A>(), ::i2c::class_of<B>() }, { ::i2c::type_of<::System::Action_2<A, B>*>(), ::i2c::type_of<A>(), ::i2c::type_of<B>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<A>(), ::i2c::class_of<B>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<A>(), ::i2c::class_of<B>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, action, firstParameter, secondParameter);
 }
 template <typename A, typename B, typename C>
@@ -318,7 +318,7 @@ inline void GlobalNamespace::MainThreadDispatcher::DispatchOnMainThread(::System
                                                            { "DispatchOnMainThread",
                                                              { ::i2c::class_of<A>(), ::i2c::class_of<B>(), ::i2c::class_of<C>() },
                                                              { ::i2c::type_of<::System::Action_3<A, B, C>*>(), ::i2c::type_of<A>(), ::i2c::type_of<B>(), ::i2c::type_of<C>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<A>(), ::i2c::class_of<B>(), ::i2c::class_of<C>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<A>(), ::i2c::class_of<B>(), ::i2c::class_of<C>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, action, firstParameter, secondParameter, thirdParameter);
 }
 template <typename A, typename B, typename C, typename D>
@@ -329,7 +329,7 @@ inline void GlobalNamespace::MainThreadDispatcher::DispatchOnMainThread(::System
                                                 { ::i2c::class_of<A>(), ::i2c::class_of<B>(), ::i2c::class_of<C>(), ::i2c::class_of<D>() },
                                                 { ::i2c::type_of<::System::Action_4<A, B, C, D>*>(), ::i2c::type_of<A>(), ::i2c::type_of<B>(), ::i2c::type_of<C>(), ::i2c::type_of<D>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<A>(), ::i2c::class_of<B>(), ::i2c::class_of<C>(), ::i2c::class_of<D>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<A>(), ::i2c::class_of<B>(), ::i2c::class_of<C>(), ::i2c::class_of<D>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, action, firstParameter, secondParameter, thirdParameter, fourthParameter);
 }
 inline void GlobalNamespace::MainThreadDispatcher::Tick() {

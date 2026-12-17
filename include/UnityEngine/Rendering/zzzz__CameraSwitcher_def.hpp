@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/CameraSwitcher.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Camera_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__Quaternion_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CameraSwitcher)
 namespace UnityEngine::Rendering {
@@ -61,37 +61,37 @@ public:
   /// @brief Field m_OriginalCameraRotation, offset 0x44, size 0x10
   __declspec(property(get = __cordl_internal_get_m_OriginalCameraRotation, put = __cordl_internal_set_m_OriginalCameraRotation)) ::UnityEngine::Quaternion m_OriginalCameraRotation;
 
-  /// @brief Method GetCameraCount, addr 0x6ba0b64, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method GetCameraCount, addr 0x6b87ddc, size 0x1c, virtual false, abstract: false, final false
   inline int32_t GetCameraCount();
 
-  /// @brief Method GetNextCamera, addr 0x6ba0c14, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method GetNextCamera, addr 0x6b87e8c, size 0x48, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Camera> GetNextCamera();
 
   static inline ::UnityEngine::Rendering::CameraSwitcher* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x6ba0b80, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x6b87df8, size 0x94, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x6ba04bc, size 0x6a8, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x6b87734, size 0x6a8, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method SetCameraIndex, addr 0x6ba0c5c, size 0x234, virtual false, abstract: false, final false
+  /// @brief Method SetCameraIndex, addr 0x6b87ed4, size 0x234, virtual false, abstract: false, final false
   inline void SetCameraIndex(int32_t index);
 
   /// [CompilerGenerated]
-  /// @brief Method <OnEnable>b__10_0, addr 0x6ba0e9c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <OnEnable>b__10_0, addr 0x6b88114, size 0x8, virtual false, abstract: false, final false
   inline int32_t _OnEnable_b__10_0();
 
   /// [CompilerGenerated]
-  /// @brief Method <OnEnable>b__10_1, addr 0x6ba0ea4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method <OnEnable>b__10_1, addr 0x6b8811c, size 0x4, virtual false, abstract: false, final false
   inline void _OnEnable_b__10_1(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method <OnEnable>b__10_2, addr 0x6ba0ea8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <OnEnable>b__10_2, addr 0x6b88120, size 0x8, virtual false, abstract: false, final false
   inline int32_t _OnEnable_b__10_2();
 
   /// [CompilerGenerated]
-  /// @brief Method <OnEnable>b__10_3, addr 0x6ba0eb0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <OnEnable>b__10_3, addr 0x6b88128, size 0x8, virtual false, abstract: false, final false
   inline void _OnEnable_b__10_3(int32_t value);
 
   constexpr ::ArrayW<int32_t> const& __cordl_internal_get_m_CameraIndices() const;
@@ -154,7 +154,7 @@ public:
 
   constexpr void __cordl_internal_set_m_OriginalCameraRotation(::UnityEngine::Quaternion value);
 
-  /// @brief Method .ctor, addr 0x6ba0e90, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b88108, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -172,7 +172,7 @@ public:
   CameraSwitcher(CameraSwitcher const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8740 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8738 };
 
   /// @brief Field m_Cameras, offset: 0x20, size: 0x8, def value: None
   ::ArrayW<::UnityW<::UnityEngine::Camera>> ___m_Cameras;

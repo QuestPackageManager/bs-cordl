@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "HMUI/DropdownWithTableView.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -68,45 +68,45 @@ public:
 
   __declspec(property(get = get_tableViewDataSource)) ::HMUI::TableView_IDataSource* tableViewDataSource;
 
-  /// @brief Method Awake, addr 0x5cd118c, size 0x1ec, virtual true, abstract: false, final false
+  /// @brief Method Awake, addr 0x5cb8dac, size 0x1ec, virtual true, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method GetNewTableViewRectSize, addr 0x5cd165c, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method GetNewTableViewRectSize, addr 0x5cb927c, size 0x184, virtual false, abstract: false, final false
   inline float_t GetNewTableViewRectSize(::HMUI::TableView_IDataSource* dataSource);
 
-  /// @brief Method HandleModalViewBlockerClicked, addr 0x5cd18b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method HandleModalViewBlockerClicked, addr 0x5cb94d4, size 0x8, virtual false, abstract: false, final false
   inline void HandleModalViewBlockerClicked();
 
-  /// @brief Method HandleTableViewDidSelectCellWithIdx, addr 0x5cd186c, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method HandleTableViewDidSelectCellWithIdx, addr 0x5cb948c, size 0x48, virtual false, abstract: false, final false
   inline void HandleTableViewDidSelectCellWithIdx(::HMUI::TableView* tableView, int32_t idx);
 
-  /// @brief Method Hide, addr 0x5cd1380, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method Hide, addr 0x5cb8fa0, size 0x40, virtual false, abstract: false, final false
   inline void Hide(bool animated);
 
-  /// @brief Method Init, addr 0x5cd1100, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5cb8d20, size 0x24, virtual false, abstract: false, final false
   inline void Init(::HMUI::TableView_IDataSource* tableViewDataSource);
 
   static inline ::HMUI::DropdownWithTableView* New_ctor();
 
-  /// @brief Method OnButtonClick, addr 0x5cd17e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method OnButtonClick, addr 0x5cb9400, size 0x8, virtual false, abstract: false, final false
   inline void OnButtonClick();
 
-  /// @brief Method OnDestroy, addr 0x5cd13c0, size 0x274, virtual true, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5cb8fe0, size 0x274, virtual true, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method OnDisable, addr 0x5cd1378, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5cb8f98, size 0x8, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method RefreshSize, addr 0x5cd1634, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method RefreshSize, addr 0x5cb9254, size 0x28, virtual true, abstract: false, final false
   inline void RefreshSize(::HMUI::TableView_IDataSource* dataSource);
 
-  /// @brief Method ReloadData, addr 0x5cd1124, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method ReloadData, addr 0x5cb8d44, size 0x44, virtual false, abstract: false, final false
   inline void ReloadData();
 
-  /// @brief Method SelectCellWithIdx, addr 0x5cd1168, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method SelectCellWithIdx, addr 0x5cb8d88, size 0x24, virtual true, abstract: false, final false
   inline void SelectCellWithIdx(int32_t idx);
 
-  /// @brief Method Show, addr 0x5cd17e8, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method Show, addr 0x5cb9408, size 0x84, virtual false, abstract: false, final false
   inline void Show(bool animated);
 
   constexpr ::UnityW<::UnityEngine::UI::Button> const& __cordl_internal_get__button() const;
@@ -157,32 +157,32 @@ public:
 
   constexpr void __cordl_internal_set_didSelectCellWithIdxEvent(::System::Action_2<::UnityW<::HMUI::DropdownWithTableView>, int32_t>* value);
 
-  /// @brief Method .ctor, addr 0x5cd18bc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cb94dc, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didSelectCellWithIdxEvent, addr 0x5cd0f24, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didSelectCellWithIdxEvent, addr 0x5cb8b44, size 0xc0, virtual false, abstract: false, final false
   inline void add_didSelectCellWithIdxEvent(::System::Action_2<::UnityW<::HMUI::DropdownWithTableView>, int32_t>* value);
 
-  /// @brief Method get_interactable, addr 0x5cd10cc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_interactable, addr 0x5cb8cec, size 0x18, virtual false, abstract: false, final false
   inline bool get_interactable();
 
   /// [CompilerGenerated]
-  /// @brief Method get_selectedIndex, addr 0x5cd10bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_selectedIndex, addr 0x5cb8cdc, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_selectedIndex();
 
-  /// @brief Method get_tableViewDataSource, addr 0x5cd10a4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_tableViewDataSource, addr 0x5cb8cc4, size 0x18, virtual false, abstract: false, final false
   inline ::HMUI::TableView_IDataSource* get_tableViewDataSource();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didSelectCellWithIdxEvent, addr 0x5cd0fe4, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didSelectCellWithIdxEvent, addr 0x5cb8c04, size 0xc0, virtual false, abstract: false, final false
   inline void remove_didSelectCellWithIdxEvent(::System::Action_2<::UnityW<::HMUI::DropdownWithTableView>, int32_t>* value);
 
-  /// @brief Method set_interactable, addr 0x5cd10e4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_interactable, addr 0x5cb8d04, size 0x1c, virtual false, abstract: false, final false
   inline void set_interactable(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_selectedIndex, addr 0x5cd10c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_selectedIndex, addr 0x5cb8ce4, size 0x8, virtual false, abstract: false, final false
   inline void set_selectedIndex(int32_t value);
 
 protected:
@@ -200,7 +200,7 @@ public:
   DropdownWithTableView(DropdownWithTableView const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19679 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19677 };
 
   /// [SerializeField]
   /// @brief Field _button, offset: 0x20, size: 0x8, def value: None

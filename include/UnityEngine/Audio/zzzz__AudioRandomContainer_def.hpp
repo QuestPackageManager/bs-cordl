@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Audio/AudioRandomContainer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Audio/zzzz__AudioResource_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -112,7 +112,7 @@ public:
   static ::UnityEngine::Audio::AudioRandomContainer_ChangeEventType const Volume;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20393 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20391 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -189,140 +189,140 @@ public:
   /// @brief Convert operator to "::UnityEngine::Audio::IAudioGenerator"
   constexpr operator ::UnityEngine::Audio::IAudioGenerator*() noexcept;
 
-  /// @brief Method Internal_Create, addr 0x6ee63dc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Internal_Create, addr 0x6ecd654, size 0x3c, virtual false, abstract: false, final false
   static inline void Internal_Create(/* [Writable] */ ::UnityEngine::Audio::AudioRandomContainer* self);
 
   static inline ::UnityEngine::Audio::AudioRandomContainer* New_ctor();
 
-  /// @brief Method NotifyObservers, addr 0x6ee80e0, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method NotifyObservers, addr 0x6ecf358, size 0x90, virtual false, abstract: false, final false
   inline void NotifyObservers(::UnityEngine::Audio::AudioRandomContainer_ChangeEventType eventType);
 
-  /// @brief Method NotifyObservers_Injected, addr 0x6ee8170, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method NotifyObservers_Injected, addr 0x6ecf3e8, size 0x44, virtual false, abstract: false, final false
   static inline void NotifyObservers_Injected(::System::IntPtr _unity_self, ::UnityEngine::Audio::AudioRandomContainer_ChangeEventType eventType);
 
-  /// @brief Method UnityEngine.Audio.GeneratorInstance.ICapabilities.get_isFinite, addr 0x6ee81b4, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.Audio.GeneratorInstance.ICapabilities.get_isFinite, addr 0x6ecf42c, size 0x38, virtual true, abstract: false, final true
   inline bool UnityEngine_Audio_GeneratorInstance_ICapabilities_get_isFinite();
 
-  /// @brief Method UnityEngine.Audio.GeneratorInstance.ICapabilities.get_isRealtime, addr 0x6ee81ec, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.Audio.GeneratorInstance.ICapabilities.get_isRealtime, addr 0x6ecf464, size 0x38, virtual true, abstract: false, final true
   inline bool UnityEngine_Audio_GeneratorInstance_ICapabilities_get_isRealtime();
 
-  /// @brief Method UnityEngine.Audio.GeneratorInstance.ICapabilities.get_length, addr 0x6ee8224, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.Audio.GeneratorInstance.ICapabilities.get_length, addr 0x6ecf49c, size 0x38, virtual true, abstract: false, final true
   inline ::System::Nullable_1<::Unity::IntegerTime::DiscreteTime> UnityEngine_Audio_GeneratorInstance_ICapabilities_get_length();
 
-  /// @brief Method UnityEngine.Audio.IAudioGenerator.CreateInstance, addr 0x6ee825c, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.Audio.IAudioGenerator.CreateInstance, addr 0x6ecf4d4, size 0x38, virtual true, abstract: false, final true
   inline ::UnityEngine::Audio::GeneratorInstance UnityEngine_Audio_IAudioGenerator_CreateInstance(::UnityEngine::Audio::ControlContext context,
                                                                                                   ::System::Nullable_1<::UnityEngine::Audio::AudioFormat> nestedFormat,
                                                                                                   ::UnityEngine::Audio::ProcessorInstance_CreationParameters creationParameters);
 
-  /// @brief Method .ctor, addr 0x6ee639c, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ecd614, size 0x40, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_automaticTriggerMode, addr 0x6ee7410, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_automaticTriggerMode, addr 0x6ece688, size 0x80, virtual false, abstract: false, final false
   inline ::UnityEngine::Audio::AudioRandomContainerAutomaticTriggerMode get_automaticTriggerMode();
 
-  /// @brief Method get_automaticTriggerMode_Injected, addr 0x6ee7490, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_automaticTriggerMode_Injected, addr 0x6ece708, size 0x3c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Audio::AudioRandomContainerAutomaticTriggerMode get_automaticTriggerMode_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_automaticTriggerTime, addr 0x6ee75a0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_automaticTriggerTime, addr 0x6ece818, size 0x80, virtual false, abstract: false, final false
   inline float_t get_automaticTriggerTime();
 
-  /// @brief Method get_automaticTriggerTimeRandomizationEnabled, addr 0x6ee78ec, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_automaticTriggerTimeRandomizationEnabled, addr 0x6eceb64, size 0x80, virtual false, abstract: false, final false
   inline bool get_automaticTriggerTimeRandomizationEnabled();
 
-  /// @brief Method get_automaticTriggerTimeRandomizationEnabled_Injected, addr 0x6ee796c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_automaticTriggerTimeRandomizationEnabled_Injected, addr 0x6ecebe4, size 0x3c, virtual false, abstract: false, final false
   static inline bool get_automaticTriggerTimeRandomizationEnabled_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_automaticTriggerTimeRandomizationRange, addr 0x6ee7738, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method get_automaticTriggerTimeRandomizationRange, addr 0x6ece9b0, size 0x98, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_automaticTriggerTimeRandomizationRange();
 
-  /// @brief Method get_automaticTriggerTimeRandomizationRange_Injected, addr 0x6ee77d0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_automaticTriggerTimeRandomizationRange_Injected, addr 0x6ecea48, size 0x44, virtual false, abstract: false, final false
   static inline void get_automaticTriggerTimeRandomizationRange_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Vector2> ret);
 
-  /// @brief Method get_automaticTriggerTime_Injected, addr 0x6ee7620, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_automaticTriggerTime_Injected, addr 0x6ece898, size 0x3c, virtual false, abstract: false, final false
   static inline float_t get_automaticTriggerTime_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_avoidRepeatingLast, addr 0x6ee7280, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_avoidRepeatingLast, addr 0x6ece4f8, size 0x80, virtual false, abstract: false, final false
   inline int32_t get_avoidRepeatingLast();
 
-  /// @brief Method get_avoidRepeatingLast_Injected, addr 0x6ee7300, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_avoidRepeatingLast_Injected, addr 0x6ece578, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_avoidRepeatingLast_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_elements, addr 0x6ee6dd0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_elements, addr 0x6ece048, size 0x80, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::UnityEngine::Audio::AudioContainerElement>> get_elements();
 
-  /// @brief Method get_elements_Injected, addr 0x6ee6e50, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_elements_Injected, addr 0x6ece0c8, size 0x3c, virtual false, abstract: false, final false
   static inline ::ArrayW<::UnityW<::UnityEngine::Audio::AudioContainerElement>> get_elements_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_loopCount, addr 0x6ee7c0c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_loopCount, addr 0x6ecee84, size 0x80, virtual false, abstract: false, final false
   inline int32_t get_loopCount();
 
-  /// @brief Method get_loopCountRandomizationEnabled, addr 0x6ee7f50, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_loopCountRandomizationEnabled, addr 0x6ecf1c8, size 0x80, virtual false, abstract: false, final false
   inline bool get_loopCountRandomizationEnabled();
 
-  /// @brief Method get_loopCountRandomizationEnabled_Injected, addr 0x6ee7fd0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_loopCountRandomizationEnabled_Injected, addr 0x6ecf248, size 0x3c, virtual false, abstract: false, final false
   static inline bool get_loopCountRandomizationEnabled_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_loopCountRandomizationRange, addr 0x6ee7d9c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method get_loopCountRandomizationRange, addr 0x6ecf014, size 0x98, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_loopCountRandomizationRange();
 
-  /// @brief Method get_loopCountRandomizationRange_Injected, addr 0x6ee7e34, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_loopCountRandomizationRange_Injected, addr 0x6ecf0ac, size 0x44, virtual false, abstract: false, final false
   static inline void get_loopCountRandomizationRange_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Vector2> ret);
 
-  /// @brief Method get_loopCount_Injected, addr 0x6ee7c8c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_loopCount_Injected, addr 0x6ecef04, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_loopCount_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_loopMode, addr 0x6ee7a7c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_loopMode, addr 0x6ececf4, size 0x80, virtual false, abstract: false, final false
   inline ::UnityEngine::Audio::AudioRandomContainerLoopMode get_loopMode();
 
-  /// @brief Method get_loopMode_Injected, addr 0x6ee7afc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_loopMode_Injected, addr 0x6eced74, size 0x3c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Audio::AudioRandomContainerLoopMode get_loopMode_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_pitch, addr 0x6ee68f4, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_pitch, addr 0x6ecdb6c, size 0x80, virtual false, abstract: false, final false
   inline float_t get_pitch();
 
-  /// @brief Method get_pitchRandomizationEnabled, addr 0x6ee6c40, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_pitchRandomizationEnabled, addr 0x6ecdeb8, size 0x80, virtual false, abstract: false, final false
   inline bool get_pitchRandomizationEnabled();
 
-  /// @brief Method get_pitchRandomizationEnabled_Injected, addr 0x6ee6cc0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_pitchRandomizationEnabled_Injected, addr 0x6ecdf38, size 0x3c, virtual false, abstract: false, final false
   static inline bool get_pitchRandomizationEnabled_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_pitchRandomizationRange, addr 0x6ee6a8c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method get_pitchRandomizationRange, addr 0x6ecdd04, size 0x98, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_pitchRandomizationRange();
 
-  /// @brief Method get_pitchRandomizationRange_Injected, addr 0x6ee6b24, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_pitchRandomizationRange_Injected, addr 0x6ecdd9c, size 0x44, virtual false, abstract: false, final false
   static inline void get_pitchRandomizationRange_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Vector2> ret);
 
-  /// @brief Method get_pitch_Injected, addr 0x6ee6974, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_pitch_Injected, addr 0x6ecdbec, size 0x3c, virtual false, abstract: false, final false
   static inline float_t get_pitch_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_playbackMode, addr 0x6ee70f0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_playbackMode, addr 0x6ece368, size 0x80, virtual false, abstract: false, final false
   inline ::UnityEngine::Audio::AudioRandomContainerPlaybackMode get_playbackMode();
 
-  /// @brief Method get_playbackMode_Injected, addr 0x6ee7170, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_playbackMode_Injected, addr 0x6ece3e8, size 0x3c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Audio::AudioRandomContainerPlaybackMode get_playbackMode_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_triggerMode, addr 0x6ee6f60, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_triggerMode, addr 0x6ece1d8, size 0x80, virtual false, abstract: false, final false
   inline ::UnityEngine::Audio::AudioRandomContainerTriggerMode get_triggerMode();
 
-  /// @brief Method get_triggerMode_Injected, addr 0x6ee6fe0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_triggerMode_Injected, addr 0x6ece258, size 0x3c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Audio::AudioRandomContainerTriggerMode get_triggerMode_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_volume, addr 0x6ee6418, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_volume, addr 0x6ecd690, size 0x80, virtual false, abstract: false, final false
   inline float_t get_volume();
 
-  /// @brief Method get_volumeRandomizationEnabled, addr 0x6ee6764, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_volumeRandomizationEnabled, addr 0x6ecd9dc, size 0x80, virtual false, abstract: false, final false
   inline bool get_volumeRandomizationEnabled();
 
-  /// @brief Method get_volumeRandomizationEnabled_Injected, addr 0x6ee67e4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_volumeRandomizationEnabled_Injected, addr 0x6ecda5c, size 0x3c, virtual false, abstract: false, final false
   static inline bool get_volumeRandomizationEnabled_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_volumeRandomizationRange, addr 0x6ee65b0, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method get_volumeRandomizationRange, addr 0x6ecd828, size 0x98, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_volumeRandomizationRange();
 
-  /// @brief Method get_volumeRandomizationRange_Injected, addr 0x6ee6648, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_volumeRandomizationRange_Injected, addr 0x6ecd8c0, size 0x44, virtual false, abstract: false, final false
   static inline void get_volumeRandomizationRange_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Vector2> ret);
 
-  /// @brief Method get_volume_Injected, addr 0x6ee6498, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_volume_Injected, addr 0x6ecd710, size 0x3c, virtual false, abstract: false, final false
   static inline float_t get_volume_Injected(::System::IntPtr _unity_self);
 
   /// @brief Convert to "::UnityEngine::Audio::GeneratorInstance_ICapabilities"
@@ -331,112 +331,112 @@ public:
   /// @brief Convert to "::UnityEngine::Audio::IAudioGenerator"
   constexpr ::UnityEngine::Audio::IAudioGenerator* i___UnityEngine__Audio__IAudioGenerator() noexcept;
 
-  /// @brief Method set_automaticTriggerMode, addr 0x6ee74cc, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_automaticTriggerMode, addr 0x6ece744, size 0x90, virtual false, abstract: false, final false
   inline void set_automaticTriggerMode(::UnityEngine::Audio::AudioRandomContainerAutomaticTriggerMode value);
 
-  /// @brief Method set_automaticTriggerMode_Injected, addr 0x6ee755c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_automaticTriggerMode_Injected, addr 0x6ece7d4, size 0x44, virtual false, abstract: false, final false
   static inline void set_automaticTriggerMode_Injected(::System::IntPtr _unity_self, ::UnityEngine::Audio::AudioRandomContainerAutomaticTriggerMode value);
 
-  /// @brief Method set_automaticTriggerTime, addr 0x6ee765c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_automaticTriggerTime, addr 0x6ece8d4, size 0x90, virtual false, abstract: false, final false
   inline void set_automaticTriggerTime(float_t value);
 
-  /// @brief Method set_automaticTriggerTimeRandomizationEnabled, addr 0x6ee79a8, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_automaticTriggerTimeRandomizationEnabled, addr 0x6ecec20, size 0x90, virtual false, abstract: false, final false
   inline void set_automaticTriggerTimeRandomizationEnabled(bool value);
 
-  /// @brief Method set_automaticTriggerTimeRandomizationEnabled_Injected, addr 0x6ee7a38, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_automaticTriggerTimeRandomizationEnabled_Injected, addr 0x6ececb0, size 0x44, virtual false, abstract: false, final false
   static inline void set_automaticTriggerTimeRandomizationEnabled_Injected(::System::IntPtr _unity_self, bool value);
 
-  /// @brief Method set_automaticTriggerTimeRandomizationRange, addr 0x6ee7814, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method set_automaticTriggerTimeRandomizationRange, addr 0x6ecea8c, size 0x94, virtual false, abstract: false, final false
   inline void set_automaticTriggerTimeRandomizationRange(::UnityEngine::Vector2 value);
 
-  /// @brief Method set_automaticTriggerTimeRandomizationRange_Injected, addr 0x6ee78a8, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_automaticTriggerTimeRandomizationRange_Injected, addr 0x6eceb20, size 0x44, virtual false, abstract: false, final false
   static inline void set_automaticTriggerTimeRandomizationRange_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Vector2 const> value);
 
-  /// @brief Method set_automaticTriggerTime_Injected, addr 0x6ee76ec, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method set_automaticTriggerTime_Injected, addr 0x6ece964, size 0x4c, virtual false, abstract: false, final false
   static inline void set_automaticTriggerTime_Injected(::System::IntPtr _unity_self, float_t value);
 
-  /// @brief Method set_avoidRepeatingLast, addr 0x6ee733c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_avoidRepeatingLast, addr 0x6ece5b4, size 0x90, virtual false, abstract: false, final false
   inline void set_avoidRepeatingLast(int32_t value);
 
-  /// @brief Method set_avoidRepeatingLast_Injected, addr 0x6ee73cc, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_avoidRepeatingLast_Injected, addr 0x6ece644, size 0x44, virtual false, abstract: false, final false
   static inline void set_avoidRepeatingLast_Injected(::System::IntPtr _unity_self, int32_t value);
 
-  /// @brief Method set_elements, addr 0x6ee6e8c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_elements, addr 0x6ece104, size 0x90, virtual false, abstract: false, final false
   inline void set_elements(::ArrayW<::UnityEngine::Audio::AudioContainerElement*> value);
 
-  /// @brief Method set_elements_Injected, addr 0x6ee6f1c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_elements_Injected, addr 0x6ece194, size 0x44, virtual false, abstract: false, final false
   static inline void set_elements_Injected(::System::IntPtr _unity_self, ::ArrayW<::UnityEngine::Audio::AudioContainerElement*> value);
 
-  /// @brief Method set_loopCount, addr 0x6ee7cc8, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_loopCount, addr 0x6ecef40, size 0x90, virtual false, abstract: false, final false
   inline void set_loopCount(int32_t value);
 
-  /// @brief Method set_loopCountRandomizationEnabled, addr 0x6ee800c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_loopCountRandomizationEnabled, addr 0x6ecf284, size 0x90, virtual false, abstract: false, final false
   inline void set_loopCountRandomizationEnabled(bool value);
 
-  /// @brief Method set_loopCountRandomizationEnabled_Injected, addr 0x6ee809c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_loopCountRandomizationEnabled_Injected, addr 0x6ecf314, size 0x44, virtual false, abstract: false, final false
   static inline void set_loopCountRandomizationEnabled_Injected(::System::IntPtr _unity_self, bool value);
 
-  /// @brief Method set_loopCountRandomizationRange, addr 0x6ee7e78, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method set_loopCountRandomizationRange, addr 0x6ecf0f0, size 0x94, virtual false, abstract: false, final false
   inline void set_loopCountRandomizationRange(::UnityEngine::Vector2 value);
 
-  /// @brief Method set_loopCountRandomizationRange_Injected, addr 0x6ee7f0c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_loopCountRandomizationRange_Injected, addr 0x6ecf184, size 0x44, virtual false, abstract: false, final false
   static inline void set_loopCountRandomizationRange_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Vector2 const> value);
 
-  /// @brief Method set_loopCount_Injected, addr 0x6ee7d58, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_loopCount_Injected, addr 0x6ecefd0, size 0x44, virtual false, abstract: false, final false
   static inline void set_loopCount_Injected(::System::IntPtr _unity_self, int32_t value);
 
-  /// @brief Method set_loopMode, addr 0x6ee7b38, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_loopMode, addr 0x6ecedb0, size 0x90, virtual false, abstract: false, final false
   inline void set_loopMode(::UnityEngine::Audio::AudioRandomContainerLoopMode value);
 
-  /// @brief Method set_loopMode_Injected, addr 0x6ee7bc8, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_loopMode_Injected, addr 0x6ecee40, size 0x44, virtual false, abstract: false, final false
   static inline void set_loopMode_Injected(::System::IntPtr _unity_self, ::UnityEngine::Audio::AudioRandomContainerLoopMode value);
 
-  /// @brief Method set_pitch, addr 0x6ee69b0, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_pitch, addr 0x6ecdc28, size 0x90, virtual false, abstract: false, final false
   inline void set_pitch(float_t value);
 
-  /// @brief Method set_pitchRandomizationEnabled, addr 0x6ee6cfc, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_pitchRandomizationEnabled, addr 0x6ecdf74, size 0x90, virtual false, abstract: false, final false
   inline void set_pitchRandomizationEnabled(bool value);
 
-  /// @brief Method set_pitchRandomizationEnabled_Injected, addr 0x6ee6d8c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_pitchRandomizationEnabled_Injected, addr 0x6ece004, size 0x44, virtual false, abstract: false, final false
   static inline void set_pitchRandomizationEnabled_Injected(::System::IntPtr _unity_self, bool value);
 
-  /// @brief Method set_pitchRandomizationRange, addr 0x6ee6b68, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method set_pitchRandomizationRange, addr 0x6ecdde0, size 0x94, virtual false, abstract: false, final false
   inline void set_pitchRandomizationRange(::UnityEngine::Vector2 value);
 
-  /// @brief Method set_pitchRandomizationRange_Injected, addr 0x6ee6bfc, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_pitchRandomizationRange_Injected, addr 0x6ecde74, size 0x44, virtual false, abstract: false, final false
   static inline void set_pitchRandomizationRange_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Vector2 const> value);
 
-  /// @brief Method set_pitch_Injected, addr 0x6ee6a40, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method set_pitch_Injected, addr 0x6ecdcb8, size 0x4c, virtual false, abstract: false, final false
   static inline void set_pitch_Injected(::System::IntPtr _unity_self, float_t value);
 
-  /// @brief Method set_playbackMode, addr 0x6ee71ac, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_playbackMode, addr 0x6ece424, size 0x90, virtual false, abstract: false, final false
   inline void set_playbackMode(::UnityEngine::Audio::AudioRandomContainerPlaybackMode value);
 
-  /// @brief Method set_playbackMode_Injected, addr 0x6ee723c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_playbackMode_Injected, addr 0x6ece4b4, size 0x44, virtual false, abstract: false, final false
   static inline void set_playbackMode_Injected(::System::IntPtr _unity_self, ::UnityEngine::Audio::AudioRandomContainerPlaybackMode value);
 
-  /// @brief Method set_triggerMode, addr 0x6ee701c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_triggerMode, addr 0x6ece294, size 0x90, virtual false, abstract: false, final false
   inline void set_triggerMode(::UnityEngine::Audio::AudioRandomContainerTriggerMode value);
 
-  /// @brief Method set_triggerMode_Injected, addr 0x6ee70ac, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_triggerMode_Injected, addr 0x6ece324, size 0x44, virtual false, abstract: false, final false
   static inline void set_triggerMode_Injected(::System::IntPtr _unity_self, ::UnityEngine::Audio::AudioRandomContainerTriggerMode value);
 
-  /// @brief Method set_volume, addr 0x6ee64d4, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_volume, addr 0x6ecd74c, size 0x90, virtual false, abstract: false, final false
   inline void set_volume(float_t value);
 
-  /// @brief Method set_volumeRandomizationEnabled, addr 0x6ee6820, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_volumeRandomizationEnabled, addr 0x6ecda98, size 0x90, virtual false, abstract: false, final false
   inline void set_volumeRandomizationEnabled(bool value);
 
-  /// @brief Method set_volumeRandomizationEnabled_Injected, addr 0x6ee68b0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_volumeRandomizationEnabled_Injected, addr 0x6ecdb28, size 0x44, virtual false, abstract: false, final false
   static inline void set_volumeRandomizationEnabled_Injected(::System::IntPtr _unity_self, bool value);
 
-  /// @brief Method set_volumeRandomizationRange, addr 0x6ee668c, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method set_volumeRandomizationRange, addr 0x6ecd904, size 0x94, virtual false, abstract: false, final false
   inline void set_volumeRandomizationRange(::UnityEngine::Vector2 value);
 
-  /// @brief Method set_volumeRandomizationRange_Injected, addr 0x6ee6720, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_volumeRandomizationRange_Injected, addr 0x6ecd998, size 0x44, virtual false, abstract: false, final false
   static inline void set_volumeRandomizationRange_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Vector2 const> value);
 
-  /// @brief Method set_volume_Injected, addr 0x6ee6564, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method set_volume_Injected, addr 0x6ecd7dc, size 0x4c, virtual false, abstract: false, final false
   static inline void set_volume_Injected(::System::IntPtr _unity_self, float_t value);
 
 protected:
@@ -454,7 +454,7 @@ public:
   AudioRandomContainer(AudioRandomContainer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20394 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20392 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

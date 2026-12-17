@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Bcpg/LiteralDataPacket.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Bcpg/zzzz__InputStreamPacket_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(LiteralDataPacket)
 namespace Org::BouncyCastle::Bcpg {
@@ -40,7 +40,7 @@ public:
   /// @brief Field modDate, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_modDate, put = __cordl_internal_set_modDate)) int64_t modDate;
 
-  /// @brief Method GetRawFileName, addr 0x394e81c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method GetRawFileName, addr 0x3939034, size 0x60, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetRawFileName();
 
   static inline ::Org::BouncyCastle::Bcpg::LiteralDataPacket* New_ctor(::Org::BouncyCastle::Bcpg::BcpgInputStream* bcpgIn);
@@ -63,16 +63,16 @@ public:
 
   constexpr void __cordl_internal_set_modDate(int64_t value);
 
-  /// @brief Method .ctor, addr 0x394b890, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39360a8, size 0x1a8, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Bcpg::BcpgInputStream* bcpgIn);
 
-  /// @brief Method get_FileName, addr 0x394e810, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_FileName, addr 0x3939028, size 0xc, virtual false, abstract: false, final false
   inline ::StringW get_FileName();
 
-  /// @brief Method get_Format, addr 0x394e800, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Format, addr 0x3939018, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Format();
 
-  /// @brief Method get_ModificationTime, addr 0x394e808, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ModificationTime, addr 0x3939020, size 0x8, virtual false, abstract: false, final false
   inline int64_t get_ModificationTime();
 
 protected:

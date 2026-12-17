@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LevelFailedTextOverride.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BGLib/Polyglot/zzzz__LocalizationLanguage_def.hpp"
@@ -10,8 +10,8 @@ CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/AddressableAssets/zzzz__AssetReferenceT_1_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(LevelFailedTextOverride)
@@ -92,13 +92,13 @@ public:
 
   constexpr void __cordl_internal_set__overrideText(::StringW value);
 
-  /// @brief Method .ctor, addr 0x3533d84, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x352758c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_language, addr 0x3533d74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_language, addr 0x352757c, size 0x8, virtual false, abstract: false, final false
   inline ::BGLib::Polyglot::LocalizationLanguage get_language();
 
-  /// @brief Method get_overrideText, addr 0x3533d7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_overrideText, addr 0x3527584, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_overrideText();
 
 protected:
@@ -116,7 +116,7 @@ public:
   LevelFailedTextOverride_LanguageOverride(LevelFailedTextOverride_LanguageOverride const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24294 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24210 };
 
   /// [SerializeField]
   /// @brief Field _language, offset: 0x10, size: 0x4, def value: None
@@ -150,7 +150,7 @@ public:
 
   static inline ::GlobalNamespace::LevelFailedTextOverride___c__DisplayClass6_0* New_ctor();
 
-  /// @brief Method <Start>b__0, addr 0x3533d8c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <Start>b__0, addr 0x3527594, size 0x20, virtual false, abstract: false, final false
   inline bool _Start_b__0(::GlobalNamespace::LevelFailedTextOverride_LanguageOverride* data);
 
   constexpr ::BGLib::Polyglot::LocalizationLanguage const& __cordl_internal_get_selectedLanguage() const;
@@ -159,7 +159,7 @@ public:
 
   constexpr void __cordl_internal_set_selectedLanguage(::BGLib::Polyglot::LocalizationLanguage value);
 
-  /// @brief Method .ctor, addr 0x3533d88, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3527590, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -177,7 +177,7 @@ public:
   LevelFailedTextOverride___c__DisplayClass6_0(LevelFailedTextOverride___c__DisplayClass6_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24295 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24211 };
 
   /// @brief Field selectedLanguage, offset: 0x10, size: 0x4, def value: None
   ::BGLib::Polyglot::LocalizationLanguage ___selectedLanguage;
@@ -201,11 +201,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x3533dac, size 0xbdc, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x35275b4, size 0xbdc, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x3534988, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x3528190, size 0x8, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -228,7 +228,7 @@ public:
                                                 ::System::Runtime::CompilerServices::TaskAwaiter_1<::ArrayW<::UnityW<::GlobalNamespace::BeatmapLevelPackSO>>> __u__2) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24296 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24212 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x50 };
@@ -310,7 +310,7 @@ public:
   static inline ::GlobalNamespace::LevelFailedTextOverride* New_ctor();
 
   /// [AsyncStateMachine(typeof(LevelFailedTextOverride::<Start>d__6))]
-  /// @brief Method Start, addr 0x3533ccc, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x35274d4, size 0xa4, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::GlobalNamespace::BeatmapKey const& __cordl_internal_get__beatmapKey() const;
@@ -343,7 +343,7 @@ public:
 
   constexpr void __cordl_internal_set__perLanguageOverrides(::ArrayW<::GlobalNamespace::LevelFailedTextOverride_LanguageOverride*> value);
 
-  /// @brief Method .ctor, addr 0x3533d70, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3527578, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -361,7 +361,7 @@ public:
   LevelFailedTextOverride(LevelFailedTextOverride const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24297 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24213 };
 
   /// [SerializeField]
   /// @brief Field _perLanguageOverrides, offset: 0x20, size: 0x8, def value: None

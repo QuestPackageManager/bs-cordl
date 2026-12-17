@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/SortingLayer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -22,7 +22,7 @@ struct CORDL_TYPE SortingLayer {
 public:
   // Declarations
   /// [FreeFunction("GetTagManager().GetSortingLayerValueFromUniqueID")]
-  /// @brief Method GetLayerValueFromID, addr 0x6ef58b4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetLayerValueFromID, addr 0x6edcb2c, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t GetLayerValueFromID(int32_t id);
 
   // Ctor Parameters []
@@ -33,7 +33,7 @@ public:
   constexpr SortingLayer(int32_t m_Id) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9633 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9631 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };

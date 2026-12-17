@@ -82,7 +82,7 @@ inline void BGNet::Core::ITaskUtility::Wait(::System::Threading::Tasks::Task* ta
 }
 template <typename T> inline T BGNet::Core::ITaskUtility::Wait(::System::Threading::Tasks::Task_1<T>* task) {
   auto* ___internal_method_base = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::BGNet::Core::ITaskUtility*>(), 2 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(this, ___internal_method, task);
 }
 template <typename T1, typename T2>
@@ -90,7 +90,7 @@ inline ::System::Threading::Tasks::Task_1<T2>*
 BGNet::Core::ITaskUtility::ContinueWith(::System::Threading::Tasks::Task_1<T1>* task,
                                         ::System::Func_2<::System::Threading::Tasks::Task_1<T1>*, ::System::Threading::Tasks::Task_1<T2>*>* continuation) {
   auto* ___internal_method_base = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::BGNet::Core::ITaskUtility*>(), 3 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<T2>*>(this, ___internal_method, task, continuation);
 }
 inline ::System::Threading::Tasks::Task* BGNet::Core::ITaskUtility::Run(::System::Action* action, ::System::Threading::CancellationToken cancellationToken) {
@@ -103,7 +103,7 @@ inline ::System::Threading::Tasks::Task* BGNet::Core::ITaskUtility::Run(::System
 }
 template <typename T> inline ::System::Threading::Tasks::Task_1<T>* BGNet::Core::ITaskUtility::Run(::System::Func_1<T>* func, ::System::Threading::CancellationToken cancellationToken) {
   auto* ___internal_method_base = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::BGNet::Core::ITaskUtility*>(), 6 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<T>*>(this, ___internal_method, func, cancellationToken);
 }
 inline ::System::Threading::CancellationToken BGNet::Core::ITaskUtility::CancellationTokenWithDelay(::System::TimeSpan timeSpan) {

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/EventSystems/PointerEventData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/EventSystems/zzzz__BaseEventData_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__PenStatus_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -103,7 +103,7 @@ public:
   static ::UnityEngine::EventSystems::PointerEventData_InputButton const Right;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18087 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18085 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -166,7 +166,7 @@ public:
   static ::UnityEngine::EventSystems::PointerEventData_FramePressState const Released;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18088 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18086 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -375,15 +375,15 @@ public:
   /// @brief [Obsolete("Use either pointerCurrentRaycast.worldPosition or pointerPressRaycast.worldPosition")]
   __declspec(property(get = get_worldPosition, put = set_worldPosition)) ::UnityEngine::Vector3 worldPosition;
 
-  /// @brief Method IsPointerMoving, addr 0x72f16cc, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method IsPointerMoving, addr 0x72d8950, size 0x20, virtual false, abstract: false, final false
   inline bool IsPointerMoving();
 
-  /// @brief Method IsScrolling, addr 0x72f16ec, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method IsScrolling, addr 0x72d8970, size 0x20, virtual false, abstract: false, final false
   inline bool IsScrolling();
 
   static inline ::UnityEngine::EventSystems::PointerEventData* New_ctor(::UnityEngine::EventSystems::EventSystem* eventSystem);
 
-  /// @brief Method ToString, addr 0x72f1828, size 0x758, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x72d8aac, size 0x758, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr float_t const& __cordl_internal_get__altitudeAngle_k__BackingField() const;
@@ -590,275 +590,275 @@ public:
 
   constexpr void __cordl_internal_set_m_PointerPress(::UnityW<::UnityEngine::GameObject> value);
 
-  /// @brief Method .ctor, addr 0x72f159c, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72d8820, size 0x130, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::EventSystems::EventSystem* eventSystem);
 
   /// [CompilerGenerated]
-  /// @brief Method get_altitudeAngle, addr 0x72f14f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_altitudeAngle, addr 0x72d8778, size 0x8, virtual false, abstract: false, final false
   inline float_t get_altitudeAngle();
 
   /// [CompilerGenerated]
-  /// @brief Method get_azimuthAngle, addr 0x72f1504, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_azimuthAngle, addr 0x72d8788, size 0x8, virtual false, abstract: false, final false
   inline float_t get_azimuthAngle();
 
   /// [CompilerGenerated]
-  /// @brief Method get_button, addr 0x72f14c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_button, addr 0x72d8748, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::EventSystems::PointerEventData_InputButton get_button();
 
   /// [CompilerGenerated]
-  /// @brief Method get_clickCount, addr 0x72f147c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_clickCount, addr 0x72d8700, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_clickCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_clickTime, addr 0x72f146c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_clickTime, addr 0x72d86f0, size 0x8, virtual false, abstract: false, final false
   inline float_t get_clickTime();
 
   /// [CompilerGenerated]
-  /// @brief Method get_delta, addr 0x72f13fc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_delta, addr 0x72d8680, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_delta();
 
   /// [CompilerGenerated]
-  /// @brief Method get_displayIndex, addr 0x72f13c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_displayIndex, addr 0x72d8648, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_displayIndex();
 
   /// [CompilerGenerated]
-  /// @brief Method get_dragging, addr 0x72f14b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_dragging, addr 0x72d8738, size 0x8, virtual false, abstract: false, final false
   inline bool get_dragging();
 
   /// [CompilerGenerated]
-  /// @brief Method get_eligibleForClick, addr 0x72f13b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_eligibleForClick, addr 0x72d8638, size 0x8, virtual false, abstract: false, final false
   inline bool get_eligibleForClick();
 
-  /// @brief Method get_enterEventCamera, addr 0x72f170c, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method get_enterEventCamera, addr 0x72d8990, size 0x94, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Camera> get_enterEventCamera();
 
   /// [CompilerGenerated]
-  /// @brief Method get_fullyExited, addr 0x72f157c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_fullyExited, addr 0x72d8800, size 0x8, virtual false, abstract: false, final false
   inline bool get_fullyExited();
 
   /// [CompilerGenerated]
-  /// @brief Method get_lastPress, addr 0x72f133c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lastPress, addr 0x72d85c0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::GameObject> get_lastPress();
 
   /// [CompilerGenerated]
-  /// @brief Method get_penStatus, addr 0x72f153c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_penStatus, addr 0x72d87c0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::PenStatus get_penStatus();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pointerClick, addr 0x72f136c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pointerClick, addr 0x72d85f0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::GameObject> get_pointerClick();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pointerCurrentRaycast, addr 0x72f137c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_pointerCurrentRaycast, addr 0x72d8600, size 0x10, virtual false, abstract: false, final false
   inline ::UnityEngine::EventSystems::RaycastResult get_pointerCurrentRaycast();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pointerDrag, addr 0x72f135c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pointerDrag, addr 0x72d85e0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::GameObject> get_pointerDrag();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pointerEnter, addr 0x72f132c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pointerEnter, addr 0x72d85b0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::GameObject> get_pointerEnter();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pointerId, addr 0x72f13d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pointerId, addr 0x72d8658, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_pointerId();
 
-  /// @brief Method get_pointerPress, addr 0x72f17a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pointerPress, addr 0x72d8a24, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::GameObject> get_pointerPress();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pointerPressRaycast, addr 0x72f1398, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_pointerPressRaycast, addr 0x72d861c, size 0x10, virtual false, abstract: false, final false
   inline ::UnityEngine::EventSystems::RaycastResult get_pointerPressRaycast();
 
   /// [CompilerGenerated]
-  /// @brief Method get_position, addr 0x72f13e4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_position, addr 0x72d8668, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_position();
 
-  /// @brief Method get_pressEventCamera, addr 0x72ec634, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method get_pressEventCamera, addr 0x72d38b8, size 0x94, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Camera> get_pressEventCamera();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pressPosition, addr 0x72f1414, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_pressPosition, addr 0x72d8698, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_pressPosition();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pressure, addr 0x72f14d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pressure, addr 0x72d8758, size 0x8, virtual false, abstract: false, final false
   inline float_t get_pressure();
 
   /// [CompilerGenerated]
-  /// @brief Method get_radius, addr 0x72f154c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_radius, addr 0x72d87d0, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_radius();
 
   /// [CompilerGenerated]
-  /// @brief Method get_radiusVariance, addr 0x72f1564, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_radiusVariance, addr 0x72d87e8, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_radiusVariance();
 
   /// [CompilerGenerated]
-  /// @brief Method get_rawPointerPress, addr 0x72f134c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rawPointerPress, addr 0x72d85d0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::GameObject> get_rawPointerPress();
 
   /// [CompilerGenerated]
-  /// @brief Method get_reentered, addr 0x72f158c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_reentered, addr 0x72d8810, size 0x8, virtual false, abstract: false, final false
   inline bool get_reentered();
 
   /// [CompilerGenerated]
-  /// @brief Method get_scrollDelta, addr 0x72f148c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_scrollDelta, addr 0x72d8710, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_scrollDelta();
 
   /// [CompilerGenerated]
-  /// @brief Method get_tangentialPressure, addr 0x72f14e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_tangentialPressure, addr 0x72d8768, size 0x8, virtual false, abstract: false, final false
   inline float_t get_tangentialPressure();
 
   /// [CompilerGenerated]
-  /// @brief Method get_tilt, addr 0x72f1524, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_tilt, addr 0x72d87a8, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_tilt();
 
   /// [CompilerGenerated]
-  /// @brief Method get_twist, addr 0x72f1514, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_twist, addr 0x72d8798, size 0x8, virtual false, abstract: false, final false
   inline float_t get_twist();
 
   /// [CompilerGenerated]
-  /// @brief Method get_useDragThreshold, addr 0x72f14a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_useDragThreshold, addr 0x72d8728, size 0x8, virtual false, abstract: false, final false
   inline bool get_useDragThreshold();
 
   /// [CompilerGenerated]
-  /// @brief Method get_worldNormal, addr 0x72f144c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_worldNormal, addr 0x72d86d0, size 0x10, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_worldNormal();
 
   /// [CompilerGenerated]
-  /// @brief Method get_worldPosition, addr 0x72f142c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_worldPosition, addr 0x72d86b0, size 0x10, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_worldPosition();
 
   /// [CompilerGenerated]
-  /// @brief Method set_altitudeAngle, addr 0x72f14fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_altitudeAngle, addr 0x72d8780, size 0x8, virtual false, abstract: false, final false
   inline void set_altitudeAngle(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_azimuthAngle, addr 0x72f150c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_azimuthAngle, addr 0x72d8790, size 0x8, virtual false, abstract: false, final false
   inline void set_azimuthAngle(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_button, addr 0x72f14cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_button, addr 0x72d8750, size 0x8, virtual false, abstract: false, final false
   inline void set_button(::UnityEngine::EventSystems::PointerEventData_InputButton value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_clickCount, addr 0x72f1484, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_clickCount, addr 0x72d8708, size 0x8, virtual false, abstract: false, final false
   inline void set_clickCount(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_clickTime, addr 0x72f1474, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_clickTime, addr 0x72d86f8, size 0x8, virtual false, abstract: false, final false
   inline void set_clickTime(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_delta, addr 0x72f1408, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_delta, addr 0x72d868c, size 0xc, virtual false, abstract: false, final false
   inline void set_delta(::UnityEngine::Vector2 value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_displayIndex, addr 0x72f13cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_displayIndex, addr 0x72d8650, size 0x8, virtual false, abstract: false, final false
   inline void set_displayIndex(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_dragging, addr 0x72f14bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_dragging, addr 0x72d8740, size 0x8, virtual false, abstract: false, final false
   inline void set_dragging(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_eligibleForClick, addr 0x72f13bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_eligibleForClick, addr 0x72d8640, size 0x8, virtual false, abstract: false, final false
   inline void set_eligibleForClick(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_fullyExited, addr 0x72f1584, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_fullyExited, addr 0x72d8808, size 0x8, virtual false, abstract: false, final false
   inline void set_fullyExited(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_lastPress, addr 0x72f1344, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_lastPress, addr 0x72d85c8, size 0x8, virtual false, abstract: false, final false
   inline void set_lastPress(::UnityEngine::GameObject* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_penStatus, addr 0x72f1544, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_penStatus, addr 0x72d87c8, size 0x8, virtual false, abstract: false, final false
   inline void set_penStatus(::UnityEngine::PenStatus value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_pointerClick, addr 0x72f1374, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_pointerClick, addr 0x72d85f8, size 0x8, virtual false, abstract: false, final false
   inline void set_pointerClick(::UnityEngine::GameObject* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_pointerCurrentRaycast, addr 0x72f138c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_pointerCurrentRaycast, addr 0x72d8610, size 0xc, virtual false, abstract: false, final false
   inline void set_pointerCurrentRaycast(::UnityEngine::EventSystems::RaycastResult value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_pointerDrag, addr 0x72f1364, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_pointerDrag, addr 0x72d85e8, size 0x8, virtual false, abstract: false, final false
   inline void set_pointerDrag(::UnityEngine::GameObject* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_pointerEnter, addr 0x72f1334, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_pointerEnter, addr 0x72d85b8, size 0x8, virtual false, abstract: false, final false
   inline void set_pointerEnter(::UnityEngine::GameObject* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_pointerId, addr 0x72f13dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_pointerId, addr 0x72d8660, size 0x8, virtual false, abstract: false, final false
   inline void set_pointerId(int32_t value);
 
-  /// @brief Method set_pointerPress, addr 0x72f17a8, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method set_pointerPress, addr 0x72d8a2c, size 0x80, virtual false, abstract: false, final false
   inline void set_pointerPress(::UnityEngine::GameObject* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_pointerPressRaycast, addr 0x72f13a8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_pointerPressRaycast, addr 0x72d862c, size 0xc, virtual false, abstract: false, final false
   inline void set_pointerPressRaycast(::UnityEngine::EventSystems::RaycastResult value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_position, addr 0x72f13f0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_position, addr 0x72d8674, size 0xc, virtual false, abstract: false, final false
   inline void set_position(::UnityEngine::Vector2 value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_pressPosition, addr 0x72f1420, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_pressPosition, addr 0x72d86a4, size 0xc, virtual false, abstract: false, final false
   inline void set_pressPosition(::UnityEngine::Vector2 value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_pressure, addr 0x72f14dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_pressure, addr 0x72d8760, size 0x8, virtual false, abstract: false, final false
   inline void set_pressure(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_radius, addr 0x72f1558, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_radius, addr 0x72d87dc, size 0xc, virtual false, abstract: false, final false
   inline void set_radius(::UnityEngine::Vector2 value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_radiusVariance, addr 0x72f1570, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_radiusVariance, addr 0x72d87f4, size 0xc, virtual false, abstract: false, final false
   inline void set_radiusVariance(::UnityEngine::Vector2 value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_rawPointerPress, addr 0x72f1354, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_rawPointerPress, addr 0x72d85d8, size 0x8, virtual false, abstract: false, final false
   inline void set_rawPointerPress(::UnityEngine::GameObject* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_reentered, addr 0x72f1594, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_reentered, addr 0x72d8818, size 0x8, virtual false, abstract: false, final false
   inline void set_reentered(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_scrollDelta, addr 0x72f1498, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_scrollDelta, addr 0x72d871c, size 0xc, virtual false, abstract: false, final false
   inline void set_scrollDelta(::UnityEngine::Vector2 value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_tangentialPressure, addr 0x72f14ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_tangentialPressure, addr 0x72d8770, size 0x8, virtual false, abstract: false, final false
   inline void set_tangentialPressure(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_tilt, addr 0x72f1530, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_tilt, addr 0x72d87b4, size 0xc, virtual false, abstract: false, final false
   inline void set_tilt(::UnityEngine::Vector2 value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_twist, addr 0x72f151c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_twist, addr 0x72d87a0, size 0x8, virtual false, abstract: false, final false
   inline void set_twist(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_useDragThreshold, addr 0x72f14ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_useDragThreshold, addr 0x72d8730, size 0x8, virtual false, abstract: false, final false
   inline void set_useDragThreshold(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_worldNormal, addr 0x72f145c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_worldNormal, addr 0x72d86e0, size 0x10, virtual false, abstract: false, final false
   inline void set_worldNormal(::UnityEngine::Vector3 value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_worldPosition, addr 0x72f143c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_worldPosition, addr 0x72d86c0, size 0x10, virtual false, abstract: false, final false
   inline void set_worldPosition(::UnityEngine::Vector3 value);
 
 protected:
@@ -876,7 +876,7 @@ public:
   PointerEventData(PointerEventData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18089 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18087 };
 
   /// [CompilerGenerated]
   /// @brief Field <pointerEnter>k__BackingField, offset: 0x20, size: 0x8, def value: None

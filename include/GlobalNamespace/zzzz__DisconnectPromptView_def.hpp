@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/DisconnectPromptView.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -55,7 +55,7 @@ public:
 
   static inline ::GlobalNamespace::DisconnectPromptView___c__DisplayClass12_0* New_ctor();
 
-  /// @brief Method <Hide>b__0, addr 0x5e7c064, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method <Hide>b__0, addr 0x5e632d0, size 0x44, virtual false, abstract: false, final false
   inline void _Hide_b__0();
 
   constexpr ::UnityW<::GlobalNamespace::DisconnectPromptView> const& __cordl_internal_get___4__this() const;
@@ -70,7 +70,7 @@ public:
 
   constexpr void __cordl_internal_set_finishedCallback(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5e7bfc4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e63230, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -136,26 +136,26 @@ public:
   /// @brief Field didViewFinishEvent, offset 0x48, size 0x8
   __declspec(property(get = __cordl_internal_get_didViewFinishEvent, put = __cordl_internal_set_didViewFinishEvent)) ::System::Action_1<bool>* didViewFinishEvent;
 
-  /// @brief Method Hide, addr 0x5e7bec0, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method Hide, addr 0x5e6312c, size 0x104, virtual false, abstract: false, final false
   inline void Hide(::System::Action* finishedCallback);
 
   static inline ::GlobalNamespace::DisconnectPromptView* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5e7be68, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5e630d4, size 0x18, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5e7bd40, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5e62fac, size 0x128, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method Show, addr 0x5e7be80, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method Show, addr 0x5e630ec, size 0x40, virtual false, abstract: false, final false
   inline void Show();
 
   /// [CompilerGenerated]
-  /// @brief Method <OnEnable>b__9_0, addr 0x5e7c024, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <OnEnable>b__9_0, addr 0x5e63290, size 0x20, virtual false, abstract: false, final false
   inline void _OnEnable_b__9_0();
 
   /// [CompilerGenerated]
-  /// @brief Method <OnEnable>b__9_1, addr 0x5e7c044, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <OnEnable>b__9_1, addr 0x5e632b0, size 0x20, virtual false, abstract: false, final false
   inline void _OnEnable_b__9_1();
 
   constexpr ::HMUI::ButtonBinder* const& __cordl_internal_get__buttonBinder() const;
@@ -200,15 +200,15 @@ public:
 
   constexpr void __cordl_internal_set_didViewFinishEvent(::System::Action_1<bool>* value);
 
-  /// @brief Method .ctor, addr 0x5e7bfc8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e63234, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didViewFinishEvent, addr 0x5e7bbc0, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didViewFinishEvent, addr 0x5e62e2c, size 0xc0, virtual false, abstract: false, final false
   inline void add_didViewFinishEvent(::System::Action_1<bool>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didViewFinishEvent, addr 0x5e7bc80, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didViewFinishEvent, addr 0x5e62eec, size 0xc0, virtual false, abstract: false, final false
   inline void remove_didViewFinishEvent(::System::Action_1<bool>* value);
 
 protected:

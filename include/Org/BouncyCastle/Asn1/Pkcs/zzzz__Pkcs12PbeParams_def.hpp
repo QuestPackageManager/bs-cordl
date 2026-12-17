@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/Pkcs/Pkcs12PbeParams.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Encodable_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Pkcs12PbeParams)
 namespace Org::BouncyCastle::Asn1 {
@@ -47,17 +47,17 @@ public:
   /// @brief Field iv, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_iv, put = __cordl_internal_set_iv)) ::Org::BouncyCastle::Asn1::Asn1OctetString* iv;
 
-  /// @brief Method GetIV, addr 0x3715010, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method GetIV, addr 0x36ff828, size 0x1c, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetIV();
 
-  /// @brief Method GetInstance, addr 0x3714e74, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x36ff68c, size 0x184, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Pkcs::Pkcs12PbeParams* GetInstance(::System::Object* obj);
 
   static inline ::Org::BouncyCastle::Asn1::Pkcs::Pkcs12PbeParams* New_ctor(::ArrayW<uint8_t> salt, int32_t iterations);
 
   static inline ::Org::BouncyCastle::Asn1::Pkcs::Pkcs12PbeParams* New_ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method ToAsn1Object, addr 0x371502c, size 0xf0, virtual true, abstract: false, final false
+  /// @brief Method ToAsn1Object, addr 0x36ff844, size 0xf0, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ToAsn1Object();
 
   constexpr ::Org::BouncyCastle::Asn1::DerInteger* const& __cordl_internal_get_iterations() const;
@@ -72,13 +72,13 @@ public:
 
   constexpr void __cordl_internal_set_iv(::Org::BouncyCastle::Asn1::Asn1OctetString* value);
 
-  /// @brief Method .ctor, addr 0x3714cf8, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36ff510, size 0xa0, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> salt, int32_t iterations);
 
-  /// @brief Method .ctor, addr 0x3714d98, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36ff5b0, size 0xdc, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method get_Iterations, addr 0x3714ff8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_Iterations, addr 0x36ff810, size 0x18, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* get_Iterations();
 
 protected:

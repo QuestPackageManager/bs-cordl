@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/ShaderStrippingSetting.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -64,7 +64,7 @@ public:
   static ::UnityEngine::Rendering::ShaderStrippingSetting_Version const Initial;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9097 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9095 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -119,7 +119,7 @@ public:
 
   static inline ::UnityEngine::Rendering::ShaderStrippingSetting* New_ctor();
 
-  /// @brief Method UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_isAvailableInPlayerBuild, addr 0x6c0068c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_isAvailableInPlayerBuild, addr 0x6be7904, size 0x8, virtual true, abstract: false, final true
   inline bool UnityEngine_Rendering_IRenderPipelineGraphicsSettings_get_isAvailableInPlayerBuild();
 
   constexpr bool const& __cordl_internal_get_m_ExportShaderVariants() const;
@@ -146,31 +146,31 @@ public:
 
   constexpr void __cordl_internal_set_m_Version(::UnityEngine::Rendering::ShaderStrippingSetting_Version value);
 
-  /// @brief Method .ctor, addr 0x6c007fc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6be7a74, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_exportShaderVariants, addr 0x6c00694, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_exportShaderVariants, addr 0x6be790c, size 0x8, virtual false, abstract: false, final false
   inline bool get_exportShaderVariants();
 
-  /// @brief Method get_shaderVariantLogLevel, addr 0x6c0070c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_shaderVariantLogLevel, addr 0x6be7984, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::ShaderVariantLogLevel get_shaderVariantLogLevel();
 
-  /// @brief Method get_stripRuntimeDebugShaders, addr 0x6c00784, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_stripRuntimeDebugShaders, addr 0x6be79fc, size 0x8, virtual false, abstract: false, final false
   inline bool get_stripRuntimeDebugShaders();
 
-  /// @brief Method get_version, addr 0x6c00684, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_version, addr 0x6be78fc, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_version();
 
   /// @brief Convert to "::UnityEngine::Rendering::IRenderPipelineGraphicsSettings"
   constexpr ::UnityEngine::Rendering::IRenderPipelineGraphicsSettings* i___UnityEngine__Rendering__IRenderPipelineGraphicsSettings() noexcept;
 
-  /// @brief Method set_exportShaderVariants, addr 0x6c0069c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method set_exportShaderVariants, addr 0x6be7914, size 0x70, virtual false, abstract: false, final false
   inline void set_exportShaderVariants(bool value);
 
-  /// @brief Method set_shaderVariantLogLevel, addr 0x6c00714, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method set_shaderVariantLogLevel, addr 0x6be798c, size 0x70, virtual false, abstract: false, final false
   inline void set_shaderVariantLogLevel(::UnityEngine::Rendering::ShaderVariantLogLevel value);
 
-  /// @brief Method set_stripRuntimeDebugShaders, addr 0x6c0078c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method set_stripRuntimeDebugShaders, addr 0x6be7a04, size 0x70, virtual false, abstract: false, final false
   inline void set_stripRuntimeDebugShaders(bool value);
 
 protected:
@@ -188,7 +188,7 @@ public:
   ShaderStrippingSetting(ShaderStrippingSetting const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9098 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9096 };
 
   /// [SerializeField]
   /// [HideInInspector]

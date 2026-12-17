@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/CoreUtils.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IConvertible_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(CoreUtils)
@@ -185,7 +185,7 @@ public:
   CoreUtils_Sections(CoreUtils_Sections const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9159 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9157 };
 
   /// @brief Field section1 offset 0xffffffff size 0x4
   static constexpr int32_t section1{ static_cast<int32_t>(0x2710) };
@@ -239,7 +239,7 @@ public:
   CoreUtils_Priorities(CoreUtils_Priorities const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9160 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9158 };
 
   /// @brief Field assetsCreateRenderingMenuPriority offset 0xffffffff size 0x4
   static constexpr int32_t assetsCreateRenderingMenuPriority{ static_cast<int32_t>(0x134) };
@@ -309,138 +309,138 @@ public:
   /// @brief Field upVectorList, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_upVectorList, put = setStaticF_upVectorList)) ::ArrayW<::UnityEngine::Vector3> upVectorList;
 
-  /// @brief Method AreAnimatedMaterialsEnabled, addr 0x6c1be84, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method AreAnimatedMaterialsEnabled, addr 0x6c030fc, size 0x8, virtual false, abstract: false, final false
   static inline bool AreAnimatedMaterialsEnabled(::UnityEngine::Camera* camera);
 
-  /// @brief Method ArePostProcessesEnabled, addr 0x6c1be7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ArePostProcessesEnabled, addr 0x6c030f4, size 0x8, virtual false, abstract: false, final false
   static inline bool ArePostProcessesEnabled(::UnityEngine::Camera* camera);
 
-  /// @brief Method CalculateViewSpaceCorners, addr 0x6c1c2e8, size 0x260, virtual false, abstract: false, final false
+  /// @brief Method CalculateViewSpaceCorners, addr 0x6c03560, size 0x260, virtual false, abstract: false, final false
   static inline ::ArrayW<::UnityEngine::Vector3> CalculateViewSpaceCorners(::UnityEngine::Matrix4x4 proj, float_t z);
 
-  /// @brief Method ClearCubemap, addr 0x6c1abbc, size 0x1bc, virtual false, abstract: false, final false
+  /// @brief Method ClearCubemap, addr 0x6c01e34, size 0x1bc, virtual false, abstract: false, final false
   static inline void ClearCubemap(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::RenderTexture* renderTexture, ::UnityEngine::Color clearColor, bool clearMips);
 
-  /// @brief Method ClearRenderTarget, addr 0x6c18258, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method ClearRenderTarget, addr 0x6bff4d0, size 0x8c, virtual false, abstract: false, final false
   static inline void ClearRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::ClearFlag clearFlag, ::UnityEngine::Color clearColor);
 
-  /// @brief Method ConvertLinearToActiveColorSpace, addr 0x6c1b2e8, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method ConvertLinearToActiveColorSpace, addr 0x6c02560, size 0xd4, virtual false, abstract: false, final false
   static inline ::UnityEngine::Color ConvertLinearToActiveColorSpace(::UnityEngine::Color color);
 
-  /// @brief Method ConvertSRGBToActiveColorSpace, addr 0x6c1b214, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method ConvertSRGBToActiveColorSpace, addr 0x6c0248c, size 0xd4, virtual false, abstract: false, final false
   static inline ::UnityEngine::Color ConvertSRGBToActiveColorSpace(::UnityEngine::Color color);
 
-  /// @brief Method CreateCubeMesh, addr 0x6c1bacc, size 0x3b0, virtual false, abstract: false, final false
+  /// @brief Method CreateCubeMesh, addr 0x6c02d44, size 0x3b0, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Mesh> CreateCubeMesh(::UnityEngine::Vector3 min, ::UnityEngine::Vector3 max);
 
-  /// @brief Method CreateEngineMaterial, addr 0x6c1b548, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method CreateEngineMaterial, addr 0x6c027c0, size 0x108, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Material> CreateEngineMaterial(::UnityEngine::Shader* shader);
 
-  /// @brief Method CreateEngineMaterial, addr 0x6c1b3bc, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method CreateEngineMaterial, addr 0x6c02634, size 0x18c, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Material> CreateEngineMaterial(::StringW shaderPath);
 
-  /// @brief Method Destroy, addr 0x6c1b7f8, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method Destroy, addr 0x6c02a70, size 0x8c, virtual false, abstract: false, final false
   static inline void Destroy(::UnityEngine::Object* obj);
 
-  /// @brief Method DivRoundUp, addr 0x6c1c294, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method DivRoundUp, addr 0x6c0350c, size 0x10, virtual false, abstract: false, final false
   static inline int32_t DivRoundUp(int32_t value, int32_t divisor);
 
-  /// @brief Method DrawFullScreen, addr 0x6c1af8c, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method DrawFullScreen, addr 0x6c02204, size 0xec, virtual false, abstract: false, final false
   static inline void DrawFullScreen(::UnityEngine::Rendering::CommandBuffer* commandBuffer, ::UnityEngine::Material* material, ::UnityEngine::Rendering::RenderTargetIdentifier colorBuffer,
                                     ::UnityEngine::Rendering::RenderTargetIdentifier depthStencilBuffer, ::UnityEngine::MaterialPropertyBlock* properties, int32_t shaderPassId);
 
-  /// @brief Method DrawFullScreen, addr 0x6c1aeb4, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method DrawFullScreen, addr 0x6c0212c, size 0xd8, virtual false, abstract: false, final false
   static inline void DrawFullScreen(::UnityEngine::Rendering::CommandBuffer* commandBuffer, ::UnityEngine::Material* material, ::UnityEngine::Rendering::RenderTargetIdentifier colorBuffer,
                                     ::UnityEngine::MaterialPropertyBlock* properties, int32_t shaderPassId);
 
-  /// @brief Method DrawFullScreen, addr 0x6c1b078, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method DrawFullScreen, addr 0x6c022f0, size 0xe0, virtual false, abstract: false, final false
   static inline void DrawFullScreen(::UnityEngine::Rendering::CommandBuffer* commandBuffer, ::UnityEngine::Material* material, ::ArrayW<::UnityEngine::Rendering::RenderTargetIdentifier> colorBuffers,
                                     ::UnityEngine::Rendering::RenderTargetIdentifier depthStencilBuffer, ::UnityEngine::MaterialPropertyBlock* properties, int32_t shaderPassId);
 
-  /// @brief Method DrawFullScreen, addr 0x6c1b158, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method DrawFullScreen, addr 0x6c023d0, size 0xbc, virtual false, abstract: false, final false
   static inline void DrawFullScreen(::UnityEngine::Rendering::CommandBuffer* commandBuffer, ::UnityEngine::Material* material, ::ArrayW<::UnityEngine::Rendering::RenderTargetIdentifier> colorBuffers,
                                     ::UnityEngine::MaterialPropertyBlock* properties, int32_t shaderPassId);
 
-  /// @brief Method DrawFullScreen, addr 0x6c1ad78, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method DrawFullScreen, addr 0x6c01ff0, size 0xb0, virtual false, abstract: false, final false
   static inline void DrawFullScreen(::UnityEngine::Rendering::CommandBuffer* commandBuffer, ::UnityEngine::Material* material, ::UnityEngine::MaterialPropertyBlock* properties, int32_t shaderPassId);
 
-  /// @brief Method DrawFullScreen, addr 0x6c1ae28, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method DrawFullScreen, addr 0x6c020a0, size 0x8c, virtual false, abstract: false, final false
   static inline void DrawFullScreen(::UnityEngine::Rendering::RasterCommandBuffer* commandBuffer, ::UnityEngine::Material* material, ::UnityEngine::MaterialPropertyBlock* properties,
                                     int32_t shaderPassId);
 
-  /// @brief Method DrawRendererList, addr 0x6c1beec, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method DrawRendererList, addr 0x6c03164, size 0x34, virtual false, abstract: false, final false
   static inline void DrawRendererList(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::RendererList rendererList);
 
-  /// @brief Method DrawRendererList, addr 0x6c1bf20, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method DrawRendererList, addr 0x6c03198, size 0xe4, virtual false, abstract: false, final false
   static inline void DrawRendererList(::UnityEngine::Rendering::IRasterCommandBuffer* cmd, ::UnityEngine::Rendering::RendererList rendererList);
 
   /// [Obsolete("Use DrawRendererList(CommandBuffer cmd, UnityEngine.Rendering.RendererList rendererList) instead. #from(6000.3) (UnityUpgradable) -> !0")]
-  /// @brief Method DrawRendererList, addr 0x6c1beb4, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method DrawRendererList, addr 0x6c0312c, size 0x38, virtual false, abstract: false, final false
   static inline void DrawRendererList(::UnityEngine::Rendering::ScriptableRenderContext renderContext, ::UnityEngine::Rendering::CommandBuffer* cmd,
                                       ::UnityEngine::Rendering::RendererList rendererList);
 
-  /// @brief Method FixupDepthSlice, addr 0x6c182e4, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method FixupDepthSlice, addr 0x6bff55c, size 0x44, virtual false, abstract: false, final false
   static inline int32_t FixupDepthSlice(int32_t depthSlice, ::UnityEngine::Rendering::RTHandle* buffer);
 
-  /// @brief Method FixupDepthSlice, addr 0x6c18328, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method FixupDepthSlice, addr 0x6bff5a0, size 0x14, virtual false, abstract: false, final false
   static inline int32_t FixupDepthSlice(int32_t depthSlice, ::UnityEngine::CubemapFace cubemapFace);
 
-  /// @brief Method GetAllAssemblyTypes, addr 0x6c1b884, size 0x230, virtual false, abstract: false, final false
+  /// @brief Method GetAllAssemblyTypes, addr 0x6c02afc, size 0x230, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::IEnumerable_1<::System::Type*>* GetAllAssemblyTypes();
 
   /// @brief Method GetAllTypesDerivedFrom, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> static inline ::System::Collections::Generic::IEnumerable_1<::System::Type*>* GetAllTypesDerivedFrom();
 
-  /// @brief Method GetCorePath, addr 0x6c1c2a4, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetCorePath, addr 0x6c0351c, size 0x44, virtual false, abstract: false, final false
   static inline ::StringW GetCorePath();
 
-  /// @brief Method GetDefaultDepthBufferBits, addr 0x6c1c5ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultDepthBufferBits, addr 0x6c03824, size 0x8, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::DepthBits GetDefaultDepthBufferBits();
 
-  /// @brief Method GetDefaultDepthOnlyFormat, addr 0x6c1c550, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultDepthOnlyFormat, addr 0x6c037c8, size 0x5c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Experimental::Rendering::GraphicsFormat GetDefaultDepthOnlyFormat();
 
-  /// @brief Method GetDefaultDepthStencilFormat, addr 0x6c1c548, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultDepthStencilFormat, addr 0x6c037c0, size 0x8, virtual false, abstract: false, final false
   static inline ::UnityEngine::Experimental::Rendering::GraphicsFormat GetDefaultDepthStencilFormat();
 
   /// @brief Method GetLastEnumValue, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> static inline T GetLastEnumValue();
 
-  /// @brief Method GetMipCount, addr 0x6c1c1cc, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method GetMipCount, addr 0x6c03444, size 0xc8, virtual false, abstract: false, final false
   static inline int32_t GetMipCount(float_t size);
 
-  /// @brief Method GetMipCount, addr 0x6c1c100, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method GetMipCount, addr 0x6c03378, size 0xcc, virtual false, abstract: false, final false
   static inline int32_t GetMipCount(int32_t size);
 
-  /// @brief Method GetRenderTargetAutoName, addr 0x6c1a040, size 0x3a4, virtual false, abstract: false, final false
+  /// @brief Method GetRenderTargetAutoName, addr 0x6c012b8, size 0x3a4, virtual false, abstract: false, final false
   static inline ::StringW GetRenderTargetAutoName(int32_t width, int32_t height, int32_t depth, ::StringW format, ::UnityEngine::Rendering::TextureDimension dim, ::StringW name, bool mips,
                                                   bool enableMSAA, ::UnityEngine::Rendering::MSAASamples msaaSamples, bool dynamicRes, bool dynamicResExplicit);
 
-  /// @brief Method GetRenderTargetAutoName, addr 0x6c1a4e8, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method GetRenderTargetAutoName, addr 0x6c01760, size 0x118, virtual false, abstract: false, final false
   static inline ::StringW GetRenderTargetAutoName(int32_t width, int32_t height, int32_t depth, ::UnityEngine::Experimental::Rendering::GraphicsFormat format,
                                                   ::UnityEngine::Rendering::TextureDimension dim, ::StringW name, bool mips, bool enableMSAA, ::UnityEngine::Rendering::MSAASamples msaaSamples,
                                                   bool dynamicRes, bool dynamicResExplicit);
 
-  /// @brief Method GetRenderTargetAutoName, addr 0x6c1a3e4, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method GetRenderTargetAutoName, addr 0x6c0165c, size 0x104, virtual false, abstract: false, final false
   static inline ::StringW GetRenderTargetAutoName(int32_t width, int32_t height, int32_t depth, ::UnityEngine::Experimental::Rendering::GraphicsFormat format, ::StringW name, bool mips,
                                                   bool enableMSAA, ::UnityEngine::Rendering::MSAASamples msaaSamples);
 
-  /// @brief Method GetRenderTargetAutoName, addr 0x6c19f3c, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method GetRenderTargetAutoName, addr 0x6c011b4, size 0x104, virtual false, abstract: false, final false
   static inline ::StringW GetRenderTargetAutoName(int32_t width, int32_t height, int32_t depth, ::UnityEngine::RenderTextureFormat format, ::StringW name, bool mips, bool enableMSAA,
                                                   ::UnityEngine::Rendering::MSAASamples msaaSamples);
 
-  /// @brief Method GetTextureAutoName, addr 0x6c1a6e8, size 0x3ec, virtual false, abstract: false, final false
+  /// @brief Method GetTextureAutoName, addr 0x6c01960, size 0x3ec, virtual false, abstract: false, final false
   static inline ::StringW GetTextureAutoName(int32_t width, int32_t height, ::StringW format, ::UnityEngine::Rendering::TextureDimension dim, ::StringW name, bool mips, int32_t depth);
 
-  /// @brief Method GetTextureAutoName, addr 0x6c1aad4, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method GetTextureAutoName, addr 0x6c01d4c, size 0xe8, virtual false, abstract: false, final false
   static inline ::StringW GetTextureAutoName(int32_t width, int32_t height, ::UnityEngine::Experimental::Rendering::GraphicsFormat format, ::UnityEngine::Rendering::TextureDimension dim,
                                              ::StringW name, bool mips, int32_t depth);
 
-  /// @brief Method GetTextureAutoName, addr 0x6c1a600, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method GetTextureAutoName, addr 0x6c01878, size 0xe8, virtual false, abstract: false, final false
   static inline ::StringW GetTextureAutoName(int32_t width, int32_t height, ::UnityEngine::TextureFormat format, ::UnityEngine::Rendering::TextureDimension dim, ::StringW name, bool mips,
                                              int32_t depth);
 
-  /// @brief Method GetTextureHash, addr 0x6c1c004, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method GetTextureHash, addr 0x6c0327c, size 0xd0, virtual false, abstract: false, final false
   static inline int32_t GetTextureHash(::UnityEngine::Texture* texture);
 
   /// @brief Method HasFlag, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -448,194 +448,194 @@ public:
     requires(::cordl_internals::type_constraint<T, ::System::IConvertible*>)
   static inline bool HasFlag(T mask, T flag);
 
-  /// @brief Method IsLightOverlapDebugEnabled, addr 0x6c1be94, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method IsLightOverlapDebugEnabled, addr 0x6c0310c, size 0x8, virtual false, abstract: false, final false
   static inline bool IsLightOverlapDebugEnabled(::UnityEngine::Camera* camera);
 
-  /// @brief Method IsSceneFilteringEnabled, addr 0x6c1bea4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method IsSceneFilteringEnabled, addr 0x6c0311c, size 0x8, virtual false, abstract: false, final false
   static inline bool IsSceneFilteringEnabled();
 
-  /// @brief Method IsSceneLightingDisabled, addr 0x6c1be8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method IsSceneLightingDisabled, addr 0x6c03104, size 0x8, virtual false, abstract: false, final false
   static inline bool IsSceneLightingDisabled(::UnityEngine::Camera* camera);
 
-  /// @brief Method IsSceneViewFogEnabled, addr 0x6c1be9c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method IsSceneViewFogEnabled, addr 0x6c03114, size 0x8, virtual false, abstract: false, final false
   static inline bool IsSceneViewFogEnabled(::UnityEngine::Camera* camera);
 
-  /// @brief Method IsSceneViewPrefabStageContextHidden, addr 0x6c1beac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method IsSceneViewPrefabStageContextHidden, addr 0x6c03124, size 0x8, virtual false, abstract: false, final false
   static inline bool IsSceneViewPrefabStageContextHidden();
 
-  /// @brief Method IsScreenFullyCoveredByCameras, addr 0x6c1c5b4, size 0x578, virtual false, abstract: false, final false
+  /// @brief Method IsScreenFullyCoveredByCameras, addr 0x6c0382c, size 0x578, virtual false, abstract: false, final false
   static inline bool IsScreenFullyCoveredByCameras(::System::Collections::Generic::List_1<::UnityW<::UnityEngine::Camera>>* cameras);
 
-  /// @brief Method PreviousPowerOfTwo, addr 0x6c1c0d4, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method PreviousPowerOfTwo, addr 0x6c0334c, size 0x2c, virtual false, abstract: false, final false
   static inline int32_t PreviousPowerOfTwo(int32_t size);
 
-  /// @brief Method SafeRelease, addr 0x6c1bac0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method SafeRelease, addr 0x6c02d38, size 0xc, virtual false, abstract: false, final false
   static inline void SafeRelease(::UnityEngine::ComputeBuffer* buffer);
 
-  /// @brief Method SafeRelease, addr 0x6c1bab4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method SafeRelease, addr 0x6c02d2c, size 0xc, virtual false, abstract: false, final false
   static inline void SafeRelease(::UnityEngine::GraphicsBuffer* buffer);
 
-  /// @brief Method SetKeyword, addr 0x6c1b70c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method SetKeyword, addr 0x6c02984, size 0x3c, virtual false, abstract: false, final false
   static inline void SetKeyword(::UnityEngine::Rendering::BaseCommandBuffer* cmd, ::StringW keyword, bool state);
 
-  /// @brief Method SetKeyword, addr 0x6c1b67c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method SetKeyword, addr 0x6c028f4, size 0x90, virtual false, abstract: false, final false
   static inline void SetKeyword(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::ComputeShader* cs, ::StringW keyword, bool state);
 
-  /// @brief Method SetKeyword, addr 0x6c1b650, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method SetKeyword, addr 0x6c028c8, size 0x2c, virtual false, abstract: false, final false
   static inline void SetKeyword(::UnityEngine::Rendering::CommandBuffer* cmd, ::StringW keyword, bool state);
 
-  /// @brief Method SetKeyword, addr 0x6c1b7cc, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method SetKeyword, addr 0x6c02a44, size 0x2c, virtual false, abstract: false, final false
   static inline void SetKeyword(::UnityEngine::ComputeShader* cs, ::StringW keyword, bool state);
 
-  /// @brief Method SetKeyword, addr 0x6c1b748, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method SetKeyword, addr 0x6c029c0, size 0x2c, virtual false, abstract: false, final false
   static inline void SetKeyword(::UnityEngine::Material* material, ::StringW keyword, bool state);
 
-  /// @brief Method SetKeyword, addr 0x6c1b774, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method SetKeyword, addr 0x6c029ec, size 0x58, virtual false, abstract: false, final false
   static inline void SetKeyword(::UnityEngine::Material* material, ::UnityEngine::Rendering::LocalKeyword keyword, bool state);
 
-  /// @brief Method SetRenderTarget, addr 0x6c194f4, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6c0076c, size 0x10c, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::RTHandle* buffer, ::UnityEngine::Rendering::ClearFlag clearFlag,
                                      ::UnityEngine::Color clearColor, int32_t miplevel, ::UnityEngine::CubemapFace cubemapFace, int32_t depthSlice);
 
-  /// @brief Method SetRenderTarget, addr 0x6c196d4, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6c0094c, size 0xa8, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::RTHandle* buffer, ::UnityEngine::Rendering::ClearFlag clearFlag, int32_t miplevel,
                                      ::UnityEngine::CubemapFace cubemapFace, int32_t depthSlice);
 
-  /// @brief Method SetRenderTarget, addr 0x6c19a08, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6c00c80, size 0x110, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::RTHandle* buffer, ::UnityEngine::Rendering::RenderBufferLoadAction loadAction,
                                      ::UnityEngine::Rendering::RenderBufferStoreAction storeAction, ::UnityEngine::Rendering::ClearFlag clearFlag, ::UnityEngine::Color clearColor, int32_t miplevel,
                                      ::UnityEngine::CubemapFace cubemapFace, int32_t depthSlice);
 
-  /// @brief Method SetRenderTarget, addr 0x6c1833c, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6bff5b4, size 0x100, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::RenderTargetIdentifier buffer, ::UnityEngine::Rendering::ClearFlag clearFlag,
                                      ::UnityEngine::Color clearColor, int32_t miplevel, ::UnityEngine::CubemapFace cubemapFace, int32_t depthSlice);
 
-  /// @brief Method SetRenderTarget, addr 0x6c1843c, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6bff6b4, size 0xc4, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::RenderTargetIdentifier buffer, ::UnityEngine::Rendering::ClearFlag clearFlag,
                                      int32_t miplevel, ::UnityEngine::CubemapFace cubemapFace, int32_t depthSlice);
 
-  /// @brief Method SetRenderTarget, addr 0x6c191ec, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6c00464, size 0xfc, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::RenderTargetIdentifier buffer,
                                      ::UnityEngine::Rendering::RenderBufferLoadAction colorLoadAction, ::UnityEngine::Rendering::RenderBufferStoreAction colorStoreAction,
                                      ::UnityEngine::Rendering::RenderBufferLoadAction depthLoadAction, ::UnityEngine::Rendering::RenderBufferStoreAction depthStoreAction,
                                      ::UnityEngine::Rendering::ClearFlag clearFlag, ::UnityEngine::Color clearColor);
 
-  /// @brief Method SetRenderTarget, addr 0x6c18d50, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6bfffc8, size 0xb4, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::RenderTargetIdentifier buffer, ::UnityEngine::Rendering::RenderBufferLoadAction loadAction,
                                      ::UnityEngine::Rendering::RenderBufferStoreAction storeAction, ::UnityEngine::Rendering::ClearFlag clearFlag);
 
-  /// @brief Method SetRenderTarget, addr 0x6c18a00, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6bffc78, size 0xe4, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::RenderTargetIdentifier buffer, ::UnityEngine::Rendering::RenderBufferLoadAction loadAction,
                                      ::UnityEngine::Rendering::RenderBufferStoreAction storeAction, ::UnityEngine::Rendering::ClearFlag clearFlag, ::UnityEngine::Color clearColor);
 
-  /// @brief Method SetRenderTarget, addr 0x6c18c00, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6bffe78, size 0x150, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::RenderTargetIdentifier buffer, ::UnityEngine::Rendering::RenderBufferLoadAction loadAction,
                                      ::UnityEngine::Rendering::RenderBufferStoreAction storeAction, ::UnityEngine::Rendering::ClearFlag clearFlag, ::UnityEngine::Color clearColor, int32_t miplevel,
                                      ::UnityEngine::CubemapFace cubemapFace, int32_t depthSlice);
 
-  /// @brief Method SetRenderTarget, addr 0x6c18ae4, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6bffd5c, size 0x11c, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::RenderTargetIdentifier buffer, ::UnityEngine::Rendering::RenderBufferLoadAction loadAction,
                                      ::UnityEngine::Rendering::RenderBufferStoreAction storeAction, int32_t miplevel, ::UnityEngine::CubemapFace cubemapFace, int32_t depthSlice);
 
-  /// @brief Method SetRenderTarget, addr 0x6c19b18, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6c00d90, size 0x18c, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::RTHandle* colorBuffer, ::UnityEngine::Rendering::RenderBufferLoadAction colorLoadAction,
                                      ::UnityEngine::Rendering::RenderBufferStoreAction colorStoreAction, ::UnityEngine::Rendering::RTHandle* depthBuffer,
                                      ::UnityEngine::Rendering::RenderBufferLoadAction depthLoadAction, ::UnityEngine::Rendering::RenderBufferStoreAction depthStoreAction,
                                      ::UnityEngine::Rendering::ClearFlag clearFlag, ::UnityEngine::Color clearColor, int32_t miplevel, ::UnityEngine::CubemapFace cubemapFace, int32_t depthSlice);
 
-  /// @brief Method SetRenderTarget, addr 0x6c19828, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6c00aa0, size 0x130, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::RTHandle* colorBuffer, ::UnityEngine::Rendering::RTHandle* depthBuffer,
                                      ::UnityEngine::Rendering::ClearFlag clearFlag, ::UnityEngine::Color clearColor, int32_t miplevel, ::UnityEngine::CubemapFace cubemapFace, int32_t depthSlice);
 
-  /// @brief Method SetRenderTarget, addr 0x6c19958, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6c00bd0, size 0xb0, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::RTHandle* colorBuffer, ::UnityEngine::Rendering::RTHandle* depthBuffer,
                                      ::UnityEngine::Rendering::ClearFlag clearFlag, int32_t miplevel, ::UnityEngine::CubemapFace cubemapFace, int32_t depthSlice);
 
-  /// @brief Method SetRenderTarget, addr 0x6c1977c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6c009f4, size 0xac, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::RTHandle* colorBuffer, ::UnityEngine::Rendering::RTHandle* depthBuffer, int32_t miplevel,
                                      ::UnityEngine::CubemapFace cubemapFace, int32_t depthSlice);
 
-  /// @brief Method SetRenderTarget, addr 0x6c192e8, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6c00560, size 0xec, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::RenderTargetIdentifier colorBuffer,
                                      ::UnityEngine::Rendering::RenderBufferLoadAction colorLoadAction, ::UnityEngine::Rendering::RenderBufferStoreAction colorStoreAction,
                                      ::UnityEngine::Rendering::RenderTargetIdentifier depthBuffer, ::UnityEngine::Rendering::RenderBufferLoadAction depthLoadAction,
                                      ::UnityEngine::Rendering::RenderBufferStoreAction depthStoreAction, ::UnityEngine::Rendering::ClearFlag clearFlag);
 
-  /// @brief Method SetRenderTarget, addr 0x6c18e04, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6c0007c, size 0x11c, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::RenderTargetIdentifier colorBuffer,
                                      ::UnityEngine::Rendering::RenderBufferLoadAction colorLoadAction, ::UnityEngine::Rendering::RenderBufferStoreAction colorStoreAction,
                                      ::UnityEngine::Rendering::RenderTargetIdentifier depthBuffer, ::UnityEngine::Rendering::RenderBufferLoadAction depthLoadAction,
                                      ::UnityEngine::Rendering::RenderBufferStoreAction depthStoreAction, ::UnityEngine::Rendering::ClearFlag clearFlag, ::UnityEngine::Color clearColor);
 
-  /// @brief Method SetRenderTarget, addr 0x6c19074, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6c002ec, size 0x178, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::RenderTargetIdentifier colorBuffer,
                                      ::UnityEngine::Rendering::RenderBufferLoadAction colorLoadAction, ::UnityEngine::Rendering::RenderBufferStoreAction colorStoreAction,
                                      ::UnityEngine::Rendering::RenderTargetIdentifier depthBuffer, ::UnityEngine::Rendering::RenderBufferLoadAction depthLoadAction,
                                      ::UnityEngine::Rendering::RenderBufferStoreAction depthStoreAction, ::UnityEngine::Rendering::ClearFlag clearFlag, ::UnityEngine::Color clearColor,
                                      int32_t miplevel, ::UnityEngine::CubemapFace cubemapFace, int32_t depthSlice);
 
-  /// @brief Method SetRenderTarget, addr 0x6c18f20, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6c00198, size 0x154, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::RenderTargetIdentifier colorBuffer,
                                      ::UnityEngine::Rendering::RenderBufferLoadAction colorLoadAction, ::UnityEngine::Rendering::RenderBufferStoreAction colorStoreAction,
                                      ::UnityEngine::Rendering::RenderTargetIdentifier depthBuffer, ::UnityEngine::Rendering::RenderBufferLoadAction depthLoadAction,
                                      ::UnityEngine::Rendering::RenderBufferStoreAction depthStoreAction, int32_t miplevel, ::UnityEngine::CubemapFace cubemapFace, int32_t depthSlice);
 
-  /// @brief Method SetRenderTarget, addr 0x6c185d8, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6bff850, size 0x118, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::RenderTargetIdentifier colorBuffer,
                                      ::UnityEngine::Rendering::RenderTargetIdentifier depthBuffer, ::UnityEngine::Rendering::ClearFlag clearFlag, ::UnityEngine::Color clearColor, int32_t miplevel,
                                      ::UnityEngine::CubemapFace cubemapFace, int32_t depthSlice);
 
-  /// @brief Method SetRenderTarget, addr 0x6c186f0, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6bff968, size 0xdc, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::RenderTargetIdentifier colorBuffer,
                                      ::UnityEngine::Rendering::RenderTargetIdentifier depthBuffer, ::UnityEngine::Rendering::ClearFlag clearFlag, int32_t miplevel,
                                      ::UnityEngine::CubemapFace cubemapFace, int32_t depthSlice);
 
-  /// @brief Method SetRenderTarget, addr 0x6c18500, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6bff778, size 0xd8, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::RenderTargetIdentifier colorBuffer,
                                      ::UnityEngine::Rendering::RenderTargetIdentifier depthBuffer, int32_t miplevel, ::UnityEngine::CubemapFace cubemapFace, int32_t depthSlice);
 
-  /// @brief Method SetRenderTarget, addr 0x6c19cd4, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6c00f4c, size 0xb4, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::ArrayW<::UnityEngine::Rendering::RenderTargetIdentifier> colorBuffers,
                                      ::UnityEngine::Rendering::RTHandle* depthBuffer);
 
-  /// @brief Method SetRenderTarget, addr 0x6c19d88, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6c01000, size 0xc0, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::ArrayW<::UnityEngine::Rendering::RenderTargetIdentifier> colorBuffers,
                                      ::UnityEngine::Rendering::RTHandle* depthBuffer, ::UnityEngine::Rendering::ClearFlag clearFlag);
 
-  /// @brief Method SetRenderTarget, addr 0x6c19e48, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6c010c0, size 0xf4, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::ArrayW<::UnityEngine::Rendering::RenderTargetIdentifier> colorBuffers,
                                      ::UnityEngine::Rendering::RTHandle* depthBuffer, ::UnityEngine::Rendering::ClearFlag clearFlag, ::UnityEngine::Color clearColor);
 
-  /// @brief Method SetRenderTarget, addr 0x6c187cc, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6bffa44, size 0xa0, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::ArrayW<::UnityEngine::Rendering::RenderTargetIdentifier> colorBuffers,
                                      ::UnityEngine::Rendering::RenderTargetIdentifier depthBuffer);
 
-  /// @brief Method SetRenderTarget, addr 0x6c18954, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6bffbcc, size 0xac, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::ArrayW<::UnityEngine::Rendering::RenderTargetIdentifier> colorBuffers,
                                      ::UnityEngine::Rendering::RenderTargetIdentifier depthBuffer, ::UnityEngine::Rendering::ClearFlag clearFlag);
 
-  /// @brief Method SetRenderTarget, addr 0x6c1886c, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6bffae4, size 0xe8, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::CommandBuffer* cmd, ::ArrayW<::UnityEngine::Rendering::RenderTargetIdentifier> colorBuffers,
                                      ::UnityEngine::Rendering::RenderTargetIdentifier depthBuffer, ::UnityEngine::Rendering::ClearFlag clearFlag, ::UnityEngine::Color clearColor);
 
-  /// @brief Method SetRenderTarget, addr 0x6c19600, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method SetRenderTarget, addr 0x6c00878, size 0xd4, virtual false, abstract: false, final false
   static inline void SetRenderTarget(::UnityEngine::Rendering::ComputeCommandBuffer* cmd, ::UnityEngine::Rendering::RTHandle* buffer, ::UnityEngine::Rendering::ClearFlag clearFlag,
                                      ::UnityEngine::Color clearColor, int32_t miplevel, ::UnityEngine::CubemapFace cubemapFace, int32_t depthSlice);
 
-  /// @brief Method SetShadingRateCombiner, addr 0x6c19cb4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method SetShadingRateCombiner, addr 0x6c00f2c, size 0x10, virtual false, abstract: false, final false
   static inline void SetShadingRateCombiner(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::ShadingRateCombinerStage stage,
                                             ::UnityEngine::Rendering::ShadingRateCombiner combiner);
 
-  /// @brief Method SetShadingRateFragmentSize, addr 0x6c19ca4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method SetShadingRateFragmentSize, addr 0x6c00f1c, size 0x10, virtual false, abstract: false, final false
   static inline void SetShadingRateFragmentSize(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::ShadingRateFragmentSize baseShadingRateFragmentSize);
 
-  /// @brief Method SetShadingRateImage, addr 0x6c19cc4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method SetShadingRateImage, addr 0x6c00f3c, size 0x10, virtual false, abstract: false, final false
   static inline void SetShadingRateImage(::UnityEngine::Rendering::CommandBuffer* cmd, /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderTargetIdentifier const> shadingRateImage);
 
-  /// @brief Method SetViewport, addr 0x6c1947c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method SetViewport, addr 0x6c006f4, size 0x78, virtual false, abstract: false, final false
   static inline void SetViewport(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::RTHandle* target);
 
-  /// @brief Method SetViewportAndClear, addr 0x6c193d4, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method SetViewportAndClear, addr 0x6c0064c, size 0xa8, virtual false, abstract: false, final false
   static inline void SetViewportAndClear(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::RTHandle* buffer, ::UnityEngine::Rendering::ClearFlag clearFlag,
                                          ::UnityEngine::Color clearColor);
 
@@ -664,28 +664,28 @@ public:
 
   static inline ::ArrayW<::UnityEngine::Vector3> getStaticF_upVectorList();
 
-  /// @brief Method get_blackCubeTexture, addr 0x6c17648, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method get_blackCubeTexture, addr 0x6bfe8c0, size 0x190, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Cubemap> get_blackCubeTexture();
 
-  /// @brief Method get_blackVolumeTexture, addr 0x6c17f3c, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method get_blackVolumeTexture, addr 0x6bff1b4, size 0x190, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Texture3D> get_blackVolumeTexture();
 
-  /// @brief Method get_emptyBuffer, addr 0x6c17e14, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method get_emptyBuffer, addr 0x6bff08c, size 0x128, virtual false, abstract: false, final false
   static inline ::UnityEngine::GraphicsBuffer* get_emptyBuffer();
 
-  /// @brief Method get_emptyUAV, addr 0x6c17cd8, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method get_emptyUAV, addr 0x6bfef50, size 0x13c, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::RenderTexture> get_emptyUAV();
 
-  /// @brief Method get_magentaCubeTexture, addr 0x6c177d8, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method get_magentaCubeTexture, addr 0x6bfea50, size 0x190, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Cubemap> get_magentaCubeTexture();
 
-  /// @brief Method get_magentaCubeTextureArray, addr 0x6c17968, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method get_magentaCubeTextureArray, addr 0x6bfebe0, size 0x1e0, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::CubemapArray> get_magentaCubeTextureArray();
 
-  /// @brief Method get_whiteCubeTexture, addr 0x6c17b48, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method get_whiteCubeTexture, addr 0x6bfedc0, size 0x190, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Cubemap> get_whiteCubeTexture();
 
-  /// @brief Method get_whiteVolumeTexture, addr 0x6c180cc, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method get_whiteVolumeTexture, addr 0x6bff344, size 0x18c, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Texture3D> get_whiteVolumeTexture();
 
   static inline void setStaticF_lookAtList(::ArrayW<::UnityEngine::Vector3> value);
@@ -725,7 +725,7 @@ public:
   CoreUtils(CoreUtils const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9161 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9159 };
 
   /// @brief Field assetCreateMenuPriority1 offset 0xffffffff size 0x4
   static constexpr int32_t assetCreateMenuPriority1{ static_cast<int32_t>(0xe6) };

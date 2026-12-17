@@ -10,7 +10,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Unity::Properties::ConverterKey::*)(::System::Type*, ::System::Type*)>(&::Unity::Properties::ConverterKey::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x704ba98;
+  constexpr static std::size_t addrs = 0x7032d1c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -23,7 +23,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::Unity::Properties::ConverterKey::*)()>(&::Unity::Properties::ConverterKey::ToString)> {
   constexpr static std::size_t size = 0xdc;
-  constexpr static std::size_t addrs = 0x704baa0;
+  constexpr static std::size_t addrs = 0x7032d24;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -36,7 +36,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::Unity::Properties::ConverterKey::*)(::System::Text::StringBuilder*)>(&::Unity::Properties::ConverterKey::PrintMembers)> {
   constexpr static std::size_t size = 0xd4;
-  constexpr static std::size_t addrs = 0x704bb7c;
+  constexpr static std::size_t addrs = 0x7032e00;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -49,7 +49,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::Unity::Properties::ConverterKey::*)()>(&::Unity::Properties::ConverterKey::GetHashCode)> {
   constexpr static std::size_t size = 0x94;
-  constexpr static std::size_t addrs = 0x704bc50;
+  constexpr static std::size_t addrs = 0x7032ed4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -62,7 +62,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::Unity::Properties::ConverterKey::*)(::System::Object*)>(&::Unity::Properties::ConverterKey::Equals)> {
   constexpr static std::size_t size = 0x80;
-  constexpr static std::size_t addrs = 0x704bce4;
+  constexpr static std::size_t addrs = 0x7032f68;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -75,7 +75,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::Unity::Properties::ConverterKey::*)(::Unity::Properties::ConverterKey)>(&::Unity::Properties::ConverterKey::Equals)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x704bd64;
+  constexpr static std::size_t addrs = 0x7032fe8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ResourceManagement/ResourceProviders/AssetBundleProvider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/ResourceManagement/ResourceProviders/zzzz__ResourceProviderBase_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(AssetBundleProvider)
 namespace System::Collections::Generic {
@@ -67,7 +67,7 @@ public:
 
   static inline ::UnityEngine::ResourceManagement::ResourceProviders::AssetBundleProvider___c__DisplayClass12_0* New_ctor();
 
-  /// @brief Method <Release>b__0, addr 0x6d827a0, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method <Release>b__0, addr 0x6d69a18, size 0x104, virtual false, abstract: false, final false
   inline void _Release_b__0(::UnityEngine::AsyncOperation* op);
 
   constexpr ::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation* const& __cordl_internal_get_location() const;
@@ -76,7 +76,7 @@ public:
 
   constexpr void __cordl_internal_set_location(::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation* value);
 
-  /// @brief Method .ctor, addr 0x6d82640, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d698b8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -94,7 +94,7 @@ public:
   AssetBundleProvider___c__DisplayClass12_0(AssetBundleProvider___c__DisplayClass12_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19227 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19225 };
 
   /// @brief Field location, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation* ___location;
@@ -121,48 +121,48 @@ public:
   __declspec(property(get = getStaticF_m_UnloadingBundles,
                       put = setStaticF_m_UnloadingBundles)) ::System::Collections::Generic::Dictionary_2<::StringW, ::UnityEngine::AssetBundleUnloadOperation*>* m_UnloadingBundles;
 
-  /// @brief Method CreateCacheKeyForLocation, addr 0x6d82658, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method CreateCacheKeyForLocation, addr 0x6d698d0, size 0x8c, virtual true, abstract: false, final false
   inline ::UnityEngine::ResourceManagement::Util::IOperationCacheKey*
   CreateCacheKeyForLocation(::UnityEngine::ResourceManagement::ResourceManager* rm, ::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation* location, ::System::Type* desiredType);
 
-  /// @brief Method GetDefaultType, addr 0x6d82270, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method GetDefaultType, addr 0x6d694e8, size 0x60, virtual true, abstract: false, final false
   inline ::System::Type* GetDefaultType(::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation* location);
 
   /// [RuntimeInitializeOnLoadMethod((UnityEngine.RuntimeInitializeLoadType)4)]
-  /// @brief Method Init, addr 0x6d81ce8, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x6d68f60, size 0xc4, virtual false, abstract: false, final false
   static inline void Init();
 
   static inline ::UnityEngine::ResourceManagement::ResourceProviders::AssetBundleProvider* New_ctor();
 
-  /// @brief Method Provide, addr 0x6d82088, size 0x1e8, virtual true, abstract: false, final false
+  /// @brief Method Provide, addr 0x6d69300, size 0x1e8, virtual true, abstract: false, final false
   inline void Provide(::UnityEngine::ResourceManagement::ResourceProviders::ProvideHandle providerInterface);
 
-  /// @brief Method Release, addr 0x6d822d0, size 0x370, virtual true, abstract: false, final false
+  /// @brief Method Release, addr 0x6d69548, size 0x370, virtual true, abstract: false, final false
   inline void Release(::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation* location, ::System::Object* asset);
 
-  /// @brief Method ShouldRetryDownloadError, addr 0x6d82644, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method ShouldRetryDownloadError, addr 0x6d698bc, size 0x14, virtual true, abstract: false, final false
   inline bool ShouldRetryDownloadError(::UnityEngine::ResourceManagement::Util::UnityWebRequestResult* uwrResult);
 
-  /// @brief Method WaitForAllUnloadingBundlesToComplete, addr 0x6d81f8c, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method WaitForAllUnloadingBundlesToComplete, addr 0x6d69204, size 0xfc, virtual false, abstract: false, final false
   static inline void WaitForAllUnloadingBundlesToComplete();
 
-  /// @brief Method .ctor, addr 0x6d826e4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d6995c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Collections::Generic::Dictionary_2<::StringW, ::UnityEngine::AssetBundleUnloadOperation*>* getStaticF_m_UnloadingBundles();
 
-  /// @brief Method get_AssetBundleCount, addr 0x6d81eec, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method get_AssetBundleCount, addr 0x6d69164, size 0xa0, virtual false, abstract: false, final false
   static inline int32_t get_AssetBundleCount();
 
-  /// @brief Method get_UnloadingAssetBundleCount, addr 0x6d81e68, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method get_UnloadingAssetBundleCount, addr 0x6d690e0, size 0x84, virtual false, abstract: false, final false
   static inline int32_t get_UnloadingAssetBundleCount();
 
-  /// @brief Method get_UnloadingBundles, addr 0x6d81dac, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_UnloadingBundles, addr 0x6d69024, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::Dictionary_2<::StringW, ::UnityEngine::AssetBundleUnloadOperation*>* get_UnloadingBundles();
 
   static inline void setStaticF_m_UnloadingBundles(::System::Collections::Generic::Dictionary_2<::StringW, ::UnityEngine::AssetBundleUnloadOperation*>* value);
 
-  /// @brief Method set_UnloadingBundles, addr 0x6d81e08, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method set_UnloadingBundles, addr 0x6d69080, size 0x60, virtual false, abstract: false, final false
   static inline void set_UnloadingBundles(::System::Collections::Generic::Dictionary_2<::StringW, ::UnityEngine::AssetBundleUnloadOperation*>* value);
 
 protected:
@@ -180,7 +180,7 @@ public:
   AssetBundleProvider(AssetBundleProvider const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19228 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19226 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

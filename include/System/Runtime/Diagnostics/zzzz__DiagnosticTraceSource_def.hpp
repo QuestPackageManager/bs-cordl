@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Diagnostics/DiagnosticTraceSource.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Diagnostics/zzzz__TraceSource_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DiagnosticTraceSource)
 // Forward declare root types
 namespace System::Runtime::Diagnostics {
@@ -22,7 +22,7 @@ public:
   // Declarations
   static inline ::System::Runtime::Diagnostics::DiagnosticTraceSource* New_ctor(::StringW name);
 
-  /// @brief Method .ctor, addr 0x65f1a8c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65d8d04, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::StringW name);
 
 protected:
@@ -40,7 +40,7 @@ public:
   DiagnosticTraceSource(DiagnosticTraceSource const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22102 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22018 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

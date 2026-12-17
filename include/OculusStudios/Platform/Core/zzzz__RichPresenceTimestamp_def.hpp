@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "OculusStudios/Platform/Core/RichPresenceTimestamp.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "OculusStudios/Platform/Core/zzzz__RichPresenceTimestampType_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(RichPresenceTimestamp)
 namespace OculusStudios::Platform::Core {
@@ -31,15 +31,15 @@ public:
 
   __declspec(property(get = get_type)) ::OculusStudios::Platform::Core::RichPresenceTimestampType type;
 
-  /// @brief Method .ctor, addr 0x63869f8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x636dc64, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW timestamp, ::OculusStudios::Platform::Core::RichPresenceTimestampType type);
 
   /// [CompilerGenerated]
-  /// @brief Method get_timestamp, addr 0x63869e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_timestamp, addr 0x636dc54, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_timestamp();
 
   /// [CompilerGenerated]
-  /// @brief Method get_type, addr 0x63869f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_type, addr 0x636dc5c, size 0x8, virtual false, abstract: false, final false
   inline ::OculusStudios::Platform::Core::RichPresenceTimestampType get_type();
 
   // Ctor Parameters []
@@ -51,7 +51,7 @@ public:
   constexpr RichPresenceTimestamp(::StringW _timestamp_k__BackingField, ::OculusStudios::Platform::Core::RichPresenceTimestampType _type_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23304 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23220 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

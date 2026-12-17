@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlSchemaXPath.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__XmlSchemaAnnotated_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlSchemaXPath)
 // Forward declare root types
 namespace System::Xml::Schema {
@@ -35,13 +35,13 @@ public:
 
   constexpr void __cordl_internal_set_xpath(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6696888, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x667db00, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_XPath, addr 0x6696878, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_XPath, addr 0x667daf0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_XPath();
 
-  /// @brief Method set_XPath, addr 0x6696880, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_XPath, addr 0x667daf8, size 0x8, virtual false, abstract: false, final false
   inline void set_XPath(::StringW value);
 
 protected:
@@ -59,7 +59,7 @@ public:
   XmlSchemaXPath(XmlSchemaXPath const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11760 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11758 };
 
   /// @brief Field xpath, offset: 0x50, size: 0x8, def value: None
   ::StringW ___xpath;

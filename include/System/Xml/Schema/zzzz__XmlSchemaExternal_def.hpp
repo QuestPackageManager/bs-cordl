@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlSchemaExternal.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__Compositor_def.hpp"
 #include "System/Xml/Schema/zzzz__XmlSchemaObject_def.hpp"
 #include "System/Xml/zzzz__XmlAttribute_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlSchemaExternal)
 namespace System::Xml::Schema {
 struct Compositor;
@@ -72,7 +72,7 @@ public:
 
   static inline ::System::Xml::Schema::XmlSchemaExternal* New_ctor();
 
-  /// @brief Method SetUnhandledAttributes, addr 0x6696454, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method SetUnhandledAttributes, addr 0x667d6cc, size 0x8, virtual true, abstract: false, final false
   inline void SetUnhandledAttributes(::ArrayW<::System::Xml::XmlAttribute*> moreAttributes);
 
   constexpr ::System::Uri* const& __cordl_internal_get_baseUri() const;
@@ -111,43 +111,43 @@ public:
 
   constexpr void __cordl_internal_set_schema(::System::Xml::Schema::XmlSchema* value);
 
-  /// @brief Method .ctor, addr 0x669646c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x667d6e4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_BaseUri, addr 0x6696434, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BaseUri, addr 0x667d6ac, size 0x8, virtual false, abstract: false, final false
   inline ::System::Uri* get_BaseUri();
 
-  /// @brief Method get_Compositor, addr 0x669645c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Compositor, addr 0x667d6d4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::Compositor get_Compositor();
 
-  /// @brief Method get_Id, addr 0x6696424, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Id, addr 0x667d69c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Id();
 
-  /// @brief Method get_IdAttribute, addr 0x6696444, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IdAttribute, addr 0x667d6bc, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_IdAttribute();
 
-  /// @brief Method get_Schema, addr 0x6696414, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Schema, addr 0x667d68c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchema* get_Schema();
 
-  /// @brief Method get_SchemaLocation, addr 0x6696404, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SchemaLocation, addr 0x667d67c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_SchemaLocation();
 
-  /// @brief Method set_BaseUri, addr 0x669643c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_BaseUri, addr 0x667d6b4, size 0x8, virtual false, abstract: false, final false
   inline void set_BaseUri(::System::Uri* value);
 
-  /// @brief Method set_Compositor, addr 0x6696464, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Compositor, addr 0x667d6dc, size 0x8, virtual false, abstract: false, final false
   inline void set_Compositor(::System::Xml::Schema::Compositor value);
 
-  /// @brief Method set_Id, addr 0x669642c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Id, addr 0x667d6a4, size 0x8, virtual false, abstract: false, final false
   inline void set_Id(::StringW value);
 
-  /// @brief Method set_IdAttribute, addr 0x669644c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_IdAttribute, addr 0x667d6c4, size 0x8, virtual true, abstract: false, final false
   inline void set_IdAttribute(::StringW value);
 
-  /// @brief Method set_Schema, addr 0x669641c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Schema, addr 0x667d694, size 0x8, virtual false, abstract: false, final false
   inline void set_Schema(::System::Xml::Schema::XmlSchema* value);
 
-  /// @brief Method set_SchemaLocation, addr 0x669640c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_SchemaLocation, addr 0x667d684, size 0x8, virtual false, abstract: false, final false
   inline void set_SchemaLocation(::StringW value);
 
 protected:
@@ -165,7 +165,7 @@ public:
   XmlSchemaExternal(XmlSchemaExternal const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11739 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11737 };
 
   /// @brief Field location, offset: 0x38, size: 0x8, def value: None
   ::StringW ___location;

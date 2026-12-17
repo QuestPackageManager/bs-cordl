@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Resources/ResourceReader.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "System/zzzz__RuntimeType_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ResourceReader)
 namespace System::Collections::Generic {
@@ -104,12 +104,12 @@ public:
   /// @brief Convert operator to "::System::Collections::IEnumerator"
   constexpr operator ::System::Collections::IEnumerator*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x5fc96bc, size 0x48, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5fb0928, size 0x48, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   static inline ::System::Resources::ResourceReader_ResourceEnumerator* New_ctor(::System::Resources::ResourceReader* reader);
 
-  /// @brief Method Reset, addr 0x5fd1af8, size 0x7c, virtual true, abstract: false, final true
+  /// @brief Method Reset, addr 0x5fb8d64, size 0x7c, virtual true, abstract: false, final true
   inline void Reset();
 
   constexpr bool const& __cordl_internal_get__currentIsValid() const;
@@ -136,22 +136,22 @@ public:
 
   constexpr void __cordl_internal_set__reader(::System::Resources::ResourceReader* value);
 
-  /// @brief Method .ctor, addr 0x5fcee6c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fb60d8, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(::System::Resources::ResourceReader* reader);
 
-  /// @brief Method get_Current, addr 0x5fd16f4, size 0x68, virtual true, abstract: false, final true
+  /// @brief Method get_Current, addr 0x5fb8960, size 0x68, virtual true, abstract: false, final true
   inline ::System::Object* get_Current();
 
-  /// @brief Method get_DataPosition, addr 0x5fd1a50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DataPosition, addr 0x5fb8cbc, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_DataPosition();
 
-  /// @brief Method get_Entry, addr 0x5fd175c, size 0x2f4, virtual true, abstract: false, final true
+  /// @brief Method get_Entry, addr 0x5fb89c8, size 0x2f4, virtual true, abstract: false, final true
   inline ::System::Collections::DictionaryEntry get_Entry();
 
-  /// @brief Method get_Key, addr 0x5fc9614, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method get_Key, addr 0x5fb0880, size 0xa8, virtual true, abstract: false, final true
   inline ::System::Object* get_Key();
 
-  /// @brief Method get_Value, addr 0x5fd1a58, size 0xa0, virtual true, abstract: false, final true
+  /// @brief Method get_Value, addr 0x5fb8cc4, size 0xa0, virtual true, abstract: false, final true
   inline ::System::Object* get_Value();
 
   /// @brief Convert to "::System::Collections::IDictionaryEnumerator"
@@ -265,81 +265,81 @@ public:
   /// @brief Convert operator to "::System::Resources::IResourceReader"
   constexpr operator ::System::Resources::IResourceReader*() noexcept;
 
-  /// @brief Method AllocateStringForNameIndex, addr 0x5fcf074, size 0x7bc, virtual false, abstract: false, final false
+  /// @brief Method AllocateStringForNameIndex, addr 0x5fb62e0, size 0x7bc, virtual false, abstract: false, final false
   inline ::StringW AllocateStringForNameIndex(int32_t index, ::by_ref<int32_t> dataOffset);
 
-  /// @brief Method Close, addr 0x5fc83a8, size 0x3c, virtual true, abstract: false, final true
+  /// @brief Method Close, addr 0x5faf614, size 0x3c, virtual true, abstract: false, final true
   inline void Close();
 
-  /// @brief Method CompareStringEqualsName, addr 0x5fcee80, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method CompareStringEqualsName, addr 0x5fb60ec, size 0x1f4, virtual false, abstract: false, final false
   inline bool CompareStringEqualsName(::StringW name);
 
-  /// @brief Method DeserializeObject, addr 0x5fd0778, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method DeserializeObject, addr 0x5fb79e4, size 0x18c, virtual false, abstract: false, final false
   inline ::System::Object* DeserializeObject(int32_t typeIndex);
 
-  /// @brief Method Dispose, addr 0x5fceb78, size 0x3c, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x5fb5de4, size 0x3c, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x5fceb38, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x5fb5da4, size 0x40, virtual false, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method FindPosForResource, addr 0x5fc8f10, size 0x3d8, virtual false, abstract: false, final false
+  /// @brief Method FindPosForResource, addr 0x5fb017c, size 0x3d8, virtual false, abstract: false, final false
   inline int32_t FindPosForResource(::StringW name);
 
-  /// @brief Method FindType, addr 0x5fcfcbc, size 0x3a4, virtual false, abstract: false, final false
+  /// @brief Method FindType, addr 0x5fb6f28, size 0x3a4, virtual false, abstract: false, final false
   inline ::System::RuntimeType* FindType(int32_t typeIndex);
 
-  /// @brief Method GetEnumerator, addr 0x5fcedc0, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method GetEnumerator, addr 0x5fb602c, size 0xac, virtual true, abstract: false, final true
   inline ::System::Collections::IDictionaryEnumerator* GetEnumerator();
 
-  /// @brief Method GetEnumeratorInternal, addr 0x5fc95b8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetEnumeratorInternal, addr 0x5fb0824, size 0x5c, virtual false, abstract: false, final false
   inline ::System::Resources::ResourceReader_ResourceEnumerator* GetEnumeratorInternal();
 
-  /// @brief Method GetNameHash, addr 0x5fcec64, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetNameHash, addr 0x5fb5ed0, size 0x44, virtual false, abstract: false, final false
   inline int32_t GetNameHash(int32_t index);
 
-  /// @brief Method GetNamePosition, addr 0x5fceca8, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method GetNamePosition, addr 0x5fb5f14, size 0x114, virtual false, abstract: false, final false
   inline int32_t GetNamePosition(int32_t index);
 
-  /// @brief Method GetValueForNameIndex, addr 0x5fcf830, size 0x29c, virtual false, abstract: false, final false
+  /// @brief Method GetValueForNameIndex, addr 0x5fb6a9c, size 0x29c, virtual false, abstract: false, final false
   inline ::System::Object* GetValueForNameIndex(int32_t index);
 
-  /// @brief Method LoadObject, addr 0x5fd0060, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method LoadObject, addr 0x5fb72cc, size 0x24, virtual false, abstract: false, final false
   inline ::System::Object* LoadObject(int32_t pos);
 
-  /// @brief Method LoadObject, addr 0x5fc9554, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method LoadObject, addr 0x5fb07c0, size 0x4c, virtual false, abstract: false, final false
   inline ::System::Object* LoadObject(int32_t pos, ::by_ref<::System::Resources::ResourceTypeCode> typeCode);
 
-  /// @brief Method LoadObjectV1, addr 0x5fcfacc, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method LoadObjectV1, addr 0x5fb6d38, size 0xf8, virtual false, abstract: false, final false
   inline ::System::Object* LoadObjectV1(int32_t pos);
 
-  /// @brief Method LoadObjectV2, addr 0x5fcfbc4, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method LoadObjectV2, addr 0x5fb6e30, size 0xf8, virtual false, abstract: false, final false
   inline ::System::Object* LoadObjectV2(int32_t pos, ::by_ref<::System::Resources::ResourceTypeCode> typeCode);
 
-  /// @brief Method LoadString, addr 0x5fc92e8, size 0x26c, virtual false, abstract: false, final false
+  /// @brief Method LoadString, addr 0x5fb0554, size 0x26c, virtual false, abstract: false, final false
   inline ::StringW LoadString(int32_t pos);
 
   static inline ::System::Resources::ResourceReader* New_ctor(::System::IO::Stream* stream, ::System::Collections::Generic::Dictionary_2<::StringW, ::System::Resources::ResourceLocator>* resCache);
 
-  /// @brief Method ReadResources, addr 0x5fce9e4, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method ReadResources, addr 0x5fb5c50, size 0x154, virtual false, abstract: false, final false
   inline void ReadResources();
 
-  /// @brief Method ReadUnalignedI4, addr 0x5fcebb4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ReadUnalignedI4, addr 0x5fb5e20, size 0x8, virtual false, abstract: false, final false
   static inline int32_t ReadUnalignedI4(int32_t* p);
 
-  /// @brief Method SkipString, addr 0x5fcebbc, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method SkipString, addr 0x5fb5e28, size 0xa8, virtual false, abstract: false, final false
   inline void SkipString();
 
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x5fcedbc, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x5fb6028, size 0x4, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
-  /// @brief Method _LoadObjectV1, addr 0x5fd0084, size 0x6f4, virtual false, abstract: false, final false
+  /// @brief Method _LoadObjectV1, addr 0x5fb72f0, size 0x6f4, virtual false, abstract: false, final false
   inline ::System::Object* _LoadObjectV1(int32_t pos);
 
-  /// @brief Method _LoadObjectV2, addr 0x5fd0904, size 0x744, virtual false, abstract: false, final false
+  /// @brief Method _LoadObjectV2, addr 0x5fb7b70, size 0x744, virtual false, abstract: false, final false
   inline ::System::Object* _LoadObjectV2(int32_t pos, ::by_ref<::System::Resources::ResourceTypeCode> typeCode);
 
-  /// @brief Method _ReadResources, addr 0x5fd1048, size 0x6ac, virtual false, abstract: false, final false
+  /// @brief Method _ReadResources, addr 0x5fb82b4, size 0x6ac, virtual false, abstract: false, final false
   inline void _ReadResources();
 
   constexpr int64_t const& __cordl_internal_get__dataSectionOffset() const;
@@ -426,7 +426,7 @@ public:
 
   constexpr void __cordl_internal_set__version(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5fc807c, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5faf2e8, size 0xe0, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* stream, ::System::Collections::Generic::Dictionary_2<::StringW, ::System::Resources::ResourceLocator>* resCache);
 
   /// @brief Convert to "::System::Collections::IEnumerable"

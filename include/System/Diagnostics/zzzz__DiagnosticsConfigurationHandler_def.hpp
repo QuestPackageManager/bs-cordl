@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Diagnostics/DiagnosticsConfigurationHandler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -32,12 +32,12 @@ public:
   /// @brief Convert operator to "::System::Configuration::IConfigurationSectionHandler"
   constexpr operator ::System::Configuration::IConfigurationSectionHandler*() noexcept;
 
-  /// @brief Method Create, addr 0x67d76d4, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method Create, addr 0x67be94c, size 0x3c, virtual true, abstract: false, final false
   inline ::System::Object* Create(::System::Object* parent, ::System::Object* configContext, ::System::Xml::XmlNode* section);
 
   static inline ::System::Diagnostics::DiagnosticsConfigurationHandler* New_ctor();
 
-  /// @brief Method .ctor, addr 0x67d7698, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67be910, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::System::Configuration::IConfigurationSectionHandler"
@@ -58,7 +58,7 @@ public:
   DiagnosticsConfigurationHandler(DiagnosticsConfigurationHandler const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12780 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12778 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

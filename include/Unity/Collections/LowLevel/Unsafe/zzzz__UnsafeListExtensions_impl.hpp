@@ -11,7 +11,7 @@ inline int32_t Unity::Collections::LowLevel::Unsafe::UnsafeListExtensions::Index
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::UnsafeListExtensions*>(),
                           { "IndexOf", { ::i2c::class_of<T>(), ::i2c::class_of<U>() }, { ::i2c::type_of<::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>>(), ::i2c::type_of<U>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, list, value);
 }
 template <typename T, typename U>
@@ -21,7 +21,7 @@ inline bool Unity::Collections::LowLevel::Unsafe::UnsafeListExtensions::Contains
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::UnsafeListExtensions*>(),
                           { "Contains", { ::i2c::class_of<T>(), ::i2c::class_of<U>() }, { ::i2c::type_of<::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>>(), ::i2c::type_of<U>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, list, value);
 }
 template <typename T, typename U>
@@ -31,7 +31,7 @@ inline int32_t Unity::Collections::LowLevel::Unsafe::UnsafeListExtensions::Index
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::UnsafeListExtensions*>(),
                           { "IndexOf", { ::i2c::class_of<T>(), ::i2c::class_of<U>() }, { ::i2c::type_of<::Unity::Collections::LowLevel::Unsafe::UnsafeList_1_ReadOnly<T>>(), ::i2c::type_of<U>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, list, value);
 }
 template <typename T, typename U>
@@ -42,7 +42,7 @@ inline bool Unity::Collections::LowLevel::Unsafe::UnsafeListExtensions::Contains
                    (::i2c::find_method(
                        ::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::UnsafeListExtensions*>(),
                        { "Contains", { ::i2c::class_of<T>(), ::i2c::class_of<U>() }, { ::i2c::type_of<::Unity::Collections::LowLevel::Unsafe::UnsafeList_1_ReadOnly<T>>(), ::i2c::type_of<U>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, list, value);
 }
 template <typename T, typename U>
@@ -53,7 +53,7 @@ inline int32_t Unity::Collections::LowLevel::Unsafe::UnsafeListExtensions::Index
       (::i2c::find_method(
           ::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::UnsafeListExtensions*>(),
           { "IndexOf", { ::i2c::class_of<T>(), ::i2c::class_of<U>() }, { ::i2c::type_of<::Unity::Collections::LowLevel::Unsafe::UnsafeList_1_ParallelReader<T>>(), ::i2c::type_of<U>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, list, value);
 }
 template <typename T, typename U>
@@ -64,7 +64,7 @@ inline bool Unity::Collections::LowLevel::Unsafe::UnsafeListExtensions::Contains
       (::i2c::find_method(
           ::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::UnsafeListExtensions*>(),
           { "Contains", { ::i2c::class_of<T>(), ::i2c::class_of<U>() }, { ::i2c::type_of<::Unity::Collections::LowLevel::Unsafe::UnsafeList_1_ParallelReader<T>>(), ::i2c::type_of<U>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, list, value);
 }
 template <typename T>
@@ -76,7 +76,7 @@ inline bool Unity::Collections::LowLevel::Unsafe::UnsafeListExtensions::ArraysEq
                                                                                                 { ::i2c::class_of<T>() },
                                                                                                 { ::i2c::type_of<::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>>(),
                                                                                                   ::i2c::type_of<::by_ref<::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T> const>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, container, other);
 }
 // Ctor Parameters []

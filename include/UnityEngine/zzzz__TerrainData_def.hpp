@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/TerrainData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -118,7 +118,7 @@ public:
   static ::UnityEngine::TerrainData_BoundaryValueType const MinDetailResPerPatch;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23222 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23138 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -192,42 +192,42 @@ public:
 
   /// [RequiredByNativeCode]
   /// [NativeName("GetSplatDatabase().GetAlphamapResolution")]
-  /// @brief Method GetAlphamapResolutionInternal, addr 0x7057560, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method GetAlphamapResolutionInternal, addr 0x703e7e4, size 0xa8, virtual false, abstract: false, final false
   inline float_t GetAlphamapResolutionInternal();
 
-  /// @brief Method GetAlphamapResolutionInternal_Injected, addr 0x7057608, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetAlphamapResolutionInternal_Injected, addr 0x703e88c, size 0x3c, virtual false, abstract: false, final false
   static inline float_t GetAlphamapResolutionInternal_Injected(::System::IntPtr _unity_self);
 
   /// [ThreadSafe]
   /// [StaticAccessor("TerrainDataScriptingInterface", (UnityEngine.Bindings.StaticAccessorType)2)]
-  /// @brief Method GetBoundaryValue, addr 0x705686c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetBoundaryValue, addr 0x703daf0, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t GetBoundaryValue(::UnityEngine::TerrainData_BoundaryValueType type);
 
-  /// @brief Method GetHeights, addr 0x7056e8c, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method GetHeights, addr 0x703e110, size 0xc8, virtual false, abstract: false, final false
   inline ::System::Object* GetHeights(int32_t xBase, int32_t yBase, int32_t width, int32_t height);
 
-  /// @brief Method GetHoles, addr 0x7057098, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method GetHoles, addr 0x703e31c, size 0xd0, virtual false, abstract: false, final false
   inline ::System::Object* GetHoles(int32_t xBase, int32_t yBase, int32_t width, int32_t height);
 
   /// [FreeFunction("TerrainDataScriptingInterface::GetHeights", HasExplicitThis = true)]
-  /// @brief Method Internal_GetHeights, addr 0x7056f54, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method Internal_GetHeights, addr 0x703e1d8, size 0xd8, virtual false, abstract: false, final false
   inline ::System::Object* Internal_GetHeights(int32_t xBase, int32_t yBase, int32_t width, int32_t height);
 
-  /// @brief Method Internal_GetHeights_Injected, addr 0x705702c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Internal_GetHeights_Injected, addr 0x703e2b0, size 0x6c, virtual false, abstract: false, final false
   static inline ::System::Object* Internal_GetHeights_Injected(::System::IntPtr _unity_self, int32_t xBase, int32_t yBase, int32_t width, int32_t height);
 
   /// [FreeFunction("TerrainDataScriptingInterface::GetHoles", HasExplicitThis = true)]
-  /// @brief Method Internal_GetHoles, addr 0x7057168, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method Internal_GetHoles, addr 0x703e3ec, size 0xd8, virtual false, abstract: false, final false
   inline ::System::Object* Internal_GetHoles(int32_t xBase, int32_t yBase, int32_t width, int32_t height);
 
-  /// @brief Method Internal_GetHoles_Injected, addr 0x7057240, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Internal_GetHoles_Injected, addr 0x703e4c4, size 0x6c, virtual false, abstract: false, final false
   static inline ::System::Object* Internal_GetHoles_Injected(::System::IntPtr _unity_self, int32_t xBase, int32_t yBase, int32_t width, int32_t height);
 
   /// [NativeName("GetTreeDatabase().GetInstances")]
-  /// @brief Method Internal_GetTreeInstances, addr 0x70572b0, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method Internal_GetTreeInstances, addr 0x703e534, size 0x188, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::TreeInstance> Internal_GetTreeInstances();
 
-  /// @brief Method Internal_GetTreeInstances_Injected, addr 0x7057438, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method Internal_GetTreeInstances_Injected, addr 0x703e6bc, size 0x44, virtual false, abstract: false, final false
   static inline void Internal_GetTreeInstances_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::BlittableArrayWrapper> ret);
 
   static inline int32_t getStaticF_k_MaximumAlphamapResolution();
@@ -247,60 +247,60 @@ public:
   static inline int32_t getStaticF_k_MinimumDetailResolutionPerPatch();
 
   /// [NativeName("GetHeightmap().CalculateBounds")]
-  /// @brief Method get_bounds, addr 0x7056d70, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method get_bounds, addr 0x703dff4, size 0xd8, virtual false, abstract: false, final false
   inline ::UnityEngine::Bounds get_bounds();
 
-  /// @brief Method get_bounds_Injected, addr 0x7056e48, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_bounds_Injected, addr 0x703e0cc, size 0x44, virtual false, abstract: false, final false
   static inline void get_bounds_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bounds> ret);
 
-  /// @brief Method get_heightmapResolution, addr 0x7056a5c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method get_heightmapResolution, addr 0x703dce0, size 0x4, virtual false, abstract: false, final false
   inline int32_t get_heightmapResolution();
 
   /// [NativeName("GetHeightmap().GetScale")]
-  /// @brief Method get_heightmapScale, addr 0x7056b44, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method get_heightmapScale, addr 0x703ddc8, size 0xc8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_heightmapScale();
 
-  /// @brief Method get_heightmapScale_Injected, addr 0x7056c0c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_heightmapScale_Injected, addr 0x703de90, size 0x44, virtual false, abstract: false, final false
   static inline void get_heightmapScale_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Vector3> ret);
 
   /// [NativeName("GetHeightmap().GetHeightmapTexture")]
-  /// @brief Method get_heightmapTexture, addr 0x70568a8, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method get_heightmapTexture, addr 0x703db2c, size 0x178, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::RenderTexture> get_heightmapTexture();
 
-  /// @brief Method get_heightmapTexture_Injected, addr 0x7056a20, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_heightmapTexture_Injected, addr 0x703dca4, size 0x3c, virtual false, abstract: false, final false
   static inline ::System::IntPtr get_heightmapTexture_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_holesResolution, addr 0x7056c50, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_holesResolution, addr 0x703ded4, size 0x14, virtual false, abstract: false, final false
   inline int32_t get_holesResolution();
 
   /// [NativeName("GetHeightmap().GetResolution")]
-  /// @brief Method get_internalHeightmapResolution, addr 0x7056a60, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method get_internalHeightmapResolution, addr 0x703dce4, size 0xa8, virtual false, abstract: false, final false
   inline int32_t get_internalHeightmapResolution();
 
-  /// @brief Method get_internalHeightmapResolution_Injected, addr 0x7056b08, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_internalHeightmapResolution_Injected, addr 0x703dd8c, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_internalHeightmapResolution_Injected(::System::IntPtr _unity_self);
 
   /// [NativeName("GetHeightmap().GetSize")]
-  /// @brief Method get_size, addr 0x7056c64, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method get_size, addr 0x703dee8, size 0xc8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_size();
 
-  /// @brief Method get_size_Injected, addr 0x7056d2c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_size_Injected, addr 0x703dfb0, size 0x44, virtual false, abstract: false, final false
   static inline void get_size_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Vector3> ret);
 
-  /// @brief Method get_treeInstances, addr 0x70572ac, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method get_treeInstances, addr 0x703e530, size 0x4, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::TreeInstance> get_treeInstances();
 
   /// [FreeFunction("TerrainDataScriptingInterface::GetTreePrototypes", HasExplicitThis = true)]
-  /// @brief Method get_treePrototypes, addr 0x705747c, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method get_treePrototypes, addr 0x703e700, size 0xa8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::TreePrototype*> get_treePrototypes();
 
-  /// @brief Method get_treePrototypes_Injected, addr 0x7057524, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_treePrototypes_Injected, addr 0x703e7a8, size 0x3c, virtual false, abstract: false, final false
   static inline ::ArrayW<::UnityEngine::TreePrototype*> get_treePrototypes_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_users, addr 0x70565a0, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method get_users, addr 0x703d824, size 0xa8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::UnityEngine::Terrain>> get_users();
 
-  /// @brief Method get_users_Injected, addr 0x7057644, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_users_Injected, addr 0x703e8c8, size 0x3c, virtual false, abstract: false, final false
   static inline ::ArrayW<::UnityW<::UnityEngine::Terrain>> get_users_Injected(::System::IntPtr _unity_self);
 
   static inline void setStaticF_k_MaximumAlphamapResolution(int32_t value);
@@ -334,7 +334,7 @@ public:
   TerrainData(TerrainData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23223 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23139 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

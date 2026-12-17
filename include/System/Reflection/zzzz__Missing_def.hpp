@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Reflection/Missing.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -36,10 +36,10 @@ public:
 
   static inline ::System::Reflection::Missing* New_ctor();
 
-  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x5fd4c08, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x5fbbe74, size 0x38, virtual true, abstract: false, final true
   inline void System_Runtime_Serialization_ISerializable_GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x5fd4c04, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fbbe70, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Reflection::Missing* getStaticF_Value();

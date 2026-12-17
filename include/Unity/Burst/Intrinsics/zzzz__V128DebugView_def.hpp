@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Unity/Burst/Intrinsics/V128DebugView.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Unity/Burst/Intrinsics/zzzz__v128_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(V128DebugView)
@@ -67,37 +67,37 @@ public:
 
   constexpr void __cordl_internal_set_m_Value(::Unity::Burst::Intrinsics::v128 value);
 
-  /// @brief Method .ctor, addr 0x68f9c60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68e0ed8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Burst::Intrinsics::v128 value);
 
-  /// @brief Method get_Byte, addr 0x68f9c68, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method get_Byte, addr 0x68e0ee0, size 0x15c, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> get_Byte();
 
-  /// @brief Method get_Double, addr 0x68fa3a4, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method get_Double, addr 0x68e161c, size 0x7c, virtual false, abstract: false, final false
   inline ::ArrayW<double_t> get_Double();
 
-  /// @brief Method get_Float, addr 0x68fa210, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method get_Float, addr 0x68e1488, size 0x9c, virtual false, abstract: false, final false
   inline ::ArrayW<float_t> get_Float();
 
-  /// @brief Method get_SByte, addr 0x68f9dc4, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method get_SByte, addr 0x68e103c, size 0x15c, virtual false, abstract: false, final false
   inline ::ArrayW<int8_t> get_SByte();
 
-  /// @brief Method get_SInt, addr 0x68fa174, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method get_SInt, addr 0x68e13ec, size 0x9c, virtual false, abstract: false, final false
   inline ::ArrayW<int32_t> get_SInt();
 
-  /// @brief Method get_SLong, addr 0x68fa2ac, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method get_SLong, addr 0x68e1524, size 0x7c, virtual false, abstract: false, final false
   inline ::ArrayW<int64_t> get_SLong();
 
-  /// @brief Method get_SShort, addr 0x68f9ffc, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method get_SShort, addr 0x68e1274, size 0xdc, virtual false, abstract: false, final false
   inline ::ArrayW<int16_t> get_SShort();
 
-  /// @brief Method get_UInt, addr 0x68fa0d8, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method get_UInt, addr 0x68e1350, size 0x9c, virtual false, abstract: false, final false
   inline ::ArrayW<uint32_t> get_UInt();
 
-  /// @brief Method get_ULong, addr 0x68fa328, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method get_ULong, addr 0x68e15a0, size 0x7c, virtual false, abstract: false, final false
   inline ::ArrayW<uint64_t> get_ULong();
 
-  /// @brief Method get_UShort, addr 0x68f9f20, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method get_UShort, addr 0x68e1198, size 0xdc, virtual false, abstract: false, final false
   inline ::ArrayW<uint16_t> get_UShort();
 
 protected:
@@ -115,7 +115,7 @@ public:
   V128DebugView(V128DebugView const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17767 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17765 };
 
   /// @brief Field m_Value, offset: 0x10, size: 0x10, def value: None
   ::Unity::Burst::Intrinsics::v128 ___m_Value;

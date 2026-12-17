@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Threading/Tasks/ForceAsyncAwaiter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -40,22 +40,22 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::INotifyCompletion"
   constexpr operator ::System::Runtime::CompilerServices::INotifyCompletion*();
 
-  /// @brief Method GetAwaiter, addr 0x6112f74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetAwaiter, addr 0x60fa1e0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::ForceAsyncAwaiter GetAwaiter();
 
-  /// @brief Method GetResult, addr 0x6112f84, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetResult, addr 0x60fa1f0, size 0x14, virtual false, abstract: false, final false
   inline void GetResult();
 
-  /// @brief Method OnCompleted, addr 0x6112f98, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method OnCompleted, addr 0x60fa204, size 0x1c, virtual true, abstract: false, final true
   inline void OnCompleted(::System::Action* action);
 
-  /// @brief Method UnsafeOnCompleted, addr 0x6112fb4, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method UnsafeOnCompleted, addr 0x60fa220, size 0x1c, virtual true, abstract: false, final true
   inline void UnsafeOnCompleted(::System::Action* action);
 
-  /// @brief Method .ctor, addr 0x6112f6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60fa1d8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Threading::Tasks::Task* task);
 
-  /// @brief Method get_IsCompleted, addr 0x6112f7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsCompleted, addr 0x60fa1e8, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsCompleted();
 
   /// @brief Convert to "::System::Runtime::CompilerServices::ICriticalNotifyCompletion"

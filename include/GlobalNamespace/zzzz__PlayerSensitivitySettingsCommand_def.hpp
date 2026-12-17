@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PlayerSensitivitySettingsCommand.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ConsoleCommandBase_def.hpp"
@@ -9,7 +9,7 @@ CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__AsyncTaskMethodBuilder_1_def.hpp"
 #include "System/Runtime/CompilerServices/zzzz__TaskAwaiter_1_def.hpp"
 #include "System/Runtime/CompilerServices/zzzz__TaskAwaiter_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(PlayerSensitivitySettingsCommand)
@@ -67,11 +67,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x358c1a8, size 0xb8c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x35769c0, size 0xb8c, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x358cd34, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x357754c, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -96,7 +96,7 @@ public:
                                                                 ::System::Runtime::CompilerServices::TaskAwaiter __u__2) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19792 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19790 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x48 };
@@ -177,7 +177,7 @@ public:
   __declspec(property(get = get_description)) ::StringW description;
 
   /// [AsyncStateMachine(typeof(PlayerSensitivitySettingsCommand::<ExecuteAsync>d__9))]
-  /// @brief Method ExecuteAsync, addr 0x358bf60, size 0xf0, virtual true, abstract: false, final false
+  /// @brief Method ExecuteAsync, addr 0x3576778, size 0xf0, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<bool>* ExecuteAsync(::System::Collections::Generic::List_1<::GlobalNamespace::ConsoleMessage>* messages);
 
   static inline ::GlobalNamespace::PlayerSensitivitySettingsCommand* New_ctor();
@@ -212,13 +212,13 @@ public:
 
   constexpr void __cordl_internal_set__setting(::GlobalNamespace::OptionalArgument_1<::GlobalNamespace::PlayerSensitivityFlag>* value);
 
-  /// @brief Method .ctor, addr 0x358c050, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3576868, size 0x158, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_commandName, addr 0x358bed8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_commandName, addr 0x35766f0, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_commandName();
 
-  /// @brief Method get_description, addr 0x358bf1c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_description, addr 0x3576734, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_description();
 
 protected:
@@ -236,7 +236,7 @@ public:
   PlayerSensitivitySettingsCommand(PlayerSensitivitySettingsCommand const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19793 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19791 };
 
   /// [Inject]
   /// @brief Field _playerDataModel, offset: 0x38, size: 0x8, def value: None

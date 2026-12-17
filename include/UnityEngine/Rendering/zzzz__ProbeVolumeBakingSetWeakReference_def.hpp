@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/ProbeVolumeBakingSetWeakReference.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -26,20 +26,20 @@ public:
   /// @brief Field m_InstanceID, offset 0x10, size 0x4
   __declspec(property(get = __cordl_internal_get_m_InstanceID, put = __cordl_internal_set_m_InstanceID)) int32_t m_InstanceID;
 
-  /// @brief Method Get, addr 0x6bef0b8, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x6bd6330, size 0x64, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Rendering::ProbeVolumeBakingSet> Get();
 
-  /// @brief Method IsLoaded, addr 0x6bef11c, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method IsLoaded, addr 0x6bd6394, size 0x48, virtual false, abstract: false, final false
   inline bool IsLoaded();
 
   static inline ::UnityEngine::Rendering::ProbeVolumeBakingSetWeakReference* New_ctor();
 
   static inline ::UnityEngine::Rendering::ProbeVolumeBakingSetWeakReference* New_ctor(::UnityEngine::Rendering::ProbeVolumeBakingSet* bakingSet);
 
-  /// @brief Method Set, addr 0x6bef01c, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method Set, addr 0x6bd6294, size 0x94, virtual false, abstract: false, final false
   inline void Set(::UnityEngine::Rendering::ProbeVolumeBakingSet* bakingSet);
 
-  /// @brief Method Unload, addr 0x6bef164, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Unload, addr 0x6bd63dc, size 0x64, virtual false, abstract: false, final false
   inline void Unload();
 
   constexpr int32_t const& __cordl_internal_get_m_InstanceID() const;
@@ -48,10 +48,10 @@ public:
 
   constexpr void __cordl_internal_set_m_InstanceID(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6bef0b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6bd6328, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6bef018, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6bd6290, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::ProbeVolumeBakingSet* bakingSet);
 
 protected:
@@ -69,7 +69,7 @@ public:
   ProbeVolumeBakingSetWeakReference(ProbeVolumeBakingSetWeakReference const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9017 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9015 };
 
   /// @brief Field m_InstanceID, offset: 0x10, size: 0x4, def value: None
   int32_t ___m_InstanceID;

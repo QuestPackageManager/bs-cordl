@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/XmlNameEx.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/zzzz__XmlName_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(XmlNameEx)
 namespace System::Xml::Schema {
@@ -74,19 +74,19 @@ public:
   /// @brief Field schemaType, offset 0x58, size 0x8
   __declspec(property(get = __cordl_internal_get_schemaType, put = __cordl_internal_set_schemaType)) ::System::Xml::Schema::XmlSchemaType* schemaType;
 
-  /// @brief Method Equals, addr 0x672b954, size 0x350, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6712bcc, size 0x350, virtual true, abstract: false, final false
   inline bool Equals(::System::Xml::Schema::IXmlSchemaInfo* schemaInfo);
 
   static inline ::System::Xml::XmlNameEx* New_ctor(::StringW prefix, ::StringW localName, ::StringW ns, int32_t hashCode, ::System::Xml::XmlDocument* ownerDoc, ::System::Xml::XmlName* next,
                                                    ::System::Xml::Schema::IXmlSchemaInfo* schemaInfo);
 
-  /// @brief Method SetIsDefault, addr 0x672b7c0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method SetIsDefault, addr 0x6712a38, size 0x20, virtual false, abstract: false, final false
   inline void SetIsDefault(bool value);
 
-  /// @brief Method SetIsNil, addr 0x672b7e0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method SetIsNil, addr 0x6712a58, size 0x20, virtual false, abstract: false, final false
   inline void SetIsNil(bool value);
 
-  /// @brief Method SetValidity, addr 0x672b7ac, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method SetValidity, addr 0x6712a24, size 0x14, virtual false, abstract: false, final false
   inline void SetValidity(::System::Xml::Schema::XmlSchemaValidity value);
 
   constexpr ::System::Object* const& __cordl_internal_get_decl() const;
@@ -113,29 +113,29 @@ public:
 
   constexpr void __cordl_internal_set_schemaType(::System::Xml::Schema::XmlSchemaType* value);
 
-  /// @brief Method .ctor, addr 0x672b374, size 0x3cc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67125ec, size 0x3cc, virtual false, abstract: false, final false
   inline void _ctor(::StringW prefix, ::StringW localName, ::StringW ns, int32_t hashCode, ::System::Xml::XmlDocument* ownerDoc, ::System::Xml::XmlName* next,
                     ::System::Xml::Schema::IXmlSchemaInfo* schemaInfo);
 
-  /// @brief Method get_IsDefault, addr 0x672b82c, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method get_IsDefault, addr 0x6712aa4, size 0xc, virtual true, abstract: false, final false
   inline bool get_IsDefault();
 
-  /// @brief Method get_IsNil, addr 0x672b838, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method get_IsNil, addr 0x6712ab0, size 0xc, virtual true, abstract: false, final false
   inline bool get_IsNil();
 
-  /// @brief Method get_MemberType, addr 0x672b844, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_MemberType, addr 0x6712abc, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaSimpleType* get_MemberType();
 
-  /// @brief Method get_SchemaAttribute, addr 0x672b8d4, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method get_SchemaAttribute, addr 0x6712b4c, size 0x80, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaAttribute* get_SchemaAttribute();
 
-  /// @brief Method get_SchemaElement, addr 0x672b854, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method get_SchemaElement, addr 0x6712acc, size 0x80, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaElement* get_SchemaElement();
 
-  /// @brief Method get_SchemaType, addr 0x672b84c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_SchemaType, addr 0x6712ac4, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaType* get_SchemaType();
 
-  /// @brief Method get_Validity, addr 0x672b800, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method get_Validity, addr 0x6712a78, size 0x2c, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaValidity get_Validity();
 
 protected:
@@ -153,7 +153,7 @@ public:
   XmlNameEx(XmlNameEx const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11368 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11366 };
 
   /// @brief Field flags, offset: 0x48, size: 0x1, def value: None
   uint8_t ___flags;

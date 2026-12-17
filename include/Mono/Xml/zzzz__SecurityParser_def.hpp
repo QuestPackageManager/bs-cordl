@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Mono/Xml/SecurityParser.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Mono/Xml/zzzz__SmallXmlParser_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SecurityParser)
 namespace Mono::Xml {
 class SmallXmlParser_IAttrList;
@@ -47,33 +47,33 @@ public:
   /// @brief Convert operator to "::Mono::Xml::SmallXmlParser_IContentHandler"
   constexpr operator ::Mono::Xml::SmallXmlParser_IContentHandler*() noexcept;
 
-  /// @brief Method LoadXml, addr 0x5f02da8, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method LoadXml, addr 0x5eea014, size 0x94, virtual false, abstract: false, final false
   inline void LoadXml(::StringW xml);
 
   static inline ::Mono::Xml::SecurityParser* New_ctor();
 
-  /// @brief Method OnChars, addr 0x5f03328, size 0x84, virtual true, abstract: false, final true
+  /// @brief Method OnChars, addr 0x5eea594, size 0x84, virtual true, abstract: false, final true
   inline void OnChars(::StringW ch);
 
-  /// @brief Method OnEndElement, addr 0x5f0329c, size 0x8c, virtual true, abstract: false, final true
+  /// @brief Method OnEndElement, addr 0x5eea508, size 0x8c, virtual true, abstract: false, final true
   inline void OnEndElement(::StringW name);
 
-  /// @brief Method OnEndParsing, addr 0x5f033ac, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method OnEndParsing, addr 0x5eea618, size 0x4, virtual true, abstract: false, final true
   inline void OnEndParsing(::Mono::Xml::SmallXmlParser* parser);
 
-  /// @brief Method OnIgnorableWhitespace, addr 0x5f03018, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method OnIgnorableWhitespace, addr 0x5eea284, size 0x4, virtual true, abstract: false, final true
   inline void OnIgnorableWhitespace(::StringW s);
 
-  /// @brief Method OnProcessingInstruction, addr 0x5f03014, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method OnProcessingInstruction, addr 0x5eea280, size 0x4, virtual true, abstract: false, final true
   inline void OnProcessingInstruction(::StringW name, ::StringW text);
 
-  /// @brief Method OnStartElement, addr 0x5f0301c, size 0x280, virtual true, abstract: false, final true
+  /// @brief Method OnStartElement, addr 0x5eea288, size 0x280, virtual true, abstract: false, final true
   inline void OnStartElement(::StringW name, ::Mono::Xml::SmallXmlParser_IAttrList* attrs);
 
-  /// @brief Method OnStartParsing, addr 0x5f03010, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method OnStartParsing, addr 0x5eea27c, size 0x4, virtual true, abstract: false, final true
   inline void OnStartParsing(::Mono::Xml::SmallXmlParser* parser);
 
-  /// @brief Method ToXml, addr 0x5f03008, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ToXml, addr 0x5eea274, size 0x8, virtual false, abstract: false, final false
   inline ::System::Security::SecurityElement* ToXml();
 
   constexpr ::System::Security::SecurityElement* const& __cordl_internal_get_current() const;
@@ -94,7 +94,7 @@ public:
 
   constexpr void __cordl_internal_set_stack(::System::Collections::Stack* value);
 
-  /// @brief Method .ctor, addr 0x5f02c3c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ee9ea8, size 0x64, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::Mono::Xml::SmallXmlParser_IContentHandler"

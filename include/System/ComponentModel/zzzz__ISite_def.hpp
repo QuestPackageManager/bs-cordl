@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "System/ComponentModel/ISite.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ISite)
 namespace System::ComponentModel {
 class IContainer;
@@ -51,7 +51,7 @@ public:
   ISite(ISite const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12171 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12169 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

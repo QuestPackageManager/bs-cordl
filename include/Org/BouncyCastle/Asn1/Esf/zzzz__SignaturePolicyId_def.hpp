@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/Esf/SignaturePolicyId.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Encodable_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(SignaturePolicyId)
 namespace Org::BouncyCastle::Asn1::Esf {
 class OtherHashAlgAndValue;
@@ -54,10 +54,10 @@ public:
   /// @brief Field sigPolicyQualifiers, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_sigPolicyQualifiers, put = __cordl_internal_set_sigPolicyQualifiers)) ::Org::BouncyCastle::Asn1::Asn1Sequence* sigPolicyQualifiers;
 
-  /// @brief Method GetInstance, addr 0x3628238, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x3612a50, size 0x184, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Esf::SignaturePolicyId* GetInstance(::System::Object* obj);
 
-  /// @brief Method GetSigPolicyQualifiers, addr 0x3628960, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method GetSigPolicyQualifiers, addr 0x3613178, size 0x118, virtual false, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Asn1::Esf::SigPolicyQualifierInfo*> GetSigPolicyQualifiers();
 
   static inline ::Org::BouncyCastle::Asn1::Esf::SignaturePolicyId* New_ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
@@ -73,7 +73,7 @@ public:
                                                                             ::Org::BouncyCastle::Asn1::Esf::OtherHashAlgAndValue* sigPolicyHash,
                                                                             ::System::Collections::IEnumerable* sigPolicyQualifiers);
 
-  /// @brief Method ToAsn1Object, addr 0x3628bfc, size 0x164, virtual true, abstract: false, final false
+  /// @brief Method ToAsn1Object, addr 0x3613414, size 0x164, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ToAsn1Object();
 
   constexpr ::Org::BouncyCastle::Asn1::Esf::OtherHashAlgAndValue* const& __cordl_internal_get_sigPolicyHash() const;
@@ -94,24 +94,24 @@ public:
 
   constexpr void __cordl_internal_set_sigPolicyQualifiers(::Org::BouncyCastle::Asn1::Asn1Sequence* value);
 
-  /// @brief Method .ctor, addr 0x36283bc, size 0x2d8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3612bd4, size 0x2d8, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method .ctor, addr 0x3628694, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3612eac, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::DerObjectIdentifier* sigPolicyIdentifier, ::Org::BouncyCastle::Asn1::Esf::OtherHashAlgAndValue* sigPolicyHash);
 
-  /// @brief Method .ctor, addr 0x362869c, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3612eb4, size 0xf0, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::DerObjectIdentifier* sigPolicyIdentifier, ::Org::BouncyCastle::Asn1::Esf::OtherHashAlgAndValue* sigPolicyHash,
                     /* [ParamArray] */ ::ArrayW<::Org::BouncyCastle::Asn1::Esf::SigPolicyQualifierInfo*> sigPolicyQualifiers);
 
-  /// @brief Method .ctor, addr 0x362878c, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3612fa4, size 0x1c4, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::DerObjectIdentifier* sigPolicyIdentifier, ::Org::BouncyCastle::Asn1::Esf::OtherHashAlgAndValue* sigPolicyHash,
                     ::System::Collections::IEnumerable* sigPolicyQualifiers);
 
-  /// @brief Method get_SigPolicyHash, addr 0x3628958, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SigPolicyHash, addr 0x3613170, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Esf::OtherHashAlgAndValue* get_SigPolicyHash();
 
-  /// @brief Method get_SigPolicyIdentifier, addr 0x3628950, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SigPolicyIdentifier, addr 0x3613168, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::DerObjectIdentifier* get_SigPolicyIdentifier();
 
 protected:

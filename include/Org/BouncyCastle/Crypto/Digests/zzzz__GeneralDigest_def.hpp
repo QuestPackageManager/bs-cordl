@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Digests/GeneralDigest.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(GeneralDigest)
 namespace Org::BouncyCastle::Crypto {
@@ -45,22 +45,22 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Utilities::IMemoable"
   constexpr operator ::Org::BouncyCastle::Utilities::IMemoable*() noexcept;
 
-  /// @brief Method BlockUpdate, addr 0x399b2b0, size 0x1c0, virtual true, abstract: false, final true
+  /// @brief Method BlockUpdate, addr 0x3985ac8, size 0x1c0, virtual true, abstract: false, final true
   inline void BlockUpdate(::ArrayW<uint8_t> input, int32_t inOff, int32_t length);
 
   /// @brief Method Copy, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::Org::BouncyCastle::Utilities::IMemoable* Copy();
 
-  /// @brief Method CopyIn, addr 0x399b1dc, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method CopyIn, addr 0x39859f4, size 0x54, virtual false, abstract: false, final false
   inline void CopyIn(::Org::BouncyCastle::Crypto::Digests::GeneralDigest* t);
 
   /// @brief Method DoFinal, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline int32_t DoFinal(::ArrayW<uint8_t> output, int32_t outOff);
 
-  /// @brief Method Finish, addr 0x399b470, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method Finish, addr 0x3985c88, size 0x60, virtual false, abstract: false, final false
   inline void Finish();
 
-  /// @brief Method GetByteLength, addr 0x399b4fc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method GetByteLength, addr 0x3985d14, size 0x8, virtual true, abstract: false, final true
   inline int32_t GetByteLength();
 
   /// @brief Method GetDigestSize, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -79,13 +79,13 @@ public:
   /// @brief Method ProcessWord, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void ProcessWord(::ArrayW<uint8_t> input, int32_t inOff);
 
-  /// @brief Method Reset, addr 0x399b4d0, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x3985ce8, size 0x2c, virtual true, abstract: false, final false
   inline void Reset();
 
   /// @brief Method Reset, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void Reset(::Org::BouncyCastle::Utilities::IMemoable* t);
 
-  /// @brief Method Update, addr 0x399b230, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method Update, addr 0x3985a48, size 0x80, virtual true, abstract: false, final true
   inline void Update(uint8_t input);
 
   constexpr int64_t const& __cordl_internal_get_byteCount() const;
@@ -106,10 +106,10 @@ public:
 
   constexpr void __cordl_internal_set_xBufOff(int32_t value);
 
-  /// @brief Method .ctor, addr 0x399b10c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3985924, size 0x54, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x399b160, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3985978, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::Digests::GeneralDigest* t);
 
   /// @brief Method get_AlgorithmName, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false

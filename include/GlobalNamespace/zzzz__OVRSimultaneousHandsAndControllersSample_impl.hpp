@@ -9,7 +9,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::OVRSimultaneousHandsAndControllersSample::*)()>(&::GlobalNamespace::OVRSimultaneousHandsAndControllersSample::Update)> {
   constexpr static std::size_t size = 0x100;
-  constexpr static std::size_t addrs = 0x63286b8;
+  constexpr static std::size_t addrs = 0x630f924;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::OVRSimultaneousHandsAndControllersSample*>(), { "Update", {}, {} })));
@@ -22,7 +22,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::OVRSimultaneousHandsAndControllersSample::*)()>(
     &::GlobalNamespace::OVRSimultaneousHandsAndControllersSample::EnableSimultaneousHandsAndControllers)> {
   constexpr static std::size_t size = 0x84;
-  constexpr static std::size_t addrs = 0x63287b8;
+  constexpr static std::size_t addrs = 0x630fa24;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -36,7 +36,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::OVRSimultaneousHandsAndControllersSample::*)()>(
     &::GlobalNamespace::OVRSimultaneousHandsAndControllersSample::DisableSimultaneousHandsAndControllers)> {
   constexpr static std::size_t size = 0x84;
-  constexpr static std::size_t addrs = 0x632883c;
+  constexpr static std::size_t addrs = 0x630faa8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -49,7 +49,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::OVRSimultaneousHandsAndControllersSample::*)()>(&::GlobalNamespace::OVRSimultaneousHandsAndControllersSample::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x63288c0;
+  constexpr static std::size_t addrs = 0x630fb2c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::OVRSimultaneousHandsAndControllersSample*>(), { ".ctor", {}, {} })));

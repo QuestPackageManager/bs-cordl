@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Android/AndroidAssetPackState.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/Android/zzzz__AndroidAssetPackError_def.hpp"
 #include "UnityEngine/Android/zzzz__AndroidAssetPackStatus_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(AndroidAssetPackState)
 namespace UnityEngine::Android {
 struct AndroidAssetPackError;
@@ -57,7 +57,7 @@ public:
 
   constexpr void __cordl_internal_set__status_k__BackingField(::UnityEngine::Android::AndroidAssetPackStatus value);
 
-  /// @brief Method .ctor, addr 0x6ebf8ac, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ea6b24, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW name, ::UnityEngine::Android::AndroidAssetPackStatus status, ::UnityEngine::Android::AndroidAssetPackError error);
 
 protected:
@@ -75,7 +75,7 @@ public:
   AndroidAssetPackState(AndroidAssetPackState const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20718 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20716 };
 
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]
   /// [CompilerGenerated]

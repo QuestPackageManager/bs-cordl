@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Data/DataError.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(DataError)
@@ -43,7 +43,7 @@ public:
   constexpr DataError_ColumnError(::System::Data::DataColumn* _column, ::StringW _error) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14015 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14013 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -86,29 +86,29 @@ public:
   /// @brief Field _rowError, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__rowError, put = __cordl_internal_set__rowError)) ::StringW _rowError;
 
-  /// @brief Method Clear, addr 0x647ce64, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x64640dc, size 0x70, virtual false, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method Clear, addr 0x647cc0c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x6463e84, size 0xac, virtual false, abstract: false, final false
   inline void Clear(::System::Data::DataColumn* column);
 
-  /// @brief Method GetColumnError, addr 0x647ce04, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method GetColumnError, addr 0x646407c, size 0x60, virtual false, abstract: false, final false
   inline ::StringW GetColumnError(::System::Data::DataColumn* column);
 
-  /// @brief Method GetColumnsInError, addr 0x647ced4, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method GetColumnsInError, addr 0x646414c, size 0xf4, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Data::DataColumn*> GetColumnsInError();
 
-  /// @brief Method IndexOf, addr 0x647ccb8, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method IndexOf, addr 0x6463f30, size 0x14c, virtual false, abstract: false, final false
   inline int32_t IndexOf(::System::Data::DataColumn* column);
 
   static inline ::System::Data::DataError* New_ctor();
 
   static inline ::System::Data::DataError* New_ctor(::StringW rowError);
 
-  /// @brief Method SetColumnError, addr 0x647cb28, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method SetColumnError, addr 0x6463da0, size 0xe4, virtual false, abstract: false, final false
   inline void SetColumnError(::System::Data::DataColumn* column, ::StringW error);
 
-  /// @brief Method SetText, addr 0x647cab8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method SetText, addr 0x6463d30, size 0x1c, virtual false, abstract: false, final false
   inline void SetText(::StringW errorText);
 
   constexpr int32_t const& __cordl_internal_get__count() const;
@@ -129,19 +129,19 @@ public:
 
   constexpr void __cordl_internal_set__rowError(::StringW value);
 
-  /// @brief Method .ctor, addr 0x647ca80, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6463cf8, size 0x18, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x647ca98, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6463d10, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::StringW rowError);
 
-  /// @brief Method get_HasErrors, addr 0x647caf8, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method get_HasErrors, addr 0x6463d70, size 0x30, virtual false, abstract: false, final false
   inline bool get_HasErrors();
 
-  /// @brief Method get_Text, addr 0x647cad4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Text, addr 0x6463d4c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Text();
 
-  /// @brief Method set_Text, addr 0x647cadc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_Text, addr 0x6463d54, size 0x1c, virtual false, abstract: false, final false
   inline void set_Text(::StringW value);
 
 protected:
@@ -159,7 +159,7 @@ public:
   DataError(DataError const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14016 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14014 };
 
   /// @brief Field _rowError, offset: 0x10, size: 0x8, def value: None
   ::StringW ____rowError;

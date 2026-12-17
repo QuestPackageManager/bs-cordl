@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatmapSaveDataVersion3/FxEventsCollection.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -42,10 +42,10 @@ public:
 
   __declspec(property(get = get_intEventsList)) ::System::Collections::Generic::IReadOnlyList_1<::BeatmapSaveDataVersion3::IntFxEventBaseData*>* intEventsList;
 
-  /// @brief Method AddEventAndGetIndex, addr 0x3a169c8, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method AddEventAndGetIndex, addr 0x3a011e0, size 0xd0, virtual false, abstract: false, final false
   inline int32_t AddEventAndGetIndex(::BeatmapSaveDataVersion3::FloatFxEventBaseData* e);
 
-  /// @brief Method AddEventAndGetIndex, addr 0x3a16a98, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method AddEventAndGetIndex, addr 0x3a012b0, size 0xd0, virtual false, abstract: false, final false
   inline int32_t AddEventAndGetIndex(::BeatmapSaveDataVersion3::IntFxEventBaseData* e);
 
   static inline ::BeatmapSaveDataVersion3::FxEventsCollection* New_ctor();
@@ -65,17 +65,17 @@ public:
 
   constexpr void __cordl_internal_set__il(::System::Collections::Generic::List_1<::BeatmapSaveDataVersion3::IntFxEventBaseData*>* value);
 
-  /// @brief Method .ctor, addr 0x3a16844, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a0105c, size 0xbc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x3a16900, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a01118, size 0xc8, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::List_1<::BeatmapSaveDataVersion3::IntFxEventBaseData*>* intFxEventBaseData,
                     ::System::Collections::Generic::List_1<::BeatmapSaveDataVersion3::FloatFxEventBaseData*>* floatFxEventBaseData);
 
-  /// @brief Method get_floatEventsList, addr 0x3a1683c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_floatEventsList, addr 0x3a01054, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IReadOnlyList_1<::BeatmapSaveDataVersion3::FloatFxEventBaseData*>* get_floatEventsList();
 
-  /// @brief Method get_intEventsList, addr 0x3a16834, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_intEventsList, addr 0x3a0104c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IReadOnlyList_1<::BeatmapSaveDataVersion3::IntFxEventBaseData*>* get_intEventsList();
 
 protected:
@@ -93,7 +93,7 @@ public:
   FxEventsCollection(FxEventsCollection const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14836 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14834 };
 
   /// [SerializeField]
   /// @brief Field _il, offset: 0x10, size: 0x8, def value: None

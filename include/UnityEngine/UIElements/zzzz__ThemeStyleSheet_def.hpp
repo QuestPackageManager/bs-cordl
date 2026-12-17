@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/ThemeStyleSheet.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__StyleSheet_def.hpp"
@@ -22,10 +22,10 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::ThemeStyleSheet* New_ctor();
 
-  /// @brief Method OnEnable, addr 0x7159804, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x7140a88, size 0x20, virtual true, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method .ctor, addr 0x7159824, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7140aa8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -8,7 +8,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<float_t (::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature::*)()>(
     &::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature::get_minResolutionScalar)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e878fc;
+  constexpr static std::size_t addrs = 0x6e6eb74;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -22,7 +22,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature::*)(float_t)>(
     &::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature::set_minResolutionScalar)> {
   constexpr static std::size_t size = 0xfc;
-  constexpr static std::size_t addrs = 0x6e87904;
+  constexpr static std::size_t addrs = 0x6e6eb7c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature*>(),
@@ -36,7 +36,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<float_t (::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature::*)()>(
     &::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature::get_maxResolutionScalar)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e87a00;
+  constexpr static std::size_t addrs = 0x6e6ec78;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -50,7 +50,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature::*)(float_t)>(
     &::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature::set_maxResolutionScalar)> {
   constexpr static std::size_t size = 0xfc;
-  constexpr static std::size_t addrs = 0x6e87a08;
+  constexpr static std::size_t addrs = 0x6e6ec80;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature*>(),
@@ -63,7 +63,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)()>(&::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature::get_usingSuggestedResolutionScale)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x6e87b04;
+  constexpr static std::size_t addrs = 0x6e6ed7c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -76,7 +76,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(bool)>(&::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature::set_usingSuggestedResolutionScale)> {
   constexpr static std::size_t size = 0x64;
-  constexpr static std::size_t addrs = 0x6e87b60;
+  constexpr static std::size_t addrs = 0x6e6edd8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature*>(),
@@ -90,7 +90,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature::*)(uint64_t)>(
     &::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature::OnInstanceCreate)> {
   constexpr static std::size_t size = 0x1f4;
-  constexpr static std::size_t addrs = 0x6e87bc4;
+  constexpr static std::size_t addrs = 0x6e6ee3c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature*>(),
@@ -103,7 +103,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)()>(&::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature::IsAutomaticDynamicResolutionScalingSupported)> {
   constexpr static std::size_t size = 0x50;
-  constexpr static std::size_t addrs = 0x6e88024;
+  constexpr static std::size_t addrs = 0x6e6f29c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -117,7 +117,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(bool)>(&::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature::SetUsingSuggestedResolutionScale)> {
   constexpr static std::size_t size = 0xa4;
-  constexpr static std::size_t addrs = 0x6e88074;
+  constexpr static std::size_t addrs = 0x6e6f2ec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature*>(),
@@ -130,7 +130,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)()>(&::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature::Internal_IsAutomaticDynamicResolutionScalingSupported)> {
   constexpr static std::size_t size = 0x6c;
-  constexpr static std::size_t addrs = 0x6e87ebc;
+  constexpr static std::size_t addrs = 0x6e6f134;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature*>(),
@@ -143,7 +143,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(float_t, float_t)>(&::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature::Internal_SetMinMaxScalerResolution)> {
   constexpr static std::size_t size = 0x80;
-  constexpr static std::size_t addrs = 0x6e87fa4;
+  constexpr static std::size_t addrs = 0x6e6f21c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature*>(),
@@ -156,7 +156,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(bool)>(&::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature::Internal_SetUsingSuggestedResolutionScale)> {
   constexpr static std::size_t size = 0x7c;
-  constexpr static std::size_t addrs = 0x6e87f28;
+  constexpr static std::size_t addrs = 0x6e6f1a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature*>(),
@@ -170,7 +170,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature::*)()>(
     &::UnityEngine::XR::OpenXR::Features::AutomaticDynamicResolutionFeature::_ctor)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6e88118;
+  constexpr static std::size_t addrs = 0x6e6f390;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

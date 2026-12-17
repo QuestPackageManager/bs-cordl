@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/Vector3TransitionSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BaseTransitionSO_def.hpp"
@@ -91,25 +91,25 @@ public:
 
   constexpr void __cordl_internal_set__selectedState(::UnityEngine::Vector3 value);
 
-  /// @brief Method .ctor, addr 0x68aab94, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6891e0c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_disabledState, addr 0x68aab70, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_disabledState, addr 0x6891de8, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_disabledState();
 
-  /// @brief Method get_highlightedState, addr 0x68aab58, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_highlightedState, addr 0x6891dd0, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_highlightedState();
 
-  /// @brief Method get_normalState, addr 0x68aab4c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_normalState, addr 0x6891dc4, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_normalState();
 
-  /// @brief Method get_pressedState, addr 0x68aab64, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_pressedState, addr 0x6891ddc, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_pressedState();
 
-  /// @brief Method get_selectedAndHighlightedState, addr 0x68aab88, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_selectedAndHighlightedState, addr 0x6891e00, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_selectedAndHighlightedState();
 
-  /// @brief Method get_selectedState, addr 0x68aab7c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_selectedState, addr 0x6891df4, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_selectedState();
 
 protected:
@@ -127,7 +127,7 @@ public:
   Vector3TransitionSO(Vector3TransitionSO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23199 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23115 };
 
   /// [SerializeField]
   /// @brief Field _normalState, offset: 0x20, size: 0xc, def value: None

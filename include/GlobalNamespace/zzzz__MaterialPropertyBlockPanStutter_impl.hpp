@@ -14,7 +14,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::MaterialPropertyBlockPanStutter_PannedLayer::*)(::StringW, ::StringW, float_t)>(
     &::GlobalNamespace::MaterialPropertyBlockPanStutter_PannedLayer::_ctor)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x5cc025c;
+  constexpr static std::size_t addrs = 0x5ca7e7c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::MaterialPropertyBlockPanStutter_PannedLayer>(),
@@ -52,7 +52,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::MaterialPropertyBlockPanStutter::*)()>(&::GlobalNamespace::MaterialPropertyBlockPanStutter::OnEnable)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x5cbf458;
+  constexpr static std::size_t addrs = 0x5ca7078;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::MaterialPropertyBlockPanStutter*>(), { "OnEnable", {}, {} })));
@@ -64,7 +64,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::MaterialPropertyBlockPanStutter::*)()>(&::GlobalNamespace::MaterialPropertyBlockPanStutter::Update)> {
   constexpr static std::size_t size = 0x188;
-  constexpr static std::size_t addrs = 0x5cbf924;
+  constexpr static std::size_t addrs = 0x5ca7544;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::MaterialPropertyBlockPanStutter*>(), { "Update", {}, {} })));
@@ -76,7 +76,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::MaterialPropertyBlockPanStutter::*)()>(&::GlobalNamespace::MaterialPropertyBlockPanStutter::AdvancePhase)> {
   constexpr static std::size_t size = 0xc4;
-  constexpr static std::size_t addrs = 0x5cbfaac;
+  constexpr static std::size_t addrs = 0x5ca76cc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::MaterialPropertyBlockPanStutter*>(), { "AdvancePhase", {}, {} })));
@@ -89,7 +89,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::MaterialPropertyBlockPanStutter::*)(::UnityEngine::MaterialPropertyBlock*)>(
     &::GlobalNamespace::MaterialPropertyBlockPanStutter::ApplyLayerOffsets)> {
   constexpr static std::size_t size = 0xdc;
-  constexpr static std::size_t addrs = 0x5cbfb70;
+  constexpr static std::size_t addrs = 0x5ca7790;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::MaterialPropertyBlockPanStutter*>(),
@@ -102,7 +102,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::MaterialPropertyBlockPanStutter::*)(bool)>(&::GlobalNamespace::MaterialPropertyBlockPanStutter::RefreshLayerCaches)> {
   constexpr static std::size_t size = 0x420;
-  constexpr static std::size_t addrs = 0x5cbf504;
+  constexpr static std::size_t addrs = 0x5ca7124;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -116,7 +116,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::GlobalNamespace::MaterialPropertyBlockPanStutter::*)(int32_t)>(
     &::GlobalNamespace::MaterialPropertyBlockPanStutter::IsLayerGlitchEnabled)> {
   constexpr static std::size_t size = 0x30;
-  constexpr static std::size_t addrs = 0x5cbfd8c;
+  constexpr static std::size_t addrs = 0x5ca79ac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -130,7 +130,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::GlobalNamespace::MaterialPropertyBlockPanStutter::*)(int32_t, bool)>(
     &::GlobalNamespace::MaterialPropertyBlockPanStutter::SetLayerEnabled)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x5cbfdbc;
+  constexpr static std::size_t addrs = 0x5ca79dc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -145,7 +145,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::ArrayW<::GlobalNamespace::MaterialPropertyBlockPanStutter_PannedLayer> (*)(::UnityEngine::Material*)>(
     &::GlobalNamespace::MaterialPropertyBlockPanStutter::ResolveLayers)> {
   constexpr static std::size_t size = 0x108;
-  constexpr static std::size_t addrs = 0x5cbfc84;
+  constexpr static std::size_t addrs = 0x5ca78a4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -159,7 +159,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::UnityEngine::Material> (*)(::ArrayW<::UnityEngine::Renderer*>)>(
     &::GlobalNamespace::MaterialPropertyBlockPanStutter::GetFirstSharedMaterial)> {
   constexpr static std::size_t size = 0x38;
-  constexpr static std::size_t addrs = 0x5cbfc4c;
+  constexpr static std::size_t addrs = 0x5ca786c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::MaterialPropertyBlockPanStutter*>(),
@@ -172,7 +172,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::MaterialPropertyBlockPanStutter::*)()>(&::GlobalNamespace::MaterialPropertyBlockPanStutter::_ctor)> {
   constexpr static std::size_t size = 0x24;
-  constexpr static std::size_t addrs = 0x5cbfe08;
+  constexpr static std::size_t addrs = 0x5ca7a28;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::MaterialPropertyBlockPanStutter*>(), { ".ctor", {}, {} })));

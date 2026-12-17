@@ -820,7 +820,7 @@ inline void UnityEngine::Rendering::IUnsafeCommandBuffer::RequestAsyncReadbackIn
                                                                                               ::System::Action_1<::UnityEngine::Rendering::AsyncGPUReadbackRequest>* callback) {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::UnityEngine::Rendering::IUnsafeCommandBuffer*>(), 11 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, output, src, callback);
 }
 template <typename T>
@@ -829,7 +829,7 @@ inline void UnityEngine::Rendering::IUnsafeCommandBuffer::RequestAsyncReadbackIn
                                                                                               int32_t offset, ::System::Action_1<::UnityEngine::Rendering::AsyncGPUReadbackRequest>* callback) {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::UnityEngine::Rendering::IUnsafeCommandBuffer*>(), 12 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, output, src, size, offset, callback);
 }
 template <typename T>
@@ -838,7 +838,7 @@ inline void UnityEngine::Rendering::IUnsafeCommandBuffer::RequestAsyncReadbackIn
                                                                                               ::System::Action_1<::UnityEngine::Rendering::AsyncGPUReadbackRequest>* callback) {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::UnityEngine::Rendering::IUnsafeCommandBuffer*>(), 13 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, output, src, callback);
 }
 template <typename T>
@@ -847,7 +847,7 @@ inline void UnityEngine::Rendering::IUnsafeCommandBuffer::RequestAsyncReadbackIn
                                                                                               int32_t offset, ::System::Action_1<::UnityEngine::Rendering::AsyncGPUReadbackRequest>* callback) {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::UnityEngine::Rendering::IUnsafeCommandBuffer*>(), 14 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, output, src, size, offset, callback);
 }
 template <typename T>
@@ -856,7 +856,7 @@ inline void UnityEngine::Rendering::IUnsafeCommandBuffer::RequestAsyncReadbackIn
                                                                                               ::System::Action_1<::UnityEngine::Rendering::AsyncGPUReadbackRequest>* callback) {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::UnityEngine::Rendering::IUnsafeCommandBuffer*>(), 15 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, output, src, callback);
 }
 template <typename T>
@@ -865,7 +865,7 @@ inline void UnityEngine::Rendering::IUnsafeCommandBuffer::RequestAsyncReadbackIn
                                                                                               ::System::Action_1<::UnityEngine::Rendering::AsyncGPUReadbackRequest>* callback) {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::UnityEngine::Rendering::IUnsafeCommandBuffer*>(), 16 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, output, src, mipIndex, callback);
 }
 template <typename T>
@@ -875,7 +875,7 @@ inline void UnityEngine::Rendering::IUnsafeCommandBuffer::RequestAsyncReadbackIn
                                                                                               ::System::Action_1<::UnityEngine::Rendering::AsyncGPUReadbackRequest>* callback) {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::UnityEngine::Rendering::IUnsafeCommandBuffer*>(), 17 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, output, src, mipIndex, dstFormat, callback);
 }
 template <typename T>
@@ -885,7 +885,7 @@ inline void UnityEngine::Rendering::IUnsafeCommandBuffer::RequestAsyncReadbackIn
                                                                                               ::System::Action_1<::UnityEngine::Rendering::AsyncGPUReadbackRequest>* callback) {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::UnityEngine::Rendering::IUnsafeCommandBuffer*>(), 18 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, output, src, mipIndex, dstFormat, callback);
 }
 template <typename T>
@@ -895,7 +895,7 @@ inline void UnityEngine::Rendering::IUnsafeCommandBuffer::RequestAsyncReadbackIn
                                                                                               ::System::Action_1<::UnityEngine::Rendering::AsyncGPUReadbackRequest>* callback) {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::UnityEngine::Rendering::IUnsafeCommandBuffer*>(), 19 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, output, src, mipIndex, x, width, y, height, z, depth, callback);
 }
 template <typename T>
@@ -906,7 +906,7 @@ inline void UnityEngine::Rendering::IUnsafeCommandBuffer::RequestAsyncReadbackIn
                                                                                               ::System::Action_1<::UnityEngine::Rendering::AsyncGPUReadbackRequest>* callback) {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::UnityEngine::Rendering::IUnsafeCommandBuffer*>(), 20 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, output, src, mipIndex, x, width, y, height, z, depth, dstFormat, callback);
 }
 template <typename T>
@@ -917,7 +917,7 @@ inline void UnityEngine::Rendering::IUnsafeCommandBuffer::RequestAsyncReadbackIn
                                                                                               ::System::Action_1<::UnityEngine::Rendering::AsyncGPUReadbackRequest>* callback) {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::UnityEngine::Rendering::IUnsafeCommandBuffer*>(), 21 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, output, src, mipIndex, x, width, y, height, z, depth, dstFormat, callback);
 }
 inline void UnityEngine::Rendering::IUnsafeCommandBuffer::Clear() {

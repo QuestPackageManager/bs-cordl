@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerLeaderboardPanelController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__MultiplayerLeaderboardPanelItem_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(MultiplayerLeaderboardPanelController)
 namespace GlobalNamespace {
 class MultiplayerScoreProvider;
@@ -33,10 +33,10 @@ public:
 
   static inline ::GlobalNamespace::MultiplayerLeaderboardPanelController* New_ctor();
 
-  /// @brief Method Start, addr 0x5e03630, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5dea7a0, size 0x54, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x5e036b0, size 0x238, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5dea820, size 0x238, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::ArrayW<::UnityW<::GlobalNamespace::MultiplayerLeaderboardPanelItem>> const& __cordl_internal_get__items() const;
@@ -51,7 +51,7 @@ public:
 
   constexpr void __cordl_internal_set__scoreProvider(::UnityW<::GlobalNamespace::MultiplayerScoreProvider> value);
 
-  /// @brief Method .ctor, addr 0x5e03bb0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dead20, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

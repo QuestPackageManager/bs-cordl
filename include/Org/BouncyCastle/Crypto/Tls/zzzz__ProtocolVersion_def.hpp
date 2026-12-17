@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Tls/ProtocolVersion.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ProtocolVersion)
 namespace System {
@@ -60,33 +60,33 @@ public:
   /// @brief Field version, offset 0x10, size 0x4
   __declspec(property(get = __cordl_internal_get_version, put = __cordl_internal_set_version)) int32_t version;
 
-  /// @brief Method Equals, addr 0x371ca20, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Equals, addr 0x3707238, size 0x20, virtual false, abstract: false, final false
   inline bool Equals(::Org::BouncyCastle::Crypto::Tls::ProtocolVersion* other);
 
-  /// @brief Method Equals, addr 0x371c994, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x37071ac, size 0x8c, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* other);
 
-  /// @brief Method Get, addr 0x371ca48, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x3707260, size 0x1f4, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::Tls::ProtocolVersion* Get(int32_t major, int32_t minor);
 
-  /// @brief Method GetEquivalentTLSVersion, addr 0x371c82c, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method GetEquivalentTLSVersion, addr 0x3707044, size 0xc4, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Tls::ProtocolVersion* GetEquivalentTLSVersion();
 
-  /// @brief Method GetHashCode, addr 0x371ca40, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x3707258, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetUnknownVersion, addr 0x371cc3c, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method GetUnknownVersion, addr 0x3707454, size 0x178, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::Tls::ProtocolVersion* GetUnknownVersion(int32_t major, int32_t minor, ::StringW prefix);
 
-  /// @brief Method IsEqualOrEarlierVersionOf, addr 0x371c8f0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method IsEqualOrEarlierVersionOf, addr 0x3707108, size 0x54, virtual false, abstract: false, final false
   inline bool IsEqualOrEarlierVersionOf(::Org::BouncyCastle::Crypto::Tls::ProtocolVersion* version);
 
-  /// @brief Method IsLaterVersionOf, addr 0x371c944, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method IsLaterVersionOf, addr 0x370715c, size 0x50, virtual false, abstract: false, final false
   inline bool IsLaterVersionOf(::Org::BouncyCastle::Crypto::Tls::ProtocolVersion* version);
 
   static inline ::Org::BouncyCastle::Crypto::Tls::ProtocolVersion* New_ctor(int32_t v, ::StringW name);
 
-  /// @brief Method ToString, addr 0x371cdb4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x37075cc, size 0x8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::StringW const& __cordl_internal_get_name() const;
@@ -101,7 +101,7 @@ public:
 
   constexpr void __cordl_internal_set_version(int32_t value);
 
-  /// @brief Method .ctor, addr 0x371c770, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3706f88, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(int32_t v, ::StringW name);
 
   static inline ::Org::BouncyCastle::Crypto::Tls::ProtocolVersion* getStaticF_DTLSv10();
@@ -116,22 +116,22 @@ public:
 
   static inline ::Org::BouncyCastle::Crypto::Tls::ProtocolVersion* getStaticF_TLSv12();
 
-  /// @brief Method get_FullVersion, addr 0x371c780, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FullVersion, addr 0x3706f98, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_FullVersion();
 
-  /// @brief Method get_IsDtls, addr 0x371c79c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_IsDtls, addr 0x3706fb4, size 0x14, virtual false, abstract: false, final false
   inline bool get_IsDtls();
 
-  /// @brief Method get_IsSsl, addr 0x371c7b0, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method get_IsSsl, addr 0x3706fc8, size 0x68, virtual false, abstract: false, final false
   inline bool get_IsSsl();
 
-  /// @brief Method get_IsTls, addr 0x371c818, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_IsTls, addr 0x3707030, size 0x14, virtual false, abstract: false, final false
   inline bool get_IsTls();
 
-  /// @brief Method get_MajorVersion, addr 0x371c788, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_MajorVersion, addr 0x3706fa0, size 0xc, virtual false, abstract: false, final false
   inline int32_t get_MajorVersion();
 
-  /// @brief Method get_MinorVersion, addr 0x371c794, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MinorVersion, addr 0x3706fac, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_MinorVersion();
 
   static inline void setStaticF_DTLSv10(::Org::BouncyCastle::Crypto::Tls::ProtocolVersion* value);

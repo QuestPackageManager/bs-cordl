@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Threading/ExecutionContextSwitcher.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Threading/zzzz__ExecutionContext_def.hpp"
@@ -27,12 +27,12 @@ struct CORDL_TYPE ExecutionContextSwitcher {
 public:
   // Declarations
   /// [ReliabilityContract((System.Runtime.ConstrainedExecution.Consistency)3, (System.Runtime.ConstrainedExecution.Cer)1)]
-  /// @brief Method Undo, addr 0x6106e30, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method Undo, addr 0x60ee09c, size 0x8c, virtual false, abstract: false, final false
   inline void Undo();
 
   /// [HandleProcessCorruptedStateExceptions]
   /// [ReliabilityContract((System.Runtime.ConstrainedExecution.Consistency)3, (System.Runtime.ConstrainedExecution.Cer)1)]
-  /// @brief Method UndoNoThrow, addr 0x6106dac, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method UndoNoThrow, addr 0x60ee018, size 0x84, virtual false, abstract: false, final false
   inline bool UndoNoThrow();
 
   // Ctor Parameters []

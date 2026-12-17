@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/NativeTypes/XrSpatialUpdateSnapshotCreateInfoEXT.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/XR/OpenXR/NativeTypes/zzzz__XrStructureType_def.hpp"
@@ -44,44 +44,44 @@ public:
 
   __declspec(property(get = get_type)) ::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType type;
 
-  /// @brief Method .ctor, addr 0x6e81544, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e687bc, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(uint32_t entityCount, uint64_t* entities, uint32_t componentTypeCount, ::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialComponentTypeEXT* componentTypes, uint64_t baseSpace,
                     int64_t time);
 
-  /// @brief Method .ctor, addr 0x6e8151c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e68794, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(void* next, uint32_t entityCount, uint64_t* entities, uint32_t componentTypeCount, ::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialComponentTypeEXT* componentTypes,
                     uint64_t baseSpace, int64_t time);
 
   /// [CompilerGenerated]
-  /// @brief Method get_baseSpace, addr 0x6e8150c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_baseSpace, addr 0x6e68784, size 0x8, virtual false, abstract: false, final false
   inline uint64_t get_baseSpace();
 
   /// [CompilerGenerated]
-  /// @brief Method get_componentTypeCount, addr 0x6e814fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_componentTypeCount, addr 0x6e68774, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_componentTypeCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_componentTypes, addr 0x6e81504, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_componentTypes, addr 0x6e6877c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialComponentTypeEXT* get_componentTypes();
 
   /// [CompilerGenerated]
-  /// @brief Method get_entities, addr 0x6e814f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_entities, addr 0x6e6876c, size 0x8, virtual false, abstract: false, final false
   inline uint64_t* get_entities();
 
   /// [CompilerGenerated]
-  /// @brief Method get_entityCount, addr 0x6e814ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_entityCount, addr 0x6e68764, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_entityCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_next, addr 0x6e814e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_next, addr 0x6e6875c, size 0x8, virtual false, abstract: false, final false
   inline void* get_next();
 
   /// [CompilerGenerated]
-  /// @brief Method get_time, addr 0x6e81514, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_time, addr 0x6e6878c, size 0x8, virtual false, abstract: false, final false
   inline int64_t get_time();
 
   /// [CompilerGenerated]
-  /// @brief Method get_type, addr 0x6e814dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_type, addr 0x6e68754, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType get_type();
 
   // Ctor Parameters []
@@ -100,7 +100,7 @@ public:
                                                  int64_t _time_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17605 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17603 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x40 };

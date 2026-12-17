@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Zenject/FactoryArgumentsToChoiceBinder_11.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__FactoryToChoiceBinder_11_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(FactoryArgumentsToChoiceBinder_11)
 namespace System::Collections::Generic {
 template <typename T> class IEnumerable_1;
@@ -106,7 +106,7 @@ public:
   FactoryArgumentsToChoiceBinder_11(FactoryArgumentsToChoiceBinder_11 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15091 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15089 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

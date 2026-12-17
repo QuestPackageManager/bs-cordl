@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Reflection/CustomAttributeExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
@@ -37,15 +37,15 @@ class CORDL_TYPE CustomAttributeExtensions : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method GetCustomAttribute, addr 0x5fda630, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetCustomAttribute, addr 0x5fc189c, size 0x8, virtual false, abstract: false, final false
   static inline ::System::Attribute* GetCustomAttribute(::System::Reflection::Assembly* element, ::System::Type* attributeType);
 
   /// [Extension]
-  /// @brief Method GetCustomAttribute, addr 0x5fda638, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetCustomAttribute, addr 0x5fc18a4, size 0x8, virtual false, abstract: false, final false
   static inline ::System::Attribute* GetCustomAttribute(::System::Reflection::MemberInfo* element, ::System::Type* attributeType);
 
   /// [Extension]
-  /// @brief Method GetCustomAttribute, addr 0x5fda640, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetCustomAttribute, addr 0x5fc18ac, size 0x8, virtual false, abstract: false, final false
   static inline ::System::Attribute* GetCustomAttribute(::System::Reflection::MemberInfo* element, ::System::Type* attributeType, bool inherit);
 
   /// [Extension]
@@ -67,19 +67,19 @@ public:
   static inline T GetCustomAttribute(::System::Reflection::MemberInfo* element, bool inherit);
 
   /// [Extension]
-  /// @brief Method GetCustomAttributes, addr 0x5fda648, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetCustomAttributes, addr 0x5fc18b4, size 0x8, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::IEnumerable_1<::System::Attribute*>* GetCustomAttributes(::System::Reflection::Assembly* element);
 
   /// [Extension]
-  /// @brief Method GetCustomAttributes, addr 0x5fda650, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetCustomAttributes, addr 0x5fc18bc, size 0x8, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::IEnumerable_1<::System::Attribute*>* GetCustomAttributes(::System::Reflection::MemberInfo* element);
 
   /// [Extension]
-  /// @brief Method GetCustomAttributes, addr 0x5fda658, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetCustomAttributes, addr 0x5fc18c4, size 0x8, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::IEnumerable_1<::System::Attribute*>* GetCustomAttributes(::System::Reflection::MemberInfo* element, ::System::Type* attributeType);
 
   /// [Extension]
-  /// @brief Method GetCustomAttributes, addr 0x5fda660, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetCustomAttributes, addr 0x5fc18cc, size 0x8, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::IEnumerable_1<::System::Attribute*>* GetCustomAttributes(::System::Reflection::MemberInfo* element, ::System::Type* attributeType, bool inherit);
 
   /// [Extension]
@@ -95,7 +95,7 @@ public:
   static inline ::System::Collections::Generic::IEnumerable_1<T>* GetCustomAttributes(::System::Reflection::MemberInfo* element, bool inherit);
 
   /// [Extension]
-  /// @brief Method IsDefined, addr 0x5fda668, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method IsDefined, addr 0x5fc18d4, size 0x8, virtual false, abstract: false, final false
   static inline bool IsDefined(::System::Reflection::MemberInfo* element, ::System::Type* attributeType);
 
 protected:

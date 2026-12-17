@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatSaberNetworkConstants.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(BeatSaberNetworkConstants)
 // Forward declare root types
 namespace GlobalNamespace {
@@ -35,7 +35,7 @@ public:
   BeatSaberNetworkConstants(BeatSaberNetworkConstants const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19438 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19436 };
 
   /// @brief Field dedicatedServerState offset 0xffffffff size 0x8
   static constexpr ::ConstString dedicatedServerState{ u"dedicated_server" };

@@ -19,7 +19,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::RenderStateBlock::*)(::UnityEngine::Rendering::RenderStateMask)>(
     &::UnityEngine::Rendering::RenderStateBlock::_ctor)> {
   constexpr static std::size_t size = 0xd4;
-  constexpr static std::size_t addrs = 0x6fc0418;
+  constexpr static std::size_t addrs = 0x6fa769c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -33,7 +33,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::RenderStateBlock::*)(::UnityEngine::Rendering::BlendState)>(
     &::UnityEngine::Rendering::RenderStateBlock::set_blendState)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6fc054c;
+  constexpr static std::size_t addrs = 0x6fa77d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -47,7 +47,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::RenderStateBlock::*)(::UnityEngine::Rendering::RasterState)>(
     &::UnityEngine::Rendering::RenderStateBlock::set_rasterState)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6fc0554;
+  constexpr static std::size_t addrs = 0x6fa77d8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -62,7 +62,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::RenderStateBlock::*)(::UnityEngine::Rendering::DepthState)>(
     &::UnityEngine::Rendering::RenderStateBlock::set_depthState)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6fc0560;
+  constexpr static std::size_t addrs = 0x6fa77e4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -76,7 +76,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering::StencilState (::UnityEngine::Rendering::RenderStateBlock::*)()>(
     &::UnityEngine::Rendering::RenderStateBlock::get_stencilState)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x6fc0568;
+  constexpr static std::size_t addrs = 0x6fa77ec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::RenderStateBlock>(), { "get_stencilState", {}, {} })));
@@ -89,7 +89,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::RenderStateBlock::*)(::UnityEngine::Rendering::StencilState)>(
     &::UnityEngine::Rendering::RenderStateBlock::set_stencilState)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6fc0578;
+  constexpr static std::size_t addrs = 0x6fa77fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -103,7 +103,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Rendering::RenderStateBlock::*)()>(&::UnityEngine::Rendering::RenderStateBlock::get_stencilReference)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6fc0584;
+  constexpr static std::size_t addrs = 0x6fa7808;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::RenderStateBlock>(), { "get_stencilReference", {}, {} })));
@@ -115,7 +115,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::RenderStateBlock::*)(int32_t)>(&::UnityEngine::Rendering::RenderStateBlock::set_stencilReference)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6fc058c;
+  constexpr static std::size_t addrs = 0x6fa7810;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -129,7 +129,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering::RenderStateMask (::UnityEngine::Rendering::RenderStateBlock::*)()>(
     &::UnityEngine::Rendering::RenderStateBlock::get_mask)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6fc0594;
+  constexpr static std::size_t addrs = 0x6fa7818;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::RenderStateBlock>(), { "get_mask", {}, {} })));
@@ -142,7 +142,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::RenderStateBlock::*)(::UnityEngine::Rendering::RenderStateMask)>(
     &::UnityEngine::Rendering::RenderStateBlock::set_mask)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6fc059c;
+  constexpr static std::size_t addrs = 0x6fa7820;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -156,7 +156,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::Rendering::RenderStateBlock::*)(::UnityEngine::Rendering::RenderStateBlock)>(
     &::UnityEngine::Rendering::RenderStateBlock::Equals)> {
   constexpr static std::size_t size = 0x100;
-  constexpr static std::size_t addrs = 0x6fc05a4;
+  constexpr static std::size_t addrs = 0x6fa7828;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -169,7 +169,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::Rendering::RenderStateBlock::*)(::System::Object*)>(&::UnityEngine::Rendering::RenderStateBlock::Equals)> {
   constexpr static std::size_t size = 0x94;
-  constexpr static std::size_t addrs = 0x6fc0754;
+  constexpr static std::size_t addrs = 0x6fa79d8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -182,7 +182,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Rendering::RenderStateBlock::*)()>(&::UnityEngine::Rendering::RenderStateBlock::GetHashCode)> {
   constexpr static std::size_t size = 0xf0;
-  constexpr static std::size_t addrs = 0x6fc07e8;
+  constexpr static std::size_t addrs = 0x6fa7a6c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

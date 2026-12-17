@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/ProbeVolumeGlobalSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -52,19 +52,19 @@ public:
 
   constexpr void __cordl_internal_set_m_Version(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6bef828, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6bd6aa0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_probeVolumeDisableStreamingAssets, addr 0x6bef7b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_probeVolumeDisableStreamingAssets, addr 0x6bd6a28, size 0x8, virtual false, abstract: false, final false
   inline bool get_probeVolumeDisableStreamingAssets();
 
-  /// @brief Method get_version, addr 0x6bef7a8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_version, addr 0x6bd6a20, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_version();
 
   /// @brief Convert to "::UnityEngine::Rendering::IRenderPipelineGraphicsSettings"
   constexpr ::UnityEngine::Rendering::IRenderPipelineGraphicsSettings* i___UnityEngine__Rendering__IRenderPipelineGraphicsSettings() noexcept;
 
-  /// @brief Method set_probeVolumeDisableStreamingAssets, addr 0x6bef7b8, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method set_probeVolumeDisableStreamingAssets, addr 0x6bd6a30, size 0x70, virtual false, abstract: false, final false
   inline void set_probeVolumeDisableStreamingAssets(bool value);
 
 protected:
@@ -82,7 +82,7 @@ public:
   ProbeVolumeGlobalSettings(ProbeVolumeGlobalSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9023 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9021 };
 
   /// [SerializeField]
   /// [HideInInspector]

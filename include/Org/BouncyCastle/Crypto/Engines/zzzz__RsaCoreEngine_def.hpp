@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Engines/RsaCoreEngine.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RsaCoreEngine)
 namespace Org::BouncyCastle::Crypto::Parameters {
@@ -45,27 +45,27 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::IRsa"
   constexpr operator ::Org::BouncyCastle::Crypto::IRsa*() noexcept;
 
-  /// @brief Method CheckInitialised, addr 0x36704e0, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method CheckInitialised, addr 0x365acf8, size 0x58, virtual false, abstract: false, final false
   inline void CheckInitialised();
 
-  /// @brief Method ConvertInput, addr 0x3670718, size 0x118, virtual true, abstract: false, final false
+  /// @brief Method ConvertInput, addr 0x365af30, size 0x118, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* ConvertInput(::ArrayW<uint8_t> inBuf, int32_t inOff, int32_t inLen);
 
-  /// @brief Method ConvertOutput, addr 0x3670830, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method ConvertOutput, addr 0x365b048, size 0xd4, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> ConvertOutput(::Org::BouncyCastle::Math::BigInteger* result);
 
-  /// @brief Method GetInputBlockSize, addr 0x36706a0, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method GetInputBlockSize, addr 0x365aeb8, size 0x3c, virtual true, abstract: false, final false
   inline int32_t GetInputBlockSize();
 
-  /// @brief Method GetOutputBlockSize, addr 0x36706dc, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method GetOutputBlockSize, addr 0x365aef4, size 0x3c, virtual true, abstract: false, final false
   inline int32_t GetOutputBlockSize();
 
-  /// @brief Method Init, addr 0x3670538, size 0x168, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x365ad50, size 0x168, virtual true, abstract: false, final false
   inline void Init(bool forEncryption, ::Org::BouncyCastle::Crypto::ICipherParameters* parameters);
 
   static inline ::Org::BouncyCastle::Crypto::Engines::RsaCoreEngine* New_ctor();
 
-  /// @brief Method ProcessBlock, addr 0x3670904, size 0x16c, virtual true, abstract: false, final false
+  /// @brief Method ProcessBlock, addr 0x365b11c, size 0x16c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* ProcessBlock(::Org::BouncyCastle::Math::BigInteger* input);
 
   constexpr int32_t const& __cordl_internal_get_bitSize() const;
@@ -86,7 +86,7 @@ public:
 
   constexpr void __cordl_internal_set_key(::Org::BouncyCastle::Crypto::Parameters::RsaKeyParameters* value);
 
-  /// @brief Method .ctor, addr 0x366f70c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3659f24, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::IRsa"

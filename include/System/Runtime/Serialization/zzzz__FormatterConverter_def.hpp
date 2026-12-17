@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/FormatterConverter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(FormatterConverter)
@@ -34,30 +34,30 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::IFormatterConverter"
   constexpr operator ::System::Runtime::Serialization::IFormatterConverter*() noexcept;
 
-  /// @brief Method Convert, addr 0x5fa0bb4, size 0xb0, virtual true, abstract: false, final true
+  /// @brief Method Convert, addr 0x5f87e20, size 0xb0, virtual true, abstract: false, final true
   inline ::System::Object* Convert(::System::Object* value, ::System::Type* type);
 
   static inline ::System::Runtime::Serialization::FormatterConverter* New_ctor();
 
-  /// @brief Method ThrowValueNullException, addr 0x5fa0c64, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method ThrowValueNullException, addr 0x5f87ed0, size 0x4c, virtual false, abstract: false, final false
   static inline void ThrowValueNullException();
 
-  /// @brief Method ToBoolean, addr 0x5fa0cb0, size 0xa0, virtual true, abstract: false, final true
+  /// @brief Method ToBoolean, addr 0x5f87f1c, size 0xa0, virtual true, abstract: false, final true
   inline bool ToBoolean(::System::Object* value);
 
-  /// @brief Method ToInt32, addr 0x5fa0d50, size 0xa0, virtual true, abstract: false, final true
+  /// @brief Method ToInt32, addr 0x5f87fbc, size 0xa0, virtual true, abstract: false, final true
   inline int32_t ToInt32(::System::Object* value);
 
-  /// @brief Method ToInt64, addr 0x5fa0df0, size 0xa0, virtual true, abstract: false, final true
+  /// @brief Method ToInt64, addr 0x5f8805c, size 0xa0, virtual true, abstract: false, final true
   inline int64_t ToInt64(::System::Object* value);
 
-  /// @brief Method ToSingle, addr 0x5fa0e90, size 0xa0, virtual true, abstract: false, final true
+  /// @brief Method ToSingle, addr 0x5f880fc, size 0xa0, virtual true, abstract: false, final true
   inline float_t ToSingle(::System::Object* value);
 
-  /// @brief Method ToString, addr 0x5fa0f30, size 0xa0, virtual true, abstract: false, final true
+  /// @brief Method ToString, addr 0x5f8819c, size 0xa0, virtual true, abstract: false, final true
   inline ::StringW ToString(::System::Object* value);
 
-  /// @brief Method .ctor, addr 0x5fa0fd0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f8823c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::System::Runtime::Serialization::IFormatterConverter"

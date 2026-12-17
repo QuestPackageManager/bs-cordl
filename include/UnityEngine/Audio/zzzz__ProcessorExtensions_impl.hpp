@@ -11,7 +11,7 @@ template <typename T>
 inline T* UnityEngine::Audio::ProcessorExtensions::CAllocChunk() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Audio::ProcessorExtensions*>(), { "CAllocChunk", { ::i2c::class_of<T>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T*>(nullptr, ___internal_method);
 }
 template <typename TControl, typename TRealtime>
@@ -27,7 +27,7 @@ inline void UnityEngine::Audio::ProcessorExtensions::DispatchGenericControl(::by
                                                 { ::i2c::class_of<TControl>(), ::i2c::class_of<TRealtime>() },
                                                 { ::i2c::type_of<::by_ref<TControl>>(), ::i2c::type_of<::by_ref<TRealtime>>(), ::i2c::type_of<::by_ref<::UnityEngine::Audio::ProcessorHeader const>>(),
                                                   ::i2c::type_of<void*>(), ::i2c::type_of<::UnityEngine::Audio::ControlFunction>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TControl>(), ::i2c::class_of<TRealtime>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TControl>(), ::i2c::class_of<TRealtime>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, control, realtime, header, additionalPtr, function);
 }
 template <typename T>
@@ -41,7 +41,7 @@ inline void UnityEngine::Audio::ProcessorExtensions::DispatchGenericProcessor(::
                                                                                            { ::i2c::class_of<T>() },
                                                                                            { ::i2c::type_of<::by_ref<T>>(), ::i2c::type_of<::by_ref<::UnityEngine::Audio::ProcessorHeader const>>(),
                                                                                              ::i2c::type_of<void*>(), ::i2c::type_of<::UnityEngine::Audio::ProcessorFunction>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, processor, header, additionalPtr, function);
 }
 // Ctor Parameters []

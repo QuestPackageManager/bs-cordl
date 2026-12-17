@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/EndPointListener.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(EndPointListener)
 namespace System::Collections::Generic {
@@ -93,48 +93,48 @@ public:
   __declspec(property(get = __cordl_internal_get_unregistered,
                       put = __cordl_internal_set_unregistered)) ::System::Collections::Generic::Dictionary_2<::System::Net::HttpConnection*, ::System::Net::HttpConnection*>* unregistered;
 
-  /// @brief Method Accept, addr 0x68929f4, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method Accept, addr 0x6879c6c, size 0x150, virtual false, abstract: false, final false
   static inline void Accept(::System::Net::Sockets::Socket* socket, ::System::Net::Sockets::SocketAsyncEventArgs* e, ::by_ref<::System::Net::Sockets::Socket*> accepted);
 
-  /// @brief Method AddPrefix, addr 0x6894a68, size 0x380, virtual false, abstract: false, final false
+  /// @brief Method AddPrefix, addr 0x687bce0, size 0x380, virtual false, abstract: false, final false
   inline void AddPrefix(::System::Net::ListenerPrefix* prefix, ::System::Net::HttpListener* listener);
 
-  /// @brief Method AddSpecial, addr 0x6893e28, size 0x33c, virtual false, abstract: false, final false
+  /// @brief Method AddSpecial, addr 0x687b0a0, size 0x33c, virtual false, abstract: false, final false
   inline void AddSpecial(::System::Collections::ArrayList* coll, ::System::Net::ListenerPrefix* prefix);
 
-  /// @brief Method BindContext, addr 0x68932d0, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method BindContext, addr 0x687a548, size 0x58, virtual false, abstract: false, final false
   inline bool BindContext(::System::Net::HttpListenerContext* context);
 
-  /// @brief Method CheckIfRemove, addr 0x6894254, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method CheckIfRemove, addr 0x687b4cc, size 0xd0, virtual false, abstract: false, final false
   inline void CheckIfRemove();
 
-  /// @brief Method Close, addr 0x6894578, size 0x260, virtual false, abstract: false, final false
+  /// @brief Method Close, addr 0x687b7f0, size 0x260, virtual false, abstract: false, final false
   inline void Close();
 
-  /// @brief Method MatchFromList, addr 0x6893b18, size 0x310, virtual false, abstract: false, final false
+  /// @brief Method MatchFromList, addr 0x687ad90, size 0x310, virtual false, abstract: false, final false
   inline ::System::Net::HttpListener* MatchFromList(::StringW host, ::StringW path, ::System::Collections::ArrayList* list, ::by_ref<::System::Net::ListenerPrefix*> prefix);
 
   static inline ::System::Net::EndPointListener* New_ctor(::System::Net::HttpListener* listener, ::System::Net::IPAddress* addr, int32_t port, bool secure);
 
-  /// @brief Method OnAccept, addr 0x68931c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method OnAccept, addr 0x687a438, size 0x8, virtual false, abstract: false, final false
   static inline void OnAccept(::System::Object* sender, ::System::Net::Sockets::SocketAsyncEventArgs* e);
 
-  /// @brief Method ProcessAccept, addr 0x6892b4c, size 0x25c, virtual false, abstract: false, final false
+  /// @brief Method ProcessAccept, addr 0x6879dc4, size 0x25c, virtual false, abstract: false, final false
   static inline void ProcessAccept(::System::Net::Sockets::SocketAsyncEventArgs* args);
 
-  /// @brief Method RemoveConnection, addr 0x68931c8, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method RemoveConnection, addr 0x687a440, size 0x108, virtual false, abstract: false, final false
   inline void RemoveConnection(::System::Net::HttpConnection* conn);
 
-  /// @brief Method RemovePrefix, addr 0x6894de8, size 0x2b4, virtual false, abstract: false, final false
+  /// @brief Method RemovePrefix, addr 0x687c060, size 0x2b4, virtual false, abstract: false, final false
   inline void RemovePrefix(::System::Net::ListenerPrefix* prefix, ::System::Net::HttpListener* listener);
 
-  /// @brief Method RemoveSpecial, addr 0x6894164, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method RemoveSpecial, addr 0x687b3dc, size 0xf0, virtual false, abstract: false, final false
   inline bool RemoveSpecial(::System::Collections::ArrayList* coll, ::System::Net::ListenerPrefix* prefix);
 
-  /// @brief Method SearchListener, addr 0x6893328, size 0x620, virtual false, abstract: false, final false
+  /// @brief Method SearchListener, addr 0x687a5a0, size 0x620, virtual false, abstract: false, final false
   inline ::System::Net::HttpListener* SearchListener(::System::Uri* uri, ::by_ref<::System::Net::ListenerPrefix*> prefix);
 
-  /// @brief Method UnbindContext, addr 0x6893948, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method UnbindContext, addr 0x687abc0, size 0x24, virtual false, abstract: false, final false
   inline void UnbindContext(::System::Net::HttpListenerContext* context);
 
   constexpr ::System::Collections::ArrayList* const& __cordl_internal_get_all() const;
@@ -191,10 +191,10 @@ public:
 
   constexpr void __cordl_internal_set_unregistered(::System::Collections::Generic::Dictionary_2<::System::Net::HttpConnection*, ::System::Net::HttpConnection*>* value);
 
-  /// @brief Method .ctor, addr 0x6892344, size 0x274, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68795bc, size 0x274, virtual false, abstract: false, final false
   inline void _ctor(::System::Net::HttpListener* listener, ::System::Net::IPAddress* addr, int32_t port, bool secure);
 
-  /// @brief Method get_Listener, addr 0x6892b44, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Listener, addr 0x6879dbc, size 0x8, virtual false, abstract: false, final false
   inline ::System::Net::HttpListener* get_Listener();
 
 protected:
@@ -212,7 +212,7 @@ public:
   EndPointListener(EndPointListener const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12529 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12527 };
 
   /// @brief Field listener, offset: 0x10, size: 0x8, def value: None
   ::System::Net::HttpListener* ___listener;

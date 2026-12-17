@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/CompilerServices/ValueTaskAwaiter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Threading/Tasks/zzzz__ValueTask_def.hpp"
@@ -53,10 +53,10 @@ public:
 
   static inline ::System::Runtime::CompilerServices::ValueTaskAwaiter___c* New_ctor();
 
-  /// @brief Method <.cctor>b__9_0, addr 0x5fc5aa8, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__9_0, addr 0x5facd14, size 0x70, virtual false, abstract: false, final false
   inline void __cctor_b__9_0(::System::Object* state);
 
-  /// @brief Method .ctor, addr 0x5fc5aa4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5facd10, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Runtime::CompilerServices::ValueTaskAwaiter___c* getStaticF___9();
@@ -108,21 +108,21 @@ public:
   constexpr operator ::System::Runtime::CompilerServices::INotifyCompletion*();
 
   /// [StackTraceHidden]
-  /// @brief Method GetResult, addr 0x5fc54dc, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method GetResult, addr 0x5fac748, size 0x160, virtual false, abstract: false, final false
   inline void GetResult();
 
-  /// @brief Method OnCompleted, addr 0x5fc563c, size 0x194, virtual true, abstract: false, final true
+  /// @brief Method OnCompleted, addr 0x5fac8a8, size 0x194, virtual true, abstract: false, final true
   inline void OnCompleted(::System::Action* continuation);
 
-  /// @brief Method UnsafeOnCompleted, addr 0x5fc57e0, size 0x194, virtual true, abstract: false, final true
+  /// @brief Method UnsafeOnCompleted, addr 0x5faca4c, size 0x194, virtual true, abstract: false, final true
   inline void UnsafeOnCompleted(::System::Action* continuation);
 
-  /// @brief Method .ctor, addr 0x5fc5388, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fac5f4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Threading::Tasks::ValueTask value);
 
   static inline ::System::Action_1<::System::Object*>* getStaticF_s_invokeActionDelegate();
 
-  /// @brief Method get_IsCompleted, addr 0x5fc5390, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method get_IsCompleted, addr 0x5fac5fc, size 0x14c, virtual false, abstract: false, final false
   inline bool get_IsCompleted();
 
   /// @brief Convert to "::System::Runtime::CompilerServices::ICriticalNotifyCompletion"

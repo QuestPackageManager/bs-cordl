@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/VolumeComponentMenuForRenderPipeline.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Type_def.hpp"
 #include "UnityEngine/Rendering/zzzz__VolumeComponentMenu_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(VolumeComponentMenuForRenderPipeline)
 namespace System {
 class Type;
@@ -39,11 +39,11 @@ public:
 
   constexpr void __cordl_internal_set__pipelineTypes_k__BackingField(::ArrayW<::System::Type*> value);
 
-  /// @brief Method .ctor, addr 0x6c27198, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c0e410, size 0x1b8, virtual false, abstract: false, final false
   inline void _ctor(::StringW menu, /* [ParamArray] */ ::ArrayW<::System::Type*> pipelineTypes);
 
   /// [CompilerGenerated]
-  /// @brief Method get_pipelineTypes, addr 0x6c27190, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pipelineTypes, addr 0x6c0e408, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Type*> get_pipelineTypes();
 
 protected:
@@ -61,7 +61,7 @@ public:
   VolumeComponentMenuForRenderPipeline(VolumeComponentMenuForRenderPipeline const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9212 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9210 };
 
   /// [CompilerGenerated]
   /// @brief Field <pipelineTypes>k__BackingField, offset: 0x18, size: 0x8, def value: None

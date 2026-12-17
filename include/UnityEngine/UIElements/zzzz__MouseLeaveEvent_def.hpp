@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/MouseLeaveEvent.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -37,10 +37,10 @@ public:
 
   static inline ::UnityEngine::UIElements::MouseLeaveEvent___c* New_ctor();
 
-  /// @brief Method <.cctor>b__0_0, addr 0x726bc74, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__0_0, addr 0x7252ef8, size 0x54, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::MouseLeaveEvent* __cctor_b__0_0();
 
-  /// @brief Method .ctor, addr 0x726bc70, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7252ef4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::MouseLeaveEvent___c* getStaticF___9();
@@ -80,18 +80,18 @@ public:
   // Declarations
   using __c = ::UnityEngine::UIElements::MouseLeaveEvent___c;
 
-  /// @brief Method Dispatch, addr 0x726bc18, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Dispatch, addr 0x7252e9c, size 0x4, virtual true, abstract: false, final false
   inline void Dispatch(::UnityEngine::UIElements::BaseVisualElementPanel* panel);
 
-  /// @brief Method Init, addr 0x726bb5c, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x7252de0, size 0x58, virtual true, abstract: false, final false
   inline void Init();
 
-  /// @brief Method LocalInit, addr 0x726bbb4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method LocalInit, addr 0x7252e38, size 0xc, virtual false, abstract: false, final false
   inline void LocalInit();
 
   static inline ::UnityEngine::UIElements::MouseLeaveEvent* New_ctor();
 
-  /// @brief Method .ctor, addr 0x726bbc0, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7252e44, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

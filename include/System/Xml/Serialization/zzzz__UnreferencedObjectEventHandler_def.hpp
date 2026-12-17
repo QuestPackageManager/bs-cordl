@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Serialization/UnreferencedObjectEventHandler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
@@ -28,12 +28,12 @@ namespace System::Xml::Serialization {
 class CORDL_TYPE UnreferencedObjectEventHandler : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method Invoke, addr 0x6750c30, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x6737ea8, size 0x14, virtual true, abstract: false, final false
   inline void Invoke(::System::Object* sender, ::System::Xml::Serialization::UnreferencedObjectEventArgs* e);
 
   static inline ::System::Xml::Serialization::UnreferencedObjectEventHandler* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x6750ae8, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6737d60, size 0x148, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -51,7 +51,7 @@ public:
   UnreferencedObjectEventHandler(UnreferencedObjectEventHandler const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11455 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11453 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

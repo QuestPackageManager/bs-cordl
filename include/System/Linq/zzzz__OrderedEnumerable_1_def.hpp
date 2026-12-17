@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/OrderedEnumerable_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/zzzz__Buffer_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(OrderedEnumerable_1)
 namespace System::Collections::Generic {
@@ -180,7 +180,7 @@ public:
   OrderedEnumerable_1__GetEnumerator_d__1(OrderedEnumerable_1__GetEnumerator_d__1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16659 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16657 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -277,7 +277,7 @@ public:
   OrderedEnumerable_1(OrderedEnumerable_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16660 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16658 };
 
   /// @brief Field source, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::IEnumerable_1<TElement>* ___source;

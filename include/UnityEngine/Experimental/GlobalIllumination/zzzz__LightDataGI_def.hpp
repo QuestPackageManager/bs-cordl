@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Experimental/GlobalIllumination/LightDataGI.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Experimental/GlobalIllumination/zzzz__FalloffType_def.hpp"
@@ -51,31 +51,31 @@ namespace UnityEngine::Experimental::GlobalIllumination {
 struct CORDL_TYPE LightDataGI {
 public:
   // Declarations
-  /// @brief Method Init, addr 0x6fcae54, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x6fb20d8, size 0x78, virtual false, abstract: false, final false
   inline void Init(::by_ref<::UnityEngine::Experimental::GlobalIllumination::DirectionalLight> light);
 
-  /// @brief Method Init, addr 0x6fcabf0, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x6fb1e74, size 0x74, virtual false, abstract: false, final false
   inline void Init(::by_ref<::UnityEngine::Experimental::GlobalIllumination::DirectionalLight> light, ::by_ref<::UnityEngine::Experimental::GlobalIllumination::Cookie> cookie);
 
-  /// @brief Method Init, addr 0x6fcadd8, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x6fb205c, size 0x7c, virtual false, abstract: false, final false
   inline void Init(::by_ref<::UnityEngine::Experimental::GlobalIllumination::DiscLight> light, ::by_ref<::UnityEngine::Experimental::GlobalIllumination::Cookie> cookie);
 
-  /// @brief Method Init, addr 0x6fcaecc, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x6fb2150, size 0x74, virtual false, abstract: false, final false
   inline void Init(::by_ref<::UnityEngine::Experimental::GlobalIllumination::PointLight> light);
 
-  /// @brief Method Init, addr 0x6fcac64, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x6fb1ee8, size 0x7c, virtual false, abstract: false, final false
   inline void Init(::by_ref<::UnityEngine::Experimental::GlobalIllumination::PointLight> light, ::by_ref<::UnityEngine::Experimental::GlobalIllumination::Cookie> cookie);
 
-  /// @brief Method Init, addr 0x6fcad60, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x6fb1fe4, size 0x78, virtual false, abstract: false, final false
   inline void Init(::by_ref<::UnityEngine::Experimental::GlobalIllumination::RectangleLight> light, ::by_ref<::UnityEngine::Experimental::GlobalIllumination::Cookie> cookie);
 
-  /// @brief Method Init, addr 0x6fcaf40, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x6fb21c4, size 0x28, virtual false, abstract: false, final false
   inline void Init(::by_ref<::UnityEngine::Experimental::GlobalIllumination::SpotLight> light);
 
-  /// @brief Method Init, addr 0x6fcace0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x6fb1f64, size 0x80, virtual false, abstract: false, final false
   inline void Init(::by_ref<::UnityEngine::Experimental::GlobalIllumination::SpotLight> light, ::by_ref<::UnityEngine::Experimental::GlobalIllumination::Cookie> cookie);
 
-  /// @brief Method InitNoBake, addr 0x6fcaf68, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method InitNoBake, addr 0x6fb21ec, size 0x10, virtual false, abstract: false, final false
   inline void InitNoBake(::UnityEngine::EntityId lightEntityId);
 
   // Ctor Parameters []
@@ -98,7 +98,7 @@ public:
                         ::UnityEngine::Experimental::GlobalIllumination::LightMode mode, uint8_t shadow, ::UnityEngine::Experimental::GlobalIllumination::FalloffType falloff) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10525 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10523 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x60 };

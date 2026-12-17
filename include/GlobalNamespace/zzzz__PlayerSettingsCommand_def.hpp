@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PlayerSettingsCommand.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ConsoleCommandBase_def.hpp"
 #include "System/Runtime/CompilerServices/zzzz__AsyncTaskMethodBuilder_1_def.hpp"
 #include "System/Runtime/CompilerServices/zzzz__TaskAwaiter_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(PlayerSettingsCommand)
@@ -54,11 +54,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x358f208, size 0x4a0, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x3579a20, size 0x4a0, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x358f6f8, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x3579f10, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -78,7 +78,7 @@ public:
                                                      ::System::Runtime::CompilerServices::TaskAwaiter __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19794 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19792 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x38 };
@@ -141,15 +141,15 @@ public:
   __declspec(property(get = get_description)) ::StringW description;
 
   /// [AsyncStateMachine(typeof(PlayerSettingsCommand::<ExecuteAsync>d__8))]
-  /// @brief Method ExecuteAsync, addr 0x358ce3c, size 0xf0, virtual true, abstract: false, final false
+  /// @brief Method ExecuteAsync, addr 0x3577654, size 0xf0, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<bool>* ExecuteAsync(::System::Collections::Generic::List_1<::GlobalNamespace::ConsoleMessage>* messages);
 
   static inline ::GlobalNamespace::PlayerSettingsCommand* New_ctor();
 
-  /// @brief Method PrintCurrentPlayerSettings, addr 0x358e030, size 0xcc4, virtual false, abstract: false, final false
+  /// @brief Method PrintCurrentPlayerSettings, addr 0x3578848, size 0xcc4, virtual false, abstract: false, final false
   inline void PrintCurrentPlayerSettings(::StringW setting, ::System::Collections::Generic::List_1<::GlobalNamespace::ConsoleMessage>* messages);
 
-  /// @brief Method SetPlayerSetting, addr 0x358cf2c, size 0x1104, virtual false, abstract: false, final false
+  /// @brief Method SetPlayerSetting, addr 0x3577744, size 0x1104, virtual false, abstract: false, final false
   inline bool SetPlayerSetting(::StringW value, ::System::Collections::Generic::List_1<::GlobalNamespace::ConsoleMessage>* messages);
 
   constexpr ::GlobalNamespace::OptionalArgument_1<bool>* const& __cordl_internal_get__apply() const;
@@ -176,13 +176,13 @@ public:
 
   constexpr void __cordl_internal_set__value(::GlobalNamespace::OptionalArgument_1<::StringW>* value);
 
-  /// @brief Method .ctor, addr 0x358ecf4, size 0x514, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x357950c, size 0x514, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_commandName, addr 0x358cdb4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_commandName, addr 0x35775cc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_commandName();
 
-  /// @brief Method get_description, addr 0x358cdf8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_description, addr 0x3577610, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_description();
 
 protected:
@@ -200,7 +200,7 @@ public:
   PlayerSettingsCommand(PlayerSettingsCommand const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19795 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19793 };
 
   /// [Inject]
   /// @brief Field _playerDataModel, offset: 0x38, size: 0x8, def value: None

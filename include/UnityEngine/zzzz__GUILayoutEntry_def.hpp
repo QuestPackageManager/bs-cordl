@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/GUILayoutEntry.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Rect_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(GUILayoutEntry)
@@ -78,16 +78,16 @@ public:
 
   __declspec(property(get = get_style, put = set_style)) ::UnityEngine::GUIStyle* style;
 
-  /// @brief Method ApplyOptions, addr 0x6fea940, size 0x278, virtual true, abstract: false, final false
+  /// @brief Method ApplyOptions, addr 0x6fd1bc4, size 0x278, virtual true, abstract: false, final false
   inline void ApplyOptions(::ArrayW<::UnityEngine::GUILayoutOption*> options);
 
-  /// @brief Method ApplyStyleSettings, addr 0x6fea8c4, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method ApplyStyleSettings, addr 0x6fd1b48, size 0x7c, virtual true, abstract: false, final false
   inline void ApplyStyleSettings(::UnityEngine::GUIStyle* style);
 
-  /// @brief Method CalcHeight, addr 0x6fea7e8, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method CalcHeight, addr 0x6fd1a6c, size 0x4, virtual true, abstract: false, final false
   inline void CalcHeight();
 
-  /// @brief Method CalcWidth, addr 0x6fea7e4, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method CalcWidth, addr 0x6fd1a68, size 0x4, virtual true, abstract: false, final false
   inline void CalcWidth();
 
   static inline ::UnityEngine::GUILayoutEntry* New_ctor(float_t _minWidth, float_t _maxWidth, float_t _minHeight, float_t _maxHeight, ::UnityEngine::GUIStyle* _style);
@@ -95,13 +95,13 @@ public:
   static inline ::UnityEngine::GUILayoutEntry* New_ctor(float_t _minWidth, float_t _maxWidth, float_t _minHeight, float_t _maxHeight, ::UnityEngine::GUIStyle* _style,
                                                         ::ArrayW<::UnityEngine::GUILayoutOption*> options);
 
-  /// @brief Method SetHorizontal, addr 0x6fea7ec, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method SetHorizontal, addr 0x6fd1a70, size 0x6c, virtual true, abstract: false, final false
   inline void SetHorizontal(float_t x, float_t width);
 
-  /// @brief Method SetVertical, addr 0x6fea858, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method SetVertical, addr 0x6fd1adc, size 0x6c, virtual true, abstract: false, final false
   inline void SetVertical(float_t y, float_t height);
 
-  /// @brief Method ToString, addr 0x6feabb8, size 0x4c4, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6fd1e3c, size 0x4c4, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr bool const& __cordl_internal_get_consideredForMargin() const;
@@ -158,42 +158,42 @@ public:
 
   constexpr void __cordl_internal_set_stretchWidth(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6fea718, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fd199c, size 0xcc, virtual false, abstract: false, final false
   inline void _ctor(float_t _minWidth, float_t _maxWidth, float_t _minHeight, float_t _maxHeight, ::UnityEngine::GUIStyle* _style);
 
-  /// @brief Method .ctor, addr 0x6fe2914, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fc9b98, size 0xc8, virtual false, abstract: false, final false
   inline void _ctor(float_t _minWidth, float_t _maxWidth, float_t _minHeight, float_t _maxHeight, ::UnityEngine::GUIStyle* _style, ::ArrayW<::UnityEngine::GUILayoutOption*> options);
 
   static inline int32_t getStaticF_indent();
 
   static inline ::UnityEngine::Rect getStaticF_kDummyRect();
 
-  /// @brief Method get_marginBottom, addr 0x6fea67c, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method get_marginBottom, addr 0x6fd1900, size 0x24, virtual true, abstract: false, final false
   inline int32_t get_marginBottom();
 
-  /// @brief Method get_marginHorizontal, addr 0x6fea6a0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_marginHorizontal, addr 0x6fd1924, size 0x3c, virtual false, abstract: false, final false
   inline int32_t get_marginHorizontal();
 
-  /// @brief Method get_marginLeft, addr 0x6fea610, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method get_marginLeft, addr 0x6fd1894, size 0x24, virtual true, abstract: false, final false
   inline int32_t get_marginLeft();
 
-  /// @brief Method get_marginRight, addr 0x6fea634, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method get_marginRight, addr 0x6fd18b8, size 0x24, virtual true, abstract: false, final false
   inline int32_t get_marginRight();
 
-  /// @brief Method get_marginTop, addr 0x6fea658, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method get_marginTop, addr 0x6fd18dc, size 0x24, virtual true, abstract: false, final false
   inline int32_t get_marginTop();
 
-  /// @brief Method get_marginVertical, addr 0x6fea6dc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_marginVertical, addr 0x6fd1960, size 0x3c, virtual false, abstract: false, final false
   inline int32_t get_marginVertical();
 
-  /// @brief Method get_style, addr 0x6fea608, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_style, addr 0x6fd188c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::GUIStyle* get_style();
 
   static inline void setStaticF_indent(int32_t value);
 
   static inline void setStaticF_kDummyRect(::UnityEngine::Rect value);
 
-  /// @brief Method set_style, addr 0x6fe1794, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_style, addr 0x6fc8a18, size 0x10, virtual false, abstract: false, final false
   inline void set_style(::UnityEngine::GUIStyle* value);
 
 protected:
@@ -211,7 +211,7 @@ public:
   GUILayoutEntry(GUILayoutEntry const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20222 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20220 };
 
   /// @brief Field minWidth, offset: 0x10, size: 0x4, def value: None
   float_t ___minWidth;

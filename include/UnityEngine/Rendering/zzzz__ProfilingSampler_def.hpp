@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/ProfilingSampler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ProfilingSampler)
@@ -68,16 +68,16 @@ public:
 
   __declspec(property(get = get_sampler, put = set_sampler)) ::UnityEngine::Profiling::CustomSampler* sampler;
 
-  /// @brief Method Begin, addr 0x6bc38bc, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method Begin, addr 0x6baab34, size 0x38, virtual false, abstract: false, final false
   inline void Begin(::UnityEngine::Rendering::CommandBuffer* cmd);
 
-  /// @brief Method End, addr 0x6bc38f4, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method End, addr 0x6baab6c, size 0x38, virtual false, abstract: false, final false
   inline void End(::UnityEngine::Rendering::CommandBuffer* cmd);
 
   /// @brief Method Get, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename TEnum> static inline ::UnityEngine::Rendering::ProfilingSampler* Get(TEnum marker);
 
-  /// @brief Method IsValid, addr 0x6bc392c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method IsValid, addr 0x6baaba4, size 0x20, virtual false, abstract: false, final false
   inline bool IsValid();
 
   static inline ::UnityEngine::Rendering::ProfilingSampler* New_ctor();
@@ -114,55 +114,55 @@ public:
 
   constexpr void __cordl_internal_set_m_Recorder(::UnityEngine::Profiling::Recorder* value);
 
-  /// @brief Method .ctor, addr 0x6bc3bbc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6baae34, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6bc37c8, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6baaa40, size 0xf4, virtual false, abstract: false, final false
   inline void _ctor(::StringW name);
 
-  /// @brief Method get_cpuElapsedTime, addr 0x6bc3a64, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method get_cpuElapsedTime, addr 0x6baacdc, size 0x68, virtual false, abstract: false, final false
   inline float_t get_cpuElapsedTime();
 
-  /// @brief Method get_cpuSampleCount, addr 0x6bc3acc, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_cpuSampleCount, addr 0x6baad44, size 0x44, virtual false, abstract: false, final false
   inline int32_t get_cpuSampleCount();
 
-  /// @brief Method get_gpuElapsedTime, addr 0x6bc39b8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method get_gpuElapsedTime, addr 0x6baac30, size 0x68, virtual false, abstract: false, final false
   inline float_t get_gpuElapsedTime();
 
-  /// @brief Method get_gpuSampleCount, addr 0x6bc3a20, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_gpuSampleCount, addr 0x6baac98, size 0x44, virtual false, abstract: false, final false
   inline int32_t get_gpuSampleCount();
 
-  /// @brief Method get_inlineCpuElapsedTime, addr 0x6bc3b10, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method get_inlineCpuElapsedTime, addr 0x6baad88, size 0x68, virtual false, abstract: false, final false
   inline float_t get_inlineCpuElapsedTime();
 
-  /// @brief Method get_inlineCpuSampleCount, addr 0x6bc3b78, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_inlineCpuSampleCount, addr 0x6baadf0, size 0x44, virtual false, abstract: false, final false
   inline int32_t get_inlineCpuSampleCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_inlineSampler, addr 0x6bc395c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_inlineSampler, addr 0x6baabd4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Profiling::CustomSampler* get_inlineSampler();
 
   /// [CompilerGenerated]
-  /// @brief Method get_name, addr 0x6bc396c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_name, addr 0x6baabe4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_name();
 
   /// [CompilerGenerated]
-  /// @brief Method get_sampler, addr 0x6bc394c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_sampler, addr 0x6baabc4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Profiling::CustomSampler* get_sampler();
 
-  /// @brief Method set_enableRecording, addr 0x6bc397c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method set_enableRecording, addr 0x6baabf4, size 0x3c, virtual false, abstract: false, final false
   inline void set_enableRecording(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_inlineSampler, addr 0x6bc3964, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_inlineSampler, addr 0x6baabdc, size 0x8, virtual false, abstract: false, final false
   inline void set_inlineSampler(::UnityEngine::Profiling::CustomSampler* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_name, addr 0x6bc3974, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_name, addr 0x6baabec, size 0x8, virtual false, abstract: false, final false
   inline void set_name(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_sampler, addr 0x6bc3954, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_sampler, addr 0x6baabcc, size 0x8, virtual false, abstract: false, final false
   inline void set_sampler(::UnityEngine::Profiling::CustomSampler* value);
 
 protected:
@@ -180,7 +180,7 @@ public:
   ProfilingSampler(ProfilingSampler const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8927 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8925 };
 
   /// [CompilerGenerated]
   /// @brief Field <sampler>k__BackingField, offset: 0x10, size: 0x8, def value: None

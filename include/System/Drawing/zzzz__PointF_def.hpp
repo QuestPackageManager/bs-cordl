@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "System/Drawing/PointF.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -35,28 +35,28 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::System::Drawing::PointF>"
   constexpr operator ::System::IEquatable_1<::System::Drawing::PointF>*();
 
-  /// @brief Method Equals, addr 0x652ebd8, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6515e50, size 0x84, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x652ec5c, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6515ed4, size 0x18, virtual true, abstract: false, final true
   inline bool Equals(::System::Drawing::PointF other);
 
-  /// @brief Method GetHashCode, addr 0x652ec74, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6515eec, size 0x84, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method ToString, addr 0x652ecf8, size 0x118, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6515f70, size 0x118, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method get_X, addr 0x652ebb8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_X, addr 0x6515e30, size 0x8, virtual false, abstract: false, final false
   inline float_t get_X();
 
-  /// @brief Method get_Y, addr 0x652ebc0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Y, addr 0x6515e38, size 0x8, virtual false, abstract: false, final false
   inline float_t get_Y();
 
   /// @brief Convert to "::System::IEquatable_1<::System::Drawing::PointF>"
   constexpr ::System::IEquatable_1<::System::Drawing::PointF>* i___System__IEquatable_1___System__Drawing__PointF_();
 
-  /// @brief Method op_Equality, addr 0x652ebc8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6515e40, size 0x10, virtual false, abstract: false, final false
   static inline bool op_Equality(::System::Drawing::PointF left, ::System::Drawing::PointF right);
 
   // Ctor Parameters []
@@ -67,7 +67,7 @@ public:
   constexpr PointF(float_t x, float_t y) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22402 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22318 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };

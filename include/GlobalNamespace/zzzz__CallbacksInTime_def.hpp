@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CallbacksInTime.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -67,13 +67,13 @@ public:
   __declspec(property(get = __cordl_internal_get_lastProcessedNode,
                       put = __cordl_internal_set_lastProcessedNode)) ::System::Collections::Generic::LinkedListNode_1<::GlobalNamespace::BeatmapDataItem*>* lastProcessedNode;
 
-  /// @brief Method AddCallback, addr 0x5d144e4, size 0x4e4, virtual false, abstract: false, final false
+  /// @brief Method AddCallback, addr 0x5cfc104, size 0x4e4, virtual false, abstract: false, final false
   inline void AddCallback(::GlobalNamespace::BeatmapDataCallbackWrapper* callbackWrapper);
 
-  /// @brief Method CallCallbacks, addr 0x5d1314c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method CallCallbacks, addr 0x5cfad6c, size 0x50, virtual false, abstract: false, final false
   inline void CallCallbacks(::GlobalNamespace::BeatmapDataItem* beatmapDataItem);
 
-  /// @brief Method CallCallbacks, addr 0x5d14b08, size 0x264, virtual false, abstract: false, final false
+  /// @brief Method CallCallbacks, addr 0x5cfc728, size 0x264, virtual false, abstract: false, final false
   inline void CallCallbacks(int32_t typeId, ::GlobalNamespace::BeatmapDataItem* beatmapDataItem);
 
   /// @brief Method EnsureCapacity, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -83,13 +83,13 @@ public:
 
   static inline ::GlobalNamespace::CallbacksInTime* New_ctor(float_t aheadTime);
 
-  /// @brief Method RemoveCallback, addr 0x5d12cf4, size 0x300, virtual false, abstract: false, final false
+  /// @brief Method RemoveCallback, addr 0x5cfa914, size 0x300, virtual false, abstract: false, final false
   inline void RemoveCallback(::GlobalNamespace::BeatmapDataCallbackWrapper* callbackWrapper);
 
-  /// @brief Method UpdateHasCallbacks, addr 0x5d14a68, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method UpdateHasCallbacks, addr 0x5cfc688, size 0xa0, virtual false, abstract: false, final false
   inline void UpdateHasCallbacks();
 
-  /// @brief Method UpdateHasSubtypeCallbacks, addr 0x5d149c8, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method UpdateHasSubtypeCallbacks, addr 0x5cfc5e8, size 0xa0, virtual false, abstract: false, final false
   inline void UpdateHasSubtypeCallbacks();
 
   constexpr ::System::Collections::Generic::List_1<::System::Collections::Generic::List_1<::GlobalNamespace::BeatmapDataCallbackWrapper*>*>* const& __cordl_internal_get__callbacks() const;
@@ -138,10 +138,10 @@ public:
 
   constexpr void __cordl_internal_set_lastProcessedNode(::System::Collections::Generic::LinkedListNode_1<::GlobalNamespace::BeatmapDataItem*>* value);
 
-  /// @brief Method .ctor, addr 0x5d14418, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cfc038, size 0xcc, virtual false, abstract: false, final false
   inline void _ctor(float_t aheadTime);
 
-  /// @brief Method get_isEmpty, addr 0x5d12ff4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_isEmpty, addr 0x5cfac14, size 0x20, virtual false, abstract: false, final false
   inline bool get_isEmpty();
 
 protected:

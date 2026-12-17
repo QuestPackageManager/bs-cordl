@@ -13,7 +13,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::LevelProductDataExtensions___c::*)()>(&::GlobalNamespace::LevelProductDataExtensions___c::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x39f6174;
+  constexpr static std::size_t addrs = 0x39e098c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::LevelProductDataExtensions___c*>(), { ".ctor", {}, {} })));
@@ -26,7 +26,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::GlobalNamespace::LevelProductDataExtensions___c::*)(::GlobalNamespace::ILevelProductData*)>(
     &::GlobalNamespace::LevelProductDataExtensions___c::_GetDiscontinuedLevelIds_b__3_0)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x39f6178;
+  constexpr static std::size_t addrs = 0x39e0990;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::LevelProductDataExtensions___c*>(),
@@ -40,7 +40,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::GlobalNamespace::LevelProductDataExtensions___c::*)(::GlobalNamespace::ILevelProductData*)>(
     &::GlobalNamespace::LevelProductDataExtensions___c::_GetDiscontinuedLevelIds_b__3_1)> {
   constexpr static std::size_t size = 0xa0;
-  constexpr static std::size_t addrs = 0x39f6228;
+  constexpr static std::size_t addrs = 0x39e0a40;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::LevelProductDataExtensions___c*>(),
@@ -203,7 +203,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::GlobalNamespace::ILevelPackProductData_1<::GlobalNamespace::ILevelProductData*>*)>(
     &::GlobalNamespace::LevelProductDataExtensions::IsDiscontinued)> {
   constexpr static std::size_t size = 0xb4;
-  constexpr static std::size_t addrs = 0x39e3b9c;
+  constexpr static std::size_t addrs = 0x39ce3b4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -219,7 +219,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::System::Collections::Generic::IEnumerable_1<::StringW>* (*)(::GlobalNamespace::ILevelPackProductData_1<::GlobalNamespace::ILevelProductData*>*)>(
         &::GlobalNamespace::LevelProductDataExtensions::GetDiscontinuedLevelIds)> {
   constexpr static std::size_t size = 0x2c8;
-  constexpr static std::size_t addrs = 0x39e3c98;
+  constexpr static std::size_t addrs = 0x39ce4b0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -237,7 +237,7 @@ inline ::ArrayW<::StringW> GlobalNamespace::LevelProductDataExtensions::GetDisco
                                                                                                 { ::i2c::class_of<TLevelProductData>() },
                                                                                                 { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TLevelProductData>*>(),
                                                                                                   ::i2c::type_of<bool>(), ::i2c::type_of<::System::Func_2<TLevelProductData, bool>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TLevelProductData>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TLevelProductData>() }));
   return ::cordl_internals::RunMethodRethrow<::ArrayW<::StringW>>(nullptr, ___internal_method, levelProductsData, isOwnershipDataValid, isLevelOwned);
 }
 template <typename TLevelProductData>
@@ -249,7 +249,7 @@ inline bool GlobalNamespace::LevelProductDataExtensions::HasLevelPackEntitlement
                                               { "HasLevelPackEntitlement",
                                                 { ::i2c::class_of<TLevelProductData>() },
                                                 { ::i2c::type_of<::GlobalNamespace::ILevelPackProductData_1<TLevelProductData>*>(), ::i2c::type_of<::System::Func_2<TLevelProductData, bool>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TLevelProductData>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TLevelProductData>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, levelPackProductData, isLevelOwned);
 }
 inline bool

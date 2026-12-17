@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/EventSystems/RaycasterManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -28,13 +28,13 @@ public:
   /// @brief Field s_Raycasters, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_Raycasters, put = setStaticF_s_Raycasters)) ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::EventSystems::BaseRaycaster>>* s_Raycasters;
 
-  /// @brief Method AddRaycaster, addr 0x72fc274, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method AddRaycaster, addr 0x72e34f8, size 0x11c, virtual false, abstract: false, final false
   static inline void AddRaycaster(::UnityEngine::EventSystems::BaseRaycaster* baseRaycaster);
 
-  /// @brief Method GetRaycasters, addr 0x72fc390, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetRaycasters, addr 0x72e3614, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::EventSystems::BaseRaycaster>>* GetRaycasters();
 
-  /// @brief Method RemoveRaycasters, addr 0x72fc3ec, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method RemoveRaycasters, addr 0x72e3670, size 0xdc, virtual false, abstract: false, final false
   static inline void RemoveRaycasters(::UnityEngine::EventSystems::BaseRaycaster* baseRaycaster);
 
   static inline ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::EventSystems::BaseRaycaster>>* getStaticF_s_Raycasters();
@@ -56,7 +56,7 @@ public:
   RaycasterManager(RaycasterManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18130 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18128 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

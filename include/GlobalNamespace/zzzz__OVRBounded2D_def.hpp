@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRBounded2D.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -76,58 +76,58 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::GlobalNamespace::OVRBounded2D>"
   constexpr operator ::System::IEquatable_1<::GlobalNamespace::OVRBounded2D>*();
 
-  /// @brief Method ConvertRect, addr 0x6269c14, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method ConvertRect, addr 0x6250e80, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Rect ConvertRect(::GlobalNamespace::OVRPlugin_Rectf openXrRect);
 
-  /// @brief Method Equals, addr 0x626992c, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6250b98, size 0x90, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x62697dc, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6250a48, size 0x6c, virtual true, abstract: false, final true
   inline bool Equals(::GlobalNamespace::OVRBounded2D other);
 
-  /// @brief Method GetHashCode, addr 0x62699bc, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6250c28, size 0x6c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method IOVRAnchorComponent<OVRBounded2D>.FromAnchor, addr 0x62695b0, size 0x30, virtual true, abstract: false, final true
+  /// @brief Method IOVRAnchorComponent<OVRBounded2D>.FromAnchor, addr 0x625081c, size 0x30, virtual true, abstract: false, final true
   inline ::GlobalNamespace::OVRBounded2D IOVRAnchorComponent_OVRBounded2D__FromAnchor(::GlobalNamespace::OVRAnchor anchor);
 
-  /// @brief Method IOVRAnchorComponent<OVRBounded2D>.SetEnabledAsync, addr 0x6269790, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method IOVRAnchorComponent<OVRBounded2D>.SetEnabledAsync, addr 0x62509fc, size 0x4c, virtual true, abstract: false, final true
   inline ::GlobalNamespace::OVRTask_1<bool> IOVRAnchorComponent_OVRBounded2D__SetEnabledAsync(bool enabled, double_t timeout);
 
-  /// @brief Method IOVRAnchorComponent<OVRBounded2D>.get_Handle, addr 0x6269558, size 0x58, virtual true, abstract: false, final true
+  /// @brief Method IOVRAnchorComponent<OVRBounded2D>.get_Handle, addr 0x62507c4, size 0x58, virtual true, abstract: false, final true
   inline uint64_t IOVRAnchorComponent_OVRBounded2D__get_Handle();
 
-  /// @brief Method IOVRAnchorComponent<OVRBounded2D>.get_Type, addr 0x62694fc, size 0x54, virtual true, abstract: false, final true
+  /// @brief Method IOVRAnchorComponent<OVRBounded2D>.get_Type, addr 0x6250768, size 0x54, virtual true, abstract: false, final true
   inline ::GlobalNamespace::OVRPlugin_SpaceComponentType IOVRAnchorComponent_OVRBounded2D__get_Type();
 
-  /// @brief Method ToString, addr 0x6269a28, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6250c94, size 0xc0, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method TryGetBoundaryPoints, addr 0x6269cc4, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method TryGetBoundaryPoints, addr 0x6250f30, size 0x184, virtual false, abstract: false, final false
   inline bool TryGetBoundaryPoints(::Unity::Collections::NativeArray_1<::UnityEngine::Vector2> positions);
 
-  /// @brief Method TryGetBoundaryPointsCount, addr 0x6269c2c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method TryGetBoundaryPointsCount, addr 0x6250e98, size 0x98, virtual false, abstract: false, final false
   inline bool TryGetBoundaryPointsCount(::by_ref<int32_t> count);
 
-  /// @brief Method .ctor, addr 0x62695e0, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x625084c, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::OVRAnchor anchor);
 
   static inline ::GlobalNamespace::OVRBounded2D getStaticF_Null();
 
-  /// @brief Method get_BoundingBox, addr 0x6269af0, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method get_BoundingBox, addr 0x6250d5c, size 0x124, virtual false, abstract: false, final false
   inline ::UnityEngine::Rect get_BoundingBox();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Handle, addr 0x6269ae8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Handle, addr 0x6250d54, size 0x8, virtual false, abstract: false, final false
   inline uint64_t get_Handle();
 
-  /// @brief Method get_IsEnabled, addr 0x62696a8, size 0xe8, virtual true, abstract: false, final true
+  /// @brief Method get_IsEnabled, addr 0x6250914, size 0xe8, virtual true, abstract: false, final true
   inline bool get_IsEnabled();
 
-  /// @brief Method get_IsNull, addr 0x6269648, size 0x60, virtual true, abstract: false, final true
+  /// @brief Method get_IsNull, addr 0x62508b4, size 0x60, virtual true, abstract: false, final true
   inline bool get_IsNull();
 
-  /// @brief Method get_Type, addr 0x6269550, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Type, addr 0x62507bc, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRPlugin_SpaceComponentType get_Type();
 
   /// @brief Convert to "::GlobalNamespace::IOVRAnchorComponent_1<::GlobalNamespace::OVRBounded2D>"
@@ -136,10 +136,10 @@ public:
   /// @brief Convert to "::System::IEquatable_1<::GlobalNamespace::OVRBounded2D>"
   constexpr ::System::IEquatable_1<::GlobalNamespace::OVRBounded2D>* i___System__IEquatable_1___GlobalNamespace__OVRBounded2D_();
 
-  /// @brief Method op_Equality, addr 0x6269848, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6250ab4, size 0x70, virtual false, abstract: false, final false
   static inline bool op_Equality(::GlobalNamespace::OVRBounded2D lhs, ::GlobalNamespace::OVRBounded2D rhs);
 
-  /// @brief Method op_Inequality, addr 0x62698b8, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x6250b24, size 0x74, virtual false, abstract: false, final false
   static inline bool op_Inequality(::GlobalNamespace::OVRBounded2D lhs, ::GlobalNamespace::OVRBounded2D rhs);
 
   static inline void setStaticF_Null(::GlobalNamespace::OVRBounded2D value);
@@ -152,7 +152,7 @@ public:
   constexpr OVRBounded2D(uint64_t _Handle_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7235 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7233 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };

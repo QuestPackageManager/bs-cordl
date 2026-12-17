@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MirroredDisappearingArrowController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__DisappearingArrowControllerBase_1_def.hpp"
@@ -36,10 +36,10 @@ public:
 
   constexpr void __cordl_internal_set__mirroredGameNoteController(::UnityW<::GlobalNamespace::MirroredGameNoteController> value);
 
-  /// @brief Method .ctor, addr 0x5d228cc, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d0a4ec, size 0x78, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_gameNoteController, addr 0x5d228c4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_gameNoteController, addr 0x5d0a4e4, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::MirroredGameNoteController> get_gameNoteController();
 
 protected:

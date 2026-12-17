@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/NativeTypes/XrSpatialMarkerSizeEXT.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/XR/OpenXR/NativeTypes/zzzz__XrStructureType_def.hpp"
@@ -31,22 +31,22 @@ public:
 
   __declspec(property(get = get_type)) ::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType type;
 
-  /// @brief Method .ctor, addr 0x6e82304, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e6957c, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(float_t markerSideLength);
 
-  /// @brief Method .ctor, addr 0x6e822ec, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e69564, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(void* next, float_t markerSideLength);
 
   /// [CompilerGenerated]
-  /// @brief Method get_markerSideLength, addr 0x6e822e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_markerSideLength, addr 0x6e6955c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_markerSideLength();
 
   /// [CompilerGenerated]
-  /// @brief Method get_next, addr 0x6e822dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_next, addr 0x6e69554, size 0x8, virtual false, abstract: false, final false
   inline void* get_next();
 
   /// [CompilerGenerated]
-  /// @brief Method get_type, addr 0x6e822d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_type, addr 0x6e6954c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType get_type();
 
   // Ctor Parameters []
@@ -59,7 +59,7 @@ public:
   constexpr XrSpatialMarkerSizeEXT(::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType _type_k__BackingField, void* _next_k__BackingField, float_t _markerSideLength_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17614 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17612 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/ComponentModel/ExtendedPropertyDescriptor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/ComponentModel/zzzz__PropertyDescriptor_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ExtendedPropertyDescriptor)
 namespace System::ComponentModel {
 class IExtenderProvider;
@@ -50,22 +50,22 @@ public:
   /// @brief Field _provider, offset 0x90, size 0x8
   __declspec(property(get = __cordl_internal_get__provider, put = __cordl_internal_set__provider)) ::System::ComponentModel::IExtenderProvider* _provider;
 
-  /// @brief Method CanResetValue, addr 0x68271ec, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method CanResetValue, addr 0x680e464, size 0x24, virtual true, abstract: false, final false
   inline bool CanResetValue(::System::Object* comp);
 
-  /// @brief Method GetValue, addr 0x6827538, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x680e7b0, size 0x24, virtual true, abstract: false, final false
   inline ::System::Object* GetValue(::System::Object* comp);
 
   static inline ::System::ComponentModel::ExtendedPropertyDescriptor* New_ctor(::System::ComponentModel::ReflectPropertyDescriptor* extenderInfo, ::System::Type* receiverType,
                                                                                ::System::ComponentModel::IExtenderProvider* provider, ::ArrayW<::System::Attribute*> attributes);
 
-  /// @brief Method ResetValue, addr 0x682755c, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method ResetValue, addr 0x680e7d4, size 0x24, virtual true, abstract: false, final false
   inline void ResetValue(::System::Object* comp);
 
-  /// @brief Method SetValue, addr 0x6827580, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x680e7f8, size 0x2c, virtual true, abstract: false, final false
   inline void SetValue(::System::Object* component, ::System::Object* value);
 
-  /// @brief Method ShouldSerializeValue, addr 0x68275ac, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method ShouldSerializeValue, addr 0x680e824, size 0x24, virtual true, abstract: false, final false
   inline bool ShouldSerializeValue(::System::Object* comp);
 
   constexpr ::System::ComponentModel::ReflectPropertyDescriptor* const& __cordl_internal_get__extenderInfo() const;
@@ -80,20 +80,20 @@ public:
 
   constexpr void __cordl_internal_set__provider(::System::ComponentModel::IExtenderProvider* value);
 
-  /// @brief Method .ctor, addr 0x6826f0c, size 0x26c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x680e184, size 0x26c, virtual false, abstract: false, final false
   inline void _ctor(::System::ComponentModel::ReflectPropertyDescriptor* extenderInfo, ::System::Type* receiverType, ::System::ComponentModel::IExtenderProvider* provider,
                     ::ArrayW<::System::Attribute*> attributes);
 
-  /// @brief Method get_ComponentType, addr 0x6827210, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_ComponentType, addr 0x680e488, size 0x20, virtual true, abstract: false, final false
   inline ::System::Type* get_ComponentType();
 
-  /// @brief Method get_DisplayName, addr 0x6827338, size 0x200, virtual true, abstract: false, final false
+  /// @brief Method get_DisplayName, addr 0x680e5b0, size 0x200, virtual true, abstract: false, final false
   inline ::StringW get_DisplayName();
 
-  /// @brief Method get_IsReadOnly, addr 0x6827230, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x680e4a8, size 0xe8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_PropertyType, addr 0x6827318, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_PropertyType, addr 0x680e590, size 0x20, virtual true, abstract: false, final false
   inline ::System::Type* get_PropertyType();
 
 protected:
@@ -111,7 +111,7 @@ public:
   ExtendedPropertyDescriptor(ExtendedPropertyDescriptor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12207 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12205 };
 
   /// @brief Field _extenderInfo, offset: 0x88, size: 0x8, def value: None
   ::System::ComponentModel::ReflectPropertyDescriptor* ____extenderInfo;

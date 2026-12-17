@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Mouse.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/zzzz__Pointer_def.hpp"
@@ -89,33 +89,33 @@ public:
   /// @brief Convert operator to "::UnityEngine::InputSystem::LowLevel::IInputStateCallbackReceiver"
   constexpr operator ::UnityEngine::InputSystem::LowLevel::IInputStateCallbackReceiver*() noexcept;
 
-  /// @brief Method FinishSetup, addr 0x69c52d8, size 0x1dc, virtual true, abstract: false, final false
+  /// @brief Method FinishSetup, addr 0x69ac550, size 0x1dc, virtual true, abstract: false, final false
   inline void FinishSetup();
 
-  /// @brief Method MakeCurrent, addr 0x69c4fcc, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method MakeCurrent, addr 0x69ac244, size 0x88, virtual true, abstract: false, final false
   inline void MakeCurrent();
 
   static inline ::UnityEngine::InputSystem::Mouse* New_ctor();
 
-  /// @brief Method OnAdded, addr 0x69c50a4, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method OnAdded, addr 0x69ac31c, size 0x60, virtual true, abstract: false, final false
   inline void OnAdded();
 
-  /// @brief Method OnNextUpdate, addr 0x69c5660, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method OnNextUpdate, addr 0x69ac8d8, size 0x98, virtual false, abstract: false, final false
   inline void OnNextUpdate();
 
-  /// @brief Method OnRemoved, addr 0x69c5104, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method OnRemoved, addr 0x69ac37c, size 0x94, virtual true, abstract: false, final false
   inline void OnRemoved();
 
-  /// @brief Method OnStateEvent, addr 0x69c5788, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method OnStateEvent, addr 0x69aca00, size 0x48, virtual false, abstract: false, final false
   inline void OnStateEvent(::UnityEngine::InputSystem::LowLevel::InputEventPtr eventPtr);
 
-  /// @brief Method UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.OnNextUpdate, addr 0x69c5820, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.OnNextUpdate, addr 0x69aca98, size 0x4, virtual true, abstract: false, final true
   inline void UnityEngine_InputSystem_LowLevel_IInputStateCallbackReceiver_OnNextUpdate();
 
-  /// @brief Method UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.OnStateEvent, addr 0x69c5824, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.OnStateEvent, addr 0x69aca9c, size 0x4, virtual true, abstract: false, final true
   inline void UnityEngine_InputSystem_LowLevel_IInputStateCallbackReceiver_OnStateEvent(::UnityEngine::InputSystem::LowLevel::InputEventPtr eventPtr);
 
-  /// @brief Method WarpCursorPosition, addr 0x69c5228, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method WarpCursorPosition, addr 0x69ac4a0, size 0xb0, virtual false, abstract: false, final false
   inline void WarpCursorPosition(::UnityEngine::Vector2 position);
 
   constexpr ::UnityEngine::InputSystem::Controls::ButtonControl* const& __cordl_internal_get__backButton_k__BackingField() const;
@@ -160,7 +160,7 @@ public:
 
   constexpr void __cordl_internal_set__scroll_k__BackingField(::UnityEngine::InputSystem::Controls::DeltaControl* value);
 
-  /// @brief Method .ctor, addr 0x69c5828, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69acaa0, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::InputSystem::Mouse* getStaticF__current_k__BackingField();
@@ -168,35 +168,35 @@ public:
   static inline ::UnityEngine::InputSystem::Mouse* getStaticF_s_PlatformMouseDevice();
 
   /// [CompilerGenerated]
-  /// @brief Method get_backButton, addr 0x69c4f00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_backButton, addr 0x69ac178, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_backButton();
 
   /// [CompilerGenerated]
-  /// @brief Method get_clickCount, addr 0x69c4f20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_clickCount, addr 0x69ac198, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::IntegerControl* get_clickCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_current, addr 0x69c4f30, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_current, addr 0x69ac1a8, size 0x4c, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::Mouse* get_current();
 
   /// [CompilerGenerated]
-  /// @brief Method get_forwardButton, addr 0x69c4f10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_forwardButton, addr 0x69ac188, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_forwardButton();
 
   /// [CompilerGenerated]
-  /// @brief Method get_leftButton, addr 0x69c4ed0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_leftButton, addr 0x69ac148, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_leftButton();
 
   /// [CompilerGenerated]
-  /// @brief Method get_middleButton, addr 0x69c4ee0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_middleButton, addr 0x69ac158, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_middleButton();
 
   /// [CompilerGenerated]
-  /// @brief Method get_rightButton, addr 0x69c4ef0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rightButton, addr 0x69ac168, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_rightButton();
 
   /// [CompilerGenerated]
-  /// @brief Method get_scroll, addr 0x69c4ec0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_scroll, addr 0x69ac138, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::DeltaControl* get_scroll();
 
   /// @brief Convert to "::UnityEngine::InputSystem::LowLevel::IInputStateCallbackReceiver"
@@ -207,35 +207,35 @@ public:
   static inline void setStaticF_s_PlatformMouseDevice(::UnityEngine::InputSystem::Mouse* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_backButton, addr 0x69c4f08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_backButton, addr 0x69ac180, size 0x8, virtual false, abstract: false, final false
   inline void set_backButton(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_clickCount, addr 0x69c4f28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_clickCount, addr 0x69ac1a0, size 0x8, virtual false, abstract: false, final false
   inline void set_clickCount(::UnityEngine::InputSystem::Controls::IntegerControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_current, addr 0x69c4f7c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method set_current, addr 0x69ac1f4, size 0x50, virtual false, abstract: false, final false
   static inline void set_current(::UnityEngine::InputSystem::Mouse* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_forwardButton, addr 0x69c4f18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_forwardButton, addr 0x69ac190, size 0x8, virtual false, abstract: false, final false
   inline void set_forwardButton(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_leftButton, addr 0x69c4ed8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_leftButton, addr 0x69ac150, size 0x8, virtual false, abstract: false, final false
   inline void set_leftButton(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_middleButton, addr 0x69c4ee8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_middleButton, addr 0x69ac160, size 0x8, virtual false, abstract: false, final false
   inline void set_middleButton(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_rightButton, addr 0x69c4ef8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_rightButton, addr 0x69ac170, size 0x8, virtual false, abstract: false, final false
   inline void set_rightButton(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_scroll, addr 0x69c4ec8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_scroll, addr 0x69ac140, size 0x8, virtual false, abstract: false, final false
   inline void set_scroll(::UnityEngine::InputSystem::Controls::DeltaControl* value);
 
 protected:
@@ -253,7 +253,7 @@ public:
   Mouse(Mouse const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10698 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10696 };
 
   /// [CompilerGenerated]
   /// @brief Field <scroll>k__BackingField, offset: 0x1b8, size: 0x8, def value: None

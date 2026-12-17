@@ -337,7 +337,7 @@ inline void UnityEngine::UIElements::BasePopupField_2<TValueType, TValueChoice>:
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::BasePopupField_2<TValueType, TValueChoice>*>(),
                                                            { "ProcessPointerDown", { ::i2c::class_of<T>() }, { ::i2c::type_of<::UnityEngine::UIElements::PointerEventBase_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, evt);
 }
 template <typename TValueType, typename TValueChoice>

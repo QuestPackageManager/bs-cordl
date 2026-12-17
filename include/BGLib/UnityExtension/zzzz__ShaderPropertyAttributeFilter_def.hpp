@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BGLib/UnityExtension/ShaderPropertyAttributeFilter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ShaderPropertyAttributeFilter)
@@ -82,7 +82,7 @@ public:
   static ::BGLib::UnityExtension::ShaderPropertyAttributeFilter_PropType const Vector;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21450 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21448 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -127,7 +127,7 @@ public:
 
   constexpr void __cordl_internal_set_propType(::BGLib::UnityExtension::ShaderPropertyAttributeFilter_PropType value);
 
-  /// @brief Method .ctor, addr 0x35daa54, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35c526c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW nameFilter, ::BGLib::UnityExtension::ShaderPropertyAttributeFilter_PropType propType);
 
 protected:
@@ -145,7 +145,7 @@ public:
   ShaderPropertyAttributeFilter(ShaderPropertyAttributeFilter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21451 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21449 };
 
   /// @brief Field propType, offset: 0x10, size: 0x4, def value: None
   ::BGLib::UnityExtension::ShaderPropertyAttributeFilter_PropType ___propType;

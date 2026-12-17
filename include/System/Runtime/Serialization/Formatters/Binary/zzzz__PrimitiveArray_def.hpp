@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/Formatters/Binary/PrimitiveArray.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Serialization/Formatters/Binary/zzzz__InternalPrimitiveTypeE_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(PrimitiveArray)
@@ -66,13 +66,13 @@ public:
   /// @brief Field uint64A, offset 0x68, size 0x8
   __declspec(property(get = __cordl_internal_get_uint64A, put = __cordl_internal_set_uint64A)) ::ArrayW<uint64_t> uint64A;
 
-  /// @brief Method Init, addr 0x5fbfe1c, size 0x3b4, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5fa7088, size 0x3b4, virtual false, abstract: false, final false
   inline void Init(::System::Runtime::Serialization::Formatters::Binary::InternalPrimitiveTypeE code, ::System::Array* array);
 
   static inline ::System::Runtime::Serialization::Formatters::Binary::PrimitiveArray* New_ctor(::System::Runtime::Serialization::Formatters::Binary::InternalPrimitiveTypeE code,
                                                                                                ::System::Array* array);
 
-  /// @brief Method SetValue, addr 0x5fb840c, size 0x414, virtual false, abstract: false, final false
+  /// @brief Method SetValue, addr 0x5f9f678, size 0x414, virtual false, abstract: false, final false
   inline void SetValue(::StringW value, int32_t index);
 
   constexpr ::ArrayW<bool> const& __cordl_internal_get_booleanA() const;
@@ -147,7 +147,7 @@ public:
 
   constexpr void __cordl_internal_set_uint64A(::ArrayW<uint64_t> value);
 
-  /// @brief Method .ctor, addr 0x5fb7ab8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f9ed24, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::Formatters::Binary::InternalPrimitiveTypeE code, ::System::Array* array);
 
 protected:

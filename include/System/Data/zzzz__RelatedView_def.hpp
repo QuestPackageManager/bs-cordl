@@ -1,14 +1,14 @@
 #pragma once
 // IWYU pragma private; include "System/Data/RelatedView.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Data/zzzz__DataKey_def.hpp"
 #include "System/Data/zzzz__DataView_def.hpp"
 #include "System/zzzz__Nullable_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(RelatedView)
 namespace System::Data {
 class DataColumn;
@@ -63,23 +63,23 @@ public:
   /// @brief Convert operator to "::System::Data::IFilter"
   constexpr operator ::System::Data::IFilter*() noexcept;
 
-  /// @brief Method AddNew, addr 0x64a5a6c, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method AddNew, addr 0x648cce4, size 0x60, virtual true, abstract: false, final false
   inline ::System::Data::DataRowView* AddNew();
 
-  /// @brief Method GetFilter, addr 0x64a5a68, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method GetFilter, addr 0x648cce0, size 0x4, virtual true, abstract: false, final false
   inline ::System::Data::IFilter* GetFilter();
 
-  /// @brief Method GetParentValues, addr 0x64a581c, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method GetParentValues, addr 0x648ca94, size 0xa8, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Object*> GetParentValues();
 
-  /// @brief Method Invoke, addr 0x64a58c4, size 0x1a4, virtual true, abstract: false, final true
+  /// @brief Method Invoke, addr 0x648cb3c, size 0x1a4, virtual true, abstract: false, final true
   inline bool Invoke(::System::Data::DataRow* row, ::System::Data::DataRowVersion version);
 
   static inline ::System::Data::RelatedView* New_ctor(::ArrayW<::System::Data::DataColumn*> columns, ::ArrayW<::System::Object*> values);
 
   static inline ::System::Data::RelatedView* New_ctor(::System::Data::DataRowView* parentRowView, ::System::Data::DataKey parentKey, ::ArrayW<::System::Data::DataColumn*> childKeyColumns);
 
-  /// @brief Method SetIndex, addr 0x64a5acc, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method SetIndex, addr 0x648cd44, size 0x24, virtual true, abstract: false, final false
   inline void SetIndex(::StringW newSort, ::System::Data::DataViewRowState newRowStates, ::System::Data::IFilter* newRowFilter);
 
   constexpr ::System::Data::DataKey const& __cordl_internal_get__childKey() const;
@@ -106,10 +106,10 @@ public:
 
   constexpr void __cordl_internal_set__parentRowView(::System::Data::DataRowView* value);
 
-  /// @brief Method .ctor, addr 0x64a5604, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x648c87c, size 0x11c, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::System::Data::DataColumn*> columns, ::ArrayW<::System::Object*> values);
 
-  /// @brief Method .ctor, addr 0x64a5720, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x648c998, size 0xfc, virtual false, abstract: false, final false
   inline void _ctor(::System::Data::DataRowView* parentRowView, ::System::Data::DataKey parentKey, ::ArrayW<::System::Data::DataColumn*> childKeyColumns);
 
   /// @brief Convert to "::System::Data::IFilter"
@@ -130,7 +130,7 @@ public:
   RelatedView(RelatedView const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14095 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14093 };
 
   /// @brief Field _parentKey, offset: 0xb8, size: 0x10, def value: None
   ::System::Nullable_1<::System::Data::DataKey> ____parentKey;

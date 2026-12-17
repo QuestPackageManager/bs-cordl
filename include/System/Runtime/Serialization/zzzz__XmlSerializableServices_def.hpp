@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/XmlSerializableServices.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlSerializableServices)
 namespace System::Xml {
 class XmlNode;
@@ -36,10 +36,10 @@ public:
   /// @brief Field WriteNodesMethodName, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_WriteNodesMethodName, put = setStaticF_WriteNodesMethodName)) ::StringW WriteNodesMethodName;
 
-  /// @brief Method IsValidAttribute, addr 0x65de2c8, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method IsValidAttribute, addr 0x65c5540, size 0xf8, virtual false, abstract: false, final false
   static inline bool IsValidAttribute(::System::Xml::XmlReader* xmlReader);
 
-  /// @brief Method ReadNodes, addr 0x65ddf44, size 0x324, virtual false, abstract: false, final false
+  /// @brief Method ReadNodes, addr 0x65c51bc, size 0x324, virtual false, abstract: false, final false
   static inline ::ArrayW<::System::Xml::XmlNode*> ReadNodes(::System::Xml::XmlReader* xmlReader);
 
   static inline ::StringW getStaticF_AddDefaultSchemaMethodName();
@@ -69,7 +69,7 @@ public:
   XmlSerializableServices(XmlSerializableServices const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16566 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16564 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

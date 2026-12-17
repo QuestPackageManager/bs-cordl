@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRGLTFAnimationNodeMorphTargetHandler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__OVRMeshAttributes_def.hpp"
 #include "GlobalNamespace/zzzz__OVRMeshData_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(OVRGLTFAnimationNodeMorphTargetHandler)
 namespace GlobalNamespace {
@@ -38,12 +38,12 @@ public:
   /// @brief Field _modified, offset 0x60, size 0x1
   __declspec(property(get = __cordl_internal_get__modified, put = __cordl_internal_set__modified)) bool _modified;
 
-  /// @brief Method MarkModified, addr 0x62a7e60, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method MarkModified, addr 0x628f0cc, size 0xc, virtual false, abstract: false, final false
   inline void MarkModified();
 
   static inline ::GlobalNamespace::OVRGLTFAnimationNodeMorphTargetHandler* New_ctor(::GlobalNamespace::OVRMeshData meshData);
 
-  /// @brief Method Update, addr 0x62a7bdc, size 0x284, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x628ee48, size 0x284, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::ArrayW<float_t> const& __cordl_internal_get_Weights() const;
@@ -70,7 +70,7 @@ public:
 
   constexpr void __cordl_internal_set__modified(bool value);
 
-  /// @brief Method .ctor, addr 0x62a7b30, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x628ed9c, size 0xac, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::OVRMeshData meshData);
 
 protected:
@@ -88,7 +88,7 @@ public:
   OVRGLTFAnimationNodeMorphTargetHandler(OVRGLTFAnimationNodeMorphTargetHandler const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7287 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7285 };
 
   /// @brief Field _meshData, offset: 0x10, size: 0x48, def value: None
   ::GlobalNamespace::OVRMeshData ____meshData;

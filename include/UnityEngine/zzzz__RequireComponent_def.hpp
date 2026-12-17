@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/RequireComponent.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
@@ -55,10 +55,10 @@ public:
 
   constexpr void __cordl_internal_set_m_Type2(::System::Type* value);
 
-  /// @brief Method .ctor, addr 0x6f72e80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f5a0f8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* requiredComponent);
 
-  /// @brief Method .ctor, addr 0x6f72e88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f5a100, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* requiredComponent, ::System::Type* requiredComponent2);
 
 protected:
@@ -76,7 +76,7 @@ public:
   RequireComponent(RequireComponent const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9896 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9894 };
 
   /// @brief Field m_Type0, offset: 0x10, size: 0x8, def value: None
   ::System::Type* ___m_Type0;

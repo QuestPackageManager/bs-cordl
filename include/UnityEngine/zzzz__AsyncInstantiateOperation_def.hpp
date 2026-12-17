@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/AsyncInstantiateOperation.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Threading/zzzz__CancellationToken_def.hpp"
 #include "UnityEngine/zzzz__AsyncOperation_def.hpp"
 #include "UnityEngine/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(AsyncInstantiateOperation)
 namespace System::Threading {
@@ -46,11 +46,11 @@ public:
   /// @brief Field s_GlobalCancellation, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_GlobalCancellation, put = setStaticF_s_GlobalCancellation)) ::System::Threading::CancellationTokenSource* s_GlobalCancellation;
 
-  /// @brief Method CreateResultArray, addr 0x6f71f0c, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method CreateResultArray, addr 0x6f59184, size 0x60, virtual true, abstract: false, final false
   inline ::ArrayW<::UnityW<::UnityEngine::Object>> CreateResultArray(int32_t size);
 
   /// [RequiredByNativeCode(GenerateProxy = true)]
-  /// @brief Method IsCancellationRequested, addr 0x6f71e98, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method IsCancellationRequested, addr 0x6f59110, size 0x74, virtual false, abstract: false, final false
   inline bool IsCancellationRequested();
 
   static inline ::UnityEngine::AsyncInstantiateOperation* New_ctor(::System::IntPtr ptr, ::System::Threading::CancellationToken cancellationToken);
@@ -67,7 +67,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Result(::ArrayW<::UnityW<::UnityEngine::Object>> value);
 
-  /// @brief Method .ctor, addr 0x6f71d9c, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f59014, size 0xfc, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr ptr, ::System::Threading::CancellationToken cancellationToken);
 
   static inline ::System::Threading::CancellationTokenSource* getStaticF_s_GlobalCancellation();
@@ -89,7 +89,7 @@ public:
   AsyncInstantiateOperation(AsyncInstantiateOperation const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9889 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9887 };
 
   /// @brief Field m_Result, offset: 0x20, size: 0x8, def value: None
   ::ArrayW<::UnityW<::UnityEngine::Object>> ___m_Result;

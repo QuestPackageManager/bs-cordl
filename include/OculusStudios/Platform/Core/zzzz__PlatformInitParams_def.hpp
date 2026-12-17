@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "OculusStudios/Platform/Core/PlatformInitParams.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Nullable_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PlatformInitParams)
 namespace OculusStudios::Platform::Core {
@@ -124,7 +124,7 @@ public:
 
   constexpr void __cordl_internal_set_productDefinitions(::System::Collections::Generic::IReadOnlyList_1<::OculusStudios::Platform::Core::IProductDefinition*>* value);
 
-  /// @brief Method .ctor, addr 0x6387368, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x636e5d4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -142,7 +142,7 @@ public:
   PlatformInitParams(PlatformInitParams const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23322 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23238 };
 
   /// @brief Field achievementIdDefinitions, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::HashSet_1<::StringW>* ___achievementIdDefinitions;

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/X509/PolicyInformation.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Encodable_def.hpp"
@@ -41,7 +41,7 @@ public:
   /// @brief Field policyQualifiers, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_policyQualifiers, put = __cordl_internal_set_policyQualifiers)) ::Org::BouncyCastle::Asn1::Asn1Sequence* policyQualifiers;
 
-  /// @brief Method GetInstance, addr 0x39131b8, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x38fd9d0, size 0xa0, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::X509::PolicyInformation* GetInstance(::System::Object* obj);
 
   static inline ::Org::BouncyCastle::Asn1::X509::PolicyInformation* New_ctor(::Org::BouncyCastle::Asn1::DerObjectIdentifier* policyIdentifier);
@@ -51,7 +51,7 @@ public:
 
   static inline ::Org::BouncyCastle::Asn1::X509::PolicyInformation* New_ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method ToAsn1Object, addr 0x3913268, size 0x154, virtual true, abstract: false, final false
+  /// @brief Method ToAsn1Object, addr 0x38fda80, size 0x154, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ToAsn1Object();
 
   constexpr ::Org::BouncyCastle::Asn1::DerObjectIdentifier* const& __cordl_internal_get_policyIdentifier() const;
@@ -66,19 +66,19 @@ public:
 
   constexpr void __cordl_internal_set_policyQualifiers(::Org::BouncyCastle::Asn1::Asn1Sequence* value);
 
-  /// @brief Method .ctor, addr 0x39131a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38fd9c0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::DerObjectIdentifier* policyIdentifier);
 
-  /// @brief Method .ctor, addr 0x39131b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38fd9c8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::DerObjectIdentifier* policyIdentifier, ::Org::BouncyCastle::Asn1::Asn1Sequence* policyQualifiers);
 
-  /// @brief Method .ctor, addr 0x391301c, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38fd834, size 0x18c, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method get_PolicyIdentifier, addr 0x3913258, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_PolicyIdentifier, addr 0x38fda70, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::DerObjectIdentifier* get_PolicyIdentifier();
 
-  /// @brief Method get_PolicyQualifiers, addr 0x3913260, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_PolicyQualifiers, addr 0x38fda78, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Sequence* get_PolicyQualifiers();
 
 protected:

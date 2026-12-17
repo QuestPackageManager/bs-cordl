@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "LufsMetering/AudioJobHelpers.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -23,10 +23,10 @@ namespace LufsMetering {
 class CORDL_TYPE AudioJobHelpers : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetHighPassDeManCoefficients, addr 0x35108e4, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method GetHighPassDeManCoefficients, addr 0x35040ec, size 0x7c, virtual false, abstract: false, final false
   static inline ::LufsMetering::FilterCoefficients GetHighPassDeManCoefficients(float_t quality, float_t frequency, float_t rate);
 
-  /// @brief Method GetHighShelfDeManCoefficients, addr 0x351081c, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method GetHighShelfDeManCoefficients, addr 0x3504024, size 0xc8, virtual false, abstract: false, final false
   static inline ::LufsMetering::FilterCoefficients GetHighShelfDeManCoefficients(float_t gain, float_t quality, float_t frequency, float_t rate);
 
 protected:
@@ -44,7 +44,7 @@ public:
   AudioJobHelpers(AudioJobHelpers const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23598 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23514 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

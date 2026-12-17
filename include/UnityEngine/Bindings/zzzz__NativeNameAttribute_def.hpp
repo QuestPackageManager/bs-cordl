@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Bindings/NativeNameAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(NativeNameAttribute)
 // Forward declare root types
 namespace UnityEngine::Bindings {
@@ -35,11 +35,11 @@ public:
 
   constexpr void __cordl_internal_set__Name_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x7052be8, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7039e6c, size 0xf8, virtual false, abstract: false, final false
   inline void _ctor(::StringW name);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Name, addr 0x7052be0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method set_Name, addr 0x7039e64, size 0x8, virtual true, abstract: false, final true
   inline void set_Name(::StringW value);
 
 protected:
@@ -57,7 +57,7 @@ public:
   NativeNameAttribute(NativeNameAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23665 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23581 };
 
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]
   /// [CompilerGenerated]

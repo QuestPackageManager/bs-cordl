@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XdrValidator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__BaseValidator_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(XdrValidator)
 namespace System::Collections {
@@ -102,33 +102,33 @@ public:
   /// @brief Field validationStack, offset 0x80, size 0x8
   __declspec(property(get = __cordl_internal_get_validationStack, put = __cordl_internal_set_validationStack)) ::System::Xml::HWStack* validationStack;
 
-  /// @brief Method AddID, addr 0x668db3c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method AddID, addr 0x6674db4, size 0x98, virtual false, abstract: false, final false
   inline void AddID(::StringW name, ::System::Object* node);
 
-  /// @brief Method CheckDefaultValue, addr 0x668949c, size 0x468, virtual false, abstract: false, final false
+  /// @brief Method CheckDefaultValue, addr 0x6670714, size 0x468, virtual false, abstract: false, final false
   static inline void CheckDefaultValue(::StringW value, ::System::Xml::Schema::SchemaAttDef* attdef, ::System::Xml::Schema::SchemaInfo* sinfo, ::System::Xml::XmlNamespaceManager* nsManager,
                                        ::System::Xml::XmlNameTable* NameTable, ::System::Object* sender, ::System::Xml::Schema::ValidationEventHandler* eventhandler, ::StringW baseUri, int32_t lineNo,
                                        int32_t linePos);
 
-  /// @brief Method CheckForwardRefs, addr 0x668dc8c, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method CheckForwardRefs, addr 0x6674f04, size 0x108, virtual false, abstract: false, final false
   inline void CheckForwardRefs();
 
-  /// @brief Method CheckValue, addr 0x668c9bc, size 0x5fc, virtual false, abstract: false, final false
+  /// @brief Method CheckValue, addr 0x6673c34, size 0x5fc, virtual false, abstract: false, final false
   inline void CheckValue(::StringW value, ::System::Xml::Schema::SchemaAttDef* attdef);
 
-  /// @brief Method CompleteValidation, addr 0x668dbd4, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method CompleteValidation, addr 0x6674e4c, size 0xb8, virtual true, abstract: false, final false
   inline void CompleteValidation();
 
-  /// @brief Method FindId, addr 0x668de48, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method FindId, addr 0x66750c0, size 0x1c, virtual true, abstract: false, final false
   inline ::System::Object* FindId(::StringW name);
 
-  /// @brief Method Init, addr 0x668b494, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x667270c, size 0x1a8, virtual false, abstract: false, final false
   inline void Init();
 
-  /// @brief Method LoadSchema, addr 0x668d058, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method LoadSchema, addr 0x66742d0, size 0x19c, virtual false, abstract: false, final false
   inline void LoadSchema(::StringW uri);
 
-  /// @brief Method LoadSchemaFromLocation, addr 0x668d29c, size 0x5a4, virtual false, abstract: false, final false
+  /// @brief Method LoadSchemaFromLocation, addr 0x6674514, size 0x5a4, virtual false, abstract: false, final false
   inline void LoadSchemaFromLocation(::StringW uri);
 
   static inline ::System::Xml::Schema::XdrValidator* New_ctor(::System::Xml::XmlValidatingReaderImpl* reader, ::System::Xml::Schema::XmlSchemaCollection* schemaCollection,
@@ -136,43 +136,43 @@ public:
 
   static inline ::System::Xml::Schema::XdrValidator* New_ctor(::System::Xml::Schema::BaseValidator* validator);
 
-  /// @brief Method Pop, addr 0x668cfb8, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method Pop, addr 0x6674230, size 0xa0, virtual false, abstract: false, final false
   inline void Pop();
 
-  /// @brief Method ProcessElement, addr 0x668bed4, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method ProcessElement, addr 0x667314c, size 0xa8, virtual false, abstract: false, final false
   inline void ProcessElement();
 
-  /// @brief Method ProcessInlineSchema, addr 0x668b880, size 0x1d0, virtual false, abstract: false, final false
+  /// @brief Method ProcessInlineSchema, addr 0x6672af8, size 0x1d0, virtual false, abstract: false, final false
   inline void ProcessInlineSchema();
 
-  /// @brief Method ProcessTokenizedType, addr 0x668d940, size 0x1fc, virtual false, abstract: false, final false
+  /// @brief Method ProcessTokenizedType, addr 0x6674bb8, size 0x1fc, virtual false, abstract: false, final false
   inline void ProcessTokenizedType(::System::Xml::XmlTokenizedType ttype, ::StringW name);
 
-  /// @brief Method Push, addr 0x668b6d8, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method Push, addr 0x6672950, size 0xe0, virtual false, abstract: false, final false
   inline void Push(::System::Xml::XmlQualifiedName* elementName);
 
-  /// @brief Method QualifiedName, addr 0x668d1f4, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method QualifiedName, addr 0x667446c, size 0x9c, virtual false, abstract: false, final false
   inline ::System::Xml::XmlQualifiedName* QualifiedName(::StringW name, ::StringW ns);
 
-  /// @brief Method ThoroughGetElementDecl, addr 0x668bf84, size 0x308, virtual false, abstract: false, final false
+  /// @brief Method ThoroughGetElementDecl, addr 0x66731fc, size 0x308, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::SchemaElementDecl* ThoroughGetElementDecl();
 
-  /// @brief Method Validate, addr 0x668b7b8, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method Validate, addr 0x6672a30, size 0xb8, virtual true, abstract: false, final false
   inline void Validate();
 
-  /// @brief Method ValidateChildElement, addr 0x668bd8c, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method ValidateChildElement, addr 0x6673004, size 0x148, virtual false, abstract: false, final false
   inline void ValidateChildElement();
 
-  /// @brief Method ValidateElement, addr 0x668ba50, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method ValidateElement, addr 0x6672cc8, size 0x188, virtual false, abstract: false, final false
   inline void ValidateElement();
 
-  /// @brief Method ValidateEndElement, addr 0x668bbd8, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method ValidateEndElement, addr 0x6672e50, size 0x1b4, virtual false, abstract: false, final false
   inline void ValidateEndElement();
 
-  /// @brief Method ValidateEndStartElement, addr 0x668c66c, size 0x350, virtual false, abstract: false, final false
+  /// @brief Method ValidateEndStartElement, addr 0x66738e4, size 0x350, virtual false, abstract: false, final false
   inline void ValidateEndStartElement();
 
-  /// @brief Method ValidateStartElement, addr 0x668c28c, size 0x3e0, virtual false, abstract: false, final false
+  /// @brief Method ValidateStartElement, addr 0x6673504, size 0x3e0, virtual false, abstract: false, final false
   inline void ValidateStartElement();
 
   constexpr ::System::Collections::Hashtable* const& __cordl_internal_get_IDs() const;
@@ -223,19 +223,19 @@ public:
 
   constexpr void __cordl_internal_set_validationStack(::System::Xml::HWStack* value);
 
-  /// @brief Method .ctor, addr 0x668b63c, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66728b4, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::XmlValidatingReaderImpl* reader, ::System::Xml::Schema::XmlSchemaCollection* schemaCollection, ::System::Xml::IValidationEventHandling* eventHandling);
 
-  /// @brief Method .ctor, addr 0x668b410, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6672688, size 0x84, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Schema::BaseValidator* validator);
 
-  /// @brief Method get_HasSchema, addr 0x668d8e0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_HasSchema, addr 0x6674b58, size 0x20, virtual false, abstract: false, final false
   inline bool get_HasSchema();
 
-  /// @brief Method get_IsInlineSchemaStarted, addr 0x668b870, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_IsInlineSchemaStarted, addr 0x6672ae8, size 0x10, virtual false, abstract: false, final false
   inline bool get_IsInlineSchemaStarted();
 
-  /// @brief Method get_PreserveWhitespace, addr 0x668d900, size 0x40, virtual true, abstract: false, final false
+  /// @brief Method get_PreserveWhitespace, addr 0x6674b78, size 0x40, virtual true, abstract: false, final false
   inline bool get_PreserveWhitespace();
 
 protected:
@@ -253,7 +253,7 @@ public:
   XdrValidator(XdrValidator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11707 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11705 };
 
   /// @brief Field validationStack, offset: 0x80, size: 0x8, def value: None
   ::System::Xml::HWStack* ___validationStack;

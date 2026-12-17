@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/CatchBlock.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(CatchBlock)
 namespace System::Linq::Expressions {
 class Expression;
@@ -54,10 +54,10 @@ public:
   static inline ::System::Linq::Expressions::CatchBlock* New_ctor(::System::Type* test, ::System::Linq::Expressions::ParameterExpression* variable, ::System::Linq::Expressions::Expression* body,
                                                                   ::System::Linq::Expressions::Expression* filter);
 
-  /// @brief Method ToString, addr 0x63d3614, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x63ba88c, size 0x4, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method Update, addr 0x63d3698, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x63ba910, size 0xc4, virtual false, abstract: false, final false
   inline ::System::Linq::Expressions::CatchBlock* Update(::System::Linq::Expressions::ParameterExpression* variable, ::System::Linq::Expressions::Expression* filter,
                                                          ::System::Linq::Expressions::Expression* body);
 
@@ -85,23 +85,23 @@ public:
 
   constexpr void __cordl_internal_set__Variable_k__BackingField(::System::Linq::Expressions::ParameterExpression* value);
 
-  /// @brief Method .ctor, addr 0x63d35e8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63ba860, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* test, ::System::Linq::Expressions::ParameterExpression* variable, ::System::Linq::Expressions::Expression* body, ::System::Linq::Expressions::Expression* filter);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Body, addr 0x63d3604, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Body, addr 0x63ba87c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Linq::Expressions::Expression* get_Body();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Filter, addr 0x63d360c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Filter, addr 0x63ba884, size 0x8, virtual false, abstract: false, final false
   inline ::System::Linq::Expressions::Expression* get_Filter();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Test, addr 0x63d35fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Test, addr 0x63ba874, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* get_Test();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Variable, addr 0x63d35f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Variable, addr 0x63ba86c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Linq::Expressions::ParameterExpression* get_Variable();
 
 protected:
@@ -119,7 +119,7 @@ public:
   CatchBlock(CatchBlock const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16713 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16711 };
 
   /// [CompilerGenerated]
   /// @brief Field <Variable>k__BackingField, offset: 0x10, size: 0x8, def value: None

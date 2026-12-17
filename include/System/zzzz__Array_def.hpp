@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Array.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(Array)
@@ -148,15 +148,15 @@ public:
   /// @brief Convert operator to "::System::ICloneable"
   constexpr operator ::System::ICloneable*() noexcept;
 
-  /// @brief Method Clone, addr 0x60c4f74, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Clone, addr 0x60ac1e0, size 0x4, virtual true, abstract: false, final true
   inline ::System::Object* Clone();
 
-  /// @brief Method MoveNext, addr 0x60c4f40, size 0x28, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x60ac1ac, size 0x28, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   static inline ::System::Array_ArrayEnumerator* New_ctor(::System::Array* array);
 
-  /// @brief Method Reset, addr 0x60c4f68, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method Reset, addr 0x60ac1d4, size 0xc, virtual true, abstract: false, final true
   inline void Reset();
 
   constexpr ::System::Array* const& __cordl_internal_get__array() const;
@@ -177,10 +177,10 @@ public:
 
   constexpr void __cordl_internal_set__index(int32_t value);
 
-  /// @brief Method .ctor, addr 0x60c4f0c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60ac178, size 0x34, virtual false, abstract: false, final false
   inline void _ctor(::System::Array* array);
 
-  /// @brief Method get_Current, addr 0x60c4f78, size 0x140, virtual true, abstract: false, final true
+  /// @brief Method get_Current, addr 0x60ac1e4, size 0x140, virtual true, abstract: false, final true
   inline ::System::Object* get_Current();
 
   /// @brief Convert to "::System::Collections::IEnumerator"
@@ -458,34 +458,34 @@ namespace System {
 struct CORDL_TYPE Array_SorterObjectArray {
 public:
   // Declarations
-  /// @brief Method DownHeap, addr 0x60c5cb8, size 0x35c, virtual false, abstract: false, final false
+  /// @brief Method DownHeap, addr 0x60acf24, size 0x35c, virtual false, abstract: false, final false
   inline void DownHeap(int32_t i, int32_t n, int32_t lo);
 
-  /// @brief Method Heapsort, addr 0x60c59f4, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method Heapsort, addr 0x60acc60, size 0x94, virtual false, abstract: false, final false
   inline void Heapsort(int32_t lo, int32_t hi);
 
-  /// @brief Method InsertionSort, addr 0x60c5750, size 0x2a4, virtual false, abstract: false, final false
+  /// @brief Method InsertionSort, addr 0x60ac9bc, size 0x2a4, virtual false, abstract: false, final false
   inline void InsertionSort(int32_t lo, int32_t hi);
 
-  /// @brief Method IntroSort, addr 0x60c5638, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method IntroSort, addr 0x60ac8a4, size 0x118, virtual false, abstract: false, final false
   inline void IntroSort(int32_t lo, int32_t hi, int32_t depthLimit);
 
-  /// @brief Method IntrospectiveSort, addr 0x60c54dc, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method IntrospectiveSort, addr 0x60ac748, size 0x15c, virtual false, abstract: false, final false
   inline void IntrospectiveSort(int32_t left, int32_t length);
 
-  /// @brief Method PickPivotAndPartition, addr 0x60c5a88, size 0x230, virtual false, abstract: false, final false
+  /// @brief Method PickPivotAndPartition, addr 0x60accf4, size 0x230, virtual false, abstract: false, final false
   inline int32_t PickPivotAndPartition(int32_t lo, int32_t hi);
 
-  /// @brief Method Sort, addr 0x60c54d8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Sort, addr 0x60ac744, size 0x4, virtual false, abstract: false, final false
   inline void Sort(int32_t left, int32_t length);
 
-  /// @brief Method Swap, addr 0x60c5374, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method Swap, addr 0x60ac5e0, size 0x164, virtual false, abstract: false, final false
   inline void Swap(int32_t i, int32_t j);
 
-  /// @brief Method SwapIfGreaterWithItems, addr 0x60c5140, size 0x234, virtual false, abstract: false, final false
+  /// @brief Method SwapIfGreaterWithItems, addr 0x60ac3ac, size 0x234, virtual false, abstract: false, final false
   inline void SwapIfGreaterWithItems(int32_t a, int32_t b);
 
-  /// @brief Method .ctor, addr 0x60c50b8, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60ac324, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::System::Object*> keys, ::ArrayW<::System::Object*> items, ::System::Collections::IComparer* comparer);
 
   // Ctor Parameters []
@@ -530,34 +530,34 @@ namespace System {
 struct CORDL_TYPE Array_SorterGenericArray {
 public:
   // Declarations
-  /// @brief Method DownHeap, addr 0x60c6a80, size 0x2c4, virtual false, abstract: false, final false
+  /// @brief Method DownHeap, addr 0x60adcec, size 0x2c4, virtual false, abstract: false, final false
   inline void DownHeap(int32_t i, int32_t n, int32_t lo);
 
-  /// @brief Method Heapsort, addr 0x60c67cc, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method Heapsort, addr 0x60ada38, size 0x94, virtual false, abstract: false, final false
   inline void Heapsort(int32_t lo, int32_t hi);
 
-  /// @brief Method InsertionSort, addr 0x60c65e8, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method InsertionSort, addr 0x60ad854, size 0x1e4, virtual false, abstract: false, final false
   inline void InsertionSort(int32_t lo, int32_t hi);
 
-  /// @brief Method IntroSort, addr 0x60c64d0, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method IntroSort, addr 0x60ad73c, size 0x118, virtual false, abstract: false, final false
   inline void IntroSort(int32_t lo, int32_t hi, int32_t depthLimit);
 
-  /// @brief Method IntrospectiveSort, addr 0x60c6360, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method IntrospectiveSort, addr 0x60ad5cc, size 0x170, virtual false, abstract: false, final false
   inline void IntrospectiveSort(int32_t left, int32_t length);
 
-  /// @brief Method PickPivotAndPartition, addr 0x60c6860, size 0x220, virtual false, abstract: false, final false
+  /// @brief Method PickPivotAndPartition, addr 0x60adacc, size 0x220, virtual false, abstract: false, final false
   inline int32_t PickPivotAndPartition(int32_t lo, int32_t hi);
 
-  /// @brief Method Sort, addr 0x60c635c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Sort, addr 0x60ad5c8, size 0x4, virtual false, abstract: false, final false
   inline void Sort(int32_t left, int32_t length);
 
-  /// @brief Method Swap, addr 0x60c6270, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method Swap, addr 0x60ad4dc, size 0xec, virtual false, abstract: false, final false
   inline void Swap(int32_t i, int32_t j);
 
-  /// @brief Method SwapIfGreaterWithItems, addr 0x60c609c, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method SwapIfGreaterWithItems, addr 0x60ad308, size 0x1d4, virtual false, abstract: false, final false
   inline void SwapIfGreaterWithItems(int32_t a, int32_t b);
 
-  /// @brief Method .ctor, addr 0x60c6014, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60ad280, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(::System::Array* keys, ::System::Array* items, ::System::Collections::IComparer* comparer);
 
   // Ctor Parameters []
@@ -667,83 +667,83 @@ public:
   /// @brief Method BinarySearch, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> static inline int32_t BinarySearch(::ArrayW<T> array, T value, ::System::Collections::Generic::IComparer_1<T>* comparer);
 
-  /// @brief Method BinarySearch, addr 0x60c3208, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method BinarySearch, addr 0x60aa474, size 0x8, virtual false, abstract: false, final false
   static inline int32_t BinarySearch(::System::Array* array, int32_t index, int32_t length, ::System::Object* value);
 
-  /// @brief Method BinarySearch, addr 0x60c25c8, size 0x4a4, virtual false, abstract: false, final false
+  /// @brief Method BinarySearch, addr 0x60a9834, size 0x4a4, virtual false, abstract: false, final false
   static inline int32_t BinarySearch(::System::Array* array, int32_t index, int32_t length, ::System::Object* value, ::System::Collections::IComparer* comparer);
 
-  /// @brief Method BinarySearch, addr 0x60c2538, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method BinarySearch, addr 0x60a97a4, size 0x90, virtual false, abstract: false, final false
   static inline int32_t BinarySearch(::System::Array* array, ::System::Object* value);
 
-  /// @brief Method BinarySearch, addr 0x60c3210, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method BinarySearch, addr 0x60aa47c, size 0x9c, virtual false, abstract: false, final false
   static inline int32_t BinarySearch(::System::Array* array, ::System::Object* value, ::System::Collections::IComparer* comparer);
 
-  /// @brief Method CanAssignArrayElement, addr 0x60c4e2c, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method CanAssignArrayElement, addr 0x60ac098, size 0xd8, virtual false, abstract: false, final false
   static inline bool CanAssignArrayElement(::System::Type* source, ::System::Type* target);
 
   /// [ReliabilityContract((System.Runtime.ConstrainedExecution.Consistency)3, (System.Runtime.ConstrainedExecution.Cer)2)]
-  /// @brief Method Clear, addr 0x60c183c, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x60a8aa8, size 0x124, virtual false, abstract: false, final false
   static inline void Clear(::System::Array* array, int32_t index, int32_t length);
 
-  /// @brief Method ClearInternal, addr 0x60c4db4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method ClearInternal, addr 0x60ac020, size 0x20, virtual false, abstract: false, final false
   static inline void ClearInternal(::System::Array* a, int32_t index, int32_t count);
 
-  /// @brief Method Clone, addr 0x60c2064, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Clone, addr 0x60a92d0, size 0x4, virtual true, abstract: false, final true
   inline ::System::Object* Clone();
 
-  /// @brief Method CombineHashCodes, addr 0x60c23b8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method CombineHashCodes, addr 0x60a9624, size 0xc, virtual false, abstract: false, final false
   static inline int32_t CombineHashCodes(int32_t h1, int32_t h2);
 
   /// [ReliabilityContract((System.Runtime.ConstrainedExecution.Consistency)3, (System.Runtime.ConstrainedExecution.Cer)2)]
-  /// @brief Method ConstrainedCopy, addr 0x60c4f04, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method ConstrainedCopy, addr 0x60ac170, size 0x4, virtual false, abstract: false, final false
   static inline void ConstrainedCopy(::System::Array* sourceArray, int32_t sourceIndex, ::System::Array* destinationArray, int32_t destinationIndex, int32_t length);
 
   /// @brief Method ConvertAll, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename TInput, typename TOutput> static inline ::ArrayW<TOutput> ConvertAll(::ArrayW<TInput> array, ::System::Converter_2<TInput, TOutput>* converter);
 
   /// [ReliabilityContract((System.Runtime.ConstrainedExecution.Consistency)2, (System.Runtime.ConstrainedExecution.Cer)1)]
-  /// @brief Method Copy, addr 0x60c2adc, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method Copy, addr 0x60a9d48, size 0xc4, virtual false, abstract: false, final false
   static inline void Copy(::System::Array* sourceArray, ::System::Array* destinationArray, int32_t length);
 
-  /// @brief Method Copy, addr 0x60c2a6c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method Copy, addr 0x60a9cd8, size 0x70, virtual false, abstract: false, final false
   static inline void Copy(::System::Array* sourceArray, ::System::Array* destinationArray, int64_t length);
 
   /// [ReliabilityContract((System.Runtime.ConstrainedExecution.Consistency)2, (System.Runtime.ConstrainedExecution.Cer)1)]
-  /// @brief Method Copy, addr 0x60c1b04, size 0x560, virtual false, abstract: false, final false
+  /// @brief Method Copy, addr 0x60a8d70, size 0x560, virtual false, abstract: false, final false
   static inline void Copy(::System::Array* sourceArray, int32_t sourceIndex, ::System::Array* destinationArray, int32_t destinationIndex, int32_t length);
 
-  /// @brief Method Copy, addr 0x60c2ba0, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method Copy, addr 0x60a9e0c, size 0xc8, virtual false, abstract: false, final false
   static inline void Copy(::System::Array* sourceArray, int64_t sourceIndex, ::System::Array* destinationArray, int64_t destinationIndex, int64_t length);
 
-  /// @brief Method CopyTo, addr 0x60c1a48, size 0xb0, virtual true, abstract: false, final true
+  /// @brief Method CopyTo, addr 0x60a8cb4, size 0xb0, virtual true, abstract: false, final true
   inline void CopyTo(::System::Array* array, int32_t index);
 
-  /// @brief Method CopyTo, addr 0x60c2c68, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method CopyTo, addr 0x60a9ed4, size 0x70, virtual false, abstract: false, final false
   inline void CopyTo(::System::Array* array, int64_t index);
 
-  /// @brief Method CreateArrayTypeMismatchException, addr 0x60c4dd4, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method CreateArrayTypeMismatchException, addr 0x60ac040, size 0x58, virtual false, abstract: false, final false
   static inline ::System::ArrayTypeMismatchException* CreateArrayTypeMismatchException();
 
-  /// @brief Method CreateInstance, addr 0x60c4c94, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method CreateInstance, addr 0x60abf00, size 0x7c, virtual false, abstract: false, final false
   static inline ::System::Array* CreateInstance(::System::Type* elementType, int32_t length);
 
-  /// @brief Method CreateInstance, addr 0x60c4c04, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method CreateInstance, addr 0x60abe70, size 0x8c, virtual false, abstract: false, final false
   static inline ::System::Array* CreateInstance(::System::Type* elementType, int32_t length1, int32_t length2);
 
-  /// @brief Method CreateInstance, addr 0x60c4d10, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method CreateInstance, addr 0x60abf7c, size 0xa4, virtual false, abstract: false, final false
   static inline ::System::Array* CreateInstance(::System::Type* elementType, int32_t length1, int32_t length2, int32_t length3);
 
-  /// @brief Method CreateInstance, addr 0x60c4860, size 0x3a0, virtual false, abstract: false, final false
+  /// @brief Method CreateInstance, addr 0x60abacc, size 0x3a0, virtual false, abstract: false, final false
   static inline ::System::Array* CreateInstance(::System::Type* elementType, ::ArrayW<int32_t> lengths, ::ArrayW<int32_t> lowerBounds);
 
-  /// @brief Method CreateInstance, addr 0x60c1324, size 0x260, virtual false, abstract: false, final false
+  /// @brief Method CreateInstance, addr 0x60a8590, size 0x260, virtual false, abstract: false, final false
   static inline ::System::Array* CreateInstance(::System::Type* elementType, /* [ParamArray] */ ::ArrayW<int32_t> lengths);
 
-  /// @brief Method CreateInstance, addr 0x60c11a0, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method CreateInstance, addr 0x60a840c, size 0x184, virtual false, abstract: false, final false
   static inline ::System::Array* CreateInstance(::System::Type* elementType, /* [ParamArray] */ ::ArrayW<int64_t> lengths);
 
-  /// @brief Method CreateInstanceImpl, addr 0x60c4820, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method CreateInstanceImpl, addr 0x60aba8c, size 0x4, virtual false, abstract: false, final false
   static inline ::System::Array* CreateInstanceImpl(::System::Type* elementType, ::ArrayW<int32_t> lengths, ::ArrayW<int32_t> bounds);
 
   /// @brief Method Empty, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -752,7 +752,7 @@ public:
   /// @brief Method Exists, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> static inline bool Exists(::ArrayW<T> array, ::System::Predicate_1<T>* match);
 
-  /// @brief Method FastCopy, addr 0x60c481c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method FastCopy, addr 0x60aba88, size 0x4, virtual false, abstract: false, final false
   static inline bool FastCopy(::System::Array* source, int32_t source_idx, ::System::Array* dest, int32_t dest_idx, int32_t length);
 
   /// @brief Method Fill, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -791,60 +791,60 @@ public:
   /// @brief Method ForEach, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> static inline void ForEach(::ArrayW<T> array, ::System::Action_1<T>* action);
 
-  /// @brief Method GetEnumerator, addr 0x60c46bc, size 0x60, virtual true, abstract: false, final true
+  /// @brief Method GetEnumerator, addr 0x60ab928, size 0x60, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* GetEnumerator();
 
   /// @brief Method GetGenericValueImpl, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> inline void GetGenericValueImpl(int32_t pos, ::by_ref<T> value);
 
-  /// @brief Method GetLength, addr 0x60c2d3c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetLength, addr 0x60a9fa8, size 0x4, virtual false, abstract: false, final false
   inline int32_t GetLength(int32_t dimension);
 
-  /// @brief Method GetLongLength, addr 0x60c2d40, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetLongLength, addr 0x60a9fac, size 0x14, virtual false, abstract: false, final false
   inline int64_t GetLongLength(int32_t dimension);
 
   /// [ReliabilityContract((System.Runtime.ConstrainedExecution.Consistency)3, (System.Runtime.ConstrainedExecution.Cer)2)]
-  /// @brief Method GetLowerBound, addr 0x60c1838, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetLowerBound, addr 0x60a8aa4, size 0x4, virtual false, abstract: false, final false
   inline int32_t GetLowerBound(int32_t dimension);
 
-  /// @brief Method GetMedian, addr 0x60c32ac, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GetMedian, addr 0x60aa518, size 0xc, virtual false, abstract: false, final false
   static inline int32_t GetMedian(int32_t low, int32_t hi);
 
-  /// @brief Method GetRank, addr 0x60c47dc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GetRank, addr 0x60aba48, size 0xc, virtual false, abstract: false, final false
   inline int32_t GetRank();
 
-  /// @brief Method GetRawSzArrayData, addr 0x60c472c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetRawSzArrayData, addr 0x60ab998, size 0x14, virtual false, abstract: false, final false
   inline ::by_ref<uint8_t> GetRawSzArrayData();
 
   /// [ReliabilityContract((System.Runtime.ConstrainedExecution.Consistency)3, (System.Runtime.ConstrainedExecution.Cer)2)]
-  /// @brief Method GetUpperBound, addr 0x60c4824, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method GetUpperBound, addr 0x60aba90, size 0x38, virtual false, abstract: false, final false
   inline int32_t GetUpperBound(int32_t dimension);
 
-  /// @brief Method GetValue, addr 0x60b7684, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method GetValue, addr 0x609e8f0, size 0x194, virtual false, abstract: false, final false
   inline ::System::Object* GetValue(int32_t index);
 
-  /// @brief Method GetValue, addr 0x60c2d54, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method GetValue, addr 0x60a9fc0, size 0x70, virtual false, abstract: false, final false
   inline ::System::Object* GetValue(int64_t index);
 
-  /// @brief Method GetValue, addr 0x60c2e64, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method GetValue, addr 0x60aa0d0, size 0x8c, virtual false, abstract: false, final false
   inline ::System::Object* GetValue(int32_t index1, int32_t index2);
 
-  /// @brief Method GetValue, addr 0x60c2fb8, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method GetValue, addr 0x60aa224, size 0xa4, virtual false, abstract: false, final false
   inline ::System::Object* GetValue(int32_t index1, int32_t index2, int32_t index3);
 
-  /// @brief Method GetValue, addr 0x60c2dc4, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method GetValue, addr 0x60aa030, size 0xa0, virtual false, abstract: false, final false
   inline ::System::Object* GetValue(int64_t index1, int64_t index2);
 
-  /// @brief Method GetValue, addr 0x60c2ef0, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method GetValue, addr 0x60aa15c, size 0xc8, virtual false, abstract: false, final false
   inline ::System::Object* GetValue(int64_t index1, int64_t index2, int64_t index3);
 
-  /// @brief Method GetValue, addr 0x60c31e8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetValue, addr 0x60aa454, size 0x4, virtual false, abstract: false, final false
   inline ::System::Object* GetValue(/* [ParamArray] */ ::ArrayW<int32_t> indices);
 
-  /// @brief Method GetValue, addr 0x60c305c, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method GetValue, addr 0x60aa2c8, size 0x18c, virtual false, abstract: false, final false
   inline ::System::Object* GetValue(/* [ParamArray] */ ::ArrayW<int64_t> indices);
 
-  /// @brief Method GetValueImpl, addr 0x60c47e8, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method GetValueImpl, addr 0x60aba54, size 0x30, virtual false, abstract: false, final false
   inline ::System::Object* GetValueImpl(int32_t pos);
 
   /// @brief Method IndexOf, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -856,25 +856,25 @@ public:
   /// @brief Method IndexOf, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> static inline int32_t IndexOf(::ArrayW<T> array, T value, int32_t startIndex, int32_t count);
 
-  /// @brief Method IndexOf, addr 0x60c1774, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method IndexOf, addr 0x60a89e0, size 0x8c, virtual false, abstract: false, final false
   static inline int32_t IndexOf(::System::Array* array, ::System::Object* value);
 
-  /// @brief Method IndexOf, addr 0x60c3564, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method IndexOf, addr 0x60aa7d0, size 0x9c, virtual false, abstract: false, final false
   static inline int32_t IndexOf(::System::Array* array, ::System::Object* value, int32_t startIndex);
 
-  /// @brief Method IndexOf, addr 0x60c32b8, size 0x2ac, virtual false, abstract: false, final false
+  /// @brief Method IndexOf, addr 0x60aa524, size 0x2ac, virtual false, abstract: false, final false
   static inline int32_t IndexOf(::System::Array* array, ::System::Object* value, int32_t startIndex, int32_t count);
 
   /// @brief Method IndexOfImpl, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> static inline int32_t IndexOfImpl(::ArrayW<T> array, T value, int32_t startIndex, int32_t count);
 
-  /// @brief Method Initialize, addr 0x60c4f08, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x60ac174, size 0x4, virtual false, abstract: false, final false
   inline void Initialize();
 
   /// @brief Method InternalArray__ICollection_Add, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> inline void InternalArray__ICollection_Add(T item);
 
-  /// @brief Method InternalArray__ICollection_Clear, addr 0x60c4740, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method InternalArray__ICollection_Clear, addr 0x60ab9ac, size 0x4c, virtual false, abstract: false, final false
   inline void InternalArray__ICollection_Clear();
 
   /// @brief Method InternalArray__ICollection_Contains, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -886,16 +886,16 @@ public:
   /// @brief Method InternalArray__ICollection_Remove, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> inline bool InternalArray__ICollection_Remove(T item);
 
-  /// @brief Method InternalArray__ICollection_get_Count, addr 0x60c4720, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method InternalArray__ICollection_get_Count, addr 0x60ab98c, size 0x4, virtual false, abstract: false, final false
   inline int32_t InternalArray__ICollection_get_Count();
 
-  /// @brief Method InternalArray__ICollection_get_IsReadOnly, addr 0x60c4724, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method InternalArray__ICollection_get_IsReadOnly, addr 0x60ab990, size 0x8, virtual false, abstract: false, final false
   inline bool InternalArray__ICollection_get_IsReadOnly();
 
   /// @brief Method InternalArray__IEnumerable_GetEnumerator, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> inline ::System::Collections::Generic::IEnumerator_1<T>* InternalArray__IEnumerable_GetEnumerator();
 
-  /// @brief Method InternalArray__IReadOnlyCollection_get_Count, addr 0x60c478c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method InternalArray__IReadOnlyCollection_get_Count, addr 0x60ab9f8, size 0x4, virtual false, abstract: false, final false
   inline int32_t InternalArray__IReadOnlyCollection_get_Count();
 
   /// @brief Method InternalArray__IReadOnlyList_get_Item, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -907,7 +907,7 @@ public:
   /// @brief Method InternalArray__Insert, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> inline void InternalArray__Insert(int32_t index, T item);
 
-  /// @brief Method InternalArray__RemoveAt, addr 0x60c4790, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method InternalArray__RemoveAt, addr 0x60ab9fc, size 0x4c, virtual false, abstract: false, final false
   inline void InternalArray__RemoveAt(int32_t index);
 
   /// @brief Method InternalArray__get_Item, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -925,13 +925,13 @@ public:
   /// @brief Method LastIndexOf, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> static inline int32_t LastIndexOf(::ArrayW<T> array, T value, int32_t startIndex, int32_t count);
 
-  /// @brief Method LastIndexOf, addr 0x60c3600, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method LastIndexOf, addr 0x60aa86c, size 0x88, virtual false, abstract: false, final false
   static inline int32_t LastIndexOf(::System::Array* array, ::System::Object* value);
 
-  /// @brief Method LastIndexOf, addr 0x60c3930, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method LastIndexOf, addr 0x60aab9c, size 0x58, virtual false, abstract: false, final false
   static inline int32_t LastIndexOf(::System::Array* array, ::System::Object* value, int32_t startIndex);
 
-  /// @brief Method LastIndexOf, addr 0x60c3688, size 0x2a8, virtual false, abstract: false, final false
+  /// @brief Method LastIndexOf, addr 0x60aa8f4, size 0x2a8, virtual false, abstract: false, final false
   static inline int32_t LastIndexOf(::System::Array* array, ::System::Object* value, int32_t startIndex, int32_t count);
 
   /// @brief Method LastIndexOfImpl, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -948,40 +948,40 @@ public:
   /// @brief Method Reverse, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> static inline void Reverse(::ArrayW<T> array, int32_t index, int32_t length);
 
-  /// @brief Method Reverse, addr 0x60c3988, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method Reverse, addr 0x60aabf4, size 0x84, virtual false, abstract: false, final false
   static inline void Reverse(::System::Array* array);
 
-  /// @brief Method Reverse, addr 0x60c3a0c, size 0x24c, virtual false, abstract: false, final false
+  /// @brief Method Reverse, addr 0x60aac78, size 0x24c, virtual false, abstract: false, final false
   static inline void Reverse(::System::Array* array, int32_t index, int32_t length);
 
   /// @brief Method SetGenericValueImpl, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> inline void SetGenericValueImpl(int32_t pos, ::by_ref<T> value);
 
-  /// @brief Method SetValue, addr 0x60c15a4, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method SetValue, addr 0x60a8810, size 0x16c, virtual false, abstract: false, final false
   inline void SetValue(::System::Object* value, int32_t index);
 
-  /// @brief Method SetValue, addr 0x60c3c58, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method SetValue, addr 0x60aaec4, size 0x70, virtual false, abstract: false, final false
   inline void SetValue(::System::Object* value, int64_t index);
 
-  /// @brief Method SetValue, addr 0x60c3d68, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method SetValue, addr 0x60aafd4, size 0x9c, virtual false, abstract: false, final false
   inline void SetValue(::System::Object* value, int32_t index1, int32_t index2);
 
-  /// @brief Method SetValue, addr 0x60c3ecc, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method SetValue, addr 0x60ab138, size 0xac, virtual false, abstract: false, final false
   inline void SetValue(::System::Object* value, int32_t index1, int32_t index2, int32_t index3);
 
-  /// @brief Method SetValue, addr 0x60c3cc8, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method SetValue, addr 0x60aaf34, size 0xa0, virtual false, abstract: false, final false
   inline void SetValue(::System::Object* value, int64_t index1, int64_t index2);
 
-  /// @brief Method SetValue, addr 0x60c3e04, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method SetValue, addr 0x60ab070, size 0xc8, virtual false, abstract: false, final false
   inline void SetValue(::System::Object* value, int64_t index1, int64_t index2, int64_t index3);
 
-  /// @brief Method SetValue, addr 0x60c410c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method SetValue, addr 0x60ab378, size 0x4, virtual false, abstract: false, final false
   inline void SetValue(::System::Object* value, /* [ParamArray] */ ::ArrayW<int32_t> indices);
 
-  /// @brief Method SetValue, addr 0x60c3f78, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method SetValue, addr 0x60ab1e4, size 0x194, virtual false, abstract: false, final false
   inline void SetValue(::System::Object* value, /* [ParamArray] */ ::ArrayW<int64_t> indices);
 
-  /// @brief Method SetValueImpl, addr 0x60c4818, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method SetValueImpl, addr 0x60aba84, size 0x4, virtual false, abstract: false, final false
   inline void SetValueImpl(::System::Object* value, int32_t pos);
 
   /// @brief Method Sort, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -999,16 +999,16 @@ public:
   /// @brief Method Sort, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> static inline void Sort(::ArrayW<T> array, int32_t index, int32_t length, ::System::Collections::Generic::IComparer_1<T>* comparer);
 
-  /// @brief Method Sort, addr 0x60c4110, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method Sort, addr 0x60ab37c, size 0x8c, virtual false, abstract: false, final false
   static inline void Sort(::System::Array* array);
 
-  /// @brief Method Sort, addr 0x60c43ec, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method Sort, addr 0x60ab658, size 0x90, virtual false, abstract: false, final false
   static inline void Sort(::System::Array* array, ::System::Collections::IComparer* comparer);
 
-  /// @brief Method Sort, addr 0x60c43d8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Sort, addr 0x60ab644, size 0x14, virtual false, abstract: false, final false
   static inline void Sort(::System::Array* array, int32_t index, int32_t length);
 
-  /// @brief Method Sort, addr 0x60c447c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Sort, addr 0x60ab6e8, size 0x14, virtual false, abstract: false, final false
   static inline void Sort(::System::Array* array, int32_t index, int32_t length, ::System::Collections::IComparer* comparer);
 
   /// @brief Method Sort, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -1024,73 +1024,73 @@ public:
   template <typename TKey, typename TValue>
   static inline void Sort(::ArrayW<TKey> keys, ::ArrayW<TValue> items, int32_t index, int32_t length, ::System::Collections::Generic::IComparer_1<TKey>* comparer);
 
-  /// @brief Method Sort, addr 0x60c4490, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method Sort, addr 0x60ab6fc, size 0x90, virtual false, abstract: false, final false
   static inline void Sort(::System::Array* keys, ::System::Array* items);
 
-  /// @brief Method Sort, addr 0x60c4520, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method Sort, addr 0x60ab78c, size 0x9c, virtual false, abstract: false, final false
   static inline void Sort(::System::Array* keys, ::System::Array* items, ::System::Collections::IComparer* comparer);
 
-  /// @brief Method Sort, addr 0x60c45bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Sort, addr 0x60ab828, size 0x8, virtual false, abstract: false, final false
   static inline void Sort(::System::Array* keys, ::System::Array* items, int32_t index, int32_t length);
 
-  /// @brief Method Sort, addr 0x60c419c, size 0x23c, virtual false, abstract: false, final false
+  /// @brief Method Sort, addr 0x60ab408, size 0x23c, virtual false, abstract: false, final false
   static inline void Sort(::System::Array* keys, ::System::Array* items, int32_t index, int32_t length, ::System::Collections::IComparer* comparer);
 
-  /// @brief Method SortImpl, addr 0x60c45c4, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method SortImpl, addr 0x60ab830, size 0xf8, virtual false, abstract: false, final false
   static inline void SortImpl(::System::Array* keys, ::System::Array* items, int32_t index, int32_t length, ::System::Collections::IComparer* comparer);
 
-  /// @brief Method System.Collections.ICollection.get_Count, addr 0x60c1584, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.ICollection.get_Count, addr 0x60a87f0, size 0x4, virtual true, abstract: false, final true
   inline int32_t System_Collections_ICollection_get_Count();
 
-  /// @brief Method System.Collections.IList.Add, addr 0x60c1710, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IList.Add, addr 0x60a897c, size 0x4c, virtual true, abstract: false, final true
   inline int32_t System_Collections_IList_Add(::System::Object* value);
 
-  /// @brief Method System.Collections.IList.Clear, addr 0x60c1800, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IList.Clear, addr 0x60a8a6c, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IList_Clear();
 
-  /// @brief Method System.Collections.IList.Contains, addr 0x60c175c, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IList.Contains, addr 0x60a89c8, size 0x18, virtual true, abstract: false, final true
   inline bool System_Collections_IList_Contains(::System::Object* value);
 
-  /// @brief Method System.Collections.IList.IndexOf, addr 0x60c1960, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IList.IndexOf, addr 0x60a8bcc, size 0x4, virtual true, abstract: false, final true
   inline int32_t System_Collections_IList_IndexOf(::System::Object* value);
 
-  /// @brief Method System.Collections.IList.Insert, addr 0x60c1964, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IList.Insert, addr 0x60a8bd0, size 0x4c, virtual true, abstract: false, final true
   inline void System_Collections_IList_Insert(int32_t index, ::System::Object* value);
 
-  /// @brief Method System.Collections.IList.Remove, addr 0x60c19b0, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IList.Remove, addr 0x60a8c1c, size 0x4c, virtual true, abstract: false, final true
   inline void System_Collections_IList_Remove(::System::Object* value);
 
-  /// @brief Method System.Collections.IList.RemoveAt, addr 0x60c19fc, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IList.RemoveAt, addr 0x60a8c68, size 0x4c, virtual true, abstract: false, final true
   inline void System_Collections_IList_RemoveAt(int32_t index);
 
-  /// @brief Method System.Collections.IList.get_IsReadOnly, addr 0x60c1588, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IList.get_IsReadOnly, addr 0x60a87f4, size 0x8, virtual true, abstract: false, final true
   inline bool System_Collections_IList_get_IsReadOnly();
 
-  /// @brief Method System.Collections.IList.get_Item, addr 0x60c1590, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IList.get_Item, addr 0x60a87fc, size 0x4, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IList_get_Item(int32_t index);
 
-  /// @brief Method System.Collections.IList.set_Item, addr 0x60c1594, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IList.set_Item, addr 0x60a8800, size 0x10, virtual true, abstract: false, final true
   inline void System_Collections_IList_set_Item(int32_t index, ::System::Object* value);
 
-  /// @brief Method System.Collections.IStructuralComparable.CompareTo, addr 0x60c2068, size 0x1d4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IStructuralComparable.CompareTo, addr 0x60a92d4, size 0x1d4, virtual true, abstract: false, final true
   inline int32_t System_Collections_IStructuralComparable_CompareTo(::System::Object* other, ::System::Collections::IComparer* comparer);
 
-  /// @brief Method System.Collections.IStructuralEquatable.Equals, addr 0x60c223c, size 0x17c, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IStructuralEquatable.Equals, addr 0x60a94a8, size 0x17c, virtual true, abstract: false, final true
   inline bool System_Collections_IStructuralEquatable_Equals(::System::Object* other, ::System::Collections::IEqualityComparer* comparer);
 
-  /// @brief Method System.Collections.IStructuralEquatable.GetHashCode, addr 0x60c23c4, size 0x174, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IStructuralEquatable.GetHashCode, addr 0x60a9630, size 0x174, virtual true, abstract: false, final true
   inline int32_t System_Collections_IStructuralEquatable_GetHashCode(::System::Collections::IEqualityComparer* comparer);
 
   /// @brief Method TrueForAll, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> static inline bool TrueForAll(::ArrayW<T> array, ::System::Predicate_1<T>* match);
 
-  /// @brief Method UnsafeCreateInstance, addr 0x60c4c00, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method UnsafeCreateInstance, addr 0x60abe6c, size 0x4, virtual false, abstract: false, final false
   static inline ::System::Array* UnsafeCreateInstance(::System::Type* elementType, int32_t length1, int32_t length2);
 
-  /// @brief Method UnsafeCreateInstance, addr 0x60c485c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method UnsafeCreateInstance, addr 0x60abac8, size 0x4, virtual false, abstract: false, final false
   static inline ::System::Array* UnsafeCreateInstance(::System::Type* elementType, ::ArrayW<int32_t> lengths, ::ArrayW<int32_t> lowerBounds);
 
-  /// @brief Method UnsafeCreateInstance, addr 0x60c4c90, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method UnsafeCreateInstance, addr 0x60abefc, size 0x4, virtual false, abstract: false, final false
   static inline ::System::Array* UnsafeCreateInstance(::System::Type* elementType, /* [ParamArray] */ ::ArrayW<int32_t> lengths);
 
   /// @brief Method UnsafeLoad, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -1102,30 +1102,30 @@ public:
   /// @brief Method UnsafeStore, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> static inline void UnsafeStore(::ArrayW<T> array, int32_t index, T value);
 
-  /// @brief Method .ctor, addr 0x60c471c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60ab988, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsFixedSize, addr 0x60c31ec, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_IsFixedSize, addr 0x60aa458, size 0x8, virtual true, abstract: false, final true
   inline bool get_IsFixedSize();
 
-  /// @brief Method get_IsReadOnly, addr 0x60c31f4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_IsReadOnly, addr 0x60aa460, size 0x8, virtual true, abstract: false, final true
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_IsSynchronized, addr 0x60c31fc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_IsSynchronized, addr 0x60aa468, size 0x8, virtual true, abstract: false, final true
   inline bool get_IsSynchronized();
 
   /// [ReliabilityContract((System.Runtime.ConstrainedExecution.Consistency)3, (System.Runtime.ConstrainedExecution.Cer)2)]
-  /// @brief Method get_Length, addr 0x60b7624, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_Length, addr 0x609e890, size 0x60, virtual false, abstract: false, final false
   inline int32_t get_Length();
 
-  /// @brief Method get_LongLength, addr 0x60c2cd8, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_LongLength, addr 0x60a9f44, size 0x64, virtual false, abstract: false, final false
   inline int64_t get_LongLength();
 
   /// [ReliabilityContract((System.Runtime.ConstrainedExecution.Consistency)3, (System.Runtime.ConstrainedExecution.Cer)2)]
-  /// @brief Method get_Rank, addr 0x60c1af8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_Rank, addr 0x60a8d64, size 0xc, virtual false, abstract: false, final false
   inline int32_t get_Rank();
 
-  /// @brief Method get_SyncRoot, addr 0x60c3204, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method get_SyncRoot, addr 0x60aa470, size 0x4, virtual true, abstract: false, final true
   inline ::System::Object* get_SyncRoot();
 
   /// @brief Convert to "::System::Collections::ICollection"

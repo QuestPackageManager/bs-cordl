@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/SmallEntityIdArray.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Collections/LowLevel/Unsafe/zzzz__UnsafeList_1_def.hpp"
@@ -40,28 +40,28 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*();
 
-  /// @brief Method Dispose, addr 0x6c98d44, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6c7ffbc, size 0x5c, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method .ctor, addr 0x6c9a89c, size 0x1a0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c81b14, size 0x1a0, virtual false, abstract: false, final false
   inline void _ctor(int32_t length, ::Unity::Collections::Allocator allocator);
 
-  /// @brief Method get_Item, addr 0x6c9aa3c, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x6c81cb4, size 0xf4, virtual false, abstract: false, final false
   inline ::UnityEngine::EntityId get_Item(int32_t index);
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_Valid, addr 0x6c9a88c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Valid, addr 0x6c81b04, size 0x8, virtual false, abstract: false, final false
   inline bool get_Valid();
 
   /// @brief Convert to "::System::IDisposable"
   constexpr ::System::IDisposable* i___System__IDisposable();
 
-  /// @brief Method set_Item, addr 0x6c9ab30, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method set_Item, addr 0x6c81da8, size 0xf8, virtual false, abstract: false, final false
   inline void set_Item(int32_t index, ::UnityEngine::EntityId value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Valid, addr 0x6c9a894, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Valid, addr 0x6c81b0c, size 0x8, virtual false, abstract: false, final false
   inline void set_Valid(bool value);
 
   // Ctor Parameters []
@@ -76,7 +76,7 @@ public:
                                bool m_IsEmbedded, bool _Valid_k__BackingField, int32_t Length) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18265 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18263 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x40 };

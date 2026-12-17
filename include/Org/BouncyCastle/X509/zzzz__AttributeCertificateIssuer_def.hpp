@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/X509/AttributeCertificateIssuer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(AttributeCertificateIssuer)
 namespace Org::BouncyCastle::Asn1::X509 {
@@ -54,28 +54,28 @@ public:
   /// @brief Convert operator to "::System::ICloneable"
   constexpr operator ::System::ICloneable*() noexcept;
 
-  /// @brief Method Clone, addr 0x38f495c, size 0x70, virtual true, abstract: false, final true
+  /// @brief Method Clone, addr 0x38df174, size 0x70, virtual true, abstract: false, final true
   inline ::System::Object* Clone();
 
-  /// @brief Method Equals, addr 0x38f4b6c, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x38df384, size 0xb8, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetHashCode, addr 0x38f4c24, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x38df43c, size 0x18, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetNames, addr 0x38f4404, size 0x208, virtual false, abstract: false, final false
+  /// @brief Method GetNames, addr 0x38dec1c, size 0x208, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Object*> GetNames();
 
-  /// @brief Method GetPrincipals, addr 0x38f460c, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method GetPrincipals, addr 0x38dee24, size 0x1cc, virtual false, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Asn1::X509::X509Name*> GetPrincipals();
 
-  /// @brief Method Match, addr 0x38f4c3c, size 0x9c, virtual true, abstract: false, final true
+  /// @brief Method Match, addr 0x38df454, size 0x9c, virtual true, abstract: false, final true
   inline bool Match(::System::Object* obj);
 
-  /// @brief Method Match, addr 0x38f49cc, size 0x1a0, virtual false, abstract: false, final false
+  /// @brief Method Match, addr 0x38df1e4, size 0x1a0, virtual false, abstract: false, final false
   inline bool Match(::Org::BouncyCastle::X509::X509Certificate* x509Cert);
 
-  /// @brief Method MatchesDN, addr 0x38f47d8, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method MatchesDN, addr 0x38deff0, size 0x184, virtual false, abstract: false, final false
   inline bool MatchesDN(::Org::BouncyCastle::Asn1::X509::X509Name* subject, ::Org::BouncyCastle::Asn1::X509::GeneralNames* targets);
 
   static inline ::Org::BouncyCastle::X509::AttributeCertificateIssuer* New_ctor(::Org::BouncyCastle::Asn1::X509::AttCertIssuer* issuer);
@@ -88,10 +88,10 @@ public:
 
   constexpr void __cordl_internal_set_form(::Org::BouncyCastle::Asn1::Asn1Encodable* value);
 
-  /// @brief Method .ctor, addr 0x38f4328, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38deb40, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::X509::AttCertIssuer* issuer);
 
-  /// @brief Method .ctor, addr 0x38f4340, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38deb58, size 0xc4, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::X509::X509Name* principal);
 
   /// @brief Convert to "::Org::BouncyCastle::X509::Store::IX509Selector"

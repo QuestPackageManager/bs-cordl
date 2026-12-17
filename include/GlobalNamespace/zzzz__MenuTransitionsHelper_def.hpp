@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MenuTransitionsHelper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__DisconnectedReason_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MenuTransitionsHelper)
 namespace Analytics::Model {
 class TelemetryModel;
@@ -200,10 +200,10 @@ public:
   static inline ::GlobalNamespace::MenuTransitionsHelper___c* New_ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <HandleTutorialSceneDidFinish>b__35_0, addr 0x5d66358, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method <HandleTutorialSceneDidFinish>b__35_0, addr 0x5d4dc18, size 0x4, virtual false, abstract: false, final false
   inline void _HandleTutorialSceneDidFinish_b__35_0(::Zenject::DiContainer* _);
 
-  /// @brief Method .ctor, addr 0x5d66354, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d4dc14, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::MenuTransitionsHelper___c* getStaticF___9();
@@ -264,7 +264,7 @@ public:
   static inline ::GlobalNamespace::MenuTransitionsHelper___c__DisplayClass21_0* New_ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <StartStandardLevel>b__0, addr 0x5d6635c, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method <StartStandardLevel>b__0, addr 0x5d4dc1c, size 0xdc, virtual false, abstract: false, final false
   inline void _StartStandardLevel_b__0(::Zenject::DiContainer* container);
 
   constexpr ::GlobalNamespace::MenuTransitionsHelper* const& __cordl_internal_get___4__this() const;
@@ -297,7 +297,7 @@ public:
 
   constexpr void __cordl_internal_set_stopwatch(::System::Diagnostics::Stopwatch* value);
 
-  /// @brief Method .ctor, addr 0x5d63f20, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d4b7e0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -374,7 +374,7 @@ public:
   static inline ::GlobalNamespace::MenuTransitionsHelper___c__DisplayClass31_0* New_ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <HandleMainGameSceneDidFinish>b__0, addr 0x5d66438, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method <HandleMainGameSceneDidFinish>b__0, addr 0x5d4dcf8, size 0x34, virtual false, abstract: false, final false
   inline void _HandleMainGameSceneDidFinish_b__0(::Zenject::DiContainer* _);
 
   constexpr ::GlobalNamespace::MenuTransitionsHelper* const& __cordl_internal_get___4__this() const;
@@ -395,7 +395,7 @@ public:
 
   constexpr void __cordl_internal_set_standardLevelScenesTransitionSetupData(::GlobalNamespace::StandardLevelScenesTransitionSetupData* value);
 
-  /// @brief Method .ctor, addr 0x5d65aec, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d4d3ac, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -460,7 +460,7 @@ public:
   static inline ::GlobalNamespace::MenuTransitionsHelper___c__DisplayClass32_0* New_ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <HandleMultiplayerLevelDidFinish>b__0, addr 0x5d6646c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method <HandleMultiplayerLevelDidFinish>b__0, addr 0x5d4dd2c, size 0x34, virtual false, abstract: false, final false
   inline void _HandleMultiplayerLevelDidFinish_b__0(::Zenject::DiContainer* _);
 
   constexpr ::GlobalNamespace::MenuTransitionsHelper* const& __cordl_internal_get___4__this() const;
@@ -481,7 +481,7 @@ public:
 
   constexpr void __cordl_internal_set_multiplayerResultsData(::GlobalNamespace::MultiplayerResultsData* value);
 
-  /// @brief Method .ctor, addr 0x5d65cb0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d4d570, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -542,7 +542,7 @@ public:
   static inline ::GlobalNamespace::MenuTransitionsHelper___c__DisplayClass33_0* New_ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <HandleMultiplayerLevelDidDisconnect>b__0, addr 0x5d664a0, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <HandleMultiplayerLevelDidDisconnect>b__0, addr 0x5d4dd60, size 0x30, virtual false, abstract: false, final false
   inline void _HandleMultiplayerLevelDidDisconnect_b__0(::Zenject::DiContainer* _);
 
   constexpr ::GlobalNamespace::MenuTransitionsHelper* const& __cordl_internal_get___4__this() const;
@@ -557,7 +557,7 @@ public:
 
   constexpr void __cordl_internal_set_disconnectedReason(::GlobalNamespace::DisconnectedReason value);
 
-  /// @brief Method .ctor, addr 0x5d65e44, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d4d704, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -615,7 +615,7 @@ public:
   static inline ::GlobalNamespace::MenuTransitionsHelper___c__DisplayClass34_0* New_ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <HandleMissionLevelSceneDidFinish>b__0, addr 0x5d664d0, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method <HandleMissionLevelSceneDidFinish>b__0, addr 0x5d4dd90, size 0x34, virtual false, abstract: false, final false
   inline void _HandleMissionLevelSceneDidFinish_b__0(::Zenject::DiContainer* _);
 
   constexpr ::GlobalNamespace::MenuTransitionsHelper* const& __cordl_internal_get___4__this() const;
@@ -636,7 +636,7 @@ public:
 
   constexpr void __cordl_internal_set_missionLevelScenesTransitionSetupData(::GlobalNamespace::MissionLevelScenesTransitionSetupData* value);
 
-  /// @brief Method .ctor, addr 0x5d66014, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d4d8d4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -783,50 +783,50 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Dispose, addr 0x5d6361c, size 0x270, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x5d4aedc, size 0x270, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method HandleCreditsSceneDidFinish, addr 0x5d661c8, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method HandleCreditsSceneDidFinish, addr 0x5d4da88, size 0xb4, virtual false, abstract: false, final false
   inline void HandleCreditsSceneDidFinish(::GlobalNamespace::CreditsScenesTransitionSetupData* creditsSceneTransitionSetupData);
 
-  /// @brief Method HandleMainGameSceneDidFinish, addr 0x5d65930, size 0x1bc, virtual false, abstract: false, final false
+  /// @brief Method HandleMainGameSceneDidFinish, addr 0x5d4d1f0, size 0x1bc, virtual false, abstract: false, final false
   inline void HandleMainGameSceneDidFinish(::GlobalNamespace::StandardLevelScenesTransitionSetupData* standardLevelScenesTransitionSetupData,
                                            ::GlobalNamespace::LevelCompletionResults* levelCompletionResults);
 
-  /// @brief Method HandleMissionLevelSceneDidFinish, addr 0x5d65e48, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method HandleMissionLevelSceneDidFinish, addr 0x5d4d708, size 0x1cc, virtual false, abstract: false, final false
   inline void HandleMissionLevelSceneDidFinish(::GlobalNamespace::MissionLevelScenesTransitionSetupData* missionLevelScenesTransitionSetupData,
                                                ::GlobalNamespace::MissionCompletionResults* missionCompletionResults);
 
-  /// @brief Method HandleMultiplayerLevelDidDisconnect, addr 0x5d65cb4, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method HandleMultiplayerLevelDidDisconnect, addr 0x5d4d574, size 0x190, virtual false, abstract: false, final false
   inline void HandleMultiplayerLevelDidDisconnect(::GlobalNamespace::MultiplayerLevelScenesTransitionSetupData* multiplayerLevelScenesTransitionSetupData,
                                                   ::GlobalNamespace::DisconnectedReason disconnectedReason);
 
-  /// @brief Method HandleMultiplayerLevelDidFinish, addr 0x5d65af0, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method HandleMultiplayerLevelDidFinish, addr 0x5d4d3b0, size 0x1c0, virtual false, abstract: false, final false
   inline void HandleMultiplayerLevelDidFinish(::GlobalNamespace::MultiplayerLevelScenesTransitionSetupData* multiplayerLevelScenesTransitionSetupData,
                                               ::GlobalNamespace::MultiplayerResultsData* multiplayerResultsData);
 
-  /// @brief Method HandleTutorialSceneDidFinish, addr 0x5d66018, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method HandleTutorialSceneDidFinish, addr 0x5d4d8d8, size 0x1b0, virtual false, abstract: false, final false
   inline void HandleTutorialSceneDidFinish(::GlobalNamespace::TutorialScenesTransitionSetupData* tutorialSceneTransitionSetupData,
                                            ::GlobalNamespace::TutorialScenesTransitionSetupData_TutorialEndStateType endState);
 
-  /// @brief Method IsStandardLevelSceneOnTop, addr 0x5d658d8, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method IsStandardLevelSceneOnTop, addr 0x5d4d198, size 0x58, virtual false, abstract: false, final false
   inline bool IsStandardLevelSceneOnTop();
 
   static inline ::GlobalNamespace::MenuTransitionsHelper* New_ctor();
 
-  /// @brief Method RestartGame, addr 0x5d65814, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method RestartGame, addr 0x5d4d0d4, size 0x54, virtual false, abstract: false, final false
   inline void RestartGame(/* [Nullable(new[] { 2, 1 })] */ ::System::Action_1<::Zenject::DiContainer*>* finishCallback);
 
-  /// @brief Method SetProcessCulture, addr 0x5d6627c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method SetProcessCulture, addr 0x5d4db3c, size 0x80, virtual false, abstract: false, final false
   static inline void SetProcessCulture(::System::Globalization::CultureInfo* culture);
 
-  /// @brief Method ShowCredits, addr 0x5d65718, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method ShowCredits, addr 0x5d4cfd8, size 0xf4, virtual false, abstract: false, final false
   inline void ShowCredits();
 
-  /// @brief Method StartBeatmapEditor, addr 0x5d6580c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method StartBeatmapEditor, addr 0x5d4d0cc, size 0x4, virtual false, abstract: false, final false
   inline void StartBeatmapEditor(::System::Action* beatmapEditorFinishedCallback);
 
-  /// @brief Method StartBeatmapEditorStandardLevel, addr 0x5d65810, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method StartBeatmapEditorStandardLevel, addr 0x5d4d0d0, size 0x4, virtual false, abstract: false, final false
   inline void
   StartBeatmapEditorStandardLevel(::GlobalNamespace::IBeatmapLevelData* beatmapLevelData, /* [IsReadOnly] */ ::by_ref<::GlobalNamespace::BeatmapKey const> beatmapKey,
                                   ::GlobalNamespace::BeatmapLevel* beatmapLevel, ::GlobalNamespace::GameplayModifiers* gameplayModifiers,
@@ -835,7 +835,7 @@ public:
                                   ::System::Action* beforeSceneSwitchCallback, ::System::Action_1<::Zenject::DiContainer*>* afterSceneSwitchCallback,
                                   ::System::Action_2<::BeatmapEditor3D::BeatmapEditorStandardLevelScenesTransitionSetupData*, ::GlobalNamespace::LevelCompletionResults*>* levelFinishedCallback);
 
-  /// @brief Method StartMissionLevel, addr 0x5d646d4, size 0x510, virtual false, abstract: false, final false
+  /// @brief Method StartMissionLevel, addr 0x5d4bf94, size 0x510, virtual false, abstract: false, final false
   inline void StartMissionLevel(
       ::StringW missionId, /* [IsReadOnly] */ ::by_ref<::GlobalNamespace::BeatmapKey const> beatmapKey, ::GlobalNamespace::BeatmapLevel* beatmapLevel,
       ::GlobalNamespace::ColorScheme* playerOverrideColorScheme, bool playerOverrideLightshowColors, ::GlobalNamespace::GameplayModifiers* gameplayModifiers,
@@ -844,7 +844,7 @@ public:
       ::System::Action_2<::GlobalNamespace::MissionLevelScenesTransitionSetupData*, ::GlobalNamespace::MissionCompletionResults*>* levelFinishedCallback,
       /* [Nullable(new[] { 2, 1, 1 })] */ ::System::Action_2<::GlobalNamespace::MissionLevelScenesTransitionSetupData*, ::GlobalNamespace::MissionCompletionResults*>* levelRestartedCallback);
 
-  /// @brief Method StartMultiplayerLevel, addr 0x5d64be4, size 0x444, virtual false, abstract: false, final false
+  /// @brief Method StartMultiplayerLevel, addr 0x5d4c4a4, size 0x444, virtual false, abstract: false, final false
   inline void StartMultiplayerLevel(::GlobalNamespace::GameMode gameMode, /* [IsReadOnly] */ ::by_ref<::GlobalNamespace::BeatmapKey const> beatmapKey, ::GlobalNamespace::BeatmapLevel* beatmapLevel,
                                     ::GlobalNamespace::IBeatmapLevelData* beatmapLevelData, ::GlobalNamespace::ColorScheme* overrideColorScheme,
                                     ::GlobalNamespace::GameplayModifiers* gameplayModifiers, ::GlobalNamespace::PlayerSpecificSettings* playerSpecificSettings,
@@ -853,7 +853,7 @@ public:
                                     ::System::Action_2<::GlobalNamespace::MultiplayerLevelScenesTransitionSetupData*, ::GlobalNamespace::MultiplayerResultsData*>* levelFinishedCallback,
                                     ::System::Action_1<::GlobalNamespace::DisconnectedReason>* didDisconnectCallback);
 
-  /// @brief Method StartStandardLevel, addr 0x5d6394c, size 0x5d4, virtual false, abstract: false, final false
+  /// @brief Method StartStandardLevel, addr 0x5d4b20c, size 0x5d4, virtual false, abstract: false, final false
   inline void StartStandardLevel(
       ::GlobalNamespace::GameMode gameMode, /* [IsReadOnly] */ ::by_ref<::GlobalNamespace::BeatmapKey const> beatmapKey, ::GlobalNamespace::BeatmapLevel* beatmapLevel,
       /* [Nullable(2)] */ ::GlobalNamespace::OverrideEnvironmentSettings* overrideEnvironmentSettings, /* [Nullable(2)] */ ::GlobalNamespace::ColorScheme* playerOverrideColorScheme,
@@ -865,10 +865,10 @@ public:
       /* [Nullable(new[] { 2, 1, 1 })] */ ::System::Action_2<::GlobalNamespace::StandardLevelScenesTransitionSetupData*, ::GlobalNamespace::LevelCompletionResults*>* levelRestartedCallback,
       /* [Nullable(2)] */ ::GlobalNamespace::IBeatmapLevelData* beatmapLevelData);
 
-  /// @brief Method StartTutorial, addr 0x5d65274, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method StartTutorial, addr 0x5d4cb34, size 0x18c, virtual false, abstract: false, final false
   inline void StartTutorial(::GlobalNamespace::PlayerSpecificSettings* playerSpecificSettings, /* [Nullable(2)] */ ::System::Action* beforeSceneSwitchCallback);
 
-  /// @brief Method TryStopStandardLevel, addr 0x5d65868, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method TryStopStandardLevel, addr 0x5d4d128, size 0x70, virtual false, abstract: false, final false
   inline bool TryStopStandardLevel();
 
   constexpr ::GlobalNamespace::AppInitScenesTransitionSetupData* const& __cordl_internal_get__appInitScenesTransitionSetupData() const;
@@ -999,7 +999,7 @@ public:
 
   constexpr void __cordl_internal_set__tutorialScenesTransitionSetupData(::GlobalNamespace::TutorialScenesTransitionSetupData* value);
 
-  /// @brief Method .ctor, addr 0x5d662fc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d4dbbc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::System::IDisposable"

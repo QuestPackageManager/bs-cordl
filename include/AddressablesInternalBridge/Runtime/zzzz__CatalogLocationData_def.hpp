@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "AddressablesInternalBridge/Runtime/CatalogLocationData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(CatalogLocationData)
 namespace UnityEngine::ResourceManagement::ResourceLocations {
 class IResourceLocation;
@@ -60,19 +60,19 @@ public:
 
   constexpr void __cordl_internal_set__LocatorId_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x68af958, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6896bd0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW locatorId, ::StringW localHash, ::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation* resourceLocation);
 
   /// [CompilerGenerated]
-  /// @brief Method get_CatalogLocation, addr 0x68b0e58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CatalogLocation, addr 0x68980d0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation* get_CatalogLocation();
 
   /// [CompilerGenerated]
-  /// @brief Method get_LocalHash, addr 0x68b0e50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_LocalHash, addr 0x68980c8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_LocalHash();
 
   /// [CompilerGenerated]
-  /// @brief Method get_LocatorId, addr 0x68b0e48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_LocatorId, addr 0x68980c0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_LocatorId();
 
 protected:
@@ -90,7 +90,7 @@ public:
   CatalogLocationData(CatalogLocationData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20100 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20098 };
 
   /// [CompilerGenerated]
   /// @brief Field <LocatorId>k__BackingField, offset: 0x10, size: 0x8, def value: None

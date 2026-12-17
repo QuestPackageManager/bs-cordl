@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Utilities/IO/Streams.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Streams)
 namespace System::IO {
@@ -27,39 +27,39 @@ namespace Org::BouncyCastle::Utilities::IO {
 class CORDL_TYPE Streams : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method Drain, addr 0x38dfd94, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method Drain, addr 0x38ca5ac, size 0x88, virtual false, abstract: false, final false
   static inline void Drain(::System::IO::Stream* inStr);
 
   static inline ::Org::BouncyCastle::Utilities::IO::Streams* New_ctor();
 
-  /// @brief Method PipeAll, addr 0x38dfe98, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method PipeAll, addr 0x38ca6b0, size 0xe4, virtual false, abstract: false, final false
   static inline void PipeAll(::System::IO::Stream* inStr, ::System::IO::Stream* outStr);
 
-  /// @brief Method PipeAllLimited, addr 0x38e0008, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method PipeAllLimited, addr 0x38ca820, size 0x148, virtual false, abstract: false, final false
   static inline int64_t PipeAllLimited(::System::IO::Stream* inStr, int64_t limit, ::System::IO::Stream* outStr);
 
-  /// @brief Method ReadAll, addr 0x38dfe1c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method ReadAll, addr 0x38ca634, size 0x7c, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> ReadAll(::System::IO::Stream* inStr);
 
-  /// @brief Method ReadAllLimited, addr 0x38dff7c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method ReadAllLimited, addr 0x38ca794, size 0x8c, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> ReadAllLimited(::System::IO::Stream* inStr, int32_t limit);
 
-  /// @brief Method ReadFully, addr 0x38e0150, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method ReadFully, addr 0x38ca968, size 0x18, virtual false, abstract: false, final false
   static inline int32_t ReadFully(::System::IO::Stream* inStr, ::ArrayW<uint8_t> buf);
 
-  /// @brief Method ReadFully, addr 0x38e0168, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method ReadFully, addr 0x38ca980, size 0x80, virtual false, abstract: false, final false
   static inline int32_t ReadFully(::System::IO::Stream* inStr, ::ArrayW<uint8_t> buf, int32_t off, int32_t len);
 
-  /// @brief Method WriteBufTo, addr 0x38e0204, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method WriteBufTo, addr 0x38caa1c, size 0xb4, virtual false, abstract: false, final false
   static inline int32_t WriteBufTo(::System::IO::MemoryStream* buf, ::ArrayW<uint8_t> output, int32_t offset);
 
-  /// @brief Method WriteBufTo, addr 0x38e01e8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method WriteBufTo, addr 0x38caa00, size 0x1c, virtual false, abstract: false, final false
   static inline void WriteBufTo(::System::IO::MemoryStream* buf, ::System::IO::Stream* output);
 
-  /// @brief Method WriteZeroes, addr 0x38e02b8, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method WriteZeroes, addr 0x38caad0, size 0xc8, virtual false, abstract: false, final false
   static inline void WriteZeroes(::System::IO::Stream* outStr, int64_t count);
 
-  /// @brief Method .ctor, addr 0x38dfd90, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38ca5a8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

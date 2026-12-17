@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/EditableModifiersSelectionView.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ModifiersSelectionView_def.hpp"
@@ -53,13 +53,13 @@ public:
 
   static inline ::GlobalNamespace::EditableModifiersSelectionView* New_ctor();
 
-  /// @brief Method SetGameplayModifiers, addr 0x5dc1cbc, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method SetGameplayModifiers, addr 0x5da8e2c, size 0x60, virtual true, abstract: false, final false
   inline void SetGameplayModifiers(::GlobalNamespace::GameplayModifiers* gameplayModifiers);
 
-  /// @brief Method SetVisibility, addr 0x5db7c08, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method SetVisibility, addr 0x5d9ed74, size 0x28, virtual false, abstract: false, final false
   inline void SetVisibility(bool visible);
 
-  /// @brief Method Setup, addr 0x5db7c00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Setup, addr 0x5d9ed6c, size 0x8, virtual false, abstract: false, final false
   inline void Setup(bool showClearButton);
 
   constexpr ::UnityW<::UnityEngine::UI::Button> const& __cordl_internal_get__clearButton() const;
@@ -92,27 +92,27 @@ public:
 
   constexpr void __cordl_internal_set__showClearButton_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x5dc1ed0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5da9040, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_clearButton, addr 0x5dc1c9c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_clearButton, addr 0x5da8e0c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UI::Button> get_clearButton();
 
-  /// @brief Method get_editButton, addr 0x5dc1c94, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_editButton, addr 0x5da8e04, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UI::Button> get_editButton();
 
-  /// @brief Method get_interactable, addr 0x5dc1ca4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_interactable, addr 0x5da8e14, size 0x8, virtual false, abstract: false, final false
   inline bool get_interactable();
 
   /// [CompilerGenerated]
-  /// @brief Method get_showClearButton, addr 0x5dc1cac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_showClearButton, addr 0x5da8e1c, size 0x8, virtual false, abstract: false, final false
   inline bool get_showClearButton();
 
-  /// @brief Method set_interactable, addr 0x5db825c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method set_interactable, addr 0x5d9f3c8, size 0x60, virtual false, abstract: false, final false
   inline void set_interactable(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_showClearButton, addr 0x5dc1cb4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_showClearButton, addr 0x5da8e24, size 0x8, virtual false, abstract: false, final false
   inline void set_showClearButton(bool value);
 
 protected:
@@ -130,7 +130,7 @@ public:
   EditableModifiersSelectionView(EditableModifiersSelectionView const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7131 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7129 };
 
   /// [Space]
   /// [SerializeField]

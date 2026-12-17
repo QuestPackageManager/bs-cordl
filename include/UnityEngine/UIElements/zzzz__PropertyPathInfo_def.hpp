@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/PropertyPathInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Properties/zzzz__PropertyPath_def.hpp"
@@ -28,7 +28,7 @@ namespace UnityEngine::UIElements {
 struct CORDL_TYPE PropertyPathInfo {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x70cc17c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70b3400, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(/* [IsReadOnly] */ ::by_ref<::Unity::Properties::PropertyPath const> propertyPath, ::System::Type* type);
 
   // Ctor Parameters []

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/UI/DebugUIHandlerPanel.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -65,39 +65,39 @@ public:
   /// @brief Field viewport, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get_viewport, put = __cordl_internal_set_viewport)) ::UnityW<::UnityEngine::RectTransform> viewport;
 
-  /// @brief Method GetFirstItem, addr 0x6c6d610, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method GetFirstItem, addr 0x6c54888, size 0x58, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Rendering::UI::DebugUIHandlerWidget> GetFirstItem();
 
-  /// @brief Method GetPanel, addr 0x6c71810, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetPanel, addr 0x6c58a88, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::DebugUI_Panel* GetPanel();
 
-  /// @brief Method GetYPosInScroll, addr 0x6c718b0, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method GetYPosInScroll, addr 0x6c58b28, size 0x12c, virtual false, abstract: false, final false
   inline float_t GetYPosInScroll(::UnityEngine::RectTransform* target);
 
   static inline ::UnityEngine::Rendering::UI::DebugUIHandlerPanel* New_ctor();
 
-  /// @brief Method OnEnable, addr 0x6c7174c, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x6c589c4, size 0xc4, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnScrollbarClicked, addr 0x6c71840, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method OnScrollbarClicked, addr 0x6c58ab8, size 0x68, virtual false, abstract: false, final false
   inline void OnScrollbarClicked();
 
-  /// @brief Method ResetDebugManager, addr 0x6c719dc, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method ResetDebugManager, addr 0x6c58c54, size 0x64, virtual false, abstract: false, final false
   inline void ResetDebugManager();
 
-  /// @brief Method SelectNextItem, addr 0x6c71818, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method SelectNextItem, addr 0x6c58a90, size 0x14, virtual false, abstract: false, final false
   inline void SelectNextItem();
 
-  /// @brief Method SelectPreviousItem, addr 0x6c7182c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method SelectPreviousItem, addr 0x6c58aa4, size 0x14, virtual false, abstract: false, final false
   inline void SelectPreviousItem();
 
-  /// @brief Method SetPanel, addr 0x6c6cc18, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method SetPanel, addr 0x6c53e90, size 0x30, virtual false, abstract: false, final false
   inline void SetPanel(::UnityEngine::Rendering::DebugUI_Panel* panel);
 
-  /// @brief Method SetScrollTarget, addr 0x6c718a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetScrollTarget, addr 0x6c58b20, size 0x8, virtual false, abstract: false, final false
   inline void SetScrollTarget(::UnityEngine::Rendering::UI::DebugUIHandlerWidget* target);
 
-  /// @brief Method UpdateScroll, addr 0x6c6c030, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method UpdateScroll, addr 0x6c532a8, size 0x1d4, virtual false, abstract: false, final false
   inline void UpdateScroll();
 
   constexpr ::UnityW<::UnityEngine::Rendering::UI::DebugUIHandlerCanvas> const& __cordl_internal_get_Canvas() const;
@@ -154,7 +154,7 @@ public:
 
   constexpr void __cordl_internal_set_viewport(::UnityW<::UnityEngine::RectTransform> value);
 
-  /// @brief Method .ctor, addr 0x6c71a40, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c58cb8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -172,7 +172,7 @@ public:
   DebugUIHandlerPanel(DebugUIHandlerPanel const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9455 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9453 };
 
   /// @brief Field nameLabel, offset: 0x20, size: 0x8, def value: None
   ::UnityW<::UnityEngine::UI::Text> ___nameLabel;

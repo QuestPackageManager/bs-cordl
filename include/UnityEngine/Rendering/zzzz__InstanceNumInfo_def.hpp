@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/InstanceNumInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -42,7 +42,7 @@ public:
   constexpr InstanceNumInfo__InstanceNums_e__FixedBuffer(int32_t FixedElementField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18301 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18299 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };
@@ -71,22 +71,22 @@ public:
   // Declarations
   using _InstanceNums_e__FixedBuffer = ::UnityEngine::Rendering::InstanceNumInfo__InstanceNums_e__FixedBuffer;
 
-  /// @brief Method GetInstanceNum, addr 0x6ca22d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetInstanceNum, addr 0x6c8954c, size 0x8, virtual false, abstract: false, final false
   inline int32_t GetInstanceNum(::UnityEngine::Rendering::InstanceType type);
 
-  /// @brief Method GetInstanceNumIncludingChildren, addr 0x6ca22dc, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method GetInstanceNumIncludingChildren, addr 0x6c89554, size 0x140, virtual false, abstract: false, final false
   inline int32_t GetInstanceNumIncludingChildren(::UnityEngine::Rendering::InstanceType type);
 
-  /// @brief Method GetTotalInstanceNum, addr 0x6ca241c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GetTotalInstanceNum, addr 0x6c89694, size 0xc, virtual false, abstract: false, final false
   inline int32_t GetTotalInstanceNum();
 
-  /// @brief Method InitDefault, addr 0x6ca22b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method InitDefault, addr 0x6c89530, size 0x8, virtual false, abstract: false, final false
   inline void InitDefault();
 
-  /// @brief Method .ctor, addr 0x6ca22cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c89544, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t meshRendererNum, int32_t speedTreeNum);
 
-  /// @brief Method .ctor, addr 0x6ca22c0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c89538, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::InstanceType type, int32_t instanceNum);
 
   // Ctor Parameters []
@@ -97,7 +97,7 @@ public:
   constexpr InstanceNumInfo(::UnityEngine::Rendering::InstanceNumInfo__InstanceNums_e__FixedBuffer InstanceNums) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18302 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18300 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };

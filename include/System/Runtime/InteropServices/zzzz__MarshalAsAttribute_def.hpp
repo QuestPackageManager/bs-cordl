@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/InteropServices/MarshalAsAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/InteropServices/zzzz__UnmanagedType_def.hpp"
 #include "System/Runtime/InteropServices/zzzz__VarEnum_def.hpp"
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(MarshalAsAttribute)
 namespace System::Runtime::InteropServices {
@@ -63,7 +63,7 @@ public:
   /// @brief Field utype, offset 0x30, size 0x4
   __declspec(property(get = __cordl_internal_get_utype, put = __cordl_internal_set_utype)) ::System::Runtime::InteropServices::UnmanagedType utype;
 
-  /// @brief Method Copy, addr 0x5fc40b4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Copy, addr 0x5fab320, size 0x64, virtual false, abstract: false, final false
   inline ::System::Runtime::InteropServices::MarshalAsAttribute* Copy();
 
   static inline ::System::Runtime::InteropServices::MarshalAsAttribute* New_ctor(::System::Runtime::InteropServices::UnmanagedType unmanagedType);
@@ -128,10 +128,10 @@ public:
 
   constexpr void __cordl_internal_set_utype(::System::Runtime::InteropServices::UnmanagedType value);
 
-  /// @brief Method .ctor, addr 0x5fc40a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fab310, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::InteropServices::UnmanagedType unmanagedType);
 
-  /// @brief Method get_Value, addr 0x5fc40ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x5fab318, size 0x8, virtual false, abstract: false, final false
   inline ::System::Runtime::InteropServices::UnmanagedType get_Value();
 
 protected:

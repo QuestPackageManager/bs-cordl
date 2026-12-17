@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/ComponentModel/ListChangedEventArgs.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/ComponentModel/zzzz__ListChangedType_def.hpp"
@@ -80,28 +80,28 @@ public:
 
   constexpr void __cordl_internal_set__PropertyDescriptor_k__BackingField(::System::ComponentModel::PropertyDescriptor* value);
 
-  /// @brief Method .ctor, addr 0x6828270, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x680f4e8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::ComponentModel::ListChangedType listChangedType, int32_t newIndex);
 
-  /// @brief Method .ctor, addr 0x6828278, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x680f4f0, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(::System::ComponentModel::ListChangedType listChangedType, int32_t newIndex, int32_t oldIndex);
 
-  /// @brief Method .ctor, addr 0x68282f0, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x680f568, size 0x30, virtual false, abstract: false, final false
   inline void _ctor(::System::ComponentModel::ListChangedType listChangedType, int32_t newIndex, ::System::ComponentModel::PropertyDescriptor* propDesc);
 
-  /// @brief Method .ctor, addr 0x6828320, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x680f598, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::System::ComponentModel::ListChangedType listChangedType, ::System::ComponentModel::PropertyDescriptor* propDesc);
 
   /// [CompilerGenerated]
-  /// @brief Method get_ListChangedType, addr 0x682838c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ListChangedType, addr 0x680f604, size 0x8, virtual false, abstract: false, final false
   inline ::System::ComponentModel::ListChangedType get_ListChangedType();
 
   /// [CompilerGenerated]
-  /// @brief Method get_NewIndex, addr 0x6828394, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_NewIndex, addr 0x680f60c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_NewIndex();
 
   /// [CompilerGenerated]
-  /// @brief Method get_OldIndex, addr 0x682839c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_OldIndex, addr 0x680f614, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_OldIndex();
 
 protected:
@@ -119,7 +119,7 @@ public:
   ListChangedEventArgs(ListChangedEventArgs const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12220 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12218 };
 
   /// [CompilerGenerated]
   /// @brief Field <ListChangedType>k__BackingField, offset: 0x10, size: 0x4, def value: None

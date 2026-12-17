@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Cms/KeyTransRecipientInformation.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Cms/zzzz__RecipientInformation_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(KeyTransRecipientInformation)
 namespace Org::BouncyCastle::Asn1::Cms {
 class KeyTransRecipientInfo;
@@ -41,16 +41,16 @@ public:
   /// @brief Field info, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get_info, put = __cordl_internal_set_info)) ::Org::BouncyCastle::Asn1::Cms::KeyTransRecipientInfo* info;
 
-  /// @brief Method GetContentStream, addr 0x3980684, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method GetContentStream, addr 0x396ae9c, size 0x1c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Cms::CmsTypedStream* GetContentStream(::Org::BouncyCastle::Crypto::ICipherParameters* key);
 
-  /// @brief Method GetExchangeEncryptionAlgorithmName, addr 0x3980114, size 0x1dc, virtual false, abstract: false, final false
+  /// @brief Method GetExchangeEncryptionAlgorithmName, addr 0x396a92c, size 0x1dc, virtual false, abstract: false, final false
   inline ::StringW GetExchangeEncryptionAlgorithmName(::Org::BouncyCastle::Asn1::X509::AlgorithmIdentifier* algo);
 
   static inline ::Org::BouncyCastle::Cms::KeyTransRecipientInformation* New_ctor(::Org::BouncyCastle::Asn1::Cms::KeyTransRecipientInfo* info,
                                                                                  ::Org::BouncyCastle::Cms::CmsSecureReadable* secureReadable);
 
-  /// @brief Method UnwrapKey, addr 0x39802f0, size 0x394, virtual false, abstract: false, final false
+  /// @brief Method UnwrapKey, addr 0x396ab08, size 0x394, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Parameters::KeyParameter* UnwrapKey(::Org::BouncyCastle::Crypto::ICipherParameters* key);
 
   constexpr ::Org::BouncyCastle::Asn1::Cms::KeyTransRecipientInfo* const& __cordl_internal_get_info() const;
@@ -59,7 +59,7 @@ public:
 
   constexpr void __cordl_internal_set_info(::Org::BouncyCastle::Asn1::Cms::KeyTransRecipientInfo* value);
 
-  /// @brief Method .ctor, addr 0x395ec94, size 0x20c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39494ac, size 0x20c, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Cms::KeyTransRecipientInfo* info, ::Org::BouncyCastle::Cms::CmsSecureReadable* secureReadable);
 
 protected:

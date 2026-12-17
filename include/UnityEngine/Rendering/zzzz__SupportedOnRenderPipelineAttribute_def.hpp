@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/SupportedOnRenderPipelineAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "System/zzzz__Type_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(SupportedOnRenderPipelineAttribute)
@@ -86,7 +86,7 @@ public:
   static ::UnityEngine::Rendering::SupportedOnRenderPipelineAttribute_SupportedMode const Unsupported;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10394 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10392 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -118,13 +118,13 @@ public:
 
   static inline ::UnityEngine::Rendering::SupportedOnRenderPipelineAttribute___c* New_ctor();
 
-  /// @brief Method <.cctor>b__12_0, addr 0x6fb8cf0, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__12_0, addr 0x6f9ff74, size 0xd4, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Type*> __cctor_b__12_0();
 
-  /// @brief Method <.ctor>b__6_0, addr 0x6fb8cd0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <.ctor>b__6_0, addr 0x6f9ff54, size 0x20, virtual false, abstract: false, final false
   inline ::StringW __ctor_b__6_0(::System::Type* t);
 
-  /// @brief Method .ctor, addr 0x6fb8ccc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f9ff50, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Rendering::SupportedOnRenderPipelineAttribute___c* getStaticF___9();
@@ -150,7 +150,7 @@ public:
   SupportedOnRenderPipelineAttribute___c(SupportedOnRenderPipelineAttribute___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10395 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10393 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -179,13 +179,13 @@ public:
 
   __declspec(property(get = get_renderPipelineTypes)) ::ArrayW<::System::Type*> renderPipelineTypes;
 
-  /// @brief Method GetSupportedMode, addr 0x6fb899c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method GetSupportedMode, addr 0x6f9fc20, size 0x6c, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::SupportedOnRenderPipelineAttribute_SupportedMode GetSupportedMode(::System::Type* renderPipelineAssetType);
 
-  /// @brief Method GetSupportedMode, addr 0x6fb8a08, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method GetSupportedMode, addr 0x6f9fc8c, size 0x148, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::SupportedOnRenderPipelineAttribute_SupportedMode GetSupportedMode(::ArrayW<::System::Type*> renderPipelineTypes, ::System::Type* renderPipelineAssetType);
 
-  /// @brief Method IsTypeSupportedOnRenderPipeline, addr 0x6fa3d1c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method IsTypeSupportedOnRenderPipeline, addr 0x6f8afa0, size 0x78, virtual false, abstract: false, final false
   static inline bool IsTypeSupportedOnRenderPipeline(::System::Type* type, ::System::Type* renderPipelineAssetType);
 
   static inline ::UnityEngine::Rendering::SupportedOnRenderPipelineAttribute* New_ctor(/* [ParamArray] */ ::ArrayW<::System::Type*> renderPipeline);
@@ -198,16 +198,16 @@ public:
 
   constexpr void __cordl_internal_set__renderPipelineTypes_k__BackingField(::ArrayW<::System::Type*> value);
 
-  /// @brief Method .ctor, addr 0x6fb8690, size 0x30c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f9f914, size 0x30c, virtual false, abstract: false, final false
   inline void _ctor(/* [ParamArray] */ ::ArrayW<::System::Type*> renderPipeline);
 
-  /// @brief Method .ctor, addr 0x6fb85ec, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f9f870, size 0xa4, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* renderPipeline);
 
   static inline ::System::Lazy_1<::ArrayW<::System::Type*>>* getStaticF_k_DefaultRenderPipelineAsset();
 
   /// [CompilerGenerated]
-  /// @brief Method get_renderPipelineTypes, addr 0x6fb85e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_renderPipelineTypes, addr 0x6f9f868, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Type*> get_renderPipelineTypes();
 
   static inline void setStaticF_k_DefaultRenderPipelineAsset(::System::Lazy_1<::ArrayW<::System::Type*>>* value);
@@ -227,7 +227,7 @@ public:
   SupportedOnRenderPipelineAttribute(SupportedOnRenderPipelineAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10396 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10394 };
 
   /// [CompilerGenerated]
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]

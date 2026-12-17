@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SetGlobalShaderFloat.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(SetGlobalShaderFloat)
@@ -34,13 +34,13 @@ public:
 
   static inline ::GlobalNamespace::SetGlobalShaderFloat* New_ctor();
 
-  /// @brief Method OnValidate, addr 0x5cc1188, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method OnValidate, addr 0x5ca8da8, size 0x20, virtual false, abstract: false, final false
   inline void OnValidate();
 
-  /// @brief Method Start, addr 0x5cc111c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5ca8d3c, size 0x20, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x5cc113c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5ca8d5c, size 0x4c, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr int32_t const& __cordl_internal_get__propertyId() const;
@@ -61,7 +61,7 @@ public:
 
   constexpr void __cordl_internal_set__value(float_t value);
 
-  /// @brief Method .ctor, addr 0x5cc11a8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca8dc8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -79,7 +79,7 @@ public:
   SetGlobalShaderFloat(SetGlobalShaderFloat const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19987 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19985 };
 
   /// [SerializeField]
   /// @brief Field _propertyName, offset: 0x20, size: 0x8, def value: None

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Diagnostics/CodeAnalysis/DoesNotReturnIfAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
@@ -33,11 +33,11 @@ public:
 
   constexpr void __cordl_internal_set__ParameterValue_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x6129310, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x611057c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(bool parameterValue);
 
   /// [CompilerGenerated]
-  /// @brief Method get_ParameterValue, addr 0x6129318, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ParameterValue, addr 0x6110584, size 0x8, virtual false, abstract: false, final false
   inline bool get_ParameterValue();
 
 protected:
@@ -55,7 +55,7 @@ public:
   DoesNotReturnIfAttribute(DoesNotReturnIfAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13478 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13476 };
 
   /// [CompilerGenerated]
   /// @brief Field <ParameterValue>k__BackingField, offset: 0x10, size: 0x1, def value: None

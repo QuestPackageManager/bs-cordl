@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PlaybackScreenshotRecorder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PlaybackScreenshotRecorder)
 namespace GlobalNamespace {
@@ -41,24 +41,24 @@ public:
 
   __declspec(property(get = get_directory)) ::StringW directory;
 
-  /// @brief Method ConvertRenderTexture, addr 0x5d3ce80, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method ConvertRenderTexture, addr 0x5d24740, size 0xfc, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Texture2D> ConvertRenderTexture(::UnityEngine::RenderTexture* renderTexture);
 
-  /// @brief Method HandleTexturesReady, addr 0x5d3ccc0, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method HandleTexturesReady, addr 0x5d24580, size 0x78, virtual false, abstract: false, final false
   inline void HandleTexturesReady();
 
-  /// @brief Method Init, addr 0x5d3b394, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5d22c54, size 0x130, virtual false, abstract: false, final false
   inline void Init(::StringW directory, int32_t framerate, ::GlobalNamespace::PlaybackRenderer* playbackRenderer);
 
   static inline ::GlobalNamespace::PlaybackScreenshotRecorder* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5d3cc34, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5d244f4, size 0x8c, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5d3cba8, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5d24468, size 0x8c, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method SaveScreenshot, addr 0x5d3cd38, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method SaveScreenshot, addr 0x5d245f8, size 0x148, virtual false, abstract: false, final false
   inline void SaveScreenshot(::UnityEngine::RenderTexture* renderTexture, ::StringW directory);
 
   constexpr ::StringW const& __cordl_internal_get__directory() const;
@@ -79,10 +79,10 @@ public:
 
   constexpr void __cordl_internal_set__playbackRenderer(::UnityW<::GlobalNamespace::PlaybackRenderer> value);
 
-  /// @brief Method .ctor, addr 0x5d3cf7c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d2483c, size 0x50, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_directory, addr 0x5d3cba0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_directory, addr 0x5d24460, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_directory();
 
 protected:

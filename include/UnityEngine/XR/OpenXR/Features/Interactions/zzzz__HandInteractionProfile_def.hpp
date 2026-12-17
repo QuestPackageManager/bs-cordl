@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/Features/Interactions/HandInteractionProfile.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/XR/zzzz__XRController_def.hpp"
 #include "UnityEngine/XR/OpenXR/Features/zzzz__OpenXRInteractionFeature_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(HandInteractionProfile)
 namespace UnityEngine::InputSystem::Controls {
@@ -235,7 +235,7 @@ public:
   /// @brief [InputControl(offset = 4)]
   __declspec(property(get = get_trackingState, put = set_trackingState)) ::UnityEngine::InputSystem::Controls::IntegerControl* trackingState;
 
-  /// @brief Method FinishSetup, addr 0x6e95ee8, size 0x4bc, virtual true, abstract: false, final false
+  /// @brief Method FinishSetup, addr 0x6e7d160, size 0x4bc, virtual true, abstract: false, final false
   inline void FinishSetup();
 
   static inline ::UnityEngine::XR::OpenXR::Features::Interactions::HandInteractionProfile_HandInteraction* New_ctor();
@@ -378,191 +378,191 @@ public:
 
   constexpr void __cordl_internal_set__trackingState_k__BackingField(::UnityEngine::InputSystem::Controls::IntegerControl* value);
 
-  /// @brief Method .ctor, addr 0x6e963a4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e7d61c, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_devicePose, addr 0x6e95d78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_devicePose, addr 0x6e7cff0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::Input::PoseControl* get_devicePose();
 
   /// [CompilerGenerated]
-  /// @brief Method get_devicePosition, addr 0x6e95e68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_devicePosition, addr 0x6e7d0e0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::Vector3Control* get_devicePosition();
 
   /// [CompilerGenerated]
-  /// @brief Method get_deviceRotation, addr 0x6e95e78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_deviceRotation, addr 0x6e7d0f0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::QuaternionControl* get_deviceRotation();
 
   /// [CompilerGenerated]
-  /// @brief Method get_graspFirm, addr 0x6e95e28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_graspFirm, addr 0x6e7d0a0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_graspFirm();
 
   /// [CompilerGenerated]
-  /// @brief Method get_graspReady, addr 0x6e95e38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_graspReady, addr 0x6e7d0b0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_graspReady();
 
   /// [CompilerGenerated]
-  /// @brief Method get_graspValue, addr 0x6e95e18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_graspValue, addr 0x6e7d090, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::AxisControl* get_graspValue();
 
   /// [CompilerGenerated]
-  /// @brief Method get_isTracked, addr 0x6e95e48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isTracked, addr 0x6e7d0c0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_isTracked();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pinchPose, addr 0x6e95da8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pinchPose, addr 0x6e7d020, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::Input::PoseControl* get_pinchPose();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pinchPosition, addr 0x6e95ec8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pinchPosition, addr 0x6e7d140, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::Vector3Control* get_pinchPosition();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pinchReady, addr 0x6e95dd8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pinchReady, addr 0x6e7d050, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_pinchReady();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pinchRotation, addr 0x6e95ed8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pinchRotation, addr 0x6e7d150, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::QuaternionControl* get_pinchRotation();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pinchTouched, addr 0x6e95dc8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pinchTouched, addr 0x6e7d040, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_pinchTouched();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pinchValue, addr 0x6e95db8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pinchValue, addr 0x6e7d030, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::AxisControl* get_pinchValue();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pointer, addr 0x6e95d88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pointer, addr 0x6e7d000, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::Input::PoseControl* get_pointer();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pointerActivateReady, addr 0x6e95e08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pointerActivateReady, addr 0x6e7d080, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_pointerActivateReady();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pointerActivateValue, addr 0x6e95de8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pointerActivateValue, addr 0x6e7d060, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::AxisControl* get_pointerActivateValue();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pointerActivated, addr 0x6e95df8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pointerActivated, addr 0x6e7d070, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_pointerActivated();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pointerPosition, addr 0x6e95e88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pointerPosition, addr 0x6e7d100, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::Vector3Control* get_pointerPosition();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pointerRotation, addr 0x6e95e98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pointerRotation, addr 0x6e7d110, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::QuaternionControl* get_pointerRotation();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pokePose, addr 0x6e95d98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pokePose, addr 0x6e7d010, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::OpenXR::Input::PoseControl* get_pokePose();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pokePosition, addr 0x6e95ea8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pokePosition, addr 0x6e7d120, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::Vector3Control* get_pokePosition();
 
   /// [CompilerGenerated]
-  /// @brief Method get_pokeRotation, addr 0x6e95eb8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pokeRotation, addr 0x6e7d130, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::QuaternionControl* get_pokeRotation();
 
   /// [CompilerGenerated]
-  /// @brief Method get_trackingState, addr 0x6e95e58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_trackingState, addr 0x6e7d0d0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::IntegerControl* get_trackingState();
 
   /// [CompilerGenerated]
-  /// @brief Method set_devicePose, addr 0x6e95d80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_devicePose, addr 0x6e7cff8, size 0x8, virtual false, abstract: false, final false
   inline void set_devicePose(::UnityEngine::XR::OpenXR::Input::PoseControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_devicePosition, addr 0x6e95e70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_devicePosition, addr 0x6e7d0e8, size 0x8, virtual false, abstract: false, final false
   inline void set_devicePosition(::UnityEngine::InputSystem::Controls::Vector3Control* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_deviceRotation, addr 0x6e95e80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_deviceRotation, addr 0x6e7d0f8, size 0x8, virtual false, abstract: false, final false
   inline void set_deviceRotation(::UnityEngine::InputSystem::Controls::QuaternionControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_graspFirm, addr 0x6e95e30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_graspFirm, addr 0x6e7d0a8, size 0x8, virtual false, abstract: false, final false
   inline void set_graspFirm(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_graspReady, addr 0x6e95e40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_graspReady, addr 0x6e7d0b8, size 0x8, virtual false, abstract: false, final false
   inline void set_graspReady(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_graspValue, addr 0x6e95e20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_graspValue, addr 0x6e7d098, size 0x8, virtual false, abstract: false, final false
   inline void set_graspValue(::UnityEngine::InputSystem::Controls::AxisControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_isTracked, addr 0x6e95e50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isTracked, addr 0x6e7d0c8, size 0x8, virtual false, abstract: false, final false
   inline void set_isTracked(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_pinchPose, addr 0x6e95db0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_pinchPose, addr 0x6e7d028, size 0x8, virtual false, abstract: false, final false
   inline void set_pinchPose(::UnityEngine::XR::OpenXR::Input::PoseControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_pinchPosition, addr 0x6e95ed0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_pinchPosition, addr 0x6e7d148, size 0x8, virtual false, abstract: false, final false
   inline void set_pinchPosition(::UnityEngine::InputSystem::Controls::Vector3Control* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_pinchReady, addr 0x6e95de0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_pinchReady, addr 0x6e7d058, size 0x8, virtual false, abstract: false, final false
   inline void set_pinchReady(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_pinchRotation, addr 0x6e95ee0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_pinchRotation, addr 0x6e7d158, size 0x8, virtual false, abstract: false, final false
   inline void set_pinchRotation(::UnityEngine::InputSystem::Controls::QuaternionControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_pinchTouched, addr 0x6e95dd0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_pinchTouched, addr 0x6e7d048, size 0x8, virtual false, abstract: false, final false
   inline void set_pinchTouched(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_pinchValue, addr 0x6e95dc0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_pinchValue, addr 0x6e7d038, size 0x8, virtual false, abstract: false, final false
   inline void set_pinchValue(::UnityEngine::InputSystem::Controls::AxisControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_pointer, addr 0x6e95d90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_pointer, addr 0x6e7d008, size 0x8, virtual false, abstract: false, final false
   inline void set_pointer(::UnityEngine::XR::OpenXR::Input::PoseControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_pointerActivateReady, addr 0x6e95e10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_pointerActivateReady, addr 0x6e7d088, size 0x8, virtual false, abstract: false, final false
   inline void set_pointerActivateReady(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_pointerActivateValue, addr 0x6e95df0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_pointerActivateValue, addr 0x6e7d068, size 0x8, virtual false, abstract: false, final false
   inline void set_pointerActivateValue(::UnityEngine::InputSystem::Controls::AxisControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_pointerActivated, addr 0x6e95e00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_pointerActivated, addr 0x6e7d078, size 0x8, virtual false, abstract: false, final false
   inline void set_pointerActivated(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_pointerPosition, addr 0x6e95e90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_pointerPosition, addr 0x6e7d108, size 0x8, virtual false, abstract: false, final false
   inline void set_pointerPosition(::UnityEngine::InputSystem::Controls::Vector3Control* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_pointerRotation, addr 0x6e95ea0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_pointerRotation, addr 0x6e7d118, size 0x8, virtual false, abstract: false, final false
   inline void set_pointerRotation(::UnityEngine::InputSystem::Controls::QuaternionControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_pokePose, addr 0x6e95da0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_pokePose, addr 0x6e7d018, size 0x8, virtual false, abstract: false, final false
   inline void set_pokePose(::UnityEngine::XR::OpenXR::Input::PoseControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_pokePosition, addr 0x6e95eb0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_pokePosition, addr 0x6e7d128, size 0x8, virtual false, abstract: false, final false
   inline void set_pokePosition(::UnityEngine::InputSystem::Controls::Vector3Control* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_pokeRotation, addr 0x6e95ec0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_pokeRotation, addr 0x6e7d138, size 0x8, virtual false, abstract: false, final false
   inline void set_pokeRotation(::UnityEngine::InputSystem::Controls::QuaternionControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_trackingState, addr 0x6e95e60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_trackingState, addr 0x6e7d0d8, size 0x8, virtual false, abstract: false, final false
   inline void set_trackingState(::UnityEngine::InputSystem::Controls::IntegerControl* value);
 
 protected:
@@ -580,7 +580,7 @@ public:
   HandInteractionProfile_HandInteraction(HandInteractionProfile_HandInteraction const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17680 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17678 };
 
   /// [CompilerGenerated]
   /// @brief Field <devicePose>k__BackingField, offset: 0x1a8, size: 0x8, def value: None
@@ -735,24 +735,24 @@ public:
   // Declarations
   using HandInteraction = ::UnityEngine::XR::OpenXR::Features::Interactions::HandInteractionProfile_HandInteraction;
 
-  /// @brief Method GetDeviceLayoutName, addr 0x6e941d0, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method GetDeviceLayoutName, addr 0x6e7b448, size 0x44, virtual true, abstract: false, final false
   inline ::StringW GetDeviceLayoutName();
 
   static inline ::UnityEngine::XR::OpenXR::Features::Interactions::HandInteractionProfile* New_ctor();
 
-  /// @brief Method OnInstanceCreate, addr 0x6e93fac, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method OnInstanceCreate, addr 0x6e7b224, size 0x6c, virtual true, abstract: false, final false
   inline bool OnInstanceCreate(uint64_t instance);
 
-  /// @brief Method RegisterActionMapsWithRuntime, addr 0x6e94214, size 0x1b08, virtual true, abstract: false, final false
+  /// @brief Method RegisterActionMapsWithRuntime, addr 0x6e7b48c, size 0x1b08, virtual true, abstract: false, final false
   inline void RegisterActionMapsWithRuntime();
 
-  /// @brief Method RegisterDeviceLayout, addr 0x6e94018, size 0x148, virtual true, abstract: false, final false
+  /// @brief Method RegisterDeviceLayout, addr 0x6e7b290, size 0x148, virtual true, abstract: false, final false
   inline void RegisterDeviceLayout();
 
-  /// @brief Method UnregisterDeviceLayout, addr 0x6e94160, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method UnregisterDeviceLayout, addr 0x6e7b3d8, size 0x70, virtual true, abstract: false, final false
   inline void UnregisterDeviceLayout();
 
-  /// @brief Method .ctor, addr 0x6e95d1c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e7cf94, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -770,7 +770,7 @@ public:
   HandInteractionProfile(HandInteractionProfile const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17681 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17679 };
 
   /// @brief Field aim offset 0xffffffff size 0x8
   static constexpr ::ConstString aim{ u"/input/aim/pose" };

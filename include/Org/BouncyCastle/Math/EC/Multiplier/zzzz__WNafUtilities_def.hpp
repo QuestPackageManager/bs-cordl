@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Math/EC/Multiplier/WNafUtilities.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Math/EC/zzzz__ECPoint_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(WNafUtilities)
 namespace Org::BouncyCastle::Math::EC::Multiplier {
@@ -87,7 +87,7 @@ public:
 
   static inline ::Org::BouncyCastle::Math::EC::Multiplier::WNafUtilities_ConfigureBasepointCallback* New_ctor(::Org::BouncyCastle::Math::EC::ECCurve* curve, int32_t confWidth);
 
-  /// @brief Method Precompute, addr 0x37c07f8, size 0x19c, virtual true, abstract: false, final true
+  /// @brief Method Precompute, addr 0x37ab010, size 0x19c, virtual true, abstract: false, final true
   inline ::Org::BouncyCastle::Math::EC::Multiplier::PreCompInfo* Precompute(::Org::BouncyCastle::Math::EC::Multiplier::PreCompInfo* existing);
 
   constexpr int32_t const& __cordl_internal_get_m_confWidth() const;
@@ -102,7 +102,7 @@ public:
 
   constexpr void __cordl_internal_set_m_curve(::Org::BouncyCastle::Math::EC::ECCurve* value);
 
-  /// @brief Method .ctor, addr 0x37bf838, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37aa050, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Math::EC::ECCurve* curve, int32_t confWidth);
 
   /// @brief Convert to "::Org::BouncyCastle::Math::EC::Multiplier::IPreCompCallback"
@@ -163,7 +163,7 @@ public:
   static inline ::Org::BouncyCastle::Math::EC::Multiplier::WNafUtilities_MapPointCallback* New_ctor(::Org::BouncyCastle::Math::EC::Multiplier::WNafPreCompInfo* infoP, bool includeNegated,
                                                                                                     ::Org::BouncyCastle::Math::EC::ECPointMap* pointMap);
 
-  /// @brief Method Precompute, addr 0x37c0994, size 0x370, virtual true, abstract: false, final true
+  /// @brief Method Precompute, addr 0x37ab1ac, size 0x370, virtual true, abstract: false, final true
   inline ::Org::BouncyCastle::Math::EC::Multiplier::PreCompInfo* Precompute(::Org::BouncyCastle::Math::EC::Multiplier::PreCompInfo* existing);
 
   constexpr bool const& __cordl_internal_get_m_includeNegated() const;
@@ -184,7 +184,7 @@ public:
 
   constexpr void __cordl_internal_set_m_pointMap(::Org::BouncyCastle::Math::EC::ECPointMap* value);
 
-  /// @brief Method .ctor, addr 0x37c0508, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37aad20, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Math::EC::Multiplier::WNafPreCompInfo* infoP, bool includeNegated, ::Org::BouncyCastle::Math::EC::ECPointMap* pointMap);
 
   /// @brief Convert to "::Org::BouncyCastle::Math::EC::Multiplier::IPreCompCallback"
@@ -247,15 +247,15 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Math::EC::Multiplier::IPreCompCallback"
   constexpr operator ::Org::BouncyCastle::Math::EC::Multiplier::IPreCompCallback*() noexcept;
 
-  /// @brief Method CheckExisting, addr 0x37c14b0, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method CheckExisting, addr 0x37abcc8, size 0x104, virtual false, abstract: false, final false
   inline bool CheckExisting(::Org::BouncyCastle::Math::EC::Multiplier::WNafPreCompInfo* existingWNaf, int32_t width, int32_t reqPreCompLen, bool includeNegated);
 
-  /// @brief Method CheckTable, addr 0x37c15b4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method CheckTable, addr 0x37abdcc, size 0x1c, virtual false, abstract: false, final false
   inline bool CheckTable(::ArrayW<::Org::BouncyCastle::Math::EC::ECPoint*> table, int32_t reqLen);
 
   static inline ::Org::BouncyCastle::Math::EC::Multiplier::WNafUtilities_PrecomputeCallback* New_ctor(::Org::BouncyCastle::Math::EC::ECPoint* p, int32_t minWidth, bool includeNegated);
 
-  /// @brief Method Precompute, addr 0x37c0d04, size 0x7ac, virtual true, abstract: false, final true
+  /// @brief Method Precompute, addr 0x37ab51c, size 0x7ac, virtual true, abstract: false, final true
   inline ::Org::BouncyCastle::Math::EC::Multiplier::PreCompInfo* Precompute(::Org::BouncyCastle::Math::EC::Multiplier::PreCompInfo* existing);
 
   constexpr bool const& __cordl_internal_get_m_includeNegated() const;
@@ -276,7 +276,7 @@ public:
 
   constexpr void __cordl_internal_set_m_p(::Org::BouncyCastle::Math::EC::ECPoint* value);
 
-  /// @brief Method .ctor, addr 0x37c0518, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37aad30, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Math::EC::ECPoint* p, int32_t minWidth, bool includeNegated);
 
   /// @brief Convert to "::Org::BouncyCastle::Math::EC::Multiplier::IPreCompCallback"
@@ -342,10 +342,10 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Math::EC::Multiplier::IPreCompCallback"
   constexpr operator ::Org::BouncyCastle::Math::EC::Multiplier::IPreCompCallback*() noexcept;
 
-  /// @brief Method CheckExisting, addr 0x37c19c8, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method CheckExisting, addr 0x37ac1e0, size 0xa4, virtual false, abstract: false, final false
   inline bool CheckExisting(::Org::BouncyCastle::Math::EC::Multiplier::WNafPreCompInfo* existingWNaf, int32_t width, int32_t reqPreCompLen, bool includeNegated);
 
-  /// @brief Method CheckTable, addr 0x37c1a6c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method CheckTable, addr 0x37ac284, size 0x1c, virtual false, abstract: false, final false
   inline bool CheckTable(::ArrayW<::Org::BouncyCastle::Math::EC::ECPoint*> table, int32_t reqLen);
 
   static inline ::Org::BouncyCastle::Math::EC::Multiplier::WNafUtilities_PrecomputeWithPointMapCallback* New_ctor(::Org::BouncyCastle::Math::EC::ECPoint* point,
@@ -353,7 +353,7 @@ public:
                                                                                                                   ::Org::BouncyCastle::Math::EC::Multiplier::WNafPreCompInfo* fromWNaf,
                                                                                                                   bool includeNegated);
 
-  /// @brief Method Precompute, addr 0x37c15d0, size 0x3f8, virtual true, abstract: false, final true
+  /// @brief Method Precompute, addr 0x37abde8, size 0x3f8, virtual true, abstract: false, final true
   inline ::Org::BouncyCastle::Math::EC::Multiplier::PreCompInfo* Precompute(::Org::BouncyCastle::Math::EC::Multiplier::PreCompInfo* existing);
 
   constexpr ::Org::BouncyCastle::Math::EC::Multiplier::WNafPreCompInfo* const& __cordl_internal_get_m_fromWNaf() const;
@@ -380,7 +380,7 @@ public:
 
   constexpr void __cordl_internal_set_m_pointMap(::Org::BouncyCastle::Math::EC::ECPointMap* value);
 
-  /// @brief Method .ctor, addr 0x37c0664, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37aae7c, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Math::EC::ECPoint* point, ::Org::BouncyCastle::Math::EC::ECPointMap* pointMap, ::Org::BouncyCastle::Math::EC::Multiplier::WNafPreCompInfo* fromWNaf,
                     bool includeNegated);
 
@@ -457,69 +457,69 @@ public:
   /// @brief Field PRECOMP_NAME, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_PRECOMP_NAME, put = setStaticF_PRECOMP_NAME)) ::StringW PRECOMP_NAME;
 
-  /// @brief Method ConfigureBasepoint, addr 0x37bf6d4, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method ConfigureBasepoint, addr 0x37a9eec, size 0x164, virtual false, abstract: false, final false
   static inline void ConfigureBasepoint(::Org::BouncyCastle::Math::EC::ECPoint* p);
 
-  /// @brief Method GenerateCompactNaf, addr 0x37be578, size 0x278, virtual false, abstract: false, final false
+  /// @brief Method GenerateCompactNaf, addr 0x37a8d90, size 0x278, virtual false, abstract: false, final false
   static inline ::ArrayW<int32_t> GenerateCompactNaf(::Org::BouncyCastle::Math::BigInteger* k);
 
-  /// @brief Method GenerateCompactWindowNaf, addr 0x37bf300, size 0x30c, virtual false, abstract: false, final false
+  /// @brief Method GenerateCompactWindowNaf, addr 0x37a9b18, size 0x30c, virtual false, abstract: false, final false
   static inline ::ArrayW<int32_t> GenerateCompactWindowNaf(int32_t width, ::Org::BouncyCastle::Math::BigInteger* k);
 
-  /// @brief Method GenerateJsf, addr 0x37bf8cc, size 0x298, virtual false, abstract: false, final false
+  /// @brief Method GenerateJsf, addr 0x37aa0e4, size 0x298, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> GenerateJsf(::Org::BouncyCastle::Math::BigInteger* g, ::Org::BouncyCastle::Math::BigInteger* h);
 
-  /// @brief Method GenerateNaf, addr 0x37bfbec, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method GenerateNaf, addr 0x37aa404, size 0x18c, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> GenerateNaf(::Org::BouncyCastle::Math::BigInteger* k);
 
-  /// @brief Method GenerateWindowNaf, addr 0x37bfd78, size 0x2dc, virtual false, abstract: false, final false
+  /// @brief Method GenerateWindowNaf, addr 0x37aa590, size 0x2dc, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> GenerateWindowNaf(int32_t width, ::Org::BouncyCastle::Math::BigInteger* k);
 
-  /// @brief Method GetNafWeight, addr 0x37c0054, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method GetNafWeight, addr 0x37aa86c, size 0x64, virtual false, abstract: false, final false
   static inline int32_t GetNafWeight(::Org::BouncyCastle::Math::BigInteger* k);
 
-  /// @brief Method GetWNafPreCompInfo, addr 0x37c00b8, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method GetWNafPreCompInfo, addr 0x37aa8d0, size 0x9c, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Math::EC::Multiplier::WNafPreCompInfo* GetWNafPreCompInfo(::Org::BouncyCastle::Math::EC::ECPoint* p);
 
-  /// @brief Method GetWNafPreCompInfo, addr 0x37c0154, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method GetWNafPreCompInfo, addr 0x37aa96c, size 0x7c, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Math::EC::Multiplier::WNafPreCompInfo* GetWNafPreCompInfo(::Org::BouncyCastle::Math::EC::Multiplier::PreCompInfo* preCompInfo);
 
-  /// @brief Method GetWindowSize, addr 0x37bf168, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method GetWindowSize, addr 0x37a9980, size 0x68, virtual false, abstract: false, final false
   static inline int32_t GetWindowSize(int32_t bits);
 
-  /// @brief Method GetWindowSize, addr 0x37c0298, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method GetWindowSize, addr 0x37aaab0, size 0x74, virtual false, abstract: false, final false
   static inline int32_t GetWindowSize(int32_t bits, int32_t maxWidth);
 
-  /// @brief Method GetWindowSize, addr 0x37c030c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method GetWindowSize, addr 0x37aab24, size 0x74, virtual false, abstract: false, final false
   static inline int32_t GetWindowSize(int32_t bits, ::ArrayW<int32_t> windowSizeCutoffs);
 
-  /// @brief Method GetWindowSize, addr 0x37c01d0, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method GetWindowSize, addr 0x37aa9e8, size 0xc8, virtual false, abstract: false, final false
   static inline int32_t GetWindowSize(int32_t bits, ::ArrayW<int32_t> windowSizeCutoffs, int32_t maxWidth);
 
   /// [Obsolete]
-  /// @brief Method MapPointWithPrecomp, addr 0x37c0380, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method MapPointWithPrecomp, addr 0x37aab98, size 0x188, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Math::EC::ECPoint* MapPointWithPrecomp(::Org::BouncyCastle::Math::EC::ECPoint* p, int32_t minWidth, bool includeNegated,
                                                                             ::Org::BouncyCastle::Math::EC::ECPointMap* pointMap);
 
   static inline ::Org::BouncyCastle::Math::EC::Multiplier::WNafUtilities* New_ctor();
 
-  /// @brief Method Precompute, addr 0x37bf1d0, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method Precompute, addr 0x37a99e8, size 0x130, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Math::EC::Multiplier::WNafPreCompInfo* Precompute(::Org::BouncyCastle::Math::EC::ECPoint* p, int32_t minWidth, bool includeNegated);
 
-  /// @brief Method PrecomputeWithPointMap, addr 0x37c0528, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method PrecomputeWithPointMap, addr 0x37aad40, size 0x13c, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Math::EC::Multiplier::WNafPreCompInfo* PrecomputeWithPointMap(::Org::BouncyCastle::Math::EC::ECPoint* p, ::Org::BouncyCastle::Math::EC::ECPointMap* pointMap,
                                                                                                    ::Org::BouncyCastle::Math::EC::Multiplier::WNafPreCompInfo* fromWNaf, bool includeNegated);
 
-  /// @brief Method ResizeTable, addr 0x37c0674, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method ResizeTable, addr 0x37aae8c, size 0x88, virtual false, abstract: false, final false
   static inline ::ArrayW<::Org::BouncyCastle::Math::EC::ECPoint*> ResizeTable(::ArrayW<::Org::BouncyCastle::Math::EC::ECPoint*> a, int32_t length);
 
-  /// @brief Method Trim, addr 0x37bf844, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method Trim, addr 0x37aa05c, size 0x88, virtual false, abstract: false, final false
   static inline ::ArrayW<int32_t> Trim(::ArrayW<int32_t> a, int32_t length);
 
-  /// @brief Method Trim, addr 0x37bfb64, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method Trim, addr 0x37aa37c, size 0x88, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> Trim(::ArrayW<uint8_t> a, int32_t length);
 
-  /// @brief Method .ctor, addr 0x37c07f4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37ab00c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<int32_t> getStaticF_DEFAULT_WINDOW_SIZE_CUTOFFS();

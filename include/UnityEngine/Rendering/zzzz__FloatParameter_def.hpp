@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/FloatParameter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__VolumeParameter_1_def.hpp"
@@ -21,12 +21,12 @@ namespace UnityEngine::Rendering {
 class CORDL_TYPE FloatParameter : public ::UnityEngine::Rendering::VolumeParameter_1<float_t> {
 public:
   // Declarations
-  /// @brief Method Interp, addr 0x6c289f0, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method Interp, addr 0x6c0fc68, size 0x14, virtual true, abstract: false, final true
   inline void Interp(float_t from, float_t to, float_t t);
 
   static inline ::UnityEngine::Rendering::FloatParameter* New_ctor(float_t value, bool overrideState);
 
-  /// @brief Method .ctor, addr 0x6c28984, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c0fbfc, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(float_t value, bool overrideState);
 
 protected:
@@ -44,7 +44,7 @@ public:
   FloatParameter(FloatParameter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9233 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9231 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Text/RegularExpressions/RegexTree.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Text/RegularExpressions/zzzz__RegexOptions_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RegexTree)
 namespace System::Collections {
@@ -99,7 +99,7 @@ public:
 
   constexpr void __cordl_internal_set_Root(::System::Text::RegularExpressions::RegexNode* value);
 
-  /// @brief Method .ctor, addr 0x67f4cd4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67dbf4c, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::System::Text::RegularExpressions::RegexNode* root, ::System::Collections::Hashtable* caps, ::ArrayW<int32_t> capNumList, int32_t capTop,
                     ::System::Collections::Hashtable* capNames, ::ArrayW<::StringW> capsList, ::System::Text::RegularExpressions::RegexOptions options);
 
@@ -118,7 +118,7 @@ public:
   RegexTree(RegexTree const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12066 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12064 };
 
   /// @brief Field Root, offset: 0x10, size: 0x8, def value: None
   ::System::Text::RegularExpressions::RegexNode* ___Root;

@@ -15,7 +15,7 @@ inline void UnityEngine::Playables::PlayableOutputExtensions::SetReferenceObject
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Playables::PlayableOutputExtensions*>(),
                                                            { "SetReferenceObject", { ::i2c::class_of<U>() }, { ::i2c::type_of<U>(), ::i2c::type_of<::UnityEngine::Object*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, output, value);
 }
 template <typename U>
@@ -23,7 +23,7 @@ template <typename U>
 inline ::UnityW<::UnityEngine::Object> UnityEngine::Playables::PlayableOutputExtensions::GetUserData(U output) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Playables::PlayableOutputExtensions*>(), { "GetUserData", { ::i2c::class_of<U>() }, { ::i2c::type_of<U>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<::UnityW<::UnityEngine::Object>>(nullptr, ___internal_method, output);
 }
 template <typename U>
@@ -32,7 +32,7 @@ inline void UnityEngine::Playables::PlayableOutputExtensions::SetUserData(U outp
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Playables::PlayableOutputExtensions*>(),
                                                            { "SetUserData", { ::i2c::class_of<U>() }, { ::i2c::type_of<U>(), ::i2c::type_of<::UnityEngine::Object*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, output, value);
 }
 template <typename U>
@@ -40,7 +40,7 @@ template <typename U>
 inline ::UnityEngine::Playables::Playable UnityEngine::Playables::PlayableOutputExtensions::GetSourcePlayable(U output) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Playables::PlayableOutputExtensions*>(), { "GetSourcePlayable", { ::i2c::class_of<U>() }, { ::i2c::type_of<U>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<::UnityEngine::Playables::Playable>(nullptr, ___internal_method, output);
 }
 template <typename U, typename V>
@@ -50,7 +50,7 @@ inline void UnityEngine::Playables::PlayableOutputExtensions::SetSourcePlayable(
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Playables::PlayableOutputExtensions*>(),
                                               { "SetSourcePlayable", { ::i2c::class_of<U>(), ::i2c::class_of<V>() }, { ::i2c::type_of<U>(), ::i2c::type_of<V>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>(), ::i2c::class_of<V>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>(), ::i2c::class_of<V>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, output, value, port);
 }
 template <typename U>
@@ -58,7 +58,7 @@ template <typename U>
 inline int32_t UnityEngine::Playables::PlayableOutputExtensions::GetSourceOutputPort(U output) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Playables::PlayableOutputExtensions*>(), { "GetSourceOutputPort", { ::i2c::class_of<U>() }, { ::i2c::type_of<U>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, output);
 }
 template <typename U>
@@ -66,7 +66,7 @@ template <typename U>
 inline void UnityEngine::Playables::PlayableOutputExtensions::SetWeight(U output, float_t value) {
   static auto* ___internal_method_base = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Playables::PlayableOutputExtensions*>(),
                                                                                               { "SetWeight", { ::i2c::class_of<U>() }, { ::i2c::type_of<U>(), ::i2c::type_of<float_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, output, value);
 }
 template <typename U>
@@ -79,7 +79,7 @@ inline void UnityEngine::Playables::PlayableOutputExtensions::PushNotification(U
                                                              { ::i2c::class_of<U>() },
                                                              { ::i2c::type_of<U>(), ::i2c::type_of<::UnityEngine::Playables::Playable>(), ::i2c::type_of<::UnityEngine::Playables::INotification*>(),
                                                                ::i2c::type_of<::System::Object*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, output, origin, notification, context);
 }
 template <typename U>
@@ -88,7 +88,7 @@ inline void UnityEngine::Playables::PlayableOutputExtensions::AddNotificationRec
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Playables::PlayableOutputExtensions*>(),
                                               { "AddNotificationReceiver", { ::i2c::class_of<U>() }, { ::i2c::type_of<U>(), ::i2c::type_of<::UnityEngine::Playables::INotificationReceiver*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, output, receiver);
 }
 // Ctor Parameters []

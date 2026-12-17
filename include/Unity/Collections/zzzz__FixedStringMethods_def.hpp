@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Unity/Collections/FixedStringMethods.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Unity/Collections/zzzz__INativeList_1_def.hpp"
 #include "Unity/Collections/zzzz__IUTF8Bytes_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(FixedStringMethods)
@@ -431,7 +431,7 @@ public:
 
   /// [Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
   /// [Conditional("UNITY_DOTS_DEBUG")]
-  /// @brief Method CheckSubstringInRange, addr 0x691c5a8, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method CheckSubstringInRange, addr 0x6903820, size 0x110, virtual false, abstract: false, final false
   static inline void CheckSubstringInRange(int32_t strLength, int32_t startIndex, int32_t length);
 
   /// [Extension]
@@ -728,19 +728,19 @@ public:
   static inline bool StartsWith(::by_ref<T> fs, ::Unity::Collections::Unicode_Rune rune);
 
   /// [Extension]
-  /// @brief Method Substring, addr 0x691c888, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method Substring, addr 0x6903b00, size 0x8c, virtual false, abstract: false, final false
   static inline ::Unity::Collections::NativeText Substring(::by_ref<::Unity::Collections::NativeText> str, int32_t startIndex);
 
   /// [Extension]
-  /// @brief Method Substring, addr 0x691c7e4, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method Substring, addr 0x6903a5c, size 0x8c, virtual false, abstract: false, final false
   static inline ::Unity::Collections::NativeText Substring(::by_ref<::Unity::Collections::NativeText> str, int32_t startIndex, ::Unity::Collections::AllocatorManager_AllocatorHandle allocator);
 
   /// [Extension]
-  /// @brief Method Substring, addr 0x691c870, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Substring, addr 0x6903ae8, size 0x18, virtual false, abstract: false, final false
   static inline ::Unity::Collections::NativeText Substring(::by_ref<::Unity::Collections::NativeText> str, int32_t startIndex, int32_t length);
 
   /// [Extension]
-  /// @brief Method Substring, addr 0x691c6b8, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method Substring, addr 0x6903930, size 0x12c, virtual false, abstract: false, final false
   static inline ::Unity::Collections::NativeText Substring(::by_ref<::Unity::Collections::NativeText> str, int32_t startIndex, int32_t length,
                                                            ::Unity::Collections::AllocatorManager_AllocatorHandle allocator);
 
@@ -761,12 +761,12 @@ public:
   static inline T Substring(::by_ref<T> str, int32_t startIndex, int32_t length);
 
   /// [Extension]
-  /// @brief Method ToLowerAscii, addr 0x691d7dc, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method ToLowerAscii, addr 0x6904a54, size 0x144, virtual false, abstract: false, final false
   static inline ::Unity::Collections::LowLevel::Unsafe::UnsafeText ToLowerAscii(::by_ref<::Unity::Collections::LowLevel::Unsafe::UnsafeText> fs,
                                                                                 ::Unity::Collections::AllocatorManager_AllocatorHandle allocator);
 
   /// [Extension]
-  /// @brief Method ToLowerAscii, addr 0x691d920, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method ToLowerAscii, addr 0x6904b98, size 0x158, virtual false, abstract: false, final false
   static inline ::Unity::Collections::NativeText ToLowerAscii(::by_ref<::Unity::Collections::NativeText> fs, ::Unity::Collections::AllocatorManager_AllocatorHandle allocator);
 
   /// [Extension]
@@ -778,12 +778,12 @@ public:
   static inline T ToLowerAscii(::by_ref<T> fs);
 
   /// [Extension]
-  /// @brief Method ToUpperAscii, addr 0x691da78, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method ToUpperAscii, addr 0x6904cf0, size 0x148, virtual false, abstract: false, final false
   static inline ::Unity::Collections::LowLevel::Unsafe::UnsafeText ToUpperAscii(::by_ref<::Unity::Collections::LowLevel::Unsafe::UnsafeText> fs,
                                                                                 ::Unity::Collections::AllocatorManager_AllocatorHandle allocator);
 
   /// [Extension]
-  /// @brief Method ToUpperAscii, addr 0x691dbc0, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method ToUpperAscii, addr 0x6904e38, size 0x15c, virtual false, abstract: false, final false
   static inline ::Unity::Collections::NativeText ToUpperAscii(::by_ref<::Unity::Collections::NativeText> fs, ::Unity::Collections::AllocatorManager_AllocatorHandle allocator);
 
   /// [Extension]
@@ -795,22 +795,22 @@ public:
   static inline T ToUpperAscii(::by_ref<T> fs);
 
   /// [Extension]
-  /// @brief Method Trim, addr 0x691d154, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method Trim, addr 0x69043cc, size 0x188, virtual false, abstract: false, final false
   static inline ::Unity::Collections::LowLevel::Unsafe::UnsafeText Trim(::by_ref<::Unity::Collections::LowLevel::Unsafe::UnsafeText> fs,
                                                                         ::Unity::Collections::AllocatorManager_AllocatorHandle allocator);
 
   /// [Extension]
-  /// @brief Method Trim, addr 0x691d488, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method Trim, addr 0x6904700, size 0x198, virtual false, abstract: false, final false
   static inline ::Unity::Collections::LowLevel::Unsafe::UnsafeText Trim(::by_ref<::Unity::Collections::LowLevel::Unsafe::UnsafeText> fs,
                                                                         ::Unity::Collections::AllocatorManager_AllocatorHandle allocator,
                                                                         ::System::ReadOnlySpan_1<::Unity::Collections::Unicode_Rune> trimRunes);
 
   /// [Extension]
-  /// @brief Method Trim, addr 0x691d2dc, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method Trim, addr 0x6904554, size 0x1ac, virtual false, abstract: false, final false
   static inline ::Unity::Collections::NativeText Trim(::by_ref<::Unity::Collections::NativeText> fs, ::Unity::Collections::AllocatorManager_AllocatorHandle allocator);
 
   /// [Extension]
-  /// @brief Method Trim, addr 0x691d620, size 0x1bc, virtual false, abstract: false, final false
+  /// @brief Method Trim, addr 0x6904898, size 0x1bc, virtual false, abstract: false, final false
   static inline ::Unity::Collections::NativeText Trim(::by_ref<::Unity::Collections::NativeText> fs, ::Unity::Collections::AllocatorManager_AllocatorHandle allocator,
                                                       ::System::ReadOnlySpan_1<::Unity::Collections::Unicode_Rune> trimRunes);
 
@@ -831,22 +831,22 @@ public:
   static inline T Trim(::by_ref<T> fs, ::System::ReadOnlySpan_1<::Unity::Collections::Unicode_Rune> trimRunes);
 
   /// [Extension]
-  /// @brief Method TrimEnd, addr 0x691cdfc, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method TrimEnd, addr 0x6904074, size 0xc4, virtual false, abstract: false, final false
   static inline ::Unity::Collections::LowLevel::Unsafe::UnsafeText TrimEnd(::by_ref<::Unity::Collections::LowLevel::Unsafe::UnsafeText> fs,
                                                                            ::Unity::Collections::AllocatorManager_AllocatorHandle allocator);
 
   /// [Extension]
-  /// @brief Method TrimEnd, addr 0x691cf90, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method TrimEnd, addr 0x6904208, size 0xdc, virtual false, abstract: false, final false
   static inline ::Unity::Collections::LowLevel::Unsafe::UnsafeText TrimEnd(::by_ref<::Unity::Collections::LowLevel::Unsafe::UnsafeText> fs,
                                                                            ::Unity::Collections::AllocatorManager_AllocatorHandle allocator,
                                                                            ::System::ReadOnlySpan_1<::Unity::Collections::Unicode_Rune> trimRunes);
 
   /// [Extension]
-  /// @brief Method TrimEnd, addr 0x691cec0, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method TrimEnd, addr 0x6904138, size 0xd0, virtual false, abstract: false, final false
   static inline ::Unity::Collections::NativeText TrimEnd(::by_ref<::Unity::Collections::NativeText> fs, ::Unity::Collections::AllocatorManager_AllocatorHandle allocator);
 
   /// [Extension]
-  /// @brief Method TrimEnd, addr 0x691d06c, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method TrimEnd, addr 0x69042e4, size 0xe8, virtual false, abstract: false, final false
   static inline ::Unity::Collections::NativeText TrimEnd(::by_ref<::Unity::Collections::NativeText> fs, ::Unity::Collections::AllocatorManager_AllocatorHandle allocator,
                                                          ::System::ReadOnlySpan_1<::Unity::Collections::Unicode_Rune> trimRunes);
 
@@ -883,22 +883,22 @@ public:
   static inline int32_t TrimEndIndex(::by_ref<T> fs, ::System::ReadOnlySpan_1<::Unity::Collections::Unicode_Rune> trimRunes);
 
   /// [Extension]
-  /// @brief Method TrimStart, addr 0x691c914, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method TrimStart, addr 0x6903b8c, size 0x128, virtual false, abstract: false, final false
   static inline ::Unity::Collections::LowLevel::Unsafe::UnsafeText TrimStart(::by_ref<::Unity::Collections::LowLevel::Unsafe::UnsafeText> fs,
                                                                              ::Unity::Collections::AllocatorManager_AllocatorHandle allocator);
 
   /// [Extension]
-  /// @brief Method TrimStart, addr 0x691cb78, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method TrimStart, addr 0x6903df0, size 0x138, virtual false, abstract: false, final false
   static inline ::Unity::Collections::LowLevel::Unsafe::UnsafeText TrimStart(::by_ref<::Unity::Collections::LowLevel::Unsafe::UnsafeText> fs,
                                                                              ::Unity::Collections::AllocatorManager_AllocatorHandle allocator,
                                                                              ::System::ReadOnlySpan_1<::Unity::Collections::Unicode_Rune> trimRunes);
 
   /// [Extension]
-  /// @brief Method TrimStart, addr 0x691ca3c, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method TrimStart, addr 0x6903cb4, size 0x13c, virtual false, abstract: false, final false
   static inline ::Unity::Collections::NativeText TrimStart(::by_ref<::Unity::Collections::NativeText> fs, ::Unity::Collections::AllocatorManager_AllocatorHandle allocator);
 
   /// [Extension]
-  /// @brief Method TrimStart, addr 0x691ccb0, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method TrimStart, addr 0x6903f28, size 0x14c, virtual false, abstract: false, final false
   static inline ::Unity::Collections::NativeText TrimStart(::by_ref<::Unity::Collections::NativeText> fs, ::Unity::Collections::AllocatorManager_AllocatorHandle allocator,
                                                            ::System::ReadOnlySpan_1<::Unity::Collections::Unicode_Rune> trimRunes);
 
@@ -957,7 +957,7 @@ public:
   FixedStringMethods(FixedStringMethods const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15899 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15897 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

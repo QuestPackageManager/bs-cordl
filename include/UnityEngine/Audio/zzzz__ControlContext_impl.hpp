@@ -23,7 +23,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Audio::ControlHeader* (::UnityEngine::Audio::ControlContext::*)()>(&::UnityEngine::Audio::ControlContext::get_Header)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6ee8454;
+  constexpr static std::size_t addrs = 0x6ecf6cc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Audio::ControlContext>(), { "get_Header", {}, {} })));
@@ -35,7 +35,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Audio::ControlContext (*)()>(&::UnityEngine::Audio::ControlContext::get_builtIn)> {
   constexpr static std::size_t size = 0x60;
-  constexpr static std::size_t addrs = 0x6ee845c;
+  constexpr static std::size_t addrs = 0x6ecf6d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Audio::ControlContext>(), { "get_builtIn", {}, {} })));
@@ -47,7 +47,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Audio::ControlContext::*)(void*)>(&::UnityEngine::Audio::ControlContext::_ctor)> {
   constexpr static std::size_t size = 0x38;
-  constexpr static std::size_t addrs = 0x6ee84e4;
+  constexpr static std::size_t addrs = 0x6ecf75c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Audio::ControlContext>(), { ".ctor", {}, { ::i2c::type_of<void*>() } })));
@@ -59,7 +59,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::Audio::ControlContext::*)(::UnityEngine::Audio::ProcessorInstance)>(&::UnityEngine::Audio::ControlContext::Exists)> {
   constexpr static std::size_t size = 0x68;
-  constexpr static std::size_t addrs = 0x6ee858c;
+  constexpr static std::size_t addrs = 0x6ecf804;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -72,7 +72,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Audio::ControlContext::*)(::UnityEngine::Audio::GeneratorInstance)>(&::UnityEngine::Audio::ControlContext::Destroy)> {
   constexpr static std::size_t size = 0x2c;
-  constexpr static std::size_t addrs = 0x6ee8648;
+  constexpr static std::size_t addrs = 0x6ecf8c0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -85,7 +85,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Audio::ControlContext::*)(::UnityEngine::Audio::RootOutputInstance)>(&::UnityEngine::Audio::ControlContext::Destroy)> {
   constexpr static std::size_t size = 0x2c;
-  constexpr static std::size_t addrs = 0x6ee8720;
+  constexpr static std::size_t addrs = 0x6ecf998;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -99,7 +99,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Audio::GeneratorInstance_Configuration (::UnityEngine::Audio::ControlContext::*)(::UnityEngine::Audio::GeneratorInstance)>(
     &::UnityEngine::Audio::ControlContext::GetConfiguration)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x6ee874c;
+  constexpr static std::size_t addrs = 0x6ecf9c4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -113,7 +113,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Audio::ControlContext::*)(::UnityEngine::Audio::GeneratorInstance, ::by_ref<::UnityEngine::Audio::AudioFormat const>)>(
     &::UnityEngine::Audio::ControlContext::Configure)> {
   constexpr static std::size_t size = 0x68;
-  constexpr static std::size_t addrs = 0x6ee8790;
+  constexpr static std::size_t addrs = 0x6ecfa08;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -128,7 +128,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::Audio::ControlContext::*)()>(&::UnityEngine::Audio::ControlContext::get_IsSystemWideReconfiguring)> {
   constexpr static std::size_t size = 0x3c;
-  constexpr static std::size_t addrs = 0x6ee8850;
+  constexpr static std::size_t addrs = 0x6ecfac8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Audio::ControlContext>(), { "get_IsSystemWideReconfiguring", {}, {} })));
@@ -140,7 +140,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Audio::ControlContext::*)(::UnityEngine::Audio::GeneratorInstance)>(&::UnityEngine::Audio::ControlContext::Update)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x6ee88c8;
+  constexpr static std::size_t addrs = 0x6ecfb40;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -153,7 +153,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::UnityEngine::Audio::ControlContext::WaitForBuiltInQueueFlush)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x6ee896c;
+  constexpr static std::size_t addrs = 0x6ecfbe4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Audio::ControlContext>(), { "WaitForBuiltInQueueFlush", {}, {} })));
@@ -166,7 +166,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Audio::ControlContext_Manual (*)(::by_ref<::UnityEngine::Audio::AudioFormat const>)>(
     &::UnityEngine::Audio::ControlContext::CreateManualControlContext)> {
   constexpr static std::size_t size = 0xc4;
-  constexpr static std::size_t addrs = 0x6ee89f4;
+  constexpr static std::size_t addrs = 0x6ecfc6c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -181,7 +181,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Audio::ProcessorInstance_AvailableData (::UnityEngine::Audio::ControlContext::*)(::Unity::Audio::Handle)>(
     &::UnityEngine::Audio::ControlContext::UnityEngine_Audio_ProcessorInstance_IContext_GetAvailableData)> {
   constexpr static std::size_t size = 0xc0;
-  constexpr static std::size_t addrs = 0x6ee8b38;
+  constexpr static std::size_t addrs = 0x6ecfdb0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -196,7 +196,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::Audio::ControlContext::*)(::Unity::Audio::Handle, void*, int32_t, int32_t, int64_t)>(
     &::UnityEngine::Audio::ControlContext::UnityEngine_Audio_ProcessorInstance_IContext_SendData)> {
   constexpr static std::size_t size = 0x84;
-  constexpr static std::size_t addrs = 0x6ee8c6c;
+  constexpr static std::size_t addrs = 0x6ecfee4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -214,7 +214,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Audio::ControlContext::*)(::UnityEngine::Audio::ProcessorInstance)>(
     &::UnityEngine::Audio::ControlContext::DestroyProcessor)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x6ee8674;
+  constexpr static std::size_t addrs = 0x6ecf8ec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -227,7 +227,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::by_ref<::UnityEngine::Audio::ControlHeader>)>(&::UnityEngine::Audio::ControlContext::CleanupHeader)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x6ee8dcc;
+  constexpr static std::size_t addrs = 0x6ed0044;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -241,7 +241,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void* (*)()>(&::UnityEngine::Audio::ControlContext::InternalGetBuiltInControlHeader)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x6ee84bc;
+  constexpr static std::size_t addrs = 0x6ecf734;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Audio::ControlContext>(), { "InternalGetBuiltInControlHeader", {}, {} })));
@@ -253,7 +253,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(void*)>(&::UnityEngine::Audio::ControlContext::InternalWaitForQueueFlush)> {
   constexpr static std::size_t size = 0x3c;
-  constexpr static std::size_t addrs = 0x6ee89b8;
+  constexpr static std::size_t addrs = 0x6ecfc30;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -266,7 +266,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void* (*)()>(&::UnityEngine::Audio::ControlContext::InternalCreateControlContext)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x6ee8ab8;
+  constexpr static std::size_t addrs = 0x6ecfd30;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Audio::ControlContext>(), { "InternalCreateControlContext", {}, {} })));
@@ -278,7 +278,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(void*)>(&::UnityEngine::Audio::ControlContext::InternalDestroyControlContext)> {
   constexpr static std::size_t size = 0x3c;
-  constexpr static std::size_t addrs = 0x6ee8df4;
+  constexpr static std::size_t addrs = 0x6ed006c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -291,7 +291,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(void*, uint64_t, void*)>(&::UnityEngine::Audio::ControlContext::InternalBeginManualMixFromControlContext)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x6ee8e30;
+  constexpr static std::size_t addrs = 0x6ed00a8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -305,7 +305,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(void*, ::System::Span_1<float_t>)>(&::UnityEngine::Audio::ControlContext::InternalEndMixManualControlContext)> {
   constexpr static std::size_t size = 0xa8;
-  constexpr static std::size_t addrs = 0x6ee8e84;
+  constexpr static std::size_t addrs = 0x6ed00fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -319,7 +319,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(void*)>(&::UnityEngine::Audio::ControlContext::InternalUpdateManualControlContext)> {
   constexpr static std::size_t size = 0x3c;
-  constexpr static std::size_t addrs = 0x6ee8f70;
+  constexpr static std::size_t addrs = 0x6ed01e8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -332,7 +332,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(void*, ::UnityEngine::AudioConfiguration)>(&::UnityEngine::Audio::ControlContext::InternalSetConfigurationManualControlContext)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x6ee8ae0;
+  constexpr static std::size_t addrs = 0x6ecfd58;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -347,7 +347,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Audio::ProcessorInstance_AvailableData (::UnityEngine::Audio::ControlContext::*)(::UnityEngine::Audio::ProcessorInstance)>(
     &::UnityEngine::Audio::ControlContext::GetAvailableData)> {
   constexpr static std::size_t size = 0x38;
-  constexpr static std::size_t addrs = 0x6ee8ff0;
+  constexpr static std::size_t addrs = 0x6ed0268;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -361,7 +361,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(void*, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper>)>(
     &::UnityEngine::Audio::ControlContext::InternalEndMixManualControlContext_Injected)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x6ee8f2c;
+  constexpr static std::size_t addrs = 0x6ed01a4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -377,7 +377,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(void*, ::by_ref<::UnityEngine::AudioConfiguration const>)>(
     &::UnityEngine::Audio::ControlContext::InternalSetConfigurationManualControlContext_Injected)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x6ee8fac;
+  constexpr static std::size_t addrs = 0x6ed0224;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -414,7 +414,7 @@ UnityEngine::Audio::ControlContext::AllocateGenerator(/* [IsReadOnly] */ ::by_re
                                                                                                   { ::i2c::type_of<::by_ref<TRealtime const>>(), ::i2c::type_of<::by_ref<TControl const>>(),
                                                                                                     ::i2c::type_of<::System::Nullable_1<::UnityEngine::Audio::AudioFormat>>(),
                                                                                                     ::i2c::type_of<::by_ref<::UnityEngine::Audio::ProcessorInstance_CreationParameters const>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TRealtime>(), ::i2c::class_of<TControl>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TRealtime>(), ::i2c::class_of<TControl>() }));
   return ::cordl_internals::RunMethodRethrow<::UnityEngine::Audio::GeneratorInstance>(*this, ___internal_method, realtimeState, controlState, nestedFormat, creationParameters);
 }
 template <typename TRealtime, typename TControl>
@@ -430,7 +430,7 @@ UnityEngine::Audio::ControlContext::AllocateRootOutput(/* [IsReadOnly] */ ::by_r
                                                                                                   { ::i2c::class_of<TRealtime>(), ::i2c::class_of<TControl>() },
                                                                                                   { ::i2c::type_of<::by_ref<TRealtime const>>(), ::i2c::type_of<::by_ref<TControl const>>(),
                                                                                                     ::i2c::type_of<::by_ref<::UnityEngine::Audio::ProcessorInstance_CreationParameters const>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TRealtime>(), ::i2c::class_of<TControl>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TRealtime>(), ::i2c::class_of<TControl>() }));
   return ::cordl_internals::RunMethodRethrow<::UnityEngine::Audio::RootOutputInstance>(*this, ___internal_method, realtimeState, controlState, creationParameters);
 }
 template <typename TRealtime, typename TControl>
@@ -441,7 +441,7 @@ inline bool UnityEngine::Audio::ControlContext::IsGenerator(::UnityEngine::Audio
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Audio::ControlContext>(),
                                               { "IsGenerator", { ::i2c::class_of<TRealtime>(), ::i2c::class_of<TControl>() }, { ::i2c::type_of<::UnityEngine::Audio::ProcessorInstance>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TRealtime>(), ::i2c::class_of<TControl>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TRealtime>(), ::i2c::class_of<TControl>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(*this, ___internal_method, processorInstance);
 }
 template <typename TRealtime, typename TControl>
@@ -452,7 +452,7 @@ inline bool UnityEngine::Audio::ControlContext::IsRootOutput(::UnityEngine::Audi
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Audio::ControlContext>(),
                                               { "IsRootOutput", { ::i2c::class_of<TRealtime>(), ::i2c::class_of<TControl>() }, { ::i2c::type_of<::UnityEngine::Audio::ProcessorInstance>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TRealtime>(), ::i2c::class_of<TControl>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TRealtime>(), ::i2c::class_of<TControl>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(*this, ___internal_method, processorInstance);
 }
 inline bool UnityEngine::Audio::ControlContext::Exists(::UnityEngine::Audio::ProcessorInstance processorInstance) {
@@ -466,7 +466,7 @@ inline ::UnityEngine::Audio::ProcessorInstance_Response UnityEngine::Audio::Cont
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Audio::ControlContext>(),
                                                            { "SendMessage", { ::i2c::class_of<T>() }, { ::i2c::type_of<::UnityEngine::Audio::ProcessorInstance>(), ::i2c::type_of<::by_ref<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::UnityEngine::Audio::ProcessorInstance_Response>(*this, ___internal_method, processorInstance, message);
 }
 template <typename T>
@@ -475,7 +475,7 @@ inline ::UnityEngine::Audio::ProcessorInstance_Response UnityEngine::Audio::Cont
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Audio::ControlContext>(),
                                                            { "SendManagedMessage", { ::i2c::class_of<T>() }, { ::i2c::type_of<::UnityEngine::Audio::ProcessorInstance>(), ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::UnityEngine::Audio::ProcessorInstance_Response>(*this, ___internal_method, processorInstance, message);
 }
 inline void UnityEngine::Audio::ControlContext::Destroy(::UnityEngine::Audio::GeneratorInstance generatorInstance) {
@@ -596,7 +596,7 @@ inline void UnityEngine::Audio::ControlContext::SendData(::UnityEngine::Audio::P
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Audio::ControlContext>(),
                                               { "SendData", { ::i2c::class_of<T>() }, { ::i2c::type_of<::UnityEngine::Audio::ProcessorInstance>(), ::i2c::type_of<::by_ref<T const>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method, processorInstance, data);
 }
 inline void UnityEngine::Audio::ControlContext::InternalEndMixManualControlContext_Injected(void* header, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> data) {
@@ -635,7 +635,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Audio::ControlContext (::UnityEngine::Audio::ControlContext_Manual::*)()>(
     &::UnityEngine::Audio::ControlContext_Manual::get_context)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6ee9028;
+  constexpr static std::size_t addrs = 0x6ed02a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Audio::ControlContext_Manual>(), { "get_context", {}, {} })));
@@ -648,7 +648,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Nullable_1<::UnityEngine::Audio::RealtimeContext> (::UnityEngine::Audio::ControlContext_Manual::*)(uint64_t)>(
     &::UnityEngine::Audio::ControlContext_Manual::BeginMix)> {
   constexpr static std::size_t size = 0x118;
-  constexpr static std::size_t addrs = 0x6ee903c;
+  constexpr static std::size_t addrs = 0x6ed02b4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -662,7 +662,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Audio::ControlContext_Manual::*)(::UnityEngine::Audio::ChannelBuffer)>(
     &::UnityEngine::Audio::ControlContext_Manual::EndMix)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x6ee9154;
+  constexpr static std::size_t addrs = 0x6ed03cc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -675,7 +675,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Audio::ControlContext_Manual::*)()>(&::UnityEngine::Audio::ControlContext_Manual::Update)> {
   constexpr static std::size_t size = 0x3c;
-  constexpr static std::size_t addrs = 0x6ee9164;
+  constexpr static std::size_t addrs = 0x6ed03dc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Audio::ControlContext_Manual>(), { "Update", {}, {} })));
@@ -688,7 +688,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Audio::ControlContext_Manual::*)(::by_ref<::UnityEngine::Audio::AudioFormat const>)>(
     &::UnityEngine::Audio::ControlContext_Manual::SetConfiguration)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x6ee91a0;
+  constexpr static std::size_t addrs = 0x6ed0418;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Audio::ControlContext_Manual>(),
@@ -701,7 +701,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Audio::ControlContext_Manual::*)()>(&::UnityEngine::Audio::ControlContext_Manual::Dispose)> {
   constexpr static std::size_t size = 0x48;
-  constexpr static std::size_t addrs = 0x6ee91fc;
+  constexpr static std::size_t addrs = 0x6ed0474;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Audio::ControlContext_Manual>(), { "Dispose", {}, {} })));
@@ -714,7 +714,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Audio::ControlContext_Manual::*)(::by_ref<::UnityEngine::Audio::ControlContext const>)>(
     &::UnityEngine::Audio::ControlContext_Manual::_ctor)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6ee8b24;
+  constexpr static std::size_t addrs = 0x6ecfd9c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

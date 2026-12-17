@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Zenject/KeyedFactoryBase_2.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(KeyedFactoryBase_2)
 namespace ModestTree::Util {
 template <typename T1, typename T2> class ValuePair_2;
@@ -121,7 +121,7 @@ public:
   KeyedFactoryBase_2___c(KeyedFactoryBase_2___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15371 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15369 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -255,7 +255,7 @@ public:
   KeyedFactoryBase_2(KeyedFactoryBase_2 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15372 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15370 };
 
   /// [Inject]
   /// @brief Field _container, offset: 0x10, size: 0x8, def value: None

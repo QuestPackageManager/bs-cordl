@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/XmlDataNode.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Serialization/zzzz__DataNode_1_def.hpp"
@@ -49,7 +49,7 @@ public:
   /// @brief Field xmlChildNodes, offset 0x58, size 0x8
   __declspec(property(get = __cordl_internal_get_xmlChildNodes, put = __cordl_internal_set_xmlChildNodes)) ::System::Collections::Generic::IList_1<::System::Xml::XmlNode*>* xmlChildNodes;
 
-  /// @brief Method Clear, addr 0x65b3f40, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method Clear, addr 0x659b1b8, size 0x4c, virtual true, abstract: false, final false
   inline void Clear();
 
   static inline ::System::Runtime::Serialization::XmlDataNode* New_ctor();
@@ -72,25 +72,25 @@ public:
 
   constexpr void __cordl_internal_set_xmlChildNodes(::System::Collections::Generic::IList_1<::System::Xml::XmlNode*>* value);
 
-  /// @brief Method .ctor, addr 0x65b3d94, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x659b00c, size 0x80, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_OwnerDocument, addr 0x65b3f30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_OwnerDocument, addr 0x659b1a8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlDocument* get_OwnerDocument();
 
-  /// @brief Method get_XmlAttributes, addr 0x65b3f10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_XmlAttributes, addr 0x659b188, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IList_1<::System::Xml::XmlAttribute*>* get_XmlAttributes();
 
-  /// @brief Method get_XmlChildNodes, addr 0x65b3f20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_XmlChildNodes, addr 0x659b198, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IList_1<::System::Xml::XmlNode*>* get_XmlChildNodes();
 
-  /// @brief Method set_OwnerDocument, addr 0x65b3f38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_OwnerDocument, addr 0x659b1b0, size 0x8, virtual false, abstract: false, final false
   inline void set_OwnerDocument(::System::Xml::XmlDocument* value);
 
-  /// @brief Method set_XmlAttributes, addr 0x65b3f18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_XmlAttributes, addr 0x659b190, size 0x8, virtual false, abstract: false, final false
   inline void set_XmlAttributes(::System::Collections::Generic::IList_1<::System::Xml::XmlAttribute*>* value);
 
-  /// @brief Method set_XmlChildNodes, addr 0x65b3f28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_XmlChildNodes, addr 0x659b1a0, size 0x8, virtual false, abstract: false, final false
   inline void set_XmlChildNodes(::System::Collections::Generic::IList_1<::System::Xml::XmlNode*>* value);
 
 protected:
@@ -108,7 +108,7 @@ public:
   XmlDataNode(XmlDataNode const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16458 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16456 };
 
   /// @brief Field xmlAttributes, offset: 0x50, size: 0x8, def value: None
   ::System::Collections::Generic::IList_1<::System::Xml::XmlAttribute*>* ___xmlAttributes;

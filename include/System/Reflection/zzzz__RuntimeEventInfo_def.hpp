@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Reflection/RuntimeEventInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Reflection/zzzz__EventInfo_def.hpp"
 #include "System/zzzz__IntPtr_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RuntimeEventInfo)
 namespace System::Reflection {
@@ -79,42 +79,42 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*() noexcept;
 
-  /// @brief Method GetAddMethod, addr 0x5fe0808, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method GetAddMethod, addr 0x5fc7a74, size 0x68, virtual true, abstract: false, final false
   inline ::System::Reflection::MethodInfo* GetAddMethod(bool nonPublic);
 
-  /// @brief Method GetBindingFlags, addr 0x5fe0508, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method GetBindingFlags, addr 0x5fc7774, size 0x154, virtual false, abstract: false, final false
   inline ::System::Reflection::BindingFlags GetBindingFlags();
 
-  /// @brief Method GetCustomAttributes, addr 0x5fe0b38, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method GetCustomAttributes, addr 0x5fc7da4, size 0x74, virtual true, abstract: false, final false
   inline ::ArrayW<::System::Object*> GetCustomAttributes(::System::Type* attributeType, bool inherit);
 
-  /// @brief Method GetCustomAttributes, addr 0x5fe0acc, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method GetCustomAttributes, addr 0x5fc7d38, size 0x6c, virtual true, abstract: false, final false
   inline ::ArrayW<::System::Object*> GetCustomAttributes(bool inherit);
 
-  /// @brief Method GetDeclaringTypeInternal, addr 0x5fe065c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method GetDeclaringTypeInternal, addr 0x5fc78c8, size 0x88, virtual false, abstract: false, final false
   inline ::System::RuntimeType* GetDeclaringTypeInternal();
 
-  /// @brief Method GetEventInfo, addr 0x5fe049c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetEventInfo, addr 0x5fc7708, size 0x3c, virtual false, abstract: false, final false
   static inline ::System::Reflection::MonoEventInfo GetEventInfo(::System::Reflection::RuntimeEventInfo* ev);
 
-  /// @brief Method GetObjectData, addr 0x5fe076c, size 0x9c, virtual true, abstract: false, final true
+  /// @brief Method GetObjectData, addr 0x5fc79d8, size 0x9c, virtual true, abstract: false, final true
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method GetRaiseMethod, addr 0x5fe0870, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method GetRaiseMethod, addr 0x5fc7adc, size 0x68, virtual true, abstract: false, final false
   inline ::System::Reflection::MethodInfo* GetRaiseMethod(bool nonPublic);
 
-  /// @brief Method GetRemoveMethod, addr 0x5fe08d8, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method GetRemoveMethod, addr 0x5fc7b44, size 0x68, virtual true, abstract: false, final false
   inline ::System::Reflection::MethodInfo* GetRemoveMethod(bool nonPublic);
 
-  /// @brief Method GetRuntimeModule, addr 0x5fe04dc, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method GetRuntimeModule, addr 0x5fc7748, size 0x28, virtual false, abstract: false, final false
   inline ::System::Reflection::RuntimeModule* GetRuntimeModule();
 
-  /// @brief Method IsDefined, addr 0x5fe0a58, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method IsDefined, addr 0x5fc7cc4, size 0x74, virtual true, abstract: false, final false
   inline bool IsDefined(::System::Type* attributeType, bool inherit);
 
   static inline ::System::Reflection::RuntimeEventInfo* New_ctor();
 
-  /// @brief Method ToString, addr 0x5fe09c4, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x5fc7c30, size 0x94, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::System::IntPtr const& __cordl_internal_get_handle() const;
@@ -129,34 +129,34 @@ public:
 
   constexpr void __cordl_internal_set_klass(::System::IntPtr value);
 
-  /// @brief Method .ctor, addr 0x5fe0bd4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fc7e40, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_BindingFlags, addr 0x5fe0504, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method get_BindingFlags, addr 0x5fc7770, size 0x4, virtual false, abstract: false, final false
   inline ::System::Reflection::BindingFlags get_BindingFlags();
 
-  /// @brief Method get_DeclaringType, addr 0x5fe0940, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method get_DeclaringType, addr 0x5fc7bac, size 0x2c, virtual true, abstract: false, final false
   inline ::System::Type* get_DeclaringType();
 
-  /// @brief Method get_MetadataToken, addr 0x5fe0bac, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method get_MetadataToken, addr 0x5fc7e18, size 0x14, virtual true, abstract: false, final false
   inline int32_t get_MetadataToken();
 
-  /// @brief Method get_Module, addr 0x5fe04d8, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method get_Module, addr 0x5fc7744, size 0x4, virtual true, abstract: false, final false
   inline ::System::Reflection::Module* get_Module();
 
-  /// @brief Method get_Name, addr 0x5fe0998, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x5fc7c04, size 0x2c, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ReflectedType, addr 0x5fe096c, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method get_ReflectedType, addr 0x5fc7bd8, size 0x2c, virtual true, abstract: false, final false
   inline ::System::Type* get_ReflectedType();
 
-  /// @brief Method get_ReflectedTypeInternal, addr 0x5fe06e4, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method get_ReflectedTypeInternal, addr 0x5fc7950, size 0x88, virtual false, abstract: false, final false
   inline ::System::RuntimeType* get_ReflectedTypeInternal();
 
-  /// @brief Method get_event_info, addr 0x5fe0498, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method get_event_info, addr 0x5fc7704, size 0x4, virtual false, abstract: false, final false
   static inline void get_event_info(::System::Reflection::RuntimeEventInfo* ev, ::by_ref<::System::Reflection::MonoEventInfo> info);
 
-  /// @brief Method get_metadata_token, addr 0x5fe0bc0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_metadata_token, addr 0x5fc7e2c, size 0x14, virtual false, abstract: false, final false
   static inline int32_t get_metadata_token(::System::Reflection::RuntimeEventInfo* monoEvent);
 
   /// @brief Convert to "::System::Runtime::Serialization::ISerializable"

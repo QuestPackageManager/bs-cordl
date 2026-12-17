@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRDebugInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(OVRDebugInfo)
@@ -110,57 +110,57 @@ public:
   /// @brief Field updateInterval, offset 0xb8, size 0x4
   __declspec(property(get = __cordl_internal_get_updateInterval, put = __cordl_internal_set_updateInterval)) float_t updateInterval;
 
-  /// @brief Method Awake, addr 0x6350730, size 0x200, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x633799c, size 0x200, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method ComponentComposition, addr 0x6351b00, size 0x354, virtual false, abstract: false, final false
+  /// @brief Method ComponentComposition, addr 0x6338d6c, size 0x354, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::GameObject> ComponentComposition(::UnityEngine::GameObject* GO);
 
-  /// @brief Method InitUIComponents, addr 0x6350a2c, size 0x3ac, virtual false, abstract: false, final false
+  /// @brief Method InitUIComponents, addr 0x6337c98, size 0x3ac, virtual false, abstract: false, final false
   inline void InitUIComponents();
 
   static inline ::GlobalNamespace::OVRDebugInfo* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x63510b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x6338320, size 0x8, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method RiftPresentGUI, addr 0x635196c, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method RiftPresentGUI, addr 0x6338bd8, size 0x194, virtual false, abstract: false, final false
   inline void RiftPresentGUI(::UnityEngine::GameObject* guiMainOBj);
 
-  /// @brief Method Update, addr 0x6350930, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x6337b9c, size 0xfc, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdateDeviceDetection, addr 0x6350dd8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method UpdateDeviceDetection, addr 0x6338044, size 0x54, virtual false, abstract: false, final false
   inline void UpdateDeviceDetection();
 
-  /// @brief Method UpdateEyeDepthOffset, addr 0x6351428, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method UpdateEyeDepthOffset, addr 0x6338694, size 0xd8, virtual false, abstract: false, final false
   inline void UpdateEyeDepthOffset();
 
-  /// @brief Method UpdateEyeHeightOffset, addr 0x6351350, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method UpdateEyeHeightOffset, addr 0x63385bc, size 0xd8, virtual false, abstract: false, final false
   inline void UpdateEyeHeightOffset();
 
-  /// @brief Method UpdateFOV, addr 0x6351500, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method UpdateFOV, addr 0x633876c, size 0x12c, virtual false, abstract: false, final false
   inline void UpdateFOV();
 
-  /// @brief Method UpdateFPS, addr 0x6351844, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method UpdateFPS, addr 0x6338ab0, size 0x128, virtual false, abstract: false, final false
   inline void UpdateFPS();
 
-  /// @brief Method UpdateIPD, addr 0x635126c, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method UpdateIPD, addr 0x63384d8, size 0xe4, virtual false, abstract: false, final false
   inline void UpdateIPD();
 
-  /// @brief Method UpdateLatencyValues, addr 0x6351840, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method UpdateLatencyValues, addr 0x6338aac, size 0x4, virtual false, abstract: false, final false
   inline void UpdateLatencyValues();
 
-  /// @brief Method UpdateResolutionEyeTexture, addr 0x635162c, size 0x214, virtual false, abstract: false, final false
+  /// @brief Method UpdateResolutionEyeTexture, addr 0x6338898, size 0x214, virtual false, abstract: false, final false
   inline void UpdateResolutionEyeTexture();
 
-  /// @brief Method UpdateStrings, addr 0x6350e64, size 0x250, virtual false, abstract: false, final false
+  /// @brief Method UpdateStrings, addr 0x63380d0, size 0x250, virtual false, abstract: false, final false
   inline void UpdateStrings();
 
-  /// @brief Method UpdateVariable, addr 0x6350e2c, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method UpdateVariable, addr 0x6338098, size 0x38, virtual false, abstract: false, final false
   inline void UpdateVariable();
 
-  /// @brief Method VariableObjectManager, addr 0x63510bc, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method VariableObjectManager, addr 0x6338328, size 0x1b0, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::GameObject> VariableObjectManager(::UnityEngine::GameObject* gameObject, ::StringW name, float_t posY, ::StringW str, int32_t fontSize);
 
   constexpr float_t const& __cordl_internal_get_accum() const;
@@ -331,7 +331,7 @@ public:
 
   constexpr void __cordl_internal_set_updateInterval(float_t value);
 
-  /// @brief Method .ctor, addr 0x6351e54, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63390c0, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -349,7 +349,7 @@ public:
   OVRDebugInfo(OVRDebugInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8005 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8003 };
 
   /// @brief Field debugUIManager, offset: 0x20, size: 0x8, def value: None
   ::UnityW<::UnityEngine::GameObject> ___debugUIManager;

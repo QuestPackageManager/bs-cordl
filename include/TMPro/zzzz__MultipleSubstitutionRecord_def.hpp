@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "TMPro/MultipleSubstitutionRecord.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(MultipleSubstitutionRecord)
@@ -25,16 +25,16 @@ public:
 
   __declspec(property(get = get_targetGlyphID, put = set_targetGlyphID)) uint32_t targetGlyphID;
 
-  /// @brief Method get_substituteGlyphIDs, addr 0x6d8d3a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_substituteGlyphIDs, addr 0x6d7461c, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<uint32_t> get_substituteGlyphIDs();
 
-  /// @brief Method get_targetGlyphID, addr 0x6d8d394, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_targetGlyphID, addr 0x6d7460c, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_targetGlyphID();
 
-  /// @brief Method set_substituteGlyphIDs, addr 0x6d8d3ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_substituteGlyphIDs, addr 0x6d74624, size 0x8, virtual false, abstract: false, final false
   inline void set_substituteGlyphIDs(::ArrayW<uint32_t> value);
 
-  /// @brief Method set_targetGlyphID, addr 0x6d8d39c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_targetGlyphID, addr 0x6d74614, size 0x8, virtual false, abstract: false, final false
   inline void set_targetGlyphID(uint32_t value);
 
   // Ctor Parameters []
@@ -46,7 +46,7 @@ public:
   constexpr MultipleSubstitutionRecord(uint32_t m_TargetGlyphID, ::ArrayW<uint32_t> m_SubstituteGlyphIDs) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16134 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16132 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

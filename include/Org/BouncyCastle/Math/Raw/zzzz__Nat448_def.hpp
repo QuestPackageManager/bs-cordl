@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Math/Raw/Nat448.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Nat448)
 namespace Org::BouncyCastle::Math {
@@ -24,36 +24,36 @@ namespace Org::BouncyCastle::Math::Raw {
 class CORDL_TYPE Nat448 : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method Copy64, addr 0x3814db0, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method Copy64, addr 0x37ff5c8, size 0x164, virtual false, abstract: false, final false
   static inline void Copy64(::ArrayW<uint64_t> x, int32_t xOff, ::ArrayW<uint64_t> z, int32_t zOff);
 
-  /// @brief Method Copy64, addr 0x3814cd4, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method Copy64, addr 0x37ff4ec, size 0xdc, virtual false, abstract: false, final false
   static inline void Copy64(::ArrayW<uint64_t> x, ::ArrayW<uint64_t> z);
 
-  /// @brief Method Create64, addr 0x3814f14, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method Create64, addr 0x37ff72c, size 0x48, virtual false, abstract: false, final false
   static inline ::ArrayW<uint64_t> Create64();
 
-  /// @brief Method CreateExt64, addr 0x3814f5c, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method CreateExt64, addr 0x37ff774, size 0x48, virtual false, abstract: false, final false
   static inline ::ArrayW<uint64_t> CreateExt64();
 
-  /// @brief Method Eq64, addr 0x3814fa4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Eq64, addr 0x37ff7bc, size 0x64, virtual false, abstract: false, final false
   static inline bool Eq64(::ArrayW<uint64_t> x, ::ArrayW<uint64_t> y);
 
-  /// @brief Method FromBigInteger64, addr 0x3815008, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method FromBigInteger64, addr 0x37ff820, size 0xc0, virtual false, abstract: false, final false
   static inline ::ArrayW<uint64_t> FromBigInteger64(::Org::BouncyCastle::Math::BigInteger* x);
 
-  /// @brief Method IsOne64, addr 0x38150c8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method IsOne64, addr 0x37ff8e0, size 0x68, virtual false, abstract: false, final false
   static inline bool IsOne64(::ArrayW<uint64_t> x);
 
-  /// @brief Method IsZero64, addr 0x3815130, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method IsZero64, addr 0x37ff948, size 0x50, virtual false, abstract: false, final false
   static inline bool IsZero64(::ArrayW<uint64_t> x);
 
   static inline ::Org::BouncyCastle::Math::Raw::Nat448* New_ctor();
 
-  /// @brief Method ToBigInteger64, addr 0x3815180, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method ToBigInteger64, addr 0x37ff998, size 0xf4, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Math::BigInteger* ToBigInteger64(::ArrayW<uint64_t> x);
 
-  /// @brief Method .ctor, addr 0x3815274, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37ffa8c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

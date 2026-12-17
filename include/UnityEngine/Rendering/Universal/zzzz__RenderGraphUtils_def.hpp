@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/RenderGraphUtils.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/Rendering/RenderGraphModule/zzzz__TextureHandle_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RenderGraphUtils)
 namespace UnityEngine::Rendering::RenderGraphModule {
@@ -79,7 +79,7 @@ public:
 
   constexpr void __cordl_internal_set_texture(::UnityEngine::Rendering::RenderGraphModule::TextureHandle value);
 
-  /// @brief Method .ctor, addr 0x6d4f3ec, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d36664, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -97,7 +97,7 @@ public:
   RenderGraphUtils_PassData(RenderGraphUtils_PassData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13288 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13286 };
 
   /// @brief Field texture, offset: 0x10, size: 0x10, def value: None
   ::UnityEngine::Rendering::RenderGraphModule::TextureHandle ___texture;
@@ -133,10 +133,10 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::RenderGraphUtils___c* New_ctor();
 
-  /// @brief Method <SetGlobalTexture>b__6_0, addr 0x6d4f448, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method <SetGlobalTexture>b__6_0, addr 0x6d366c0, size 0x4, virtual false, abstract: false, final false
   inline void _SetGlobalTexture_b__6_0(::UnityEngine::Rendering::Universal::RenderGraphUtils_PassData* data, ::UnityEngine::Rendering::RenderGraphModule::RasterGraphContext context);
 
-  /// @brief Method .ctor, addr 0x6d4f444, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d366bc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Rendering::Universal::RenderGraphUtils___c* getStaticF___9();
@@ -165,7 +165,7 @@ public:
   RenderGraphUtils___c(RenderGraphUtils___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13289 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13287 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -188,11 +188,11 @@ public:
   __declspec(property(get = getStaticF_s_SetGlobalTextureProfilingSampler,
                       put = setStaticF_s_SetGlobalTextureProfilingSampler)) ::UnityEngine::Rendering::ProfilingSampler* s_SetGlobalTextureProfilingSampler;
 
-  /// @brief Method SetGlobalTexture, addr 0x6d4eee4, size 0x474, virtual false, abstract: false, final false
+  /// @brief Method SetGlobalTexture, addr 0x6d3615c, size 0x474, virtual false, abstract: false, final false
   static inline void SetGlobalTexture(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* graph, int32_t nameId, ::UnityEngine::Rendering::RenderGraphModule::TextureHandle handle,
                                       ::StringW passName, /* [CallerFilePath] */ ::StringW file, /* [CallerLineNumber] */ int32_t line);
 
-  /// @brief Method UseDBufferIfValid, addr 0x6d4ecec, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method UseDBufferIfValid, addr 0x6d35f64, size 0x1f8, virtual false, abstract: false, final false
   static inline void UseDBufferIfValid(::UnityEngine::Rendering::RenderGraphModule::IRasterRenderGraphBuilder* builder, ::UnityEngine::Rendering::Universal::UniversalResourceData* resourceData);
 
   static inline ::UnityEngine::Rendering::ProfilingSampler* getStaticF_s_SetGlobalTextureProfilingSampler();
@@ -223,7 +223,7 @@ public:
   static constexpr int32_t LightTextureSize{ static_cast<int32_t>(0x4) };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13290 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13288 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

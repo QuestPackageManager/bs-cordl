@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Mono/Net/Security/MonoTlsStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/zzzz__WebExceptionStatus_def.hpp"
@@ -79,11 +79,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x64376e4, size 0x724, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x641e95c, size 0x724, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x6437e08, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x641f080, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -104,7 +104,7 @@ public:
                                               ::System::Net::Sockets::Socket* _socket_5__2, ::System::Runtime::CompilerServices::ConfiguredTaskAwaitable_ConfiguredTaskAwaiter __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11975 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11973 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x50 };
@@ -193,14 +193,14 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method CloseSslStream, addr 0x6437610, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method CloseSslStream, addr 0x641e888, size 0xd4, virtual false, abstract: false, final false
   inline void CloseSslStream();
 
   /// [AsyncStateMachine(typeof(Mono.Net.Security.MonoTlsStream::<CreateStream>d__18))]
-  /// @brief Method CreateStream, addr 0x6437514, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method CreateStream, addr 0x641e78c, size 0xf8, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<::System::IO::Stream*>* CreateStream(::System::Net::WebConnectionTunnel* tunnel, ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method Dispose, addr 0x643760c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x641e884, size 0x4, virtual true, abstract: false, final true
   inline void Dispose();
 
   static inline ::Mono::Net::Security::MonoTlsStream* New_ctor(::System::Net::HttpWebRequest* request, ::System::Net::Sockets::NetworkStream* networkStream);
@@ -253,24 +253,24 @@ public:
 
   constexpr void __cordl_internal_set_status(::System::Net::WebExceptionStatus value);
 
-  /// @brief Method .ctor, addr 0x6437368, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x641e5e0, size 0xfc, virtual false, abstract: false, final false
   inline void _ctor(::System::Net::HttpWebRequest* request, ::System::Net::Sockets::NetworkStream* networkStream);
 
   /// [CompilerGenerated]
-  /// @brief Method get_CertificateValidationFailed, addr 0x6437358, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CertificateValidationFailed, addr 0x641e5d0, size 0x8, virtual false, abstract: false, final false
   inline bool get_CertificateValidationFailed();
 
-  /// @brief Method get_ExceptionStatus, addr 0x6437350, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ExceptionStatus, addr 0x641e5c8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Net::WebExceptionStatus get_ExceptionStatus();
 
-  /// @brief Method get_Request, addr 0x6437348, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Request, addr 0x641e5c0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Net::HttpWebRequest* get_Request();
 
   /// @brief Convert to "::System::IDisposable"
   constexpr ::System::IDisposable* i___System__IDisposable() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_CertificateValidationFailed, addr 0x6437360, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CertificateValidationFailed, addr 0x641e5d8, size 0x8, virtual false, abstract: false, final false
   inline void set_CertificateValidationFailed(bool value);
 
 protected:
@@ -288,7 +288,7 @@ public:
   MonoTlsStream(MonoTlsStream const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11976 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11974 };
 
   /// @brief Field provider, offset: 0x10, size: 0x8, def value: None
   ::Mono::Net::Security::MobileTlsProvider* ___provider;

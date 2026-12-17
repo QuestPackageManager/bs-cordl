@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Bits.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -35,10 +35,10 @@ public:
   /// @brief Field MASK_1111111111111111, offset 0xffffffff, size 0x4
   __declspec(property(get = getStaticF_MASK_1111111111111111, put = setStaticF_MASK_1111111111111111)) uint32_t MASK_1111111111111111;
 
-  /// @brief Method Count, addr 0x6611548, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method Count, addr 0x65f87c0, size 0xa0, virtual false, abstract: false, final false
   static inline int32_t Count(uint32_t num);
 
-  /// @brief Method LeastPosition, addr 0x66115e8, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method LeastPosition, addr 0x65f8860, size 0x70, virtual false, abstract: false, final false
   static inline int32_t LeastPosition(uint32_t num);
 
   static inline uint32_t getStaticF_MASK_0000000011111111();
@@ -76,7 +76,7 @@ public:
   Bits(Bits const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11233 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11231 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Mono/Security/Protocol/Ntlm/NtlmSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Mono/Security/Protocol/Ntlm/zzzz__NtlmAuthLevel_def.hpp"
@@ -28,7 +28,7 @@ public:
 
   static inline ::Mono::Security::Protocol::Ntlm::NtlmAuthLevel getStaticF_defaultAuthLevel();
 
-  /// @brief Method get_DefaultAuthLevel, addr 0x5ef12a0, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_DefaultAuthLevel, addr 0x5ed850c, size 0x5c, virtual false, abstract: false, final false
   static inline ::Mono::Security::Protocol::Ntlm::NtlmAuthLevel get_DefaultAuthLevel();
 
   static inline void setStaticF_defaultAuthLevel(::Mono::Security::Protocol::Ntlm::NtlmAuthLevel value);
@@ -48,7 +48,7 @@ public:
   NtlmSettings(NtlmSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20035 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20033 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

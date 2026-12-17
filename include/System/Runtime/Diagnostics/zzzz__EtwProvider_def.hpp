@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Diagnostics/EtwProvider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Diagnostics/zzzz__DiagnosticsEventProvider_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(EtwProvider)
 namespace System::Runtime::Diagnostics {
 struct EventDescriptor;
@@ -42,21 +42,21 @@ public:
 
   static inline ::System::Runtime::Diagnostics::EtwProvider* New_ctor(::System::Guid id);
 
-  /// @brief Method OnControllerCommand, addr 0x65f5f88, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method OnControllerCommand, addr 0x65dd200, size 0x20, virtual true, abstract: false, final false
   inline void OnControllerCommand();
 
-  /// @brief Method SetEnd2EndActivityTracingEnabled, addr 0x65f5fa8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetEnd2EndActivityTracingEnabled, addr 0x65dd220, size 0x8, virtual false, abstract: false, final false
   inline void SetEnd2EndActivityTracingEnabled(bool isEnd2EndActivityTracingEnabled);
 
-  /// @brief Method WriteEvent, addr 0x65ef004, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method WriteEvent, addr 0x65d627c, size 0xf8, virtual false, abstract: false, final false
   inline bool WriteEvent(::by_ref<::System::Runtime::Diagnostics::EventDescriptor> eventDescriptor, ::System::Runtime::Diagnostics::EventTraceActivity* eventTraceActivity, ::StringW value1,
                          ::StringW value2);
 
-  /// @brief Method WriteEvent, addr 0x65eeec4, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method WriteEvent, addr 0x65d613c, size 0x140, virtual false, abstract: false, final false
   inline bool WriteEvent(::by_ref<::System::Runtime::Diagnostics::EventDescriptor> eventDescriptor, ::System::Runtime::Diagnostics::EventTraceActivity* eventTraceActivity, ::StringW value1,
                          ::StringW value2, ::StringW value3);
 
-  /// @brief Method WriteEvent, addr 0x65eed40, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method WriteEvent, addr 0x65d5fb8, size 0x184, virtual false, abstract: false, final false
   inline bool WriteEvent(::by_ref<::System::Runtime::Diagnostics::EventDescriptor> eventDescriptor, ::System::Runtime::Diagnostics::EventTraceActivity* eventTraceActivity, ::StringW value1,
                          ::StringW value2, ::StringW value3, ::StringW value4);
 
@@ -72,13 +72,13 @@ public:
 
   constexpr void __cordl_internal_set_invokeControllerCallback(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x65f3d5c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65dafd4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::System::Guid id);
 
-  /// @brief Method get_ControllerCallBack, addr 0x65f5f78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ControllerCallBack, addr 0x65dd1f0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Action* get_ControllerCallBack();
 
-  /// @brief Method set_ControllerCallBack, addr 0x65f5f80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ControllerCallBack, addr 0x65dd1f8, size 0x8, virtual false, abstract: false, final false
   inline void set_ControllerCallBack(::System::Action* value);
 
 protected:
@@ -96,7 +96,7 @@ public:
   EtwProvider(EtwProvider const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22106 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22022 };
 
   /// @brief Field invokeControllerCallback, offset: 0x50, size: 0x8, def value: None
   ::System::Action* ___invokeControllerCallback;

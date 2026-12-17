@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/GameLoader.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__AsyncVoidMethodBuilder_def.hpp"
@@ -9,7 +9,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/ResourceManagement/AsyncOperations/zzzz__AsyncOperationHandle_1_def.hpp"
 #include "UnityEngine/ResourceManagement/ResourceProviders/zzzz__SceneInstance_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(GameLoader)
@@ -70,13 +70,13 @@ public:
 
   static inline ::GlobalNamespace::GameLoader___c* New_ctor();
 
-  /// @brief Method <PrewarmSlowFirstCallsInBackground>b__5_0, addr 0x3a28f9c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method <PrewarmSlowFirstCallsInBackground>b__5_0, addr 0x3a1376c, size 0x54, virtual false, abstract: false, final false
   inline ::System::DateTime _PrewarmSlowFirstCallsInBackground_b__5_0();
 
-  /// @brief Method <PrewarmSlowFirstCallsInBackground>b__5_1, addr 0x3a28ff0, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method <PrewarmSlowFirstCallsInBackground>b__5_1, addr 0x3a137c0, size 0x88, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::Dictionary_2<::StringW, int32_t>* _PrewarmSlowFirstCallsInBackground_b__5_1();
 
-  /// @brief Method .ctor, addr 0x3a28f98, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a13768, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::GameLoader___c* getStaticF___9();
@@ -106,7 +106,7 @@ public:
   GameLoader___c(GameLoader___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21829 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21743 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -126,11 +126,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x3a29078, size 0x450, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x3a13848, size 0x450, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x3a294c8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x3a13c98, size 0x8, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -151,7 +151,7 @@ public:
                                    ::System::Runtime::CompilerServices::TaskAwaiter_1<::UnityEngine::ResourceManagement::ResourceProviders::SceneInstance> __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21830 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21744 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x50 };
@@ -207,20 +207,20 @@ public:
                           __cordl_internal_set__handle)) ::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle_1<::UnityEngine::ResourceManagement::ResourceProviders::SceneInstance>
       _handle;
 
-  /// @brief Method Awake, addr 0x3a28ad4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x3a132a4, size 0x64, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method HandleSceneContextPostInstall, addr 0x3a28dc0, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method HandleSceneContextPostInstall, addr 0x3a13590, size 0x180, virtual false, abstract: false, final false
   inline void HandleSceneContextPostInstall();
 
   static inline ::GlobalNamespace::GameLoader* New_ctor();
 
   /// [RuntimeInitializeOnLoadMethod((UnityEngine.RuntimeInitializeLoadType)4)]
-  /// @brief Method PrewarmSlowFirstCallsInBackground, addr 0x3a28bdc, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method PrewarmSlowFirstCallsInBackground, addr 0x3a133ac, size 0x1e4, virtual false, abstract: false, final false
   static inline void PrewarmSlowFirstCallsInBackground();
 
   /// [AsyncStateMachine(typeof(GameLoader::<Start>d__4))]
-  /// @brief Method Start, addr 0x3a28b38, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x3a13308, size 0xa4, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::UnityW<::Zenject::SceneContext> const& __cordl_internal_get__context() const;
@@ -235,7 +235,7 @@ public:
 
   constexpr void __cordl_internal_set__handle(::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle_1<::UnityEngine::ResourceManagement::ResourceProviders::SceneInstance> value);
 
-  /// @brief Method .ctor, addr 0x3a28f40, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a13710, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -253,7 +253,7 @@ public:
   GameLoader(GameLoader const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21831 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21745 };
 
   /// @brief Field kInitSceneAssetLabel offset 0xffffffff size 0x8
   static constexpr ::ConstString kInitSceneAssetLabel{ u"AppInit" };

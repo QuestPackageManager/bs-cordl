@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SaberModelController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__SetSaberFakeGlowColor_def.hpp"
 #include "GlobalNamespace/zzzz__SetSaberGlowColor_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SaberModelController)
 namespace GlobalNamespace {
 class ColorManager;
@@ -61,10 +61,10 @@ public:
   /// @brief Field _setSaberGlowColors, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get__setSaberGlowColors, put = __cordl_internal_set__setSaberGlowColors)) ::ArrayW<::UnityW<::GlobalNamespace::SetSaberGlowColor>> _setSaberGlowColors;
 
-  /// @brief Method Init, addr 0x5e4995c, size 0x248, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5e30acc, size 0x248, virtual false, abstract: false, final false
   inline void Init(::UnityEngine::Transform* parent, ::GlobalNamespace::Saber* saber, ::UnityEngine::Color trailTintColor, ::StringW modelName);
 
-  /// @brief Method InitColor, addr 0x5e49bc0, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method InitColor, addr 0x5e30d30, size 0x164, virtual false, abstract: false, final false
   inline void InitColor(::GlobalNamespace::SaberType saberType);
 
   static inline ::GlobalNamespace::SaberModelController* New_ctor();
@@ -99,7 +99,7 @@ public:
 
   constexpr void __cordl_internal_set__setSaberGlowColors(::ArrayW<::UnityW<::GlobalNamespace::SetSaberGlowColor>> value);
 
-  /// @brief Method .ctor, addr 0x5e49d3c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e30eac, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

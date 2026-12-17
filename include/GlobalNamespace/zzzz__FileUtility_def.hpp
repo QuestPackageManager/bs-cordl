@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/FileUtility.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(FileUtility)
 // Forward declare root types
 namespace GlobalNamespace {
@@ -20,7 +20,7 @@ namespace GlobalNamespace {
 class CORDL_TYPE FileUtility : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetPlatformPersistentDataPath, addr 0x35c4c60, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method GetPlatformPersistentDataPath, addr 0x35af478, size 0xdc, virtual false, abstract: false, final false
   static inline ::StringW GetPlatformPersistentDataPath(bool local);
 
 protected:
@@ -38,7 +38,7 @@ public:
   FileUtility(FileUtility const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24130 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24046 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "OSCE/Analytics/LoggerAnalyticsBatch.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -54,21 +54,21 @@ public:
   /// @brief Convert operator to "::OSCE::Networking::IPureCSharpPoolElement"
   constexpr operator ::OSCE::Networking::IPureCSharpPoolElement*() noexcept;
 
-  /// @brief Method AddEvent, addr 0x63933f4, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method AddEvent, addr 0x637a66c, size 0xb4, virtual false, abstract: false, final false
   inline void AddEvent(::OSCE::Analytics::BaseAnalyticsEvent* eventToSend);
 
-  /// @brief Method ApplyOtherBatch, addr 0x639484c, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method ApplyOtherBatch, addr 0x637bac4, size 0x140, virtual false, abstract: false, final false
   inline void ApplyOtherBatch(::OSCE::Analytics::LoggerAnalyticsBatch* otherBatch);
 
-  /// @brief Method ConvertEvents, addr 0x63938dc, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method ConvertEvents, addr 0x637ab54, size 0x160, virtual false, abstract: false, final false
   inline void ConvertEvents();
 
   static inline ::OSCE::Analytics::LoggerAnalyticsBatch* New_ctor();
 
-  /// @brief Method OnBatchFailed, addr 0x6394428, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method OnBatchFailed, addr 0x637b6a0, size 0x10, virtual false, abstract: false, final false
   inline void OnBatchFailed();
 
-  /// @brief Method ReturnedToPool, addr 0x6395bac, size 0x118, virtual true, abstract: false, final true
+  /// @brief Method ReturnedToPool, addr 0x637ce24, size 0x118, virtual true, abstract: false, final true
   inline void ReturnedToPool();
 
   constexpr bool const& __cordl_internal_get__CreatedByPool_k__BackingField() const;
@@ -95,24 +95,24 @@ public:
 
   constexpr void __cordl_internal_set_logs(::System::Collections::Generic::List_1<::OSCE::Analytics::LoggerAnalyticsEvent>* value);
 
-  /// @brief Method .ctor, addr 0x6395cc4, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x637cf3c, size 0xbc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Count, addr 0x6394744, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_Count, addr 0x637b9bc, size 0x50, virtual false, abstract: false, final false
   inline int32_t get_Count();
 
   /// [CompilerGenerated]
-  /// @brief Method get_CreatedByPool, addr 0x6395b9c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_CreatedByPool, addr 0x637ce14, size 0x8, virtual true, abstract: false, final true
   inline bool get_CreatedByPool();
 
-  /// @brief Method get_FailedAttempts, addr 0x6395b94, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FailedAttempts, addr 0x637ce0c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_FailedAttempts();
 
   /// @brief Convert to "::OSCE::Networking::IPureCSharpPoolElement"
   constexpr ::OSCE::Networking::IPureCSharpPoolElement* i___OSCE__Networking__IPureCSharpPoolElement() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_CreatedByPool, addr 0x6395ba4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method set_CreatedByPool, addr 0x637ce1c, size 0x8, virtual true, abstract: false, final true
   inline void set_CreatedByPool(bool value);
 
 protected:
@@ -133,7 +133,7 @@ public:
   static constexpr int32_t FAILED_BATCH_RETRIES{ static_cast<int32_t>(0x3) };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22756 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22672 };
 
   /// @brief Field logs, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<::OSCE::Analytics::LoggerAnalyticsEvent>* ___logs;

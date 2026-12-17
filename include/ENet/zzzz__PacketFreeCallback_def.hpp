@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "ENet/PacketFreeCallback.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
@@ -34,18 +34,18 @@ namespace ENet {
 class CORDL_TYPE PacketFreeCallback : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x5ce0b4c, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x5cc876c, size 0x88, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(::ENet::Packet packet, ::System::AsyncCallback* callback, ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x5ce0bd4, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x5cc87f4, size 0xc, virtual true, abstract: false, final false
   inline void EndInvoke(::System::IAsyncResult* result);
 
-  /// @brief Method Invoke, addr 0x5ce0b38, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x5cc8758, size 0x14, virtual true, abstract: false, final false
   inline void Invoke(::ENet::Packet packet);
 
   static inline ::ENet::PacketFreeCallback* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x5ce0acc, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cc86ec, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -63,7 +63,7 @@ public:
   PacketFreeCallback(PacketFreeCallback const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22542 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22458 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

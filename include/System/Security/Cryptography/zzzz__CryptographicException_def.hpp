@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/CryptographicException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__SystemException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(CryptographicException)
 namespace System::Runtime::Serialization {
 class SerializationInfo;
@@ -41,19 +41,19 @@ public:
 
   static inline ::System::Security::Cryptography::CryptographicException* New_ctor(::StringW message, ::System::Exception* inner);
 
-  /// @brief Method .ctor, addr 0x5f4dd50, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f34fbc, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5f4ddb0, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f3501c, size 0xc4, virtual false, abstract: false, final false
   inline void _ctor(::StringW format, ::StringW insert);
 
-  /// @brief Method .ctor, addr 0x5f4de98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f35104, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x5f4dbc0, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f34e2c, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x5f4de74, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f350e0, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::System::Exception* inner);
 
 protected:

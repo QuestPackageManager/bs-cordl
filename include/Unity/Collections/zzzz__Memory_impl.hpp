@@ -8,7 +8,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::Unity::Collections::AllocatorManager_AllocatorHandle)>(&::Unity::Collections::Unmanaged_Memory_Array::IsCustom)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6929150;
+  constexpr static std::size_t addrs = 0x69103c8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::Unmanaged_Memory_Array>(),
@@ -22,7 +22,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void* (*)(void*, int64_t, int64_t, ::Unity::Collections::AllocatorManager_AllocatorHandle, int64_t, int32_t)>(
     &::Unity::Collections::Unmanaged_Memory_Array::CustomResize)> {
   constexpr static std::size_t size = 0xe4;
-  constexpr static std::size_t addrs = 0x692915c;
+  constexpr static std::size_t addrs = 0x69103d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -40,7 +40,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void* (*)(void*, int64_t, int64_t, ::Unity::Collections::AllocatorManager_AllocatorHandle, int64_t, int32_t)>(
     &::Unity::Collections::Unmanaged_Memory_Array::Resize)> {
   constexpr static std::size_t size = 0x150;
-  constexpr static std::size_t addrs = 0x6928fe0;
+  constexpr static std::size_t addrs = 0x6910258;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -86,7 +86,7 @@ inline T* Unity::Collections::Unmanaged_Memory_Array::Resize(T* oldPointer, int6
                                        { "Resize",
                                          { ::i2c::class_of<T>() },
                                          { ::i2c::type_of<T*>(), ::i2c::type_of<int64_t>(), ::i2c::type_of<int64_t>(), ::i2c::type_of<::Unity::Collections::AllocatorManager_AllocatorHandle>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T*>(nullptr, ___internal_method, oldPointer, oldCount, newCount, allocator);
 }
 template <typename T>
@@ -95,7 +95,7 @@ inline T* Unity::Collections::Unmanaged_Memory_Array::Allocate(int64_t count, ::
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::Unmanaged_Memory_Array>(),
                                               { "Allocate", { ::i2c::class_of<T>() }, { ::i2c::type_of<int64_t>(), ::i2c::type_of<::Unity::Collections::AllocatorManager_AllocatorHandle>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T*>(nullptr, ___internal_method, count, allocator);
 }
 template <typename T>
@@ -105,7 +105,7 @@ inline void Unity::Collections::Unmanaged_Memory_Array::Free(T* pointer, int64_t
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::Unity::Collections::Unmanaged_Memory_Array>(),
                           { "Free", { ::i2c::class_of<T>() }, { ::i2c::type_of<T*>(), ::i2c::type_of<int64_t>(), ::i2c::type_of<::Unity::Collections::AllocatorManager_AllocatorHandle>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, pointer, count, allocator);
 }
 // Ctor Parameters []
@@ -115,7 +115,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void* (*)(int64_t, int32_t, ::Unity::Collections::AllocatorManager_AllocatorHandle)>(&::Unity::Collections::Memory_Unmanaged::Allocate)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x6928fc4;
+  constexpr static std::size_t addrs = 0x691023c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -130,7 +130,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(void*, ::Unity::Collections::AllocatorManager_AllocatorHandle)>(&::Unity::Collections::Memory_Unmanaged::Free)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x6929130;
+  constexpr static std::size_t addrs = 0x69103a8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -157,7 +157,7 @@ inline T* Unity::Collections::Memory_Unmanaged::Allocate(::Unity::Collections::A
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::Memory_Unmanaged>(),
                                                            { "Allocate", { ::i2c::class_of<T>() }, { ::i2c::type_of<::Unity::Collections::AllocatorManager_AllocatorHandle>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T*>(nullptr, ___internal_method, allocator);
 }
 template <typename T>
@@ -166,7 +166,7 @@ inline void Unity::Collections::Memory_Unmanaged::Free(T* pointer, ::Unity::Coll
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::Memory_Unmanaged>(),
                                                            { "Free", { ::i2c::class_of<T>() }, { ::i2c::type_of<T*>(), ::i2c::type_of<::Unity::Collections::AllocatorManager_AllocatorHandle>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, pointer, allocator);
 }
 // Ctor Parameters []
@@ -177,7 +177,7 @@ inline void Unity::Collections::Memory_Array::Set(T* pointer, int64_t count, T t
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::Unity::Collections::Memory_Array>(), { "Set", { ::i2c::class_of<T>() }, { ::i2c::type_of<T*>(), ::i2c::type_of<int64_t>(), ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, pointer, count, t);
 }
 template <typename T>
@@ -185,7 +185,7 @@ template <typename T>
 inline void Unity::Collections::Memory_Array::Clear(T* pointer, int64_t count) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::Memory_Array>(), { "Clear", { ::i2c::class_of<T>() }, { ::i2c::type_of<T*>(), ::i2c::type_of<int64_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, pointer, count);
 }
 template <typename T>
@@ -194,7 +194,7 @@ inline void Unity::Collections::Memory_Array::Copy(T* dest, T* src, int64_t coun
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::Unity::Collections::Memory_Array>(), { "Copy", { ::i2c::class_of<T>() }, { ::i2c::type_of<T*>(), ::i2c::type_of<T*>(), ::i2c::type_of<int64_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, dest, src, count);
 }
 // Ctor Parameters []
@@ -204,7 +204,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(int64_t)>(&::Unity::Collections::Memory::CheckByteCountIsReasonable)> {
   constexpr static std::size_t size = 0xc0;
-  constexpr static std::size_t addrs = 0x6928f04;
+  constexpr static std::size_t addrs = 0x691017c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

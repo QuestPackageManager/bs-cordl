@@ -11,7 +11,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering::VrsLut* (*)()>(&::UnityEngine::Rendering::VrsLut::CreateDefault)> {
   constexpr static std::size_t size = 0x19c;
-  constexpr static std::size_t addrs = 0x6c2da60;
+  constexpr static std::size_t addrs = 0x6c14cd8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::VrsLut*>(), { "CreateDefault", {}, {} })));
@@ -24,7 +24,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Color (::UnityEngine::Rendering::VrsLut::*)(::UnityEngine::Rendering::ShadingRateFragmentSize)>(
     &::UnityEngine::Rendering::VrsLut::get_Item)> {
   constexpr static std::size_t size = 0x34;
-  constexpr static std::size_t addrs = 0x6c2dcb4;
+  constexpr static std::size_t addrs = 0x6c14f2c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -38,7 +38,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::VrsLut::*)(::UnityEngine::Rendering::ShadingRateFragmentSize, ::UnityEngine::Color)>(
     &::UnityEngine::Rendering::VrsLut::set_Item)> {
   constexpr static std::size_t size = 0x34;
-  constexpr static std::size_t addrs = 0x6c2dc80;
+  constexpr static std::size_t addrs = 0x6c14ef8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -52,7 +52,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::GraphicsBuffer* (::UnityEngine::Rendering::VrsLut::*)(bool)>(&::UnityEngine::Rendering::VrsLut::CreateBuffer)> {
   constexpr static std::size_t size = 0x414;
-  constexpr static std::size_t addrs = 0x6c2dce8;
+  constexpr static std::size_t addrs = 0x6c14f60;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::VrsLut*>(), { "CreateBuffer", {}, { ::i2c::type_of<bool>() } })));
@@ -65,7 +65,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint32_t (::UnityEngine::Rendering::VrsLut::*)(::UnityEngine::Rendering::ShadingRateFragmentSize)>(
     &::UnityEngine::Rendering::VrsLut::MapFragmentShadingRateToBinary)> {
   constexpr static std::size_t size = 0x24;
-  constexpr static std::size_t addrs = 0x6c2e0fc;
+  constexpr static std::size_t addrs = 0x6c15374;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -79,7 +79,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint32_t (::UnityEngine::Rendering::VrsLut::*)(uint32_t, uint32_t)>(&::UnityEngine::Rendering::VrsLut::EncodeShadingRate)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6c2e120;
+  constexpr static std::size_t addrs = 0x6c15398;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -92,7 +92,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::VrsLut::*)()>(&::UnityEngine::Rendering::VrsLut::_ctor)> {
   constexpr static std::size_t size = 0x84;
-  constexpr static std::size_t addrs = 0x6c2dbfc;
+  constexpr static std::size_t addrs = 0x6c14e74;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::VrsLut*>(), { ".ctor", {}, {} })));

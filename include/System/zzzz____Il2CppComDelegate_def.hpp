@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/__Il2CppComDelegate.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz____Il2CppComObject_def.hpp"
@@ -19,7 +19,7 @@ namespace System {
 class CORDL_TYPE __Il2CppComDelegate : public ::System::__Il2CppComObject {
 public:
   // Declarations
-  /// @brief Method Finalize, addr 0x73820a0, size 0xffffffffffffffff, virtual true, abstract: false, final false
+  /// @brief Method Finalize, addr 0x7369328, size 0xffffffffffffffff, virtual true, abstract: false, final false
   inline void Finalize();
 
 protected:
@@ -37,7 +37,7 @@ public:
   __Il2CppComDelegate(__Il2CppComDelegate const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24630 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24546 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

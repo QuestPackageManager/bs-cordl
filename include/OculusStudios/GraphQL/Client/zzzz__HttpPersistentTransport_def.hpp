@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "OculusStudios/GraphQL/Client/HttpPersistentTransport.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__AsyncTaskMethodBuilder_1_def.hpp"
@@ -10,8 +10,8 @@ CORDL_MODULE_INIT
 #include "System/Threading/zzzz__CancellationTokenRegistration_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "System/zzzz__TimeSpan_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(HttpPersistentTransport)
@@ -143,10 +143,10 @@ public:
 
   static inline ::OculusStudios::GraphQL::Client::HttpPersistentTransport___c* New_ctor();
 
-  /// @brief Method <ExecuteAsync>b__18_0, addr 0x637c5e4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method <ExecuteAsync>b__18_0, addr 0x6363850, size 0x4, virtual false, abstract: false, final false
   inline void _ExecuteAsync_b__18_0();
 
-  /// @brief Method .ctor, addr 0x637c5e0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x636384c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::OculusStudios::GraphQL::Client::HttpPersistentTransport___c* getStaticF___9();
@@ -172,7 +172,7 @@ public:
   HttpPersistentTransport___c(HttpPersistentTransport___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21128 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21126 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -199,7 +199,7 @@ public:
 
   constexpr void __cordl_internal_set_responseStream(::OculusStudios::GraphQL::Client::GraphQLResponseStream* value);
 
-  /// @brief Method .ctor, addr 0x637c5e8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6363854, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -217,7 +217,7 @@ public:
   HttpPersistentTransport___c__DisplayClass20_0(HttpPersistentTransport___c__DisplayClass20_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21129 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21127 };
 
   /// @brief Field responseStream, offset: 0x10, size: 0x8, def value: None
   ::OculusStudios::GraphQL::Client::GraphQLResponseStream* ___responseStream;
@@ -247,7 +247,7 @@ public:
 
   static inline ::OculusStudios::GraphQL::Client::HttpPersistentTransport___c__DisplayClass20_1* New_ctor();
 
-  /// @brief Method <ReadFromStream>b__0, addr 0x637c5f0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <ReadFromStream>b__0, addr 0x636385c, size 0x1c, virtual false, abstract: false, final false
   inline void _ReadFromStream_b__0();
 
   constexpr ::OculusStudios::GraphQL::Client::HttpPersistentTransport___c__DisplayClass20_0* const& __cordl_internal_get_CS$__8__locals1() const;
@@ -262,7 +262,7 @@ public:
 
   constexpr void __cordl_internal_set_reader(::System::IO::StreamReader* value);
 
-  /// @brief Method .ctor, addr 0x637c5ec, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6363858, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -280,7 +280,7 @@ public:
   HttpPersistentTransport___c__DisplayClass20_1(HttpPersistentTransport___c__DisplayClass20_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21130 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21128 };
 
   /// @brief Field reader, offset: 0x10, size: 0x8, def value: None
   ::System::IO::StreamReader* ___reader;
@@ -315,7 +315,7 @@ public:
 
   static inline ::OculusStudios::GraphQL::Client::HttpPersistentTransport___c__DisplayClass20_2* New_ctor();
 
-  /// @brief Method <ReadFromStream>b__1, addr 0x637c610, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method <ReadFromStream>b__1, addr 0x636387c, size 0x30, virtual false, abstract: false, final false
   inline void _ReadFromStream_b__1();
 
   constexpr ::OculusStudios::GraphQL::Client::HttpPersistentTransport___c__DisplayClass20_1* const& __cordl_internal_get_CS$__8__locals2() const;
@@ -330,7 +330,7 @@ public:
 
   constexpr void __cordl_internal_set_resp(::OculusStudios::GraphQL::Client::GraphQLResponse* value);
 
-  /// @brief Method .ctor, addr 0x637c60c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6363878, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -348,7 +348,7 @@ public:
   HttpPersistentTransport___c__DisplayClass20_2(HttpPersistentTransport___c__DisplayClass20_2 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21131 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21129 };
 
   /// @brief Field resp, offset: 0x10, size: 0x8, def value: None
   ::OculusStudios::GraphQL::Client::GraphQLResponse* ___resp;
@@ -377,11 +377,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x637c6fc, size 0x384, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x6363968, size 0x384, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x637cb68, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x6363dd4, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -406,7 +406,7 @@ public:
                                                         ::System::Runtime::CompilerServices::TaskAwaiter __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21132 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21130 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x48 };
@@ -463,11 +463,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x637cbe8, size 0x13e8, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x6363e54, size 0x13e8, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x637dfd8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x6365244, size 0x8, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -505,7 +505,7 @@ public:
       ::System::Runtime::CompilerServices::TaskAwaiter_1<int32_t> __u__4) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21133 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21131 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xd0 };
@@ -674,21 +674,21 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Dispose, addr 0x637c514, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6363780, size 0x4, virtual true, abstract: false, final true
   inline void Dispose();
 
   /// [AsyncStateMachine(typeof(OculusStudios.GraphQL.Client.HttpPersistentTransport::<ExecuteAsync>d__18))]
-  /// @brief Method ExecuteAsync, addr 0x637ba48, size 0xf4, virtual true, abstract: false, final true
+  /// @brief Method ExecuteAsync, addr 0x6362cb4, size 0xf4, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task_1<::OculusStudios::GraphQL::Client::GraphQLResponseStream*>*
   ExecuteAsync(::OculusStudios::GraphQL::Client::GraphQLRequest* graphQLRequest, ::OculusStudios::GraphQL::Client::MinimalMainThreadExecutor* MinimalMainThreadExecutor);
 
-  /// @brief Method GetHttpRequest, addr 0x637bb3c, size 0x910, virtual false, abstract: false, final false
+  /// @brief Method GetHttpRequest, addr 0x6362da8, size 0x910, virtual false, abstract: false, final false
   inline ::System::Net::Http::HttpRequestMessage* GetHttpRequest(::OculusStudios::GraphQL::Client::GraphQLRequest* graphQLRequest);
 
   static inline ::OculusStudios::GraphQL::Client::HttpPersistentTransport* New_ctor(::OculusStudios::GraphQL::ClientInterface::IGraphQLClientEvents* logger);
 
   /// [AsyncStateMachine(typeof(OculusStudios.GraphQL.Client.HttpPersistentTransport::<ReadFromStream>d__20))]
-  /// @brief Method ReadFromStream, addr 0x637c44c, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method ReadFromStream, addr 0x63636b8, size 0xc8, virtual false, abstract: false, final false
   inline void ReadFromStream(::OculusStudios::GraphQL::Client::GraphQLLiveQuery* liveQuery, ::OculusStudios::GraphQL::Client::GraphQLResponseStream* responseStream,
                              ::OculusStudios::GraphQL::Client::MinimalMainThreadExecutor* MinimalMainThreadExecutor);
 
@@ -722,7 +722,7 @@ public:
 
   constexpr void __cordl_internal_set_logger(::OculusStudios::GraphQL::ClientInterface::IGraphQLClientEvents* value);
 
-  /// @brief Method .ctor, addr 0x637b904, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6362b70, size 0xd4, virtual false, abstract: false, final false
   inline void _ctor(::OculusStudios::GraphQL::ClientInterface::IGraphQLClientEvents* logger);
 
   static inline int32_t getStaticF_HeartbeatCount();
@@ -730,14 +730,14 @@ public:
   static inline ::StringW getStaticF_HeartbeatInterval();
 
   /// [CompilerGenerated]
-  /// @brief Method get_AccessToken, addr 0x637b8dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AccessToken, addr 0x6362b48, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_AccessToken();
 
-  /// @brief Method get_CustomAppHeaders, addr 0x637b8ec, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method get_CustomAppHeaders, addr 0x6362b58, size 0xc, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IDictionary_2<::StringW, ::StringW>* get_CustomAppHeaders();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Endpoint, addr 0x637b8cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Endpoint, addr 0x6362b38, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Endpoint();
 
   /// @brief Convert to "::OculusStudios::GraphQL::Client::IGraphQLClientTransport"
@@ -751,14 +751,14 @@ public:
   static inline void setStaticF_HeartbeatInterval(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_AccessToken, addr 0x637b8e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_AccessToken, addr 0x6362b50, size 0x8, virtual false, abstract: false, final false
   inline void set_AccessToken(::StringW value);
 
-  /// @brief Method set_CustomAppHeaders, addr 0x637b8f8, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method set_CustomAppHeaders, addr 0x6362b64, size 0xc, virtual true, abstract: false, final true
   inline void set_CustomAppHeaders(::System::Collections::Generic::IDictionary_2<::StringW, ::StringW>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Endpoint, addr 0x637b8d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Endpoint, addr 0x6362b40, size 0x8, virtual false, abstract: false, final false
   inline void set_Endpoint(::StringW value);
 
 protected:
@@ -779,7 +779,7 @@ public:
   static constexpr int32_t BUFF_SIZE{ static_cast<int32_t>(0x400) };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21134 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21132 };
 
   /// [CompilerGenerated]
   /// @brief Field <Endpoint>k__BackingField, offset: 0x10, size: 0x8, def value: None

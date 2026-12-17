@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/Interpreter/NotInstruction_NotSByte.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/Interpreter/zzzz__NotInstruction_def.hpp"
@@ -25,10 +25,10 @@ public:
   // Declarations
   static inline ::GlobalNamespace::NotInstruction_NotSByte* New_ctor();
 
-  /// @brief Method Run, addr 0x64129d0, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method Run, addr 0x63f9c48, size 0x74, virtual true, abstract: false, final false
   inline int32_t Run(::System::Linq::Expressions::Interpreter::InterpretedFrame* frame);
 
-  /// @brief Method .ctor, addr 0x64125e0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63f9858, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -46,7 +46,7 @@ public:
   NotInstruction_NotSByte(NotInstruction_NotSByte const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17111 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17109 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Analytics/UaaLApplicationLaunchAnalytic.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Analytics/zzzz__AnalyticsEventBase_def.hpp"
@@ -28,7 +28,7 @@ public:
   __declspec(property(get = __cordl_internal_get_launch_type, put = __cordl_internal_set_launch_type)) int32_t launch_type;
 
   /// [RequiredByNativeCode]
-  /// @brief Method CreateUaaLApplicationLaunchAnalytic, addr 0x6fa0ec0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method CreateUaaLApplicationLaunchAnalytic, addr 0x6f88144, size 0x54, virtual false, abstract: false, final false
   static inline ::UnityEngine::Analytics::UaaLApplicationLaunchAnalytic* CreateUaaLApplicationLaunchAnalytic();
 
   static inline ::UnityEngine::Analytics::UaaLApplicationLaunchAnalytic* New_ctor();
@@ -45,7 +45,7 @@ public:
 
   constexpr void __cordl_internal_set_launch_type(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6fa0e48, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f880cc, size 0x78, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -63,7 +63,7 @@ public:
   UaaLApplicationLaunchAnalytic(UaaLApplicationLaunchAnalytic const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10299 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10297 };
 
   /// @brief Field launch_type, offset: 0x2c, size: 0x4, def value: None
   int32_t ___launch_type;

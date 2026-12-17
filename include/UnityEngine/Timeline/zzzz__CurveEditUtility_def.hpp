@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Timeline/CurveEditUtility.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -22,7 +22,7 @@ namespace UnityEngine::Timeline {
 class CORDL_TYPE CurveEditUtility : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method CreateMatchingCurve, addr 0x6e2a37c, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method CreateMatchingCurve, addr 0x6e115f4, size 0xf8, virtual false, abstract: false, final false
   static inline ::UnityEngine::AnimationCurve* CreateMatchingCurve(::UnityEngine::AnimationCurve* curve);
 
 protected:
@@ -40,7 +40,7 @@ public:
   CurveEditUtility(CurveEditUtility const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19348 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19346 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

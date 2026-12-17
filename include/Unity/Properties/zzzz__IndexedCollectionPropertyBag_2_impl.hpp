@@ -164,7 +164,7 @@ inline void Unity::Properties::IndexedCollectionPropertyBag_2<TList, TElement>::
                                                              { ::i2c::class_of<TContainer>() },
                                                              { ::i2c::type_of<::Unity::Properties::IListPropertyVisitor*>(), ::i2c::type_of<::Unity::Properties::Property_2<TContainer, TList>*>(),
                                                                ::i2c::type_of<::by_ref<TContainer>>(), ::i2c::type_of<::by_ref<TList>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, visitor, property, container, list);
 }
 template <typename TList, typename TElement>

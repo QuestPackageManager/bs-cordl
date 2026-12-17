@@ -14,11 +14,11 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::OculusStudios::Platform::Oculus::MockedOculusPlatform::*)()>(
     &::OculusStudios::Platform::Oculus::MockedOculusPlatform::get_displayName)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x638a918;
+  constexpr static std::size_t addrs = 0x6371b88;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::OculusStudios::Platform::Oculus::MockedOculusPlatform*>(),
-                                                                                          { ::i2c::class_of<::OculusStudios::Platform::Oculus::MockedOculusPlatform*>(), 18 }));
+                                                                                          { ::i2c::class_of<::OculusStudios::Platform::Oculus::MockedOculusPlatform*>(), 19 }));
     return ___internal_method;
   }
 };
@@ -27,11 +27,11 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::OculusStudios::Platform::Oculus::MockedOculusPlatform::*)()>(&::OculusStudios::Platform::Oculus::MockedOculusPlatform::get_key)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x638a95c;
+  constexpr static std::size_t addrs = 0x6371bcc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::OculusStudios::Platform::Oculus::MockedOculusPlatform*>(),
-                                                                                          { ::i2c::class_of<::OculusStudios::Platform::Oculus::MockedOculusPlatform*>(), 19 }));
+                                                                                          { ::i2c::class_of<::OculusStudios::Platform::Oculus::MockedOculusPlatform*>(), 20 }));
     return ___internal_method;
   }
 };
@@ -41,11 +41,11 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::OculusStudios::Platform::Core::Vendor (::OculusStudios::Platform::Oculus::MockedOculusPlatform::*)()>(
     &::OculusStudios::Platform::Oculus::MockedOculusPlatform::get_vendor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x638a9a0;
+  constexpr static std::size_t addrs = 0x6371c10;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::OculusStudios::Platform::Oculus::MockedOculusPlatform*>(),
-                                                                                          { ::i2c::class_of<::OculusStudios::Platform::Oculus::MockedOculusPlatform*>(), 20 }));
+                                                                                          { ::i2c::class_of<::OculusStudios::Platform::Oculus::MockedOculusPlatform*>(), 21 }));
     return ___internal_method;
   }
 };
@@ -55,11 +55,11 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::OculusStudios::Platform::Core::IPlatformUser* (::OculusStudios::Platform::Oculus::MockedOculusPlatform::*)()>(
     &::OculusStudios::Platform::Oculus::MockedOculusPlatform::get_user)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x638a9a8;
+  constexpr static std::size_t addrs = 0x6371c18;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::OculusStudios::Platform::Oculus::MockedOculusPlatform*>(),
-                                                                                          { ::i2c::class_of<::OculusStudios::Platform::Oculus::MockedOculusPlatform*>(), 21 }));
+                                                                                          { ::i2c::class_of<::OculusStudios::Platform::Oculus::MockedOculusPlatform*>(), 22 }));
     return ___internal_method;
   }
 };
@@ -70,7 +70,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::System::Threading::Tasks::Task* (::OculusStudios::Platform::Oculus::MockedOculusPlatform::*)(::OculusStudios::Platform::Core::PlatformInitParams*)>(
         &::OculusStudios::Platform::Oculus::MockedOculusPlatform::OculusStudios_Platform_Core_IPlatformInternal_InitializeAsync)> {
   constexpr static std::size_t size = 0xd4;
-  constexpr static std::size_t addrs = 0x638a9b0;
+  constexpr static std::size_t addrs = 0x6371c20;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -84,7 +84,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::OculusStudios::Platform::Oculus::MockedOculusPlatform::*)()>(&::OculusStudios::Platform::Oculus::MockedOculusPlatform::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x638ab98;
+  constexpr static std::size_t addrs = 0x6371e08;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::OculusStudios::Platform::Oculus::MockedOculusPlatform*>(), { ".ctor", {}, {} })));
@@ -105,22 +105,22 @@ constexpr void OculusStudios::Platform::Oculus::MockedOculusPlatform::__cordl_in
 }
 inline ::StringW OculusStudios::Platform::Oculus::MockedOculusPlatform::get_displayName() {
   auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::OculusStudios::Platform::Oculus::MockedOculusPlatform*>(), 18 })));
+      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::OculusStudios::Platform::Oculus::MockedOculusPlatform*>(), 19 })));
   return ::cordl_internals::RunMethodRethrow<::StringW>(this, ___internal_method);
 }
 inline ::StringW OculusStudios::Platform::Oculus::MockedOculusPlatform::get_key() {
   auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::OculusStudios::Platform::Oculus::MockedOculusPlatform*>(), 19 })));
+      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::OculusStudios::Platform::Oculus::MockedOculusPlatform*>(), 20 })));
   return ::cordl_internals::RunMethodRethrow<::StringW>(this, ___internal_method);
 }
 inline ::OculusStudios::Platform::Core::Vendor OculusStudios::Platform::Oculus::MockedOculusPlatform::get_vendor() {
   auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::OculusStudios::Platform::Oculus::MockedOculusPlatform*>(), 20 })));
+      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::OculusStudios::Platform::Oculus::MockedOculusPlatform*>(), 21 })));
   return ::cordl_internals::RunMethodRethrow<::OculusStudios::Platform::Core::Vendor>(this, ___internal_method);
 }
 inline ::OculusStudios::Platform::Core::IPlatformUser* OculusStudios::Platform::Oculus::MockedOculusPlatform::get_user() {
   auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::OculusStudios::Platform::Oculus::MockedOculusPlatform*>(), 21 })));
+      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::OculusStudios::Platform::Oculus::MockedOculusPlatform*>(), 22 })));
   return ::cordl_internals::RunMethodRethrow<::OculusStudios::Platform::Core::IPlatformUser*>(this, ___internal_method);
 }
 inline ::System::Threading::Tasks::Task*

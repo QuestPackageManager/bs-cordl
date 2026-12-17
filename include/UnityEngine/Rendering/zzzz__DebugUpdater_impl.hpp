@@ -16,7 +16,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::DebugUpdater__DoAfterInputModuleUpdated_d__9::*)(int32_t)>(
     &::UnityEngine::Rendering::DebugUpdater__DoAfterInputModuleUpdated_d__9::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6bc2ad8;
+  constexpr static std::size_t addrs = 0x6ba9d50;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -30,7 +30,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::DebugUpdater__DoAfterInputModuleUpdated_d__9::*)()>(
     &::UnityEngine::Rendering::DebugUpdater__DoAfterInputModuleUpdated_d__9::System_IDisposable_Dispose)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6bc2f78;
+  constexpr static std::size_t addrs = 0x6baa1f0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -44,7 +44,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::Rendering::DebugUpdater__DoAfterInputModuleUpdated_d__9::*)()>(
     &::UnityEngine::Rendering::DebugUpdater__DoAfterInputModuleUpdated_d__9::MoveNext)> {
   constexpr static std::size_t size = 0xd0;
-  constexpr static std::size_t addrs = 0x6bc2f7c;
+  constexpr static std::size_t addrs = 0x6baa1f4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -58,7 +58,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (::UnityEngine::Rendering::DebugUpdater__DoAfterInputModuleUpdated_d__9::*)()>(
     &::UnityEngine::Rendering::DebugUpdater__DoAfterInputModuleUpdated_d__9::System_Collections_Generic_IEnumerator_System_Object__get_Current)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6bc304c;
+  constexpr static std::size_t addrs = 0x6baa2c4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::DebugUpdater__DoAfterInputModuleUpdated_d__9*>(),
@@ -72,7 +72,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::DebugUpdater__DoAfterInputModuleUpdated_d__9::*)()>(
     &::UnityEngine::Rendering::DebugUpdater__DoAfterInputModuleUpdated_d__9::System_Collections_IEnumerator_Reset)> {
   constexpr static std::size_t size = 0x38;
-  constexpr static std::size_t addrs = 0x6bc3054;
+  constexpr static std::size_t addrs = 0x6baa2cc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -86,7 +86,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (::UnityEngine::Rendering::DebugUpdater__DoAfterInputModuleUpdated_d__9::*)()>(
     &::UnityEngine::Rendering::DebugUpdater__DoAfterInputModuleUpdated_d__9::System_Collections_IEnumerator_get_Current)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6bc308c;
+  constexpr static std::size_t addrs = 0x6baa304;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -197,7 +197,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::DebugUpdater__RefreshRuntimeUINextFrame_d__15::*)(int32_t)>(
     &::UnityEngine::Rendering::DebugUpdater__RefreshRuntimeUINextFrame_d__15::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6bc2f6c;
+  constexpr static std::size_t addrs = 0x6baa1e4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -211,7 +211,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::DebugUpdater__RefreshRuntimeUINextFrame_d__15::*)()>(
     &::UnityEngine::Rendering::DebugUpdater__RefreshRuntimeUINextFrame_d__15::System_IDisposable_Dispose)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6bc3094;
+  constexpr static std::size_t addrs = 0x6baa30c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -225,7 +225,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::Rendering::DebugUpdater__RefreshRuntimeUINextFrame_d__15::*)()>(
     &::UnityEngine::Rendering::DebugUpdater__RefreshRuntimeUINextFrame_d__15::MoveNext)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x6bc3098;
+  constexpr static std::size_t addrs = 0x6baa310;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -239,7 +239,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (::UnityEngine::Rendering::DebugUpdater__RefreshRuntimeUINextFrame_d__15::*)()>(
     &::UnityEngine::Rendering::DebugUpdater__RefreshRuntimeUINextFrame_d__15::System_Collections_Generic_IEnumerator_System_Object__get_Current)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6bc3144;
+  constexpr static std::size_t addrs = 0x6baa3bc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::DebugUpdater__RefreshRuntimeUINextFrame_d__15*>(),
@@ -253,7 +253,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::DebugUpdater__RefreshRuntimeUINextFrame_d__15::*)()>(
     &::UnityEngine::Rendering::DebugUpdater__RefreshRuntimeUINextFrame_d__15::System_Collections_IEnumerator_Reset)> {
   constexpr static std::size_t size = 0x38;
-  constexpr static std::size_t addrs = 0x6bc314c;
+  constexpr static std::size_t addrs = 0x6baa3c4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -267,7 +267,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (::UnityEngine::Rendering::DebugUpdater__RefreshRuntimeUINextFrame_d__15::*)()>(
     &::UnityEngine::Rendering::DebugUpdater__RefreshRuntimeUINextFrame_d__15::System_Collections_IEnumerator_get_Current)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6bc3184;
+  constexpr static std::size_t addrs = 0x6baa3fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -366,7 +366,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::UnityEngine::Rendering::DebugUpdater::RuntimeInit)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6bc2340;
+  constexpr static std::size_t addrs = 0x6ba95b8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::DebugUpdater*>(), { "RuntimeInit", {}, {} })));
@@ -378,7 +378,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(bool)>(&::UnityEngine::Rendering::DebugUpdater::SetEnabled)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6bb9d84;
+  constexpr static std::size_t addrs = 0x6ba0ffc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -391,7 +391,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::UnityEngine::Rendering::DebugUpdater::EnableRuntime)> {
   constexpr static std::size_t size = 0x1b4;
-  constexpr static std::size_t addrs = 0x6bc2344;
+  constexpr static std::size_t addrs = 0x6ba95bc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::DebugUpdater*>(), { "EnableRuntime", {}, {} })));
@@ -403,7 +403,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::UnityEngine::Rendering::DebugUpdater::DisableRuntime)> {
   constexpr static std::size_t size = 0x134;
-  constexpr static std::size_t addrs = 0x6bc24f8;
+  constexpr static std::size_t addrs = 0x6ba9770;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::DebugUpdater*>(), { "DisableRuntime", {}, {} })));
@@ -415,7 +415,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(bool)>(&::UnityEngine::Rendering::DebugUpdater::HandleInternalEventSystemComponents)> {
   constexpr static std::size_t size = 0xc0;
-  constexpr static std::size_t addrs = 0x6bba0bc;
+  constexpr static std::size_t addrs = 0x6ba1334;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -428,7 +428,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::DebugUpdater::*)()>(&::UnityEngine::Rendering::DebugUpdater::EnsureExactlyOneEventSystem)> {
   constexpr static std::size_t size = 0x1f8;
-  constexpr static std::size_t addrs = 0x6bc262c;
+  constexpr static std::size_t addrs = 0x6ba98a4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::DebugUpdater*>(), { "EnsureExactlyOneEventSystem", {}, {} })));
@@ -441,7 +441,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Collections::IEnumerator* (::UnityEngine::Rendering::DebugUpdater::*)(::System::Action*)>(
     &::UnityEngine::Rendering::DebugUpdater::DoAfterInputModuleUpdated)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x6bc2a84;
+  constexpr static std::size_t addrs = 0x6ba9cfc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -454,7 +454,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::DebugUpdater::*)()>(&::UnityEngine::Rendering::DebugUpdater::CheckInputModuleExists)> {
   constexpr static std::size_t size = 0x13c;
-  constexpr static std::size_t addrs = 0x6bc2ae0;
+  constexpr static std::size_t addrs = 0x6ba9d58;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::DebugUpdater*>(), { "CheckInputModuleExists", {}, {} })));
@@ -466,7 +466,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::DebugUpdater::*)()>(&::UnityEngine::Rendering::DebugUpdater::AssignDefaultActions)> {
   constexpr static std::size_t size = 0x160;
-  constexpr static std::size_t addrs = 0x6bc2c1c;
+  constexpr static std::size_t addrs = 0x6ba9e94;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::DebugUpdater*>(), { "AssignDefaultActions", {}, {} })));
@@ -478,7 +478,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::DebugUpdater::*)()>(&::UnityEngine::Rendering::DebugUpdater::CreateDebugEventSystem)> {
   constexpr static std::size_t size = 0xf0;
-  constexpr static std::size_t addrs = 0x6bc2994;
+  constexpr static std::size_t addrs = 0x6ba9c0c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::DebugUpdater*>(), { "CreateDebugEventSystem", {}, {} })));
@@ -490,7 +490,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::DebugUpdater::*)()>(&::UnityEngine::Rendering::DebugUpdater::DestroyDebugEventSystem)> {
   constexpr static std::size_t size = 0x170;
-  constexpr static std::size_t addrs = 0x6bc2824;
+  constexpr static std::size_t addrs = 0x6ba9a9c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::DebugUpdater*>(), { "DestroyDebugEventSystem", {}, {} })));
@@ -502,7 +502,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::DebugUpdater::*)()>(&::UnityEngine::Rendering::DebugUpdater::Update)> {
   constexpr static std::size_t size = 0x1a4;
-  constexpr static std::size_t addrs = 0x6bc2d7c;
+  constexpr static std::size_t addrs = 0x6ba9ff4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::DebugUpdater*>(), { "Update", {}, {} })));
@@ -514,7 +514,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Collections::IEnumerator* (*)()>(&::UnityEngine::Rendering::DebugUpdater::RefreshRuntimeUINextFrame)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x6bc2f20;
+  constexpr static std::size_t addrs = 0x6baa198;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::DebugUpdater*>(), { "RefreshRuntimeUINextFrame", {}, {} })));
@@ -526,7 +526,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::DebugUpdater::*)()>(&::UnityEngine::Rendering::DebugUpdater::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6bc2f74;
+  constexpr static std::size_t addrs = 0x6baa1ec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::DebugUpdater*>(), { ".ctor", {}, {} })));

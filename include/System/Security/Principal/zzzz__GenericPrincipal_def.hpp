@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Principal/GenericPrincipal.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Claims/zzzz__ClaimsPrincipal_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(GenericPrincipal)
 namespace System::Security::Principal {
 class IIdentity;
@@ -45,7 +45,7 @@ public:
 
   constexpr void __cordl_internal_set_m_roles(::ArrayW<::StringW> value);
 
-  /// @brief Method .ctor, addr 0x5f68020, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f4f28c, size 0x134, virtual false, abstract: false, final false
   inline void _ctor(::System::Security::Principal::IIdentity* identity, ::ArrayW<::StringW> roles);
 
 protected:

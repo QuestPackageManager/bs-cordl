@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Zenject/IInitializable.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 CORDL_MODULE_EXPORT(IInitializable)
@@ -26,7 +26,7 @@ public:
   IInitializable(IInitializable const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23453 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23369 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/IntVec4.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Vector4_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -43,52 +43,52 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::ProBuilder::IntVec4>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::ProBuilder::IntVec4>*();
 
-  /// @brief Method Equals, addr 0x6b0b534, size 0xc8, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6af27ac, size 0xc8, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* b);
 
-  /// @brief Method Equals, addr 0x6b0b320, size 0xb4, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6af2598, size 0xb4, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::ProBuilder::IntVec4 p);
 
-  /// @brief Method Equals, addr 0x6b0b480, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method Equals, addr 0x6af26f8, size 0xb4, virtual false, abstract: false, final false
   inline bool Equals(::UnityEngine::Vector4 p);
 
-  /// @brief Method GetHashCode, addr 0x6b0b5fc, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6af2874, size 0x14, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method ToString, addr 0x6b0b144, size 0x1a0, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6af23bc, size 0x1a0, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x6b0b138, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6af23b0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Vector4 vector);
 
-  /// @brief Method get_w, addr 0x6b0b130, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_w, addr 0x6af23a8, size 0x8, virtual false, abstract: false, final false
   inline float_t get_w();
 
-  /// @brief Method get_x, addr 0x6b0b118, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_x, addr 0x6af2390, size 0x8, virtual false, abstract: false, final false
   inline float_t get_x();
 
-  /// @brief Method get_y, addr 0x6b0b120, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_y, addr 0x6af2398, size 0x8, virtual false, abstract: false, final false
   inline float_t get_y();
 
-  /// @brief Method get_z, addr 0x6b0b128, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_z, addr 0x6af23a0, size 0x8, virtual false, abstract: false, final false
   inline float_t get_z();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::ProBuilder::IntVec4>"
   constexpr ::System::IEquatable_1<::UnityEngine::ProBuilder::IntVec4>* i___System__IEquatable_1___UnityEngine__ProBuilder__IntVec4_();
 
-  /// @brief Method op_Equality, addr 0x6b0b2e4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6af255c, size 0x3c, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::ProBuilder::IntVec4 a, ::UnityEngine::ProBuilder::IntVec4 b);
 
-  /// @brief Method op_Implicit, addr 0x6b0b614, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6af288c, size 0x4, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::IntVec4 op_Implicit___UnityEngine__ProBuilder__IntVec4(::UnityEngine::Vector4 p);
 
-  /// @brief Method op_Implicit, addr 0x6b0b610, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6af2888, size 0x4, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector4 op_Implicit___UnityEngine__Vector4(::UnityEngine::ProBuilder::IntVec4 p);
 
-  /// @brief Method op_Inequality, addr 0x6b0b3d4, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x6af264c, size 0x40, virtual false, abstract: false, final false
   static inline bool op_Inequality(::UnityEngine::ProBuilder::IntVec4 a, ::UnityEngine::ProBuilder::IntVec4 b);
 
-  /// @brief Method round, addr 0x6b0b414, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method round, addr 0x6af268c, size 0x6c, virtual false, abstract: false, final false
   static inline int32_t round(float_t v);
 
   // Ctor Parameters []
@@ -99,7 +99,7 @@ public:
   constexpr IntVec4(::UnityEngine::Vector4 value) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17304 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17302 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

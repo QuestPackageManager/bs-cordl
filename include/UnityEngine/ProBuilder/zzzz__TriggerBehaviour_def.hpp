@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/TriggerBehaviour.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/ProBuilder/zzzz__EntityBehaviour_def.hpp"
@@ -26,18 +26,18 @@ namespace UnityEngine::ProBuilder {
 class CORDL_TYPE TriggerBehaviour : public ::UnityEngine::ProBuilder::EntityBehaviour {
 public:
   // Declarations
-  /// @brief Method Initialize, addr 0x6b4ab7c, size 0x1b0, virtual true, abstract: false, final false
+  /// @brief Method Initialize, addr 0x6b31df4, size 0x1b0, virtual true, abstract: false, final false
   inline void Initialize();
 
   static inline ::UnityEngine::ProBuilder::TriggerBehaviour* New_ctor();
 
-  /// @brief Method OnEnterPlayMode, addr 0x6b4ad2c, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method OnEnterPlayMode, addr 0x6b31fa4, size 0x7c, virtual true, abstract: false, final false
   inline void OnEnterPlayMode();
 
-  /// @brief Method OnSceneLoaded, addr 0x6b4ada8, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method OnSceneLoaded, addr 0x6b32020, size 0x7c, virtual true, abstract: false, final false
   inline void OnSceneLoaded(::UnityEngine::SceneManagement::Scene scene, ::UnityEngine::SceneManagement::LoadSceneMode mode);
 
-  /// @brief Method .ctor, addr 0x6b4ae24, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b3209c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -55,7 +55,7 @@ public:
   TriggerBehaviour(TriggerBehaviour const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17383 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17381 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

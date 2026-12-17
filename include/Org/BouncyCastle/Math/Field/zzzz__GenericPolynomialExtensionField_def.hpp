@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Math/Field/GenericPolynomialExtensionField.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -63,10 +63,10 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Math::Field::IPolynomialExtensionField"
   constexpr operator ::Org::BouncyCastle::Math::Field::IPolynomialExtensionField*() noexcept;
 
-  /// @brief Method Equals, addr 0x37e2fe0, size 0xd8, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x37cd7f8, size 0xd8, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetHashCode, addr 0x37e30b8, size 0x48, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x37cd8d0, size 0x48, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::Org::BouncyCastle::Math::Field::GenericPolynomialExtensionField* New_ctor(::Org::BouncyCastle::Math::Field::IFiniteField* subfield,
@@ -84,22 +84,22 @@ public:
 
   constexpr void __cordl_internal_set_subfield(::Org::BouncyCastle::Math::Field::IFiniteField* value);
 
-  /// @brief Method .ctor, addr 0x37e2afc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37cd314, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Math::Field::IFiniteField* subfield, ::Org::BouncyCastle::Math::Field::IPolynomial* polynomial);
 
-  /// @brief Method get_Characteristic, addr 0x37e2d5c, size 0xa4, virtual true, abstract: false, final false
+  /// @brief Method get_Characteristic, addr 0x37cd574, size 0xa4, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* get_Characteristic();
 
-  /// @brief Method get_Degree, addr 0x37e2f34, size 0xa4, virtual true, abstract: false, final false
+  /// @brief Method get_Degree, addr 0x37cd74c, size 0xa4, virtual true, abstract: false, final false
   inline int32_t get_Degree();
 
-  /// @brief Method get_Dimension, addr 0x37e2e00, size 0x12c, virtual true, abstract: false, final false
+  /// @brief Method get_Dimension, addr 0x37cd618, size 0x12c, virtual true, abstract: false, final false
   inline int32_t get_Dimension();
 
-  /// @brief Method get_MinimalPolynomial, addr 0x37e2fd8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_MinimalPolynomial, addr 0x37cd7f0, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::Field::IPolynomial* get_MinimalPolynomial();
 
-  /// @brief Method get_Subfield, addr 0x37e2f2c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Subfield, addr 0x37cd744, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::Field::IFiniteField* get_Subfield();
 
   /// @brief Convert to "::Org::BouncyCastle::Math::Field::IExtensionField"

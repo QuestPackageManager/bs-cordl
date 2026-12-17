@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/FSRUtils.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -91,7 +91,7 @@ public:
   FSRUtils_ShaderConstants(FSRUtils_ShaderConstants const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9163 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9161 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -108,27 +108,27 @@ public:
   // Declarations
   using ShaderConstants = ::UnityEngine::Rendering::FSRUtils_ShaderConstants;
 
-  /// @brief Method IsSupported, addr 0x6c1d52c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method IsSupported, addr 0x6c047a4, size 0x34, virtual false, abstract: false, final false
   static inline bool IsSupported();
 
-  /// @brief Method SetEasuConstants, addr 0x6c1d404, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method SetEasuConstants, addr 0x6c0467c, size 0x14, virtual false, abstract: false, final false
   static inline void SetEasuConstants(::UnityEngine::Rendering::BaseCommandBuffer* cmd, ::UnityEngine::Vector2 inputViewportSizeInPixels, ::UnityEngine::Vector2 inputImageSizeInPixels,
                                       ::UnityEngine::Vector2 outputImageSizeInPixels);
 
-  /// @brief Method SetEasuConstants, addr 0x6c1d280, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method SetEasuConstants, addr 0x6c044f8, size 0x184, virtual false, abstract: false, final false
   static inline void SetEasuConstants(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Vector2 inputViewportSizeInPixels, ::UnityEngine::Vector2 inputImageSizeInPixels,
                                       ::UnityEngine::Vector2 outputImageSizeInPixels);
 
-  /// @brief Method SetRcasConstants, addr 0x6c1d4e0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method SetRcasConstants, addr 0x6c04758, size 0x14, virtual false, abstract: false, final false
   static inline void SetRcasConstants(::UnityEngine::Rendering::BaseCommandBuffer* cmd, float_t sharpnessStops);
 
-  /// @brief Method SetRcasConstants, addr 0x6c1d418, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method SetRcasConstants, addr 0x6c04690, size 0xc8, virtual false, abstract: false, final false
   static inline void SetRcasConstants(::UnityEngine::Rendering::CommandBuffer* cmd, float_t sharpnessStops);
 
-  /// @brief Method SetRcasConstantsLinear, addr 0x6c1d4f4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method SetRcasConstantsLinear, addr 0x6c0476c, size 0x14, virtual false, abstract: false, final false
   static inline void SetRcasConstantsLinear(::UnityEngine::Rendering::CommandBuffer* cmd, float_t sharpnessLinear);
 
-  /// @brief Method SetRcasConstantsLinear, addr 0x6c1d508, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method SetRcasConstantsLinear, addr 0x6c04780, size 0x24, virtual false, abstract: false, final false
   static inline void SetRcasConstantsLinear(::UnityEngine::Rendering::RasterCommandBuffer* cmd, float_t sharpnessLinear);
 
 protected:
@@ -146,7 +146,7 @@ public:
   FSRUtils(FSRUtils const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9164 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9162 };
 
   /// @brief Field kDefaultSharpnessLinear offset 0xffffffff size 0x4
   static constexpr float_t kDefaultSharpnessLinear{ static_cast<float_t>(0.92f) };

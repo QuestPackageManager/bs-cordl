@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BufferedLightColorGroupEffectManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BufferedLightColorGroupEffect_def.hpp"
 #include "GlobalNamespace/zzzz__LightGroup_def.hpp"
 #include "GlobalNamespace/zzzz__MaterialPropertyBlockController_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(BufferedLightColorGroupEffectManager)
 namespace Zenject {
 class DiContainer;
@@ -44,10 +44,10 @@ public:
 
   static inline ::GlobalNamespace::BufferedLightColorGroupEffectManager* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5df1b24, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5dd8c94, size 0x60, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x5df196c, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5dd8adc, size 0x1b8, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::ArrayW<::GlobalNamespace::BufferedLightColorGroupEffect*> const& __cordl_internal_get__bufferedLightColorGroupEffects() const;
@@ -74,7 +74,7 @@ public:
 
   constexpr void __cordl_internal_set__materialPropertyBlockControllers(::ArrayW<::UnityW<::GlobalNamespace::MaterialPropertyBlockController>> value);
 
-  /// @brief Method .ctor, addr 0x5df1b84, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dd8cf4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

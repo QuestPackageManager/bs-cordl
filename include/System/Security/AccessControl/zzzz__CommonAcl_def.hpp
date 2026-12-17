@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Security/AccessControl/CommonAcl.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/AccessControl/zzzz__GenericAce_def.hpp"
@@ -137,15 +137,15 @@ public:
   /// @brief Field raw_acl, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_raw_acl, put = __cordl_internal_set_raw_acl)) ::System::Security::AccessControl::RawAcl* raw_acl;
 
-  /// @brief Method AddAce, addr 0x5f7330c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method AddAce, addr 0x5f5a578, size 0x1c, virtual false, abstract: false, final false
   inline void AddAce(::System::Security::AccessControl::AceQualifier aceQualifier, ::System::Security::Principal::SecurityIdentifier* sid, int32_t accessMask,
                      ::System::Security::AccessControl::InheritanceFlags inheritanceFlags, ::System::Security::AccessControl::PropagationFlags propagationFlags,
                      ::System::Security::AccessControl::AuditFlags auditFlags);
 
-  /// @brief Method AddAce, addr 0x5f733e4, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method AddAce, addr 0x5f5a650, size 0x78, virtual false, abstract: false, final false
   inline void AddAce(::System::Security::AccessControl::QualifiedAce* newAce);
 
-  /// @brief Method AddAceGetQualifiedAce, addr 0x5f73328, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method AddAceGetQualifiedAce, addr 0x5f5a594, size 0xbc, virtual false, abstract: false, final false
   inline ::System::Security::AccessControl::QualifiedAce* AddAceGetQualifiedAce(::System::Security::AccessControl::AceQualifier aceQualifier, ::System::Security::Principal::SecurityIdentifier* sid,
                                                                                 int32_t accessMask, ::System::Security::AccessControl::InheritanceFlags inheritanceFlags,
                                                                                 ::System::Security::AccessControl::PropagationFlags propagationFlags,
@@ -154,41 +154,41 @@ public:
   /// @brief Method ApplyCanonicalSortToExplicitAces, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void ApplyCanonicalSortToExplicitAces();
 
-  /// @brief Method ApplyCanonicalSortToExplicitAces, addr 0x5f73148, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method ApplyCanonicalSortToExplicitAces, addr 0x5f5a3b4, size 0x1c4, virtual false, abstract: false, final false
   inline void ApplyCanonicalSortToExplicitAces(int32_t start, int32_t count);
 
-  /// @brief Method CanonicalizeAndClearAefa, addr 0x5f71fb8, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method CanonicalizeAndClearAefa, addr 0x5f59224, size 0xc8, virtual false, abstract: false, final false
   inline void CanonicalizeAndClearAefa();
 
-  /// @brief Method CopyAce, addr 0x5f720e0, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method CopyAce, addr 0x5f5934c, size 0x90, virtual false, abstract: false, final false
   static inline ::System::Security::AccessControl::GenericAce* CopyAce(::System::Security::AccessControl::GenericAce* ace);
 
-  /// @brief Method GetAceFlags, addr 0x5f7345c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method GetAceFlags, addr 0x5f5a6c8, size 0xc0, virtual false, abstract: false, final false
   inline ::System::Security::AccessControl::AceFlags GetAceFlags(::System::Security::AccessControl::InheritanceFlags inheritanceFlags,
                                                                  ::System::Security::AccessControl::PropagationFlags propagationFlags, ::System::Security::AccessControl::AuditFlags auditFlags);
 
   /// @brief Method GetAceInsertPosition, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline int32_t GetAceInsertPosition(::System::Security::AccessControl::AceQualifier aceQualifier);
 
-  /// @brief Method GetCanonicalExplicitAceCount, addr 0x5f72b1c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method GetCanonicalExplicitAceCount, addr 0x5f59d88, size 0x80, virtual false, abstract: false, final false
   inline int32_t GetCanonicalExplicitAceCount();
 
-  /// @brief Method GetCanonicalExplicitDenyAceCount, addr 0x5f7286c, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method GetCanonicalExplicitDenyAceCount, addr 0x5f59ad8, size 0x150, virtual false, abstract: false, final false
   inline int32_t GetCanonicalExplicitDenyAceCount();
 
-  /// @brief Method GetObjectAceTypeGuids, addr 0x5f7301c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method GetObjectAceTypeGuids, addr 0x5f5a288, size 0x98, virtual false, abstract: false, final false
   static inline void GetObjectAceTypeGuids(::System::Security::AccessControl::ObjectAce* ace, ::by_ref<::System::Guid> type, ::by_ref<::System::Guid> inheritedType);
 
-  /// @brief Method Init, addr 0x5f71f00, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5f5916c, size 0x10, virtual false, abstract: false, final false
   inline void Init(bool isContainer, bool isDS, ::System::Security::AccessControl::RawAcl* rawAcl);
 
-  /// @brief Method IsAceMeaningless, addr 0x5f724e8, size 0x110, virtual true, abstract: false, final false
+  /// @brief Method IsAceMeaningless, addr 0x5f59754, size 0x110, virtual true, abstract: false, final false
   inline bool IsAceMeaningless(::System::Security::AccessControl::GenericAce* ace);
 
-  /// @brief Method MergeExplicitAcePair, addr 0x5f72b9c, size 0x408, virtual false, abstract: false, final false
+  /// @brief Method MergeExplicitAcePair, addr 0x5f59e08, size 0x408, virtual false, abstract: false, final false
   inline ::System::Security::AccessControl::GenericAce* MergeExplicitAcePair(::System::Security::AccessControl::GenericAce* ace1, ::System::Security::AccessControl::GenericAce* ace2);
 
-  /// @brief Method MergeExplicitAces, addr 0x5f723c8, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method MergeExplicitAces, addr 0x5f59634, size 0x120, virtual false, abstract: false, final false
   inline void MergeExplicitAces();
 
   static inline ::System::Security::AccessControl::CommonAcl* New_ctor(bool isContainer, bool isDS, int32_t capacity);
@@ -200,10 +200,10 @@ public:
     requires(::cordl_internals::type_constraint<T, ::System::Security::AccessControl::GenericAce*>)
   inline void RemoveAces(::System::Security::AccessControl::CommonAcl_RemoveAcesCallback_1<T>* callback);
 
-  /// @brief Method RequireCanonicity, addr 0x5f721a8, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method RequireCanonicity, addr 0x5f59414, size 0x58, virtual false, abstract: false, final false
   inline void RequireCanonicity();
 
-  /// @brief Method TestCanonicity, addr 0x5f72200, size 0x1c8, virtual false, abstract: false, final false
+  /// @brief Method TestCanonicity, addr 0x5f5946c, size 0x1c8, virtual false, abstract: false, final false
   inline bool TestCanonicity();
 
   constexpr bool const& __cordl_internal_get_is_aefa() const;
@@ -236,31 +236,31 @@ public:
 
   constexpr void __cordl_internal_set_raw_acl(::System::Security::AccessControl::RawAcl* value);
 
-  /// @brief Method .ctor, addr 0x5f71f10, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f5917c, size 0xa8, virtual false, abstract: false, final false
   inline void _ctor(bool isContainer, bool isDS, int32_t capacity);
 
-  /// @brief Method .ctor, addr 0x5f71d8c, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f58ff8, size 0xbc, virtual false, abstract: false, final false
   inline void _ctor(bool isContainer, bool isDS, uint8_t revision, int32_t capacity);
 
-  /// @brief Method get_Count, addr 0x5f72080, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method get_Count, addr 0x5f592ec, size 0x1c, virtual true, abstract: false, final true
   inline int32_t get_Count();
 
-  /// @brief Method get_IsCanonical, addr 0x5f7209c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsCanonical, addr 0x5f59308, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsCanonical();
 
-  /// @brief Method get_IsContainer, addr 0x5f720a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsContainer, addr 0x5f59310, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsContainer();
 
-  /// @brief Method get_IsDS, addr 0x5f720ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsDS, addr 0x5f59318, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsDS();
 
-  /// @brief Method get_Item, addr 0x5f720bc, size 0x24, virtual true, abstract: false, final true
+  /// @brief Method get_Item, addr 0x5f59328, size 0x24, virtual true, abstract: false, final true
   inline ::System::Security::AccessControl::GenericAce* get_Item(int32_t index);
 
-  /// @brief Method set_IsAefa, addr 0x5f720b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_IsAefa, addr 0x5f59320, size 0x8, virtual false, abstract: false, final false
   inline void set_IsAefa(bool value);
 
-  /// @brief Method set_Item, addr 0x5f72170, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method set_Item, addr 0x5f593dc, size 0x38, virtual true, abstract: false, final true
   inline void set_Item(int32_t index, ::System::Security::AccessControl::GenericAce* value);
 
 protected:

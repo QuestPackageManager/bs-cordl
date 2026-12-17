@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/ReusableListViewItem.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__ReusableCollectionItem_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ReusableListViewItem)
 namespace UnityEngine::UIElements {
 class GeometryChangedEvent;
@@ -40,30 +40,30 @@ public:
 
   __declspec(property(get = get_rootElement)) ::UnityEngine::UIElements::VisualElement* rootElement;
 
-  /// @brief Method DetachElement, addr 0x70dd8d0, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method DetachElement, addr 0x70c4b54, size 0x90, virtual true, abstract: false, final false
   inline void DetachElement();
 
-  /// @brief Method Init, addr 0x70dd3d4, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x70c4658, size 0xc4, virtual false, abstract: false, final false
   inline void Init(::UnityEngine::UIElements::VisualElement* item, bool usesAnimatedDragger);
 
   static inline ::UnityEngine::UIElements::ReusableListViewItem* New_ctor();
 
-  /// @brief Method OnGeometryChanged, addr 0x70dd9f0, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method OnGeometryChanged, addr 0x70c4c74, size 0x28, virtual true, abstract: false, final false
   inline void OnGeometryChanged(::UnityEngine::UIElements::GeometryChangedEvent* evt);
 
-  /// @brief Method PreAttachElement, addr 0x70dd840, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method PreAttachElement, addr 0x70c4ac4, size 0x90, virtual true, abstract: false, final false
   inline void PreAttachElement();
 
-  /// @brief Method SetDragGhost, addr 0x70dd960, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method SetDragGhost, addr 0x70c4be4, size 0x90, virtual true, abstract: false, final false
   inline void SetDragGhost(bool dragGhost);
 
-  /// @brief Method SetDragHandleEnabled, addr 0x70db910, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method SetDragHandleEnabled, addr 0x70c2b94, size 0xac, virtual false, abstract: false, final false
   inline void SetDragHandleEnabled(bool enabled);
 
-  /// @brief Method UpdateDragHandle, addr 0x70dd6fc, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method UpdateDragHandle, addr 0x70c4980, size 0x144, virtual false, abstract: false, final false
   inline void UpdateDragHandle(bool needsDragHandle);
 
-  /// @brief Method UpdateHierarchy, addr 0x70dd498, size 0x264, virtual false, abstract: false, final false
+  /// @brief Method UpdateHierarchy, addr 0x70c471c, size 0x264, virtual false, abstract: false, final false
   inline void UpdateHierarchy(::UnityEngine::UIElements::VisualElement* root, ::UnityEngine::UIElements::VisualElement* item, bool usesAnimatedDragger);
 
   constexpr ::UnityEngine::UIElements::VisualElement* const& __cordl_internal_get_m_Container() const;
@@ -84,12 +84,12 @@ public:
 
   constexpr void __cordl_internal_set_m_ItemContainer(::UnityEngine::UIElements::VisualElement* value);
 
-  /// @brief Method .ctor, addr 0x70dda18, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70c4c9c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::StringW getStaticF_k_SortingDisablesReorderingTooltip();
 
-  /// @brief Method get_rootElement, addr 0x70dd3bc, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_rootElement, addr 0x70c4640, size 0x18, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::VisualElement* get_rootElement();
 
   static inline void setStaticF_k_SortingDisablesReorderingTooltip(::StringW value);

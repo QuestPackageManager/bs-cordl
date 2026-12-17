@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/TagHandle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(TagHandle)
@@ -26,13 +26,13 @@ namespace UnityEngine {
 struct CORDL_TYPE TagHandle {
 public:
   // Declarations
-  /// @brief Method TagToString, addr 0x6f7f770, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method TagToString, addr 0x6f669e8, size 0xcc, virtual false, abstract: false, final false
   static inline ::StringW TagToString(uint32_t tagIndex);
 
-  /// @brief Method TagToString_Injected, addr 0x6f7f83c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method TagToString_Injected, addr 0x6f66ab4, size 0x44, virtual false, abstract: false, final false
   static inline void TagToString_Injected(uint32_t tagIndex, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> ret);
 
-  /// @brief Method ToString, addr 0x6f7f768, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6f669e0, size 0x8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   // Ctor Parameters []
@@ -43,7 +43,7 @@ public:
   constexpr TagHandle(uint32_t _tagIndex) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9961 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9959 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };

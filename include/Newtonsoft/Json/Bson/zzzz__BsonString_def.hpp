@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Bson/BsonString.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/Bson/zzzz__BsonValue_def.hpp"
@@ -47,19 +47,19 @@ public:
 
   constexpr void __cordl_internal_set__IncludeLength_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x6204dc0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61ec02c, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* value, bool includeLength);
 
   /// [CompilerGenerated]
-  /// @brief Method get_ByteCount, addr 0x620511c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ByteCount, addr 0x61ec388, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_ByteCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_IncludeLength, addr 0x620512c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IncludeLength, addr 0x61ec398, size 0x8, virtual false, abstract: false, final false
   inline bool get_IncludeLength();
 
   /// [CompilerGenerated]
-  /// @brief Method set_ByteCount, addr 0x6205124, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ByteCount, addr 0x61ec390, size 0x8, virtual false, abstract: false, final false
   inline void set_ByteCount(int32_t value);
 
 protected:
@@ -77,7 +77,7 @@ public:
   BsonString(BsonString const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13948 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13946 };
 
   /// [CompilerGenerated]
   /// @brief Field <ByteCount>k__BackingField, offset: 0x2c, size: 0x4, def value: None

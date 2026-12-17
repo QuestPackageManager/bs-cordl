@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/UI/DebugUIHandlerHBox.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/UI/zzzz__DebugUIHandlerWidget_def.hpp"
@@ -33,13 +33,13 @@ public:
 
   static inline ::UnityEngine::Rendering::UI::DebugUIHandlerHBox* New_ctor();
 
-  /// @brief Method Next, addr 0x6c705ac, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method Next, addr 0x6c57824, size 0xbc, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Rendering::UI::DebugUIHandlerWidget> Next();
 
-  /// @brief Method OnSelection, addr 0x6c704ec, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method OnSelection, addr 0x6c57764, size 0xc0, virtual true, abstract: false, final false
   inline bool OnSelection(bool fromNext, ::UnityEngine::Rendering::UI::DebugUIHandlerWidget* previous);
 
-  /// @brief Method SetWidget, addr 0x6c70488, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method SetWidget, addr 0x6c57700, size 0x64, virtual true, abstract: false, final false
   inline void SetWidget(::UnityEngine::Rendering::DebugUI_Widget* widget);
 
   constexpr ::UnityW<::UnityEngine::Rendering::UI::DebugUIHandlerContainer> const& __cordl_internal_get_m_Container() const;
@@ -48,7 +48,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Container(::UnityW<::UnityEngine::Rendering::UI::DebugUIHandlerContainer> value);
 
-  /// @brief Method .ctor, addr 0x6c70668, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c578e0, size 0x18, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -66,7 +66,7 @@ public:
   DebugUIHandlerHBox(DebugUIHandlerHBox const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9447 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9445 };
 
   /// @brief Field m_Container, offset: 0x60, size: 0x8, def value: None
   ::UnityW<::UnityEngine::Rendering::UI::DebugUIHandlerContainer> ___m_Container;

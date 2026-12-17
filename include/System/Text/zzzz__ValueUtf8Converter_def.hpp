@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Text/ValueUtf8Converter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Span_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ValueUtf8Converter)
@@ -30,13 +30,13 @@ namespace System::Text {
 struct CORDL_TYPE ValueUtf8Converter {
 public:
   // Declarations
-  /// @brief Method ConvertAndTerminateString, addr 0x5f3c570, size 0x228, virtual false, abstract: false, final false
+  /// @brief Method ConvertAndTerminateString, addr 0x5f237dc, size 0x228, virtual false, abstract: false, final false
   inline ::System::Span_1<uint8_t> ConvertAndTerminateString(::System::ReadOnlySpan_1<char16_t> value);
 
-  /// @brief Method Dispose, addr 0x5f3c858, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x5f23ac4, size 0x10c, virtual false, abstract: false, final false
   inline void Dispose();
 
-  /// @brief Method .ctor, addr 0x5f3c564, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f237d0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Span_1<uint8_t> initialBuffer);
 
   // Ctor Parameters []

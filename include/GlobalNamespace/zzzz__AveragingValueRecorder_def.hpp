@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/AveragingValueRecorder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -37,25 +37,25 @@ public:
 
   __declspec(property(get = get_value, put = set_value)) float_t value;
 
-  /// @brief Method .ctor, addr 0x5d30304, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d17bc4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(float_t value, float_t time);
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_time, addr 0x5d30334, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_time, addr 0x5d17bf4, size 0x8, virtual false, abstract: false, final false
   inline float_t get_time();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_value, addr 0x5d30324, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_value, addr 0x5d17be4, size 0x8, virtual false, abstract: false, final false
   inline float_t get_value();
 
   /// [CompilerGenerated]
-  /// @brief Method set_time, addr 0x5d3033c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_time, addr 0x5d17bfc, size 0x8, virtual false, abstract: false, final false
   inline void set_time(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_value, addr 0x5d3032c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_value, addr 0x5d17bec, size 0x8, virtual false, abstract: false, final false
   inline void set_value(float_t value);
 
   // Ctor Parameters []
@@ -130,18 +130,18 @@ public:
   /// @brief Field _time, offset 0x30, size 0x4
   __declspec(property(get = __cordl_internal_get__time, put = __cordl_internal_set__time)) float_t _time;
 
-  /// @brief Method GetAverageValue, addr 0x5d3030c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetAverageValue, addr 0x5d17bcc, size 0x8, virtual false, abstract: false, final false
   inline float_t GetAverageValue();
 
-  /// @brief Method GetHistoryValues, addr 0x5d3031c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetHistoryValues, addr 0x5d17bdc, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::Queue_1<float_t>* GetHistoryValues();
 
-  /// @brief Method GetLastValue, addr 0x5d30314, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetLastValue, addr 0x5d17bd4, size 0x8, virtual false, abstract: false, final false
   inline float_t GetLastValue();
 
   static inline ::GlobalNamespace::AveragingValueRecorder* New_ctor(float_t averageWindowDuration, float_t historyWindowDuration, float_t historyValuesPerSecond);
 
-  /// @brief Method Update, addr 0x5d3007c, size 0x288, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5d1793c, size 0x288, virtual false, abstract: false, final false
   inline void Update(float_t value, float_t deltaTime);
 
   constexpr float_t const& __cordl_internal_get__averageValue() const;
@@ -204,7 +204,7 @@ public:
 
   constexpr void __cordl_internal_set__time(float_t value);
 
-  /// @brief Method .ctor, addr 0x5d2ff54, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d17814, size 0x128, virtual false, abstract: false, final false
   inline void _ctor(float_t averageWindowDuration, float_t historyWindowDuration, float_t historyValuesPerSecond);
 
 protected:

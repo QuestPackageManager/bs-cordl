@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/PathRef.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -38,13 +38,13 @@ public:
 
   constexpr void __cordl_internal_set_m_Path(::Unity::Properties::PropertyPath value);
 
-  /// @brief Method .ctor, addr 0x7192c24, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7179ea8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsEmpty, addr 0x7192c14, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_IsEmpty, addr 0x7179e98, size 0x10, virtual false, abstract: false, final false
   inline bool get_IsEmpty();
 
-  /// @brief Method get_path, addr 0x7192c0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_path, addr 0x7179e90, size 0x8, virtual false, abstract: false, final false
   inline ::by_ref<::Unity::Properties::PropertyPath> get_path();
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/ArgumentNullException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__ArgumentException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ArgumentNullException)
 namespace System::Runtime::Serialization {
 class SerializationInfo;
@@ -34,16 +34,16 @@ public:
 
   static inline ::System::ArgumentNullException* New_ctor(::StringW paramName, ::StringW message);
 
-  /// @brief Method .ctor, addr 0x6003814, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5feaa80, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x60038ac, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5feab18, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x5ffbb50, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fe2dbc, size 0x70, virtual false, abstract: false, final false
   inline void _ctor(::StringW paramName);
 
-  /// @brief Method .ctor, addr 0x6003874, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5feaae0, size 0x38, virtual false, abstract: false, final false
   inline void _ctor(::StringW paramName, ::StringW message);
 
 protected:

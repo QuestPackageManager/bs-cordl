@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/EnterPlayerGuestNameViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__ViewController_def.hpp"
 #include "System/zzzz__MulticastDelegate_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(EnterPlayerGuestNameViewController)
 namespace GlobalNamespace {
@@ -80,18 +80,18 @@ namespace GlobalNamespace {
 class CORDL_TYPE EnterPlayerGuestNameViewController_FinishDelegate : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x5e728a8, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x5e59b14, size 0x28, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(::GlobalNamespace::EnterPlayerGuestNameViewController* viewController, ::StringW playerName, ::System::AsyncCallback* callback, ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x5e728d0, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x5e59b3c, size 0xc, virtual true, abstract: false, final false
   inline void EndInvoke(::System::IAsyncResult* result);
 
-  /// @brief Method Invoke, addr 0x5e72894, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x5e59b00, size 0x14, virtual true, abstract: false, final false
   inline void Invoke(::GlobalNamespace::EnterPlayerGuestNameViewController* viewController, ::StringW playerName);
 
   static inline ::GlobalNamespace::EnterPlayerGuestNameViewController_FinishDelegate* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x5e7274c, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e599b8, size 0x148, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -133,7 +133,7 @@ public:
 
   static inline ::GlobalNamespace::EnterPlayerGuestNameViewController___c__DisplayClass11_0* New_ctor();
 
-  /// @brief Method <DidActivate>b__0, addr 0x5e728dc, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__0, addr 0x5e59b48, size 0x150, virtual false, abstract: false, final false
   inline void _DidActivate_b__0(int32_t idx, ::GlobalNamespace::GuestNameButtonsListItem* item);
 
   constexpr ::UnityW<::GlobalNamespace::EnterPlayerGuestNameViewController> const& __cordl_internal_get___4__this() const;
@@ -148,7 +148,7 @@ public:
 
   constexpr void __cordl_internal_set_guestPlayerNames(::System::Collections::Generic::List_1<::StringW>* value);
 
-  /// @brief Method .ctor, addr 0x5e725a0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e5980c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -201,7 +201,7 @@ public:
 
   static inline ::GlobalNamespace::EnterPlayerGuestNameViewController___c__DisplayClass11_1* New_ctor();
 
-  /// @brief Method <DidActivate>b__1, addr 0x5e72a30, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__1, addr 0x5e59c9c, size 0x38, virtual false, abstract: false, final false
   inline void _DidActivate_b__1();
 
   constexpr ::GlobalNamespace::EnterPlayerGuestNameViewController___c__DisplayClass11_0* const& __cordl_internal_get_CS$__8__locals1() const;
@@ -216,7 +216,7 @@ public:
 
   constexpr void __cordl_internal_set_guestPlayerName(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5e72a2c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e59c98, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -286,18 +286,18 @@ public:
   /// @brief Field _uiKeyboard, offset 0x80, size 0x8
   __declspec(property(get = __cordl_internal_get__uiKeyboard, put = __cordl_internal_set__uiKeyboard)) ::UnityW<::HMUI::UIKeyboard> _uiKeyboard;
 
-  /// @brief Method DidActivate, addr 0x5e72338, size 0x268, virtual true, abstract: false, final false
+  /// @brief Method DidActivate, addr 0x5e595a4, size 0x268, virtual true, abstract: false, final false
   inline void DidActivate(bool firstActivation, bool addedToHierarchy, bool screenSystemEnabling);
 
-  /// @brief Method DidDeactivate, addr 0x5e725a4, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method DidDeactivate, addr 0x5e59810, size 0xbc, virtual true, abstract: false, final false
   inline void DidDeactivate(bool removedFromHierarchy, bool screenSystemDisabling);
 
-  /// @brief Method Init, addr 0x5e72330, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5e5959c, size 0x8, virtual false, abstract: false, final false
   inline void Init(::GlobalNamespace::EnterPlayerGuestNameViewController_FinishDelegate* didFinishCallback);
 
   static inline ::GlobalNamespace::EnterPlayerGuestNameViewController* New_ctor();
 
-  /// @brief Method OkButtonPressed, addr 0x5e72660, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method OkButtonPressed, addr 0x5e598cc, size 0xe8, virtual false, abstract: false, final false
   inline void OkButtonPressed();
 
   constexpr ::GlobalNamespace::EnterPlayerGuestNameViewController_FinishDelegate* const& __cordl_internal_get__didFinishCallback() const;
@@ -336,7 +336,7 @@ public:
 
   constexpr void __cordl_internal_set__uiKeyboard(::UnityW<::HMUI::UIKeyboard> value);
 
-  /// @brief Method .ctor, addr 0x5e72748, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e599b4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

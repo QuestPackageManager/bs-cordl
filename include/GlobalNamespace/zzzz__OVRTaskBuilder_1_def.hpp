@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRTaskBuilder_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__OVRTask_1_def.hpp"
@@ -108,7 +108,7 @@ public:
   OVRTaskBuilder_1_PooledStateMachine(OVRTaskBuilder_1_PooledStateMachine const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7988 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7986 };
 
   /// @brief Field Task, offset: 0x10, size: 0x14, def value: None
   ::System::Nullable_1<::GlobalNamespace::OVRTask_1<T>> ___Task;
@@ -179,7 +179,7 @@ public:
   OVRTaskBuilder_1_PooledStateMachine_1(OVRTaskBuilder_1_PooledStateMachine_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7989 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7987 };
 
   /// @brief Field StateMachine, offset: 0x30, size: 0x8, def value: None
   TStateMachine ___StateMachine;
@@ -250,7 +250,7 @@ public:
   constexpr OVRTaskBuilder_1(::GlobalNamespace::OVRTaskBuilder_1_PooledStateMachine<T>* _pooledStateMachine, ::System::Nullable_1<::GlobalNamespace::OVRTask_1<T>> _task) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7990 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7988 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };

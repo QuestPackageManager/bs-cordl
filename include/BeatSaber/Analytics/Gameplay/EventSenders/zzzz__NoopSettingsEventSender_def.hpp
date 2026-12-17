@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Analytics/Gameplay/EventSenders/NoopSettingsEventSender.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(NoopSettingsEventSender)
 namespace BeatSaber::Analytics::Gameplay::EventSenders {
@@ -35,23 +35,23 @@ public:
 
   static inline ::BeatSaber::Analytics::Gameplay::EventSenders::NoopSettingsEventSender* New_ctor();
 
-  /// @brief Method SendChange, addr 0x3506560, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method SendChange, addr 0x34f9d68, size 0x4, virtual true, abstract: false, final true
   inline void
   SendChange(/* [TupleElementNames(new[] { "metricName", "value" })] [Nullable(new[] { 1, 0, 1 })] */ ::System::Collections::Generic::List_1<::System::ValueTuple_2<::StringW, float_t>>* metrics);
 
   /// [NullableContext(1)]
-  /// @brief Method SendColorsOverride, addr 0x3506564, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method SendColorsOverride, addr 0x34f9d6c, size 0x4, virtual true, abstract: false, final true
   inline void SendColorsOverride(::StringW configPayload);
 
   /// [NullableContext(1)]
-  /// @brief Method SendEnvironmentOverride, addr 0x3506568, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method SendEnvironmentOverride, addr 0x34f9d70, size 0x4, virtual true, abstract: false, final true
   inline void SendEnvironmentOverride(::StringW configPayload);
 
-  /// @brief Method SendSnapshot, addr 0x3506558, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method SendSnapshot, addr 0x34f9d60, size 0x8, virtual true, abstract: false, final true
   inline bool
   SendSnapshot(/* [TupleElementNames(new[] { "metricName", "value" })] [Nullable(new[] { 1, 0, 1 })] */ ::System::Collections::Generic::List_1<::System::ValueTuple_2<::StringW, float_t>>* metrics);
 
-  /// @brief Method .ctor, addr 0x3503344, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x34f6b4c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender"
@@ -72,7 +72,7 @@ public:
   NoopSettingsEventSender(NoopSettingsEventSender const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22927 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22843 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

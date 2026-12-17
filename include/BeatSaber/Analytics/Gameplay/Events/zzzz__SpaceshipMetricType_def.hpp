@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Analytics/Gameplay/Events/SpaceshipMetricType.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SpaceshipMetricType)
 // Forward declare root types
 namespace BeatSaber::Analytics::Gameplay::Events {
@@ -83,7 +83,7 @@ public:
 
   static inline ::BeatSaber::Analytics::Gameplay::Events::SpaceshipMetricType* New_ctor(::StringW value);
 
-  /// @brief Method ToString, addr 0x3504b1c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x34f8324, size 0x8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::StringW const& __cordl_internal_get__Value_k__BackingField() const;
@@ -92,7 +92,7 @@ public:
 
   constexpr void __cordl_internal_set__Value_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x3504b14, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x34f831c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW value);
 
   static inline ::BeatSaber::Analytics::Gameplay::Events::SpaceshipMetricType* getStaticF_Action();
@@ -132,7 +132,7 @@ public:
   static inline ::BeatSaber::Analytics::Gameplay::Events::SpaceshipMetricType* getStaticF_Social();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Value, addr 0x3504b0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x34f8314, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Value();
 
   static inline void setStaticF_Action(::BeatSaber::Analytics::Gameplay::Events::SpaceshipMetricType* value);
@@ -186,7 +186,7 @@ public:
   SpaceshipMetricType(SpaceshipMetricType const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22907 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22823 };
 
   /// [CompilerGenerated]
   /// @brief Field <Value>k__BackingField, offset: 0x10, size: 0x8, def value: None

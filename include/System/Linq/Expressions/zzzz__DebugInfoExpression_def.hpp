@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/DebugInfoExpression.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/zzzz__Expression_def.hpp"
@@ -46,16 +46,16 @@ public:
   constexpr void __cordl_internal_set__Document_k__BackingField(::System::Linq::Expressions::SymbolDocumentInfo* value);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Document, addr 0x63d3ea4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Document, addr 0x63bb11c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Linq::Expressions::SymbolDocumentInfo* get_Document();
 
-  /// @brief Method get_EndLine, addr 0x63d3e7c, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method get_EndLine, addr 0x63bb0f4, size 0x28, virtual true, abstract: false, final false
   inline int32_t get_EndLine();
 
-  /// @brief Method get_IsClear, addr 0x63d3eac, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method get_IsClear, addr 0x63bb124, size 0x28, virtual true, abstract: false, final false
   inline bool get_IsClear();
 
-  /// @brief Method get_StartLine, addr 0x63d3e54, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method get_StartLine, addr 0x63bb0cc, size 0x28, virtual true, abstract: false, final false
   inline int32_t get_StartLine();
 
 protected:
@@ -73,7 +73,7 @@ public:
   DebugInfoExpression(DebugInfoExpression const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16722 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16720 };
 
   /// [CompilerGenerated]
   /// @brief Field <Document>k__BackingField, offset: 0x10, size: 0x8, def value: None

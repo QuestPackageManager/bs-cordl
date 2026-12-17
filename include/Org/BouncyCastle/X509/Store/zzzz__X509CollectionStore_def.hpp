@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/X509/Store/X509CollectionStore.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -34,7 +34,7 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::X509::Store::IX509Store"
   constexpr operator ::Org::BouncyCastle::X509::Store::IX509Store*() noexcept;
 
-  /// @brief Method GetMatches, addr 0x38f1954, size 0x42c, virtual true, abstract: false, final true
+  /// @brief Method GetMatches, addr 0x38dc16c, size 0x42c, virtual true, abstract: false, final true
   inline ::System::Collections::ICollection* GetMatches(::Org::BouncyCastle::X509::Store::IX509Selector* selector);
 
   static inline ::Org::BouncyCastle::X509::Store::X509CollectionStore* New_ctor(::System::Collections::ICollection* collection);
@@ -45,7 +45,7 @@ public:
 
   constexpr void __cordl_internal_set__local(::System::Collections::ICollection* value);
 
-  /// @brief Method .ctor, addr 0x38f18e8, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38dc100, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::ICollection* collection);
 
   /// @brief Convert to "::Org::BouncyCastle::X509::Store::IX509Store"

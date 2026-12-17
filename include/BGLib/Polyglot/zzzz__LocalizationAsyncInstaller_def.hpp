@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "BGLib/Polyglot/LocalizationAsyncInstaller.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BGLib/AppFlow/Initialization/zzzz__AddressablesAsyncInstaller_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(LocalizationAsyncInstaller)
 namespace BGLib::AppFlow::Initialization {
 class IInstallerRegistry;
@@ -63,10 +63,10 @@ public:
   static inline ::BGLib::Polyglot::LocalizationAsyncInstaller___c* New_ctor();
 
   /// [NullableContext(0)]
-  /// @brief Method <LocalizationContentToAsset>b__6_0, addr 0x35ccd68, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method <LocalizationContentToAsset>b__6_0, addr 0x35b7580, size 0x50, virtual false, abstract: false, final false
   inline ::BGLib::Polyglot::LocalizationAsset* _LocalizationContentToAsset_b__6_0(::UnityEngine::TextAsset* localizationTextAsset);
 
-  /// @brief Method .ctor, addr 0x35ccd64, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35b757c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::BGLib::Polyglot::LocalizationAsyncInstaller___c* getStaticF___9();
@@ -92,7 +92,7 @@ public:
   LocalizationAsyncInstaller___c(LocalizationAsyncInstaller___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23133 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23049 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -119,16 +119,16 @@ public:
 
   __declspec(property(get = get_assetLabelRuntimeKey)) ::StringW assetLabelRuntimeKey;
 
-  /// @brief Method InstallBindings, addr 0x35ccaec, size 0x17c, virtual true, abstract: false, final false
+  /// @brief Method InstallBindings, addr 0x35b7304, size 0x17c, virtual true, abstract: false, final false
   inline void InstallBindings();
 
-  /// @brief Method LoadLocalizationAssetsSync, addr 0x35ccc68, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method LoadLocalizationAssetsSync, addr 0x35b7480, size 0x64, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::List_1<::BGLib::Polyglot::LocalizationAsset*>* LoadLocalizationAssetsSync();
 
-  /// @brief Method LoadResourcesBeforeInstall, addr 0x35cc9b0, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method LoadResourcesBeforeInstall, addr 0x35b71c8, size 0x1c, virtual true, abstract: false, final false
   inline void LoadResourcesBeforeInstall(::System::Collections::Generic::IList_1<::UnityW<::UnityEngine::TextAsset>>* assets, ::BGLib::AppFlow::Initialization::IInstallerRegistry* registry);
 
-  /// @brief Method LocalizationContentToAsset, addr 0x35cc9cc, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method LocalizationContentToAsset, addr 0x35b71e4, size 0x120, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::List_1<::BGLib::Polyglot::LocalizationAsset*>*
   LocalizationContentToAsset(::System::Collections::Generic::IEnumerable_1<::UnityW<::UnityEngine::TextAsset>>* content);
 
@@ -146,10 +146,10 @@ public:
 
   constexpr void __cordl_internal_set__mainPolyglotAsset(::UnityW<::BGLib::Polyglot::Localization> value);
 
-  /// @brief Method .ctor, addr 0x35ccccc, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35b74e4, size 0x44, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_assetLabelRuntimeKey, addr 0x35cc96c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_assetLabelRuntimeKey, addr 0x35b7184, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_assetLabelRuntimeKey();
 
 protected:
@@ -167,7 +167,7 @@ public:
   LocalizationAsyncInstaller(LocalizationAsyncInstaller const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23134 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23050 };
 
   /// @brief Field kLocalizationContentLabel offset 0xffffffff size 0x8
   static constexpr ::ConstString kLocalizationContentLabel{ u"LocalizationContent" };

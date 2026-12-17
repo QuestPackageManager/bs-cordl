@@ -13,7 +13,7 @@ inline int64_t UnityEngine::InputSystem::LowLevel::InputRuntimeExtensions::Devic
                                               { "DeviceCommand",
                                                 { ::i2c::class_of<TCommand>() },
                                                 { ::i2c::type_of<::UnityEngine::InputSystem::LowLevel::IInputRuntime*>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<::by_ref<TCommand>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TCommand>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TCommand>() }));
   return ::cordl_internals::RunMethodRethrow<int64_t>(nullptr, ___internal_method, runtime, deviceId, command);
 }
 // Ctor Parameters []

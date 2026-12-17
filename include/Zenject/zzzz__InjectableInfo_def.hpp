@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Zenject/InjectableInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Zenject/zzzz__InjectSources_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(InjectableInfo)
 namespace System {
 class Object;
@@ -88,7 +88,7 @@ public:
 
   constexpr void __cordl_internal_set_SourceType(::Zenject::InjectSources value);
 
-  /// @brief Method .ctor, addr 0x73185b8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72ff840, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(bool optional, ::System::Object* identifier, ::StringW memberName, ::System::Type* memberType, ::System::Object* defaultValue, ::Zenject::InjectSources sourceType);
 
 protected:
@@ -106,7 +106,7 @@ public:
   InjectableInfo(InjectableInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23454 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23370 };
 
   /// @brief Field Optional, offset: 0x10, size: 0x1, def value: None
   bool ___Optional;

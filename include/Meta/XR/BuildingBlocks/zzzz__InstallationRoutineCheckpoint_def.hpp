@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/BuildingBlocks/InstallationRoutineCheckpoint.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(InstallationRoutineCheckpoint)
 namespace Meta::XR::BuildingBlocks {
 class VariantCheckpoint;
@@ -52,13 +52,13 @@ public:
 
   constexpr void __cordl_internal_set__installationVariants(::System::Collections::Generic::List_1<::Meta::XR::BuildingBlocks::VariantCheckpoint*>* value);
 
-  /// @brief Method .ctor, addr 0x5e906f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e77960, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW installationRoutineId, ::System::Collections::Generic::List_1<::Meta::XR::BuildingBlocks::VariantCheckpoint*>* installationVariants);
 
-  /// @brief Method get_InstallationRoutineId, addr 0x5e906e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_InstallationRoutineId, addr 0x5e77950, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_InstallationRoutineId();
 
-  /// @brief Method get_InstallationVariants, addr 0x5e906ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_InstallationVariants, addr 0x5e77958, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::Meta::XR::BuildingBlocks::VariantCheckpoint*>* get_InstallationVariants();
 
 protected:
@@ -76,7 +76,7 @@ public:
   InstallationRoutineCheckpoint(InstallationRoutineCheckpoint const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22162 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22078 };
 
   /// [SerializeField]
   /// [HideInInspector]

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Data/DataViewListener.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -59,42 +59,42 @@ public:
   /// @brief Field _table, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get__table, put = __cordl_internal_set__table)) ::System::Data::DataTable* _table;
 
-  /// @brief Method ChildRelationCollectionChanged, addr 0x648e5cc, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method ChildRelationCollectionChanged, addr 0x6475844, size 0xc0, virtual false, abstract: false, final false
   inline void ChildRelationCollectionChanged(::System::Object* sender, ::System::ComponentModel::CollectionChangeEventArgs* e);
 
-  /// @brief Method CleanUp, addr 0x648e68c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method CleanUp, addr 0x6475904, size 0x18, virtual false, abstract: false, final false
   inline void CleanUp(bool updateListeners);
 
-  /// @brief Method ColumnCollectionChanged, addr 0x648e764, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method ColumnCollectionChanged, addr 0x64759dc, size 0xd0, virtual false, abstract: false, final false
   inline void ColumnCollectionChanged(::System::Object* sender, ::System::ComponentModel::CollectionChangeEventArgs* e);
 
-  /// @brief Method IndexListChanged, addr 0x648e910, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method IndexListChanged, addr 0x6475b88, size 0xc0, virtual false, abstract: false, final false
   inline void IndexListChanged(::System::ComponentModel::ListChangedEventArgs* e);
 
-  /// @brief Method MaintainDataView, addr 0x648e834, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method MaintainDataView, addr 0x6475aac, size 0xdc, virtual false, abstract: false, final false
   inline void MaintainDataView(::System::ComponentModel::ListChangedType changedType, ::System::Data::DataRow* row, bool trackAddRemove);
 
   static inline ::System::Data::DataViewListener* New_ctor(::System::Data::DataView* dv);
 
-  /// @brief Method ParentRelationCollectionChanged, addr 0x648e6a4, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method ParentRelationCollectionChanged, addr 0x647591c, size 0xc0, virtual false, abstract: false, final false
   inline void ParentRelationCollectionChanged(::System::Object* sender, ::System::ComponentModel::CollectionChangeEventArgs* e);
 
-  /// @brief Method RegisterListChangedEvent, addr 0x648dda0, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method RegisterListChangedEvent, addr 0x6475018, size 0xe0, virtual false, abstract: false, final false
   inline void RegisterListChangedEvent(::System::Data::Index* index);
 
-  /// @brief Method RegisterListener, addr 0x648e9d0, size 0x238, virtual false, abstract: false, final false
+  /// @brief Method RegisterListener, addr 0x6475c48, size 0x238, virtual false, abstract: false, final false
   inline void RegisterListener(::System::Data::DataTable* table);
 
-  /// @brief Method RegisterMetaDataEvents, addr 0x648abb0, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method RegisterMetaDataEvents, addr 0x6471e28, size 0x1e4, virtual false, abstract: false, final false
   inline void RegisterMetaDataEvents(::System::Data::DataTable* table);
 
-  /// @brief Method UnregisterListChangedEvent, addr 0x648dca8, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method UnregisterListChangedEvent, addr 0x6474f20, size 0xf8, virtual false, abstract: false, final false
   inline void UnregisterListChangedEvent();
 
-  /// @brief Method UnregisterMetaDataEvents, addr 0x648b898, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method UnregisterMetaDataEvents, addr 0x6472b10, size 0x8, virtual false, abstract: false, final false
   inline void UnregisterMetaDataEvents();
 
-  /// @brief Method UnregisterMetaDataEvents, addr 0x648ec08, size 0x2b0, virtual false, abstract: false, final false
+  /// @brief Method UnregisterMetaDataEvents, addr 0x6475e80, size 0x2b0, virtual false, abstract: false, final false
   inline void UnregisterMetaDataEvents(bool updateListeners);
 
   constexpr ::System::WeakReference* const& __cordl_internal_get__dvWeak() const;
@@ -121,7 +121,7 @@ public:
 
   constexpr void __cordl_internal_set__table(::System::Data::DataTable* value);
 
-  /// @brief Method .ctor, addr 0x648ab28, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6471da0, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(::System::Data::DataView* dv);
 
 protected:
@@ -139,7 +139,7 @@ public:
   DataViewListener(DataViewListener const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14046 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14044 };
 
   /// @brief Field _dvWeak, offset: 0x10, size: 0x8, def value: None
   ::System::WeakReference* ____dvWeak;

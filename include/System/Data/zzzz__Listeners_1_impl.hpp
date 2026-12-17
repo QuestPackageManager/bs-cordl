@@ -120,7 +120,7 @@ inline void System::Data::Listeners_1<TElem>::Notify(T1 arg1, T2 arg2, T3 arg3, 
                                        { "Notify",
                                          { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() },
                                          { ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>(), ::i2c::type_of<::System::Data::Listeners_1_Action_4<TElem, TElem, T1, T2, T3>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, arg1, arg2, arg3, action);
 }
 template <typename TElem> inline void System::Data::Listeners_1<TElem>::RemoveNullListeners(int32_t nullIndex) {

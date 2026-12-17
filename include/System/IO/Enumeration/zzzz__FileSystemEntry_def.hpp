@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/IO/Enumeration/FileSystemEntry.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__Interop_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "System/IO/zzzz__FileStatus_def.hpp"
 #include "System/zzzz__ReadOnlySpan_1_def.hpp"
 #include "System/zzzz__Span_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(FileSystemEntry)
 namespace GlobalNamespace {
@@ -102,51 +102,51 @@ public:
 
   __declspec(property(get = get_RootDirectory, put = set_RootDirectory)) ::System::ReadOnlySpan_1<char16_t> RootDirectory;
 
-  /// @brief Method Initialize, addr 0x60783d4, size 0x2e0, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x605f640, size 0x2e0, virtual false, abstract: false, final false
   static inline ::System::IO::FileAttributes Initialize(::by_ref<::System::IO::Enumeration::FileSystemEntry> entry, ::GlobalNamespace::Sys_Interop_DirectoryEntry directoryEntry,
                                                         ::System::ReadOnlySpan_1<char16_t> directory, ::System::ReadOnlySpan_1<char16_t> rootDirectory,
                                                         ::System::ReadOnlySpan_1<char16_t> originalRootDirectory, ::System::Span_1<char16_t> pathBuffer);
 
-  /// @brief Method ToSpecifiedFullPath, addr 0x6078934, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method ToSpecifiedFullPath, addr 0x605fba0, size 0x194, virtual false, abstract: false, final false
   inline ::StringW ToSpecifiedFullPath();
 
-  /// @brief Method get_Attributes, addr 0x60788e4, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method get_Attributes, addr 0x605fb50, size 0x48, virtual false, abstract: false, final false
   inline ::System::IO::FileAttributes get_Attributes();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_Directory, addr 0x6078890, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_Directory, addr 0x605fafc, size 0x10, virtual false, abstract: false, final false
   inline ::System::ReadOnlySpan_1<char16_t> get_Directory();
 
-  /// @brief Method get_FileName, addr 0x6078810, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_FileName, addr 0x605fa7c, size 0x80, virtual false, abstract: false, final false
   inline ::System::ReadOnlySpan_1<char16_t> get_FileName();
 
-  /// @brief Method get_FullPath, addr 0x60786b4, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method get_FullPath, addr 0x605f920, size 0x15c, virtual false, abstract: false, final false
   inline ::System::ReadOnlySpan_1<char16_t> get_FullPath();
 
-  /// @brief Method get_IsDirectory, addr 0x607892c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsDirectory, addr 0x605fb98, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsDirectory();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_OriginalRootDirectory, addr 0x60788c8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_OriginalRootDirectory, addr 0x605fb34, size 0x10, virtual false, abstract: false, final false
   inline ::System::ReadOnlySpan_1<char16_t> get_OriginalRootDirectory();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_RootDirectory, addr 0x60788ac, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_RootDirectory, addr 0x605fb18, size 0x10, virtual false, abstract: false, final false
   inline ::System::ReadOnlySpan_1<char16_t> get_RootDirectory();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Directory, addr 0x60788a0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_Directory, addr 0x605fb0c, size 0xc, virtual false, abstract: false, final false
   inline void set_Directory(::System::ReadOnlySpan_1<char16_t> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_OriginalRootDirectory, addr 0x60788d8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_OriginalRootDirectory, addr 0x605fb44, size 0xc, virtual false, abstract: false, final false
   inline void set_OriginalRootDirectory(::System::ReadOnlySpan_1<char16_t> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_RootDirectory, addr 0x60788bc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_RootDirectory, addr 0x605fb28, size 0xc, virtual false, abstract: false, final false
   inline void set_RootDirectory(::System::ReadOnlySpan_1<char16_t> value);
 
   // Ctor Parameters []

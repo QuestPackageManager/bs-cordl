@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/HealthWarningFlowCoordinator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BGLib/Polyglot/zzzz__LocalizationLanguage_def.hpp"
@@ -12,7 +12,7 @@ CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__AsyncTaskMethodBuilder_def.hpp"
 #include "System/Runtime/CompilerServices/zzzz__TaskAwaiter_1_def.hpp"
 #include "System/Runtime/CompilerServices/zzzz__TaskAwaiter_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(HealthWarningFlowCoordinator)
@@ -181,11 +181,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5e63180, size 0x33c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5e4a3ec, size 0x33c, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5e634bc, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5e4a728, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -246,11 +246,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5e63528, size 0x27c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5e4a794, size 0x27c, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5e637a4, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5e4aa10, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -311,11 +311,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5e63810, size 0x83c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5e4aa7c, size 0x83c, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5e6404c, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5e4b2b8, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -375,11 +375,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5e640b8, size 0x414, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5e4b324, size 0x414, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5e644cc, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5e4b738, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -446,11 +446,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5e64538, size 0x3ac, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5e4b7a4, size 0x3ac, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5e648e4, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5e4bb50, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -518,11 +518,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5e64950, size 0x5ac, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5e4bbbc, size 0x5ac, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5e64efc, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5e4c168, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -595,11 +595,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5e64f68, size 0x25c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5e4c1d4, size 0x25c, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5e651c4, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5e4c430, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -660,11 +660,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5e65230, size 0x3b0, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5e4c49c, size 0x3b0, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5e655e0, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5e4c84c, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -726,11 +726,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5e6564c, size 0x670, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5e4c8b8, size 0x670, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5e65cbc, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5e4cf28, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -903,64 +903,64 @@ public:
                       put = __cordl_internal_set__viewControllerTitles)) ::System::Collections::Generic::Dictionary_2<::UnityW<::HMUI::ViewController>, ::StringW>* _viewControllerTitles;
 
   /// [AsyncStateMachine(typeof(HealthWarningFlowCoordinator::<AgreeToEulaAsync>d__36))]
-  /// @brief Method AgreeToEulaAsync, addr 0x5e62e0c, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method AgreeToEulaAsync, addr 0x5e4a078, size 0xb0, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* AgreeToEulaAsync();
 
   /// [AsyncStateMachine(typeof(HealthWarningFlowCoordinator::<AgreeToPrivacyPolicyAsync>d__35))]
-  /// @brief Method AgreeToPrivacyPolicyAsync, addr 0x5e62d5c, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method AgreeToPrivacyPolicyAsync, addr 0x5e49fc8, size 0xb0, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* AgreeToPrivacyPolicyAsync();
 
-  /// @brief Method DidActivate, addr 0x5e6254c, size 0x370, virtual true, abstract: false, final false
+  /// @brief Method DidActivate, addr 0x5e497b8, size 0x370, virtual true, abstract: false, final false
   inline void DidActivate(bool firstActivation, bool addedToHierarchy, bool screenSystemEnabling);
 
   static inline ::GlobalNamespace::HealthWarningFlowCoordinator* New_ctor();
 
   /// [AsyncStateMachine(typeof(HealthWarningFlowCoordinator::<RunAsync>d__31))]
-  /// @brief Method RunAsync, addr 0x5e62a94, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method RunAsync, addr 0x5e49d00, size 0xb0, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* RunAsync();
 
   /// [AsyncStateMachine(typeof(HealthWarningFlowCoordinator::<SelectLanguageAsync>d__32))]
-  /// @brief Method SelectLanguageAsync, addr 0x5e62b44, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method SelectLanguageAsync, addr 0x5e49db0, size 0xb4, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* SelectLanguageAsync();
 
   /// [AsyncStateMachine(typeof(HealthWarningFlowCoordinator::<SelectRegionAsync>d__34))]
-  /// @brief Method SelectRegionAsync, addr 0x5e62ca8, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method SelectRegionAsync, addr 0x5e49f14, size 0xb4, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* SelectRegionAsync();
 
   /// [AsyncStateMachine(typeof(HealthWarningFlowCoordinator::<ShowExplicitContentWarningAsync>d__38))]
-  /// @brief Method ShowExplicitContentWarningAsync, addr 0x5e62f6c, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method ShowExplicitContentWarningAsync, addr 0x5e4a1d8, size 0xb0, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* ShowExplicitContentWarningAsync();
 
   /// [AsyncStateMachine(typeof(HealthWarningFlowCoordinator::<ShowHealthWarningAsync>d__37))]
-  /// @brief Method ShowHealthWarningAsync, addr 0x5e62ebc, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method ShowHealthWarningAsync, addr 0x5e4a128, size 0xb0, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* ShowHealthWarningAsync();
 
   /// [AsyncStateMachine(typeof(HealthWarningFlowCoordinator::<ShowSelectLanguageViewControllerAsync>d__33))]
-  /// @brief Method ShowSelectLanguageViewControllerAsync, addr 0x5e62bf8, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method ShowSelectLanguageViewControllerAsync, addr 0x5e49e64, size 0xb0, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* ShowSelectLanguageViewControllerAsync();
 
-  /// @brief Method ShowTopViewController, addr 0x5e628bc, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method ShowTopViewController, addr 0x5e49b28, size 0x108, virtual false, abstract: false, final false
   inline void ShowTopViewController(::HMUI::ViewController* viewController);
 
-  /// @brief Method ShowTopViewControllerAsync, addr 0x5e629c4, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method ShowTopViewControllerAsync, addr 0x5e49c30, size 0x44, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* ShowTopViewControllerAsync(::GlobalNamespace::CompletableViewController* viewController);
 
   /// @brief Method ShowTopViewControllerAsync, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> inline ::System::Threading::Tasks::Task_1<T>* ShowTopViewControllerAsync(::GlobalNamespace::CompletableViewController_1<T>* viewController);
 
-  /// @brief Method TopViewControllerWillChange, addr 0x5e62a08, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method TopViewControllerWillChange, addr 0x5e49c74, size 0x8c, virtual true, abstract: false, final false
   inline void TopViewControllerWillChange(::HMUI::ViewController* oldViewController, ::HMUI::ViewController* newViewController, ::HMUI::ViewController_AnimationType animationType);
 
   /// [AsyncStateMachine(typeof(HealthWarningFlowCoordinator::<UpdateUacAsync>d__39))]
-  /// @brief Method UpdateUacAsync, addr 0x5e6301c, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method UpdateUacAsync, addr 0x5e4a288, size 0xb4, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* UpdateUacAsync();
 
   /// [CompilerGenerated]
-  /// @brief Method <RunAsync>b__31_0, addr 0x5e630d8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <RunAsync>b__31_0, addr 0x5e4a344, size 0x20, virtual false, abstract: false, final false
   inline bool _RunAsync_b__31_0();
 
   /// [CompilerGenerated]
-  /// @brief Method <ShowSelectLanguageViewControllerAsync>g__HandleDidChangeLanguage|33_0, addr 0x5e630f8, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method <ShowSelectLanguageViewControllerAsync>g__HandleDidChangeLanguage|33_0, addr 0x5e4a364, size 0x88, virtual false, abstract: false, final false
   inline void _ShowSelectLanguageViewControllerAsync_g__HandleDidChangeLanguage_33_0(::BGLib::Polyglot::LocalizationLanguage language);
 
   constexpr ::GlobalNamespace::BeatmapLevelsModel* const& __cordl_internal_get__beatmapLevelsModel() const;
@@ -1083,7 +1083,7 @@ public:
 
   constexpr void __cordl_internal_set__viewControllerTitles(::System::Collections::Generic::Dictionary_2<::UnityW<::HMUI::ViewController>, ::StringW>* value);
 
-  /// @brief Method .ctor, addr 0x5e630d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e4a33c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

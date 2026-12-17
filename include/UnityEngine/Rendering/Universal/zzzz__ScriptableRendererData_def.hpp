@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/ScriptableRendererData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -81,7 +81,7 @@ public:
 
   constexpr void __cordl_internal_set_hdrDebugViewPS(::UnityW<::UnityEngine::Shader> value);
 
-  /// @brief Method .ctor, addr 0x6cdfe6c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cc70e4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -99,7 +99,7 @@ public:
   ScriptableRendererData_DebugShaderResources(ScriptableRendererData_DebugShaderResources const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12958 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12956 };
 
   /// [Obsolete("Moved to UniversalRenderPipelineDebugShaders on GraphicsSettings. #from(2023.3)")]
   /// [Reload("Shaders/Debug/DebugReplacement.shader", (UnityEngine.Rendering.ReloadAttribute::Package)1)]
@@ -197,7 +197,7 @@ public:
 
   constexpr void __cordl_internal_set_probeVolumeSamplingDebugShader(::UnityW<::UnityEngine::Shader> value);
 
-  /// @brief Method .ctor, addr 0x6cdfe70, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cc70e8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -215,7 +215,7 @@ public:
   ScriptableRendererData_ProbeVolumeResources(ScriptableRendererData_ProbeVolumeResources const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12959 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12957 };
 
   /// [Obsolete("This shader is now in the ProbeVolumeDebugResources class. #from(2023.3)")]
   /// @brief Field probeVolumeDebugShader, offset: 0x10, size: 0x8, def value: None
@@ -316,18 +316,18 @@ public:
   /// @brief Method Create, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::UnityEngine::Rendering::Universal::ScriptableRenderer* Create();
 
-  /// @brief Method InternalCreateRenderer, addr 0x6cdfd60, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method InternalCreateRenderer, addr 0x6cc6fd8, size 0x10, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::ScriptableRenderer* InternalCreateRenderer();
 
   static inline ::UnityEngine::Rendering::Universal::ScriptableRendererData* New_ctor();
 
-  /// @brief Method OnEnable, addr 0x6cdfd7c, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x6cc6ff4, size 0xc, virtual true, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnValidate, addr 0x6cdfd70, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method OnValidate, addr 0x6cc6fe8, size 0xc, virtual true, abstract: false, final false
   inline void OnValidate();
 
-  /// @brief Method SetDirty, addr 0x6cdfd54, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method SetDirty, addr 0x6cc6fcc, size 0xc, virtual false, abstract: false, final false
   inline void SetDirty();
 
   /// @brief Method TryGetRendererFeature, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -383,36 +383,36 @@ public:
 
   constexpr void __cordl_internal_set_probeVolumeResources(::UnityEngine::Rendering::Universal::ScriptableRendererData_ProbeVolumeResources* value);
 
-  /// @brief Method .ctor, addr 0x6cdfda0, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cc7018, size 0xcc, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_isInvalidated, addr 0x6cdfd1c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isInvalidated, addr 0x6cc6f94, size 0x8, virtual false, abstract: false, final false
   inline bool get_isInvalidated();
 
-  /// @brief Method get_rendererFeatures, addr 0x6cdfd4c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rendererFeatures, addr 0x6cc6fc4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::Rendering::Universal::ScriptableRendererFeature>>* get_rendererFeatures();
 
-  /// @brief Method get_stripAdditionalLightOffVariants, addr 0x6cdfd3c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_stripAdditionalLightOffVariants, addr 0x6cc6fb4, size 0x8, virtual true, abstract: false, final false
   inline bool get_stripAdditionalLightOffVariants();
 
-  /// @brief Method get_stripShadowsOffVariants, addr 0x6cdfd2c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_stripShadowsOffVariants, addr 0x6cc6fa4, size 0x8, virtual true, abstract: false, final false
   inline bool get_stripShadowsOffVariants();
 
-  /// @brief Method get_useNativeRenderPass, addr 0x6cdfd88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_useNativeRenderPass, addr 0x6cc7000, size 0x8, virtual false, abstract: false, final false
   inline bool get_useNativeRenderPass();
 
   /// [CompilerGenerated]
-  /// @brief Method set_isInvalidated, addr 0x6cdfd24, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isInvalidated, addr 0x6cc6f9c, size 0x8, virtual false, abstract: false, final false
   inline void set_isInvalidated(bool value);
 
-  /// @brief Method set_stripAdditionalLightOffVariants, addr 0x6cdfd44, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_stripAdditionalLightOffVariants, addr 0x6cc6fbc, size 0x8, virtual true, abstract: false, final false
   inline void set_stripAdditionalLightOffVariants(bool value);
 
-  /// @brief Method set_stripShadowsOffVariants, addr 0x6cdfd34, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_stripShadowsOffVariants, addr 0x6cc6fac, size 0x8, virtual true, abstract: false, final false
   inline void set_stripShadowsOffVariants(bool value);
 
-  /// @brief Method set_useNativeRenderPass, addr 0x6cdfd90, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_useNativeRenderPass, addr 0x6cc7008, size 0x10, virtual false, abstract: false, final false
   inline void set_useNativeRenderPass(bool value);
 
 protected:
@@ -430,7 +430,7 @@ public:
   ScriptableRendererData(ScriptableRendererData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12960 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12958 };
 
   /// [Obsolete("Moved to UniversalRenderPipelineDebugShaders on GraphicsSettings. #from(2023.3)")]
   /// @brief Field debugShaders, offset: 0x18, size: 0x8, def value: None

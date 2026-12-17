@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SaberSound.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -63,10 +63,10 @@ public:
 
   static inline ::GlobalNamespace::SaberSound* New_ctor();
 
-  /// @brief Method Start, addr 0x5e49d40, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e30eb0, size 0x2c, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x5e49d6c, size 0x218, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5e30edc, size 0x218, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::UnityW<::UnityEngine::AudioSource> const& __cordl_internal_get__audioSource() const;
@@ -129,7 +129,7 @@ public:
 
   constexpr void __cordl_internal_set__upSmooth(float_t value);
 
-  /// @brief Method .ctor, addr 0x5e49f84, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e310f4, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

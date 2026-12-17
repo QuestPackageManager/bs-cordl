@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/IO/CStreamWriter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__StreamWriter_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CStreamWriter)
 namespace System::IO {
@@ -34,30 +34,30 @@ public:
   /// @brief Field driver, offset 0x70, size 0x8
   __declspec(property(get = __cordl_internal_get_driver, put = __cordl_internal_set_driver)) ::System::TermInfoDriver* driver;
 
-  /// @brief Method InternalWriteChar, addr 0x60780f4, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method InternalWriteChar, addr 0x605f360, size 0x88, virtual false, abstract: false, final false
   inline void InternalWriteChar(char16_t val);
 
-  /// @brief Method InternalWriteChars, addr 0x6078204, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method InternalWriteChars, addr 0x605f470, size 0x90, virtual false, abstract: false, final false
   inline void InternalWriteChars(::ArrayW<char16_t> buffer, int32_t n);
 
-  /// @brief Method InternalWriteString, addr 0x607817c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method InternalWriteString, addr 0x605f3e8, size 0x88, virtual false, abstract: false, final false
   inline void InternalWriteString(::StringW val);
 
   static inline ::System::IO::CStreamWriter* New_ctor(::System::IO::Stream* stream, ::System::Text::Encoding* encoding, bool leaveOpen);
 
-  /// @brief Method Write, addr 0x6077b6c, size 0x3d0, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x605edd8, size 0x3d0, virtual true, abstract: false, final false
   inline void Write(::ArrayW<char16_t> buffer, int32_t index, int32_t count);
 
-  /// @brief Method Write, addr 0x6078294, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x605f500, size 0x24, virtual true, abstract: false, final false
   inline void Write(::ArrayW<char16_t> val);
 
-  /// @brief Method Write, addr 0x60782b8, size 0xd0, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x605f524, size 0xd0, virtual true, abstract: false, final false
   inline void Write(::StringW val);
 
-  /// @brief Method Write, addr 0x6077f3c, size 0x1b8, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x605f1a8, size 0x1b8, virtual true, abstract: false, final false
   inline void Write(char16_t val);
 
-  /// @brief Method WriteLine, addr 0x6078388, size 0x48, virtual true, abstract: false, final false
+  /// @brief Method WriteLine, addr 0x605f5f4, size 0x48, virtual true, abstract: false, final false
   inline void WriteLine(::StringW val);
 
   constexpr ::System::TermInfoDriver* const& __cordl_internal_get_driver() const;
@@ -66,7 +66,7 @@ public:
 
   constexpr void __cordl_internal_set_driver(::System::TermInfoDriver* value);
 
-  /// @brief Method .ctor, addr 0x6077a34, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x605eca0, size 0x138, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* stream, ::System::Text::Encoding* encoding, bool leaveOpen);
 
 protected:

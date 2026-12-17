@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Tls/ServerName.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ServerName)
 namespace System::IO {
@@ -37,18 +37,18 @@ public:
   /// @brief Field mNameType, offset 0x10, size 0x1
   __declspec(property(get = __cordl_internal_get_mNameType, put = __cordl_internal_set_mNameType)) uint8_t mNameType;
 
-  /// @brief Method Encode, addr 0x371eea0, size 0x11c, virtual true, abstract: false, final false
+  /// @brief Method Encode, addr 0x37096b8, size 0x11c, virtual true, abstract: false, final false
   inline void Encode(::System::IO::Stream* output);
 
-  /// @brief Method GetHostName, addr 0x371ee34, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method GetHostName, addr 0x370964c, size 0x6c, virtual true, abstract: false, final false
   inline ::StringW GetHostName();
 
-  /// @brief Method IsCorrectType, addr 0x371ed94, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method IsCorrectType, addr 0x37095ac, size 0x90, virtual false, abstract: false, final false
   static inline bool IsCorrectType(uint8_t nameType, ::System::Object* name);
 
   static inline ::Org::BouncyCastle::Crypto::Tls::ServerName* New_ctor(uint8_t nameType, ::System::Object* name);
 
-  /// @brief Method Parse, addr 0x371efbc, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method Parse, addr 0x37097d4, size 0x114, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::Tls::ServerName* Parse(::System::IO::Stream* input);
 
   constexpr ::System::Object* const& __cordl_internal_get_mName() const;
@@ -63,13 +63,13 @@ public:
 
   constexpr void __cordl_internal_set_mNameType(uint8_t value);
 
-  /// @brief Method .ctor, addr 0x371ed00, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3709518, size 0x94, virtual false, abstract: false, final false
   inline void _ctor(uint8_t nameType, ::System::Object* name);
 
-  /// @brief Method get_Name, addr 0x371ee2c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x3709644, size 0x8, virtual true, abstract: false, final false
   inline ::System::Object* get_Name();
 
-  /// @brief Method get_NameType, addr 0x371ee24, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_NameType, addr 0x370963c, size 0x8, virtual true, abstract: false, final false
   inline uint8_t get_NameType();
 
 protected:

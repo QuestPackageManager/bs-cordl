@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BloomFogParamsBehaviour.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Playables/zzzz__PlayableBehaviour_def.hpp"
@@ -49,10 +49,10 @@ public:
 
   static inline ::GlobalNamespace::BloomFogParamsBehaviour* New_ctor();
 
-  /// @brief Method OnPlayableDestroy, addr 0x5d5b700, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method OnPlayableDestroy, addr 0x5d42fc0, size 0x9c, virtual true, abstract: false, final false
   inline void OnPlayableDestroy(::UnityEngine::Playables::Playable playable);
 
-  /// @brief Method ProcessFrame, addr 0x5d5b580, size 0x180, virtual true, abstract: false, final false
+  /// @brief Method ProcessFrame, addr 0x5d42e40, size 0x180, virtual true, abstract: false, final false
   inline void ProcessFrame(::UnityEngine::Playables::Playable playable, ::UnityEngine::Playables::FrameData info, ::System::Object* playerData);
 
   constexpr float_t const& __cordl_internal_get__blend() const;
@@ -79,7 +79,7 @@ public:
 
   constexpr void __cordl_internal_set__initialized(bool value);
 
-  /// @brief Method .ctor, addr 0x5d5b79c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d4305c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

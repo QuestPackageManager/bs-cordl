@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PreviousColorPanelController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UI/zzzz__Graphic_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PreviousColorPanelController)
 namespace HMUI {
@@ -53,22 +53,22 @@ public:
   /// @brief Field colorWasSelectedEvent, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get_colorWasSelectedEvent, put = __cordl_internal_set_colorWasSelectedEvent)) ::System::Action_1<::UnityEngine::Color>* colorWasSelectedEvent;
 
-  /// @brief Method AddColor, addr 0x5e8285c, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method AddColor, addr 0x5e69ac8, size 0xa0, virtual false, abstract: false, final false
   inline void AddColor(::UnityEngine::Color color);
 
-  /// @brief Method Awake, addr 0x5e8277c, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5e699e8, size 0xc8, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method DiscardUpcomingColor, addr 0x5e828fc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method DiscardUpcomingColor, addr 0x5e69b68, size 0xc, virtual false, abstract: false, final false
   inline void DiscardUpcomingColor();
 
   static inline ::GlobalNamespace::PreviousColorPanelController* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e82844, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5e69ab0, size 0x18, virtual false, abstract: false, final false
   inline void OnDestroy();
 
   /// [CompilerGenerated]
-  /// @brief Method <Awake>b__9_0, addr 0x5e82918, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method <Awake>b__9_0, addr 0x5e69b84, size 0x28, virtual false, abstract: false, final false
   inline void _Awake_b__9_0();
 
   constexpr ::UnityW<::UnityEngine::UI::Button> const& __cordl_internal_get__button() const;
@@ -107,15 +107,15 @@ public:
 
   constexpr void __cordl_internal_set_colorWasSelectedEvent(::System::Action_1<::UnityEngine::Color>* value);
 
-  /// @brief Method .ctor, addr 0x5e82908, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e69b74, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_colorWasSelectedEvent, addr 0x5e825fc, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_colorWasSelectedEvent, addr 0x5e69868, size 0xc0, virtual false, abstract: false, final false
   inline void add_colorWasSelectedEvent(::System::Action_1<::UnityEngine::Color>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_colorWasSelectedEvent, addr 0x5e826bc, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_colorWasSelectedEvent, addr 0x5e69928, size 0xc0, virtual false, abstract: false, final false
   inline void remove_colorWasSelectedEvent(::System::Action_1<::UnityEngine::Color>* value);
 
 protected:
@@ -133,7 +133,7 @@ public:
   PreviousColorPanelController(PreviousColorPanelController const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24031 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23947 };
 
   /// @brief Field kMaxColors offset 0xffffffff size 0x4
   static constexpr int32_t kMaxColors{ static_cast<int32_t>(0x2) };
