@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Net/Configuration/SettingsSectionInternal.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/Sockets/zzzz__IPProtectionLevel_def.hpp"
@@ -45,15 +45,15 @@ public:
 
   constexpr void __cordl_internal_set_IPProtectionLevel(::System::Net::Sockets::IPProtectionLevel value);
 
-  /// @brief Method .ctor, addr 0x67bc7d4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67a3a4c, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Net::Configuration::SettingsSectionInternal* getStaticF_instance();
 
-  /// @brief Method get_Ipv6Enabled, addr 0x67bc7cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Ipv6Enabled, addr 0x67a3a44, size 0x8, virtual false, abstract: false, final false
   inline bool get_Ipv6Enabled();
 
-  /// @brief Method get_Section, addr 0x67bc770, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_Section, addr 0x67a39e8, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::Net::Configuration::SettingsSectionInternal* get_Section();
 
   static inline void setStaticF_instance(::System::Net::Configuration::SettingsSectionInternal* value);
@@ -73,7 +73,7 @@ public:
   SettingsSectionInternal(SettingsSectionInternal const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12680 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12678 };
 
   /// @brief Field HttpListenerUnescapeRequestUrl, offset: 0x10, size: 0x1, def value: None
   bool ___HttpListenerUnescapeRequestUrl;

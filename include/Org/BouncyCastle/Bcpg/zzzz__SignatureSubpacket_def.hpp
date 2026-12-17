@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Bcpg/SignatureSubpacket.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Bcpg/zzzz__SignatureSubpacketTag_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SignatureSubpacket)
 namespace Org::BouncyCastle::Bcpg {
@@ -42,16 +42,16 @@ public:
   /// @brief Field type, offset 0x10, size 0x4
   __declspec(property(get = __cordl_internal_get_type, put = __cordl_internal_set_type)) ::Org::BouncyCastle::Bcpg::SignatureSubpacketTag type;
 
-  /// @brief Method Encode, addr 0x3944464, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method Encode, addr 0x392ec7c, size 0x128, virtual false, abstract: false, final false
   inline void Encode(::System::IO::Stream* os);
 
-  /// @brief Method GetData, addr 0x39443ec, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method GetData, addr 0x392ec04, size 0x78, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetData();
 
-  /// @brief Method IsCritical, addr 0x39443dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method IsCritical, addr 0x392ebf4, size 0x8, virtual false, abstract: false, final false
   inline bool IsCritical();
 
-  /// @brief Method IsLongLength, addr 0x39443e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method IsLongLength, addr 0x392ebfc, size 0x8, virtual false, abstract: false, final false
   inline bool IsLongLength();
 
   static inline ::Org::BouncyCastle::Bcpg::SignatureSubpacket* New_ctor(::Org::BouncyCastle::Bcpg::SignatureSubpacketTag type, bool critical, bool isLongLength, ::ArrayW<uint8_t> data);
@@ -80,10 +80,10 @@ public:
 
   constexpr void __cordl_internal_set_type(::Org::BouncyCastle::Bcpg::SignatureSubpacketTag value);
 
-  /// @brief Method .ctor, addr 0x39443c0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x392ebd8, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Bcpg::SignatureSubpacketTag type, bool critical, bool isLongLength, ::ArrayW<uint8_t> data);
 
-  /// @brief Method get_SubpacketType, addr 0x39443d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SubpacketType, addr 0x392ebec, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Bcpg::SignatureSubpacketTag get_SubpacketType();
 
 protected:

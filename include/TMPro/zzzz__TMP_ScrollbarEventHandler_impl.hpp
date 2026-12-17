@@ -14,7 +14,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::TMPro::TMP_ScrollbarEventHandler::*)(::UnityEngine::EventSystems::PointerEventData*)>(
     &::TMPro::TMP_ScrollbarEventHandler::OnPointerClick)> {
   constexpr static std::size_t size = 0x70;
-  constexpr static std::size_t addrs = 0x6de0db4;
+  constexpr static std::size_t addrs = 0x6dc802c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -28,7 +28,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::TMPro::TMP_ScrollbarEventHandler::*)(::UnityEngine::EventSystems::BaseEventData*)>(&::TMPro::TMP_ScrollbarEventHandler::OnSelect)> {
   constexpr static std::size_t size = 0x80;
-  constexpr static std::size_t addrs = 0x6de0e24;
+  constexpr static std::size_t addrs = 0x6dc809c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -41,7 +41,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::TMPro::TMP_ScrollbarEventHandler::*)(::UnityEngine::EventSystems::BaseEventData*)>(&::TMPro::TMP_ScrollbarEventHandler::OnDeselect)> {
   constexpr static std::size_t size = 0x7c;
-  constexpr static std::size_t addrs = 0x6de0ea4;
+  constexpr static std::size_t addrs = 0x6dc811c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -54,7 +54,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::TMPro::TMP_ScrollbarEventHandler::*)()>(&::TMPro::TMP_ScrollbarEventHandler::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6de0f20;
+  constexpr static std::size_t addrs = 0x6dc8198;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::TMPro::TMP_ScrollbarEventHandler*>(), { ".ctor", {}, {} })));

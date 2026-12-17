@@ -284,7 +284,7 @@ inline ::System::Collections::Generic::List_1<TOutput>* System::Collections::Gen
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::System::Collections::Generic::List_1<T>*>(), { "ConvertAll", { ::i2c::class_of<TOutput>() }, { ::i2c::type_of<::System::Converter_2<T, TOutput>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TOutput>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TOutput>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::List_1<TOutput>*>(this, ___internal_method, converter);
 }
 template <typename T> inline void System::Collections::Generic::List_1<T>::CopyTo(::ArrayW<T> array) {

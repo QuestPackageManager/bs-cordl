@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LightGroupRotationSpreadLayouter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__LightGroupSubsystem_def.hpp"
@@ -41,7 +41,7 @@ public:
 
   constexpr void __cordl_internal_set__startFromCenter(bool value);
 
-  /// @brief Method .ctor, addr 0x5df29b0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dd9b20, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

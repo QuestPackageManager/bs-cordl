@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Burst/BurstCompileAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
@@ -8,8 +8,8 @@ CORDL_MODULE_INIT
 #include "Unity/Burst/zzzz__FloatMode_def.hpp"
 #include "Unity/Burst/zzzz__FloatPrecision_def.hpp"
 #include "Unity/Burst/zzzz__OptimizeFor_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(BurstCompileAttribute)
 namespace Unity::Burst {
 struct FloatMode;
@@ -131,69 +131,69 @@ public:
 
   constexpr void __cordl_internal_set__disableSafetyChecks(::System::Nullable_1<bool> value);
 
-  /// @brief Method .ctor, addr 0x68d5578, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68bc7f0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x68d557c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68bc7f4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Burst::FloatPrecision floatPrecision, ::Unity::Burst::FloatMode floatMode);
 
-  /// @brief Method .ctor, addr 0x68d5584, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68bc7fc, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::StringW> options);
 
-  /// @brief Method get_CompileSynchronously, addr 0x68d5228, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method get_CompileSynchronously, addr 0x68bc4a0, size 0x70, virtual false, abstract: false, final false
   inline bool get_CompileSynchronously();
 
-  /// @brief Method get_Debug, addr 0x68d52f4, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method get_Debug, addr 0x68bc56c, size 0x70, virtual false, abstract: false, final false
   inline bool get_Debug();
 
-  /// @brief Method get_DisableDirectCall, addr 0x68d548c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method get_DisableDirectCall, addr 0x68bc704, size 0x70, virtual false, abstract: false, final false
   inline bool get_DisableDirectCall();
 
-  /// @brief Method get_DisableSafetyChecks, addr 0x68d53c0, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method get_DisableSafetyChecks, addr 0x68bc638, size 0x70, virtual false, abstract: false, final false
   inline bool get_DisableSafetyChecks();
 
   /// [CompilerGenerated]
-  /// @brief Method get_FloatMode, addr 0x68d5208, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FloatMode, addr 0x68bc480, size 0x8, virtual false, abstract: false, final false
   inline ::Unity::Burst::FloatMode get_FloatMode();
 
   /// [CompilerGenerated]
-  /// @brief Method get_FloatPrecision, addr 0x68d5218, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FloatPrecision, addr 0x68bc490, size 0x8, virtual false, abstract: false, final false
   inline ::Unity::Burst::FloatPrecision get_FloatPrecision();
 
   /// [CompilerGenerated]
-  /// @brief Method get_OptimizeFor, addr 0x68d5558, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_OptimizeFor, addr 0x68bc7d0, size 0x8, virtual false, abstract: false, final false
   inline ::Unity::Burst::OptimizeFor get_OptimizeFor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Options, addr 0x68d5568, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Options, addr 0x68bc7e0, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::StringW> get_Options();
 
-  /// @brief Method set_CompileSynchronously, addr 0x68d5298, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method set_CompileSynchronously, addr 0x68bc510, size 0x5c, virtual false, abstract: false, final false
   inline void set_CompileSynchronously(bool value);
 
-  /// @brief Method set_Debug, addr 0x68d5364, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method set_Debug, addr 0x68bc5dc, size 0x5c, virtual false, abstract: false, final false
   inline void set_Debug(bool value);
 
-  /// @brief Method set_DisableDirectCall, addr 0x68d54fc, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method set_DisableDirectCall, addr 0x68bc774, size 0x5c, virtual false, abstract: false, final false
   inline void set_DisableDirectCall(bool value);
 
-  /// @brief Method set_DisableSafetyChecks, addr 0x68d5430, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method set_DisableSafetyChecks, addr 0x68bc6a8, size 0x5c, virtual false, abstract: false, final false
   inline void set_DisableSafetyChecks(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_FloatMode, addr 0x68d5210, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_FloatMode, addr 0x68bc488, size 0x8, virtual false, abstract: false, final false
   inline void set_FloatMode(::Unity::Burst::FloatMode value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_FloatPrecision, addr 0x68d5220, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_FloatPrecision, addr 0x68bc498, size 0x8, virtual false, abstract: false, final false
   inline void set_FloatPrecision(::Unity::Burst::FloatPrecision value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_OptimizeFor, addr 0x68d5560, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_OptimizeFor, addr 0x68bc7d8, size 0x8, virtual false, abstract: false, final false
   inline void set_OptimizeFor(::Unity::Burst::OptimizeFor value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Options, addr 0x68d5570, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Options, addr 0x68bc7e8, size 0x8, virtual false, abstract: false, final false
   inline void set_Options(::ArrayW<::StringW> value);
 
 protected:
@@ -211,7 +211,7 @@ public:
   BurstCompileAttribute(BurstCompileAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17721 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17719 };
 
   /// [CompilerGenerated]
   /// @brief Field <FloatMode>k__BackingField, offset: 0x10, size: 0x4, def value: None

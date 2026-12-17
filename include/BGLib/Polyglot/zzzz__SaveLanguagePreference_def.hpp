@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BGLib/Polyglot/SaveLanguagePreference.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SaveLanguagePreference)
 namespace BGLib::Polyglot {
 class ILocalize;
@@ -35,10 +35,10 @@ public:
   static inline ::BGLib::Polyglot::SaveLanguagePreference* New_ctor();
 
   /// [NullableContext(1)]
-  /// @brief Method OnLocalize, addr 0x35d14b0, size 0x28, virtual true, abstract: false, final true
+  /// @brief Method OnLocalize, addr 0x35bbcc8, size 0x28, virtual true, abstract: false, final true
   inline void OnLocalize(::BGLib::Polyglot::LocalizationModel* localization);
 
-  /// @brief Method Start, addr 0x35d146c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x35bbc84, size 0x44, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::StringW const& __cordl_internal_get_preferenceKey() const;
@@ -47,7 +47,7 @@ public:
 
   constexpr void __cordl_internal_set_preferenceKey(::StringW value);
 
-  /// @brief Method .ctor, addr 0x35d14d8, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35bbcf0, size 0x50, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::BGLib::Polyglot::ILocalize"
@@ -68,7 +68,7 @@ public:
   SaveLanguagePreference(SaveLanguagePreference const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23142 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23058 };
 
   /// [Nullable(1)]
   /// [SerializeField]

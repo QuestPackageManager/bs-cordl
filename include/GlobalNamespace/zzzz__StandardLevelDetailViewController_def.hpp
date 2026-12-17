@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/StandardLevelDetailViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapDifficultyMask_def.hpp"
@@ -13,8 +13,8 @@ CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__TaskAwaiter_1_def.hpp"
 #include "System/Runtime/CompilerServices/zzzz__TaskAwaiter_def.hpp"
 #include "System/Threading/zzzz__CancellationToken_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(StandardLevelDetailViewController)
@@ -215,7 +215,7 @@ public:
   static ::GlobalNamespace::StandardLevelDetailViewController_ContentType const OwnedAndReady;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7074 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7072 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -242,11 +242,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5dafd24, size 0x2e0, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5d96ea0, size 0x2e0, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5db0004, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5d97180, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -267,7 +267,7 @@ public:
                                                                                   ::System::Runtime::CompilerServices::TaskAwaiter_1<::GlobalNamespace::OpenProductStoreResult> __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7075 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7073 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x38 };
@@ -314,11 +314,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5db0070, size 0x2e0, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5d971ec, size 0x2e0, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5db0350, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5d974cc, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -338,7 +338,7 @@ public:
                                                                                 ::System::Runtime::CompilerServices::TaskAwaiter_1<::GlobalNamespace::OpenProductStoreResult> __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7076 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7074 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x38 };
@@ -385,11 +385,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5db03bc, size 0x3f4, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5d97538, size 0x3f4, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5db07b0, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5d9792c, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -408,7 +408,7 @@ public:
       ::System::Runtime::CompilerServices::TaskAwaiter_1<::GlobalNamespace::IsPackBetterBuyThanLevelResult> __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7077 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7075 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };
@@ -450,11 +450,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5db081c, size 0x3e8, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5d97998, size 0x3e8, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5db0c04, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5d97d80, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -475,7 +475,7 @@ public:
                                                                                       ::System::Runtime::CompilerServices::TaskAwaiter_1<::GlobalNamespace::EntitlementStatus> __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7078 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7076 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x38 };
@@ -522,11 +522,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5db0c70, size 0x670, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5d97dec, size 0x670, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5db12e0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5d9845c, size 0x8, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -551,7 +551,7 @@ public:
                                                                                ::System::Runtime::CompilerServices::TaskAwaiter __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7079 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7077 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x58 };
@@ -722,108 +722,108 @@ public:
       get = __cordl_internal_get_levelFavoriteStatusDidChangeEvent,
       put = __cordl_internal_set_levelFavoriteStatusDidChangeEvent)) ::System::Action_2<::UnityW<::GlobalNamespace::StandardLevelDetailViewController>, bool>* levelFavoriteStatusDidChangeEvent;
 
-  /// @brief Method BuyLevelButtonWasPressed, addr 0x5daeba4, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method BuyLevelButtonWasPressed, addr 0x5d95d20, size 0xac, virtual false, abstract: false, final false
   inline void BuyLevelButtonWasPressed();
 
-  /// @brief Method BuyPackButtonWasPressed, addr 0x5daecd4, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method BuyPackButtonWasPressed, addr 0x5d95e50, size 0x140, virtual false, abstract: false, final false
   inline void BuyPackButtonWasPressed();
 
-  /// @brief Method ClearSelected, addr 0x5da5c88, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method ClearSelected, addr 0x5d8ce04, size 0x1c, virtual false, abstract: false, final false
   inline void ClearSelected();
 
-  /// @brief Method DidActivate, addr 0x5dae508, size 0x4f8, virtual true, abstract: false, final false
+  /// @brief Method DidActivate, addr 0x5d95684, size 0x4f8, virtual true, abstract: false, final false
   inline void DidActivate(bool firstActivation, bool addedToHierarchy, bool screenSystemEnabling);
 
-  /// @brief Method DidDeactivate, addr 0x5daea00, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method DidDeactivate, addr 0x5d95b7c, size 0x84, virtual true, abstract: false, final false
   inline void DidDeactivate(bool removedFromHierarchy, bool screenSystemDisabling);
 
-  /// @brief Method HandleDidChangeDifficultyBeatmap, addr 0x5daeac0, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method HandleDidChangeDifficultyBeatmap, addr 0x5d95c3c, size 0x58, virtual false, abstract: false, final false
   inline void HandleDidChangeDifficultyBeatmap(::GlobalNamespace::StandardLevelDetailView* view);
 
-  /// @brief Method HandleDidFavoriteToggleChange, addr 0x5daeb18, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method HandleDidFavoriteToggleChange, addr 0x5d95c94, size 0x8c, virtual false, abstract: false, final false
   inline void HandleDidFavoriteToggleChange(::UnityEngine::UI::Toggle* toggle);
 
   static inline ::GlobalNamespace::StandardLevelDetailViewController* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5daea84, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5d95c00, size 0x3c, virtual true, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method OpenLevelProductStore, addr 0x5daec50, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method OpenLevelProductStore, addr 0x5d95dcc, size 0x84, virtual false, abstract: false, final false
   inline void OpenLevelProductStore();
 
-  /// @brief Method OpenLevelProductStoreOrShowBuyInfo, addr 0x5daeed4, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method OpenLevelProductStoreOrShowBuyInfo, addr 0x5d96050, size 0x138, virtual false, abstract: false, final false
   inline void OpenLevelProductStoreOrShowBuyInfo();
 
-  /// @brief Method RefreshAvailabilityIfNeeded, addr 0x5dae428, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method RefreshAvailabilityIfNeeded, addr 0x5d955a4, size 0xe0, virtual false, abstract: false, final false
   inline void RefreshAvailabilityIfNeeded();
 
-  /// @brief Method RefreshContentLevelDetailView, addr 0x5da5c48, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method RefreshContentLevelDetailView, addr 0x5d8cdc4, size 0x18, virtual false, abstract: false, final false
   inline void RefreshContentLevelDetailView();
 
-  /// @brief Method SetData, addr 0x5da607c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method SetData, addr 0x5d8d1f8, size 0x8c, virtual false, abstract: false, final false
   inline void SetData(::GlobalNamespace::BeatmapLevel* beatmapLevel, bool hidePracticeButton, ::StringW playButtonText, ::GlobalNamespace::BeatmapDifficultyMask allowedBeatmapDifficultyMask,
                       ::ArrayW<::GlobalNamespace::BeatmapCharacteristic> notAllowedCharacteristics);
 
-  /// @brief Method SetData, addr 0x5da6108, size 0x2fc, virtual false, abstract: false, final false
+  /// @brief Method SetData, addr 0x5d8d284, size 0x2fc, virtual false, abstract: false, final false
   inline void SetData(::GlobalNamespace::BeatmapLevelPack* pack, ::GlobalNamespace::BeatmapLevel* beatmapLevel, bool hidePracticeButton, bool canBuyPack, ::StringW playButtonText,
                       ::GlobalNamespace::BeatmapDifficultyMask allowedBeatmapDifficultyMask, ::ArrayW<::GlobalNamespace::BeatmapCharacteristic> notAllowedCharacteristics);
 
-  /// @brief Method ShowContent, addr 0x5daf0b0, size 0x298, virtual false, abstract: false, final false
+  /// @brief Method ShowContent, addr 0x5d9622c, size 0x298, virtual false, abstract: false, final false
   inline void ShowContent(::GlobalNamespace::StandardLevelDetailViewController_ContentType contentType, ::StringW errorText);
 
   /// [AsyncStateMachine(typeof(StandardLevelDetailViewController::<ShowLoadingAndDoSomething>d__63))]
-  /// @brief Method ShowLoadingAndDoSomething, addr 0x5daee14, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method ShowLoadingAndDoSomething, addr 0x5d95f90, size 0xc0, virtual false, abstract: false, final false
   inline void ShowLoadingAndDoSomething(::System::Func_2<::System::Threading::CancellationToken, ::System::Threading::Tasks::Task*>* action, int32_t timeoutInSeconds);
 
-  /// @brief Method ShowOwnedContent, addr 0x5daf00c, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method ShowOwnedContent, addr 0x5d96188, size 0xa4, virtual false, abstract: false, final false
   inline void ShowOwnedContent();
 
   /// [AsyncStateMachine(typeof(StandardLevelDetailViewController::<<BuyPackButtonWasPressed>b__57_0>d))]
   /// [CompilerGenerated]
-  /// @brief Method <BuyPackButtonWasPressed>b__57_0, addr 0x5dafa28, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method <BuyPackButtonWasPressed>b__57_0, addr 0x5d96ba4, size 0xc4, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* _BuyPackButtonWasPressed_b__57_0(::System::Threading::CancellationToken token);
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__49_0, addr 0x5daf3c0, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__49_0, addr 0x5d9653c, size 0x24, virtual false, abstract: false, final false
   inline void _DidActivate_b__49_0();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__49_1, addr 0x5daf3e4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__49_1, addr 0x5d96560, size 0x20, virtual false, abstract: false, final false
   inline void _DidActivate_b__49_1();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__49_2, addr 0x5daf404, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__49_2, addr 0x5d96580, size 0x24, virtual false, abstract: false, final false
   inline void _DidActivate_b__49_2();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__49_3, addr 0x5daf428, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__49_3, addr 0x5d965a4, size 0x194, virtual false, abstract: false, final false
   inline void _DidActivate_b__49_3();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__49_4, addr 0x5daf5bc, size 0x240, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__49_4, addr 0x5d96738, size 0x240, virtual false, abstract: false, final false
   inline void _DidActivate_b__49_4();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__49_5, addr 0x5daf7fc, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__49_5, addr 0x5d96978, size 0xf4, virtual false, abstract: false, final false
   inline void _DidActivate_b__49_5();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__49_6, addr 0x5daf8f0, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__49_6, addr 0x5d96a6c, size 0x138, virtual false, abstract: false, final false
   inline void _DidActivate_b__49_6();
 
   /// [AsyncStateMachine(typeof(StandardLevelDetailViewController::<<OpenLevelProductStoreOrShowBuyInfo>b__58_0>d))]
   /// [CompilerGenerated]
-  /// @brief Method <OpenLevelProductStoreOrShowBuyInfo>b__58_0, addr 0x5dafaec, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method <OpenLevelProductStoreOrShowBuyInfo>b__58_0, addr 0x5d96c68, size 0xb0, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* _OpenLevelProductStoreOrShowBuyInfo_b__58_0(::System::Threading::CancellationToken _);
 
   /// [AsyncStateMachine(typeof(StandardLevelDetailViewController::<<OpenLevelProductStore>b__59_0>d))]
   /// [CompilerGenerated]
-  /// @brief Method <OpenLevelProductStore>b__59_0, addr 0x5dafb9c, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method <OpenLevelProductStore>b__59_0, addr 0x5d96d18, size 0xc4, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* _OpenLevelProductStore_b__59_0(::System::Threading::CancellationToken token);
 
   /// [AsyncStateMachine(typeof(StandardLevelDetailViewController::<<RefreshAvailabilityIfNeeded>b__60_0>d))]
   /// [CompilerGenerated]
-  /// @brief Method <RefreshAvailabilityIfNeeded>b__60_0, addr 0x5dafc60, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method <RefreshAvailabilityIfNeeded>b__60_0, addr 0x5d96ddc, size 0xc4, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* _RefreshAvailabilityIfNeeded_b__60_0(::System::Threading::CancellationToken token);
 
   constexpr ::GlobalNamespace::IAdditionalContentModel* const& __cordl_internal_get__additionalContentModel() const;
@@ -992,61 +992,61 @@ public:
 
   constexpr void __cordl_internal_set_levelFavoriteStatusDidChangeEvent(::System::Action_2<::UnityW<::GlobalNamespace::StandardLevelDetailViewController>, bool>* value);
 
-  /// @brief Method .ctor, addr 0x5daf348, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d964c4, size 0x78, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didChangeContentEvent, addr 0x5da49cc, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didChangeContentEvent, addr 0x5d8bb48, size 0xc0, virtual false, abstract: false, final false
   inline void add_didChangeContentEvent(::System::Action_2<::UnityW<::GlobalNamespace::StandardLevelDetailViewController>, ::GlobalNamespace::StandardLevelDetailViewController_ContentType>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_didChangeDifficultyBeatmapEvent, addr 0x5da490c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didChangeDifficultyBeatmapEvent, addr 0x5d8ba88, size 0xc0, virtual false, abstract: false, final false
   inline void add_didChangeDifficultyBeatmapEvent(::System::Action_1<::UnityW<::GlobalNamespace::StandardLevelDetailViewController>>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_didPressActionButtonEvent, addr 0x5da478c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didPressActionButtonEvent, addr 0x5d8b908, size 0xc0, virtual false, abstract: false, final false
   inline void add_didPressActionButtonEvent(::System::Action_1<::UnityW<::GlobalNamespace::StandardLevelDetailViewController>>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_didPressOpenLevelPackButtonEvent, addr 0x5da4a8c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didPressOpenLevelPackButtonEvent, addr 0x5d8bc08, size 0xc0, virtual false, abstract: false, final false
   inline void add_didPressOpenLevelPackButtonEvent(::System::Action_2<::UnityW<::GlobalNamespace::StandardLevelDetailViewController>, ::GlobalNamespace::BeatmapLevelPack*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_didPressPracticeButtonEvent, addr 0x5da484c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didPressPracticeButtonEvent, addr 0x5d8b9c8, size 0xc0, virtual false, abstract: false, final false
   inline void add_didPressPracticeButtonEvent(::System::Action_2<::UnityW<::GlobalNamespace::StandardLevelDetailViewController>, ::GlobalNamespace::BeatmapLevel*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_levelFavoriteStatusDidChangeEvent, addr 0x5da4b4c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_levelFavoriteStatusDidChangeEvent, addr 0x5d8bcc8, size 0xc0, virtual false, abstract: false, final false
   inline void add_levelFavoriteStatusDidChangeEvent(::System::Action_2<::UnityW<::GlobalNamespace::StandardLevelDetailViewController>, bool>* value);
 
-  /// @brief Method get_beatmapKey, addr 0x5da3bf0, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_beatmapKey, addr 0x5d8ad6c, size 0x24, virtual false, abstract: false, final false
   inline ::GlobalNamespace::BeatmapKey get_beatmapKey();
 
-  /// @brief Method get_beatmapLevel, addr 0x5dae420, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_beatmapLevel, addr 0x5d9559c, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::BeatmapLevel* get_beatmapLevel();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didChangeContentEvent, addr 0x5da530c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didChangeContentEvent, addr 0x5d8c488, size 0xc0, virtual false, abstract: false, final false
   inline void remove_didChangeContentEvent(::System::Action_2<::UnityW<::GlobalNamespace::StandardLevelDetailViewController>, ::GlobalNamespace::StandardLevelDetailViewController_ContentType>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didChangeDifficultyBeatmapEvent, addr 0x5da524c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didChangeDifficultyBeatmapEvent, addr 0x5d8c3c8, size 0xc0, virtual false, abstract: false, final false
   inline void remove_didChangeDifficultyBeatmapEvent(::System::Action_1<::UnityW<::GlobalNamespace::StandardLevelDetailViewController>>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didPressActionButtonEvent, addr 0x5da50cc, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didPressActionButtonEvent, addr 0x5d8c248, size 0xc0, virtual false, abstract: false, final false
   inline void remove_didPressActionButtonEvent(::System::Action_1<::UnityW<::GlobalNamespace::StandardLevelDetailViewController>>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didPressOpenLevelPackButtonEvent, addr 0x5da53cc, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didPressOpenLevelPackButtonEvent, addr 0x5d8c548, size 0xc0, virtual false, abstract: false, final false
   inline void remove_didPressOpenLevelPackButtonEvent(::System::Action_2<::UnityW<::GlobalNamespace::StandardLevelDetailViewController>, ::GlobalNamespace::BeatmapLevelPack*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didPressPracticeButtonEvent, addr 0x5da518c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didPressPracticeButtonEvent, addr 0x5d8c308, size 0xc0, virtual false, abstract: false, final false
   inline void remove_didPressPracticeButtonEvent(::System::Action_2<::UnityW<::GlobalNamespace::StandardLevelDetailViewController>, ::GlobalNamespace::BeatmapLevel*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_levelFavoriteStatusDidChangeEvent, addr 0x5da548c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_levelFavoriteStatusDidChangeEvent, addr 0x5d8c608, size 0xc0, virtual false, abstract: false, final false
   inline void remove_levelFavoriteStatusDidChangeEvent(::System::Action_2<::UnityW<::GlobalNamespace::StandardLevelDetailViewController>, bool>* value);
 
 protected:
@@ -1064,7 +1064,7 @@ public:
   StandardLevelDetailViewController(StandardLevelDetailViewController const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7080 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7078 };
 
   /// @brief Field kLabelPleaseRestartGameLocalizationKey offset 0xffffffff size 0x8
   static constexpr ::ConstString kLabelPleaseRestartGameLocalizationKey{ u"LABEL_PLEASE_RESTART_GAME" };

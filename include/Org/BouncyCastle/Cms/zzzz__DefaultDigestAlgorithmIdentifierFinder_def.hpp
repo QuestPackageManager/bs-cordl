@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Cms/DefaultDigestAlgorithmIdentifierFinder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DefaultDigestAlgorithmIdentifierFinder)
 namespace Org::BouncyCastle::Asn1::X509 {
 class AlgorithmIdentifier;
@@ -34,13 +34,13 @@ public:
 
   static inline ::Org::BouncyCastle::Cms::DefaultDigestAlgorithmIdentifierFinder* New_ctor();
 
-  /// @brief Method .ctor, addr 0x3968604, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3952e1c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method find, addr 0x3978568, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method find, addr 0x3962d80, size 0x18c, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::AlgorithmIdentifier* find(::StringW digAlgName);
 
-  /// @brief Method find, addr 0x3968608, size 0x25c, virtual false, abstract: false, final false
+  /// @brief Method find, addr 0x3952e20, size 0x25c, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::AlgorithmIdentifier* find(::Org::BouncyCastle::Asn1::X509::AlgorithmIdentifier* sigAlgId);
 
   static inline ::System::Collections::IDictionary* getStaticF_digestNameToOids();

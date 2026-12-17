@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Diagnostics/TraceEventCache.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__DateTime_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TraceEventCache)
 namespace System::Collections {
@@ -55,13 +55,13 @@ public:
   /// @brief Field timeStamp, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_timeStamp, put = __cordl_internal_set_timeStamp)) int64_t timeStamp;
 
-  /// @brief Method GetProcessId, addr 0x67fd7c8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method GetProcessId, addr 0x67e4a40, size 0x54, virtual false, abstract: false, final false
   static inline int32_t GetProcessId();
 
-  /// @brief Method GetThreadId, addr 0x67fd890, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetThreadId, addr 0x67e4b08, size 0x20, virtual false, abstract: false, final false
   static inline int32_t GetThreadId();
 
-  /// @brief Method InitProcessInfo, addr 0x67fd91c, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method InitProcessInfo, addr 0x67e4b94, size 0x12c, virtual false, abstract: false, final false
   static inline void InitProcessInfo();
 
   static inline ::System::Diagnostics::TraceEventCache* New_ctor();
@@ -84,29 +84,29 @@ public:
 
   constexpr void __cordl_internal_set_timeStamp(int64_t value);
 
-  /// @brief Method .ctor, addr 0x67fdd3c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67e4fb4, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline int32_t getStaticF_processId();
 
   static inline ::StringW getStaticF_processName();
 
-  /// @brief Method get_Callstack, addr 0x67fd6f4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_Callstack, addr 0x67e496c, size 0x20, virtual false, abstract: false, final false
   inline ::StringW get_Callstack();
 
-  /// @brief Method get_DateTime, addr 0x67fd72c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method get_DateTime, addr 0x67e49a4, size 0x98, virtual false, abstract: false, final false
   inline ::System::DateTime get_DateTime();
 
-  /// @brief Method get_LogicalOperationStack, addr 0x67fd714, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_LogicalOperationStack, addr 0x67e498c, size 0x18, virtual false, abstract: false, final false
   inline ::System::Collections::Stack* get_LogicalOperationStack();
 
-  /// @brief Method get_ProcessId, addr 0x67fd7c4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method get_ProcessId, addr 0x67e4a3c, size 0x4, virtual false, abstract: false, final false
   inline int32_t get_ProcessId();
 
-  /// @brief Method get_ThreadId, addr 0x67fd81c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method get_ThreadId, addr 0x67e4a94, size 0x74, virtual false, abstract: false, final false
   inline ::StringW get_ThreadId();
 
-  /// @brief Method get_Timestamp, addr 0x67fd8b0, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method get_Timestamp, addr 0x67e4b28, size 0x68, virtual false, abstract: false, final false
   inline int64_t get_Timestamp();
 
   static inline void setStaticF_processId(int32_t value);
@@ -128,7 +128,7 @@ public:
   TraceEventCache(TraceEventCache const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12076 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12074 };
 
   /// @brief Field timeStamp, offset: 0x10, size: 0x8, def value: None
   int64_t ___timeStamp;

@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/ParameterBinding.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ParameterBinding)
@@ -27,16 +27,16 @@ public:
   /// @brief [CreateProperty]
   __declspec(property(get = get_name, put = set_name)) ::StringW name;
 
-  /// @brief Method get_index, addr 0x7273f30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_index, addr 0x725b1b4, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_index();
 
-  /// @brief Method get_name, addr 0x7273f40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_name, addr 0x725b1c4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_name();
 
-  /// @brief Method set_index, addr 0x7273f38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_index, addr 0x725b1bc, size 0x8, virtual false, abstract: false, final false
   inline void set_index(int32_t value);
 
-  /// @brief Method set_name, addr 0x7273f48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_name, addr 0x725b1cc, size 0x8, virtual false, abstract: false, final false
   inline void set_name(::StringW value);
 
   // Ctor Parameters []

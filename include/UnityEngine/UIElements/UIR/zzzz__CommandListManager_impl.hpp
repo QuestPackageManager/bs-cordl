@@ -21,7 +21,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIR::CommandListManager::*)(::System::IntPtr, ::System::IntPtr)>(
     &::UnityEngine::UIElements::UIR::CommandListManager::_ctor)> {
   constexpr static std::size_t size = 0x1f4;
-  constexpr static std::size_t addrs = 0x71a02a0;
+  constexpr static std::size_t addrs = 0x7187524;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIR::CommandListManager*>(),
@@ -35,7 +35,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::UIR::CommandList* (::UnityEngine::UIElements::UIR::CommandListManager::*)()>(
     &::UnityEngine::UIElements::UIR::CommandListManager::get_defaultCommandList)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x71a0494;
+  constexpr static std::size_t addrs = 0x7187718;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -50,7 +50,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements
     ::UnityEngine::UIElements::UIR::CommandListManager::*)(::UnityEngine::UIElements::VisualElement*, ::UnityEngine::Material*, ::UnityEngine::UIElements::UIR::CommandFlags)>(
     &::UnityEngine::UIElements::UIR::CommandListManager::GetOrCreateCommandList)> {
   constexpr static std::size_t size = 0x160;
-  constexpr static std::size_t addrs = 0x71a049c;
+  constexpr static std::size_t addrs = 0x7187720;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIR::CommandListManager*>(),
@@ -66,7 +66,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIR::CommandListManager::*)()>(&::UnityEngine::UIElements::UIR::CommandListManager::AdvanceFrame)> {
   constexpr static std::size_t size = 0x13c;
-  constexpr static std::size_t addrs = 0x71a05fc;
+  constexpr static std::size_t addrs = 0x7187880;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIR::CommandListManager*>(), { "AdvanceFrame", {}, {} })));
@@ -79,7 +79,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIR::CommandListManager::*)(::UnityEngine::UIElements::TextureSlotCount)>(
     &::UnityEngine::UIElements::UIR::CommandListManager::BeginSerialize)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x71a08e0;
+  constexpr static std::size_t addrs = 0x7187b64;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIR::CommandListManager*>(),
@@ -92,7 +92,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIR::CommandListManager::*)()>(&::UnityEngine::UIElements::UIR::CommandListManager::EndSerialize)> {
   constexpr static std::size_t size = 0x218;
-  constexpr static std::size_t addrs = 0x71a0908;
+  constexpr static std::size_t addrs = 0x7187b8c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIR::CommandListManager*>(), { "EndSerialize", {}, {} })));
@@ -104,7 +104,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::UIElements::UIR::CommandListManager::*)()>(&::UnityEngine::UIElements::UIR::CommandListManager::get_disposed)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x71a0b20;
+  constexpr static std::size_t addrs = 0x7187da4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIR::CommandListManager*>(), { "get_disposed", {}, {} })));
@@ -116,7 +116,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIR::CommandListManager::*)(bool)>(&::UnityEngine::UIElements::UIR::CommandListManager::set_disposed)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x71a0b28;
+  constexpr static std::size_t addrs = 0x7187dac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -129,7 +129,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIR::CommandListManager::*)()>(&::UnityEngine::UIElements::UIR::CommandListManager::Dispose)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x71a0b30;
+  constexpr static std::size_t addrs = 0x7187db4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIR::CommandListManager*>(), { "Dispose", {}, {} })));
@@ -142,7 +142,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIR::CommandListManager::*)()>(
     &::UnityEngine::UIElements::UIR::CommandListManager::ResetUIRendererDrawCallData)> {
   constexpr static std::size_t size = 0x1a8;
-  constexpr static std::size_t addrs = 0x71a0738;
+  constexpr static std::size_t addrs = 0x71879bc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -155,7 +155,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIR::CommandListManager::*)(bool)>(&::UnityEngine::UIElements::UIR::CommandListManager::Dispose)> {
   constexpr static std::size_t size = 0x52c;
-  constexpr static std::size_t addrs = 0x71a0b38;
+  constexpr static std::size_t addrs = 0x7187dbc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

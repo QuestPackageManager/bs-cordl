@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/AndroidReflection.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(AndroidReflection)
 namespace System {
 class Exception;
@@ -57,37 +57,37 @@ public:
   /// @brief Field s_ReflectionHelperNewProxyInstance, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_ReflectionHelperNewProxyInstance, put = setStaticF_s_ReflectionHelperNewProxyInstance)) ::System::IntPtr s_ReflectionHelperNewProxyInstance;
 
-  /// @brief Method CreateInvocationError, addr 0x6ebb40c, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method CreateInvocationError, addr 0x6ea2684, size 0xdc, virtual false, abstract: false, final false
   static inline ::System::IntPtr CreateInvocationError(::System::Exception* ex, bool methodNotFound);
 
-  /// @brief Method GetConstructorMember, addr 0x6ebdf78, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method GetConstructorMember, addr 0x6ea51f0, size 0x1b0, virtual false, abstract: false, final false
   static inline ::System::IntPtr GetConstructorMember(::System::IntPtr jclass, ::StringW signature);
 
-  /// @brief Method GetFieldClass, addr 0x6ebe4a8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method GetFieldClass, addr 0x6ea5720, size 0x68, virtual false, abstract: false, final false
   static inline ::System::IntPtr GetFieldClass(::System::IntPtr field);
 
-  /// @brief Method GetFieldMember, addr 0x6ebe2e8, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method GetFieldMember, addr 0x6ea5560, size 0x1c0, virtual false, abstract: false, final false
   static inline ::System::IntPtr GetFieldMember(::System::IntPtr jclass, ::StringW fieldName, ::StringW signature, bool isStatic);
 
-  /// @brief Method GetFieldSignature, addr 0x6ebe510, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method GetFieldSignature, addr 0x6ea5788, size 0xb0, virtual false, abstract: false, final false
   static inline ::StringW GetFieldSignature(::System::IntPtr field);
 
-  /// @brief Method GetMethodID, addr 0x6ebdea4, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method GetMethodID, addr 0x6ea511c, size 0xd4, virtual false, abstract: false, final false
   static inline ::System::IntPtr GetMethodID(::StringW clazz, ::StringW methodName, ::StringW signature);
 
-  /// @brief Method GetMethodMember, addr 0x6ebe128, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method GetMethodMember, addr 0x6ea53a0, size 0x1c0, virtual false, abstract: false, final false
   static inline ::System::IntPtr GetMethodMember(::System::IntPtr jclass, ::StringW methodName, ::StringW signature, bool isStatic);
 
-  /// @brief Method GetStaticMethodID, addr 0x6ebddd0, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method GetStaticMethodID, addr 0x6ea5048, size 0xd4, virtual false, abstract: false, final false
   static inline ::System::IntPtr GetStaticMethodID(::StringW clazz, ::StringW methodName, ::StringW signature);
 
-  /// @brief Method IsAssignableFrom, addr 0x6ebddb4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method IsAssignableFrom, addr 0x6ea502c, size 0x1c, virtual false, abstract: false, final false
   static inline bool IsAssignableFrom(::System::Type* t, ::System::Type* from);
 
-  /// @brief Method IsPrimitive, addr 0x6ebdd98, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method IsPrimitive, addr 0x6ea5010, size 0x1c, virtual false, abstract: false, final false
   static inline bool IsPrimitive(::System::Type* t);
 
-  /// @brief Method NewProxyInstance, addr 0x6ebe5c0, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method NewProxyInstance, addr 0x6ea5838, size 0xd8, virtual false, abstract: false, final false
   static inline ::System::IntPtr NewProxyInstance(::System::IntPtr player, ::System::IntPtr delegateHandle, ::System::IntPtr interfaze);
 
   static inline ::System::IntPtr getStaticF_s_FieldGetDeclaringClass();
@@ -137,7 +137,7 @@ public:
   AndroidReflection(AndroidReflection const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20712 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20710 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Cmp/RevocationDetails.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -39,7 +39,7 @@ public:
 
   static inline ::Org::BouncyCastle::Cmp::RevocationDetails* New_ctor(::Org::BouncyCastle::Asn1::Cmp::RevDetails* revDetails);
 
-  /// @brief Method ToASN1Structure, addr 0x3954668, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ToASN1Structure, addr 0x393ee80, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Cmp::RevDetails* ToASN1Structure();
 
   constexpr ::Org::BouncyCastle::Asn1::Cmp::RevDetails* const& __cordl_internal_get_revDetails() const;
@@ -48,16 +48,16 @@ public:
 
   constexpr void __cordl_internal_set_revDetails(::Org::BouncyCastle::Asn1::Cmp::RevDetails* value);
 
-  /// @brief Method .ctor, addr 0x39545c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x393eddc, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Cmp::RevDetails* revDetails);
 
-  /// @brief Method get_Issuer, addr 0x39545fc, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method get_Issuer, addr 0x393ee14, size 0x30, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::X509Name* get_Issuer();
 
-  /// @brief Method get_SerialNumber, addr 0x395462c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_SerialNumber, addr 0x393ee44, size 0x3c, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* get_SerialNumber();
 
-  /// @brief Method get_Subject, addr 0x39545cc, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method get_Subject, addr 0x393ede4, size 0x30, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::X509Name* get_Subject();
 
 protected:

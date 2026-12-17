@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/InputActions/InputActionSet.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__ScriptableObject_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(InputActionSet)
 namespace Meta::XR::InputActions {
 class InputActionDefinition;
@@ -36,7 +36,7 @@ public:
 
   static inline ::Meta::XR::InputActions::InputActionSet* New_ctor();
 
-  /// @brief Method ToString, addr 0x62a77b0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x628ea1c, size 0x8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::System::Collections::Generic::List_1<::Meta::XR::InputActions::InputActionDefinition*>* const& __cordl_internal_get_InputActionDefinitions() const;
@@ -51,7 +51,7 @@ public:
 
   constexpr void __cordl_internal_set_InteractionProfile(::StringW value);
 
-  /// @brief Method .ctor, addr 0x62a77b8, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x628ea24, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -69,7 +69,7 @@ public:
   InputActionSet(InputActionSet const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8699 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8697 };
 
   /// [InlineLink("https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#semantic-path-interaction-profiles")]
   /// [Tooltip("The interaction profile of the device these actions should be applied to.")]

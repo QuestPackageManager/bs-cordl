@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Zenject/ActionInstaller.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__Installer_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(ActionInstaller)
 namespace System {
 template <typename T> class Action_1;
@@ -35,7 +35,7 @@ public:
   /// @brief Field _installMethod, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get__installMethod, put = __cordl_internal_set__installMethod)) ::System::Action_1<::Zenject::DiContainer*>* _installMethod;
 
-  /// @brief Method InstallBindings, addr 0x73761cc, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method InstallBindings, addr 0x735d454, size 0x24, virtual true, abstract: false, final false
   inline void InstallBindings();
 
   static inline ::Zenject::ActionInstaller* New_ctor(::System::Action_1<::Zenject::DiContainer*>* installMethod);
@@ -46,14 +46,14 @@ public:
 
   constexpr void __cordl_internal_set__installMethod(::System::Action_1<::Zenject::DiContainer*>* value);
 
-  /// @brief Method __zenCreate, addr 0x73761f0, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method __zenCreate, addr 0x735d478, size 0xe4, virtual false, abstract: false, final false
   static inline ::System::Object* __zenCreate(::ArrayW<::System::Object*> P_0);
 
   /// [Preserve]
-  /// @brief Method __zenCreateInjectTypeInfo, addr 0x73762d4, size 0x248, virtual false, abstract: false, final false
+  /// @brief Method __zenCreateInjectTypeInfo, addr 0x735d55c, size 0x248, virtual false, abstract: false, final false
   static inline ::Zenject::InjectTypeInfo* __zenCreateInjectTypeInfo();
 
-  /// @brief Method .ctor, addr 0x7365dd0, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x734d058, size 0x50, virtual false, abstract: false, final false
   inline void _ctor(::System::Action_1<::Zenject::DiContainer*>* installMethod);
 
 protected:
@@ -71,7 +71,7 @@ public:
   ActionInstaller(ActionInstaller const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15723 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15721 };
 
   /// @brief Field _installMethod, offset: 0x18, size: 0x8, def value: None
   ::System::Action_1<::Zenject::DiContainer*>* ____installMethod;

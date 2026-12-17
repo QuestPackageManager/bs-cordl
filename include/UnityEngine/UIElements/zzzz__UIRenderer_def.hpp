@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIRenderer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/Generic/zzzz__List_1_def.hpp"
 #include "UnityEngine/zzzz__Renderer_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(UIRenderer)
 namespace System {
@@ -39,22 +39,22 @@ public:
   /// @brief Field skipRendering, offset 0x20, size 0x1
   __declspec(property(get = __cordl_internal_get_skipRendering, put = __cordl_internal_set_skipRendering)) bool skipRendering;
 
-  /// @brief Method AddDrawCallData, addr 0x72a851c, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method AddDrawCallData, addr 0x728f7a0, size 0xf0, virtual false, abstract: false, final false
   inline void AddDrawCallData(int32_t safeFrameIndex, int32_t cmdListIndex, ::UnityEngine::Material* mat, uint32_t textureSlotCount, uint32_t forceRenderType);
 
-  /// @brief Method AddDrawCallData_Injected, addr 0x72a860c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method AddDrawCallData_Injected, addr 0x728f890, size 0x74, virtual false, abstract: false, final false
   static inline void AddDrawCallData_Injected(::System::IntPtr _unity_self, int32_t safeFrameIndex, int32_t cmdListIndex, ::System::IntPtr mat, uint32_t textureSlotCount, uint32_t forceRenderType);
 
   static inline ::UnityEngine::UIElements::UIRenderer* New_ctor();
 
   /// [RequiredByNativeCode]
-  /// @brief Method OnRenderNodeExecute, addr 0x72a873c, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method OnRenderNodeExecute, addr 0x728f9c0, size 0xd4, virtual false, abstract: false, final false
   static inline void OnRenderNodeExecute(::UnityEngine::UIElements::UIRenderer* renderer, int32_t safeFrameIndex, int32_t cmdListIndex);
 
-  /// @brief Method ResetDrawCallData, addr 0x72a8680, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method ResetDrawCallData, addr 0x728f904, size 0x80, virtual false, abstract: false, final false
   inline void ResetDrawCallData();
 
-  /// @brief Method ResetDrawCallData_Injected, addr 0x72a8700, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method ResetDrawCallData_Injected, addr 0x728f984, size 0x3c, virtual false, abstract: false, final false
   static inline void ResetDrawCallData_Injected(::System::IntPtr _unity_self);
 
   constexpr ::ArrayW<::System::Collections::Generic::List_1<::UnityEngine::UIElements::UIR::CommandList*>*> const& __cordl_internal_get_commandLists() const;
@@ -69,7 +69,7 @@ public:
 
   constexpr void __cordl_internal_set_skipRendering(bool value);
 
-  /// @brief Method .ctor, addr 0x72a8810, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x728fa94, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

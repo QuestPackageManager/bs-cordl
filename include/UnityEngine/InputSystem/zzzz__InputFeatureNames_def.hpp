@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/InputFeatureNames.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(InputFeatureNames)
 // Forward declare root types
 namespace UnityEngine::InputSystem {
@@ -35,7 +35,7 @@ public:
   InputFeatureNames(InputFeatureNames const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10746 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10744 };
 
   /// @brief Field kDisableUnityRemoteSupport offset 0xffffffff size 0x8
   static constexpr ::ConstString kDisableUnityRemoteSupport{ u"DISABLE_UNITY_REMOTE_SUPPORT" };

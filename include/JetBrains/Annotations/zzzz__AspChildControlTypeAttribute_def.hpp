@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "JetBrains/Annotations/AspChildControlTypeAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(AspChildControlTypeAttribute)
 namespace System {
 class Type;
@@ -50,23 +50,23 @@ public:
 
   constexpr void __cordl_internal_set__TagName_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x7319094, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x730031c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(/* [NotNull] */ ::StringW tagName, /* [NotNull] */ ::System::Type* controlType);
 
   /// [CompilerGenerated]
-  /// @brief Method get_ControlType, addr 0x73190ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ControlType, addr 0x7300334, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* get_ControlType();
 
   /// [CompilerGenerated]
-  /// @brief Method get_TagName, addr 0x731909c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_TagName, addr 0x7300324, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_TagName();
 
   /// [CompilerGenerated]
-  /// @brief Method set_ControlType, addr 0x73190b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ControlType, addr 0x730033c, size 0x8, virtual false, abstract: false, final false
   inline void set_ControlType(::System::Type* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_TagName, addr 0x73190a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_TagName, addr 0x730032c, size 0x8, virtual false, abstract: false, final false
   inline void set_TagName(::StringW value);
 
 protected:
@@ -84,7 +84,7 @@ public:
   AspChildControlTypeAttribute(AspChildControlTypeAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23543 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23459 };
 
   /// [CompilerGenerated]
   /// @brief Field <TagName>k__BackingField, offset: 0x10, size: 0x8, def value: None

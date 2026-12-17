@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/Datatype_token.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__Datatype_normalizedString_def.hpp"
@@ -31,13 +31,13 @@ public:
 
   static inline ::System::Xml::Schema::Datatype_token* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6625344, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x660c5bc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_BuiltInWhitespaceFacet, addr 0x662ca00, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_BuiltInWhitespaceFacet, addr 0x6613c78, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet();
 
-  /// @brief Method get_TypeCode, addr 0x662c9f8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_TypeCode, addr 0x6613c70, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::XmlTypeCode get_TypeCode();
 
 protected:
@@ -55,7 +55,7 @@ public:
   Datatype_token(Datatype_token const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11618 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11616 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

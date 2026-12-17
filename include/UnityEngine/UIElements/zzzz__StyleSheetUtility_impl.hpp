@@ -18,7 +18,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::UnityEngine::UIElements::StyleSheet> (*)()>(&::UnityEngine::UIElements::StyleSheetUtility::CreateInstanceWithHideFlags)> {
   constexpr static std::size_t size = 0x64;
-  constexpr static std::size_t addrs = 0x7156728;
+  constexpr static std::size_t addrs = 0x713d9ac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -32,7 +32,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleSheets::Dimension (*)(::UnityEngine::UIElements::Length)>(
     &::UnityEngine::UIElements::StyleSheetUtility::ToDimension)> {
   constexpr static std::size_t size = 0xec;
-  constexpr static std::size_t addrs = 0x715678c;
+  constexpr static std::size_t addrs = 0x713da10;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -46,7 +46,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleSheets::Dimension_Unit (*)(::UnityEngine::UIElements::LengthUnit)>(
     &::UnityEngine::UIElements::StyleSheetUtility::ToDimensionUnit)> {
   constexpr static std::size_t size = 0x94;
-  constexpr static std::size_t addrs = 0x7156878;
+  constexpr static std::size_t addrs = 0x713dafc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -61,7 +61,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleSheets::Dimension (*)(::UnityEngine::UIElements::Angle)>(
     &::UnityEngine::UIElements::StyleSheetUtility::ToDimension)> {
   constexpr static std::size_t size = 0x124;
-  constexpr static std::size_t addrs = 0x715690c;
+  constexpr static std::size_t addrs = 0x713db90;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -75,7 +75,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleSheets::Dimension_Unit (*)(::UnityEngine::UIElements::AngleUnit)>(
     &::UnityEngine::UIElements::StyleSheetUtility::ToDimensionUnit)> {
   constexpr static std::size_t size = 0x88;
-  constexpr static std::size_t addrs = 0x7156a30;
+  constexpr static std::size_t addrs = 0x713dcb4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -90,7 +90,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleSheets::Dimension (*)(::UnityEngine::UIElements::TimeValue)>(
     &::UnityEngine::UIElements::StyleSheetUtility::ToDimension)> {
   constexpr static std::size_t size = 0x64;
-  constexpr static std::size_t addrs = 0x7156ab8;
+  constexpr static std::size_t addrs = 0x713dd3c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -104,7 +104,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleSheets::Dimension_Unit (*)(::UnityEngine::UIElements::TimeUnit)>(
     &::UnityEngine::UIElements::StyleSheetUtility::ToDimensionUnit)> {
   constexpr static std::size_t size = 0x94;
-  constexpr static std::size_t addrs = 0x7156b1c;
+  constexpr static std::size_t addrs = 0x713dda0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -119,7 +119,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::UIElements::StyleSheet*, ::UnityEngine::UIElements::StyleProperty*, ::UnityEngine::UIElements::StyleSheet*,
                                                                 ::UnityEngine::UIElements::StyleProperty*)>(&::UnityEngine::UIElements::StyleSheetUtility::TransferStylePropertyHandles)> {
   constexpr static std::size_t size = 0x6bc;
-  constexpr static std::size_t addrs = 0x7156bb0;
+  constexpr static std::size_t addrs = 0x713de34;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -136,7 +136,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (*)(::System::Enum*)>(&::UnityEngine::UIElements::StyleSheetUtility::GetEnumExportString)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x715727c;
+  constexpr static std::size_t addrs = 0x713e500;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -149,7 +149,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (*)(::StringW)>(&::UnityEngine::UIElements::StyleSheetUtility::ConvertCamelToDash)> {
   constexpr static std::size_t size = 0x130;
-  constexpr static std::size_t addrs = 0x71572f4;
+  constexpr static std::size_t addrs = 0x713e578;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -162,7 +162,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (*)(::StringW)>(&::UnityEngine::UIElements::StyleSheetUtility::ConvertDashToHungarian)> {
   constexpr static std::size_t size = 0x60;
-  constexpr static std::size_t addrs = 0x7157424;
+  constexpr static std::size_t addrs = 0x713e6a8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -175,7 +175,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (*)(::StringW, bool, bool)>(&::UnityEngine::UIElements::StyleSheetUtility::ConvertDashToUpperNoSpace)> {
   constexpr static std::size_t size = 0x328;
-  constexpr static std::size_t addrs = 0x7157484;
+  constexpr static std::size_t addrs = 0x713e708;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -190,7 +190,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (*)(::UnityEngine::UIElements::StyleSheets::Dimension_Unit)>(
     &::UnityEngine::UIElements::StyleSheetUtility::GetDimensionUnitExportString)> {
   constexpr static std::size_t size = 0x20c;
-  constexpr static std::size_t addrs = 0x71577ac;
+  constexpr static std::size_t addrs = 0x713ea30;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

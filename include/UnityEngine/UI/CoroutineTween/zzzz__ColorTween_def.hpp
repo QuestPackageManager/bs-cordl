@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UI/CoroutineTween/ColorTween.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Events/zzzz__UnityEvent_1_def.hpp"
@@ -84,7 +84,7 @@ public:
   static ::UnityEngine::UI::CoroutineTween::ColorTween_ColorTweenMode const RGB;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18069 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18067 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -109,7 +109,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UI::CoroutineTween::ColorTween_ColorTweenCallback* New_ctor();
 
-  /// @brief Method .ctor, addr 0x72eb2b4, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72d2538, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -127,7 +127,7 @@ public:
   ColorTween_ColorTweenCallback(ColorTween_ColorTweenCallback const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18070 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18068 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -159,52 +159,52 @@ public:
   /// @brief Convert operator to "::UnityEngine::UI::CoroutineTween::ITweenValue"
   constexpr operator ::UnityEngine::UI::CoroutineTween::ITweenValue*();
 
-  /// @brief Method AddOnChangedCallback, addr 0x72eb21c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method AddOnChangedCallback, addr 0x72d24a0, size 0x98, virtual false, abstract: false, final false
   inline void AddOnChangedCallback(::UnityEngine::Events::UnityAction_1<::UnityEngine::Color>* callback);
 
-  /// @brief Method GetDuration, addr 0x72eb308, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetDuration, addr 0x72d258c, size 0x8, virtual false, abstract: false, final false
   inline float_t GetDuration();
 
-  /// @brief Method GetIgnoreTimescale, addr 0x72eb300, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetIgnoreTimescale, addr 0x72d2584, size 0x8, virtual false, abstract: false, final false
   inline bool GetIgnoreTimescale();
 
-  /// @brief Method TweenValue, addr 0x72eb130, size 0xdc, virtual true, abstract: false, final true
+  /// @brief Method TweenValue, addr 0x72d23b4, size 0xdc, virtual true, abstract: false, final true
   inline void TweenValue(float_t floatPercentage);
 
-  /// @brief Method ValidTarget, addr 0x72eb20c, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method ValidTarget, addr 0x72d2490, size 0x10, virtual true, abstract: false, final true
   inline bool ValidTarget();
 
-  /// @brief Method get_duration, addr 0x72eb110, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_duration, addr 0x72d2394, size 0x8, virtual true, abstract: false, final true
   inline float_t get_duration();
 
-  /// @brief Method get_ignoreTimeScale, addr 0x72eb120, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_ignoreTimeScale, addr 0x72d23a4, size 0x8, virtual true, abstract: false, final true
   inline bool get_ignoreTimeScale();
 
-  /// @brief Method get_startColor, addr 0x72eb0d0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_startColor, addr 0x72d2354, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_startColor();
 
-  /// @brief Method get_targetColor, addr 0x72eb0e8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_targetColor, addr 0x72d236c, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_targetColor();
 
-  /// @brief Method get_tweenMode, addr 0x72eb100, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_tweenMode, addr 0x72d2384, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UI::CoroutineTween::ColorTween_ColorTweenMode get_tweenMode();
 
   /// @brief Convert to "::UnityEngine::UI::CoroutineTween::ITweenValue"
   constexpr ::UnityEngine::UI::CoroutineTween::ITweenValue* i___UnityEngine__UI__CoroutineTween__ITweenValue();
 
-  /// @brief Method set_duration, addr 0x72eb118, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_duration, addr 0x72d239c, size 0x8, virtual false, abstract: false, final false
   inline void set_duration(float_t value);
 
-  /// @brief Method set_ignoreTimeScale, addr 0x72eb128, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ignoreTimeScale, addr 0x72d23ac, size 0x8, virtual false, abstract: false, final false
   inline void set_ignoreTimeScale(bool value);
 
-  /// @brief Method set_startColor, addr 0x72eb0dc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_startColor, addr 0x72d2360, size 0xc, virtual false, abstract: false, final false
   inline void set_startColor(::UnityEngine::Color value);
 
-  /// @brief Method set_targetColor, addr 0x72eb0f4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_targetColor, addr 0x72d2378, size 0xc, virtual false, abstract: false, final false
   inline void set_targetColor(::UnityEngine::Color value);
 
-  /// @brief Method set_tweenMode, addr 0x72eb108, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_tweenMode, addr 0x72d238c, size 0x8, virtual false, abstract: false, final false
   inline void set_tweenMode(::UnityEngine::UI::CoroutineTween::ColorTween_ColorTweenMode value);
 
   // Ctor Parameters []
@@ -219,7 +219,7 @@ public:
                        ::UnityEngine::UI::CoroutineTween::ColorTween_ColorTweenMode m_TweenMode, float_t m_Duration, bool m_IgnoreTimeScale) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18071 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18069 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x38 };

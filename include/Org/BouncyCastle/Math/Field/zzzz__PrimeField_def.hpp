@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Math/Field/PrimeField.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -39,10 +39,10 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Math::Field::IFiniteField"
   constexpr operator ::Org::BouncyCastle::Math::Field::IFiniteField*() noexcept;
 
-  /// @brief Method Equals, addr 0x37e32e4, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x37cdafc, size 0xbc, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetHashCode, addr 0x37e33a0, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x37cdbb8, size 0x1c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::Org::BouncyCastle::Math::Field::PrimeField* New_ctor(::Org::BouncyCastle::Math::BigInteger* characteristic);
@@ -53,13 +53,13 @@ public:
 
   constexpr void __cordl_internal_set_characteristic(::Org::BouncyCastle::Math::BigInteger* value);
 
-  /// @brief Method .ctor, addr 0x37e2c78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37cd490, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Math::BigInteger* characteristic);
 
-  /// @brief Method get_Characteristic, addr 0x37e32d4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Characteristic, addr 0x37cdaec, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* get_Characteristic();
 
-  /// @brief Method get_Dimension, addr 0x37e32dc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Dimension, addr 0x37cdaf4, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_Dimension();
 
   /// @brief Convert to "::Org::BouncyCastle::Math::Field::IFiniteField"

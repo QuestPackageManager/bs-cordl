@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/NoteMissInfoNetSerializable.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ColorType_def.hpp"
@@ -61,23 +61,23 @@ public:
   __declspec(property(get = get_noteTime, put = set_noteTime)) float_t noteTime;
 
   /// [Preserve]
-  /// @brief Method Deserialize, addr 0x3a385f4, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method Deserialize, addr 0x3a2306c, size 0x94, virtual true, abstract: false, final false
   inline void Deserialize(::LiteNetLib::Utils::NetDataReader* reader);
 
-  /// @brief Method Init, addr 0x3a3879c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x3a23214, size 0x10, virtual false, abstract: false, final false
   inline ::GlobalNamespace::NoteMissInfoNetSerializable* Init(::GlobalNamespace::ColorType colorType, ::GlobalNamespace::NoteLineLayer lineLayer, int32_t noteLineIndex, float_t noteTime);
 
-  /// @brief Method Init, addr 0x3a38774, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x3a231ec, size 0x28, virtual false, abstract: false, final false
   inline ::GlobalNamespace::NoteMissInfoNetSerializable* Init(::GlobalNamespace::NoteData* noteData);
 
   /// @brief [Preserve]
   static inline ::GlobalNamespace::NoteMissInfoNetSerializable* New_ctor();
 
-  /// @brief Method Obtain, addr 0x3a38588, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Obtain, addr 0x3a23000, size 0x6c, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::NoteMissInfoNetSerializable* Obtain();
 
   /// [Preserve]
-  /// @brief Method Serialize, addr 0x3a38688, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method Serialize, addr 0x3a23100, size 0x94, virtual true, abstract: false, final false
   inline void Serialize(::LiteNetLib::Utils::NetDataWriter* writer);
 
   constexpr ::GlobalNamespace::ColorType const& __cordl_internal_get__colorType_k__BackingField() const;
@@ -105,39 +105,39 @@ public:
   constexpr void __cordl_internal_set__noteTime_k__BackingField(float_t value);
 
   /// [Preserve]
-  /// @brief Method .ctor, addr 0x3a3871c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a23194, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_colorType, addr 0x3a38548, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_colorType, addr 0x3a22fc0, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::ColorType get_colorType();
 
   /// [CompilerGenerated]
-  /// @brief Method get_noteLineIndex, addr 0x3a38568, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_noteLineIndex, addr 0x3a22fe0, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_noteLineIndex();
 
   /// [CompilerGenerated]
-  /// @brief Method get_noteLineLayer, addr 0x3a38578, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_noteLineLayer, addr 0x3a22ff0, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::NoteLineLayer get_noteLineLayer();
 
   /// [CompilerGenerated]
-  /// @brief Method get_noteTime, addr 0x3a38558, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_noteTime, addr 0x3a22fd0, size 0x8, virtual false, abstract: false, final false
   inline float_t get_noteTime();
 
   /// [CompilerGenerated]
-  /// @brief Method set_colorType, addr 0x3a38550, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_colorType, addr 0x3a22fc8, size 0x8, virtual false, abstract: false, final false
   inline void set_colorType(::GlobalNamespace::ColorType value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_noteLineIndex, addr 0x3a38570, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_noteLineIndex, addr 0x3a22fe8, size 0x8, virtual false, abstract: false, final false
   inline void set_noteLineIndex(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_noteLineLayer, addr 0x3a38580, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_noteLineLayer, addr 0x3a22ff8, size 0x8, virtual false, abstract: false, final false
   inline void set_noteLineLayer(::GlobalNamespace::NoteLineLayer value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_noteTime, addr 0x3a38560, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_noteTime, addr 0x3a22fd8, size 0x8, virtual false, abstract: false, final false
   inline void set_noteTime(float_t value);
 
 protected:
@@ -155,7 +155,7 @@ public:
   NoteMissInfoNetSerializable(NoteMissInfoNetSerializable const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22048 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21964 };
 
   /// [CompilerGenerated]
   /// @brief Field <colorType>k__BackingField, offset: 0x14, size: 0x4, def value: None

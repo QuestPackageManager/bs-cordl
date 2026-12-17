@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Unity/Collections/CollectionExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CollectionExtensions)
 namespace System::Collections::Generic {
@@ -71,7 +71,7 @@ public:
   CollectionExtensions___c__DisplayClass7_0_1(CollectionExtensions___c__DisplayClass7_0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9562 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9560 };
 
   /// @brief Field serializeElement, offset: 0x10, size: 0x8, def value: None
   ::System::Func_2<T, ::StringW>* ___serializeElement;
@@ -123,7 +123,7 @@ public:
   CollectionExtensions(CollectionExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9563 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9561 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

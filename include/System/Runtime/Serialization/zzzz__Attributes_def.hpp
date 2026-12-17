@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/Attributes.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/zzzz__XmlDictionaryString_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Attributes)
 namespace System::Runtime::Serialization {
@@ -73,28 +73,28 @@ public:
 
   static inline ::System::Runtime::Serialization::Attributes* New_ctor();
 
-  /// @brief Method Read, addr 0x6598434, size 0x254, virtual false, abstract: false, final false
+  /// @brief Method Read, addr 0x657f6ac, size 0x254, virtual false, abstract: false, final false
   inline void Read(::System::Runtime::Serialization::XmlReaderDelegator* reader);
 
-  /// @brief Method ReadArraySize, addr 0x65987c4, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method ReadArraySize, addr 0x657fa3c, size 0xc8, virtual false, abstract: false, final false
   inline void ReadArraySize(::System::Runtime::Serialization::XmlReaderDelegator* reader);
 
-  /// @brief Method ReadFactoryType, addr 0x6598940, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method ReadFactoryType, addr 0x657fbb8, size 0x68, virtual false, abstract: false, final false
   inline void ReadFactoryType(::System::Runtime::Serialization::XmlReaderDelegator* reader);
 
-  /// @brief Method ReadId, addr 0x6598710, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method ReadId, addr 0x657f988, size 0xb4, virtual false, abstract: false, final false
   inline void ReadId(::System::Runtime::Serialization::XmlReaderDelegator* reader);
 
-  /// @brief Method ReadRef, addr 0x659888c, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method ReadRef, addr 0x657fb04, size 0xb4, virtual false, abstract: false, final false
   inline void ReadRef(::System::Runtime::Serialization::XmlReaderDelegator* reader);
 
-  /// @brief Method ReadXsiNil, addr 0x65989a8, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method ReadXsiNil, addr 0x657fc20, size 0x2c, virtual false, abstract: false, final false
   inline void ReadXsiNil(::System::Runtime::Serialization::XmlReaderDelegator* reader);
 
-  /// @brief Method ReadXsiType, addr 0x65989d4, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method ReadXsiType, addr 0x657fc4c, size 0x68, virtual false, abstract: false, final false
   inline void ReadXsiType(::System::Runtime::Serialization::XmlReaderDelegator* reader);
 
-  /// @brief Method Reset, addr 0x6598688, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x657f900, size 0x88, virtual false, abstract: false, final false
   inline void Reset();
 
   constexpr int32_t const& __cordl_internal_get_ArraySZSize() const;
@@ -175,7 +175,7 @@ public:
 
   constexpr void __cordl_internal_set_XsiTypePrefix(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6598a3c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x657fcb4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<::System::Xml::XmlDictionaryString*> getStaticF_schemaInstanceLocalNames();
@@ -201,7 +201,7 @@ public:
   Attributes(Attributes const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16419 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16417 };
 
   /// @brief Field Id, offset: 0x10, size: 0x8, def value: None
   ::StringW ___Id;

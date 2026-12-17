@@ -9,7 +9,7 @@ template <typename T> inline bool System::Collections::HashtableExtensions::TryG
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::System::Collections::HashtableExtensions*>(),
                           { "TryGetValue", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Collections::Hashtable*>(), ::i2c::type_of<::System::Object*>(), ::i2c::type_of<::by_ref<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, table, key, value);
 }
 // Ctor Parameters []

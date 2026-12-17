@@ -11,7 +11,7 @@ inline int32_t UnityEngine::Rendering::DynamicArrayExtensions::Partition(::Syste
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::DynamicArrayExtensions*>(),
                                               { "Partition", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Span_1<T>>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, data, left, right);
 }
 template <typename T>
@@ -20,7 +20,7 @@ inline void UnityEngine::Rendering::DynamicArrayExtensions::QuickSort(::System::
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::DynamicArrayExtensions*>(),
                                               { "QuickSort", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Span_1<T>>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, data, left, right);
 }
 template <typename T>
@@ -31,7 +31,7 @@ inline int32_t UnityEngine::Rendering::DynamicArrayExtensions::Partition(::Syste
                                                                                                 { ::i2c::class_of<T>() },
                                                                                                 { ::i2c::type_of<::System::Span_1<T>>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>(),
                                                                                                   ::i2c::type_of<::UnityEngine::Rendering::DynamicArray_1_SortComparer<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, data, left, right, comparer);
 }
 template <typename T>
@@ -42,7 +42,7 @@ inline void UnityEngine::Rendering::DynamicArrayExtensions::QuickSort(::System::
                                                                                                 { ::i2c::class_of<T>() },
                                                                                                 { ::i2c::type_of<::System::Span_1<T>>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>(),
                                                                                                   ::i2c::type_of<::UnityEngine::Rendering::DynamicArray_1_SortComparer<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, data, left, right, comparer);
 }
 template <typename T>
@@ -51,7 +51,7 @@ inline void UnityEngine::Rendering::DynamicArrayExtensions::QuickSort(::UnityEng
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::DynamicArrayExtensions*>(),
                                                            { "QuickSort", { ::i2c::class_of<T>() }, { ::i2c::type_of<::UnityEngine::Rendering::DynamicArray_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, array);
 }
 template <typename T>
@@ -62,7 +62,7 @@ inline void UnityEngine::Rendering::DynamicArrayExtensions::QuickSort(::UnityEng
       (::i2c::find_method(
           ::i2c::class_of<::UnityEngine::Rendering::DynamicArrayExtensions*>(),
           { "QuickSort", { ::i2c::class_of<T>() }, { ::i2c::type_of<::UnityEngine::Rendering::DynamicArray_1<T>*>(), ::i2c::type_of<::UnityEngine::Rendering::DynamicArray_1_SortComparer<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, array, comparer);
 }
 // Ctor Parameters []

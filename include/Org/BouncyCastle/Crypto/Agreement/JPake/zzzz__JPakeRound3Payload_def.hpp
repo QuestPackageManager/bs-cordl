@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Agreement/JPake/JPakeRound3Payload.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(JPakeRound3Payload)
 namespace Org::BouncyCastle::Math {
 class BigInteger;
@@ -47,13 +47,13 @@ public:
 
   constexpr void __cordl_internal_set_participantId(::StringW value);
 
-  /// @brief Method .ctor, addr 0x398ebb0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39793c8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW participantId, ::Org::BouncyCastle::Math::BigInteger* magTag);
 
-  /// @brief Method get_MacTag, addr 0x398f718, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_MacTag, addr 0x3979f30, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* get_MacTag();
 
-  /// @brief Method get_ParticipantId, addr 0x398f710, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ParticipantId, addr 0x3979f28, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_ParticipantId();
 
 protected:

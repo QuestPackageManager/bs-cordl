@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Bcpg/OpenPgp/PgpPbeEncryptedData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Bcpg/OpenPgp/zzzz__PgpEncryptedData_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PgpPbeEncryptedData)
 namespace Org::BouncyCastle::Bcpg {
@@ -39,22 +39,22 @@ public:
   /// @brief Field keyData, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_keyData, put = __cordl_internal_set_keyData)) ::Org::BouncyCastle::Bcpg::SymmetricKeyEncSessionPacket* keyData;
 
-  /// @brief Method CreateStreamCipher, addr 0x3838bac, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method CreateStreamCipher, addr 0x38233c4, size 0x154, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::IBufferedCipher* CreateStreamCipher(::Org::BouncyCastle::Bcpg::SymmetricKeyAlgorithmTag keyAlgorithm);
 
-  /// @brief Method DoGetDataStream, addr 0x3838288, size 0x8f0, virtual false, abstract: false, final false
+  /// @brief Method DoGetDataStream, addr 0x3822aa0, size 0x8f0, virtual false, abstract: false, final false
   inline ::System::IO::Stream* DoGetDataStream(::ArrayW<uint8_t> rawPassPhrase, bool clearPassPhrase);
 
-  /// @brief Method GetDataStream, addr 0x383825c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method GetDataStream, addr 0x3822a74, size 0x2c, virtual false, abstract: false, final false
   inline ::System::IO::Stream* GetDataStream(::ArrayW<char16_t> passPhrase);
 
-  /// @brief Method GetDataStreamRaw, addr 0x3838ba4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetDataStreamRaw, addr 0x38233bc, size 0x8, virtual false, abstract: false, final false
   inline ::System::IO::Stream* GetDataStreamRaw(::ArrayW<uint8_t> rawPassPhrase);
 
-  /// @brief Method GetDataStreamUtf8, addr 0x3838b78, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method GetDataStreamUtf8, addr 0x3823390, size 0x2c, virtual false, abstract: false, final false
   inline ::System::IO::Stream* GetDataStreamUtf8(::ArrayW<char16_t> passPhrase);
 
-  /// @brief Method GetInputStream, addr 0x3838244, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method GetInputStream, addr 0x3822a5c, size 0x18, virtual true, abstract: false, final false
   inline ::System::IO::Stream* GetInputStream();
 
   static inline ::Org::BouncyCastle::Bcpg::OpenPgp::PgpPbeEncryptedData* New_ctor(::Org::BouncyCastle::Bcpg::SymmetricKeyEncSessionPacket* keyData,
@@ -66,7 +66,7 @@ public:
 
   constexpr void __cordl_internal_set_keyData(::Org::BouncyCastle::Bcpg::SymmetricKeyEncSessionPacket* value);
 
-  /// @brief Method .ctor, addr 0x38332c8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x381dae0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Bcpg::SymmetricKeyEncSessionPacket* keyData, ::Org::BouncyCastle::Bcpg::InputStreamPacket* encData);
 
 protected:

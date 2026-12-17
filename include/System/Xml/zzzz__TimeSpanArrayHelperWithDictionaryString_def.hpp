@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/TimeSpanArrayHelperWithDictionaryString.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/zzzz__ArrayHelper_2_def.hpp"
 #include "System/zzzz__TimeSpan_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TimeSpanArrayHelperWithDictionaryString)
 namespace System::Xml {
@@ -40,15 +40,15 @@ public:
 
   static inline ::System::Xml::TimeSpanArrayHelperWithDictionaryString* New_ctor();
 
-  /// @brief Method ReadArray, addr 0x6558e90, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method ReadArray, addr 0x6540108, size 0x38, virtual true, abstract: false, final false
   inline int32_t ReadArray(::System::Xml::XmlDictionaryReader* reader, ::System::Xml::XmlDictionaryString* localName, ::System::Xml::XmlDictionaryString* namespaceUri,
                            ::ArrayW<::System::TimeSpan> array, int32_t offset, int32_t count);
 
-  /// @brief Method WriteArray, addr 0x6558ec8, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method WriteArray, addr 0x6540140, size 0x3c, virtual true, abstract: false, final false
   inline void WriteArray(::System::Xml::XmlDictionaryWriter* writer, ::StringW prefix, ::System::Xml::XmlDictionaryString* localName, ::System::Xml::XmlDictionaryString* namespaceUri,
                          ::ArrayW<::System::TimeSpan> array, int32_t offset, int32_t count);
 
-  /// @brief Method .ctor, addr 0x6558f04, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x654017c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Xml::TimeSpanArrayHelperWithDictionaryString* getStaticF_Instance();
@@ -70,7 +70,7 @@ public:
   TimeSpanArrayHelperWithDictionaryString(TimeSpanArrayHelperWithDictionaryString const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16339 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16337 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "TMPro/FloatTween.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Events/zzzz__UnityEvent_1_def.hpp"
@@ -37,7 +37,7 @@ public:
   // Declarations
   static inline ::TMPro::FloatTween_FloatTweenCallback* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6d8f418, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d76690, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -55,7 +55,7 @@ public:
   FloatTween_FloatTweenCallback(FloatTween_FloatTweenCallback const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16155 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16153 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -83,46 +83,46 @@ public:
   /// @brief Convert operator to "::TMPro::ITweenValue"
   constexpr operator ::TMPro::ITweenValue*();
 
-  /// @brief Method AddOnChangedCallback, addr 0x6d8f380, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method AddOnChangedCallback, addr 0x6d765f8, size 0x98, virtual false, abstract: false, final false
   inline void AddOnChangedCallback(::UnityEngine::Events::UnityAction_1<float_t>* callback);
 
-  /// @brief Method GetDuration, addr 0x6d8f46c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetDuration, addr 0x6d766e4, size 0x8, virtual false, abstract: false, final false
   inline float_t GetDuration();
 
-  /// @brief Method GetIgnoreTimescale, addr 0x6d8f464, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetIgnoreTimescale, addr 0x6d766dc, size 0x8, virtual false, abstract: false, final false
   inline bool GetIgnoreTimescale();
 
-  /// @brief Method TweenValue, addr 0x6d8f2dc, size 0x94, virtual true, abstract: false, final true
+  /// @brief Method TweenValue, addr 0x6d76554, size 0x94, virtual true, abstract: false, final true
   inline void TweenValue(float_t floatPercentage);
 
-  /// @brief Method ValidTarget, addr 0x6d8f370, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method ValidTarget, addr 0x6d765e8, size 0x10, virtual true, abstract: false, final true
   inline bool ValidTarget();
 
-  /// @brief Method get_duration, addr 0x6d8f2bc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_duration, addr 0x6d76534, size 0x8, virtual true, abstract: false, final true
   inline float_t get_duration();
 
-  /// @brief Method get_ignoreTimeScale, addr 0x6d8f2cc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_ignoreTimeScale, addr 0x6d76544, size 0x8, virtual true, abstract: false, final true
   inline bool get_ignoreTimeScale();
 
-  /// @brief Method get_startValue, addr 0x6d8f29c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_startValue, addr 0x6d76514, size 0x8, virtual false, abstract: false, final false
   inline float_t get_startValue();
 
-  /// @brief Method get_targetValue, addr 0x6d8f2ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_targetValue, addr 0x6d76524, size 0x8, virtual false, abstract: false, final false
   inline float_t get_targetValue();
 
   /// @brief Convert to "::TMPro::ITweenValue"
   constexpr ::TMPro::ITweenValue* i___TMPro__ITweenValue();
 
-  /// @brief Method set_duration, addr 0x6d8f2c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_duration, addr 0x6d7653c, size 0x8, virtual false, abstract: false, final false
   inline void set_duration(float_t value);
 
-  /// @brief Method set_ignoreTimeScale, addr 0x6d8f2d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ignoreTimeScale, addr 0x6d7654c, size 0x8, virtual false, abstract: false, final false
   inline void set_ignoreTimeScale(bool value);
 
-  /// @brief Method set_startValue, addr 0x6d8f2a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_startValue, addr 0x6d7651c, size 0x8, virtual false, abstract: false, final false
   inline void set_startValue(float_t value);
 
-  /// @brief Method set_targetValue, addr 0x6d8f2b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_targetValue, addr 0x6d7652c, size 0x8, virtual false, abstract: false, final false
   inline void set_targetValue(float_t value);
 
   // Ctor Parameters []
@@ -135,7 +135,7 @@ public:
   constexpr FloatTween(::TMPro::FloatTween_FloatTweenCallback* m_Target, float_t m_StartValue, float_t m_TargetValue, float_t m_Duration, bool m_IgnoreTimeScale) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16156 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16154 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };

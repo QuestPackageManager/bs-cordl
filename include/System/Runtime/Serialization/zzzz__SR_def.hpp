@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/SR.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SR)
 namespace System::Globalization {
 class CultureInfo;
@@ -27,13 +27,13 @@ namespace System::Runtime::Serialization {
 class CORDL_TYPE SR : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetString, addr 0x65e0e20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetString, addr 0x65c8098, size 0x8, virtual false, abstract: false, final false
   static inline ::StringW GetString(::System::Globalization::CultureInfo* culture, ::StringW name, /* [ParamArray] */ ::ArrayW<::System::Object*> args);
 
-  /// @brief Method GetString, addr 0x65d3d10, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetString, addr 0x65baf88, size 0x4, virtual false, abstract: false, final false
   static inline ::StringW GetString(::StringW name);
 
-  /// @brief Method GetString, addr 0x65d0838, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method GetString, addr 0x65b7ab0, size 0x74, virtual false, abstract: false, final false
   static inline ::StringW GetString(::StringW name, /* [ParamArray] */ ::ArrayW<::System::Object*> args);
 
 protected:
@@ -51,7 +51,7 @@ public:
   SR(SR const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16574 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16572 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

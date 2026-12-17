@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Parameters/TweakableBlockCipherParameters.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TweakableBlockCipherParameters)
 namespace Org::BouncyCastle::Crypto::Parameters {
@@ -54,13 +54,13 @@ public:
 
   constexpr void __cordl_internal_set_tweak(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x36c7864, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36b207c, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::Parameters::KeyParameter* key, ::ArrayW<uint8_t> tweak);
 
-  /// @brief Method get_Key, addr 0x36c78dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Key, addr 0x36b20f4, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Parameters::KeyParameter* get_Key();
 
-  /// @brief Method get_Tweak, addr 0x36c78e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Tweak, addr 0x36b20fc, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> get_Tweak();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::ICipherParameters"

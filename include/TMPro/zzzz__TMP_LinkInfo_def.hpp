@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "TMPro/TMP_LinkInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(TMP_LinkInfo)
@@ -25,16 +25,16 @@ namespace TMPro {
 struct CORDL_TYPE TMP_LinkInfo {
 public:
   // Declarations
-  /// @brief Method GetLink, addr 0x6e00f34, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetLink, addr 0x6de81ac, size 0x4, virtual false, abstract: false, final false
   inline ::StringW GetLink();
 
-  /// @brief Method GetLinkID, addr 0x6e00f38, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method GetLinkID, addr 0x6de81b0, size 0x94, virtual false, abstract: false, final false
   inline ::StringW GetLinkID();
 
-  /// @brief Method GetLinkText, addr 0x6e00e58, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method GetLinkText, addr 0x6de80d0, size 0xdc, virtual false, abstract: false, final false
   inline ::StringW GetLinkText();
 
-  /// @brief Method SetLinkID, addr 0x6e00d6c, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method SetLinkID, addr 0x6de7fe4, size 0xec, virtual false, abstract: false, final false
   inline void SetLinkID(::ArrayW<char16_t> text, int32_t startIndex, int32_t length);
 
   // Ctor Parameters []
@@ -49,7 +49,7 @@ public:
                          int32_t linkTextLength, ::ArrayW<char16_t> linkID) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16293 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16291 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x28 };

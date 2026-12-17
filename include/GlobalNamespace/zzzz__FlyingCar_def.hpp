@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/FlyingCar.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -39,13 +39,13 @@ public:
 
   static inline ::GlobalNamespace::FlyingCar* New_ctor();
 
-  /// @brief Method Start, addr 0x5dfdaa0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5de4c10, size 0x44, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x5dfdb28, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5de4c98, size 0x98, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdatePos, addr 0x5dfdae4, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method UpdatePos, addr 0x5de4c54, size 0x44, virtual false, abstract: false, final false
   inline void UpdatePos();
 
   constexpr float_t const& __cordl_internal_get__endZ() const;
@@ -78,7 +78,7 @@ public:
 
   constexpr void __cordl_internal_set__startZ(float_t value);
 
-  /// @brief Method .ctor, addr 0x5dfdbc0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5de4d30, size 0x18, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

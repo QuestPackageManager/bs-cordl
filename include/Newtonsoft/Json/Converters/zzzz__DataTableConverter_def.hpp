@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Converters/DataTableConverter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/zzzz__JsonConverter_def.hpp"
@@ -39,25 +39,25 @@ namespace Newtonsoft::Json::Converters {
 class CORDL_TYPE DataTableConverter : public ::Newtonsoft::Json::JsonConverter {
 public:
   // Declarations
-  /// @brief Method CanConvert, addr 0x61ef3a8, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method CanConvert, addr 0x61d6614, size 0x80, virtual true, abstract: false, final false
   inline bool CanConvert(::System::Type* valueType);
 
-  /// @brief Method CreateRow, addr 0x61eec84, size 0x558, virtual false, abstract: false, final false
+  /// @brief Method CreateRow, addr 0x61d5ef0, size 0x558, virtual false, abstract: false, final false
   static inline void CreateRow(::Newtonsoft::Json::JsonReader* reader, ::System::Data::DataTable* dt, ::Newtonsoft::Json::JsonSerializer* serializer);
 
-  /// @brief Method GetColumnDataType, addr 0x61ef1dc, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method GetColumnDataType, addr 0x61d6448, size 0x1cc, virtual false, abstract: false, final false
   static inline ::System::Type* GetColumnDataType(::Newtonsoft::Json::JsonReader* reader);
 
   static inline ::Newtonsoft::Json::Converters::DataTableConverter* New_ctor();
 
-  /// @brief Method ReadJson, addr 0x61ee9a8, size 0x2dc, virtual true, abstract: false, final false
+  /// @brief Method ReadJson, addr 0x61d5c14, size 0x2dc, virtual true, abstract: false, final false
   inline ::System::Object* ReadJson(::Newtonsoft::Json::JsonReader* reader, ::System::Type* objectType, /* [Nullable(2)] */ ::System::Object* existingValue,
                                     ::Newtonsoft::Json::JsonSerializer* serializer);
 
-  /// @brief Method WriteJson, addr 0x61ee210, size 0x798, virtual true, abstract: false, final false
+  /// @brief Method WriteJson, addr 0x61d547c, size 0x798, virtual true, abstract: false, final false
   inline void WriteJson(::Newtonsoft::Json::JsonWriter* writer, /* [Nullable(2)] */ ::System::Object* value, ::Newtonsoft::Json::JsonSerializer* serializer);
 
-  /// @brief Method .ctor, addr 0x61edeb4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61d5120, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -75,7 +75,7 @@ public:
   DataTableConverter(DataTableConverter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13899 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13897 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

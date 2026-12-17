@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LeaderboardPlayerInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(LeaderboardPlayerInfo)
 // Forward declare root types
 namespace GlobalNamespace {
@@ -97,55 +97,55 @@ public:
 
   constexpr void __cordl_internal_set_serverKey(::StringW value);
 
-  /// @brief Method .ctor, addr 0x3a0e8bc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39f90d4, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(bool succeeded, ::StringW playerId, ::StringW playerName, ::StringW playerKey, ::StringW authType, ::StringW playerFriends);
 
   /// [CompilerGenerated]
-  /// @brief Method get_authType, addr 0x3a0e88c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_authType, addr 0x39f90a4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_authType();
 
   /// [CompilerGenerated]
-  /// @brief Method get_playerFriends, addr 0x3a0e89c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_playerFriends, addr 0x39f90b4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_playerFriends();
 
   /// [CompilerGenerated]
-  /// @brief Method get_playerId, addr 0x3a0e85c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_playerId, addr 0x39f9074, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_playerId();
 
   /// [CompilerGenerated]
-  /// @brief Method get_playerKey, addr 0x3a0e87c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_playerKey, addr 0x39f9094, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_playerKey();
 
   /// [CompilerGenerated]
-  /// @brief Method get_playerName, addr 0x3a0e86c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_playerName, addr 0x39f9084, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_playerName();
 
   /// [CompilerGenerated]
-  /// @brief Method get_succeeded, addr 0x3a0e8ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_succeeded, addr 0x39f90c4, size 0x8, virtual false, abstract: false, final false
   inline bool get_succeeded();
 
   /// [CompilerGenerated]
-  /// @brief Method set_authType, addr 0x3a0e894, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_authType, addr 0x39f90ac, size 0x8, virtual false, abstract: false, final false
   inline void set_authType(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_playerFriends, addr 0x3a0e8a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_playerFriends, addr 0x39f90bc, size 0x8, virtual false, abstract: false, final false
   inline void set_playerFriends(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_playerId, addr 0x3a0e864, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_playerId, addr 0x39f907c, size 0x8, virtual false, abstract: false, final false
   inline void set_playerId(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_playerKey, addr 0x3a0e884, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_playerKey, addr 0x39f909c, size 0x8, virtual false, abstract: false, final false
   inline void set_playerKey(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_playerName, addr 0x3a0e874, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_playerName, addr 0x39f908c, size 0x8, virtual false, abstract: false, final false
   inline void set_playerName(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_succeeded, addr 0x3a0e8b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_succeeded, addr 0x39f90cc, size 0x8, virtual false, abstract: false, final false
   inline void set_succeeded(bool value);
 
 protected:
@@ -163,7 +163,7 @@ public:
   LeaderboardPlayerInfo(LeaderboardPlayerInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14758 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14756 };
 
   /// @brief Field serverKey, offset: 0x10, size: 0x8, def value: None
   ::StringW ___serverKey;

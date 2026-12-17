@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/TransformUtility.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(TransformUtility)
 namespace System::Collections::Generic {
 template <typename TKey, typename TValue> class Dictionary_2;
@@ -35,17 +35,17 @@ public:
                       put = setStaticF_s_ChildStack)) ::System::Collections::Generic::Dictionary_2<::UnityW<::UnityEngine::Transform>, ::ArrayW<::UnityW<::UnityEngine::Transform>>>* s_ChildStack;
 
   /// [Extension]
-  /// @brief Method InverseTransformVertex, addr 0x6b4a63c, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method InverseTransformVertex, addr 0x6b318b4, size 0x1b4, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::Vertex* InverseTransformVertex(::UnityEngine::Transform* transform, ::UnityEngine::ProBuilder::Vertex* vertex);
 
-  /// @brief Method ReparentChildren, addr 0x6b4a340, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method ReparentChildren, addr 0x6b315b8, size 0x140, virtual false, abstract: false, final false
   static inline void ReparentChildren(::UnityEngine::Transform* t);
 
   /// [Extension]
-  /// @brief Method TransformVertex, addr 0x6b4a480, size 0x1bc, virtual false, abstract: false, final false
+  /// @brief Method TransformVertex, addr 0x6b316f8, size 0x1bc, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::Vertex* TransformVertex(::UnityEngine::Transform* transform, ::UnityEngine::ProBuilder::Vertex* vertex);
 
-  /// @brief Method UnparentChildren, addr 0x6b4a1c0, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method UnparentChildren, addr 0x6b31438, size 0x180, virtual false, abstract: false, final false
   static inline void UnparentChildren(::UnityEngine::Transform* t);
 
   static inline ::System::Collections::Generic::Dictionary_2<::UnityW<::UnityEngine::Transform>, ::ArrayW<::UnityW<::UnityEngine::Transform>>>* getStaticF_s_ChildStack();
@@ -67,7 +67,7 @@ public:
   TransformUtility(TransformUtility const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17381 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17379 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

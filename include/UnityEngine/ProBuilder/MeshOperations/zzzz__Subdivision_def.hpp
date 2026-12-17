@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/MeshOperations/Subdivision.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(Subdivision)
 namespace System::Collections::Generic {
 template <typename T> class IList_1;
@@ -34,11 +34,11 @@ class CORDL_TYPE Subdivision : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method Subdivide, addr 0x6b8be50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Subdivide, addr 0x6b730c8, size 0x8, virtual false, abstract: false, final false
   static inline ::ArrayW<::UnityEngine::ProBuilder::Face*> Subdivide(::UnityEngine::ProBuilder::ProBuilderMesh* pb, ::System::Collections::Generic::IList_1<::UnityEngine::ProBuilder::Face*>* faces);
 
   /// [Extension]
-  /// @brief Method Subdivide, addr 0x6b8bd94, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method Subdivide, addr 0x6b7300c, size 0xbc, virtual false, abstract: false, final false
   static inline ::UnityEngine::ProBuilder::ActionResult* Subdivide(::UnityEngine::ProBuilder::ProBuilderMesh* pb);
 
 protected:
@@ -56,7 +56,7 @@ public:
   Subdivision(Subdivision const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17456 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17454 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

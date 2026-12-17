@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PoseObject.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(PoseObject)
 namespace GlobalNamespace {
 class PoseObjectIdSO;
@@ -50,13 +50,13 @@ public:
 
   constexpr void __cordl_internal_set__transform(::UnityW<::UnityEngine::Transform> value);
 
-  /// @brief Method .ctor, addr 0x5d3b044, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d22904, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Transform* transform, ::GlobalNamespace::PoseObjectIdSO* poseObjectId);
 
-  /// @brief Method get_id, addr 0x5d3cfd4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_id, addr 0x5d24894, size 0x18, virtual false, abstract: false, final false
   inline ::StringW get_id();
 
-  /// @brief Method get_objectTransform, addr 0x5d3cfcc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_objectTransform, addr 0x5d2488c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_objectTransform();
 
 protected:

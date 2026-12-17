@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/ColorPalette.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Color_def.hpp"
@@ -56,10 +56,10 @@ public:
 
   static inline ::UnityEngine::ProBuilder::ColorPalette* New_ctor();
 
-  /// @brief Method SetColors, addr 0x6b01510, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method SetColors, addr 0x6ae8788, size 0xac, virtual false, abstract: false, final false
   inline void SetColors(::System::Collections::Generic::IEnumerable_1<::UnityEngine::Color>* colors);
 
-  /// @brief Method SetDefaultValues, addr 0x6b015bc, size 0x798, virtual true, abstract: false, final true
+  /// @brief Method SetDefaultValues, addr 0x6ae8834, size 0x798, virtual true, abstract: false, final true
   inline void SetDefaultValues();
 
   constexpr ::UnityEngine::Color const& __cordl_internal_get__current_k__BackingField() const;
@@ -74,30 +74,30 @@ public:
 
   constexpr void __cordl_internal_set_m_Colors(::System::Collections::Generic::List_1<::UnityEngine::Color>* value);
 
-  /// @brief Method .ctor, addr 0x6b01e9c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ae9114, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Count, addr 0x6b01e4c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_Count, addr 0x6ae90c4, size 0x50, virtual false, abstract: false, final false
   inline int32_t get_Count();
 
-  /// @brief Method get_Item, addr 0x6b01d54, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x6ae8fcc, size 0x64, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_Item(int32_t i);
 
-  /// @brief Method get_colors, addr 0x6b01498, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method get_colors, addr 0x6ae8710, size 0x78, virtual false, abstract: false, final false
   inline ::System::Collections::ObjectModel::ReadOnlyCollection_1<::UnityEngine::Color>* get_colors();
 
   /// [CompilerGenerated]
-  /// @brief Method get_current, addr 0x6b01480, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_current, addr 0x6ae86f8, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_current();
 
   /// @brief Convert to "::UnityEngine::ProBuilder::IHasDefault"
   constexpr ::UnityEngine::ProBuilder::IHasDefault* i___UnityEngine__ProBuilder__IHasDefault() noexcept;
 
-  /// @brief Method set_Item, addr 0x6b01db8, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method set_Item, addr 0x6ae9030, size 0x94, virtual false, abstract: false, final false
   inline void set_Item(int32_t i, ::UnityEngine::Color value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_current, addr 0x6b0148c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_current, addr 0x6ae8704, size 0xc, virtual false, abstract: false, final false
   inline void set_current(::UnityEngine::Color value);
 
 protected:
@@ -115,7 +115,7 @@ public:
   ColorPalette(ColorPalette const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17284 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17282 };
 
   /// [CompilerGenerated]
   /// @brief Field <current>k__BackingField, offset: 0x18, size: 0x10, def value: None

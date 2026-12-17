@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Reflection/AssemblyName.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Configuration/Assemblies/zzzz__AssemblyHashAlgorithm_def.hpp"
@@ -9,8 +9,8 @@ CORDL_MODULE_INIT
 #include "System/Reflection/zzzz__AssemblyNameFlags_def.hpp"
 #include "System/Reflection/zzzz__ProcessorArchitecture_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(AssemblyName)
 namespace Mono {
@@ -145,31 +145,31 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*() noexcept;
 
-  /// @brief Method Clone, addr 0x5fddd9c, size 0x9c, virtual true, abstract: false, final true
+  /// @brief Method Clone, addr 0x5fc5008, size 0x9c, virtual true, abstract: false, final true
   inline ::System::Object* Clone();
 
-  /// @brief Method ComputePublicKeyToken, addr 0x5fdd90c, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method ComputePublicKeyToken, addr 0x5fc4b78, size 0xe4, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> ComputePublicKeyToken();
 
-  /// @brief Method Create, addr 0x5fdde58, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x5fc50c4, size 0xc4, virtual false, abstract: false, final false
   static inline ::System::Reflection::AssemblyName* Create(::System::Reflection::Assembly* assembly, bool fillCodebase);
 
-  /// @brief Method FillName, addr 0x5fdc640, size 0x284, virtual false, abstract: false, final false
+  /// @brief Method FillName, addr 0x5fc38ac, size 0x284, virtual false, abstract: false, final false
   inline void FillName(::Mono::MonoAssemblyName* native, ::StringW codeBase, bool addVersion, bool addPublickey, bool defaultToken, bool assemblyRef);
 
-  /// @brief Method GetNativeName, addr 0x5fdde54, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetNativeName, addr 0x5fc50c0, size 0x4, virtual false, abstract: false, final false
   static inline ::Mono::MonoAssemblyName* GetNativeName(::System::IntPtr assembly_ptr);
 
-  /// @brief Method GetObjectData, addr 0x5fdda50, size 0x34c, virtual true, abstract: false, final true
+  /// @brief Method GetObjectData, addr 0x5fc4cbc, size 0x34c, virtual true, abstract: false, final true
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method GetPublicKey, addr 0x5fdd798, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetPublicKey, addr 0x5fc4a04, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetPublicKey();
 
-  /// @brief Method GetPublicKeyToken, addr 0x5fdd7a0, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method GetPublicKeyToken, addr 0x5fc4a0c, size 0xe8, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetPublicKeyToken();
 
-  /// @brief Method InternalGetPublicKeyToken, addr 0x5fdd680, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method InternalGetPublicKeyToken, addr 0x5fc48ec, size 0xe8, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> InternalGetPublicKeyToken();
 
   static inline ::System::Reflection::AssemblyName* New_ctor();
@@ -178,16 +178,16 @@ public:
 
   static inline ::System::Reflection::AssemblyName* New_ctor(::System::Runtime::Serialization::SerializationInfo* si, ::System::Runtime::Serialization::StreamingContext sc);
 
-  /// @brief Method OnDeserialization, addr 0x5fdde38, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method OnDeserialization, addr 0x5fc50a4, size 0x1c, virtual true, abstract: false, final true
   inline void OnDeserialization(::System::Object* sender);
 
-  /// @brief Method ParseAssemblyName, addr 0x5fdcabc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method ParseAssemblyName, addr 0x5fc3d28, size 0x4, virtual false, abstract: false, final false
   static inline bool ParseAssemblyName(::System::IntPtr name, ::by_ref<::Mono::MonoAssemblyName> aname, ::by_ref<bool> is_version_definited, ::by_ref<bool> is_token_defined);
 
-  /// @brief Method SetPublicKey, addr 0x5fdc138, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method SetPublicKey, addr 0x5fc33a4, size 0x20, virtual false, abstract: false, final false
   inline void SetPublicKey(::ArrayW<uint8_t> publicKey);
 
-  /// @brief Method ToString, addr 0x5fdd770, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x5fc49dc, size 0x28, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr int32_t const& __cordl_internal_get_build() const;
@@ -286,34 +286,34 @@ public:
 
   constexpr void __cordl_internal_set_versioncompat(::System::Configuration::Assemblies::AssemblyVersionCompatibility value);
 
-  /// @brief Method .ctor, addr 0x5fdc12c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fc3398, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5fdcac0, size 0x2d8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fc3d2c, size 0x2d8, virtual false, abstract: false, final false
   inline void _ctor(::StringW assemblyName);
 
-  /// @brief Method .ctor, addr 0x5fdcd98, size 0x544, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fc4004, size 0x544, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* si, ::System::Runtime::Serialization::StreamingContext sc);
 
-  /// @brief Method get_CultureInfo, addr 0x5fdd2ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CultureInfo, addr 0x5fc4558, size 0x8, virtual false, abstract: false, final false
   inline ::System::Globalization::CultureInfo* get_CultureInfo();
 
-  /// @brief Method get_Flags, addr 0x5fdd2fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Flags, addr 0x5fc4568, size 0x8, virtual false, abstract: false, final false
   inline ::System::Reflection::AssemblyNameFlags get_Flags();
 
-  /// @brief Method get_FullName, addr 0x5fdd30c, size 0x374, virtual false, abstract: false, final false
+  /// @brief Method get_FullName, addr 0x5fc4578, size 0x374, virtual false, abstract: false, final false
   inline ::StringW get_FullName();
 
-  /// @brief Method get_IsPublicKeyValid, addr 0x5fdd888, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method get_IsPublicKeyValid, addr 0x5fc4af4, size 0x84, virtual false, abstract: false, final false
   inline bool get_IsPublicKeyValid();
 
-  /// @brief Method get_Name, addr 0x5fdd2dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x5fc4548, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_Version, addr 0x5fdd768, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Version, addr 0x5fc49d4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Version* get_Version();
 
-  /// @brief Method get_public_token, addr 0x5fdd9f0, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_public_token, addr 0x5fc4c5c, size 0x60, virtual false, abstract: false, final false
   static inline void get_public_token(uint8_t* token, uint8_t* pubkey, int32_t len);
 
   /// @brief Convert to "::System::ICloneable"
@@ -328,16 +328,16 @@ public:
   /// @brief Convert to "::System::Runtime::Serialization::ISerializable"
   constexpr ::System::Runtime::Serialization::ISerializable* i___System__Runtime__Serialization__ISerializable() noexcept;
 
-  /// @brief Method set_CultureInfo, addr 0x5fdd2f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CultureInfo, addr 0x5fc4560, size 0x8, virtual false, abstract: false, final false
   inline void set_CultureInfo(::System::Globalization::CultureInfo* value);
 
-  /// @brief Method set_Flags, addr 0x5fdd304, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Flags, addr 0x5fc4570, size 0x8, virtual false, abstract: false, final false
   inline void set_Flags(::System::Reflection::AssemblyNameFlags value);
 
-  /// @brief Method set_Name, addr 0x5fdd2e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Name, addr 0x5fc4550, size 0x8, virtual false, abstract: false, final false
   inline void set_Name(::StringW value);
 
-  /// @brief Method set_Version, addr 0x5fdc158, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_Version, addr 0x5fc33c4, size 0x1c, virtual false, abstract: false, final false
   inline void set_Version(::System::Version* value);
 
 protected:

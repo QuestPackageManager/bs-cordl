@@ -12,7 +12,7 @@ inline void System::Collections::ObjectModel::ReadOnlyDictionaryHelpers::CopyToN
                                               { "CopyToNonGenericICollectionHelper",
                                                 { ::i2c::class_of<T>() },
                                                 { ::i2c::type_of<::System::Collections::Generic::ICollection_1<T>*>(), ::i2c::type_of<::System::Array*>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, collection, array, index);
 }
 // Ctor Parameters []

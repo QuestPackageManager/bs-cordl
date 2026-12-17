@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/LightCookieManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -9,7 +9,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Matrix4x4_def.hpp"
 #include "UnityEngine/zzzz__Vector2Int_def.hpp"
 #include "UnityEngine/zzzz__Vector4_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -247,7 +247,7 @@ public:
   LightCookieManager_ShaderProperty(LightCookieManager_ShaderProperty const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13012 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13010 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -302,7 +302,7 @@ public:
   static ::UnityEngine::Rendering::Universal::LightCookieManager_LightCookieShaderFormat const Red;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13013 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13011 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -329,10 +329,10 @@ public:
 
   __declspec(property(get = get_isSquare)) bool isSquare;
 
-  /// @brief Method get_isPow2, addr 0x6cf8768, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_isPow2, addr 0x6cdf9e0, size 0x2c, virtual false, abstract: false, final false
   inline bool get_isPow2();
 
-  /// @brief Method get_isSquare, addr 0x6cf8ff4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_isSquare, addr 0x6ce026c, size 0x10, virtual false, abstract: false, final false
   inline bool get_isSquare();
 
   // Ctor Parameters []
@@ -344,7 +344,7 @@ public:
   constexpr Settings_LightCookieManager_AtlasSettings(::UnityEngine::Vector2Int resolution, ::UnityEngine::Experimental::Rendering::GraphicsFormat format) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13014 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13012 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xc };
@@ -374,7 +374,7 @@ public:
   // Declarations
   using AtlasSettings = ::UnityEngine::Rendering::Universal::Settings_LightCookieManager_AtlasSettings;
 
-  /// @brief Method Create, addr 0x6cf8f50, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x6ce01c8, size 0xa4, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::Universal::LightCookieManager_Settings Create();
 
   // Ctor Parameters []
@@ -388,7 +388,7 @@ public:
                                         bool useStructuredBuffer) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13015 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13013 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -432,13 +432,13 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::LightCookieMapping_LightCookieManager___c* New_ctor();
 
-  /// @brief Method <.cctor>b__6_0, addr 0x6cf917c, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__6_0, addr 0x6ce03f4, size 0xcc, virtual false, abstract: false, final false
   inline int32_t __cctor_b__6_0(::UnityEngine::Rendering::Universal::LightCookieManager_LightCookieMapping a, ::UnityEngine::Rendering::Universal::LightCookieManager_LightCookieMapping b);
 
-  /// @brief Method <.cctor>b__6_1, addr 0x6cf9248, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__6_1, addr 0x6ce04c0, size 0xc, virtual false, abstract: false, final false
   inline int32_t __cctor_b__6_1(::UnityEngine::Rendering::Universal::LightCookieManager_LightCookieMapping a, ::UnityEngine::Rendering::Universal::LightCookieManager_LightCookieMapping b);
 
-  /// @brief Method .ctor, addr 0x6cf9178, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ce03f0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Rendering::Universal::LightCookieMapping_LightCookieManager___c* getStaticF___9();
@@ -460,7 +460,7 @@ public:
   LightCookieMapping_LightCookieManager___c(LightCookieMapping_LightCookieManager___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13016 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13014 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -508,7 +508,7 @@ public:
   constexpr LightCookieManager_LightCookieMapping(uint16_t visibleLightIndex, uint16_t lightBufferIndex, ::UnityW<::UnityEngine::Light> light) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13017 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13015 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -581,7 +581,7 @@ public:
   constexpr LightCookieManager_WorkSlice_1(::ArrayW<T> m_Data, int32_t m_Start, int32_t m_Length) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13018 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13016 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -615,7 +615,7 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::LightCookieManager_WorkMemory* New_ctor();
 
-  /// @brief Method Resize, addr 0x6cf7078, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method Resize, addr 0x6cde2f0, size 0x120, virtual false, abstract: false, final false
   inline void Resize(int32_t size);
 
   constexpr ::ArrayW<::UnityEngine::Rendering::Universal::LightCookieManager_LightCookieMapping> const& __cordl_internal_get_lightMappings() const;
@@ -630,7 +630,7 @@ public:
 
   constexpr void __cordl_internal_set_uvRects(::ArrayW<::UnityEngine::Vector4> value);
 
-  /// @brief Method .ctor, addr 0x6cf64ac, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cdd724, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -648,7 +648,7 @@ public:
   LightCookieManager_WorkMemory(LightCookieManager_WorkMemory const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13019 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13017 };
 
   /// @brief Field lightMappings, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<::UnityEngine::Rendering::Universal::LightCookieManager_LightCookieMapping> ___lightMappings;
@@ -717,18 +717,18 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Clear, addr 0x6cf6e58, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x6cde0d0, size 0x9c, virtual false, abstract: false, final false
   inline void Clear(::UnityEngine::Rendering::CommandBuffer* cmd);
 
-  /// @brief Method Dispose, addr 0x6cf662c, size 0x48, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6cdd8a4, size 0x48, virtual true, abstract: false, final true
   inline void Dispose();
 
   static inline ::UnityEngine::Rendering::Universal::LightCookieManager_LightCookieShaderData* New_ctor(int32_t size, bool useStructuredBuffer);
 
-  /// @brief Method Resize, addr 0x6cf8844, size 0x218, virtual false, abstract: false, final false
+  /// @brief Method Resize, addr 0x6cdfabc, size 0x218, virtual false, abstract: false, final false
   inline void Resize(int32_t size);
 
-  /// @brief Method Upload, addr 0x6cf8a5c, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method Upload, addr 0x6cdfcd4, size 0x194, virtual false, abstract: false, final false
   inline void Upload(::UnityEngine::Rendering::CommandBuffer* cmd);
 
   constexpr bool const& __cordl_internal_get__isUploaded_k__BackingField() const;
@@ -791,30 +791,30 @@ public:
 
   constexpr void __cordl_internal_set_m_WorldToLightCpuData(::ArrayW<::UnityEngine::Matrix4x4> value);
 
-  /// @brief Method .ctor, addr 0x6cf65d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cdd84c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t size, bool useStructuredBuffer);
 
-  /// @brief Method get_atlasUVRects, addr 0x6cf9264, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_atlasUVRects, addr 0x6ce04dc, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Vector4> get_atlasUVRects();
 
-  /// @brief Method get_cookieEnableBits, addr 0x6cf925c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_cookieEnableBits, addr 0x6ce04d4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::ShaderBitArray get_cookieEnableBits();
 
   /// [CompilerGenerated]
-  /// @brief Method get_isUploaded, addr 0x6cf9274, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isUploaded, addr 0x6ce04ec, size 0x8, virtual false, abstract: false, final false
   inline bool get_isUploaded();
 
-  /// @brief Method get_lightTypes, addr 0x6cf926c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lightTypes, addr 0x6ce04e4, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<float_t> get_lightTypes();
 
-  /// @brief Method get_worldToLights, addr 0x6cf9254, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_worldToLights, addr 0x6ce04cc, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Matrix4x4> get_worldToLights();
 
   /// @brief Convert to "::System::IDisposable"
   constexpr ::System::IDisposable* i___System__IDisposable() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_isUploaded, addr 0x6cf927c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isUploaded, addr 0x6ce04f4, size 0x8, virtual false, abstract: false, final false
   inline void set_isUploaded(bool value);
 
 protected:
@@ -832,7 +832,7 @@ public:
   LightCookieManager_LightCookieShaderData(LightCookieManager_LightCookieShaderData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13020 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13018 };
 
   /// @brief Field m_Size, offset: 0x10, size: 0x4, def value: None
   int32_t ___m_Size;
@@ -953,71 +953,71 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method AdjustUVRect, addr 0x6cf8588, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method AdjustUVRect, addr 0x6cdf800, size 0xbc, virtual false, abstract: false, final false
   inline void AdjustUVRect(::by_ref<::UnityEngine::Vector4> uvScaleOffset, ::UnityEngine::Texture* cookie, ::by_ref<::UnityEngine::Vector2> cookieSize);
 
-  /// @brief Method ApproximateCookieSizeDivisor, addr 0x6cf7fec, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method ApproximateCookieSizeDivisor, addr 0x6cdf264, size 0x2c, virtual false, abstract: false, final false
   inline int32_t ApproximateCookieSizeDivisor(float_t requestAtlasRatio);
 
-  /// @brief Method ComputeCookieRequestPixelCount, addr 0x6cf7ee4, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method ComputeCookieRequestPixelCount, addr 0x6cdf15c, size 0x108, virtual false, abstract: false, final false
   inline uint32_t ComputeCookieRequestPixelCount(
       ::by_ref<::UnityEngine::Rendering::Universal::LightCookieManager_WorkSlice_1<::UnityEngine::Rendering::Universal::LightCookieManager_LightCookieMapping>> validLightMappings);
 
-  /// @brief Method ComputeOctahedralCookieSize, addr 0x6cf8644, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method ComputeOctahedralCookieSize, addr 0x6cdf8bc, size 0x124, virtual false, abstract: false, final false
   inline int32_t ComputeOctahedralCookieSize(::UnityEngine::Texture* cookie);
 
-  /// @brief Method Dispose, addr 0x6cf65fc, size 0x30, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6cdd874, size 0x30, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Fetch2D, addr 0x6cf8420, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method Fetch2D, addr 0x6cdf698, size 0x168, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector4 Fetch2D(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Texture* cookie, int32_t cookieSizeDivisor);
 
-  /// @brief Method FetchCube, addr 0x6cf82b0, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method FetchCube, addr 0x6cdf528, size 0x170, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector4 FetchCube(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Texture* cookie, int32_t cookieSizeDivisor);
 
-  /// @brief Method FetchUVRects, addr 0x6cf8018, size 0x298, virtual false, abstract: false, final false
+  /// @brief Method FetchUVRects, addr 0x6cdf290, size 0x298, virtual false, abstract: false, final false
   inline int32_t
   FetchUVRects(::UnityEngine::Rendering::CommandBuffer* cmd,
                ::by_ref<::UnityEngine::Rendering::Universal::LightCookieManager_WorkSlice_1<::UnityEngine::Rendering::Universal::LightCookieManager_LightCookieMapping>> validLightMappings,
                ::ArrayW<::UnityEngine::Vector4> textureAtlasUVRects, int32_t cookieSizeDivisor);
 
-  /// @brief Method FilterAndValidateAdditionalLights, addr 0x6cf7198, size 0x464, virtual false, abstract: false, final false
+  /// @brief Method FilterAndValidateAdditionalLights, addr 0x6cde410, size 0x464, virtual false, abstract: false, final false
   inline int32_t FilterAndValidateAdditionalLights(::UnityEngine::Rendering::Universal::UniversalLightData* lightData,
                                                    ::ArrayW<::UnityEngine::Rendering::Universal::LightCookieManager_LightCookieMapping> validLightMappings);
 
-  /// @brief Method GetLightCookieShaderDataIndex, addr 0x6cf6674, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method GetLightCookieShaderDataIndex, addr 0x6cdd8ec, size 0x48, virtual false, abstract: false, final false
   inline int32_t GetLightCookieShaderDataIndex(int32_t visibleLightIndex);
 
-  /// @brief Method GetLightCookieShaderFormat, addr 0x6cf6ef4, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method GetLightCookieShaderFormat, addr 0x6cde16c, size 0xe0, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::LightCookieManager_LightCookieShaderFormat GetLightCookieShaderFormat(::UnityEngine::Experimental::Rendering::GraphicsFormat cookieFormat);
 
-  /// @brief Method GetLightUVScaleOffset, addr 0x6cf6fd4, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method GetLightUVScaleOffset, addr 0x6cde24c, size 0xa4, virtual false, abstract: false, final false
   inline void GetLightUVScaleOffset(::by_ref<::UnityEngine::Rendering::Universal::UniversalAdditionalLightData*> additionalLightData, ::by_ref<::UnityEngine::Matrix4x4> uvTransform);
 
-  /// @brief Method InitAdditionalLights, addr 0x6cf64b0, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method InitAdditionalLights, addr 0x6cdd728, size 0x124, virtual false, abstract: false, final false
   inline void InitAdditionalLights(int32_t size);
 
   static inline ::UnityEngine::Rendering::Universal::LightCookieManager* New_ctor(::by_ref<::UnityEngine::Rendering::Universal::LightCookieManager_Settings> settings);
 
-  /// @brief Method Setup, addr 0x6cf66bc, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method Setup, addr 0x6cdd934, size 0x194, virtual false, abstract: false, final false
   inline void Setup(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::Universal::UniversalLightData* lightData);
 
-  /// @brief Method SetupAdditionalLights, addr 0x6cf6cbc, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method SetupAdditionalLights, addr 0x6cddf34, size 0x19c, virtual false, abstract: false, final false
   inline bool SetupAdditionalLights(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::Universal::UniversalLightData* lightData);
 
-  /// @brief Method SetupMainLight, addr 0x6cf6850, size 0x46c, virtual false, abstract: false, final false
+  /// @brief Method SetupMainLight, addr 0x6cddac8, size 0x46c, virtual false, abstract: false, final false
   inline bool SetupMainLight(::UnityEngine::Rendering::CommandBuffer* cmd, ::by_ref<::UnityEngine::Rendering::VisibleLight> visibleMainLight);
 
-  /// @brief Method ShrinkUVRect, addr 0x6cf8794, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method ShrinkUVRect, addr 0x6cdfa0c, size 0xb0, virtual false, abstract: false, final false
   inline void ShrinkUVRect(::by_ref<::UnityEngine::Vector4> uvScaleOffset, float_t amountPixels, ::by_ref<::UnityEngine::Vector2> cookieSize);
 
-  /// @brief Method UpdateAdditionalLightsAtlas, addr 0x6cf75fc, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method UpdateAdditionalLightsAtlas, addr 0x6cde874, size 0x184, virtual false, abstract: false, final false
   inline int32_t UpdateAdditionalLightsAtlas(
       ::UnityEngine::Rendering::CommandBuffer* cmd,
       ::by_ref<::UnityEngine::Rendering::Universal::LightCookieManager_WorkSlice_1<::UnityEngine::Rendering::Universal::LightCookieManager_LightCookieMapping>> validLightMappings,
       ::ArrayW<::UnityEngine::Vector4> textureAtlasUVRects);
 
-  /// @brief Method UploadAdditionalLights, addr 0x6cf7780, size 0x764, virtual false, abstract: false, final false
+  /// @brief Method UploadAdditionalLights, addr 0x6cde9f8, size 0x764, virtual false, abstract: false, final false
   inline void
   UploadAdditionalLights(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::Universal::UniversalLightData* lightData,
                          ::by_ref<::UnityEngine::Rendering::Universal::LightCookieManager_WorkSlice_1<::UnityEngine::Rendering::Universal::LightCookieManager_LightCookieMapping>> validLightMappings,
@@ -1077,28 +1077,28 @@ public:
 
   constexpr void __cordl_internal_set_m_WorkMem(::UnityEngine::Rendering::Universal::LightCookieManager_WorkMemory* value);
 
-  /// @brief Method .ctor, addr 0x6cf642c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cdd6a4, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::by_ref<::UnityEngine::Rendering::Universal::LightCookieManager_Settings> settings);
 
   static inline ::UnityEngine::Matrix4x4 getStaticF_s_DirLightProj();
 
-  /// @brief Method get_AdditionalLightsCookieAtlasTexture, addr 0x6cf6414, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_AdditionalLightsCookieAtlasTexture, addr 0x6cdd68c, size 0x18, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RTHandle* get_AdditionalLightsCookieAtlasTexture();
 
   /// [CompilerGenerated]
-  /// @brief Method get_IsKeywordLightCookieEnabled, addr 0x6cf6404, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsKeywordLightCookieEnabled, addr 0x6cdd67c, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsKeywordLightCookieEnabled();
 
   /// @brief Convert to "::System::IDisposable"
   constexpr ::System::IDisposable* i___System__IDisposable() noexcept;
 
-  /// @brief Method isInitialized, addr 0x6cf65dc, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method isInitialized, addr 0x6cdd854, size 0x20, virtual false, abstract: false, final false
   inline bool isInitialized();
 
   static inline void setStaticF_s_DirLightProj(::UnityEngine::Matrix4x4 value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_IsKeywordLightCookieEnabled, addr 0x6cf640c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_IsKeywordLightCookieEnabled, addr 0x6cdd684, size 0x8, virtual false, abstract: false, final false
   inline void set_IsKeywordLightCookieEnabled(bool value);
 
 protected:
@@ -1116,7 +1116,7 @@ public:
   LightCookieManager(LightCookieManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13021 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13019 };
 
   /// @brief Field k_MaxCookieSizeDivisor offset 0xffffffff size 0x4
   static constexpr int32_t k_MaxCookieSizeDivisor{ static_cast<int32_t>(0x10) };

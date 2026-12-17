@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/Shapes/ProBuilderShape.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Bounds_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__Quaternion_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ProBuilderShape)
@@ -84,28 +84,28 @@ public:
 
   static inline ::UnityEngine::ProBuilder::Shapes::ProBuilderShape* New_ctor();
 
-  /// @brief Method OnValidate, addr 0x6b5ad34, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method OnValidate, addr 0x6b41fac, size 0xa8, virtual false, abstract: false, final false
   inline void OnValidate();
 
-  /// @brief Method Rebuild, addr 0x6b5b13c, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method Rebuild, addr 0x6b423b4, size 0x154, virtual false, abstract: false, final false
   inline void Rebuild();
 
-  /// @brief Method Rebuild, addr 0x6b5b290, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method Rebuild, addr 0x6b42508, size 0xb4, virtual false, abstract: false, final false
   inline void Rebuild(::UnityEngine::Bounds bounds, ::UnityEngine::Quaternion rotation);
 
-  /// @brief Method Rebuild, addr 0x6b5af58, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method Rebuild, addr 0x6b421d0, size 0x11c, virtual false, abstract: false, final false
   inline void Rebuild(::UnityEngine::Vector3 pivotPosition, ::UnityEngine::Quaternion rotation, ::UnityEngine::Bounds bounds);
 
-  /// @brief Method RotateInsideBounds, addr 0x6b5b4ec, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method RotateInsideBounds, addr 0x6b42764, size 0x190, virtual false, abstract: false, final false
   inline void RotateInsideBounds(::UnityEngine::Quaternion deltaRotation);
 
-  /// @brief Method SetShape, addr 0x6b5b344, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method SetShape, addr 0x6b425bc, size 0x1a8, virtual false, abstract: false, final false
   inline void SetShape(::UnityEngine::ProBuilder::Shapes::Shape* shape);
 
-  /// @brief Method UpdateBounds, addr 0x6b5b074, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method UpdateBounds, addr 0x6b422ec, size 0xc8, virtual false, abstract: false, final false
   inline void UpdateBounds(::UnityEngine::Bounds bounds);
 
-  /// @brief Method UpdateShape, addr 0x6b5addc, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method UpdateShape, addr 0x6b42054, size 0x17c, virtual false, abstract: false, final false
   inline void UpdateShape();
 
   constexpr ::UnityEngine::Bounds const& __cordl_internal_get_m_EditionBounds() const;
@@ -150,40 +150,40 @@ public:
 
   constexpr void __cordl_internal_set_m_UnmodifiedMeshVersion(uint16_t value);
 
-  /// @brief Method .ctor, addr 0x6b5b67c, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b428f4, size 0xd4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_editionBounds, addr 0x6b5ab28, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_editionBounds, addr 0x6b41da0, size 0x64, virtual false, abstract: false, final false
   inline ::UnityEngine::Bounds get_editionBounds();
 
-  /// @brief Method get_isEditable, addr 0x6b5ac08, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_isEditable, addr 0x6b41e80, size 0x28, virtual false, abstract: false, final false
   inline bool get_isEditable();
 
-  /// @brief Method get_mesh, addr 0x6b5ac30, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method get_mesh, addr 0x6b41ea8, size 0x104, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::ProBuilder::ProBuilderMesh> get_mesh();
 
-  /// @brief Method get_shape, addr 0x6b5aa10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_shape, addr 0x6b41c88, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::ProBuilder::Shapes::Shape* get_shape();
 
-  /// @brief Method get_shapeLocalBounds, addr 0x6b5ab8c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method get_shapeLocalBounds, addr 0x6b41e04, size 0x34, virtual false, abstract: false, final false
   inline ::UnityEngine::Bounds get_shapeLocalBounds();
 
-  /// @brief Method get_shapeRotation, addr 0x6b5aae4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_shapeRotation, addr 0x6b41d5c, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Quaternion get_shapeRotation();
 
-  /// @brief Method get_shapeWorldBounds, addr 0x6b5abc0, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method get_shapeWorldBounds, addr 0x6b41e38, size 0x48, virtual false, abstract: false, final false
   inline ::UnityEngine::Bounds get_shapeWorldBounds();
 
-  /// @brief Method get_shapeWorldCenter, addr 0x6b5aafc, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_shapeWorldCenter, addr 0x6b41d74, size 0x2c, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_shapeWorldCenter();
 
-  /// @brief Method get_size, addr 0x6b5aa18, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_size, addr 0x6b41c90, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_size();
 
-  /// @brief Method set_shapeRotation, addr 0x6b5aaf0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_shapeRotation, addr 0x6b41d68, size 0xc, virtual false, abstract: false, final false
   inline void set_shapeRotation(::UnityEngine::Quaternion value);
 
-  /// @brief Method set_size, addr 0x6b5aa24, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method set_size, addr 0x6b41c9c, size 0xc0, virtual false, abstract: false, final false
   inline void set_size(::UnityEngine::Vector3 value);
 
 protected:
@@ -201,7 +201,7 @@ public:
   ProBuilderShape(ProBuilderShape const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17408 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17406 };
 
   /// @brief Field k_HelpUrl offset 0xffffffff size 0x8
   static constexpr ::ConstString k_HelpUrl{ u"https://docs.unity3d.com/Packages/com.unity.probuilder@latest" };

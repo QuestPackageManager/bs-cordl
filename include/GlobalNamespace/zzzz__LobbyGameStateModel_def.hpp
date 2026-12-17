@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LobbyGameStateModel.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__MultiplayerGameState_def.hpp"
@@ -41,13 +41,13 @@ public:
 
   static inline ::GlobalNamespace::LobbyGameStateModel* New_ctor();
 
-  /// @brief Method SetGameState, addr 0x39ec3a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetGameState, addr 0x39d6bb8, size 0x8, virtual false, abstract: false, final false
   inline void SetGameState(::GlobalNamespace::MultiplayerGameState newGameState);
 
-  /// @brief Method SetGameState, addr 0x39ec3a8, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method SetGameState, addr 0x39d6bc0, size 0x70, virtual false, abstract: false, final false
   inline void SetGameState(::GlobalNamespace::MultiplayerGameState newGameState, bool sendNotification);
 
-  /// @brief Method SetGameStateWithoutNotification, addr 0x39ec418, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method SetGameStateWithoutNotification, addr 0x39d6c30, size 0x2c, virtual false, abstract: false, final false
   inline void SetGameStateWithoutNotification(::GlobalNamespace::MultiplayerGameState newGameState);
 
   constexpr ::GlobalNamespace::MultiplayerGameState const& __cordl_internal_get__gameState() const;
@@ -68,26 +68,26 @@ public:
 
   constexpr void __cordl_internal_set_gameStateDidChangeEvent(::System::Action_1<::GlobalNamespace::MultiplayerGameState>* value);
 
-  /// @brief Method .ctor, addr 0x39ec444, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39d6c5c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_gameStateDidChangeAlwaysSentEvent, addr 0x39ec220, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_gameStateDidChangeAlwaysSentEvent, addr 0x39d6a38, size 0xc0, virtual false, abstract: false, final false
   inline void add_gameStateDidChangeAlwaysSentEvent(::System::Action_1<::GlobalNamespace::MultiplayerGameState>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_gameStateDidChangeEvent, addr 0x39ec0a0, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_gameStateDidChangeEvent, addr 0x39d68b8, size 0xc0, virtual false, abstract: false, final false
   inline void add_gameStateDidChangeEvent(::System::Action_1<::GlobalNamespace::MultiplayerGameState>* value);
 
-  /// @brief Method get_gameState, addr 0x39ec098, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_gameState, addr 0x39d68b0, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::MultiplayerGameState get_gameState();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_gameStateDidChangeAlwaysSentEvent, addr 0x39ec2e0, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_gameStateDidChangeAlwaysSentEvent, addr 0x39d6af8, size 0xc0, virtual false, abstract: false, final false
   inline void remove_gameStateDidChangeAlwaysSentEvent(::System::Action_1<::GlobalNamespace::MultiplayerGameState>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_gameStateDidChangeEvent, addr 0x39ec160, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_gameStateDidChangeEvent, addr 0x39d6978, size 0xc0, virtual false, abstract: false, final false
   inline void remove_gameStateDidChangeEvent(::System::Action_1<::GlobalNamespace::MultiplayerGameState>* value);
 
 protected:
@@ -105,7 +105,7 @@ public:
   LobbyGameStateModel(LobbyGameStateModel const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14570 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14568 };
 
   /// [CompilerGenerated]
   /// @brief Field gameStateDidChangeEvent, offset: 0x10, size: 0x8, def value: None

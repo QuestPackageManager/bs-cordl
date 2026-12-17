@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/CompilerServices/FormattableStringFactory.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__FormattableString_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(FormattableStringFactory)
 namespace System::Runtime::CompilerServices {
@@ -50,15 +50,15 @@ public:
   /// @brief Field _format, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__format, put = __cordl_internal_set__format)) ::StringW _format;
 
-  /// @brief Method GetArgument, addr 0x5fc4fc8, size 0x30, virtual true, abstract: false, final false
+  /// @brief Method GetArgument, addr 0x5fac234, size 0x30, virtual true, abstract: false, final false
   inline ::System::Object* GetArgument(int32_t index);
 
-  /// @brief Method GetArguments, addr 0x5fc4fa8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetArguments, addr 0x5fac214, size 0x8, virtual true, abstract: false, final false
   inline ::ArrayW<::System::Object*> GetArguments();
 
   static inline ::System::Runtime::CompilerServices::FormattableStringFactory_ConcreteFormattableString* New_ctor(::StringW format, ::ArrayW<::System::Object*> arguments);
 
-  /// @brief Method ToString, addr 0x5fc4ff8, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x5fac264, size 0x14, virtual true, abstract: false, final false
   inline ::StringW ToString(::System::IFormatProvider* formatProvider);
 
   constexpr ::ArrayW<::System::Object*> const& __cordl_internal_get__arguments() const;
@@ -73,13 +73,13 @@ public:
 
   constexpr void __cordl_internal_set__format(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5fc4f98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fac204, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW format, ::ArrayW<::System::Object*> arguments);
 
-  /// @brief Method get_ArgumentCount, addr 0x5fc4fb0, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_ArgumentCount, addr 0x5fac21c, size 0x18, virtual true, abstract: false, final false
   inline int32_t get_ArgumentCount();
 
-  /// @brief Method get_Format, addr 0x5fc4fa0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Format, addr 0x5fac20c, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Format();
 
 protected:
@@ -124,7 +124,7 @@ public:
   // Declarations
   using ConcreteFormattableString = ::System::Runtime::CompilerServices::FormattableStringFactory_ConcreteFormattableString;
 
-  /// @brief Method Create, addr 0x5fc4ecc, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x5fac138, size 0xcc, virtual false, abstract: false, final false
   static inline ::System::FormattableString* Create(::StringW format, /* [ParamArray] */ ::ArrayW<::System::Object*> arguments);
 
 protected:

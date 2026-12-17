@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Math/EC/Custom/Sec/SecT233K1Curve.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Math/EC/zzzz__AbstractECLookupTable_def.hpp"
 #include "Org/BouncyCastle/Math/EC/zzzz__AbstractF2mCurve_def.hpp"
 #include "Org/BouncyCastle/Math/EC/zzzz__ECFieldElement_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SecT233K1Curve)
 namespace Org::BouncyCastle::Math::EC::Custom::Sec {
@@ -63,13 +63,13 @@ public:
   /// @brief Field m_table, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_m_table, put = __cordl_internal_set_m_table)) ::ArrayW<uint64_t> m_table;
 
-  /// @brief Method CreatePoint, addr 0x37a4c68, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method CreatePoint, addr 0x378f480, size 0xd4, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECPoint* CreatePoint(::ArrayW<uint64_t> x, ::ArrayW<uint64_t> y);
 
-  /// @brief Method Lookup, addr 0x37a4b50, size 0x118, virtual true, abstract: false, final false
+  /// @brief Method Lookup, addr 0x378f368, size 0x118, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECPoint* Lookup(int32_t index);
 
-  /// @brief Method LookupVar, addr 0x37a4d3c, size 0xcc, virtual true, abstract: false, final false
+  /// @brief Method LookupVar, addr 0x378f554, size 0xcc, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECPoint* LookupVar(int32_t index);
 
   static inline ::Org::BouncyCastle::Math::EC::Custom::Sec::SecT233K1Curve_SecT233K1LookupTable* New_ctor(::Org::BouncyCastle::Math::EC::Custom::Sec::SecT233K1Curve* outer, ::ArrayW<uint64_t> table,
@@ -93,10 +93,10 @@ public:
 
   constexpr void __cordl_internal_set_m_table(::ArrayW<uint64_t> value);
 
-  /// @brief Method .ctor, addr 0x37a4b3c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x378f354, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Math::EC::Custom::Sec::SecT233K1Curve* outer, ::ArrayW<uint64_t> table, int32_t size);
 
-  /// @brief Method get_Size, addr 0x37a4b48, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Size, addr 0x378f360, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_Size();
 
 protected:
@@ -168,28 +168,28 @@ public:
   /// @brief Field m_infinity, offset 0x58, size 0x8
   __declspec(property(get = __cordl_internal_get_m_infinity, put = __cordl_internal_set_m_infinity)) ::Org::BouncyCastle::Math::EC::Custom::Sec::SecT233K1Point* m_infinity;
 
-  /// @brief Method CloneCurve, addr 0x37a4620, size 0x54, virtual true, abstract: false, final false
+  /// @brief Method CloneCurve, addr 0x378ee38, size 0x54, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECCurve* CloneCurve();
 
-  /// @brief Method CreateCacheSafeLookupTable, addr 0x37a4878, size 0x1b0, virtual true, abstract: false, final false
+  /// @brief Method CreateCacheSafeLookupTable, addr 0x378f090, size 0x1b0, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECLookupTable* CreateCacheSafeLookupTable(::ArrayW<::Org::BouncyCastle::Math::EC::ECPoint*> points, int32_t off, int32_t len);
 
-  /// @brief Method CreateDefaultMultiplier, addr 0x37a4680, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method CreateDefaultMultiplier, addr 0x378ee98, size 0x44, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::Multiplier::ECMultiplier* CreateDefaultMultiplier();
 
-  /// @brief Method CreateRawPoint, addr 0x37a4728, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method CreateRawPoint, addr 0x378ef40, size 0x88, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECPoint* CreateRawPoint(::Org::BouncyCastle::Math::EC::ECFieldElement* x, ::Org::BouncyCastle::Math::EC::ECFieldElement* y, bool withCompression);
 
-  /// @brief Method CreateRawPoint, addr 0x37a47b0, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method CreateRawPoint, addr 0x378efc8, size 0x90, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECPoint* CreateRawPoint(::Org::BouncyCastle::Math::EC::ECFieldElement* x, ::Org::BouncyCastle::Math::EC::ECFieldElement* y,
                                                                 ::ArrayW<::Org::BouncyCastle::Math::EC::ECFieldElement*> zs, bool withCompression);
 
-  /// @brief Method FromBigInteger, addr 0x37a46cc, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method FromBigInteger, addr 0x378eee4, size 0x5c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECFieldElement* FromBigInteger(::Org::BouncyCastle::Math::BigInteger* x);
 
   static inline ::Org::BouncyCastle::Math::EC::Custom::Sec::SecT233K1Curve* New_ctor();
 
-  /// @brief Method SupportsCoordinateSystem, addr 0x37a4674, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method SupportsCoordinateSystem, addr 0x378ee8c, size 0xc, virtual true, abstract: false, final false
   inline bool SupportsCoordinateSystem(int32_t coord);
 
   constexpr ::Org::BouncyCastle::Math::EC::Custom::Sec::SecT233K1Point* const& __cordl_internal_get_m_infinity() const;
@@ -198,33 +198,33 @@ public:
 
   constexpr void __cordl_internal_set_m_infinity(::Org::BouncyCastle::Math::EC::Custom::Sec::SecT233K1Point* value);
 
-  /// @brief Method .ctor, addr 0x37a4494, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x378ecac, size 0x18c, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<::Org::BouncyCastle::Math::EC::ECFieldElement*> getStaticF_SECT233K1_AFFINE_ZS();
 
-  /// @brief Method get_FieldSize, addr 0x37a46c4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_FieldSize, addr 0x378eedc, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_FieldSize();
 
-  /// @brief Method get_Infinity, addr 0x37a4840, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Infinity, addr 0x378f058, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECPoint* get_Infinity();
 
-  /// @brief Method get_IsKoblitz, addr 0x37a4848, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsKoblitz, addr 0x378f060, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsKoblitz();
 
-  /// @brief Method get_IsTrinomial, addr 0x37a4858, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsTrinomial, addr 0x378f070, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsTrinomial();
 
-  /// @brief Method get_K1, addr 0x37a4860, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_K1, addr 0x378f078, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_K1();
 
-  /// @brief Method get_K2, addr 0x37a4868, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_K2, addr 0x378f080, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_K2();
 
-  /// @brief Method get_K3, addr 0x37a4870, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_K3, addr 0x378f088, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_K3();
 
-  /// @brief Method get_M, addr 0x37a4850, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_M, addr 0x378f068, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_M();
 
   static inline void setStaticF_SECT233K1_AFFINE_ZS(::ArrayW<::Org::BouncyCastle::Math::EC::ECFieldElement*> value);

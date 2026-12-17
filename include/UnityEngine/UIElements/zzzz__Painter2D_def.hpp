@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Painter2D.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
@@ -122,7 +122,7 @@ public:
   /// @brief Convert operator to "::Unity::Jobs::IJobParallelFor"
   constexpr operator ::Unity::Jobs::IJobParallelFor*();
 
-  /// @brief Method Execute, addr 0x72b3c18, size 0x3bc, virtual true, abstract: false, final true
+  /// @brief Method Execute, addr 0x729ae9c, size 0x3bc, virtual true, abstract: false, final true
   inline void Execute(int32_t i);
 
   /// @brief Convert to "::Unity::Jobs::IJobParallelFor"
@@ -239,23 +239,23 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Dispose, addr 0x72b2884, size 0x68, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x7299b08, size 0x68, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x72b3554, size 0x25c, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x729a7d8, size 0x25c, virtual false, abstract: false, final false
   inline void Dispose(bool disposing);
 
   static inline ::UnityEngine::UIElements::Painter2D* New_ctor();
 
   static inline ::UnityEngine::UIElements::Painter2D* New_ctor(Il2CppObject* ctx);
 
-  /// @brief Method OnMeshGeneration, addr 0x72b3a74, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method OnMeshGeneration, addr 0x729acf8, size 0x44, virtual false, abstract: false, final false
   inline void OnMeshGeneration(Il2CppObject* ctx, ::System::Object* data);
 
-  /// @brief Method Reset, addr 0x72b269c, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x7299920, size 0xb0, virtual false, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method ScheduleJobs, addr 0x72b3814, size 0x260, virtual false, abstract: false, final false
+  /// @brief Method ScheduleJobs, addr 0x729aa98, size 0x260, virtual false, abstract: false, final false
   inline void ScheduleJobs(Il2CppObject* mgc);
 
   constexpr ::System::Collections::Generic::List_1<float_t>* const& __cordl_internal_get_m_CachedDashPattern() const;
@@ -330,10 +330,10 @@ public:
 
   constexpr void __cordl_internal_set_m_VectorImageToRelease(::System::Collections::Generic::List_1<::UnityW<::UnityEngine::UIElements::VectorImage>>* value);
 
-  /// @brief Method .ctor, addr 0x72b33b0, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x729a634, size 0x1a4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x72b204c, size 0x1a0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72992d0, size 0x1a0, virtual false, abstract: false, final false
   inline void _ctor(Il2CppObject* ctx);
 
   static inline bool getStaticF__isPainterActive_k__BackingField();
@@ -360,7 +360,7 @@ public:
   static inline void setStaticF_s_StrokeMarker(::Unity::Profiling::ProfilerMarker value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_isPainterActive, addr 0x72b37b0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method set_isPainterActive, addr 0x729aa34, size 0x64, virtual false, abstract: false, final false
   static inline void set_isPainterActive(bool value);
 
 protected:

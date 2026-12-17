@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatmapIdentifierNetSerializableHelper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -27,11 +27,11 @@ class CORDL_TYPE BeatmapIdentifierNetSerializableHelper : public ::System::Objec
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method ToBeatmapKey, addr 0x39d2ce8, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method ToBeatmapKey, addr 0x39bd500, size 0xb0, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::BeatmapKey ToBeatmapKey(::GlobalNamespace::BeatmapKeyNetSerializable* beatmapKeySerializable);
 
   /// [Extension]
-  /// @brief Method ToIdentifier, addr 0x39d2da8, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method ToIdentifier, addr 0x39bd5c0, size 0xfc, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::BeatmapKeyNetSerializable* ToIdentifier(::GlobalNamespace::BeatmapKey beatmapKey);
 
 protected:
@@ -49,7 +49,7 @@ public:
   BeatmapIdentifierNetSerializableHelper(BeatmapIdentifierNetSerializableHelper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14415 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14413 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

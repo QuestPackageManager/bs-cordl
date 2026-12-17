@@ -273,7 +273,7 @@ template <typename T>
 inline T GlobalNamespace::OVRDeserialize::ByteArrayToStructure(::ArrayW<uint8_t> bytes) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::OVRDeserialize*>(), { "ByteArrayToStructure", { ::i2c::class_of<T>() }, { ::i2c::type_of<::ArrayW<uint8_t>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(nullptr, ___internal_method, bytes);
 }
 template <typename T> inline T GlobalNamespace::OVRDeserialize::MarshalEntireStructAs(::GlobalNamespace::OVRPlugin_EventDataBuffer eventDataBuffer, ::Unity::Collections::Allocator allocator) {
@@ -282,7 +282,7 @@ template <typename T> inline T GlobalNamespace::OVRDeserialize::MarshalEntireStr
                    (::i2c::find_method(
                        ::i2c::class_of<::GlobalNamespace::OVRDeserialize*>(),
                        { "MarshalEntireStructAs", { ::i2c::class_of<T>() }, { ::i2c::type_of<::GlobalNamespace::OVRPlugin_EventDataBuffer>(), ::i2c::type_of<::Unity::Collections::Allocator>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(nullptr, ___internal_method, eventDataBuffer, allocator);
 }
 // Ctor Parameters []

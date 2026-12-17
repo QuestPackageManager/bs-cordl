@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Zenject/SubContainerCreatorByNewPrefabMethod_10.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Zenject/zzzz__SubContainerCreatorByNewPrefabDynamicContext_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(SubContainerCreatorByNewPrefabMethod_10)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -113,7 +113,7 @@ public:
   SubContainerCreatorByNewPrefabMethod_10___c__DisplayClass2_0(SubContainerCreatorByNewPrefabMethod_10___c__DisplayClass2_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15667 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15665 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::Zenject::SubContainerCreatorByNewPrefabMethod_10<TParam1, TParam2, TParam3, TParam4, TParam5, TParam6, TParam7, TParam8, TParam9, TParam10>* _____4__this;
@@ -175,7 +175,7 @@ public:
   SubContainerCreatorByNewPrefabMethod_10(SubContainerCreatorByNewPrefabMethod_10 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15668 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15666 };
 
   /// @brief Field _installerMethod, offset: 0x28, size: 0x8, def value: None
   ::System::Action_11<::Zenject::DiContainer*, TParam1, TParam2, TParam3, TParam4, TParam5, TParam6, TParam7, TParam8, TParam9, TParam10>* ____installerMethod;

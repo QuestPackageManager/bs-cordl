@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/ConstrainedExecution/ReliabilityContractAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/ConstrainedExecution/zzzz__Cer_def.hpp"
@@ -50,7 +50,7 @@ public:
 
   constexpr void __cordl_internal_set__ConsistencyGuarantee_k__BackingField(::System::Runtime::ConstrainedExecution::Consistency value);
 
-  /// @brief Method .ctor, addr 0x5fc435c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fab5c8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::ConstrainedExecution::Consistency consistencyGuarantee, ::System::Runtime::ConstrainedExecution::Cer cer);
 
 protected:

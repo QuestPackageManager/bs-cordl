@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RenderGraphModule/NativeRenderPassCompiler/LoadAudit.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/RenderGraphModule/NativeRenderPassCompiler/zzzz__LoadReason_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(LoadAudit)
@@ -31,7 +31,7 @@ public:
   /// @brief Field LoadReasonMessages, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_LoadReasonMessages, put = setStaticF_LoadReasonMessages)) ::ArrayW<::StringW> LoadReasonMessages;
 
-  /// @brief Method .ctor, addr 0x6c66044, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c4d2bc, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler::LoadReason setReason, int32_t setPassId);
 
   static inline ::ArrayW<::StringW> getStaticF_LoadReasonMessages();
@@ -47,7 +47,7 @@ public:
   constexpr LoadAudit(::UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler::LoadReason reason, int32_t passId) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9418 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9416 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };

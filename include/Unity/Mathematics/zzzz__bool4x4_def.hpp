@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Unity/Mathematics/bool4x4.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Mathematics/zzzz__bool4_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(bool4x4)
@@ -38,82 +38,82 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::Unity::Mathematics::bool4x4>"
   constexpr operator ::System::IEquatable_1<::Unity::Mathematics::bool4x4>*();
 
-  /// @brief Method Equals, addr 0x6a99254, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6a804cc, size 0x84, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* o);
 
-  /// @brief Method Equals, addr 0x6a99140, size 0x114, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6a803b8, size 0x114, virtual true, abstract: false, final true
   inline bool Equals(::Unity::Mathematics::bool4x4 rhs);
 
-  /// @brief Method GetHashCode, addr 0x6a992d8, size 0x16c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6a80550, size 0x16c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method ToString, addr 0x6a99444, size 0x1f94, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6a806bc, size 0x1f94, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x6a98724, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a7f99c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Mathematics::bool4 c0, ::Unity::Mathematics::bool4 c1, ::Unity::Mathematics::bool4 c2, ::Unity::Mathematics::bool4 c3);
 
-  /// @brief Method .ctor, addr 0x6a98730, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a7f9a8, size 0xd4, virtual false, abstract: false, final false
   inline void _ctor(bool m00, bool m01, bool m02, bool m03, bool m10, bool m11, bool m12, bool m13, bool m20, bool m21, bool m22, bool m23, bool m30, bool m31, bool m32, bool m33);
 
-  /// @brief Method .ctor, addr 0x6a98804, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a7fa7c, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(bool v);
 
-  /// @brief Method get_Item, addr 0x6a99138, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x6a803b0, size 0x8, virtual false, abstract: false, final false
   inline ::by_ref<::Unity::Mathematics::bool4> get_Item(int32_t index);
 
   /// @brief Convert to "::System::IEquatable_1<::Unity::Mathematics::bool4x4>"
   constexpr ::System::IEquatable_1<::Unity::Mathematics::bool4x4>* i___System__IEquatable_1___Unity__Mathematics__bool4x4_();
 
-  /// @brief Method op_BitwiseAnd, addr 0x6a98d7c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_BitwiseAnd, addr 0x6a7fff4, size 0x14, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool4x4 op_BitwiseAnd(::Unity::Mathematics::bool4x4 lhs, ::Unity::Mathematics::bool4x4 rhs);
 
-  /// @brief Method op_BitwiseAnd, addr 0x6a98d90, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method op_BitwiseAnd, addr 0x6a80008, size 0x38, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool4x4 op_BitwiseAnd(::Unity::Mathematics::bool4x4 lhs, bool rhs);
 
-  /// @brief Method op_BitwiseAnd, addr 0x6a98dc8, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method op_BitwiseAnd, addr 0x6a80040, size 0x38, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool4x4 op_BitwiseAnd(bool lhs, ::Unity::Mathematics::bool4x4 rhs);
 
-  /// @brief Method op_BitwiseOr, addr 0x6a98e00, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_BitwiseOr, addr 0x6a80078, size 0x14, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool4x4 op_BitwiseOr(::Unity::Mathematics::bool4x4 lhs, ::Unity::Mathematics::bool4x4 rhs);
 
-  /// @brief Method op_BitwiseOr, addr 0x6a98e14, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method op_BitwiseOr, addr 0x6a8008c, size 0x68, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool4x4 op_BitwiseOr(::Unity::Mathematics::bool4x4 lhs, bool rhs);
 
-  /// @brief Method op_BitwiseOr, addr 0x6a98e7c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method op_BitwiseOr, addr 0x6a800f4, size 0x68, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool4x4 op_BitwiseOr(bool lhs, ::Unity::Mathematics::bool4x4 rhs);
 
-  /// @brief Method op_Equality, addr 0x6a98830, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6a7faa8, size 0x18, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool4x4 op_Equality(::Unity::Mathematics::bool4x4 lhs, ::Unity::Mathematics::bool4x4 rhs);
 
-  /// @brief Method op_Equality, addr 0x6a98848, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6a7fac0, size 0x168, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool4x4 op_Equality(::Unity::Mathematics::bool4x4 lhs, bool rhs);
 
-  /// @brief Method op_Equality, addr 0x6a989b0, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6a7fc28, size 0x168, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool4x4 op_Equality(bool lhs, ::Unity::Mathematics::bool4x4 rhs);
 
-  /// @brief Method op_ExclusiveOr, addr 0x6a98ee4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_ExclusiveOr, addr 0x6a8015c, size 0x14, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool4x4 op_ExclusiveOr(::Unity::Mathematics::bool4x4 lhs, ::Unity::Mathematics::bool4x4 rhs);
 
-  /// @brief Method op_ExclusiveOr, addr 0x6a98ef8, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method op_ExclusiveOr, addr 0x6a80170, size 0x120, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool4x4 op_ExclusiveOr(::Unity::Mathematics::bool4x4 lhs, bool rhs);
 
-  /// @brief Method op_ExclusiveOr, addr 0x6a99018, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method op_ExclusiveOr, addr 0x6a80290, size 0x120, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool4x4 op_ExclusiveOr(bool lhs, ::Unity::Mathematics::bool4x4 rhs);
 
-  /// @brief Method op_Implicit, addr 0x6a9881c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x6a7fa94, size 0x14, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool4x4 op_Implicit___Unity__Mathematics__bool4x4(bool v);
 
-  /// @brief Method op_Inequality, addr 0x6a98b18, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x6a7fd90, size 0x14, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool4x4 op_Inequality(::Unity::Mathematics::bool4x4 lhs, ::Unity::Mathematics::bool4x4 rhs);
 
-  /// @brief Method op_Inequality, addr 0x6a98b2c, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x6a7fda4, size 0x120, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool4x4 op_Inequality(::Unity::Mathematics::bool4x4 lhs, bool rhs);
 
-  /// @brief Method op_Inequality, addr 0x6a98c4c, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x6a7fec4, size 0x120, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool4x4 op_Inequality(bool lhs, ::Unity::Mathematics::bool4x4 rhs);
 
-  /// @brief Method op_LogicalNot, addr 0x6a98d6c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_LogicalNot, addr 0x6a7ffe4, size 0x10, virtual false, abstract: false, final false
   static inline ::Unity::Mathematics::bool4x4 op_LogicalNot(::Unity::Mathematics::bool4x4 val);
 
   // Ctor Parameters []
@@ -126,7 +126,7 @@ public:
   constexpr bool4x4(::Unity::Mathematics::bool4 c0, ::Unity::Mathematics::bool4 c1, ::Unity::Mathematics::bool4 c2, ::Unity::Mathematics::bool4 c3) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13391 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13389 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

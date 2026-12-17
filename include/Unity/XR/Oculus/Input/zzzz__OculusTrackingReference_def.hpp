@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/XR/Oculus/Input/OculusTrackingReference.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/zzzz__TrackedDevice_def.hpp"
@@ -39,7 +39,7 @@ public:
   /// @brief [InputControl(aliases = new[] { "trackingReferenceTrackingState" })]
   __declspec(property(get = get_trackingState, put = set_trackingState)) ::UnityEngine::InputSystem::Controls::IntegerControl* trackingState;
 
-  /// @brief Method FinishSetup, addr 0x69389d0, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method FinishSetup, addr 0x691fc48, size 0xc0, virtual true, abstract: false, final false
   inline void FinishSetup();
 
   static inline ::Unity::XR::Oculus::Input::OculusTrackingReference* New_ctor();
@@ -56,23 +56,23 @@ public:
 
   constexpr void __cordl_internal_set__trackingState_k__BackingField(::UnityEngine::InputSystem::Controls::IntegerControl* value);
 
-  /// @brief Method .ctor, addr 0x6938a90, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x691fd08, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_isTracked, addr 0x69389c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isTracked, addr 0x691fc38, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_isTracked();
 
   /// [CompilerGenerated]
-  /// @brief Method get_trackingState, addr 0x69389b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_trackingState, addr 0x691fc28, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::IntegerControl* get_trackingState();
 
   /// [CompilerGenerated]
-  /// @brief Method set_isTracked, addr 0x69389c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isTracked, addr 0x691fc40, size 0x8, virtual false, abstract: false, final false
   inline void set_isTracked(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_trackingState, addr 0x69389b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_trackingState, addr 0x691fc30, size 0x8, virtual false, abstract: false, final false
   inline void set_trackingState(::UnityEngine::InputSystem::Controls::IntegerControl* value);
 
 protected:
@@ -90,7 +90,7 @@ public:
   OculusTrackingReference(OculusTrackingReference const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10567 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10565 };
 
   /// [CompilerGenerated]
   /// @brief Field <trackingState>k__BackingField, offset: 0x1a8, size: 0x8, def value: None

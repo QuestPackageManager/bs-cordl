@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BGLib/UnityExtension/ButtonAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__PropertyAttribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ButtonAttribute)
 // Forward declare root types
 namespace BGLib::UnityExtension {
@@ -35,7 +35,7 @@ public:
 
   constexpr void __cordl_internal_set_title(::StringW value);
 
-  /// @brief Method .ctor, addr 0x35d8470, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35c2c88, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW title);
 
 protected:
@@ -53,7 +53,7 @@ public:
   ButtonAttribute(ButtonAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21428 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21426 };
 
   /// @brief Field title, offset: 0x18, size: 0x8, def value: None
   ::StringW ___title;

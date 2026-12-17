@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatmapSaveDataVersion2_6_0AndEarlier/NoteData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatmapSaveDataCommon/zzzz__NoteCutDirection_def.hpp"
@@ -91,23 +91,23 @@ public:
 
   constexpr void __cordl_internal_set__type(::BeatmapSaveDataVersion2_6_0AndEarlier::NoteType value);
 
-  /// @brief Method .ctor, addr 0x3a17b0c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a02324, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(float_t time, int32_t lineIndex, ::BeatmapSaveDataCommon::NoteLineLayer lineLayer, ::BeatmapSaveDataVersion2_6_0AndEarlier::NoteType type,
                     ::BeatmapSaveDataCommon::NoteCutDirection cutDirection);
 
-  /// @brief Method get_cutDirection, addr 0x3a17b04, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_cutDirection, addr 0x3a0231c, size 0x8, virtual false, abstract: false, final false
   inline ::BeatmapSaveDataCommon::NoteCutDirection get_cutDirection();
 
-  /// @brief Method get_lineIndex, addr 0x3a17aec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lineIndex, addr 0x3a02304, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_lineIndex();
 
-  /// @brief Method get_lineLayer, addr 0x3a17af4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lineLayer, addr 0x3a0230c, size 0x8, virtual false, abstract: false, final false
   inline ::BeatmapSaveDataCommon::NoteLineLayer get_lineLayer();
 
-  /// @brief Method get_time, addr 0x3a17ae4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_time, addr 0x3a022fc, size 0x8, virtual true, abstract: false, final false
   inline float_t get_time();
 
-  /// @brief Method get_type, addr 0x3a17afc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_type, addr 0x3a02314, size 0x8, virtual false, abstract: false, final false
   inline ::BeatmapSaveDataVersion2_6_0AndEarlier::NoteType get_type();
 
 protected:
@@ -125,7 +125,7 @@ public:
   NoteData(NoteData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14872 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14870 };
 
   /// [SerializeField]
   /// @brief Field _time, offset: 0x10, size: 0x4, def value: None

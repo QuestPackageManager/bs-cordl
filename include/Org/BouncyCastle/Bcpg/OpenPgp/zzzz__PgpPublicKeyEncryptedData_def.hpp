@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Bcpg/OpenPgp/PgpPublicKeyEncryptedData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Bcpg/OpenPgp/zzzz__PgpEncryptedData_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PgpPublicKeyEncryptedData)
 namespace Org::BouncyCastle::Bcpg::OpenPgp {
@@ -47,25 +47,25 @@ public:
   /// @brief Field keyData, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_keyData, put = __cordl_internal_set_keyData)) ::Org::BouncyCastle::Bcpg::PublicKeyEncSessionPacket* keyData;
 
-  /// @brief Method ConfirmCheckSum, addr 0x383e514, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method ConfirmCheckSum, addr 0x3828d2c, size 0xa4, virtual false, abstract: false, final false
   inline bool ConfirmCheckSum(::ArrayW<uint8_t> sessionInfo);
 
-  /// @brief Method GetDataStream, addr 0x383edd0, size 0x7b8, virtual false, abstract: false, final false
+  /// @brief Method GetDataStream, addr 0x38295e8, size 0x7b8, virtual false, abstract: false, final false
   inline ::System::IO::Stream* GetDataStream(::Org::BouncyCastle::Bcpg::OpenPgp::PgpPrivateKey* privKey);
 
-  /// @brief Method GetKeyCipher, addr 0x383e2ac, size 0x268, virtual false, abstract: false, final false
+  /// @brief Method GetKeyCipher, addr 0x3828ac4, size 0x268, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::IBufferedCipher* GetKeyCipher(::Org::BouncyCastle::Bcpg::PublicKeyAlgorithmTag algorithm);
 
-  /// @brief Method GetSymmetricAlgorithm, addr 0x383e5d0, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method GetSymmetricAlgorithm, addr 0x3828de8, size 0x28, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Bcpg::SymmetricKeyAlgorithmTag GetSymmetricAlgorithm(::Org::BouncyCastle::Bcpg::OpenPgp::PgpPrivateKey* privKey);
 
   static inline ::Org::BouncyCastle::Bcpg::OpenPgp::PgpPublicKeyEncryptedData* New_ctor(::Org::BouncyCastle::Bcpg::PublicKeyEncSessionPacket* keyData,
                                                                                         ::Org::BouncyCastle::Bcpg::InputStreamPacket* encData);
 
-  /// @brief Method ProcessEncodedMpi, addr 0x383fb14, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method ProcessEncodedMpi, addr 0x382a32c, size 0x19c, virtual false, abstract: false, final false
   static inline void ProcessEncodedMpi(::Org::BouncyCastle::Crypto::IBufferedCipher* cipher, int32_t size, ::ArrayW<uint8_t> mpiEnc);
 
-  /// @brief Method RecoverSessionData, addr 0x383e5f8, size 0x7d8, virtual false, abstract: false, final false
+  /// @brief Method RecoverSessionData, addr 0x3828e10, size 0x7d8, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> RecoverSessionData(::Org::BouncyCastle::Bcpg::OpenPgp::PgpPrivateKey* privKey);
 
   constexpr ::Org::BouncyCastle::Bcpg::PublicKeyEncSessionPacket* const& __cordl_internal_get_keyData() const;
@@ -74,10 +74,10 @@ public:
 
   constexpr void __cordl_internal_set_keyData(::Org::BouncyCastle::Bcpg::PublicKeyEncSessionPacket* value);
 
-  /// @brief Method .ctor, addr 0x383e2a0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3828ab8, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Bcpg::PublicKeyEncSessionPacket* keyData, ::Org::BouncyCastle::Bcpg::InputStreamPacket* encData);
 
-  /// @brief Method get_KeyId, addr 0x383e5b8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_KeyId, addr 0x3828dd0, size 0x18, virtual false, abstract: false, final false
   inline int64_t get_KeyId();
 
 protected:

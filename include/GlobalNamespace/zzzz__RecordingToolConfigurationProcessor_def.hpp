@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/RecordingToolConfigurationProcessor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BGLib/DotnetExtension/CommandLine/zzzz__CommandLineParserResult_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(RecordingToolConfigurationProcessor)
@@ -124,7 +124,7 @@ public:
 
   constexpr void __cordl_internal_set_r(float_t value);
 
-  /// @brief Method .ctor, addr 0x5d51a28, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d392e8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -219,7 +219,7 @@ public:
 
   constexpr void __cordl_internal_set_type(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5d51a2c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d392ec, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -488,7 +488,7 @@ public:
 
   constexpr void __cordl_internal_set_startSongTime(float_t value);
 
-  /// @brief Method .ctor, addr 0x5d51a30, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d392f0, size 0x98, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -649,7 +649,7 @@ public:
 
   constexpr void __cordl_internal_set_recordingConfigurations(::ArrayW<::GlobalNamespace::RecordingToolConfigurationProcessor_RecordingConfiguration*> value);
 
-  /// @brief Method .ctor, addr 0x5d501bc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d37a7c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -711,42 +711,42 @@ public:
   /// @brief Field _posesSerializer, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get__posesSerializer, put = __cordl_internal_set__posesSerializer)) ::GlobalNamespace::IPosesSerializer* _posesSerializer;
 
-  /// @brief Method CreateMenuDestinationFromConfiguration, addr 0x5d51714, size 0x314, virtual false, abstract: false, final false
+  /// @brief Method CreateMenuDestinationFromConfiguration, addr 0x5d38fd4, size 0x314, virtual false, abstract: false, final false
   inline ::GlobalNamespace::MenuDestination* CreateMenuDestinationFromConfiguration(::GlobalNamespace::RecordingSettings* recordingSettings, bool quitAppAfterRun);
 
-  /// @brief Method CreateObjectsMovementRecorderInitDataFromConfiguration, addr 0x5d51634, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method CreateObjectsMovementRecorderInitDataFromConfiguration, addr 0x5d38ef4, size 0xe0, virtual false, abstract: false, final false
   inline ::GlobalNamespace::ObjectsMovementRecorder_InitData* CreateObjectsMovementRecorderInitDataFromConfiguration(::GlobalNamespace::RecordingSettings* recordingSettings);
 
-  /// @brief Method CreateRecordingToolSettingsFromConfiguration, addr 0x5d504d4, size 0x10cc, virtual false, abstract: false, final false
+  /// @brief Method CreateRecordingToolSettingsFromConfiguration, addr 0x5d37d94, size 0x10cc, virtual false, abstract: false, final false
   inline ::GlobalNamespace::RecordingToolSettings*
   CreateRecordingToolSettingsFromConfiguration(::GlobalNamespace::RecordingToolConfigurationProcessor_RecordingToolConfiguration* recordingToolConfiguration);
 
-  /// @brief Method DeserializeConfigurationFile, addr 0x5d4ff84, size 0x238, virtual false, abstract: false, final false
+  /// @brief Method DeserializeConfigurationFile, addr 0x5d37844, size 0x238, virtual false, abstract: false, final false
   inline ::GlobalNamespace::RecordingToolConfigurationProcessor_RecordingToolConfiguration* DeserializeConfigurationFile(::StringW jsonData);
 
-  /// @brief Method GetConfigFilePath, addr 0x5d4fd58, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method GetConfigFilePath, addr 0x5d37618, size 0x4c, virtual false, abstract: false, final false
   inline ::StringW GetConfigFilePath();
 
-  /// @brief Method GetDefaultMrcLayersMask, addr 0x5d501dc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultMrcLayersMask, addr 0x5d37a9c, size 0xc, virtual false, abstract: false, final false
   static inline ::UnityEngine::LayerMask GetDefaultMrcLayersMask();
 
-  /// @brief Method GetLayerMask, addr 0x5d501e8, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method GetLayerMask, addr 0x5d37aa8, size 0x1e0, virtual false, abstract: false, final false
   inline ::UnityEngine::LayerMask GetLayerMask(::StringW layerName);
 
-  /// @brief Method GetLayersMask, addr 0x5d503c8, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method GetLayersMask, addr 0x5d37c88, size 0x7c, virtual false, abstract: false, final false
   inline ::UnityEngine::LayerMask GetLayersMask(::ArrayW<::StringW> layerNames);
 
-  /// @brief Method GetLevelPackAndLevelPreviewForLevelId, addr 0x5d50444, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method GetLevelPackAndLevelPreviewForLevelId, addr 0x5d37d04, size 0x90, virtual false, abstract: false, final false
   static inline ::System::ValueTuple_2<::GlobalNamespace::BeatmapLevelPack*, ::GlobalNamespace::BeatmapLevel*>
   GetLevelPackAndLevelPreviewForLevelId(::StringW packId, ::StringW levelId, ::GlobalNamespace::BeatmapLevelsModel* beatmapLevelsModel);
 
-  /// @brief Method IsRecordingToolEnabled, addr 0x5d4fd0c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method IsRecordingToolEnabled, addr 0x5d375cc, size 0x4c, virtual false, abstract: false, final false
   inline bool IsRecordingToolEnabled();
 
-  /// @brief Method LoadConfiguration, addr 0x5d501c0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method LoadConfiguration, addr 0x5d37a80, size 0x1c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::RecordingToolConfigurationProcessor_RecordingToolConfiguration* LoadConfiguration(::StringW filePath);
 
-  /// @brief Method LoadConfigurationFile, addr 0x5d4fda4, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method LoadConfigurationFile, addr 0x5d37664, size 0x1e0, virtual false, abstract: false, final false
   inline ::StringW LoadConfigurationFile(::StringW filePath);
 
   static inline ::GlobalNamespace::RecordingToolConfigurationProcessor* New_ctor(::BGLib::DotnetExtension::CommandLine::CommandLineParserResult commandLineParserResult,
@@ -784,7 +784,7 @@ public:
 
   constexpr void __cordl_internal_set__posesSerializer(::GlobalNamespace::IPosesSerializer* value);
 
-  /// @brief Method .ctor, addr 0x5d4fcf0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d375b0, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(::BGLib::DotnetExtension::CommandLine::CommandLineParserResult commandLineParserResult, /* [Inject(Id = "RecordingTool")] */ ::GlobalNamespace::IBeatSaberLogger* logger,
                     ::GlobalNamespace::IPosesSerializer* posesSerializer, ::GlobalNamespace::EnvironmentsListModel* environmentListModel, ::GlobalNamespace::BeatmapLevelsModel* beatmapLevelsModel);
 

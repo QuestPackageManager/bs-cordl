@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LightWithIds.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -76,7 +76,7 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::ILightWithId"
   constexpr operator ::GlobalNamespace::ILightWithId*() noexcept;
 
-  /// @brief Method ColorWasSet, addr 0x5cb9a14, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method ColorWasSet, addr 0x5ca1634, size 0x24, virtual true, abstract: false, final false
   inline void ColorWasSet(::UnityEngine::Color newColor);
 
   static inline ::GlobalNamespace::LightWithIds_LightWithId* New_ctor();
@@ -85,13 +85,13 @@ public:
 
   static inline ::GlobalNamespace::LightWithIds_LightWithId* New_ctor(int32_t lightId, int32_t groupId, int32_t elementId);
 
-  /// @brief Method __SetIsRegistered, addr 0x5cbc04c, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method __SetIsRegistered, addr 0x5ca3c6c, size 0xc, virtual true, abstract: false, final true
   inline void __SetIsRegistered();
 
-  /// @brief Method __SetIsUnRegistered, addr 0x5cbc058, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method __SetIsUnRegistered, addr 0x5ca3c78, size 0x8, virtual true, abstract: false, final true
   inline void __SetIsUnRegistered();
 
-  /// @brief Method __SetParentLightWithIds, addr 0x5cbc088, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method __SetParentLightWithIds, addr 0x5ca3ca8, size 0x8, virtual false, abstract: false, final false
   inline void __SetParentLightWithIds(::GlobalNamespace::LightWithIds* parentLightWithIds);
 
   constexpr ::UnityEngine::Color const& __cordl_internal_get__color() const;
@@ -136,28 +136,28 @@ public:
 
   constexpr void __cordl_internal_set__usesCompositeId(bool value);
 
-  /// @brief Method .ctor, addr 0x5cbc060, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca3c80, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5cb99c4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca15e4, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(int32_t lightId);
 
-  /// @brief Method .ctor, addr 0x5cbc06c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca3c8c, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(int32_t lightId, int32_t groupId, int32_t elementId);
 
-  /// @brief Method get_color, addr 0x5cbc038, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_color, addr 0x5ca3c58, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_color();
 
-  /// @brief Method get_elementId, addr 0x5cbc020, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method get_elementId, addr 0x5ca3c40, size 0x18, virtual true, abstract: false, final true
   inline int32_t get_elementId();
 
-  /// @brief Method get_groupId, addr 0x5cbc008, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method get_groupId, addr 0x5ca3c28, size 0x18, virtual true, abstract: false, final true
   inline int32_t get_groupId();
 
-  /// @brief Method get_isRegistered, addr 0x5cbc044, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_isRegistered, addr 0x5ca3c64, size 0x8, virtual true, abstract: false, final true
   inline bool get_isRegistered();
 
-  /// @brief Method get_lightId, addr 0x5cbc000, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_lightId, addr 0x5ca3c20, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_lightId();
 
   /// @brief Convert to "::GlobalNamespace::ILightWithId"
@@ -178,7 +178,7 @@ public:
   LightWithIds_LightWithId(LightWithIds_LightWithId const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19934 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19932 };
 
   /// [SerializeField]
   /// @brief Field _lightId, offset: 0x10, size: 0x4, def value: None
@@ -253,39 +253,39 @@ public:
 
   __declspec(property(get = get_lightWithIds)) ::System::Collections::Generic::IEnumerable_1<::GlobalNamespace::LightWithIds_LightWithId*>* lightWithIds;
 
-  /// @brief Method Awake, addr 0x5cbb7e4, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method Awake, addr 0x5ca3404, size 0x38, virtual true, abstract: false, final false
   inline void Awake();
 
   /// @brief Method GetLightWithIds, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::System::Collections::Generic::IEnumerable_1<::GlobalNamespace::LightWithIds_LightWithId*>* GetLightWithIds();
 
-  /// @brief Method HandleLightManagerDidChangeSomeColorsThisFrame, addr 0x5cbbfe4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method HandleLightManagerDidChangeSomeColorsThisFrame, addr 0x5ca3c04, size 0x1c, virtual false, abstract: false, final false
   inline void HandleLightManagerDidChangeSomeColorsThisFrame();
 
-  /// @brief Method MarkChildrenColorAsSet, addr 0x5cbbc24, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method MarkChildrenColorAsSet, addr 0x5ca3844, size 0xc, virtual false, abstract: false, final false
   inline void MarkChildrenColorAsSet();
 
   static inline ::GlobalNamespace::LightWithIds* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5cbbfe0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5ca3c00, size 0x4, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5cb9344, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5ca0f64, size 0x4, virtual true, abstract: false, final false
   inline void OnEnable();
 
   /// @brief Method ProcessNewColorData, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void ProcessNewColorData();
 
-  /// @brief Method RegisterForColorChanges, addr 0x5cbb848, size 0x3dc, virtual false, abstract: false, final false
+  /// @brief Method RegisterForColorChanges, addr 0x5ca3468, size 0x3dc, virtual false, abstract: false, final false
   inline void RegisterForColorChanges();
 
-  /// @brief Method SetNewLightsWithIds, addr 0x5cbb81c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method SetNewLightsWithIds, addr 0x5ca343c, size 0x28, virtual false, abstract: false, final false
   inline void SetNewLightsWithIds(::System::Collections::Generic::IEnumerable_1<::GlobalNamespace::LightWithIds_LightWithId*>* lightsWithIds);
 
-  /// @brief Method Start, addr 0x5cbb844, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5ca3464, size 0x4, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method UnregisterFromColorChanges, addr 0x5cbbc30, size 0x3b0, virtual false, abstract: false, final false
+  /// @brief Method UnregisterFromColorChanges, addr 0x5ca3850, size 0x3b0, virtual false, abstract: false, final false
   inline void UnregisterFromColorChanges();
 
   constexpr bool const& __cordl_internal_get__childrenColorWasSet() const;
@@ -312,10 +312,10 @@ public:
 
   constexpr void __cordl_internal_set__lightWithIds(::System::Collections::Generic::IEnumerable_1<::GlobalNamespace::LightWithIds_LightWithId*>* value);
 
-  /// @brief Method .ctor, addr 0x5cb99ac, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca15cc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_lightWithIds, addr 0x5cbb7dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lightWithIds, addr 0x5ca33fc, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::GlobalNamespace::LightWithIds_LightWithId*>* get_lightWithIds();
 
 protected:
@@ -333,7 +333,7 @@ public:
   LightWithIds(LightWithIds const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19935 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19933 };
 
   /// [Inject]
   /// @brief Field _lightManager, offset: 0x20, size: 0x8, def value: None

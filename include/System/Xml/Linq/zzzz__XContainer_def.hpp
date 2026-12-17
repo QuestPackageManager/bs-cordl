@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Linq/XContainer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Linq/zzzz__NamespaceCache_def.hpp"
 #include "System/Xml/Linq/zzzz__XNode_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(XContainer)
 namespace System::Collections::Generic {
@@ -97,10 +97,10 @@ public:
 
   static inline ::System::Xml::Linq::XContainer_ContentReader* New_ctor(::System::Xml::Linq::XContainer* rootContainer, ::System::Xml::XmlReader* r, ::System::Xml::Linq::LoadOptions o);
 
-  /// @brief Method ReadContentFrom, addr 0x660aea4, size 0x5f4, virtual false, abstract: false, final false
+  /// @brief Method ReadContentFrom, addr 0x65f211c, size 0x5f4, virtual false, abstract: false, final false
   inline bool ReadContentFrom(::System::Xml::Linq::XContainer* rootContainer, ::System::Xml::XmlReader* r);
 
-  /// @brief Method ReadContentFrom, addr 0x660b670, size 0xc04, virtual false, abstract: false, final false
+  /// @brief Method ReadContentFrom, addr 0x65f28e8, size 0xc04, virtual false, abstract: false, final false
   inline bool ReadContentFrom(::System::Xml::Linq::XContainer* rootContainer, ::System::Xml::XmlReader* r, ::System::Xml::Linq::LoadOptions o);
 
   constexpr ::System::Xml::Linq::NamespaceCache const& __cordl_internal_get__aCache() const;
@@ -133,10 +133,10 @@ public:
 
   constexpr void __cordl_internal_set__lineInfo(::System::Xml::IXmlLineInfo* value);
 
-  /// @brief Method .ctor, addr 0x660ae9c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65f2114, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Linq::XContainer* rootContainer);
 
-  /// @brief Method .ctor, addr 0x660b5c4, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65f283c, size 0xac, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Linq::XContainer* rootContainer, ::System::Xml::XmlReader* r, ::System::Xml::Linq::LoadOptions o);
 
 protected:
@@ -154,7 +154,7 @@ public:
   XContainer_ContentReader(XContainer_ContentReader const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22806 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22722 };
 
   /// @brief Field _eCache, offset: 0x10, size: 0x10, def value: None
   ::System::Xml::Linq::NamespaceCache ____eCache;
@@ -230,34 +230,34 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x660c99c, size 0x90, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x65f3c14, size 0x90, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::System::Xml::Linq::XContainer__Nodes_d__18* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerable<System.Xml.Linq.XNode>.GetEnumerator, addr 0x660ca74, size 0x98, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerable<System.Xml.Linq.XNode>.GetEnumerator, addr 0x65f3cec, size 0x98, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerator_1<::System::Xml::Linq::XNode*>* System_Collections_Generic_IEnumerable_System_Xml_Linq_XNode__GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Xml.Linq.XNode>.get_Current, addr 0x660ca2c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Xml.Linq.XNode>.get_Current, addr 0x65f3ca4, size 0x8, virtual true, abstract: false, final true
   inline ::System::Xml::Linq::XNode* System_Collections_Generic_IEnumerator_System_Xml_Linq_XNode__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x660cb0c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x65f3d84, size 0x4, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x660ca34, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x65f3cac, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x660ca6c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x65f3ce4, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x660c998, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x65f3c10, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -291,7 +291,7 @@ public:
   constexpr void __cordl_internal_set__n_5__2(::System::Xml::Linq::XNode* value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x660a4f0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65f1768, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerable_1<::System::Xml::Linq::XNode*>"
@@ -324,7 +324,7 @@ public:
   XContainer__Nodes_d__18(XContainer__Nodes_d__18 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22807 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22723 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -373,43 +373,43 @@ public:
   /// @brief Field content, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_content, put = __cordl_internal_set_content)) ::System::Object* content;
 
-  /// @brief Method Add, addr 0x660973c, size 0x4d8, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x65f09b4, size 0x4d8, virtual false, abstract: false, final false
   inline void Add(::System::Object* content);
 
-  /// @brief Method AddAttribute, addr 0x660a8d0, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method AddAttribute, addr 0x65f1b48, size 0x4, virtual true, abstract: false, final false
   inline void AddAttribute(::System::Xml::Linq::XAttribute* a);
 
-  /// @brief Method AddAttributeSkipNotify, addr 0x660a8d4, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method AddAttributeSkipNotify, addr 0x65f1b4c, size 0x4, virtual true, abstract: false, final false
   inline void AddAttributeSkipNotify(::System::Xml::Linq::XAttribute* a);
 
-  /// @brief Method AddContentSkipNotify, addr 0x6609c88, size 0x4b0, virtual false, abstract: false, final false
+  /// @brief Method AddContentSkipNotify, addr 0x65f0f00, size 0x4b0, virtual false, abstract: false, final false
   inline void AddContentSkipNotify(::System::Object* content);
 
-  /// @brief Method AddNode, addr 0x660a138, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method AddNode, addr 0x65f13b0, size 0x80, virtual false, abstract: false, final false
   inline void AddNode(::System::Xml::Linq::XNode* n);
 
-  /// @brief Method AddNodeSkipNotify, addr 0x660a8d8, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method AddNodeSkipNotify, addr 0x65f1b50, size 0x80, virtual false, abstract: false, final false
   inline void AddNodeSkipNotify(::System::Xml::Linq::XNode* n);
 
-  /// @brief Method AddString, addr 0x660a1b8, size 0x268, virtual false, abstract: false, final false
+  /// @brief Method AddString, addr 0x65f1430, size 0x268, virtual false, abstract: false, final false
   inline void AddString(::StringW s);
 
-  /// @brief Method AddStringSkipNotify, addr 0x660a958, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method AddStringSkipNotify, addr 0x65f1bd0, size 0x14c, virtual false, abstract: false, final false
   inline void AddStringSkipNotify(::StringW s);
 
-  /// @brief Method AppendNode, addr 0x660aaa4, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method AppendNode, addr 0x65f1d1c, size 0x118, virtual false, abstract: false, final false
   inline void AppendNode(::System::Xml::Linq::XNode* n);
 
-  /// @brief Method AppendNodeSkipNotify, addr 0x6609568, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method AppendNodeSkipNotify, addr 0x65f07e0, size 0xbc, virtual false, abstract: false, final false
   inline void AppendNodeSkipNotify(::System::Xml::Linq::XNode* n);
 
-  /// @brief Method AppendText, addr 0x660acbc, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method AppendText, addr 0x65f1f34, size 0xe8, virtual true, abstract: false, final false
   inline void AppendText(::System::Text::StringBuilder* sb);
 
-  /// @brief Method ConvertTextToNode, addr 0x660a840, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method ConvertTextToNode, addr 0x65f1ab8, size 0x90, virtual false, abstract: false, final false
   inline void ConvertTextToNode();
 
-  /// @brief Method GetStringValue, addr 0x6607ffc, size 0x3a8, virtual false, abstract: false, final false
+  /// @brief Method GetStringValue, addr 0x65ef274, size 0x3a8, virtual false, abstract: false, final false
   static inline ::StringW GetStringValue(::System::Object* value);
 
   static inline ::System::Xml::Linq::XContainer* New_ctor();
@@ -417,31 +417,31 @@ public:
   static inline ::System::Xml::Linq::XContainer* New_ctor(::System::Xml::Linq::XContainer* other);
 
   /// [IteratorStateMachine(typeof(System.Xml.Linq.XContainer::<Nodes>d__18))]
-  /// @brief Method Nodes, addr 0x660a480, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method Nodes, addr 0x65f16f8, size 0x70, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::System::Xml::Linq::XNode*>* Nodes();
 
-  /// @brief Method ReadContentFrom, addr 0x660ada4, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method ReadContentFrom, addr 0x65f201c, size 0xf8, virtual false, abstract: false, final false
   inline void ReadContentFrom(::System::Xml::XmlReader* r);
 
-  /// @brief Method ReadContentFrom, addr 0x660b498, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method ReadContentFrom, addr 0x65f2710, size 0x12c, virtual false, abstract: false, final false
   inline void ReadContentFrom(::System::Xml::XmlReader* r, ::System::Xml::Linq::LoadOptions o);
 
-  /// @brief Method RemoveNode, addr 0x660c274, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method RemoveNode, addr 0x65f34ec, size 0x1a4, virtual false, abstract: false, final false
   inline void RemoveNode(::System::Xml::Linq::XNode* n);
 
-  /// @brief Method RemoveNodes, addr 0x660a510, size 0x290, virtual false, abstract: false, final false
+  /// @brief Method RemoveNodes, addr 0x65f1788, size 0x290, virtual false, abstract: false, final false
   inline void RemoveNodes();
 
-  /// @brief Method RemoveNodesSkipNotify, addr 0x660a7a0, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method RemoveNodesSkipNotify, addr 0x65f1a18, size 0xa0, virtual false, abstract: false, final false
   inline void RemoveNodesSkipNotify();
 
-  /// @brief Method ValidateNode, addr 0x660c418, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method ValidateNode, addr 0x65f3690, size 0x4, virtual true, abstract: false, final false
   inline void ValidateNode(::System::Xml::Linq::XNode* node, ::System::Xml::Linq::XNode* previous);
 
-  /// @brief Method ValidateString, addr 0x660c41c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method ValidateString, addr 0x65f3694, size 0x4, virtual true, abstract: false, final false
   inline void ValidateString(::StringW s);
 
-  /// @brief Method WriteContentTo, addr 0x660c420, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method WriteContentTo, addr 0x65f3698, size 0x150, virtual false, abstract: false, final false
   inline void WriteContentTo(::System::Xml::XmlWriter* writer);
 
   constexpr ::System::Object* const& __cordl_internal_get_content() const;
@@ -450,13 +450,13 @@ public:
 
   constexpr void __cordl_internal_set_content(::System::Object* value);
 
-  /// @brief Method .ctor, addr 0x6609440, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65f06b8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6609444, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65f06bc, size 0x124, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Linq::XContainer* other);
 
-  /// @brief Method get_LastNode, addr 0x6609624, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method get_LastNode, addr 0x65f089c, size 0x118, virtual false, abstract: false, final false
   inline ::System::Xml::Linq::XNode* get_LastNode();
 
 protected:
@@ -474,7 +474,7 @@ public:
   XContainer(XContainer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22808 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22724 };
 
   /// @brief Field content, offset: 0x28, size: 0x8, def value: None
   ::System::Object* ___content;

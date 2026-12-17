@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Dynamic/CreateInstanceBinder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Dynamic/zzzz__DynamicMetaObjectBinder_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(CreateInstanceBinder)
 namespace System::Dynamic {
 class DynamicMetaObject;
@@ -23,10 +23,10 @@ namespace System::Dynamic {
 class CORDL_TYPE CreateInstanceBinder : public ::System::Dynamic::DynamicMetaObjectBinder {
 public:
   // Declarations
-  /// @brief Method Bind, addr 0x641bdc0, size 0xc4, virtual true, abstract: false, final true
+  /// @brief Method Bind, addr 0x6403038, size 0xc4, virtual true, abstract: false, final true
   inline ::System::Dynamic::DynamicMetaObject* Bind(::System::Dynamic::DynamicMetaObject* target, ::ArrayW<::System::Dynamic::DynamicMetaObject*> args);
 
-  /// @brief Method FallbackCreateInstance, addr 0x641bdb0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method FallbackCreateInstance, addr 0x6403028, size 0x10, virtual false, abstract: false, final false
   inline ::System::Dynamic::DynamicMetaObject* FallbackCreateInstance(::System::Dynamic::DynamicMetaObject* target, ::ArrayW<::System::Dynamic::DynamicMetaObject*> args);
 
   /// @brief Method FallbackCreateInstance, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -48,7 +48,7 @@ public:
   CreateInstanceBinder(CreateInstanceBinder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17209 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17207 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

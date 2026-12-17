@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CanvasGroupStateTransition.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BaseStateTransition_1_def.hpp"
@@ -47,54 +47,54 @@ public:
 
   static inline ::GlobalNamespace::CanvasGroupStateTransition* New_ctor();
 
-  /// @brief Method SetDisabledState, addr 0x68a83ec, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method SetDisabledState, addr 0x688f664, size 0x28, virtual true, abstract: false, final false
   inline void SetDisabledState();
 
-  /// @brief Method SetHighlightedState, addr 0x68a839c, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method SetHighlightedState, addr 0x688f614, size 0x28, virtual true, abstract: false, final false
   inline void SetHighlightedState();
 
-  /// @brief Method SetNormalState, addr 0x68a8374, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method SetNormalState, addr 0x688f5ec, size 0x28, virtual true, abstract: false, final false
   inline void SetNormalState();
 
-  /// @brief Method SetPressedState, addr 0x68a83c4, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method SetPressedState, addr 0x688f63c, size 0x28, virtual true, abstract: false, final false
   inline void SetPressedState();
 
-  /// @brief Method SetSelectedAndHighlightedState, addr 0x68a843c, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method SetSelectedAndHighlightedState, addr 0x688f6b4, size 0x28, virtual true, abstract: false, final false
   inline void SetSelectedAndHighlightedState();
 
-  /// @brief Method SetSelectedState, addr 0x68a8414, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method SetSelectedState, addr 0x688f68c, size 0x28, virtual true, abstract: false, final false
   inline void SetSelectedState();
 
-  /// @brief Method StartTween, addr 0x68a8048, size 0x21c, virtual false, abstract: false, final false
+  /// @brief Method StartTween, addr 0x688f2c0, size 0x21c, virtual false, abstract: false, final false
   inline void StartTween(float_t endAlpha, ::GlobalNamespace::TransitionTimingSO* transitionTiming);
 
-  /// @brief Method StopCurrentTransitionAnimation, addr 0x68a82dc, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method StopCurrentTransitionAnimation, addr 0x688f554, size 0x98, virtual true, abstract: false, final false
   inline void StopCurrentTransitionAnimation();
 
-  /// @brief Method TransitionToDisabledState, addr 0x68a8294, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method TransitionToDisabledState, addr 0x688f50c, size 0x18, virtual true, abstract: false, final false
   inline void TransitionToDisabledState(::GlobalNamespace::TransitionTimingSO* transitionTiming);
 
-  /// @brief Method TransitionToHighlightedState, addr 0x68a8264, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method TransitionToHighlightedState, addr 0x688f4dc, size 0x18, virtual true, abstract: false, final false
   inline void TransitionToHighlightedState(::GlobalNamespace::TransitionTimingSO* transitionTiming);
 
-  /// @brief Method TransitionToNormalState, addr 0x68a8030, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method TransitionToNormalState, addr 0x688f2a8, size 0x18, virtual true, abstract: false, final false
   inline void TransitionToNormalState(::GlobalNamespace::TransitionTimingSO* transitionTiming);
 
-  /// @brief Method TransitionToPressedState, addr 0x68a827c, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method TransitionToPressedState, addr 0x688f4f4, size 0x18, virtual true, abstract: false, final false
   inline void TransitionToPressedState(::GlobalNamespace::TransitionTimingSO* transitionTiming);
 
-  /// @brief Method TransitionToSelectedAndHighlightedState, addr 0x68a82c4, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method TransitionToSelectedAndHighlightedState, addr 0x688f53c, size 0x18, virtual true, abstract: false, final false
   inline void TransitionToSelectedAndHighlightedState(::GlobalNamespace::TransitionTimingSO* transitionTiming);
 
-  /// @brief Method TransitionToSelectedState, addr 0x68a82ac, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method TransitionToSelectedState, addr 0x688f524, size 0x18, virtual true, abstract: false, final false
   inline void TransitionToSelectedState(::GlobalNamespace::TransitionTimingSO* transitionTiming);
 
   /// [CompilerGenerated]
-  /// @brief Method <StartTween>b__17_0, addr 0x68a84a8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method <StartTween>b__17_0, addr 0x688f720, size 0x18, virtual false, abstract: false, final false
   inline void _StartTween_b__17_0(float_t alpha);
 
   /// [CompilerGenerated]
-  /// @brief Method <StartTween>b__17_1, addr 0x68a84c0, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method <StartTween>b__17_1, addr 0x688f738, size 0x90, virtual false, abstract: false, final false
   inline void _StartTween_b__17_1();
 
   constexpr ::Tweening::FloatTween* const& __cordl_internal_get__floatTween() const;
@@ -109,10 +109,10 @@ public:
 
   constexpr void __cordl_internal_set__transition(::UnityW<::GlobalNamespace::CanvasGroupTransitionSO> value);
 
-  /// @brief Method .ctor, addr 0x68a8464, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x688f6dc, size 0x44, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_transition, addr 0x68a8028, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_transition, addr 0x688f2a0, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::BaseTransitionSO> get_transition();
 
 protected:
@@ -130,7 +130,7 @@ public:
   CanvasGroupStateTransition(CanvasGroupStateTransition const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23182 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23098 };
 
   /// [Space]
   /// [SerializeField]

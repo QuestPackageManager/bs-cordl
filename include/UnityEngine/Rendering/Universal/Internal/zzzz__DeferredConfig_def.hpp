@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/Internal/DeferredConfig.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -30,11 +30,11 @@ public:
   static inline bool getStaticF__IsOpenGL_k__BackingField();
 
   /// [CompilerGenerated]
-  /// @brief Method get_IsDX10, addr 0x6d50628, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_IsDX10, addr 0x6d378a0, size 0x4c, virtual false, abstract: false, final false
   static inline bool get_IsDX10();
 
   /// [CompilerGenerated]
-  /// @brief Method get_IsOpenGL, addr 0x6d50588, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_IsOpenGL, addr 0x6d37800, size 0x4c, virtual false, abstract: false, final false
   static inline bool get_IsOpenGL();
 
   static inline void setStaticF__IsDX10_k__BackingField(bool value);
@@ -42,11 +42,11 @@ public:
   static inline void setStaticF__IsOpenGL_k__BackingField(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_IsDX10, addr 0x6d50674, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method set_IsDX10, addr 0x6d378ec, size 0x54, virtual false, abstract: false, final false
   static inline void set_IsDX10(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_IsOpenGL, addr 0x6d505d4, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method set_IsOpenGL, addr 0x6d3784c, size 0x54, virtual false, abstract: false, final false
   static inline void set_IsOpenGL(bool value);
 
 protected:
@@ -64,7 +64,7 @@ public:
   DeferredConfig(DeferredConfig const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13297 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13295 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

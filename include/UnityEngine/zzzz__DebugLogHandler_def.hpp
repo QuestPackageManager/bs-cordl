@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/DebugLogHandler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DebugLogHandler)
 namespace System {
 class Exception;
@@ -50,31 +50,31 @@ public:
   constexpr operator ::UnityEngine::ILogHandler*() noexcept;
 
   /// [ThreadAndSerializationSafe]
-  /// @brief Method Internal_Log, addr 0x6f0a7c0, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method Internal_Log, addr 0x6ef1a38, size 0x17c, virtual false, abstract: false, final false
   static inline void Internal_Log(::UnityEngine::LogType level, ::UnityEngine::LogOption options, ::StringW msg, ::UnityEngine::Object* obj);
 
   /// [ThreadAndSerializationSafe]
-  /// @brief Method Internal_LogException, addr 0x6f0a998, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method Internal_LogException, addr 0x6ef1c10, size 0x90, virtual false, abstract: false, final false
   static inline void Internal_LogException(::System::Exception* ex, ::UnityEngine::Object* obj);
 
-  /// @brief Method Internal_LogException_Injected, addr 0x6f0aa28, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method Internal_LogException_Injected, addr 0x6ef1ca0, size 0x44, virtual false, abstract: false, final false
   static inline void Internal_LogException_Injected(::System::Exception* ex, ::System::IntPtr obj);
 
-  /// @brief Method Internal_Log_Injected, addr 0x6f0a93c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Internal_Log_Injected, addr 0x6ef1bb4, size 0x5c, virtual false, abstract: false, final false
   static inline void Internal_Log_Injected(::UnityEngine::LogType level, ::UnityEngine::LogOption options, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> msg, ::System::IntPtr obj);
 
-  /// @brief Method LogException, addr 0x6f0aae8, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method LogException, addr 0x6ef1d60, size 0x5c, virtual true, abstract: false, final true
   inline void LogException(::System::Exception* exception, ::UnityEngine::Object* context);
 
-  /// @brief Method LogFormat, addr 0x6f0aa6c, size 0x3c, virtual true, abstract: false, final true
+  /// @brief Method LogFormat, addr 0x6ef1ce4, size 0x3c, virtual true, abstract: false, final true
   inline void LogFormat(::UnityEngine::LogType logType, ::UnityEngine::Object* context, ::StringW format, /* [ParamArray] */ ::ArrayW<::System::Object*> args);
 
-  /// @brief Method LogFormat, addr 0x6f0aaa8, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method LogFormat, addr 0x6ef1d20, size 0x40, virtual false, abstract: false, final false
   inline void LogFormat(::UnityEngine::LogType logType, ::UnityEngine::LogOption logOptions, ::UnityEngine::Object* context, ::StringW format, /* [ParamArray] */ ::ArrayW<::System::Object*> args);
 
   static inline ::UnityEngine::DebugLogHandler* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6f0ab44, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ef1dbc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::UnityEngine::ILogHandler"
@@ -95,7 +95,7 @@ public:
   DebugLogHandler(DebugLogHandler const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9680 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9678 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

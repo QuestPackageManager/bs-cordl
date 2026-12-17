@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/FloatFxBeatmapEventData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapEventData_def.hpp"
@@ -60,18 +60,18 @@ public:
 
   __declspec(property(get = get_value, put = set_value)) float_t value;
 
-  /// @brief Method GetCopy, addr 0x34fa1a0, size 0xac, virtual true, abstract: false, final false
+  /// @brief Method GetCopy, addr 0x34ed9a8, size 0xac, virtual true, abstract: false, final false
   inline ::GlobalNamespace::BeatmapDataItem* GetCopy();
 
-  /// @brief Method GetDefault, addr 0x34fa24c, size 0x13c, virtual true, abstract: false, final false
+  /// @brief Method GetDefault, addr 0x34eda54, size 0x13c, virtual true, abstract: false, final false
   inline ::GlobalNamespace::BeatmapEventData* GetDefault();
 
   static inline ::GlobalNamespace::FloatFxBeatmapEventData* New_ctor(float_t time, int32_t groupId, int32_t elementId, bool usePreviousEventValue, float_t value, ::GlobalNamespace::EaseType easeType);
 
-  /// @brief Method SubtypeIdentifier, addr 0x34fa174, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method SubtypeIdentifier, addr 0x34ed97c, size 0xc, virtual false, abstract: false, final false
   static inline int32_t SubtypeIdentifier(int32_t groupId, int32_t elementId);
 
-  /// @brief Method UpdateBy, addr 0x34fa180, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method UpdateBy, addr 0x34ed988, size 0x20, virtual false, abstract: false, final false
   inline void UpdateBy(::GlobalNamespace::FloatFxBeatmapEventData* other);
 
   constexpr ::GlobalNamespace::EaseType const& __cordl_internal_get__easeType_k__BackingField() const;
@@ -104,33 +104,33 @@ public:
 
   constexpr void __cordl_internal_set_usePreviousEventValue(bool value);
 
-  /// @brief Method .ctor, addr 0x34fa0c4, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x34ed8cc, size 0xb0, virtual false, abstract: false, final false
   inline void _ctor(float_t time, int32_t groupId, int32_t elementId, bool usePreviousEventValue, float_t value, ::GlobalNamespace::EaseType easeType);
 
   static inline ::System::Collections::Generic::Dictionary_2<int32_t, ::GlobalNamespace::FloatFxBeatmapEventData*>* getStaticF__defaults();
 
   /// [CompilerGenerated]
-  /// @brief Method get_easeType, addr 0x34fa0b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_easeType, addr 0x34ed8bc, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::EaseType get_easeType();
 
-  /// @brief Method get_nextSameTypeEventData, addr 0x34fa028, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method get_nextSameTypeEventData, addr 0x34ed830, size 0x7c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::FloatFxBeatmapEventData* get_nextSameTypeEventData();
 
-  /// @brief Method get_previousSameTypeEventData, addr 0x34f9fac, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method get_previousSameTypeEventData, addr 0x34ed7b4, size 0x7c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::FloatFxBeatmapEventData* get_previousSameTypeEventData();
 
   /// [CompilerGenerated]
-  /// @brief Method get_value, addr 0x34fa0a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_value, addr 0x34ed8ac, size 0x8, virtual false, abstract: false, final false
   inline float_t get_value();
 
   static inline void setStaticF__defaults(::System::Collections::Generic::Dictionary_2<int32_t, ::GlobalNamespace::FloatFxBeatmapEventData*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_easeType, addr 0x34fa0bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_easeType, addr 0x34ed8c4, size 0x8, virtual false, abstract: false, final false
   inline void set_easeType(::GlobalNamespace::EaseType value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_value, addr 0x34fa0ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_value, addr 0x34ed8b4, size 0x8, virtual false, abstract: false, final false
   inline void set_value(float_t value);
 
 protected:
@@ -148,7 +148,7 @@ public:
   FloatFxBeatmapEventData(FloatFxBeatmapEventData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21957 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21873 };
 
   /// @brief Field groupId, offset: 0x3c, size: 0x4, def value: None
   int32_t ___groupId;

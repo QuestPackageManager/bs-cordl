@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/MemoryExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IEquatable_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(MemoryExtensions)
 namespace System {
@@ -34,15 +34,15 @@ class CORDL_TYPE MemoryExtensions : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method AsSpan, addr 0x60a0cfc, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method AsSpan, addr 0x6087f68, size 0x58, virtual false, abstract: false, final false
   static inline ::System::ReadOnlySpan_1<char16_t> AsSpan(::StringW text);
 
   /// [Extension]
-  /// @brief Method AsSpan, addr 0x60a0d54, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method AsSpan, addr 0x6087fc0, size 0x80, virtual false, abstract: false, final false
   static inline ::System::ReadOnlySpan_1<char16_t> AsSpan(::StringW text, int32_t start);
 
   /// [Extension]
-  /// @brief Method AsSpan, addr 0x60a0dd4, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method AsSpan, addr 0x6088040, size 0x94, virtual false, abstract: false, final false
   static inline ::System::ReadOnlySpan_1<char16_t> AsSpan(::StringW text, int32_t start, int32_t length);
 
   /// [Extension]
@@ -58,11 +58,11 @@ public:
   template <typename T> static inline ::System::Span_1<T> AsSpan(::ArrayW<T> array, int32_t start, int32_t length);
 
   /// [Extension]
-  /// @brief Method Contains, addr 0x60a04a8, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x6087714, size 0xa4, virtual false, abstract: false, final false
   static inline bool Contains(::System::ReadOnlySpan_1<char16_t> source, char16_t value);
 
   /// [Extension]
-  /// @brief Method Contains, addr 0x609fdb0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x608701c, size 0x18, virtual false, abstract: false, final false
   static inline bool Contains(::System::ReadOnlySpan_1<char16_t> span, ::System::ReadOnlySpan_1<char16_t> value, ::System::StringComparison comparisonType);
 
   /// [Extension]
@@ -76,19 +76,19 @@ public:
   static inline bool EndsWith(::System::ReadOnlySpan_1<T> span, ::System::ReadOnlySpan_1<T> value);
 
   /// [Extension]
-  /// @brief Method EndsWith, addr 0x60a06e4, size 0x310, virtual false, abstract: false, final false
+  /// @brief Method EndsWith, addr 0x6087950, size 0x310, virtual false, abstract: false, final false
   static inline bool EndsWith(::System::ReadOnlySpan_1<char16_t> span, ::System::ReadOnlySpan_1<char16_t> value, ::System::StringComparison comparisonType);
 
   /// [Extension]
-  /// @brief Method Equals, addr 0x609fff4, size 0x2fc, virtual false, abstract: false, final false
+  /// @brief Method Equals, addr 0x6087260, size 0x2fc, virtual false, abstract: false, final false
   static inline bool Equals(::System::ReadOnlySpan_1<char16_t> span, ::System::ReadOnlySpan_1<char16_t> other, ::System::StringComparison comparisonType);
 
   /// [Extension]
-  /// @brief Method EqualsOrdinal, addr 0x60a02f0, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method EqualsOrdinal, addr 0x608755c, size 0xf8, virtual false, abstract: false, final false
   static inline bool EqualsOrdinal(::System::ReadOnlySpan_1<char16_t> span, ::System::ReadOnlySpan_1<char16_t> value);
 
   /// [Extension]
-  /// @brief Method EqualsOrdinalIgnoreCase, addr 0x60a03e8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method EqualsOrdinalIgnoreCase, addr 0x6087654, size 0xc0, virtual false, abstract: false, final false
   static inline bool EqualsOrdinalIgnoreCase(::System::ReadOnlySpan_1<char16_t> span, ::System::ReadOnlySpan_1<char16_t> value);
 
   /// [Extension]
@@ -98,7 +98,7 @@ public:
   static inline int32_t IndexOf(::System::ReadOnlySpan_1<T> span, T value);
 
   /// [Extension]
-  /// @brief Method IndexOf, addr 0x609fdc8, size 0x22c, virtual false, abstract: false, final false
+  /// @brief Method IndexOf, addr 0x6087034, size 0x22c, virtual false, abstract: false, final false
   static inline int32_t IndexOf(::System::ReadOnlySpan_1<char16_t> span, ::System::ReadOnlySpan_1<char16_t> value, ::System::StringComparison comparisonType);
 
   /// [Extension]
@@ -135,23 +135,23 @@ public:
   static inline bool StartsWith(::System::ReadOnlySpan_1<T> span, ::System::ReadOnlySpan_1<T> value);
 
   /// [Extension]
-  /// @brief Method StartsWith, addr 0x60a09f4, size 0x308, virtual false, abstract: false, final false
+  /// @brief Method StartsWith, addr 0x6087c60, size 0x308, virtual false, abstract: false, final false
   static inline bool StartsWith(::System::ReadOnlySpan_1<char16_t> span, ::System::ReadOnlySpan_1<char16_t> value, ::System::StringComparison comparisonType);
 
   /// [Extension]
-  /// @brief Method ToUpperInvariant, addr 0x60a054c, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method ToUpperInvariant, addr 0x60877b8, size 0x198, virtual false, abstract: false, final false
   static inline int32_t ToUpperInvariant(::System::ReadOnlySpan_1<char16_t> source, ::System::Span_1<char16_t> destination);
 
   /// [Extension]
-  /// @brief Method Trim, addr 0x6096c30, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Trim, addr 0x607de9c, size 0x10, virtual false, abstract: false, final false
   static inline ::System::ReadOnlySpan_1<char16_t> Trim(::System::ReadOnlySpan_1<char16_t> span);
 
   /// [Extension]
-  /// @brief Method TrimEnd, addr 0x60a0f58, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method TrimEnd, addr 0x60881c4, size 0x104, virtual false, abstract: false, final false
   static inline ::System::ReadOnlySpan_1<char16_t> TrimEnd(::System::ReadOnlySpan_1<char16_t> span);
 
   /// [Extension]
-  /// @brief Method TrimStart, addr 0x60a0e68, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method TrimStart, addr 0x60880d4, size 0xf0, virtual false, abstract: false, final false
   static inline ::System::ReadOnlySpan_1<char16_t> TrimStart(::System::ReadOnlySpan_1<char16_t> span);
 
 protected:

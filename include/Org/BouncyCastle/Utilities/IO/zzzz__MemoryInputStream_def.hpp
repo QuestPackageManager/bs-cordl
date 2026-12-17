@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Utilities/IO/MemoryInputStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__MemoryStream_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(MemoryInputStream)
 // Forward declare root types
@@ -25,10 +25,10 @@ public:
 
   static inline ::Org::BouncyCastle::Utilities::IO::MemoryInputStream* New_ctor(::ArrayW<uint8_t> buffer);
 
-  /// @brief Method .ctor, addr 0x38dfbf0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38ca408, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> buffer);
 
-  /// @brief Method get_CanWrite, addr 0x38dfbfc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_CanWrite, addr 0x38ca414, size 0x8, virtual true, abstract: false, final true
   inline bool get_CanWrite();
 
 protected:

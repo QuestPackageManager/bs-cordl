@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Bindings/NativeConditionalAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(NativeConditionalAttribute)
 // Forward declare root types
 namespace UnityEngine::Bindings {
@@ -59,22 +59,22 @@ public:
 
   constexpr void __cordl_internal_set__StubReturnStatement_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x7052ac0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7039d44, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::StringW condition);
 
-  /// @brief Method .ctor, addr 0x7052ad0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7039d54, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::StringW condition, ::StringW stubReturnStatement);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Condition, addr 0x7052aa8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Condition, addr 0x7039d2c, size 0x8, virtual false, abstract: false, final false
   inline void set_Condition(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Enabled, addr 0x7052ab8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Enabled, addr 0x7039d3c, size 0x8, virtual false, abstract: false, final false
   inline void set_Enabled(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_StubReturnStatement, addr 0x7052ab0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_StubReturnStatement, addr 0x7039d34, size 0x8, virtual false, abstract: false, final false
   inline void set_StubReturnStatement(::StringW value);
 
 protected:
@@ -92,7 +92,7 @@ public:
   NativeConditionalAttribute(NativeConditionalAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23663 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23579 };
 
   /// [CompilerGenerated]
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]

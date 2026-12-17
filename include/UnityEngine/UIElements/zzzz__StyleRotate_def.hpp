@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/StyleRotate.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__Rotate_def.hpp"
 #include "UnityEngine/UIElements/zzzz__StyleKeyword_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(StyleRotate)
@@ -48,31 +48,31 @@ public:
   /// @brief Convert operator to "::UnityEngine::UIElements::IStyleValue_1<::UnityEngine::UIElements::Rotate>"
   constexpr operator ::UnityEngine::UIElements::IStyleValue_1<::UnityEngine::UIElements::Rotate>*();
 
-  /// @brief Method Equals, addr 0x7147ea0, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x712f124, size 0xb4, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x7147e44, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x712f0c8, size 0x5c, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::UIElements::StyleRotate other);
 
-  /// @brief Method GetHashCode, addr 0x7147f54, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x712f1d8, size 0x24, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method ToString, addr 0x7147f78, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x712f1fc, size 0x84, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x7147db0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x712f034, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::StyleKeyword keyword);
 
-  /// @brief Method .ctor, addr 0x7147d74, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x712eff8, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::Rotate v);
 
-  /// @brief Method .ctor, addr 0x7147d98, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x712f01c, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::Rotate v, ::UnityEngine::UIElements::StyleKeyword keyword);
 
-  /// @brief Method get_keyword, addr 0x7147d64, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_keyword, addr 0x712efe8, size 0x8, virtual true, abstract: false, final true
   inline ::UnityEngine::UIElements::StyleKeyword get_keyword();
 
-  /// @brief Method get_value, addr 0x7147c40, size 0x10c, virtual true, abstract: false, final true
+  /// @brief Method get_value, addr 0x712eec4, size 0x10c, virtual true, abstract: false, final true
   inline ::UnityEngine::UIElements::Rotate get_value();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::UIElements::StyleRotate>"
@@ -81,19 +81,19 @@ public:
   /// @brief Convert to "::UnityEngine::UIElements::IStyleValue_1<::UnityEngine::UIElements::Rotate>"
   constexpr ::UnityEngine::UIElements::IStyleValue_1<::UnityEngine::UIElements::Rotate>* i___UnityEngine__UIElements__IStyleValue_1___UnityEngine__UIElements__Rotate_();
 
-  /// @brief Method op_Equality, addr 0x7147dc0, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x712f044, size 0x5c, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::UIElements::StyleRotate lhs, ::UnityEngine::UIElements::StyleRotate rhs);
 
-  /// @brief Method op_Implicit, addr 0x7147e1c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x712f0a0, size 0x10, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::StyleRotate op_Implicit___UnityEngine__UIElements__StyleRotate(::UnityEngine::UIElements::StyleKeyword keyword);
 
-  /// @brief Method op_Implicit, addr 0x7147e2c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x712f0b0, size 0x18, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::StyleRotate op_Implicit___UnityEngine__UIElements__StyleRotate(::UnityEngine::UIElements::Rotate v);
 
-  /// @brief Method set_keyword, addr 0x7147d6c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method set_keyword, addr 0x712eff0, size 0x8, virtual true, abstract: false, final true
   inline void set_keyword(::UnityEngine::UIElements::StyleKeyword value);
 
-  /// @brief Method set_value, addr 0x7147d4c, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method set_value, addr 0x712efd0, size 0x18, virtual true, abstract: false, final true
   inline void set_value(::UnityEngine::UIElements::Rotate value);
 
   // Ctor Parameters []

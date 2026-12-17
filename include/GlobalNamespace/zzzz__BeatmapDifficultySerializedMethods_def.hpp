@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatmapDifficultySerializedMethods.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(BeatmapDifficultySerializedMethods)
 namespace GlobalNamespace {
 struct BeatmapDifficulty;
@@ -25,11 +25,11 @@ class CORDL_TYPE BeatmapDifficultySerializedMethods : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method BeatmapDifficultyFromSerializedName, addr 0x34f8f90, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method BeatmapDifficultyFromSerializedName, addr 0x34ec798, size 0x164, virtual false, abstract: false, final false
   static inline bool BeatmapDifficultyFromSerializedName(::StringW name, ::by_ref<::GlobalNamespace::BeatmapDifficulty> difficulty);
 
   /// [Extension]
-  /// @brief Method SerializedName, addr 0x34f8ec8, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method SerializedName, addr 0x34ec6d0, size 0xc8, virtual false, abstract: false, final false
   static inline ::StringW SerializedName(::GlobalNamespace::BeatmapDifficulty difficulty);
 
 protected:
@@ -47,7 +47,7 @@ public:
   BeatmapDifficultySerializedMethods(BeatmapDifficultySerializedMethods const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21944 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21860 };
 
   /// @brief Field kDifficultyEasySerializedName offset 0xffffffff size 0x8
   static constexpr ::ConstString kDifficultyEasySerializedName{ u"Easy" };

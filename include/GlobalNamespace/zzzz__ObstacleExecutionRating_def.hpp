@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ObstacleExecutionRating.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapObjectExecutionRating_def.hpp"
@@ -62,7 +62,7 @@ public:
   static ::GlobalNamespace::ObstacleExecutionRating_Rating const OK;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14592 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14590 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -101,11 +101,11 @@ public:
 
   constexpr void __cordl_internal_set__rating_k__BackingField(::GlobalNamespace::ObstacleExecutionRating_Rating value);
 
-  /// @brief Method .ctor, addr 0x39f43c0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39debd8, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(float_t time, ::GlobalNamespace::ObstacleExecutionRating_Rating rating);
 
   /// [CompilerGenerated]
-  /// @brief Method get_rating, addr 0x39f43b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rating, addr 0x39debd0, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::ObstacleExecutionRating_Rating get_rating();
 
 protected:
@@ -123,7 +123,7 @@ public:
   ObstacleExecutionRating(ObstacleExecutionRating const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14593 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14591 };
 
   /// [CompilerGenerated]
   /// @brief Field <rating>k__BackingField, offset: 0x14, size: 0x4, def value: None

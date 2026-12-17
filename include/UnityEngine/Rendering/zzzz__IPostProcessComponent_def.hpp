@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/IPostProcessComponent.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 CORDL_MODULE_EXPORT(IPostProcessComponent)
@@ -22,7 +22,7 @@ public:
   inline bool IsActive();
 
   /// [Obsolete("Unused #from(2023.1)")]
-  /// @brief Method IsTileCompatible, addr 0x6bf2c1c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method IsTileCompatible, addr 0x6bd9e94, size 0x8, virtual true, abstract: false, final false
   inline bool IsTileCompatible();
 
   // Ctor Parameters [CppParam { name: "", ty: "IPostProcessComponent", modifiers: "const&", def_value: None, comment: None }]
@@ -30,7 +30,7 @@ public:
   IPostProcessComponent(IPostProcessComponent const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9046 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9044 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

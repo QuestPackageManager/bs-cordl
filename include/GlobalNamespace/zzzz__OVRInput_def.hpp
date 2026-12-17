@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRInput.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__OVRPlugin_def.hpp"
@@ -9,8 +9,8 @@ CORDL_MODULE_INIT
 #include "UnityEngine/XR/zzzz__XRNode_def.hpp"
 #include "UnityEngine/zzzz__Quaternion_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -521,7 +521,7 @@ public:
   static ::GlobalNamespace::OVRInput_Button const Up;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7312 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7310 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -689,7 +689,7 @@ public:
   static ::GlobalNamespace::OVRInput_RawButton const Y;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7313 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7311 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -793,7 +793,7 @@ public:
   static ::GlobalNamespace::OVRInput_Touch const Two;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7314 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7312 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -897,7 +897,7 @@ public:
   static ::GlobalNamespace::OVRInput_RawTouch const Y;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7315 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7313 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -969,7 +969,7 @@ public:
   static ::GlobalNamespace::OVRInput_NearTouch const SecondaryThumbButtons;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7316 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7314 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1041,7 +1041,7 @@ public:
   static ::GlobalNamespace::OVRInput_RawNearTouch const RThumbButtons;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7317 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7315 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1153,7 +1153,7 @@ public:
   static ::GlobalNamespace::OVRInput_Axis1D const SecondaryThumbRestForce;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7318 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7316 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1265,7 +1265,7 @@ public:
   static ::GlobalNamespace::OVRInput_RawAxis1D const RThumbRestForce;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7319 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7317 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1337,7 +1337,7 @@ public:
   static ::GlobalNamespace::OVRInput_Axis2D const SecondaryTouchpad;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7320 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7318 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1409,7 +1409,7 @@ public:
   static ::GlobalNamespace::OVRInput_RawAxis2D const RTouchpad;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7321 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7319 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1473,7 +1473,7 @@ public:
   static ::GlobalNamespace::OVRInput_OpenVRButton const Two;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7322 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7320 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };
@@ -1565,7 +1565,7 @@ public:
   static ::GlobalNamespace::OVRInput_Controller const Touch;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7323 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7321 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1624,7 +1624,7 @@ public:
   static ::GlobalNamespace::OVRInput_Handedness const Unsupported;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7324 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7322 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1687,7 +1687,7 @@ public:
   static ::GlobalNamespace::OVRInput_HapticsLocation const Thumb;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7325 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7323 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1750,7 +1750,7 @@ public:
   static ::GlobalNamespace::OVRInput_InteractionProfile const TouchPro;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7326 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7324 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1809,7 +1809,7 @@ public:
   static ::GlobalNamespace::OVRInput_Hand const None;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7327 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7325 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1876,7 +1876,7 @@ public:
   static ::GlobalNamespace::OVRInput_InputDeviceShowState const NoHand;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7328 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7326 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1935,7 +1935,7 @@ public:
   static ::GlobalNamespace::OVRInput_ControllerInHandState const NoHand;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7329 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7327 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1967,7 +1967,7 @@ public:
   constexpr OVRInput_HapticsAmplitudeEnvelopeVibration(int32_t SamplesCount, ::ArrayW<float_t> Samples, float_t Duration) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7330 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7328 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -2010,7 +2010,7 @@ public:
   constexpr OVRInput_HapticsPcmVibration(int32_t SamplesCount, ::ArrayW<float_t> Samples, float_t SampleRateHz, bool Append) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7331 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7329 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -2089,7 +2089,7 @@ public:
   static ::GlobalNamespace::OVRInput_OpenVRController const WindowsMRController;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7332 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7330 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };
@@ -2124,7 +2124,7 @@ public:
                                              ::UnityEngine::Vector3 localPosition, ::UnityEngine::Quaternion localOrientation) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7333 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7331 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x68 };
@@ -2214,7 +2214,7 @@ public:
 
   constexpr void __cordl_internal_set_playingHaptics(bool value);
 
-  /// @brief Method .ctor, addr 0x62b6878, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x629dae4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -2232,7 +2232,7 @@ public:
   OVRInput_HapticInfo(OVRInput_HapticInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7334 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7332 };
 
   /// @brief Field playingHaptics, offset: 0x10, size: 0x1, def value: None
   bool ___playingHaptics;
@@ -2373,7 +2373,7 @@ public:
 
   static inline ::GlobalNamespace::OVRControllerBase_OVRInput_VirtualButtonMap* New_ctor();
 
-  /// @brief Method ToRawMask, addr 0x62b81a8, size 0x214, virtual false, abstract: false, final false
+  /// @brief Method ToRawMask, addr 0x629f414, size 0x214, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRInput_RawButton ToRawMask(::GlobalNamespace::OVRInput_Button virtualMask);
 
   constexpr ::GlobalNamespace::OVRInput_RawButton const& __cordl_internal_get_Back() const;
@@ -2574,7 +2574,7 @@ public:
 
   constexpr void __cordl_internal_set_Up(::GlobalNamespace::OVRInput_RawButton value);
 
-  /// @brief Method .ctor, addr 0x62b7320, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x629e58c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -2592,7 +2592,7 @@ public:
   OVRControllerBase_OVRInput_VirtualButtonMap(OVRControllerBase_OVRInput_VirtualButtonMap const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7335 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7333 };
 
   /// @brief Field None, offset: 0x10, size: 0x4, def value: None
   ::GlobalNamespace::OVRInput_RawButton ___None;
@@ -2813,7 +2813,7 @@ public:
 
   static inline ::GlobalNamespace::OVRControllerBase_OVRInput_VirtualTouchMap* New_ctor();
 
-  /// @brief Method ToRawMask, addr 0x62b83bc, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method ToRawMask, addr 0x629f628, size 0xd4, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRInput_RawTouch ToRawMask(::GlobalNamespace::OVRInput_Touch virtualMask);
 
   constexpr ::GlobalNamespace::OVRInput_RawTouch const& __cordl_internal_get_Four() const;
@@ -2894,7 +2894,7 @@ public:
 
   constexpr void __cordl_internal_set_Two(::GlobalNamespace::OVRInput_RawTouch value);
 
-  /// @brief Method .ctor, addr 0x62b7324, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x629e590, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -2912,7 +2912,7 @@ public:
   OVRControllerBase_OVRInput_VirtualTouchMap(OVRControllerBase_OVRInput_VirtualTouchMap const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7336 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7334 };
 
   /// @brief Field None, offset: 0x10, size: 0x4, def value: None
   ::GlobalNamespace::OVRInput_RawTouch ___None;
@@ -3009,7 +3009,7 @@ public:
 
   static inline ::GlobalNamespace::OVRControllerBase_OVRInput_VirtualNearTouchMap* New_ctor();
 
-  /// @brief Method ToRawMask, addr 0x62b8490, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method ToRawMask, addr 0x629f6fc, size 0x54, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRInput_RawNearTouch ToRawMask(::GlobalNamespace::OVRInput_NearTouch virtualMask);
 
   constexpr ::GlobalNamespace::OVRInput_RawNearTouch const& __cordl_internal_get_None() const;
@@ -3042,7 +3042,7 @@ public:
 
   constexpr void __cordl_internal_set_SecondaryThumbButtons(::GlobalNamespace::OVRInput_RawNearTouch value);
 
-  /// @brief Method .ctor, addr 0x62b7328, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x629e594, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -3060,7 +3060,7 @@ public:
   OVRControllerBase_OVRInput_VirtualNearTouchMap(OVRControllerBase_OVRInput_VirtualNearTouchMap const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7337 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7335 };
 
   /// @brief Field None, offset: 0x10, size: 0x4, def value: None
   ::GlobalNamespace::OVRInput_RawNearTouch ___None;
@@ -3147,7 +3147,7 @@ public:
 
   static inline ::GlobalNamespace::OVRControllerBase_OVRInput_VirtualAxis1DMap* New_ctor();
 
-  /// @brief Method ToRawMask, addr 0x62b84e4, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method ToRawMask, addr 0x629f750, size 0xf4, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRInput_RawAxis1D ToRawMask(::GlobalNamespace::OVRInput_Axis1D virtualMask);
 
   constexpr ::GlobalNamespace::OVRInput_RawAxis1D const& __cordl_internal_get_None() const;
@@ -3240,7 +3240,7 @@ public:
 
   constexpr void __cordl_internal_set_SecondaryThumbRestForce(::GlobalNamespace::OVRInput_RawAxis1D value);
 
-  /// @brief Method .ctor, addr 0x62b732c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x629e598, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -3258,7 +3258,7 @@ public:
   OVRControllerBase_OVRInput_VirtualAxis1DMap(OVRControllerBase_OVRInput_VirtualAxis1DMap const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7338 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7336 };
 
   /// @brief Field None, offset: 0x10, size: 0x4, def value: None
   ::GlobalNamespace::OVRInput_RawAxis1D ___None;
@@ -3365,7 +3365,7 @@ public:
 
   static inline ::GlobalNamespace::OVRControllerBase_OVRInput_VirtualAxis2DMap* New_ctor();
 
-  /// @brief Method ToRawMask, addr 0x62b85d8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method ToRawMask, addr 0x629f844, size 0x54, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRInput_RawAxis2D ToRawMask(::GlobalNamespace::OVRInput_Axis2D virtualMask);
 
   constexpr ::GlobalNamespace::OVRInput_RawAxis2D const& __cordl_internal_get_None() const;
@@ -3398,7 +3398,7 @@ public:
 
   constexpr void __cordl_internal_set_SecondaryTouchpad(::GlobalNamespace::OVRInput_RawAxis2D value);
 
-  /// @brief Method .ctor, addr 0x62b7330, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x629e59c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -3416,7 +3416,7 @@ public:
   OVRControllerBase_OVRInput_VirtualAxis2DMap(OVRControllerBase_OVRInput_VirtualAxis2DMap const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7339 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7337 };
 
   /// @brief Field None, offset: 0x10, size: 0x4, def value: None
   ::GlobalNamespace::OVRInput_RawAxis2D ___None;
@@ -3512,45 +3512,45 @@ public:
   inline void ConfigureTouchMap();
 
   /// [Obsolete("Deprecated. The controller battery percentage data is no longer supported in OpenXR", false)]
-  /// @brief Method GetBatteryPercentRemaining, addr 0x62b81a0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetBatteryPercentRemaining, addr 0x629f40c, size 0x8, virtual true, abstract: false, final false
   inline uint8_t GetBatteryPercentRemaining();
 
-  /// @brief Method GetControllerSampleRateHz, addr 0x62b8128, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method GetControllerSampleRateHz, addr 0x629f394, size 0x78, virtual true, abstract: false, final false
   inline float_t GetControllerSampleRateHz();
 
-  /// @brief Method GetOpenVRControllerState, addr 0x62b7850, size 0x4bc, virtual false, abstract: false, final false
+  /// @brief Method GetOpenVRControllerState, addr 0x629eabc, size 0x4bc, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRPlugin_ControllerState6 GetOpenVRControllerState(::GlobalNamespace::OVRInput_Controller controllerType);
 
   static inline ::GlobalNamespace::OVRInput_OVRControllerBase* New_ctor();
 
-  /// @brief Method ResolveToRawMask, addr 0x62b5c64, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method ResolveToRawMask, addr 0x629ced0, size 0x14, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRInput_RawAxis1D ResolveToRawMask(::GlobalNamespace::OVRInput_Axis1D virtualMask);
 
-  /// @brief Method ResolveToRawMask, addr 0x62b6128, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method ResolveToRawMask, addr 0x629d394, size 0x14, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRInput_RawAxis2D ResolveToRawMask(::GlobalNamespace::OVRInput_Axis2D virtualMask);
 
-  /// @brief Method ResolveToRawMask, addr 0x62b4314, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method ResolveToRawMask, addr 0x629b580, size 0x14, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRInput_RawButton ResolveToRawMask(::GlobalNamespace::OVRInput_Button virtualMask);
 
-  /// @brief Method ResolveToRawMask, addr 0x62b5058, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method ResolveToRawMask, addr 0x629c2c4, size 0x14, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRInput_RawNearTouch ResolveToRawMask(::GlobalNamespace::OVRInput_NearTouch virtualMask);
 
-  /// @brief Method ResolveToRawMask, addr 0x62b4980, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method ResolveToRawMask, addr 0x629bbec, size 0x14, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRInput_RawTouch ResolveToRawMask(::GlobalNamespace::OVRInput_Touch virtualMask);
 
-  /// @brief Method SetControllerHapticsAmplitudeEnvelope, addr 0x62b7e0c, size 0x120, virtual true, abstract: false, final false
+  /// @brief Method SetControllerHapticsAmplitudeEnvelope, addr 0x629f078, size 0x120, virtual true, abstract: false, final false
   inline void SetControllerHapticsAmplitudeEnvelope(::GlobalNamespace::OVRInput_HapticsAmplitudeEnvelopeVibration hapticsVibration);
 
-  /// @brief Method SetControllerHapticsPcm, addr 0x62b7f2c, size 0x1fc, virtual true, abstract: false, final false
+  /// @brief Method SetControllerHapticsPcm, addr 0x629f198, size 0x1fc, virtual true, abstract: false, final false
   inline int32_t SetControllerHapticsPcm(::GlobalNamespace::OVRInput_HapticsPcmVibration hapticsVibration);
 
-  /// @brief Method SetControllerLocalizedVibration, addr 0x62b7d84, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method SetControllerLocalizedVibration, addr 0x629eff0, size 0x88, virtual true, abstract: false, final false
   inline void SetControllerLocalizedVibration(::GlobalNamespace::OVRInput_HapticsLocation hapticsLocationMask, float_t frequency, float_t amplitude);
 
-  /// @brief Method SetControllerVibration, addr 0x62b7d0c, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method SetControllerVibration, addr 0x629ef78, size 0x78, virtual true, abstract: false, final false
   inline void SetControllerVibration(float_t frequency, float_t amplitude);
 
-  /// @brief Method Update, addr 0x62b7334, size 0x51c, virtual true, abstract: false, final false
+  /// @brief Method Update, addr 0x629e5a0, size 0x51c, virtual true, abstract: false, final false
   inline ::GlobalNamespace::OVRInput_Controller Update();
 
   constexpr ::ArrayW<uint32_t> const& __cordl_internal_get_HapticsPcmSamplesConsumedCache() const;
@@ -3613,7 +3613,7 @@ public:
 
   constexpr void __cordl_internal_set_touchMap(::GlobalNamespace::OVRControllerBase_OVRInput_VirtualTouchMap* value);
 
-  /// @brief Method .ctor, addr 0x62b71a8, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x629e414, size 0x178, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -3631,7 +3631,7 @@ public:
   OVRInput_OVRControllerBase(OVRInput_OVRControllerBase const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7340 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7338 };
 
   /// @brief Field controllerType, offset: 0x10, size: 0x4, def value: None
   ::GlobalNamespace::OVRInput_Controller ___controllerType;
@@ -3696,28 +3696,28 @@ namespace GlobalNamespace {
 class CORDL_TYPE OVRInput_OVRControllerTouch : public ::GlobalNamespace::OVRInput_OVRControllerBase {
 public:
   // Declarations
-  /// @brief Method ConfigureAxis1DMap, addr 0x62b86f0, size 0x48, virtual true, abstract: false, final false
+  /// @brief Method ConfigureAxis1DMap, addr 0x629f95c, size 0x48, virtual true, abstract: false, final false
   inline void ConfigureAxis1DMap();
 
-  /// @brief Method ConfigureAxis2DMap, addr 0x62b8738, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method ConfigureAxis2DMap, addr 0x629f9a4, size 0x28, virtual true, abstract: false, final false
   inline void ConfigureAxis2DMap();
 
-  /// @brief Method ConfigureButtonMap, addr 0x62b862c, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method ConfigureButtonMap, addr 0x629f898, size 0x64, virtual true, abstract: false, final false
   inline void ConfigureButtonMap();
 
-  /// @brief Method ConfigureNearTouchMap, addr 0x62b86c8, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method ConfigureNearTouchMap, addr 0x629f934, size 0x28, virtual true, abstract: false, final false
   inline void ConfigureNearTouchMap();
 
-  /// @brief Method ConfigureTouchMap, addr 0x62b8690, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method ConfigureTouchMap, addr 0x629f8fc, size 0x38, virtual true, abstract: false, final false
   inline void ConfigureTouchMap();
 
   /// [Obsolete("Deprecated. The controller battery percentage data is no longer supported in OpenXR", false)]
-  /// @brief Method GetBatteryPercentRemaining, addr 0x62b8760, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method GetBatteryPercentRemaining, addr 0x629f9cc, size 0x14, virtual true, abstract: false, final false
   inline uint8_t GetBatteryPercentRemaining();
 
   static inline ::GlobalNamespace::OVRInput_OVRControllerTouch* New_ctor();
 
-  /// @brief Method .ctor, addr 0x62b13a4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6298610, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -3735,7 +3735,7 @@ public:
   OVRInput_OVRControllerTouch(OVRInput_OVRControllerTouch const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7341 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7339 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -3750,28 +3750,28 @@ namespace GlobalNamespace {
 class CORDL_TYPE OVRInput_OVRControllerLTouch : public ::GlobalNamespace::OVRInput_OVRControllerBase {
 public:
   // Declarations
-  /// @brief Method ConfigureAxis1DMap, addr 0x62b8830, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method ConfigureAxis1DMap, addr 0x629fa9c, size 0x44, virtual true, abstract: false, final false
   inline void ConfigureAxis1DMap();
 
-  /// @brief Method ConfigureAxis2DMap, addr 0x62b8874, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method ConfigureAxis2DMap, addr 0x629fae0, size 0x24, virtual true, abstract: false, final false
   inline void ConfigureAxis2DMap();
 
-  /// @brief Method ConfigureButtonMap, addr 0x62b8774, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method ConfigureButtonMap, addr 0x629f9e0, size 0x68, virtual true, abstract: false, final false
   inline void ConfigureButtonMap();
 
-  /// @brief Method ConfigureNearTouchMap, addr 0x62b880c, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method ConfigureNearTouchMap, addr 0x629fa78, size 0x24, virtual true, abstract: false, final false
   inline void ConfigureNearTouchMap();
 
-  /// @brief Method ConfigureTouchMap, addr 0x62b87dc, size 0x30, virtual true, abstract: false, final false
+  /// @brief Method ConfigureTouchMap, addr 0x629fa48, size 0x30, virtual true, abstract: false, final false
   inline void ConfigureTouchMap();
 
   /// [Obsolete("Deprecated. The controller battery percentage data is no longer supported in OpenXR", false)]
-  /// @brief Method GetBatteryPercentRemaining, addr 0x62b8898, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetBatteryPercentRemaining, addr 0x629fb04, size 0x8, virtual true, abstract: false, final false
   inline uint8_t GetBatteryPercentRemaining();
 
   static inline ::GlobalNamespace::OVRInput_OVRControllerLTouch* New_ctor();
 
-  /// @brief Method .ctor, addr 0x62b13c0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x629862c, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -3789,7 +3789,7 @@ public:
   OVRInput_OVRControllerLTouch(OVRInput_OVRControllerLTouch const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7342 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7340 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -3804,28 +3804,28 @@ namespace GlobalNamespace {
 class CORDL_TYPE OVRInput_OVRControllerRTouch : public ::GlobalNamespace::OVRInput_OVRControllerBase {
 public:
   // Declarations
-  /// @brief Method ConfigureAxis1DMap, addr 0x62b895c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method ConfigureAxis1DMap, addr 0x629fbc8, size 0x44, virtual true, abstract: false, final false
   inline void ConfigureAxis1DMap();
 
-  /// @brief Method ConfigureAxis2DMap, addr 0x62b89a0, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method ConfigureAxis2DMap, addr 0x629fc0c, size 0x24, virtual true, abstract: false, final false
   inline void ConfigureAxis2DMap();
 
-  /// @brief Method ConfigureButtonMap, addr 0x62b88a0, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method ConfigureButtonMap, addr 0x629fb0c, size 0x68, virtual true, abstract: false, final false
   inline void ConfigureButtonMap();
 
-  /// @brief Method ConfigureNearTouchMap, addr 0x62b8938, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method ConfigureNearTouchMap, addr 0x629fba4, size 0x24, virtual true, abstract: false, final false
   inline void ConfigureNearTouchMap();
 
-  /// @brief Method ConfigureTouchMap, addr 0x62b8908, size 0x30, virtual true, abstract: false, final false
+  /// @brief Method ConfigureTouchMap, addr 0x629fb74, size 0x30, virtual true, abstract: false, final false
   inline void ConfigureTouchMap();
 
   /// [Obsolete("Deprecated. The controller battery percentage data is no longer supported in OpenXR", false)]
-  /// @brief Method GetBatteryPercentRemaining, addr 0x62b89c4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetBatteryPercentRemaining, addr 0x629fc30, size 0x8, virtual true, abstract: false, final false
   inline uint8_t GetBatteryPercentRemaining();
 
   static inline ::GlobalNamespace::OVRInput_OVRControllerRTouch* New_ctor();
 
-  /// @brief Method .ctor, addr 0x62b13dc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6298648, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -3843,7 +3843,7 @@ public:
   OVRInput_OVRControllerRTouch(OVRInput_OVRControllerRTouch const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7343 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7341 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -3858,28 +3858,28 @@ namespace GlobalNamespace {
 class CORDL_TYPE OVRInput_OVRControllerHands : public ::GlobalNamespace::OVRInput_OVRControllerBase {
 public:
   // Declarations
-  /// @brief Method ConfigureAxis1DMap, addr 0x62b8a58, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method ConfigureAxis1DMap, addr 0x629fcc4, size 0x24, virtual true, abstract: false, final false
   inline void ConfigureAxis1DMap();
 
-  /// @brief Method ConfigureAxis2DMap, addr 0x62b8a7c, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method ConfigureAxis2DMap, addr 0x629fce8, size 0x1c, virtual true, abstract: false, final false
   inline void ConfigureAxis2DMap();
 
-  /// @brief Method ConfigureButtonMap, addr 0x62b89cc, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method ConfigureButtonMap, addr 0x629fc38, size 0x4c, virtual true, abstract: false, final false
   inline void ConfigureButtonMap();
 
-  /// @brief Method ConfigureNearTouchMap, addr 0x62b8a3c, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method ConfigureNearTouchMap, addr 0x629fca8, size 0x1c, virtual true, abstract: false, final false
   inline void ConfigureNearTouchMap();
 
-  /// @brief Method ConfigureTouchMap, addr 0x62b8a18, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method ConfigureTouchMap, addr 0x629fc84, size 0x24, virtual true, abstract: false, final false
   inline void ConfigureTouchMap();
 
   /// [Obsolete("Deprecated. The controller battery percentage data is no longer supported in OpenXR", false)]
-  /// @brief Method GetBatteryPercentRemaining, addr 0x62b8a98, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method GetBatteryPercentRemaining, addr 0x629fd04, size 0x14, virtual true, abstract: false, final false
   inline uint8_t GetBatteryPercentRemaining();
 
   static inline ::GlobalNamespace::OVRInput_OVRControllerHands* New_ctor();
 
-  /// @brief Method .ctor, addr 0x62b13f8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6298664, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -3897,7 +3897,7 @@ public:
   OVRInput_OVRControllerHands(OVRInput_OVRControllerHands const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7344 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7342 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -3912,28 +3912,28 @@ namespace GlobalNamespace {
 class CORDL_TYPE OVRInput_OVRControllerLHand : public ::GlobalNamespace::OVRInput_OVRControllerBase {
 public:
   // Declarations
-  /// @brief Method ConfigureAxis1DMap, addr 0x62b8b38, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method ConfigureAxis1DMap, addr 0x629fda4, size 0x24, virtual true, abstract: false, final false
   inline void ConfigureAxis1DMap();
 
-  /// @brief Method ConfigureAxis2DMap, addr 0x62b8b5c, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method ConfigureAxis2DMap, addr 0x629fdc8, size 0x1c, virtual true, abstract: false, final false
   inline void ConfigureAxis2DMap();
 
-  /// @brief Method ConfigureButtonMap, addr 0x62b8aac, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method ConfigureButtonMap, addr 0x629fd18, size 0x4c, virtual true, abstract: false, final false
   inline void ConfigureButtonMap();
 
-  /// @brief Method ConfigureNearTouchMap, addr 0x62b8b1c, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method ConfigureNearTouchMap, addr 0x629fd88, size 0x1c, virtual true, abstract: false, final false
   inline void ConfigureNearTouchMap();
 
-  /// @brief Method ConfigureTouchMap, addr 0x62b8af8, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method ConfigureTouchMap, addr 0x629fd64, size 0x24, virtual true, abstract: false, final false
   inline void ConfigureTouchMap();
 
   /// [Obsolete("Deprecated. The controller battery percentage data is no longer supported in OpenXR", false)]
-  /// @brief Method GetBatteryPercentRemaining, addr 0x62b8b78, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetBatteryPercentRemaining, addr 0x629fde4, size 0x8, virtual true, abstract: false, final false
   inline uint8_t GetBatteryPercentRemaining();
 
   static inline ::GlobalNamespace::OVRInput_OVRControllerLHand* New_ctor();
 
-  /// @brief Method .ctor, addr 0x62b1414, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6298680, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -3951,7 +3951,7 @@ public:
   OVRInput_OVRControllerLHand(OVRInput_OVRControllerLHand const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7345 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7343 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -3966,28 +3966,28 @@ namespace GlobalNamespace {
 class CORDL_TYPE OVRInput_OVRControllerRHand : public ::GlobalNamespace::OVRInput_OVRControllerBase {
 public:
   // Declarations
-  /// @brief Method ConfigureAxis1DMap, addr 0x62b8c0c, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method ConfigureAxis1DMap, addr 0x629fe78, size 0x24, virtual true, abstract: false, final false
   inline void ConfigureAxis1DMap();
 
-  /// @brief Method ConfigureAxis2DMap, addr 0x62b8c30, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method ConfigureAxis2DMap, addr 0x629fe9c, size 0x1c, virtual true, abstract: false, final false
   inline void ConfigureAxis2DMap();
 
-  /// @brief Method ConfigureButtonMap, addr 0x62b8b80, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method ConfigureButtonMap, addr 0x629fdec, size 0x4c, virtual true, abstract: false, final false
   inline void ConfigureButtonMap();
 
-  /// @brief Method ConfigureNearTouchMap, addr 0x62b8bf0, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method ConfigureNearTouchMap, addr 0x629fe5c, size 0x1c, virtual true, abstract: false, final false
   inline void ConfigureNearTouchMap();
 
-  /// @brief Method ConfigureTouchMap, addr 0x62b8bcc, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method ConfigureTouchMap, addr 0x629fe38, size 0x24, virtual true, abstract: false, final false
   inline void ConfigureTouchMap();
 
   /// [Obsolete("Deprecated. The controller battery percentage data is no longer supported in OpenXR", false)]
-  /// @brief Method GetBatteryPercentRemaining, addr 0x62b8c4c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetBatteryPercentRemaining, addr 0x629feb8, size 0x8, virtual true, abstract: false, final false
   inline uint8_t GetBatteryPercentRemaining();
 
   static inline ::GlobalNamespace::OVRInput_OVRControllerRHand* New_ctor();
 
-  /// @brief Method .ctor, addr 0x62b1430, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x629869c, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -4005,7 +4005,7 @@ public:
   OVRInput_OVRControllerRHand(OVRInput_OVRControllerRHand const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7346 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7344 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -4020,24 +4020,24 @@ namespace GlobalNamespace {
 class CORDL_TYPE OVRInput_OVRControllerRemote : public ::GlobalNamespace::OVRInput_OVRControllerBase {
 public:
   // Declarations
-  /// @brief Method ConfigureAxis1DMap, addr 0x62b8d10, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method ConfigureAxis1DMap, addr 0x629ff7c, size 0x24, virtual true, abstract: false, final false
   inline void ConfigureAxis1DMap();
 
-  /// @brief Method ConfigureAxis2DMap, addr 0x62b8d34, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method ConfigureAxis2DMap, addr 0x629ffa0, size 0x1c, virtual true, abstract: false, final false
   inline void ConfigureAxis2DMap();
 
-  /// @brief Method ConfigureButtonMap, addr 0x62b8c74, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method ConfigureButtonMap, addr 0x629fee0, size 0x5c, virtual true, abstract: false, final false
   inline void ConfigureButtonMap();
 
-  /// @brief Method ConfigureNearTouchMap, addr 0x62b8cf4, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method ConfigureNearTouchMap, addr 0x629ff60, size 0x1c, virtual true, abstract: false, final false
   inline void ConfigureNearTouchMap();
 
-  /// @brief Method ConfigureTouchMap, addr 0x62b8cd0, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method ConfigureTouchMap, addr 0x629ff3c, size 0x24, virtual true, abstract: false, final false
   inline void ConfigureTouchMap();
 
   static inline ::GlobalNamespace::OVRInput_OVRControllerRemote* New_ctor();
 
-  /// @brief Method .ctor, addr 0x62b8c54, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x629fec0, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -4055,7 +4055,7 @@ public:
   OVRInput_OVRControllerRemote(OVRInput_OVRControllerRemote const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7347 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7345 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -4070,24 +4070,24 @@ namespace GlobalNamespace {
 class CORDL_TYPE OVRInput_OVRControllerGamepadPC : public ::GlobalNamespace::OVRInput_OVRControllerBase {
 public:
   // Declarations
-  /// @brief Method ConfigureAxis1DMap, addr 0x62b8e1c, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method ConfigureAxis1DMap, addr 0x62a0088, size 0x2c, virtual true, abstract: false, final false
   inline void ConfigureAxis1DMap();
 
-  /// @brief Method ConfigureAxis2DMap, addr 0x62b8e48, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method ConfigureAxis2DMap, addr 0x62a00b4, size 0x24, virtual true, abstract: false, final false
   inline void ConfigureAxis2DMap();
 
-  /// @brief Method ConfigureButtonMap, addr 0x62b8d70, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method ConfigureButtonMap, addr 0x629ffdc, size 0x6c, virtual true, abstract: false, final false
   inline void ConfigureButtonMap();
 
-  /// @brief Method ConfigureNearTouchMap, addr 0x62b8e00, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method ConfigureNearTouchMap, addr 0x62a006c, size 0x1c, virtual true, abstract: false, final false
   inline void ConfigureNearTouchMap();
 
-  /// @brief Method ConfigureTouchMap, addr 0x62b8ddc, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method ConfigureTouchMap, addr 0x62a0048, size 0x24, virtual true, abstract: false, final false
   inline void ConfigureTouchMap();
 
   static inline ::GlobalNamespace::OVRInput_OVRControllerGamepadPC* New_ctor();
 
-  /// @brief Method .ctor, addr 0x62b8d50, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x629ffbc, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -4105,7 +4105,7 @@ public:
   OVRInput_OVRControllerGamepadPC(OVRInput_OVRControllerGamepadPC const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7348 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7346 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -4120,24 +4120,24 @@ namespace GlobalNamespace {
 class CORDL_TYPE OVRInput_OVRControllerGamepadAndroid : public ::GlobalNamespace::OVRInput_OVRControllerBase {
 public:
   // Declarations
-  /// @brief Method ConfigureAxis1DMap, addr 0x62b8f38, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method ConfigureAxis1DMap, addr 0x62a01a4, size 0x2c, virtual true, abstract: false, final false
   inline void ConfigureAxis1DMap();
 
-  /// @brief Method ConfigureAxis2DMap, addr 0x62b8f64, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method ConfigureAxis2DMap, addr 0x62a01d0, size 0x24, virtual true, abstract: false, final false
   inline void ConfigureAxis2DMap();
 
-  /// @brief Method ConfigureButtonMap, addr 0x62b8e8c, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method ConfigureButtonMap, addr 0x62a00f8, size 0x6c, virtual true, abstract: false, final false
   inline void ConfigureButtonMap();
 
-  /// @brief Method ConfigureNearTouchMap, addr 0x62b8f1c, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method ConfigureNearTouchMap, addr 0x62a0188, size 0x1c, virtual true, abstract: false, final false
   inline void ConfigureNearTouchMap();
 
-  /// @brief Method ConfigureTouchMap, addr 0x62b8ef8, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method ConfigureTouchMap, addr 0x62a0164, size 0x24, virtual true, abstract: false, final false
   inline void ConfigureTouchMap();
 
   static inline ::GlobalNamespace::OVRInput_OVRControllerGamepadAndroid* New_ctor();
 
-  /// @brief Method .ctor, addr 0x62b8e6c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x62a00d8, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -4155,7 +4155,7 @@ public:
   OVRInput_OVRControllerGamepadAndroid(OVRInput_OVRControllerGamepadAndroid const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7349 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7347 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -4292,237 +4292,237 @@ public:
   /// @brief Field stepType, offset 0xffffffff, size 0x4
   __declspec(property(get = getStaticF_stepType, put = setStaticF_stepType)) ::GlobalNamespace::OVRPlugin_Step stepType;
 
-  /// @brief Method AreHandPosesGeneratedByControllerData, addr 0x62b2694, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method AreHandPosesGeneratedByControllerData, addr 0x6299900, size 0x9c, virtual false, abstract: false, final false
   static inline bool AreHandPosesGeneratedByControllerData(::GlobalNamespace::OVRPlugin_Step stepId, ::GlobalNamespace::OVRInput_Hand hand);
 
-  /// @brief Method CalculateAbsMax, addr 0x62b6240, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method CalculateAbsMax, addr 0x629d4ac, size 0x28, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector2 CalculateAbsMax(::UnityEngine::Vector2 a, ::UnityEngine::Vector2 b);
 
-  /// @brief Method CalculateAbsMax, addr 0x62b5cc4, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method CalculateAbsMax, addr 0x629cf30, size 0x24, virtual false, abstract: false, final false
   static inline float_t CalculateAbsMax(float_t a, float_t b);
 
-  /// @brief Method CalculateDeadzone, addr 0x62b613c, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method CalculateDeadzone, addr 0x629d3a8, size 0x104, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector2 CalculateDeadzone(::UnityEngine::Vector2 a, float_t deadzone);
 
-  /// @brief Method CalculateDeadzone, addr 0x62b5c78, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method CalculateDeadzone, addr 0x629cee4, size 0x4c, virtual false, abstract: false, final false
   static inline float_t CalculateDeadzone(float_t a, float_t deadzone);
 
-  /// @brief Method DisableSimultaneousHandsAndControllers, addr 0x62b2788, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method DisableSimultaneousHandsAndControllers, addr 0x62999f4, size 0x58, virtual false, abstract: false, final false
   static inline bool DisableSimultaneousHandsAndControllers();
 
-  /// @brief Method EnableSimultaneousHandsAndControllers, addr 0x62b2730, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method EnableSimultaneousHandsAndControllers, addr 0x629999c, size 0x58, virtual false, abstract: false, final false
   static inline bool EnableSimultaneousHandsAndControllers();
 
-  /// @brief Method FixedUpdate, addr 0x62b21f8, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method FixedUpdate, addr 0x6299464, size 0x150, virtual false, abstract: false, final false
   static inline void FixedUpdate();
 
-  /// @brief Method Get, addr 0x62b60bc, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x629d328, size 0x6c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector2 Get(::GlobalNamespace::OVRInput_RawAxis2D rawMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method Get, addr 0x62b5ce8, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x629cf54, size 0x6c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector2 Get(::GlobalNamespace::OVRInput_Axis2D virtualMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method Get, addr 0x62b2120, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x629938c, size 0x6c, virtual false, abstract: false, final false
   static inline bool Get(::GlobalNamespace::OVRInput_RawButton rawMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method Get, addr 0x62b4fec, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x629c258, size 0x6c, virtual false, abstract: false, final false
   static inline bool Get(::GlobalNamespace::OVRInput_RawNearTouch rawMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method Get, addr 0x62b218c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x62993f8, size 0x6c, virtual false, abstract: false, final false
   static inline bool Get(::GlobalNamespace::OVRInput_RawTouch rawMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method Get, addr 0x62b4100, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x629b36c, size 0x6c, virtual false, abstract: false, final false
   static inline bool Get(::GlobalNamespace::OVRInput_Button virtualMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method Get, addr 0x62b4e24, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x629c090, size 0x6c, virtual false, abstract: false, final false
   static inline bool Get(::GlobalNamespace::OVRInput_NearTouch virtualMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method Get, addr 0x62b47b8, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x629ba24, size 0x6c, virtual false, abstract: false, final false
   static inline bool Get(::GlobalNamespace::OVRInput_Touch virtualMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method Get, addr 0x62b5bf8, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x629ce64, size 0x6c, virtual false, abstract: false, final false
   static inline float_t Get(::GlobalNamespace::OVRInput_RawAxis1D rawMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method Get, addr 0x62b54fc, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x629c768, size 0x6c, virtual false, abstract: false, final false
   static inline float_t Get(::GlobalNamespace::OVRInput_Axis1D virtualMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method GetActiveController, addr 0x62b632c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetActiveController, addr 0x629d598, size 0x5c, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRInput_Controller GetActiveController();
 
-  /// @brief Method GetActiveControllerForHand, addr 0x62b28d0, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method GetActiveControllerForHand, addr 0x6299b3c, size 0x104, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRInput_Controller GetActiveControllerForHand(::GlobalNamespace::OVRInput_Handedness handedness);
 
-  /// @brief Method GetConnectedControllers, addr 0x62b6268, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetConnectedControllers, addr 0x629d4d4, size 0x5c, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRInput_Controller GetConnectedControllers();
 
   /// [Obsolete("Deprecated. The controller battery percentage data is no longer supported in OpenXR", false)]
-  /// @brief Method GetControllerBatteryPercentRemaining, addr 0x62b7070, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method GetControllerBatteryPercentRemaining, addr 0x629e2dc, size 0x138, virtual false, abstract: false, final false
   static inline uint8_t GetControllerBatteryPercentRemaining(::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method GetControllerIsInHandState, addr 0x62b27e0, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method GetControllerIsInHandState, addr 0x6299a4c, size 0xf0, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRInput_ControllerInHandState GetControllerIsInHandState(::GlobalNamespace::OVRInput_Hand hand);
 
-  /// @brief Method GetControllerOrientationTracked, addr 0x62b23a4, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method GetControllerOrientationTracked, addr 0x6299610, size 0xbc, virtual false, abstract: false, final false
   static inline bool GetControllerOrientationTracked(::GlobalNamespace::OVRInput_Controller controllerType);
 
-  /// @brief Method GetControllerOrientationValid, addr 0x62b2460, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method GetControllerOrientationValid, addr 0x62996cc, size 0xbc, virtual false, abstract: false, final false
   static inline bool GetControllerOrientationValid(::GlobalNamespace::OVRInput_Controller controllerType);
 
-  /// @brief Method GetControllerPositionTracked, addr 0x62b251c, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method GetControllerPositionTracked, addr 0x6299788, size 0xbc, virtual false, abstract: false, final false
   static inline bool GetControllerPositionTracked(::GlobalNamespace::OVRInput_Controller controllerType);
 
-  /// @brief Method GetControllerPositionValid, addr 0x62b25d8, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method GetControllerPositionValid, addr 0x6299844, size 0xbc, virtual false, abstract: false, final false
   static inline bool GetControllerPositionValid(::GlobalNamespace::OVRInput_Controller controllerType);
 
-  /// @brief Method GetControllerSampleRateHz, addr 0x62b6f38, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method GetControllerSampleRateHz, addr 0x629e1a4, size 0x138, virtual false, abstract: false, final false
   static inline float_t GetControllerSampleRateHz(::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method GetCurrentInteractionProfile, addr 0x62b2348, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetCurrentInteractionProfile, addr 0x62995b4, size 0x5c, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRInput_InteractionProfile GetCurrentInteractionProfile(::GlobalNamespace::OVRInput_Hand hand);
 
-  /// @brief Method GetDominantHand, addr 0x62b40ac, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method GetDominantHand, addr 0x629b318, size 0x54, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRInput_Handedness GetDominantHand();
 
-  /// @brief Method GetDown, addr 0x62b4504, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method GetDown, addr 0x629b770, size 0x6c, virtual false, abstract: false, final false
   static inline bool GetDown(::GlobalNamespace::OVRInput_RawButton rawMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method GetDown, addr 0x62b5248, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method GetDown, addr 0x629c4b4, size 0x6c, virtual false, abstract: false, final false
   static inline bool GetDown(::GlobalNamespace::OVRInput_RawNearTouch rawMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method GetDown, addr 0x62b4b70, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method GetDown, addr 0x629bddc, size 0x6c, virtual false, abstract: false, final false
   static inline bool GetDown(::GlobalNamespace::OVRInput_RawTouch rawMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method GetDown, addr 0x62b4328, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method GetDown, addr 0x629b594, size 0x6c, virtual false, abstract: false, final false
   static inline bool GetDown(::GlobalNamespace::OVRInput_Button virtualMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method GetDown, addr 0x62b506c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method GetDown, addr 0x629c2d8, size 0x6c, virtual false, abstract: false, final false
   static inline bool GetDown(::GlobalNamespace::OVRInput_NearTouch virtualMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method GetDown, addr 0x62b4994, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method GetDown, addr 0x629bc00, size 0x6c, virtual false, abstract: false, final false
   static inline bool GetDown(::GlobalNamespace::OVRInput_Touch virtualMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
   /// [Obsolete("Deprecated. Acceleration is not supported in OpenXR", false)]
-  /// @brief Method GetLocalControllerAcceleration, addr 0x62b3178, size 0x25c, virtual false, abstract: false, final false
+  /// @brief Method GetLocalControllerAcceleration, addr 0x629a3e4, size 0x25c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3 GetLocalControllerAcceleration(::GlobalNamespace::OVRInput_Controller controllerType);
 
   /// [Obsolete("Deprecated. Acceleration is not supported in OpenXR", false)]
-  /// @brief Method GetLocalControllerAngularAcceleration, addr 0x62b3b4c, size 0x25c, virtual false, abstract: false, final false
+  /// @brief Method GetLocalControllerAngularAcceleration, addr 0x629adb8, size 0x25c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3 GetLocalControllerAngularAcceleration(::GlobalNamespace::OVRInput_Controller controllerType);
 
-  /// @brief Method GetLocalControllerAngularVelocity, addr 0x62b38f0, size 0x25c, virtual false, abstract: false, final false
+  /// @brief Method GetLocalControllerAngularVelocity, addr 0x629ab5c, size 0x25c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3 GetLocalControllerAngularVelocity(::GlobalNamespace::OVRInput_Controller controllerType);
 
-  /// @brief Method GetLocalControllerPosition, addr 0x62b29d4, size 0x548, virtual false, abstract: false, final false
+  /// @brief Method GetLocalControllerPosition, addr 0x6299c40, size 0x548, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3 GetLocalControllerPosition(::GlobalNamespace::OVRInput_Controller controllerType);
 
-  /// @brief Method GetLocalControllerRotation, addr 0x62b33d4, size 0x51c, virtual false, abstract: false, final false
+  /// @brief Method GetLocalControllerRotation, addr 0x629a640, size 0x51c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Quaternion GetLocalControllerRotation(::GlobalNamespace::OVRInput_Controller controllerType);
 
-  /// @brief Method GetLocalControllerStatesWithoutPrediction, addr 0x62b3da8, size 0x304, virtual false, abstract: false, final false
+  /// @brief Method GetLocalControllerStatesWithoutPrediction, addr 0x629b014, size 0x304, virtual false, abstract: false, final false
   static inline bool GetLocalControllerStatesWithoutPrediction(::GlobalNamespace::OVRInput_Controller controllerType, ::by_ref<::UnityEngine::Vector3> position,
                                                                ::by_ref<::UnityEngine::Quaternion> rotation, ::by_ref<::UnityEngine::Vector3> velocity,
                                                                ::by_ref<::UnityEngine::Vector3> angularVelocity);
 
-  /// @brief Method GetLocalControllerVelocity, addr 0x62b2f1c, size 0x25c, virtual false, abstract: false, final false
+  /// @brief Method GetLocalControllerVelocity, addr 0x629a188, size 0x25c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3 GetLocalControllerVelocity(::GlobalNamespace::OVRInput_Controller controllerType);
 
-  /// @brief Method GetOpenVRStringProperty, addr 0x62b65b8, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method GetOpenVRStringProperty, addr 0x629d824, size 0x180, virtual false, abstract: false, final false
   static inline ::StringW GetOpenVRStringProperty(::OVR::OpenVR::ETrackedDeviceProperty prop, uint32_t deviceId);
 
-  /// @brief Method GetResolvedAxis1D, addr 0x62b5568, size 0x690, virtual false, abstract: false, final false
+  /// @brief Method GetResolvedAxis1D, addr 0x629c7d4, size 0x690, virtual false, abstract: false, final false
   static inline float_t GetResolvedAxis1D(::GlobalNamespace::OVRInput_Axis1D virtualMask, ::GlobalNamespace::OVRInput_RawAxis1D rawMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method GetResolvedAxis2D, addr 0x62b5d54, size 0x368, virtual false, abstract: false, final false
+  /// @brief Method GetResolvedAxis2D, addr 0x629cfc0, size 0x368, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector2 GetResolvedAxis2D(::GlobalNamespace::OVRInput_Axis2D virtualMask, ::GlobalNamespace::OVRInput_RawAxis2D rawMask,
                                                          ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method GetResolvedButton, addr 0x62b416c, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method GetResolvedButton, addr 0x629b3d8, size 0x15c, virtual false, abstract: false, final false
   static inline bool GetResolvedButton(::GlobalNamespace::OVRInput_Button virtualMask, ::GlobalNamespace::OVRInput_RawButton rawMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method GetResolvedButtonDown, addr 0x62b4394, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method GetResolvedButtonDown, addr 0x629b600, size 0x170, virtual false, abstract: false, final false
   static inline bool GetResolvedButtonDown(::GlobalNamespace::OVRInput_Button virtualMask, ::GlobalNamespace::OVRInput_RawButton rawMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method GetResolvedButtonUp, addr 0x62b45dc, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method GetResolvedButtonUp, addr 0x629b848, size 0x170, virtual false, abstract: false, final false
   static inline bool GetResolvedButtonUp(::GlobalNamespace::OVRInput_Button virtualMask, ::GlobalNamespace::OVRInput_RawButton rawMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method GetResolvedNearTouch, addr 0x62b4e90, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method GetResolvedNearTouch, addr 0x629c0fc, size 0x15c, virtual false, abstract: false, final false
   static inline bool GetResolvedNearTouch(::GlobalNamespace::OVRInput_NearTouch virtualMask, ::GlobalNamespace::OVRInput_RawNearTouch rawMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method GetResolvedNearTouchDown, addr 0x62b50d8, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method GetResolvedNearTouchDown, addr 0x629c344, size 0x170, virtual false, abstract: false, final false
   static inline bool GetResolvedNearTouchDown(::GlobalNamespace::OVRInput_NearTouch virtualMask, ::GlobalNamespace::OVRInput_RawNearTouch rawMask,
                                               ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method GetResolvedNearTouchUp, addr 0x62b5320, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method GetResolvedNearTouchUp, addr 0x629c58c, size 0x170, virtual false, abstract: false, final false
   static inline bool GetResolvedNearTouchUp(::GlobalNamespace::OVRInput_NearTouch virtualMask, ::GlobalNamespace::OVRInput_RawNearTouch rawMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method GetResolvedTouch, addr 0x62b4824, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method GetResolvedTouch, addr 0x629ba90, size 0x15c, virtual false, abstract: false, final false
   static inline bool GetResolvedTouch(::GlobalNamespace::OVRInput_Touch virtualMask, ::GlobalNamespace::OVRInput_RawTouch rawMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method GetResolvedTouchDown, addr 0x62b4a00, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method GetResolvedTouchDown, addr 0x629bc6c, size 0x170, virtual false, abstract: false, final false
   static inline bool GetResolvedTouchDown(::GlobalNamespace::OVRInput_Touch virtualMask, ::GlobalNamespace::OVRInput_RawTouch rawMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method GetResolvedTouchUp, addr 0x62b4c48, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method GetResolvedTouchUp, addr 0x629beb4, size 0x170, virtual false, abstract: false, final false
   static inline bool GetResolvedTouchUp(::GlobalNamespace::OVRInput_Touch virtualMask, ::GlobalNamespace::OVRInput_RawTouch rawMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method GetUp, addr 0x62b474c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method GetUp, addr 0x629b9b8, size 0x6c, virtual false, abstract: false, final false
   static inline bool GetUp(::GlobalNamespace::OVRInput_RawButton rawMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method GetUp, addr 0x62b5490, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method GetUp, addr 0x629c6fc, size 0x6c, virtual false, abstract: false, final false
   static inline bool GetUp(::GlobalNamespace::OVRInput_RawNearTouch rawMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method GetUp, addr 0x62b4db8, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method GetUp, addr 0x629c024, size 0x6c, virtual false, abstract: false, final false
   static inline bool GetUp(::GlobalNamespace::OVRInput_RawTouch rawMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method GetUp, addr 0x62b4570, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method GetUp, addr 0x629b7dc, size 0x6c, virtual false, abstract: false, final false
   static inline bool GetUp(::GlobalNamespace::OVRInput_Button virtualMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method GetUp, addr 0x62b52b4, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method GetUp, addr 0x629c520, size 0x6c, virtual false, abstract: false, final false
   static inline bool GetUp(::GlobalNamespace::OVRInput_NearTouch virtualMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method GetUp, addr 0x62b4bdc, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method GetUp, addr 0x629be48, size 0x6c, virtual false, abstract: false, final false
   static inline bool GetUp(::GlobalNamespace::OVRInput_Touch virtualMask, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method InitHapticInfo, addr 0x62b144c, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method InitHapticInfo, addr 0x62986b8, size 0x144, virtual false, abstract: false, final false
   static inline void InitHapticInfo();
 
-  /// @brief Method IsControllerConnected, addr 0x62b62c4, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method IsControllerConnected, addr 0x629d530, size 0x68, virtual false, abstract: false, final false
   static inline bool IsControllerConnected(::GlobalNamespace::OVRInput_Controller controller);
 
-  /// @brief Method IsValidOpenVRDevice, addr 0x62b687c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method IsValidOpenVRDevice, addr 0x629dae8, size 0xc, virtual false, abstract: false, final false
   static inline bool IsValidOpenVRDevice(uint32_t deviceId);
 
-  /// @brief Method PlayHapticImpulse, addr 0x62b6738, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method PlayHapticImpulse, addr 0x629d9a4, size 0x140, virtual false, abstract: false, final false
   static inline void PlayHapticImpulse(float_t amplitude, ::UnityEngine::XR::XRNode deviceNode);
 
-  /// @brief Method SetControllerHapticsAmplitudeEnvelope, addr 0x62b6c7c, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method SetControllerHapticsAmplitudeEnvelope, addr 0x629dee8, size 0x158, virtual false, abstract: false, final false
   static inline void SetControllerHapticsAmplitudeEnvelope(::GlobalNamespace::OVRInput_HapticsAmplitudeEnvelopeVibration hapticsVibration, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method SetControllerHapticsPcm, addr 0x62b6dd4, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method SetControllerHapticsPcm, addr 0x629e040, size 0x164, virtual false, abstract: false, final false
   static inline int32_t SetControllerHapticsPcm(::GlobalNamespace::OVRInput_HapticsPcmVibration hapticsVibration, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method SetControllerLocalizedVibration, addr 0x62b6a84, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method SetControllerLocalizedVibration, addr 0x629dcf0, size 0x1f8, virtual false, abstract: false, final false
   static inline void SetControllerLocalizedVibration(::GlobalNamespace::OVRInput_HapticsLocation hapticsLocationMask, float_t frequency, float_t amplitude,
                                                      ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method SetControllerVibration, addr 0x62b6888, size 0x1fc, virtual false, abstract: false, final false
+  /// @brief Method SetControllerVibration, addr 0x629daf4, size 0x1fc, virtual false, abstract: false, final false
   static inline void SetControllerVibration(float_t frequency, float_t amplitude, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method SetOpenVRLocalPose, addr 0x62b6490, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method SetOpenVRLocalPose, addr 0x629d6fc, size 0x128, virtual false, abstract: false, final false
   static inline void SetOpenVRLocalPose(::UnityEngine::Vector3 leftPos, ::UnityEngine::Vector3 rightPos, ::UnityEngine::Quaternion leftRot, ::UnityEngine::Quaternion rightRot);
 
-  /// @brief Method ShouldResolveController, addr 0x62b42c8, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method ShouldResolveController, addr 0x629b534, size 0x4c, virtual false, abstract: false, final false
   static inline bool ShouldResolveController(::GlobalNamespace::OVRInput_Controller controllerType, ::GlobalNamespace::OVRInput_Controller controllerMask);
 
-  /// @brief Method StartVibration, addr 0x62b6388, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method StartVibration, addr 0x629d5f4, size 0x108, virtual false, abstract: false, final false
   static inline void StartVibration(float_t amplitude, float_t duration, ::UnityEngine::XR::XRNode controllerNode);
 
-  /// @brief Method Update, addr 0x62b1590, size 0x5e0, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x62987fc, size 0x5e0, virtual false, abstract: false, final false
   static inline void Update();
 
-  /// @brief Method UpdateXRControllerHaptics, addr 0x62b1f10, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method UpdateXRControllerHaptics, addr 0x629917c, size 0x210, virtual false, abstract: false, final false
   static inline void UpdateXRControllerHaptics();
 
-  /// @brief Method UpdateXRControllerNodeIds, addr 0x62b1b70, size 0x3a0, virtual false, abstract: false, final false
+  /// @brief Method UpdateXRControllerNodeIds, addr 0x6298ddc, size 0x3a0, virtual false, abstract: false, final false
   static inline void UpdateXRControllerNodeIds();
 
   static inline float_t getStaticF_AXIS_AS_BUTTON_THRESHOLD();
@@ -4561,7 +4561,7 @@ public:
 
   static inline ::GlobalNamespace::OVRPlugin_Step getStaticF_stepType();
 
-  /// @brief Method get_pluginSupportsActiveController, addr 0x62b0da8, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method get_pluginSupportsActiveController, addr 0x6298014, size 0xa8, virtual false, abstract: false, final false
   static inline bool get_pluginSupportsActiveController();
 
   static inline void setStaticF_AXIS_AS_BUTTON_THRESHOLD(float_t value);
@@ -4615,7 +4615,7 @@ public:
   OVRInput(OVRInput const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7350 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7348 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

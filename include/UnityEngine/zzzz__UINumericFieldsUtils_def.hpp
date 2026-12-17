@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UINumericFieldsUtils.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(UINumericFieldsUtils)
@@ -50,31 +50,31 @@ public:
   /// @brief Field k_IntFieldFormatString, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_k_IntFieldFormatString, put = setStaticF_k_IntFieldFormatString)) ::StringW k_IntFieldFormatString;
 
-  /// @brief Method TryConvertStringToDouble, addr 0x6f8bee8, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method TryConvertStringToDouble, addr 0x6f73160, size 0x12c, virtual false, abstract: false, final false
   static inline bool TryConvertStringToDouble(::StringW str, ::StringW initialValueAsString, ::by_ref<double_t> value, ::by_ref<::UnityEngine::ExpressionEvaluator_Expression*> expression);
 
-  /// @brief Method TryConvertStringToDouble, addr 0x6f8bd50, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method TryConvertStringToDouble, addr 0x6f72fc8, size 0x198, virtual false, abstract: false, final false
   static inline bool TryConvertStringToDouble(::StringW str, ::by_ref<double_t> value, ::by_ref<::UnityEngine::ExpressionEvaluator_Expression*> expr);
 
-  /// @brief Method TryConvertStringToFloat, addr 0x6f8c008, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method TryConvertStringToFloat, addr 0x6f7328c, size 0xfc, virtual false, abstract: false, final false
   static inline bool TryConvertStringToFloat(::StringW str, ::StringW initialValueAsString, ::by_ref<float_t> value, ::by_ref<::UnityEngine::ExpressionEvaluator_Expression*> expression);
 
-  /// @brief Method TryConvertStringToInt, addr 0x6f8c45c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method TryConvertStringToInt, addr 0x6f736e0, size 0xac, virtual false, abstract: false, final false
   static inline bool TryConvertStringToInt(::StringW str, ::StringW initialValueAsString, ::by_ref<int32_t> value, ::by_ref<::UnityEngine::ExpressionEvaluator_Expression*> expression);
 
-  /// @brief Method TryConvertStringToLong, addr 0x6f8c190, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method TryConvertStringToLong, addr 0x6f73414, size 0x120, virtual false, abstract: false, final false
   static inline bool TryConvertStringToLong(::StringW str, ::StringW initialValueAsString, ::by_ref<int64_t> value, ::by_ref<::UnityEngine::ExpressionEvaluator_Expression*> expression);
 
-  /// @brief Method TryConvertStringToLong, addr 0x6f8c104, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method TryConvertStringToLong, addr 0x6f73388, size 0x8c, virtual false, abstract: false, final false
   static inline bool TryConvertStringToLong(::StringW str, ::by_ref<int64_t> value, ::by_ref<::UnityEngine::ExpressionEvaluator_Expression*> expr);
 
-  /// @brief Method TryConvertStringToUInt, addr 0x6f8c508, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method TryConvertStringToUInt, addr 0x6f7378c, size 0xa8, virtual false, abstract: false, final false
   static inline bool TryConvertStringToUInt(::StringW str, ::StringW initialValueAsString, ::by_ref<uint32_t> value, ::by_ref<::UnityEngine::ExpressionEvaluator_Expression*> expression);
 
-  /// @brief Method TryConvertStringToULong, addr 0x6f8c33c, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method TryConvertStringToULong, addr 0x6f735c0, size 0x120, virtual false, abstract: false, final false
   static inline bool TryConvertStringToULong(::StringW str, ::StringW initialValueAsString, ::by_ref<uint64_t> value, ::by_ref<::UnityEngine::ExpressionEvaluator_Expression*> expression);
 
-  /// @brief Method TryConvertStringToULong, addr 0x6f8c2b0, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method TryConvertStringToULong, addr 0x6f73534, size 0x8c, virtual false, abstract: false, final false
   static inline bool TryConvertStringToULong(::StringW str, ::by_ref<uint64_t> value, ::by_ref<::UnityEngine::ExpressionEvaluator_Expression*> expr);
 
   static inline ::StringW getStaticF_k_AllowedCharactersForFloat();
@@ -124,7 +124,7 @@ public:
   UINumericFieldsUtils(UINumericFieldsUtils const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10010 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10008 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

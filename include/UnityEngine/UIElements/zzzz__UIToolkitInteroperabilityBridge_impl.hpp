@@ -29,7 +29,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge___c__DisplayClass37_0::*)()>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge___c__DisplayClass37_0::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x72efb10;
+  constexpr static std::size_t addrs = 0x72d6d94;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -43,7 +43,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge___c__DisplayClass37_0::*)()>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge___c__DisplayClass37_0::_CreatePanelGameObject_b__0)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x72f0884;
+  constexpr static std::size_t addrs = 0x72d7b08;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -96,7 +96,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::UnityEngine::EventSystems::EventSystem> (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)()>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::get_eventSystem)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x72ef064;
+  constexpr static std::size_t addrs = 0x72d62e8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -110,7 +110,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)(::UnityEngine::EventSystems::EventSystem*)>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::set_eventSystem)> {
   constexpr static std::size_t size = 0x7c;
-  constexpr static std::size_t addrs = 0x72ef06c;
+  constexpr static std::size_t addrs = 0x72d62f0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitInteroperabilityBridge*>(),
@@ -124,7 +124,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)()>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::get_overrideUIToolkitEvents)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x72ef0e8;
+  constexpr static std::size_t addrs = 0x72d636c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -138,7 +138,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)(bool)>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::set_overrideUIToolkitEvents)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x72ef0f0;
+  constexpr static std::size_t addrs = 0x72d6374;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -152,7 +152,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::UIToolkitInteroperabilityBridge_EventHandlerTypes (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)()>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::get_handlerTypes)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x72ef1a4;
+  constexpr static std::size_t addrs = 0x72d6428;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -166,7 +166,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)(
     ::UnityEngine::UIElements::UIToolkitInteroperabilityBridge_EventHandlerTypes)>(&::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::set_handlerTypes)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x72ef1ac;
+  constexpr static std::size_t addrs = 0x72d6430;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -181,7 +181,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)()>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::get_worldPickingLayers)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x72ef1fc;
+  constexpr static std::size_t addrs = 0x72d6480;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -195,7 +195,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)(int32_t)>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::set_worldPickingLayers)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x72ef204;
+  constexpr static std::size_t addrs = 0x72d6488;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -209,7 +209,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<float_t (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)()>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::get_worldPickingMaxDistance)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x72ef20c;
+  constexpr static std::size_t addrs = 0x72d6490;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -223,7 +223,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)(float_t)>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::set_worldPickingMaxDistance)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x72ef214;
+  constexpr static std::size_t addrs = 0x72d6498;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -237,7 +237,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)()>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::get_createDefaultPanelComponents)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x72ef21c;
+  constexpr static std::size_t addrs = 0x72d64a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -251,7 +251,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)(bool)>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::set_createDefaultPanelComponents)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x72ef224;
+  constexpr static std::size_t addrs = 0x72d64a8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -266,7 +266,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)()>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::get_shouldTrackPanels)> {
   constexpr static std::size_t size = 0x30;
-  constexpr static std::size_t addrs = 0x72ef22c;
+  constexpr static std::size_t addrs = 0x72d64b0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -280,7 +280,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)()>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::StartTrackingUIToolkitPanels)> {
   constexpr static std::size_t size = 0x1c4;
-  constexpr static std::size_t addrs = 0x72ef25c;
+  constexpr static std::size_t addrs = 0x72d64e0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -294,7 +294,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)(::UnityEngine::UIElements::BaseRuntimePanel*)>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::StartTrackingPanel)> {
   constexpr static std::size_t size = 0x70;
-  constexpr static std::size_t addrs = 0x72ef420;
+  constexpr static std::size_t addrs = 0x72d66a4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitInteroperabilityBridge*>(),
@@ -308,7 +308,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)()>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::StopTrackingUIToolkitPanels)> {
   constexpr static std::size_t size = 0x1c4;
-  constexpr static std::size_t addrs = 0x72ef490;
+  constexpr static std::size_t addrs = 0x72d6714;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -322,7 +322,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)(::UnityEngine::UIElements::BaseRuntimePanel*)>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::UpdatePanelGameObject)> {
   constexpr static std::size_t size = 0x30;
-  constexpr static std::size_t addrs = 0x72ef7c4;
+  constexpr static std::size_t addrs = 0x72d6a48;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitInteroperabilityBridge*>(),
@@ -336,7 +336,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)(::UnityEngine::UIElements::BaseRuntimePanel*)>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::CreatePanelGameObject)> {
   constexpr static std::size_t size = 0x31c;
-  constexpr static std::size_t addrs = 0x72ef7f4;
+  constexpr static std::size_t addrs = 0x72d6a78;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitInteroperabilityBridge*>(),
@@ -350,7 +350,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)(::UnityEngine::UIElements::BaseRuntimePanel*)>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::DestroyPanelGameObject)> {
   constexpr static std::size_t size = 0x10c;
-  constexpr static std::size_t addrs = 0x72ef654;
+  constexpr static std::size_t addrs = 0x72d68d8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitInteroperabilityBridge*>(),
@@ -364,7 +364,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)()>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::CreateWorldSpacePanelGameObject)> {
   constexpr static std::size_t size = 0x1d0;
-  constexpr static std::size_t addrs = 0x72efb14;
+  constexpr static std::size_t addrs = 0x72d6d98;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -378,7 +378,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)()>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::DestroyWorldSpacePanelGameObject)> {
   constexpr static std::size_t size = 0x64;
-  constexpr static std::size_t addrs = 0x72ef760;
+  constexpr static std::size_t addrs = 0x72d69e4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -391,7 +391,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)()>(&::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::Start)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x72efe58;
+  constexpr static std::size_t addrs = 0x72d70dc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitInteroperabilityBridge*>(), { "Start", {}, {} })));
@@ -403,7 +403,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)()>(&::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::OnEnable)> {
   constexpr static std::size_t size = 0x214;
-  constexpr static std::size_t addrs = 0x72efe64;
+  constexpr static std::size_t addrs = 0x72d70e8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitInteroperabilityBridge*>(), { "OnEnable", {}, {} })));
@@ -416,7 +416,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)()>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::OnDisable)> {
   constexpr static std::size_t size = 0x15c;
-  constexpr static std::size_t addrs = 0x72f020c;
+  constexpr static std::size_t addrs = 0x72d7490;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitInteroperabilityBridge*>(), { "OnDisable", {}, {} })));
@@ -428,7 +428,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)()>(&::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::Update)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x72f0368;
+  constexpr static std::size_t addrs = 0x72d75ec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitInteroperabilityBridge*>(), { "Update", {}, {} })));
@@ -441,7 +441,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)(::UnityEngine::UIElements::PanelInputConfiguration*)>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::Apply)> {
   constexpr static std::size_t size = 0x194;
-  constexpr static std::size_t addrs = 0x72f0078;
+  constexpr static std::size_t addrs = 0x72d72fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitInteroperabilityBridge*>(),
@@ -455,7 +455,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)()>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::ApplyOverrideUIToolkitEvents)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x72ef0f8;
+  constexpr static std::size_t addrs = 0x72d637c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -469,7 +469,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)()>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::ApplyCameraProperties)> {
   constexpr static std::size_t size = 0x174;
-  constexpr static std::size_t addrs = 0x72efce4;
+  constexpr static std::size_t addrs = 0x72d6f68;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -483,7 +483,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)()>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::ApplyOtherProperties)> {
   constexpr static std::size_t size = 0x48;
-  constexpr static std::size_t addrs = 0x72ef1b4;
+  constexpr static std::size_t addrs = 0x72d6438;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -497,7 +497,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)()>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::UpdatePanelTracking)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x72f0680;
+  constexpr static std::size_t addrs = 0x72d7904;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -511,7 +511,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)()>(
     &::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::UpdatePanelGameObjects)> {
   constexpr static std::size_t size = 0x314;
-  constexpr static std::size_t addrs = 0x72f036c;
+  constexpr static std::size_t addrs = 0x72d75f0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -524,7 +524,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::*)()>(&::UnityEngine::UIElements::UIToolkitInteroperabilityBridge::_ctor)> {
   constexpr static std::size_t size = 0x1dc;
-  constexpr static std::size_t addrs = 0x72f06a8;
+  constexpr static std::size_t addrs = 0x72d792c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UIToolkitInteroperabilityBridge*>(), { ".ctor", {}, {} })));

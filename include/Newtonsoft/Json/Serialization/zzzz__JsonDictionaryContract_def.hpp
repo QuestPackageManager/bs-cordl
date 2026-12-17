@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Serialization/JsonDictionaryContract.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/Serialization/zzzz__JsonContainerContract_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(JsonDictionaryContract)
 namespace Newtonsoft::Json::Serialization {
 class JsonContract;
@@ -118,11 +118,11 @@ public:
                       put = __cordl_internal_set__parameterizedCreator)) ::Newtonsoft::Json::Serialization::ObjectConstructor_1<::System::Object*>* _parameterizedCreator;
 
   /// [NullableContext(1)]
-  /// @brief Method CreateTemporaryDictionary, addr 0x6199468, size 0x26c, virtual false, abstract: false, final false
+  /// @brief Method CreateTemporaryDictionary, addr 0x61806d4, size 0x26c, virtual false, abstract: false, final false
   inline ::System::Collections::IDictionary* CreateTemporaryDictionary();
 
   /// [NullableContext(1)]
-  /// @brief Method CreateWrapper, addr 0x61991d0, size 0x298, virtual false, abstract: false, final false
+  /// @brief Method CreateWrapper, addr 0x618043c, size 0x298, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Utilities::IWrappedDictionary* CreateWrapper(::System::Object* dictionary);
 
   /// @brief [NullableContext(1)]
@@ -207,55 +207,55 @@ public:
   constexpr void __cordl_internal_set__parameterizedCreator(::Newtonsoft::Json::Serialization::ObjectConstructor_1<::System::Object*>* value);
 
   /// [NullableContext(1)]
-  /// @brief Method .ctor, addr 0x6191d5c, size 0x9ac, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6178fc8, size 0x9ac, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* underlyingType);
 
   /// [CompilerGenerated]
-  /// @brief Method get_DictionaryKeyResolver, addr 0x619902c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DictionaryKeyResolver, addr 0x6180298, size 0x8, virtual false, abstract: false, final false
   inline ::System::Func_2<::StringW, ::StringW>* get_DictionaryKeyResolver();
 
   /// [CompilerGenerated]
-  /// @brief Method get_DictionaryKeyType, addr 0x619903c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DictionaryKeyType, addr 0x61802a8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* get_DictionaryKeyType();
 
   /// [CompilerGenerated]
-  /// @brief Method get_DictionaryValueType, addr 0x6199044, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DictionaryValueType, addr 0x61802b0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* get_DictionaryValueType();
 
   /// [CompilerGenerated]
-  /// @brief Method get_HasParameterizedCreator, addr 0x619913c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_HasParameterizedCreator, addr 0x61803a8, size 0x8, virtual false, abstract: false, final false
   inline bool get_HasParameterizedCreator();
 
-  /// @brief Method get_HasParameterizedCreatorInternal, addr 0x619914c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method get_HasParameterizedCreatorInternal, addr 0x61803b8, size 0x84, virtual false, abstract: false, final false
   inline bool get_HasParameterizedCreatorInternal();
 
   /// [CompilerGenerated]
-  /// @brief Method get_KeyContract, addr 0x619904c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_KeyContract, addr 0x61802b8, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Serialization::JsonContract* get_KeyContract();
 
-  /// @brief Method get_OverrideCreator, addr 0x619912c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_OverrideCreator, addr 0x6180398, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Serialization::ObjectConstructor_1<::System::Object*>* get_OverrideCreator();
 
-  /// @brief Method get_ParameterizedCreator, addr 0x6199064, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method get_ParameterizedCreator, addr 0x61802d0, size 0xc8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Serialization::ObjectConstructor_1<::System::Object*>* get_ParameterizedCreator();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ShouldCreateWrapper, addr 0x619905c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ShouldCreateWrapper, addr 0x61802c8, size 0x8, virtual false, abstract: false, final false
   inline bool get_ShouldCreateWrapper();
 
   /// [CompilerGenerated]
-  /// @brief Method set_DictionaryKeyResolver, addr 0x6199034, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_DictionaryKeyResolver, addr 0x61802a0, size 0x8, virtual false, abstract: false, final false
   inline void set_DictionaryKeyResolver(/* [Nullable(new[] { 2, 1, 1 })] */ ::System::Func_2<::StringW, ::StringW>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_HasParameterizedCreator, addr 0x6199144, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_HasParameterizedCreator, addr 0x61803b0, size 0x8, virtual false, abstract: false, final false
   inline void set_HasParameterizedCreator(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_KeyContract, addr 0x6199054, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_KeyContract, addr 0x61802c0, size 0x8, virtual false, abstract: false, final false
   inline void set_KeyContract(::Newtonsoft::Json::Serialization::JsonContract* value);
 
-  /// @brief Method set_OverrideCreator, addr 0x6199134, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_OverrideCreator, addr 0x61803a0, size 0x8, virtual false, abstract: false, final false
   inline void set_OverrideCreator(/* [Nullable(new[] { 2, 1 })] */ ::Newtonsoft::Json::Serialization::ObjectConstructor_1<::System::Object*>* value);
 
 protected:
@@ -273,7 +273,7 @@ public:
   JsonDictionaryContract(JsonDictionaryContract const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13752 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13750 };
 
   /// [Nullable(new[] { 2, 1, 1 })]
   /// [CompilerGenerated]

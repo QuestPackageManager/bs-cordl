@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/Internal/GBufferPass.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -10,7 +10,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__FilteringSettings_def.hpp"
 #include "UnityEngine/Rendering/zzzz__RenderStateBlock_def.hpp"
 #include "UnityEngine/Rendering/zzzz__ShaderTagId_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(GBufferPass)
 namespace UnityEngine::Rendering::RenderGraphModule {
@@ -131,7 +131,7 @@ public:
 
   constexpr void __cordl_internal_set_screenSpaceIrradianceHdl(::UnityEngine::Rendering::RenderGraphModule::TextureHandle value);
 
-  /// @brief Method .ctor, addr 0x6d70290, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d57508, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -149,7 +149,7 @@ public:
   GBufferPass_PassData(GBufferPass_PassData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13352 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13350 };
 
   /// @brief Field deferredLights, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Rendering::Universal::Internal::DeferredLights* ___deferredLights;
@@ -195,10 +195,10 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::Internal::GBufferPass___c* New_ctor();
 
-  /// @brief Method <Render>b__18_0, addr 0x6d702ec, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method <Render>b__18_0, addr 0x6d57564, size 0xa8, virtual false, abstract: false, final false
   inline void _Render_b__18_0(::UnityEngine::Rendering::Universal::Internal::GBufferPass_PassData* data, ::UnityEngine::Rendering::RenderGraphModule::RasterGraphContext context);
 
-  /// @brief Method .ctor, addr 0x6d702e8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d57560, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Rendering::Universal::Internal::GBufferPass___c* getStaticF___9();
@@ -227,7 +227,7 @@ public:
   GBufferPass___c(GBufferPass___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13353 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13351 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -285,14 +285,14 @@ public:
   /// @brief Field s_ShaderTagValues, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_ShaderTagValues, put = setStaticF_s_ShaderTagValues)) ::ArrayW<::UnityEngine::Rendering::ShaderTagId> s_ShaderTagValues;
 
-  /// @brief Method Dispose, addr 0x6d6f034, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x6d562ac, size 0x14, virtual false, abstract: false, final false
   inline void Dispose();
 
-  /// @brief Method ExecutePass, addr 0x6d6f048, size 0x278, virtual false, abstract: false, final false
+  /// @brief Method ExecutePass, addr 0x6d562c0, size 0x278, virtual false, abstract: false, final false
   static inline void ExecutePass(::UnityEngine::Rendering::RasterCommandBuffer* cmd, ::UnityEngine::Rendering::Universal::Internal::GBufferPass_PassData* data,
                                  ::UnityEngine::Rendering::RendererList rendererList, ::UnityEngine::Rendering::RendererList errorRendererList);
 
-  /// @brief Method InitRendererLists, addr 0x6d6f2c0, size 0x368, virtual false, abstract: false, final false
+  /// @brief Method InitRendererLists, addr 0x6d56538, size 0x368, virtual false, abstract: false, final false
   inline void InitRendererLists(::by_ref<::UnityEngine::Rendering::Universal::Internal::GBufferPass_PassData*> passData, ::UnityEngine::Rendering::ScriptableRenderContext context,
                                 ::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph, ::UnityEngine::Rendering::Universal::UniversalRenderingData* renderingData,
                                 ::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData, ::UnityEngine::Rendering::Universal::UniversalLightData* lightData, bool useRenderGraph,
@@ -303,7 +303,7 @@ public:
                                                                                      ::UnityEngine::Rendering::StencilState stencilState, int32_t stencilReference,
                                                                                      ::UnityEngine::Rendering::Universal::Internal::DeferredLights* deferredLights);
 
-  /// @brief Method Render, addr 0x6d6f628, size 0xa8c, virtual false, abstract: false, final false
+  /// @brief Method Render, addr 0x6d568a0, size 0xa8c, virtual false, abstract: false, final false
   inline void Render(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph, ::UnityEngine::Rendering::ContextContainer* frameData,
                      ::UnityEngine::Rendering::RenderGraphModule::TextureHandle cameraColor, ::UnityEngine::Rendering::RenderGraphModule::TextureHandle cameraDepth, bool setGlobalTextures,
                      uint32_t batchLayerMask);
@@ -326,7 +326,7 @@ public:
 
   constexpr void __cordl_internal_set_m_RenderStateBlock(::UnityEngine::Rendering::RenderStateBlock value);
 
-  /// @brief Method .ctor, addr 0x6d6eb74, size 0x4c0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d55dec, size 0x4c0, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::Universal::RenderPassEvent evt, ::UnityEngine::Rendering::RenderQueueRange renderQueueRange, ::UnityEngine::LayerMask layerMask,
                     ::UnityEngine::Rendering::StencilState stencilState, int32_t stencilReference, ::UnityEngine::Rendering::Universal::Internal::DeferredLights* deferredLights);
 
@@ -385,7 +385,7 @@ public:
   GBufferPass(GBufferPass const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13354 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13352 };
 
   /// @brief Field m_DeferredLights, offset: 0x60, size: 0x8, def value: None
   ::UnityEngine::Rendering::Universal::Internal::DeferredLights* ___m_DeferredLights;

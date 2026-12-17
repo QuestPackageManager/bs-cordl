@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/UpaException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Exception_def.hpp"
@@ -46,13 +46,13 @@ public:
 
   constexpr void __cordl_internal_set_particle2(::System::Object* value);
 
-  /// @brief Method .ctor, addr 0x6782488, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6769700, size 0x70, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* particle1, ::System::Object* particle2);
 
-  /// @brief Method get_Particle1, addr 0x67824f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Particle1, addr 0x6769770, size 0x8, virtual false, abstract: false, final false
   inline ::System::Object* get_Particle1();
 
-  /// @brief Method get_Particle2, addr 0x6782500, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Particle2, addr 0x6769778, size 0x8, virtual false, abstract: false, final false
   inline ::System::Object* get_Particle2();
 
 protected:
@@ -70,7 +70,7 @@ public:
   UpaException(UpaException const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11557 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11555 };
 
   /// @brief Field particle1, offset: 0x90, size: 0x8, def value: None
   ::System::Object* ___particle1;

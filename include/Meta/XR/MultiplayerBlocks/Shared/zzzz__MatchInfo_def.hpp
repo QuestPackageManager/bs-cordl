@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/MultiplayerBlocks/Shared/MatchInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(MatchInfo)
 // Forward declare root types
@@ -20,7 +20,7 @@ namespace Meta::XR::MultiplayerBlocks::Shared {
 struct CORDL_TYPE MatchInfo {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x5ec8e08, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5eb0074, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW roomId, ::StringW roomPassword, ::StringW extra);
 
   // Ctor Parameters []
@@ -32,7 +32,7 @@ public:
   constexpr MatchInfo(::StringW RoomId, ::StringW RoomPassword, ::StringW Extra) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21676 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21590 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };

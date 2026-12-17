@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "System/Text/RegularExpressions/RegexCode.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Text/RegularExpressions/zzzz__RegexPrefix_def.hpp"
 #include "System/zzzz__Nullable_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RegexCode)
 namespace System::Collections::Generic {
@@ -70,7 +70,7 @@ public:
                                                                         ::System::Collections::Hashtable* caps, int32_t capsize, ::System::Text::RegularExpressions::RegexBoyerMoore* bmPrefix,
                                                                         ::System::Nullable_1<::System::Text::RegularExpressions::RegexPrefix> fcPrefix, int32_t anchors, bool rightToLeft);
 
-  /// @brief Method OpcodeBacktracks, addr 0x67ef348, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method OpcodeBacktracks, addr 0x67d65c0, size 0x18, virtual false, abstract: false, final false
   static inline bool OpcodeBacktracks(int32_t Op);
 
   constexpr int32_t const& __cordl_internal_get_Anchors() const;
@@ -127,7 +127,7 @@ public:
 
   constexpr void __cordl_internal_set_TrackCount(int32_t value);
 
-  /// @brief Method .ctor, addr 0x67ef278, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67d64f0, size 0xd0, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<int32_t> codes, ::System::Collections::Generic::List_1<::StringW>* stringlist, int32_t trackcount, ::System::Collections::Hashtable* caps, int32_t capsize,
                     ::System::Text::RegularExpressions::RegexBoyerMoore* bmPrefix, ::System::Nullable_1<::System::Text::RegularExpressions::RegexPrefix> fcPrefix, int32_t anchors, bool rightToLeft);
 
@@ -290,7 +290,7 @@ public:
   static constexpr int32_t Testref{ static_cast<int32_t>(0x25) };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12054 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12052 };
 
   /// @brief Field Codes, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<int32_t> ___Codes;

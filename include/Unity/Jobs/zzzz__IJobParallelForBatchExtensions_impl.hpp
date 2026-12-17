@@ -83,7 +83,7 @@ template <typename T>
 inline void Unity::Jobs::IJobParallelForBatchExtensions::EarlyJobInit() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Jobs::IJobParallelForBatchExtensions*>(), { "EarlyJobInit", { ::i2c::class_of<T>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method);
 }
 template <typename T>
@@ -91,7 +91,7 @@ template <typename T>
 inline ::System::IntPtr Unity::Jobs::IJobParallelForBatchExtensions::GetReflectionData() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Jobs::IJobParallelForBatchExtensions*>(), { "GetReflectionData", { ::i2c::class_of<T>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::System::IntPtr>(nullptr, ___internal_method);
 }
 template <typename T>
@@ -101,7 +101,7 @@ inline ::Unity::Jobs::JobHandle Unity::Jobs::IJobParallelForBatchExtensions::Sch
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::Unity::Jobs::IJobParallelForBatchExtensions*>(),
                           { "Schedule", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<::Unity::Jobs::JobHandle>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::Unity::Jobs::JobHandle>(nullptr, ___internal_method, jobData, arrayLength, indicesPerJobCount, dependsOn);
 }
 template <typename T>
@@ -112,7 +112,7 @@ inline ::Unity::Jobs::JobHandle Unity::Jobs::IJobParallelForBatchExtensions::Sch
       (::i2c::find_method(
           ::i2c::class_of<::Unity::Jobs::IJobParallelForBatchExtensions*>(),
           { "ScheduleByRef", { ::i2c::class_of<T>() }, { ::i2c::type_of<::by_ref<T>>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<::Unity::Jobs::JobHandle>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::Unity::Jobs::JobHandle>(nullptr, ___internal_method, jobData, arrayLength, indicesPerJobCount, dependsOn);
 }
 template <typename T>
@@ -123,7 +123,7 @@ inline ::Unity::Jobs::JobHandle Unity::Jobs::IJobParallelForBatchExtensions::Sch
                    (::i2c::find_method(
                        ::i2c::class_of<::Unity::Jobs::IJobParallelForBatchExtensions*>(),
                        { "ScheduleParallel", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<::Unity::Jobs::JobHandle>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::Unity::Jobs::JobHandle>(nullptr, ___internal_method, jobData, arrayLength, indicesPerJobCount, dependsOn);
 }
 template <typename T>
@@ -135,7 +135,7 @@ inline ::Unity::Jobs::JobHandle Unity::Jobs::IJobParallelForBatchExtensions::Sch
       (::i2c::find_method(
           ::i2c::class_of<::Unity::Jobs::IJobParallelForBatchExtensions*>(),
           { "ScheduleParallelByRef", { ::i2c::class_of<T>() }, { ::i2c::type_of<::by_ref<T>>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<::Unity::Jobs::JobHandle>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::Unity::Jobs::JobHandle>(nullptr, ___internal_method, jobData, arrayLength, indicesPerJobCount, dependsOn);
 }
 template <typename T>
@@ -145,7 +145,7 @@ inline ::Unity::Jobs::JobHandle Unity::Jobs::IJobParallelForBatchExtensions::Sch
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::Unity::Jobs::IJobParallelForBatchExtensions*>(),
                           { "ScheduleBatch", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<::Unity::Jobs::JobHandle>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::Unity::Jobs::JobHandle>(nullptr, ___internal_method, jobData, arrayLength, indicesPerJobCount, dependsOn);
 }
 template <typename T>
@@ -157,7 +157,7 @@ inline ::Unity::Jobs::JobHandle Unity::Jobs::IJobParallelForBatchExtensions::Sch
       (::i2c::find_method(
           ::i2c::class_of<::Unity::Jobs::IJobParallelForBatchExtensions*>(),
           { "ScheduleBatchByRef", { ::i2c::class_of<T>() }, { ::i2c::type_of<::by_ref<T>>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<::Unity::Jobs::JobHandle>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::Unity::Jobs::JobHandle>(nullptr, ___internal_method, jobData, arrayLength, indicesPerJobCount, dependsOn);
 }
 template <typename T>
@@ -166,7 +166,7 @@ inline void Unity::Jobs::IJobParallelForBatchExtensions::Run(T jobData, int32_t 
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Jobs::IJobParallelForBatchExtensions*>(),
                                                            { "Run", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, jobData, arrayLength, indicesPerJobCount);
 }
 template <typename T>
@@ -175,7 +175,7 @@ inline void Unity::Jobs::IJobParallelForBatchExtensions::RunByRef(::by_ref<T> jo
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Jobs::IJobParallelForBatchExtensions*>(),
                                                            { "RunByRef", { ::i2c::class_of<T>() }, { ::i2c::type_of<::by_ref<T>>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, jobData, arrayLength, indicesPerJobCount);
 }
 template <typename T>
@@ -183,7 +183,7 @@ template <typename T>
 inline void Unity::Jobs::IJobParallelForBatchExtensions::RunBatch(T jobData, int32_t arrayLength) {
   static auto* ___internal_method_base = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Jobs::IJobParallelForBatchExtensions*>(),
                                                                                               { "RunBatch", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, jobData, arrayLength);
 }
 template <typename T>
@@ -192,7 +192,7 @@ inline void Unity::Jobs::IJobParallelForBatchExtensions::RunBatchByRef(::by_ref<
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Jobs::IJobParallelForBatchExtensions*>(),
                                                            { "RunBatchByRef", { ::i2c::class_of<T>() }, { ::i2c::type_of<::by_ref<T>>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, jobData, arrayLength);
 }
 // Ctor Parameters []

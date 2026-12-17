@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Unity/Properties/Internal/RectIntPropertyBag.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Properties/zzzz__ContainerPropertyBag_1_def.hpp"
 #include "Unity/Properties/zzzz__Property_2_def.hpp"
 #include "UnityEngine/zzzz__RectInt_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RectIntPropertyBag)
 namespace Unity::Properties::Internal {
@@ -62,21 +62,21 @@ public:
 
   __declspec(property(get = get_Name)) ::StringW Name;
 
-  /// @brief Method GetValue, addr 0x70507ec, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x7037a70, size 0x58, virtual true, abstract: false, final false
   inline int32_t GetValue(::by_ref<::UnityEngine::RectInt> container);
 
   static inline ::Unity::Properties::Internal::RectIntPropertyBag_XProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7050844, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x7037ac8, size 0x64, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::RectInt> container, int32_t value);
 
-  /// @brief Method .ctor, addr 0x70506b0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7037934, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x70507e4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x7037a68, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x70507a0, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x7037a24, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
 protected:
@@ -94,7 +94,7 @@ public:
   RectIntPropertyBag_XProperty(RectIntPropertyBag_XProperty const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20888 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20886 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -113,21 +113,21 @@ public:
 
   __declspec(property(get = get_Name)) ::StringW Name;
 
-  /// @brief Method GetValue, addr 0x70508f4, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x7037b78, size 0x58, virtual true, abstract: false, final false
   inline int32_t GetValue(::by_ref<::UnityEngine::RectInt> container);
 
   static inline ::Unity::Properties::Internal::RectIntPropertyBag_YProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x705094c, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x7037bd0, size 0x64, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::RectInt> container, int32_t value);
 
-  /// @brief Method .ctor, addr 0x70506ec, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7037970, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x70508ec, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x7037b70, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x70508a8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x7037b2c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
 protected:
@@ -145,7 +145,7 @@ public:
   RectIntPropertyBag_YProperty(RectIntPropertyBag_YProperty const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20889 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20887 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -164,21 +164,21 @@ public:
 
   __declspec(property(get = get_Name)) ::StringW Name;
 
-  /// @brief Method GetValue, addr 0x70509fc, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x7037c80, size 0x58, virtual true, abstract: false, final false
   inline int32_t GetValue(::by_ref<::UnityEngine::RectInt> container);
 
   static inline ::Unity::Properties::Internal::RectIntPropertyBag_WidthProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7050a54, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x7037cd8, size 0x64, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::RectInt> container, int32_t value);
 
-  /// @brief Method .ctor, addr 0x7050728, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70379ac, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x70509f4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x7037c78, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x70509b0, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x7037c34, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
 protected:
@@ -196,7 +196,7 @@ public:
   RectIntPropertyBag_WidthProperty(RectIntPropertyBag_WidthProperty const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20890 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20888 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -215,21 +215,21 @@ public:
 
   __declspec(property(get = get_Name)) ::StringW Name;
 
-  /// @brief Method GetValue, addr 0x7050b04, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x7037d88, size 0x58, virtual true, abstract: false, final false
   inline int32_t GetValue(::by_ref<::UnityEngine::RectInt> container);
 
   static inline ::Unity::Properties::Internal::RectIntPropertyBag_HeightProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7050b5c, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x7037de0, size 0x64, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::RectInt> container, int32_t value);
 
-  /// @brief Method .ctor, addr 0x7050764, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70379e8, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsReadOnly, addr 0x7050afc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x7037d80, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_Name, addr 0x7050ab8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x7037d3c, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
 protected:
@@ -247,7 +247,7 @@ public:
   RectIntPropertyBag_HeightProperty(RectIntPropertyBag_HeightProperty const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20891 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20889 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -272,7 +272,7 @@ public:
 
   static inline ::Unity::Properties::Internal::RectIntPropertyBag* New_ctor();
 
-  /// @brief Method .ctor, addr 0x704f0d8, size 0x208, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x703635c, size 0x208, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -290,7 +290,7 @@ public:
   RectIntPropertyBag(RectIntPropertyBag const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20892 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20890 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

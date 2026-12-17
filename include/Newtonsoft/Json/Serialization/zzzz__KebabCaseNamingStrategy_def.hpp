@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Serialization/KebabCaseNamingStrategy.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/Serialization/zzzz__NamingStrategy_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(KebabCaseNamingStrategy)
 // Forward declare root types
 namespace Newtonsoft::Json::Serialization {
@@ -27,16 +27,16 @@ public:
   static inline ::Newtonsoft::Json::Serialization::KebabCaseNamingStrategy* New_ctor(bool processDictionaryKeys, bool overrideSpecifiedNames, bool processExtensionDataNames);
 
   /// [NullableContext(1)]
-  /// @brief Method ResolvePropertyName, addr 0x61afff0, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method ResolvePropertyName, addr 0x619725c, size 0xc, virtual true, abstract: false, final false
   inline ::StringW ResolvePropertyName(::StringW name);
 
-  /// @brief Method .ctor, addr 0x61affec, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6197258, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x61affcc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6197238, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(bool processDictionaryKeys, bool overrideSpecifiedNames);
 
-  /// @brief Method .ctor, addr 0x61affdc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6197248, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(bool processDictionaryKeys, bool overrideSpecifiedNames, bool processExtensionDataNames);
 
 protected:
@@ -54,7 +54,7 @@ public:
   KebabCaseNamingStrategy(KebabCaseNamingStrategy const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13774 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13772 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

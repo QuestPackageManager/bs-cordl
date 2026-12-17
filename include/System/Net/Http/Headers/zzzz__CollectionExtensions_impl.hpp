@@ -11,7 +11,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::System::Collections::Generic::List_1<::System::Net::Http::Headers::NameValueHeaderValue*>*, ::StringW, ::StringW)>(
     &::System::Net::Http::Headers::CollectionExtensions::SetValue)> {
   constexpr static std::size_t size = 0x1d8;
-  constexpr static std::size_t addrs = 0x653e1f0;
+  constexpr static std::size_t addrs = 0x6525468;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -30,7 +30,7 @@ inline bool System::Net::Http::Headers::CollectionExtensions::SequenceEqual(::Sy
                                               { "SequenceEqual",
                                                 { ::i2c::class_of<TSource>() },
                                                 { ::i2c::type_of<::System::Collections::Generic::List_1<TSource>*>(), ::i2c::type_of<::System::Collections::Generic::List_1<TSource>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSource>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, first, second);
 }
 inline void System::Net::Http::Headers::CollectionExtensions::SetValue(::System::Collections::Generic::List_1<::System::Net::Http::Headers::NameValueHeaderValue*>* parameters, ::StringW key,
@@ -47,7 +47,7 @@ template <typename T> inline ::StringW System::Net::Http::Headers::CollectionExt
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Net::Http::Headers::CollectionExtensions*>(),
                                                            { "ToString", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Collections::Generic::List_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::StringW>(nullptr, ___internal_method, list);
 }
 template <typename T> inline void System::Net::Http::Headers::CollectionExtensions::ToStringBuilder(::System::Collections::Generic::List_1<T>* list, ::System::Text::StringBuilder* sb) {
@@ -55,7 +55,7 @@ template <typename T> inline void System::Net::Http::Headers::CollectionExtensio
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::System::Net::Http::Headers::CollectionExtensions*>(),
                           { "ToStringBuilder", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Collections::Generic::List_1<T>*>(), ::i2c::type_of<::System::Text::StringBuilder*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, list, sb);
 }
 // Ctor Parameters []

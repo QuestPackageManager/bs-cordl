@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "JetBrains/Annotations/BaseTypeRequiredAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
@@ -38,15 +38,15 @@ public:
 
   constexpr void __cordl_internal_set__BaseType_k__BackingField(::System::Type* value);
 
-  /// @brief Method .ctor, addr 0x7318dac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7300034, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(/* [NotNull] */ ::System::Type* baseType);
 
   /// [CompilerGenerated]
-  /// @brief Method get_BaseType, addr 0x7318db4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BaseType, addr 0x730003c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* get_BaseType();
 
   /// [CompilerGenerated]
-  /// @brief Method set_BaseType, addr 0x7318dbc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_BaseType, addr 0x7300044, size 0x8, virtual false, abstract: false, final false
   inline void set_BaseType(::System::Type* value);
 
 protected:
@@ -64,7 +64,7 @@ public:
   BaseTypeRequiredAttribute(BaseTypeRequiredAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23495 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23411 };
 
   /// [CompilerGenerated]
   /// @brief Field <BaseType>k__BackingField, offset: 0x10, size: 0x8, def value: None

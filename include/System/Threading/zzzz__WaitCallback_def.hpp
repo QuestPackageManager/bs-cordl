@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Threading/WaitCallback.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
@@ -26,12 +26,12 @@ namespace System::Threading {
 class CORDL_TYPE WaitCallback : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method Invoke, addr 0x610ae44, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x60f20b0, size 0x14, virtual true, abstract: false, final false
   inline void Invoke(::System::Object* state);
 
   static inline ::System::Threading::WaitCallback* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x610ad00, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60f1f6c, size 0x144, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:

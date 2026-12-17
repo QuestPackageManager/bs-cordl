@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/VFX/Utility/VFXAudioSpectrumBinder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/VFX/Utility/zzzz__VFXBinderBase_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
 #include "UnityEngine/zzzz__FFTWindow_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -78,7 +78,7 @@ public:
   static ::UnityEngine::VFX::Utility::VFXAudioSpectrumBinder_AudioSourceMode const AudioSource;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20311 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20309 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -136,18 +136,18 @@ public:
   /// @brief Field m_TextureProperty, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get_m_TextureProperty, put = __cordl_internal_set_m_TextureProperty)) ::UnityEngine::VFX::Utility::ExposedProperty* m_TextureProperty;
 
-  /// @brief Method IsValid, addr 0x6e5d6b8, size 0xe0, virtual true, abstract: false, final false
+  /// @brief Method IsValid, addr 0x6e44930, size 0xe0, virtual true, abstract: false, final false
   inline bool IsValid(::UnityEngine::VFX::VisualEffect* component);
 
   static inline ::UnityEngine::VFX::Utility::VFXAudioSpectrumBinder* New_ctor();
 
-  /// @brief Method ToString, addr 0x6e5da8c, size 0xd0, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6e44d04, size 0xd0, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method UpdateBinding, addr 0x6e5da18, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method UpdateBinding, addr 0x6e44c90, size 0x74, virtual true, abstract: false, final false
   inline void UpdateBinding(::UnityEngine::VFX::VisualEffect* component);
 
-  /// @brief Method UpdateTexture, addr 0x6e5d798, size 0x280, virtual false, abstract: false, final false
+  /// @brief Method UpdateTexture, addr 0x6e44a10, size 0x280, virtual false, abstract: false, final false
   inline void UpdateTexture();
 
   constexpr ::UnityW<::UnityEngine::AudioSource> const& __cordl_internal_get_AudioSource() const;
@@ -204,19 +204,19 @@ public:
 
   constexpr void __cordl_internal_set_m_TextureProperty(::UnityEngine::VFX::Utility::ExposedProperty* value);
 
-  /// @brief Method .ctor, addr 0x6e5db5c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e44dd4, size 0x88, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_CountProperty, addr 0x6e5d650, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_CountProperty, addr 0x6e448c8, size 0x18, virtual false, abstract: false, final false
   inline ::StringW get_CountProperty();
 
-  /// @brief Method get_TextureProperty, addr 0x6e5d684, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_TextureProperty, addr 0x6e448fc, size 0x18, virtual false, abstract: false, final false
   inline ::StringW get_TextureProperty();
 
-  /// @brief Method set_CountProperty, addr 0x6e5d668, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_CountProperty, addr 0x6e448e0, size 0x1c, virtual false, abstract: false, final false
   inline void set_CountProperty(::StringW value);
 
-  /// @brief Method set_TextureProperty, addr 0x6e5d69c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_TextureProperty, addr 0x6e44914, size 0x1c, virtual false, abstract: false, final false
   inline void set_TextureProperty(::StringW value);
 
 protected:
@@ -234,7 +234,7 @@ public:
   VFXAudioSpectrumBinder(VFXAudioSpectrumBinder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20312 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20310 };
 
   /// [VFXPropertyBinding(new[] { "System.UInt32" })]
   /// [SerializeField]

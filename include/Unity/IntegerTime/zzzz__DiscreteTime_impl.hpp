@@ -11,7 +11,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Unity::IntegerTime::DiscreteTime::*)(float_t)>(&::Unity::IntegerTime::DiscreteTime::_ctor)> {
   constexpr static std::size_t size = 0xf4;
-  constexpr static std::size_t addrs = 0x6eebd18;
+  constexpr static std::size_t addrs = 0x6ed2f90;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::IntegerTime::DiscreteTime>(), { ".ctor", {}, { ::i2c::type_of<float_t>() } })));
@@ -23,7 +23,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Unity::IntegerTime::DiscreteTime::*)(double_t)>(&::Unity::IntegerTime::DiscreteTime::_ctor)> {
   constexpr static std::size_t size = 0xf0;
-  constexpr static std::size_t addrs = 0x6eebe0c;
+  constexpr static std::size_t addrs = 0x6ed3084;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::IntegerTime::DiscreteTime>(), { ".ctor", {}, { ::i2c::type_of<double_t>() } })));
@@ -35,7 +35,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Unity::IntegerTime::DiscreteTime::*)(int64_t, int32_t)>(&::Unity::IntegerTime::DiscreteTime::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6eebefc;
+  constexpr static std::size_t addrs = 0x6ed3174;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -48,7 +48,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::Unity::IntegerTime::DiscreteTime (*)(int64_t)>(&::Unity::IntegerTime::DiscreteTime::FromTicks)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6eebf04;
+  constexpr static std::size_t addrs = 0x6ed317c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::IntegerTime::DiscreteTime>(), { "FromTicks", {}, { ::i2c::type_of<int64_t>() } })));
@@ -60,7 +60,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<float_t (*)(::Unity::IntegerTime::DiscreteTime)>(&::Unity::IntegerTime::DiscreteTime::op_Explicit_float_t)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x6eebf08;
+  constexpr static std::size_t addrs = 0x6ed3180;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -73,7 +73,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<double_t (*)(::Unity::IntegerTime::DiscreteTime)>(&::Unity::IntegerTime::DiscreteTime::op_Explicit_double_t)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6eebf20;
+  constexpr static std::size_t addrs = 0x6ed3198;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -86,7 +86,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::Unity::IntegerTime::DiscreteTime, ::Unity::IntegerTime::DiscreteTime)>(&::Unity::IntegerTime::DiscreteTime::op_Inequality)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6eebf34;
+  constexpr static std::size_t addrs = 0x6ed31ac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -100,7 +100,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::Unity::IntegerTime::DiscreteTime, ::Unity::IntegerTime::DiscreteTime)>(&::Unity::IntegerTime::DiscreteTime::op_GreaterThan)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6eebf40;
+  constexpr static std::size_t addrs = 0x6ed31b8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -114,7 +114,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::Unity::IntegerTime::DiscreteTime, ::Unity::IntegerTime::DiscreteTime)>(&::Unity::IntegerTime::DiscreteTime::op_GreaterThanOrEqual)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6eebf4c;
+  constexpr static std::size_t addrs = 0x6ed31c4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -129,7 +129,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::Unity::IntegerTime::DiscreteTime (*)(::Unity::IntegerTime::DiscreteTime, ::Unity::IntegerTime::DiscreteTime)>(
     &::Unity::IntegerTime::DiscreteTime::op_Addition)> {
   constexpr static std::size_t size = 0x64;
-  constexpr static std::size_t addrs = 0x6eebf58;
+  constexpr static std::size_t addrs = 0x6ed31d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -144,7 +144,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::Unity::IntegerTime::DiscreteTime (*)(::Unity::IntegerTime::DiscreteTime, ::Unity::IntegerTime::DiscreteTime)>(
     &::Unity::IntegerTime::DiscreteTime::op_Subtraction)> {
   constexpr static std::size_t size = 0x64;
-  constexpr static std::size_t addrs = 0x6eebfbc;
+  constexpr static std::size_t addrs = 0x6ed3234;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -158,7 +158,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::Unity::IntegerTime::DiscreteTime::*)(::Unity::IntegerTime::DiscreteTime)>(&::Unity::IntegerTime::DiscreteTime::Equals)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x6eec020;
+  constexpr static std::size_t addrs = 0x6ed3298;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -171,7 +171,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::Unity::IntegerTime::DiscreteTime::*)(::System::Object*)>(&::Unity::IntegerTime::DiscreteTime::Equals)> {
   constexpr static std::size_t size = 0x9c;
-  constexpr static std::size_t addrs = 0x6eec030;
+  constexpr static std::size_t addrs = 0x6ed32a8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -184,7 +184,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::Unity::IntegerTime::DiscreteTime::*)()>(&::Unity::IntegerTime::DiscreteTime::GetHashCode)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6eec0cc;
+  constexpr static std::size_t addrs = 0x6ed3344;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -197,7 +197,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::Unity::IntegerTime::DiscreteTime::*)()>(&::Unity::IntegerTime::DiscreteTime::ToString)> {
   constexpr static std::size_t size = 0x80;
-  constexpr static std::size_t addrs = 0x6eec0d8;
+  constexpr static std::size_t addrs = 0x6ed3350;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -210,7 +210,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::Unity::IntegerTime::DiscreteTime::*)(::StringW, ::System::IFormatProvider*)>(&::Unity::IntegerTime::DiscreteTime::ToString)> {
   constexpr static std::size_t size = 0x98;
-  constexpr static std::size_t addrs = 0x6eec158;
+  constexpr static std::size_t addrs = 0x6ed33d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -224,7 +224,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::Unity::IntegerTime::DiscreteTime::*)(::Unity::IntegerTime::DiscreteTime)>(&::Unity::IntegerTime::DiscreteTime::CompareTo)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6eec1f0;
+  constexpr static std::size_t addrs = 0x6ed3468;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

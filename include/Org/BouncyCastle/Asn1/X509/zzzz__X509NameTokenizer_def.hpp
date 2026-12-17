@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/X509/X509NameTokenizer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X509NameTokenizer)
 namespace System::Text {
@@ -36,14 +36,14 @@ public:
   /// @brief Field value, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_value, put = __cordl_internal_set_value)) ::StringW value;
 
-  /// @brief Method HasMoreTokens, addr 0x39240c0, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method HasMoreTokens, addr 0x390e8d8, size 0x24, virtual false, abstract: false, final false
   inline bool HasMoreTokens();
 
   static inline ::Org::BouncyCastle::Asn1::X509::X509NameTokenizer* New_ctor(::StringW oid);
 
   static inline ::Org::BouncyCastle::Asn1::X509::X509NameTokenizer* New_ctor(::StringW oid, char16_t separator);
 
-  /// @brief Method NextToken, addr 0x3923e90, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method NextToken, addr 0x390e6a8, size 0x1b4, virtual false, abstract: false, final false
   inline ::StringW NextToken();
 
   constexpr ::System::Text::StringBuilder* const& __cordl_internal_get_buffer() const;
@@ -70,10 +70,10 @@ public:
 
   constexpr void __cordl_internal_set_value(::StringW value);
 
-  /// @brief Method .ctor, addr 0x3923e88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x390e6a0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW oid);
 
-  /// @brief Method .ctor, addr 0x3924044, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x390e85c, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor(::StringW oid, char16_t separator);
 
 protected:

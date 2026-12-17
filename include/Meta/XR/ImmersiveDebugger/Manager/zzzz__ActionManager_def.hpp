@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/Manager/ActionManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ActionManager)
 namespace Meta::XR::ImmersiveDebugger::Hierarchy {
@@ -80,11 +80,11 @@ public:
 
   static inline ::Meta::XR::ImmersiveDebugger::Manager::ActionManager___c* New_ctor();
 
-  /// @brief Method <ProcessType>b__4_0, addr 0x5eb5d0c, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method <ProcessType>b__4_0, addr 0x5e9cf78, size 0x1a8, virtual false, abstract: false, final false
   inline void _ProcessType_b__4_0(::Meta::XR::ImmersiveDebugger::UserInterface::IMember* memberController, ::System::Reflection::MethodInfo* member,
                                   ::Meta::XR::ImmersiveDebugger::DebugMember* attribute, ::Meta::XR::ImmersiveDebugger::Utils::InstanceHandle instance);
 
-  /// @brief Method .ctor, addr 0x5eb5d08, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e9cf74, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Meta::XR::ImmersiveDebugger::Manager::ActionManager___c* getStaticF___9();
@@ -110,7 +110,7 @@ public:
   ActionManager___c(ActionManager___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19000 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18998 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -142,22 +142,22 @@ public:
   /// @brief Convert operator to "::Meta::XR::ImmersiveDebugger::Manager::IDebugManager"
   constexpr operator ::Meta::XR::ImmersiveDebugger::Manager::IDebugManager*() noexcept;
 
-  /// @brief Method GetCountPerType, addr 0x5eb5b84, size 0x98, virtual true, abstract: false, final true
+  /// @brief Method GetCountPerType, addr 0x5e9cdf0, size 0x98, virtual true, abstract: false, final true
   inline int32_t GetCountPerType(::System::Type* type);
 
   static inline ::Meta::XR::ImmersiveDebugger::Manager::ActionManager* New_ctor();
 
-  /// @brief Method ProcessType, addr 0x5eb5760, size 0x370, virtual true, abstract: false, final true
+  /// @brief Method ProcessType, addr 0x5e9c9cc, size 0x370, virtual true, abstract: false, final true
   inline void ProcessType(::System::Type* type);
 
-  /// @brief Method ProcessTypeFromHierarchy, addr 0x5eb5b08, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method ProcessTypeFromHierarchy, addr 0x5e9cd74, size 0x38, virtual true, abstract: false, final true
   inline void ProcessTypeFromHierarchy(::Meta::XR::ImmersiveDebugger::Hierarchy::Item* item, ::System::Reflection::MemberInfo* memberInfo);
 
-  /// @brief Method ProcessTypeFromInspector, addr 0x5eb5ad0, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method ProcessTypeFromInspector, addr 0x5e9cd3c, size 0x38, virtual true, abstract: false, final true
   inline void ProcessTypeFromInspector(::System::Type* type, ::Meta::XR::ImmersiveDebugger::Utils::InstanceHandle handle, ::System::Reflection::MemberInfo* memberInfo,
                                        ::Meta::XR::ImmersiveDebugger::DebugMember* memberAttribute);
 
-  /// @brief Method Setup, addr 0x5eb5758, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method Setup, addr 0x5e9c9c4, size 0x8, virtual true, abstract: false, final true
   inline void Setup(::Meta::XR::ImmersiveDebugger::UserInterface::IDebugUIPanel* uiPanel, ::Meta::XR::ImmersiveDebugger::Utils::InstanceCache* instanceCache);
 
   constexpr ::System::Collections::Generic::Dictionary_2<
@@ -184,10 +184,10 @@ public:
 
   constexpr void __cordl_internal_set__uiPanel(::Meta::XR::ImmersiveDebugger::UserInterface::IDebugUIPanel* value);
 
-  /// @brief Method .ctor, addr 0x5eb5c1c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e9ce88, size 0x98, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_TelemetryAnnotation, addr 0x5eb5b40, size 0x44, virtual true, abstract: false, final true
+  /// @brief Method get_TelemetryAnnotation, addr 0x5e9cdac, size 0x44, virtual true, abstract: false, final true
   inline ::StringW get_TelemetryAnnotation();
 
   /// @brief Convert to "::Meta::XR::ImmersiveDebugger::Manager::IDebugManager"
@@ -208,7 +208,7 @@ public:
   ActionManager(ActionManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19001 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18999 };
 
   /// @brief Field ActionsDict, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::Dictionary_2<

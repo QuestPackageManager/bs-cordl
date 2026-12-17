@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatmapSaveDataVersion3/BasicEventData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatmapSaveDataCommon/zzzz__BeatmapEventType_def.hpp"
@@ -60,16 +60,16 @@ public:
 
   constexpr void __cordl_internal_set_i(int32_t value);
 
-  /// @brief Method .ctor, addr 0x3a1750c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a01d24, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(float_t beat, ::BeatmapSaveDataCommon::BeatmapEventType eventType, int32_t value, float_t floatValue);
 
-  /// @brief Method get_eventType, addr 0x3a174f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_eventType, addr 0x3a01d0c, size 0x8, virtual false, abstract: false, final false
   inline ::BeatmapSaveDataCommon::BeatmapEventType get_eventType();
 
-  /// @brief Method get_floatValue, addr 0x3a17504, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_floatValue, addr 0x3a01d1c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_floatValue();
 
-  /// @brief Method get_value, addr 0x3a174fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_value, addr 0x3a01d14, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_value();
 
 protected:
@@ -87,7 +87,7 @@ public:
   BasicEventData(BasicEventData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14853 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14851 };
 
   /// [SerializeField]
   /// @brief Field et, offset: 0x14, size: 0x4, def value: None

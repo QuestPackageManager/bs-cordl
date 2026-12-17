@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Agreement/JPake/JPakeRound2Payload.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Math/zzzz__BigInteger_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(JPakeRound2Payload)
 namespace Org::BouncyCastle::Math {
 class BigInteger;
@@ -61,16 +61,16 @@ public:
 
   constexpr void __cordl_internal_set_participantId(::StringW value);
 
-  /// @brief Method .ctor, addr 0x398e050, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3978868, size 0x120, virtual false, abstract: false, final false
   inline void _ctor(::StringW participantId, ::Org::BouncyCastle::Math::BigInteger* a, ::ArrayW<::Org::BouncyCastle::Math::BigInteger*> knowledgeProofForX2s);
 
-  /// @brief Method get_A, addr 0x398f688, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_A, addr 0x3979ea0, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* get_A();
 
-  /// @brief Method get_KnowledgeProofForX2s, addr 0x398f690, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method get_KnowledgeProofForX2s, addr 0x3979ea8, size 0x80, virtual true, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Math::BigInteger*> get_KnowledgeProofForX2s();
 
-  /// @brief Method get_ParticipantId, addr 0x398f680, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ParticipantId, addr 0x3979e98, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_ParticipantId();
 
 protected:

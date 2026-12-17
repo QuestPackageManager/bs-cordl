@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/EnvironmentEffectsFilterPresetDropdown.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__EnvironmentEffectsFilterPreset_def.hpp"
 #include "GlobalNamespace/zzzz__ValueDropdownController_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(EnvironmentEffectsFilterPresetDropdown)
 namespace GlobalNamespace {
 struct EnvironmentEffectsFilterPreset;
@@ -30,12 +30,12 @@ namespace GlobalNamespace {
 class CORDL_TYPE EnvironmentEffectsFilterPresetDropdown : public ::GlobalNamespace::ValueDropdownController_1<::GlobalNamespace::EnvironmentEffectsFilterPreset> {
 public:
   // Declarations
-  /// @brief Method GetNamedValues, addr 0x5e6ed30, size 0x130, virtual true, abstract: false, final false
+  /// @brief Method GetNamedValues, addr 0x5e55f9c, size 0x130, virtual true, abstract: false, final false
   inline ::System::Collections::Generic::IReadOnlyList_1<::System::Tuple_2<::GlobalNamespace::EnvironmentEffectsFilterPreset, ::StringW>*>* GetNamedValues();
 
   static inline ::GlobalNamespace::EnvironmentEffectsFilterPresetDropdown* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5e6ee60, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e560cc, size 0x44, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

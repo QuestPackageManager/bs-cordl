@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RenderGraphModule/RenderGraphDebugParams.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/Rendering/zzzz__DebugUI_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(RenderGraphDebugParams)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -125,7 +125,7 @@ public:
   RenderGraphDebugParams_Strings(RenderGraphDebugParams_Strings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9312 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9310 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -149,10 +149,10 @@ public:
 
   static inline ::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugParams___c* New_ctor();
 
-  /// @brief Method <GetWidgetList>b__14_8, addr 0x6c3ea34, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method <GetWidgetList>b__14_8, addr 0x6c25cac, size 0x5c, virtual false, abstract: false, final false
   inline bool _GetWidgetList_b__14_8();
 
-  /// @brief Method .ctor, addr 0x6c3ea30, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c25ca8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugParams___c* getStaticF___9();
@@ -178,7 +178,7 @@ public:
   RenderGraphDebugParams___c(RenderGraphDebugParams___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9313 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9311 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -231,76 +231,76 @@ public:
   /// @brief Convert operator to "::UnityEngine::Rendering::IDebugDisplaySettingsQuery"
   constexpr operator ::UnityEngine::Rendering::IDebugDisplaySettingsQuery*() noexcept;
 
-  /// @brief Method GetWidgetList, addr 0x6c32234, size 0x824, virtual false, abstract: false, final false
+  /// @brief Method GetWidgetList, addr 0x6c194ac, size 0x824, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityEngine::Rendering::DebugUI_Widget*>* GetWidgetList(::StringW name);
 
-  /// @brief Method IsImmediateModeSupported, addr 0x6c3e634, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method IsImmediateModeSupported, addr 0x6c258ac, size 0xe0, virtual false, abstract: false, final false
   inline bool IsImmediateModeSupported();
 
   static inline ::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugParams* New_ctor();
 
-  /// @brief Method RegisterDebug, addr 0x6c32ad4, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method RegisterDebug, addr 0x6c19d4c, size 0x180, virtual false, abstract: false, final false
   inline void RegisterDebug(::StringW name, ::UnityEngine::Rendering::DebugUI_Panel* debugPanel);
 
-  /// @brief Method Reset, addr 0x6c3e628, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x6c258a0, size 0xc, virtual false, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method ResetLogging, addr 0x6c33054, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ResetLogging, addr 0x6c1a2cc, size 0x8, virtual false, abstract: false, final false
   inline void ResetLogging();
 
-  /// @brief Method UnRegisterDebug, addr 0x6c32c68, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method UnRegisterDebug, addr 0x6c19ee0, size 0x68, virtual false, abstract: false, final false
   inline void UnRegisterDebug(::StringW name);
 
   /// [CompilerGenerated]
-  /// @brief Method <GetWidgetList>b__14_0, addr 0x6c3e714, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <GetWidgetList>b__14_0, addr 0x6c2598c, size 0x8, virtual false, abstract: false, final false
   inline bool _GetWidgetList_b__14_0();
 
   /// [CompilerGenerated]
-  /// @brief Method <GetWidgetList>b__14_1, addr 0x6c3e71c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <GetWidgetList>b__14_1, addr 0x6c25994, size 0x8, virtual false, abstract: false, final false
   inline void _GetWidgetList_b__14_1(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method <GetWidgetList>b__14_10, addr 0x6c3e75c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <GetWidgetList>b__14_10, addr 0x6c259d4, size 0x8, virtual false, abstract: false, final false
   inline void _GetWidgetList_b__14_10(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method <GetWidgetList>b__14_11, addr 0x6c3e764, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method <GetWidgetList>b__14_11, addr 0x6c259dc, size 0x18, virtual false, abstract: false, final false
   inline bool _GetWidgetList_b__14_11();
 
   /// [CompilerGenerated]
-  /// @brief Method <GetWidgetList>b__14_12, addr 0x6c3e77c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method <GetWidgetList>b__14_12, addr 0x6c259f4, size 0xc, virtual false, abstract: false, final false
   inline void _GetWidgetList_b__14_12();
 
   /// [CompilerGenerated]
-  /// @brief Method <GetWidgetList>b__14_13, addr 0x6c3e788, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method <GetWidgetList>b__14_13, addr 0x6c25a00, size 0xc, virtual false, abstract: false, final false
   inline void _GetWidgetList_b__14_13();
 
   /// [CompilerGenerated]
-  /// @brief Method <GetWidgetList>b__14_2, addr 0x6c3e724, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <GetWidgetList>b__14_2, addr 0x6c2599c, size 0x8, virtual false, abstract: false, final false
   inline bool _GetWidgetList_b__14_2();
 
   /// [CompilerGenerated]
-  /// @brief Method <GetWidgetList>b__14_3, addr 0x6c3e72c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <GetWidgetList>b__14_3, addr 0x6c259a4, size 0x8, virtual false, abstract: false, final false
   inline void _GetWidgetList_b__14_3(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method <GetWidgetList>b__14_4, addr 0x6c3e734, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <GetWidgetList>b__14_4, addr 0x6c259ac, size 0x8, virtual false, abstract: false, final false
   inline bool _GetWidgetList_b__14_4();
 
   /// [CompilerGenerated]
-  /// @brief Method <GetWidgetList>b__14_5, addr 0x6c3e73c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <GetWidgetList>b__14_5, addr 0x6c259b4, size 0x8, virtual false, abstract: false, final false
   inline void _GetWidgetList_b__14_5(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method <GetWidgetList>b__14_6, addr 0x6c3e744, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <GetWidgetList>b__14_6, addr 0x6c259bc, size 0x8, virtual false, abstract: false, final false
   inline bool _GetWidgetList_b__14_6();
 
   /// [CompilerGenerated]
-  /// @brief Method <GetWidgetList>b__14_7, addr 0x6c3e74c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <GetWidgetList>b__14_7, addr 0x6c259c4, size 0x8, virtual false, abstract: false, final false
   inline void _GetWidgetList_b__14_7(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method <GetWidgetList>b__14_9, addr 0x6c3e754, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <GetWidgetList>b__14_9, addr 0x6c259cc, size 0x8, virtual false, abstract: false, final false
   inline bool _GetWidgetList_b__14_9();
 
   constexpr bool const& __cordl_internal_get_clearRenderTargetsAtCreation() const;
@@ -357,13 +357,13 @@ public:
 
   constexpr void __cordl_internal_set_m_DebugPanel(::UnityEngine::Rendering::DebugUI_Panel* value);
 
-  /// @brief Method .ctor, addr 0x6c31d58, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c18fd0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_AreAnySettingsActive, addr 0x6c32a6c, size 0x48, virtual true, abstract: false, final true
+  /// @brief Method get_AreAnySettingsActive, addr 0x6c19ce4, size 0x48, virtual true, abstract: false, final true
   inline bool get_AreAnySettingsActive();
 
-  /// @brief Method get_enableLogging, addr 0x6c344c8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_enableLogging, addr 0x6c1b740, size 0x20, virtual false, abstract: false, final false
   inline bool get_enableLogging();
 
   /// @brief Convert to "::UnityEngine::Rendering::IDebugDisplaySettingsQuery"
@@ -384,7 +384,7 @@ public:
   RenderGraphDebugParams(RenderGraphDebugParams const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9314 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9312 };
 
   /// @brief Field m_DebugItems, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<::UnityEngine::Rendering::DebugUI_Widget*> ___m_DebugItems;

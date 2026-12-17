@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ColorSchemeExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -28,17 +28,17 @@ namespace GlobalNamespace {
 class CORDL_TYPE ColorSchemeExtensions : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetColorSchemeForGameplayOverride, addr 0x39a76b4, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method GetColorSchemeForGameplayOverride, addr 0x3991ecc, size 0xdc, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::IGameplayColorScheme* GetColorSchemeForGameplayOverride(::GlobalNamespace::IGameplayColorScheme* playerOverrideColorScheme,
                                                                                            ::GlobalNamespace::IGameplayColorScheme* beatmapOverrideColorScheme,
                                                                                            ::GlobalNamespace::IGameplayColorScheme* environmentColorScheme, bool usingBeatmapDefaultEnvironment);
 
-  /// @brief Method GetColorSchemeForLightshowOverride, addr 0x39a7790, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method GetColorSchemeForLightshowOverride, addr 0x3991fa8, size 0xe4, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::ILightshowColorScheme* GetColorSchemeForLightshowOverride(::GlobalNamespace::ILightshowColorScheme* playerOverrideColorScheme, bool playerOverrideLightshowColors,
                                                                                              ::GlobalNamespace::ILightshowColorScheme* beatmapOverrideColorScheme,
                                                                                              ::GlobalNamespace::ILightshowColorScheme* environmentColorScheme, bool usingBeatmapDefaultEnvironment);
 
-  /// @brief Method ResolveColorScheme, addr 0x39a7194, size 0x520, virtual false, abstract: false, final false
+  /// @brief Method ResolveColorScheme, addr 0x39919ac, size 0x520, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::ColorScheme* ResolveColorScheme(::GlobalNamespace::ColorScheme* playerOverrideColorScheme, bool playerOverrideLightshowColors,
                                                                    ::GlobalNamespace::ColorScheme* beatmapOverrideColorScheme, ::GlobalNamespace::ColorScheme* environmentColorScheme,
                                                                    bool usingBeatmapDefaultEnvironment);
@@ -58,7 +58,7 @@ public:
   ColorSchemeExtensions(ColorSchemeExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23989 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23905 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

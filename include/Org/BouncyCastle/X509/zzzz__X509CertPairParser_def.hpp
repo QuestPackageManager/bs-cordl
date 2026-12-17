@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/X509/X509CertPairParser.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X509CertPairParser)
 namespace Org::BouncyCastle::X509 {
@@ -35,19 +35,19 @@ public:
 
   static inline ::Org::BouncyCastle::X509::X509CertPairParser* New_ctor();
 
-  /// @brief Method ReadCertPair, addr 0x38faf9c, size 0x23c, virtual false, abstract: false, final false
+  /// @brief Method ReadCertPair, addr 0x38e57b4, size 0x23c, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::X509CertificatePair* ReadCertPair(::System::IO::Stream* inStream);
 
-  /// @brief Method ReadCertPair, addr 0x38faf28, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method ReadCertPair, addr 0x38e5740, size 0x74, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::X509CertificatePair* ReadCertPair(::ArrayW<uint8_t> input);
 
-  /// @brief Method ReadCertPairs, addr 0x38fb24c, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method ReadCertPairs, addr 0x38e5a64, size 0x118, virtual false, abstract: false, final false
   inline ::System::Collections::ICollection* ReadCertPairs(::System::IO::Stream* inStream);
 
-  /// @brief Method ReadCertPairs, addr 0x38fb1d8, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method ReadCertPairs, addr 0x38e59f0, size 0x74, virtual false, abstract: false, final false
   inline ::System::Collections::ICollection* ReadCertPairs(::ArrayW<uint8_t> input);
 
-  /// @brief Method ReadDerCrossCertificatePair, addr 0x38fae20, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method ReadDerCrossCertificatePair, addr 0x38e5638, size 0x108, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::X509CertificatePair* ReadDerCrossCertificatePair(::System::IO::Stream* inStream);
 
   constexpr ::System::IO::Stream* const& __cordl_internal_get_currentStream() const;
@@ -56,7 +56,7 @@ public:
 
   constexpr void __cordl_internal_set_currentStream(::System::IO::Stream* value);
 
-  /// @brief Method .ctor, addr 0x38fb364, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38e5b7c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

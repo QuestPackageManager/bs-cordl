@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BakedLightUtils.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BakedLightUtils)
 namespace System {
@@ -42,13 +42,13 @@ public:
   /// @brief Field _zWritePropertyId, offset 0xffffffff, size 0x4
   __declspec(property(get = getStaticF__zWritePropertyId, put = setStaticF__zWritePropertyId)) int32_t _zWritePropertyId;
 
-  /// @brief Method ValidateBakedLights, addr 0x5d35d1c, size 0x418, virtual false, abstract: false, final false
+  /// @brief Method ValidateBakedLights, addr 0x5d1d5dc, size 0x418, virtual false, abstract: false, final false
   static inline void ValidateBakedLights(::UnityEngine::GameObject* activeSceneRootObject, ::UnityEngine::SceneManagement::Scene envScene, bool validateBakedGIEnabled);
 
-  /// @brief Method ValidateLoadedEnvironmentScene, addr 0x5d35ac4, size 0x258, virtual false, abstract: false, final false
+  /// @brief Method ValidateLoadedEnvironmentScene, addr 0x5d1d384, size 0x258, virtual false, abstract: false, final false
   static inline void ValidateLoadedEnvironmentScene(bool validateBakedGIEnabled, ::System::Nullable_1<::UnityEngine::SceneManagement::Scene> optionalEnvScene);
 
-  /// @brief Method ValidateMirrors, addr 0x5d36134, size 0x3d8, virtual false, abstract: false, final false
+  /// @brief Method ValidateMirrors, addr 0x5d1d9f4, size 0x3d8, virtual false, abstract: false, final false
   static inline void ValidateMirrors(::UnityEngine::GameObject* activeSceneRootObject, ::UnityEngine::SceneManagement::Scene envScene);
 
   static inline int32_t getStaticF__stencilCompPropertyId();

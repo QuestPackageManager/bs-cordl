@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Data/SqlTypes/SqlTypeException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__SystemException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SqlTypeException)
 namespace System::Runtime::Serialization {
 class SerializationInfo;
@@ -37,20 +37,20 @@ public:
 
   static inline ::System::Data::SqlTypes::SqlTypeException* New_ctor(::System::Runtime::Serialization::SerializationInfo* si, ::System::Runtime::Serialization::StreamingContext sc);
 
-  /// @brief Method SqlTypeExceptionSerialization, addr 0x64f4c8c, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method SqlTypeExceptionSerialization, addr 0x64dbf04, size 0xdc, virtual false, abstract: false, final false
   static inline ::System::Runtime::Serialization::SerializationInfo* SqlTypeExceptionSerialization(::System::Runtime::Serialization::SerializationInfo* si,
                                                                                                    ::System::Runtime::Serialization::StreamingContext sc);
 
-  /// @brief Method .ctor, addr 0x64f4bb4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64dbe2c, size 0x64, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x64e0a1c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64c7c94, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x64f4c18, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64dbe90, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::System::Exception* e);
 
-  /// @brief Method .ctor, addr 0x64f4c3c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64dbeb4, size 0x50, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* si, ::System::Runtime::Serialization::StreamingContext sc);
 
 protected:
@@ -68,7 +68,7 @@ public:
   SqlTypeException(SqlTypeException const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14150 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14148 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

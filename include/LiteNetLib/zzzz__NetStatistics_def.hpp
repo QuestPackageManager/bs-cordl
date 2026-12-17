@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "LiteNetLib/NetStatistics.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(NetStatistics)
 // Forward declare root types
@@ -48,30 +48,30 @@ public:
   /// @brief Field _packetsSent, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__packetsSent, put = __cordl_internal_set__packetsSent)) int64_t _packetsSent;
 
-  /// @brief Method AddBytesReceived, addr 0x5cf0520, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method AddBytesReceived, addr 0x5cd8140, size 0x20, virtual false, abstract: false, final false
   inline void AddBytesReceived(int64_t bytesReceived);
 
-  /// @brief Method AddBytesSent, addr 0x5cee4f8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method AddBytesSent, addr 0x5cd6118, size 0x20, virtual false, abstract: false, final false
   inline void AddBytesSent(int64_t bytesSent);
 
-  /// @brief Method AddPacketLoss, addr 0x5cf63fc, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method AddPacketLoss, addr 0x5cde01c, size 0x20, virtual false, abstract: false, final false
   inline void AddPacketLoss(int64_t packetLoss);
 
-  /// @brief Method IncrementPacketLoss, addr 0x5cf63e0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method IncrementPacketLoss, addr 0x5cde000, size 0x1c, virtual false, abstract: false, final false
   inline void IncrementPacketLoss();
 
-  /// @brief Method IncrementPacketsReceived, addr 0x5cf0504, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method IncrementPacketsReceived, addr 0x5cd8124, size 0x1c, virtual false, abstract: false, final false
   inline void IncrementPacketsReceived();
 
-  /// @brief Method IncrementPacketsSent, addr 0x5cee4dc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method IncrementPacketsSent, addr 0x5cd60fc, size 0x1c, virtual false, abstract: false, final false
   inline void IncrementPacketsSent();
 
   static inline ::LiteNetLib::NetStatistics* New_ctor();
 
-  /// @brief Method Reset, addr 0x5cf6380, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x5cddfa0, size 0x60, virtual false, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method ToString, addr 0x5cf641c, size 0x2a8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x5cde03c, size 0x2a8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr int64_t const& __cordl_internal_get__bytesReceived() const;
@@ -104,25 +104,25 @@ public:
 
   constexpr void __cordl_internal_set__packetsSent(int64_t value);
 
-  /// @brief Method .ctor, addr 0x5cedc70, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cd5890, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_BytesReceived, addr 0x5cf62f4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_BytesReceived, addr 0x5cddf14, size 0x1c, virtual false, abstract: false, final false
   inline int64_t get_BytesReceived();
 
-  /// @brief Method get_BytesSent, addr 0x5cf62d8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_BytesSent, addr 0x5cddef8, size 0x1c, virtual false, abstract: false, final false
   inline int64_t get_BytesSent();
 
-  /// @brief Method get_PacketLoss, addr 0x5cf6310, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_PacketLoss, addr 0x5cddf30, size 0x1c, virtual false, abstract: false, final false
   inline int64_t get_PacketLoss();
 
-  /// @brief Method get_PacketLossPercent, addr 0x5cf632c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_PacketLossPercent, addr 0x5cddf4c, size 0x54, virtual false, abstract: false, final false
   inline int64_t get_PacketLossPercent();
 
-  /// @brief Method get_PacketsReceived, addr 0x5cf62bc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_PacketsReceived, addr 0x5cddedc, size 0x1c, virtual false, abstract: false, final false
   inline int64_t get_PacketsReceived();
 
-  /// @brief Method get_PacketsSent, addr 0x5cf62a0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_PacketsSent, addr 0x5cddec0, size 0x1c, virtual false, abstract: false, final false
   inline int64_t get_PacketsSent();
 
 protected:
@@ -140,7 +140,7 @@ public:
   NetStatistics(NetStatistics const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20629 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20627 };
 
   /// @brief Field _packetsSent, offset: 0x10, size: 0x8, def value: None
   int64_t ____packetsSent;

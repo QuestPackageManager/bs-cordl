@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Assertions/AssertionMessageUtil.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(AssertionMessageUtil)
 namespace System {
 class Object;
@@ -23,19 +23,19 @@ namespace UnityEngine::Assertions {
 class CORDL_TYPE AssertionMessageUtil : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method BooleanFailureMessage, addr 0x6fa02e0, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method BooleanFailureMessage, addr 0x6f87564, size 0xa4, virtual false, abstract: false, final false
   static inline ::StringW BooleanFailureMessage(bool expected);
 
-  /// @brief Method GetEqualityMessage, addr 0x6fa054c, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method GetEqualityMessage, addr 0x6f877d0, size 0x17c, virtual false, abstract: false, final false
   static inline ::StringW GetEqualityMessage(::System::Object* actual, ::System::Object* expected, bool expectEqual);
 
-  /// @brief Method GetMessage, addr 0x6fa0b68, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method GetMessage, addr 0x6f87dec, size 0x9c, virtual false, abstract: false, final false
   static inline ::StringW GetMessage(::StringW failureMessage);
 
-  /// @brief Method GetMessage, addr 0x6fa0c04, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method GetMessage, addr 0x6f87e88, size 0x164, virtual false, abstract: false, final false
   static inline ::StringW GetMessage(::StringW failureMessage, ::StringW expected);
 
-  /// @brief Method NullFailureMessage, addr 0x6fa078c, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method NullFailureMessage, addr 0x6f87a10, size 0x10c, virtual false, abstract: false, final false
   static inline ::StringW NullFailureMessage(::System::Object* value, bool expectNull);
 
 protected:
@@ -53,7 +53,7 @@ public:
   AssertionMessageUtil(AssertionMessageUtil const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10295 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10293 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

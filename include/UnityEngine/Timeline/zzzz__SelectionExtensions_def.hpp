@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Timeline/SelectionExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -27,7 +27,7 @@ class CORDL_TYPE SelectionExtensions : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method GetObjectId, addr 0x6e2d4bc, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method GetObjectId, addr 0x6e14734, size 0x74, virtual false, abstract: false, final false
   static inline ::UnityEngine::Timeline::ObjectId GetObjectId(::UnityEngine::Object* obj);
 
 protected:
@@ -45,7 +45,7 @@ public:
   SelectionExtensions(SelectionExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19370 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19368 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

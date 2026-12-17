@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CustomTweenBehaviour.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__EaseType_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/Playables/zzzz__PlayableBehaviour_def.hpp"
 #include "UnityEngine/zzzz__Transform_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(CustomTweenBehaviour)
@@ -55,10 +55,10 @@ public:
 
   static inline ::GlobalNamespace::CustomTweenBehaviour___c* New_ctor();
 
-  /// @brief Method <OnBehaviourPlay>b__21_0, addr 0x5d5c188, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method <OnBehaviourPlay>b__21_0, addr 0x5d43a48, size 0x28, virtual false, abstract: false, final false
   inline float_t _OnBehaviourPlay_b__21_0(int32_t i);
 
-  /// @brief Method .ctor, addr 0x5d5c184, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d43a44, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::CustomTweenBehaviour___c* getStaticF___9();
@@ -157,16 +157,16 @@ public:
 
   static inline ::GlobalNamespace::CustomTweenBehaviour* New_ctor();
 
-  /// @brief Method OnBehaviourPlay, addr 0x5d5bf00, size 0x21c, virtual true, abstract: false, final false
+  /// @brief Method OnBehaviourPlay, addr 0x5d437c0, size 0x21c, virtual true, abstract: false, final false
   inline void OnBehaviourPlay(::UnityEngine::Playables::Playable playable, ::UnityEngine::Playables::FrameData info);
 
-  /// @brief Method OnGraphStart, addr 0x5d5b8dc, size 0x13c, virtual true, abstract: false, final false
+  /// @brief Method OnGraphStart, addr 0x5d4319c, size 0x13c, virtual true, abstract: false, final false
   inline void OnGraphStart(::UnityEngine::Playables::Playable playable);
 
-  /// @brief Method OnPlayableDestroy, addr 0x5d5bdf8, size 0x108, virtual true, abstract: false, final false
+  /// @brief Method OnPlayableDestroy, addr 0x5d436b8, size 0x108, virtual true, abstract: false, final false
   inline void OnPlayableDestroy(::UnityEngine::Playables::Playable playable);
 
-  /// @brief Method ProcessFrame, addr 0x5d5ba18, size 0x3e0, virtual true, abstract: false, final false
+  /// @brief Method ProcessFrame, addr 0x5d432d8, size 0x3e0, virtual true, abstract: false, final false
   inline void ProcessFrame(::UnityEngine::Playables::Playable playable, ::UnityEngine::Playables::FrameData info, ::System::Object* playerData);
 
   constexpr float_t const& __cordl_internal_get__duration() const;
@@ -277,7 +277,7 @@ public:
 
   constexpr void __cordl_internal_set_startLocationCurrentPosition(bool value);
 
-  /// @brief Method .ctor, addr 0x5d5c11c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d439dc, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

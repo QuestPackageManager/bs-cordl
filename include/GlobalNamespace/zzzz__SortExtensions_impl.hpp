@@ -37,7 +37,7 @@ template <typename T> inline void GlobalNamespace::SortExtensions::InsertSorted(
       (::i2c::find_method(
           ::i2c::class_of<::GlobalNamespace::SortExtensions*>(),
           { "InsertSorted", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Collections::Generic::List_1<T>*>(), ::i2c::type_of<T>(), ::i2c::type_of<::System::Func_2<T, int32_t>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, list, item, getSortIndex);
 }
 template <typename T> inline void GlobalNamespace::SortExtensions::Sort(::System::Collections::Generic::List_1<T>* list, ::System::Func_2<T, int32_t>* getSortIndex) {
@@ -45,7 +45,7 @@ template <typename T> inline void GlobalNamespace::SortExtensions::Sort(::System
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::GlobalNamespace::SortExtensions*>(),
                                        { "Sort", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Collections::Generic::List_1<T>*>(), ::i2c::type_of<::System::Func_2<T, int32_t>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, list, getSortIndex);
 }
 // Ctor Parameters []

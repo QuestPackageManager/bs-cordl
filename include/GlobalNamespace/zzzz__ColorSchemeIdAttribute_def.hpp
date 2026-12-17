@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ColorSchemeIdAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__PropertyAttribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ColorSchemeIdAttribute)
 // Forward declare root types
 namespace GlobalNamespace {
@@ -40,7 +40,7 @@ public:
 
   constexpr void __cordl_internal_set_emptyIsAllowed(bool value);
 
-  /// @brief Method .ctor, addr 0x39a7874, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x399208c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor(::StringW emptyExplanation);
 
 protected:
@@ -58,7 +58,7 @@ public:
   ColorSchemeIdAttribute(ColorSchemeIdAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23990 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23906 };
 
   /// @brief Field emptyIsAllowed, offset: 0x15, size: 0x1, def value: None
   bool ___emptyIsAllowed;

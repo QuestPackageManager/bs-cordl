@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Tayx/Graphy/Audio/G_AudioGraph.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Tayx/Graphy/Graph/zzzz__G_Graph_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(G_AudioGraph)
@@ -73,24 +73,24 @@ public:
   /// @brief Field m_shaderGraphHighestValues, offset 0x68, size 0x8
   __declspec(property(get = __cordl_internal_get_m_shaderGraphHighestValues, put = __cordl_internal_set_m_shaderGraphHighestValues)) ::Tayx::Graphy::G_GraphShader* m_shaderGraphHighestValues;
 
-  /// @brief Method CreatePoints, addr 0x68a6c54, size 0x22c, virtual true, abstract: false, final false
+  /// @brief Method CreatePoints, addr 0x688decc, size 0x22c, virtual true, abstract: false, final false
   inline void CreatePoints();
 
-  /// @brief Method Init, addr 0x68a65d8, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x688d850, size 0x140, virtual false, abstract: false, final false
   inline void Init();
 
   static inline ::Tayx::Graphy::Audio::G_AudioGraph* New_ctor();
 
-  /// @brief Method OnEnable, addr 0x68a6344, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x688d5bc, size 0x54, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method Update, addr 0x68a6398, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x688d610, size 0x38, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdateGraph, addr 0x68a6718, size 0x4f4, virtual true, abstract: false, final false
+  /// @brief Method UpdateGraph, addr 0x688d990, size 0x4f4, virtual true, abstract: false, final false
   inline void UpdateGraph();
 
-  /// @brief Method UpdateParameters, addr 0x68a6434, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method UpdateParameters, addr 0x688d6ac, size 0x1a4, virtual false, abstract: false, final false
   inline void UpdateParameters();
 
   constexpr ::UnityW<::UnityEngine::Shader> const& __cordl_internal_get_ShaderFull() const;
@@ -165,7 +165,7 @@ public:
 
   constexpr void __cordl_internal_set_m_shaderGraphHighestValues(::Tayx::Graphy::G_GraphShader* value);
 
-  /// @brief Method .ctor, addr 0x68a6e80, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x688e0f8, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -183,7 +183,7 @@ public:
   G_AudioGraph(G_AudioGraph const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22283 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22199 };
 
   /// [SerializeField]
   /// @brief Field m_imageGraph, offset: 0x20, size: 0x8, def value: None

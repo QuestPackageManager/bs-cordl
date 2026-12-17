@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PosesRecordingData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Pose_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(PosesRecordingData)
@@ -69,7 +69,7 @@ public:
 
   constexpr void __cordl_internal_set_time(float_t value);
 
-  /// @brief Method .ctor, addr 0x5d3d598, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d24e58, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::UnityEngine::Pose> poses, float_t time);
 
 protected:
@@ -161,10 +161,10 @@ public:
 
   constexpr void __cordl_internal_set_nearOffset(float_t value);
 
-  /// @brief Method .ctor, addr 0x5d3b04c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d2290c, size 0x58, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Camera* camera);
 
-  /// @brief Method .ctor, addr 0x5d3d750, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d25010, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(float_t fieldOfVision, float_t nearClip, float_t farClip, float_t hmdOffset, float_t nearOffset);
 
 protected:
@@ -237,10 +237,10 @@ public:
   /// @brief Field objectIds, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_objectIds, put = __cordl_internal_set_objectIds)) ::ArrayW<::StringW> objectIds;
 
-  /// @brief Method AddKeyframe, addr 0x5d3d5a4, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method AddKeyframe, addr 0x5d24e64, size 0xb4, virtual false, abstract: false, final false
   inline void AddKeyframe(::GlobalNamespace::PosesRecordingData_TransformsKeyframe* keyframe);
 
-  /// @brief Method Contains, addr 0x5d3afe8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x5d228a8, size 0x5c, virtual false, abstract: false, final false
   inline bool Contains(::StringW objectId);
 
   static inline ::GlobalNamespace::PosesRecordingData* New_ctor(::ArrayW<::StringW> objectIds, ::GlobalNamespace::PosesRecordingData_ExternalCameraCalibration* externalCameraCalibration);
@@ -249,7 +249,7 @@ public:
                                                                 ::System::Collections::Generic::List_1<::GlobalNamespace::PosesRecordingData_TransformsKeyframe*>* keyframes,
                                                                 ::GlobalNamespace::PosesRecordingData_ExternalCameraCalibration* externalCameraCalibration);
 
-  /// @brief Method ObjectIndex, addr 0x5d3d6f4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method ObjectIndex, addr 0x5d24fb4, size 0x5c, virtual false, abstract: false, final false
   inline int32_t ObjectIndex(::StringW objectId);
 
   constexpr ::GlobalNamespace::PosesRecordingData_ExternalCameraCalibration* const& __cordl_internal_get_externalCameraCalibration() const;
@@ -270,10 +270,10 @@ public:
 
   constexpr void __cordl_internal_set_objectIds(::ArrayW<::StringW> value);
 
-  /// @brief Method .ctor, addr 0x5d3d510, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d24dd0, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::StringW> objectIds, ::GlobalNamespace::PosesRecordingData_ExternalCameraCalibration* externalCameraCalibration);
 
-  /// @brief Method .ctor, addr 0x5d3d6e8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d24fa8, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::StringW> objectIds, ::System::Collections::Generic::List_1<::GlobalNamespace::PosesRecordingData_TransformsKeyframe*>* keyframes,
                     ::GlobalNamespace::PosesRecordingData_ExternalCameraCalibration* externalCameraCalibration);
 

@@ -77,7 +77,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (*)(::System::Object*)>(&::OculusStudios::GraphQL::Client::GraphQLUtils::ConvertObject2Json)> {
   constexpr static std::size_t size = 0x11c;
-  constexpr static std::size_t addrs = 0x637a208;
+  constexpr static std::size_t addrs = 0x6361474;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -92,7 +92,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::System::Collections::Generic::IDictionary_2<::StringW, ::System::Object*>* (*)(::System::Collections::Generic::IDictionary_2<::StringW, ::System::Object*>*)>(
         &::OculusStudios::GraphQL::Client::GraphQLUtils::Convert4Json)> {
   constexpr static std::size_t size = 0x824;
-  constexpr static std::size_t addrs = 0x6379644;
+  constexpr static std::size_t addrs = 0x63608b0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -105,14 +105,14 @@ template <typename T> inline T OculusStudios::GraphQL::Client::GraphQLUtils::Con
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::OculusStudios::GraphQL::Client::GraphQLUtils*>(), { "ConvertString2Enum", { ::i2c::class_of<T>() }, { ::i2c::type_of<::StringW>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(nullptr, ___internal_method, str);
 }
 template <typename T> inline ::System::Collections::Generic::List_1<T>* OculusStudios::GraphQL::Client::GraphQLUtils::ConvertString2Enum(::System::Collections::Generic::List_1<::StringW>* strList) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::OculusStudios::GraphQL::Client::GraphQLUtils*>(),
                                                            { "ConvertString2Enum", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Collections::Generic::List_1<::StringW>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::List_1<T>*>(nullptr, ___internal_method, strList);
 }
 inline ::System::Object* OculusStudios::GraphQL::Client::GraphQLUtils::ConvertObject2Json(::System::Object* item) {
@@ -130,13 +130,13 @@ OculusStudios::GraphQL::Client::GraphQLUtils::Convert4Json(::System::Collections
 template <typename T> inline bool OculusStudios::GraphQL::Client::GraphQLUtils::IsUnknown(T enumValue) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::OculusStudios::GraphQL::Client::GraphQLUtils*>(), { "IsUnknown", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, enumValue);
 }
 template <typename T> inline ::System::Threading::Tasks::Task_1<T>* OculusStudios::GraphQL::Client::GraphQLUtils::DeserializeAsync(::StringW data) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::OculusStudios::GraphQL::Client::GraphQLUtils*>(), { "DeserializeAsync", { ::i2c::class_of<T>() }, { ::i2c::type_of<::StringW>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<T>*>(nullptr, ___internal_method, data);
 }
 // Ctor Parameters []

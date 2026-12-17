@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Security/ParameterUtilities.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ParameterUtilities)
 namespace Org::BouncyCastle::Asn1 {
@@ -55,57 +55,57 @@ public:
   /// @brief Field basicIVSizes, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_basicIVSizes, put = setStaticF_basicIVSizes)) ::System::Collections::IDictionary* basicIVSizes;
 
-  /// @brief Method AddAlgorithm, addr 0x38b4388, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method AddAlgorithm, addr 0x389eba0, size 0x1cc, virtual false, abstract: false, final false
   static inline void AddAlgorithm(::StringW canonicalName, /* [ParamArray] */ ::ArrayW<::System::Object*> aliases);
 
-  /// @brief Method AddBasicIVSizeEntries, addr 0x38b4554, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method AddBasicIVSizeEntries, addr 0x389ed6c, size 0x15c, virtual false, abstract: false, final false
   static inline void AddBasicIVSizeEntries(int32_t size, /* [ParamArray] */ ::ArrayW<::StringW> algorithms);
 
-  /// @brief Method CreateIV, addr 0x38b5698, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method CreateIV, addr 0x389feb0, size 0x6c, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> CreateIV(::Org::BouncyCastle::Security::SecureRandom* random, int32_t ivLength);
 
-  /// @brief Method CreateIVOctetString, addr 0x38b55f4, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method CreateIVOctetString, addr 0x389fe0c, size 0xa4, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Asn1OctetString* CreateIVOctetString(::Org::BouncyCastle::Security::SecureRandom* random, int32_t ivLength);
 
-  /// @brief Method CreateKeyParameter, addr 0x38b47e4, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method CreateKeyParameter, addr 0x389effc, size 0x80, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::Parameters::KeyParameter* CreateKeyParameter(::Org::BouncyCastle::Asn1::DerObjectIdentifier* algOid, ::ArrayW<uint8_t> keyBytes);
 
-  /// @brief Method CreateKeyParameter, addr 0x38b4bb4, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method CreateKeyParameter, addr 0x389f3cc, size 0x8c, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::Parameters::KeyParameter* CreateKeyParameter(::Org::BouncyCastle::Asn1::DerObjectIdentifier* algOid, ::ArrayW<uint8_t> keyBytes, int32_t offset,
                                                                                           int32_t length);
 
-  /// @brief Method CreateKeyParameter, addr 0x38b4b3c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method CreateKeyParameter, addr 0x389f354, size 0x78, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::Parameters::KeyParameter* CreateKeyParameter(::StringW algorithm, ::ArrayW<uint8_t> keyBytes);
 
-  /// @brief Method CreateKeyParameter, addr 0x38b4864, size 0x2d8, virtual false, abstract: false, final false
+  /// @brief Method CreateKeyParameter, addr 0x389f07c, size 0x2d8, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::Parameters::KeyParameter* CreateKeyParameter(::StringW algorithm, ::ArrayW<uint8_t> keyBytes, int32_t offset, int32_t length);
 
-  /// @brief Method FindBasicIVSize, addr 0x38b50f0, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method FindBasicIVSize, addr 0x389f908, size 0x198, virtual false, abstract: false, final false
   static inline int32_t FindBasicIVSize(::StringW canonicalName);
 
-  /// @brief Method GenerateParameters, addr 0x38b5288, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method GenerateParameters, addr 0x389faa0, size 0x74, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Asn1Encodable* GenerateParameters(::Org::BouncyCastle::Asn1::DerObjectIdentifier* algID, ::Org::BouncyCastle::Security::SecureRandom* random);
 
-  /// @brief Method GenerateParameters, addr 0x38b52fc, size 0x2f8, virtual false, abstract: false, final false
+  /// @brief Method GenerateParameters, addr 0x389fb14, size 0x2f8, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Asn1Encodable* GenerateParameters(::StringW algorithm, ::Org::BouncyCastle::Security::SecureRandom* random);
 
-  /// @brief Method GetCanonicalAlgorithmName, addr 0x38b46b0, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method GetCanonicalAlgorithmName, addr 0x389eec8, size 0x134, virtual false, abstract: false, final false
   static inline ::StringW GetCanonicalAlgorithmName(::StringW algorithm);
 
-  /// @brief Method GetCipherParameters, addr 0x38b4c40, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method GetCipherParameters, addr 0x389f458, size 0x7c, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::ICipherParameters* GetCipherParameters(::Org::BouncyCastle::Asn1::DerObjectIdentifier* algOid, ::Org::BouncyCastle::Crypto::ICipherParameters* key,
                                                                                     ::Org::BouncyCastle::Asn1::Asn1Object* asn1Params);
 
-  /// @brief Method GetCipherParameters, addr 0x38b4cbc, size 0x434, virtual false, abstract: false, final false
+  /// @brief Method GetCipherParameters, addr 0x389f4d4, size 0x434, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::ICipherParameters* GetCipherParameters(::StringW algorithm, ::Org::BouncyCastle::Crypto::ICipherParameters* key,
                                                                                     ::Org::BouncyCastle::Asn1::Asn1Object* asn1Params);
 
   static inline ::Org::BouncyCastle::Security::ParameterUtilities* New_ctor();
 
-  /// @brief Method WithRandom, addr 0x38b5704, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method WithRandom, addr 0x389ff1c, size 0x78, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::ICipherParameters* WithRandom(::Org::BouncyCastle::Crypto::ICipherParameters* cp, ::Org::BouncyCastle::Security::SecureRandom* random);
 
-  /// @brief Method .ctor, addr 0x38b2c3c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x389d454, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Collections::IDictionary* getStaticF_algorithms();

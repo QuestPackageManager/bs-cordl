@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Slider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__BaseSlider_1_def.hpp"
 #include "UnityEngine/UIElements/zzzz__UxmlFactory_2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(Slider)
 namespace UnityEngine::UIElements {
@@ -71,7 +71,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::Slider_UxmlFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x7240b34, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7227db8, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -124,7 +124,7 @@ public:
   /// @brief Field m_ShowInputField, offset 0xb8, size 0x8
   __declspec(property(get = __cordl_internal_get_m_ShowInputField, put = __cordl_internal_set_m_ShowInputField)) ::UnityEngine::UIElements::UxmlBoolAttributeDescription* m_ShowInputField;
 
-  /// @brief Method Init, addr 0x7240b9c, size 0x2cc, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x7227e20, size 0x2cc, virtual true, abstract: false, final false
   inline void Init(::UnityEngine::UIElements::VisualElement* ve, ::UnityEngine::UIElements::IUxmlAttributes* bag, ::UnityEngine::UIElements::CreationContext cc);
 
   static inline ::UnityEngine::UIElements::Slider_UxmlTraits* New_ctor();
@@ -165,7 +165,7 @@ public:
 
   constexpr void __cordl_internal_set_m_ShowInputField(::UnityEngine::UIElements::UxmlBoolAttributeDescription* value);
 
-  /// @brief Method .ctor, addr 0x7240e68, size 0x26c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72280ec, size 0x26c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -241,10 +241,10 @@ public:
   /// @brief Field ussClassName, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_ussClassName, put = setStaticF_ussClassName)) ::StringW ussClassName;
 
-  /// @brief Method ApplyInputDeviceDelta, addr 0x724036c, size 0x110, virtual true, abstract: false, final false
+  /// @brief Method ApplyInputDeviceDelta, addr 0x72275f0, size 0x110, virtual true, abstract: false, final false
   inline void ApplyInputDeviceDelta(::UnityEngine::Vector3 delta, ::UnityEngine::UIElements::DeltaSpeed speed, float_t startValue);
 
-  /// @brief Method ComputeValueFromKey, addr 0x7240880, size 0x1d8, virtual true, abstract: false, final false
+  /// @brief Method ComputeValueFromKey, addr 0x7227b04, size 0x1d8, virtual true, abstract: false, final false
   inline void ComputeValueFromKey(::UnityEngine::UIElements::BaseSlider_1_SliderKey<float_t> sliderKey, bool isShift);
 
   static inline ::UnityEngine::UIElements::Slider* New_ctor();
@@ -253,25 +253,25 @@ public:
 
   static inline ::UnityEngine::UIElements::Slider* New_ctor(float_t start, float_t end, ::UnityEngine::UIElements::SliderDirection direction, float_t pageSize);
 
-  /// @brief Method ParseStringToValue, addr 0x72407c4, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method ParseStringToValue, addr 0x7227a48, size 0xbc, virtual true, abstract: false, final false
   inline float_t ParseStringToValue(::StringW previousValue, ::StringW newValue);
 
-  /// @brief Method SliderLerpUnclamped, addr 0x724047c, size 0x2b8, virtual true, abstract: false, final false
+  /// @brief Method SliderLerpUnclamped, addr 0x7227700, size 0x2b8, virtual true, abstract: false, final false
   inline float_t SliderLerpUnclamped(float_t a, float_t b, float_t interpolant);
 
-  /// @brief Method SliderNormalizeValue, addr 0x723fcb4, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method SliderNormalizeValue, addr 0x7226f38, size 0xa8, virtual true, abstract: false, final false
   inline float_t SliderNormalizeValue(float_t currentValue, float_t lowerValue, float_t higherValue);
 
-  /// @brief Method SliderRange, addr 0x7240734, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method SliderRange, addr 0x72279b8, size 0x90, virtual true, abstract: false, final false
   inline float_t SliderRange();
 
-  /// @brief Method .ctor, addr 0x72401fc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7227480, size 0x18, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x7240214, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7227498, size 0x158, virtual false, abstract: false, final false
   inline void _ctor(::StringW label, float_t start, float_t end, ::UnityEngine::UIElements::SliderDirection direction, float_t pageSize);
 
-  /// @brief Method .ctor, addr 0x723fc80, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7226f04, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(float_t start, float_t end, ::UnityEngine::UIElements::SliderDirection direction, float_t pageSize);
 
   static inline ::StringW getStaticF_inputUssClassName();

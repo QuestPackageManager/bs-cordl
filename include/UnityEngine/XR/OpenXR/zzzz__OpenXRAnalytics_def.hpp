@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/OpenXRAnalytics.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(OpenXRAnalytics)
@@ -58,7 +58,7 @@ public:
                                             ::ArrayW<::StringW> enabled_extensions, ::ArrayW<::StringW> enabled_features, ::ArrayW<::StringW> failed_features) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17508 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17506 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x48 };
@@ -145,25 +145,25 @@ public:
 
   static inline ::UnityEngine::XR::OpenXR::OpenXRAnalytics___c* New_ctor();
 
-  /// @brief Method <CreateInitializeEvent>b__7_0, addr 0x6e6d700, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method <CreateInitializeEvent>b__7_0, addr 0x6e54978, size 0xa4, virtual false, abstract: false, final false
   inline ::StringW _CreateInitializeEvent_b__7_0(::StringW ext);
 
-  /// @brief Method <CreateInitializeEvent>b__7_1, addr 0x6e6d7a8, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method <CreateInitializeEvent>b__7_1, addr 0x6e54a20, size 0xa4, virtual false, abstract: false, final false
   inline ::StringW _CreateInitializeEvent_b__7_1(::StringW ext);
 
-  /// @brief Method <CreateInitializeEvent>b__7_2, addr 0x6e6d84c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method <CreateInitializeEvent>b__7_2, addr 0x6e54ac4, size 0x88, virtual false, abstract: false, final false
   inline bool _CreateInitializeEvent_b__7_2(::UnityEngine::XR::OpenXR::Features::OpenXRFeature* f);
 
-  /// @brief Method <CreateInitializeEvent>b__7_3, addr 0x6e6d8d4, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method <CreateInitializeEvent>b__7_3, addr 0x6e54b4c, size 0x78, virtual false, abstract: false, final false
   inline ::StringW _CreateInitializeEvent_b__7_3(::UnityEngine::XR::OpenXR::Features::OpenXRFeature* f);
 
-  /// @brief Method <CreateInitializeEvent>b__7_4, addr 0x6e6d94c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method <CreateInitializeEvent>b__7_4, addr 0x6e54bc4, size 0x84, virtual false, abstract: false, final false
   inline bool _CreateInitializeEvent_b__7_4(::UnityEngine::XR::OpenXR::Features::OpenXRFeature* f);
 
-  /// @brief Method <CreateInitializeEvent>b__7_5, addr 0x6e6d9d0, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method <CreateInitializeEvent>b__7_5, addr 0x6e54c48, size 0x78, virtual false, abstract: false, final false
   inline ::StringW _CreateInitializeEvent_b__7_5(::UnityEngine::XR::OpenXR::Features::OpenXRFeature* f);
 
-  /// @brief Method .ctor, addr 0x6e6d6fc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e54974, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::XR::OpenXR::OpenXRAnalytics___c* getStaticF___9();
@@ -209,7 +209,7 @@ public:
   OpenXRAnalytics___c(OpenXRAnalytics___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17509 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17507 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -228,13 +228,13 @@ public:
 
   using __c = ::UnityEngine::XR::OpenXR::OpenXRAnalytics___c;
 
-  /// @brief Method CreateInitializeEvent, addr 0x6e6cda4, size 0x52c, virtual false, abstract: false, final false
+  /// @brief Method CreateInitializeEvent, addr 0x6e5401c, size 0x52c, virtual false, abstract: false, final false
   static inline ::UnityEngine::XR::OpenXR::OpenXRAnalytics_InitializeEvent CreateInitializeEvent(bool success);
 
-  /// @brief Method Initialize, addr 0x6e6cd98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x6e54010, size 0x8, virtual false, abstract: false, final false
   static inline bool Initialize();
 
-  /// @brief Method SendInitializeEvent, addr 0x6e6cda0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method SendInitializeEvent, addr 0x6e54018, size 0x4, virtual false, abstract: false, final false
   static inline void SendInitializeEvent(bool success);
 
 protected:
@@ -252,7 +252,7 @@ public:
   OpenXRAnalytics(OpenXRAnalytics const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17510 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17508 };
 
   /// @brief Field kEventInitialize offset 0xffffffff size 0x8
   static constexpr ::ConstString kEventInitialize{ u"openxr_initialize" };

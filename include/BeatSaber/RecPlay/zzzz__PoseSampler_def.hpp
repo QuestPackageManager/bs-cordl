@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/RecPlay/PoseSampler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(PoseSampler)
@@ -31,13 +31,13 @@ namespace BeatSaber::RecPlay {
 class CORDL_TYPE PoseSampler : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method FindPoseSample, addr 0x3570b84, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method FindPoseSample, addr 0x355b39c, size 0x148, virtual false, abstract: false, final false
   static inline ::BeatSaber::RecPlay::FrameSample FindPoseSample(::ArrayW<::BeatSaber::RecPlay::PoseFrame> frames, float_t time, int32_t nearest);
 
-  /// @brief Method InterpolatePoseSample, addr 0x3570ccc, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method InterpolatePoseSample, addr 0x355b4e4, size 0x94, virtual false, abstract: false, final false
   static inline ::UnityEngine::Pose InterpolatePoseSample(::ArrayW<::BeatSaber::RecPlay::PoseFrame> frames, /* [IsReadOnly] */ ::by_ref<::BeatSaber::RecPlay::FrameSample const> sample);
 
-  /// @brief Method SamplePose, addr 0x357090c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method SamplePose, addr 0x355b124, size 0x70, virtual false, abstract: false, final false
   static inline ::UnityEngine::Pose SamplePose(::ArrayW<::BeatSaber::RecPlay::PoseFrame> frames, float_t time, ::by_ref<int32_t> nearest);
 
 protected:
@@ -55,7 +55,7 @@ public:
   PoseSampler(PoseSampler const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24150 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24066 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

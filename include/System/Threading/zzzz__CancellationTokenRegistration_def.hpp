@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Threading/CancellationTokenRegistration.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Threading/zzzz__SparselyPopulatedArrayAddInfo_1_def.hpp"
@@ -52,25 +52,25 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::System::Threading::CancellationTokenRegistration>"
   constexpr operator ::System::IEquatable_1<::System::Threading::CancellationTokenRegistration>*();
 
-  /// @brief Method Dispose, addr 0x610200c, size 0x84, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x60e9278, size 0x84, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method DisposeAsync, addr 0x61022e0, size 0x94, virtual true, abstract: false, final true
+  /// @brief Method DisposeAsync, addr 0x60e954c, size 0x94, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::ValueTask DisposeAsync();
 
-  /// @brief Method Equals, addr 0x610213c, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x60e93a8, size 0x94, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x61021d0, size 0x98, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x60e943c, size 0x98, virtual true, abstract: false, final true
   inline bool Equals(::System::Threading::CancellationTokenRegistration other);
 
-  /// @brief Method GetHashCode, addr 0x6102268, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x60e94d4, size 0x78, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method Unregister, addr 0x6101f7c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method Unregister, addr 0x60e91e8, size 0x90, virtual false, abstract: false, final false
   inline bool Unregister();
 
-  /// @brief Method .ctor, addr 0x6101f70, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60e91dc, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Threading::CancellationCallbackInfo* callbackInfo, ::System::Threading::SparselyPopulatedArrayAddInfo_1<::System::Threading::CancellationCallbackInfo*> registrationInfo);
 
   /// @brief Convert to "::System::IAsyncDisposable"

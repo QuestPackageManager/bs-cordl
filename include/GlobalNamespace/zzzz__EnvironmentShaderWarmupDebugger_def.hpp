@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/EnvironmentShaderWarmupDebugger.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(EnvironmentShaderWarmupDebugger)
 namespace GlobalNamespace {
 class EnvironmentShaderWarmupDebugger___c;
@@ -64,10 +64,10 @@ public:
 
   static inline ::GlobalNamespace::EnvironmentShaderWarmupDebugger___c* New_ctor();
 
-  /// @brief Method <Initialize>b__4_0, addr 0x5cfe720, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <Initialize>b__4_0, addr 0x5ce6340, size 0x14, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> _Initialize_b__4_0(::UnityEngine::Renderer* renderer);
 
-  /// @brief Method .ctor, addr 0x5cfe71c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ce633c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::EnvironmentShaderWarmupDebugger___c* getStaticF___9();
@@ -131,19 +131,19 @@ public:
   /// @brief Convert operator to "::Zenject::ILateTickable"
   constexpr operator ::Zenject::ILateTickable*() noexcept;
 
-  /// @brief Method FullMaterialLookup, addr 0x5cfe084, size 0x5a0, virtual false, abstract: false, final false
+  /// @brief Method FullMaterialLookup, addr 0x5ce5ca4, size 0x5a0, virtual false, abstract: false, final false
   inline void FullMaterialLookup();
 
-  /// @brief Method GetGameObjectPath, addr 0x5cfdf30, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method GetGameObjectPath, addr 0x5ce5b50, size 0x154, virtual false, abstract: false, final false
   inline ::StringW GetGameObjectPath(::UnityEngine::GameObject* obj);
 
-  /// @brief Method Initialize, addr 0x5cfdaf4, size 0x1a8, virtual true, abstract: false, final true
+  /// @brief Method Initialize, addr 0x5ce5714, size 0x1a8, virtual true, abstract: false, final true
   inline void Initialize();
 
-  /// @brief Method JustRenderersAndInitialMaterials, addr 0x5cfdca0, size 0x290, virtual false, abstract: false, final false
+  /// @brief Method JustRenderersAndInitialMaterials, addr 0x5ce58c0, size 0x290, virtual false, abstract: false, final false
   inline void JustRenderersAndInitialMaterials();
 
-  /// @brief Method LateTick, addr 0x5cfdc9c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method LateTick, addr 0x5ce58bc, size 0x4, virtual true, abstract: false, final true
   inline void LateTick();
 
   static inline ::GlobalNamespace::EnvironmentShaderWarmupDebugger* New_ctor();
@@ -172,7 +172,7 @@ public:
 
   constexpr void __cordl_internal_set__reusableStringBuilder(::System::Text::StringBuilder* value);
 
-  /// @brief Method .ctor, addr 0x5cfe624, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ce6244, size 0xa4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::Zenject::IInitializable"

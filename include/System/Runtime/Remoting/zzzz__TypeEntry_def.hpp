@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/TypeEntry.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(TypeEntry)
 // Forward declare root types
 namespace System::Runtime::Remoting {
@@ -45,19 +45,19 @@ public:
 
   constexpr void __cordl_internal_set_type_name(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5f8567c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f6c8e8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_AssemblyName, addr 0x5f85680, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AssemblyName, addr 0x5f6c8ec, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_AssemblyName();
 
-  /// @brief Method get_TypeName, addr 0x5f85690, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_TypeName, addr 0x5f6c8fc, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_TypeName();
 
-  /// @brief Method set_AssemblyName, addr 0x5f85688, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_AssemblyName, addr 0x5f6c8f4, size 0x8, virtual false, abstract: false, final false
   inline void set_AssemblyName(::StringW value);
 
-  /// @brief Method set_TypeName, addr 0x5f85698, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_TypeName, addr 0x5f6c904, size 0x8, virtual false, abstract: false, final false
   inline void set_TypeName(::StringW value);
 
 protected:

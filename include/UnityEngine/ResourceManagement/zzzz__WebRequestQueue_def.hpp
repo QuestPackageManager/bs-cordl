@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ResourceManagement/WebRequestQueue.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -49,25 +49,25 @@ public:
   __declspec(property(get = getStaticF_s_QueuedOperations,
                       put = setStaticF_s_QueuedOperations)) ::System::Collections::Generic::Queue_1<::UnityEngine::ResourceManagement::WebRequestQueueOperation*>* s_QueuedOperations;
 
-  /// @brief Method BeginWebRequest, addr 0x6d76678, size 0x2b8, virtual false, abstract: false, final false
+  /// @brief Method BeginWebRequest, addr 0x6d5d8f0, size 0x2b8, virtual false, abstract: false, final false
   static inline void BeginWebRequest(::UnityEngine::ResourceManagement::WebRequestQueueOperation* queueOperation);
 
-  /// @brief Method DequeueRequest, addr 0x6d76ebc, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method DequeueRequest, addr 0x6d5e134, size 0xbc, virtual false, abstract: false, final false
   static inline void DequeueRequest(::UnityEngine::Networking::UnityWebRequestAsyncOperation* operation);
 
-  /// @brief Method OnWebAsyncOpComplete, addr 0x6d76f78, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method OnWebAsyncOpComplete, addr 0x6d5e1f0, size 0xac, virtual false, abstract: false, final false
   static inline void OnWebAsyncOpComplete(::UnityEngine::AsyncOperation* operation);
 
-  /// @brief Method OnWebAsyncOpComplete, addr 0x6d76da0, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method OnWebAsyncOpComplete, addr 0x6d5e018, size 0x11c, virtual false, abstract: false, final false
   static inline void OnWebAsyncOpComplete(::UnityEngine::Networking::UnityWebRequestAsyncOperation* operation);
 
-  /// @brief Method QueueRequest, addr 0x6d76560, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method QueueRequest, addr 0x6d5d7d8, size 0x118, virtual false, abstract: false, final false
   static inline ::UnityEngine::ResourceManagement::WebRequestQueueOperation* QueueRequest(::UnityEngine::Networking::UnityWebRequest* request);
 
-  /// @brief Method SetMaxConcurrentRequests, addr 0x6d7649c, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method SetMaxConcurrentRequests, addr 0x6d5d714, size 0xc4, virtual false, abstract: false, final false
   static inline void SetMaxConcurrentRequests(int32_t maxRequests);
 
-  /// @brief Method WaitForRequestToBeActive, addr 0x6d76930, size 0x3d0, virtual false, abstract: false, final false
+  /// @brief Method WaitForRequestToBeActive, addr 0x6d5dba8, size 0x3d0, virtual false, abstract: false, final false
   static inline void WaitForRequestToBeActive(::UnityEngine::ResourceManagement::WebRequestQueueOperation* request, int32_t millisecondsTimeout);
 
   static inline ::System::Collections::Generic::List_1<::UnityEngine::Networking::UnityWebRequestAsyncOperation*>* getStaticF_s_ActiveRequests();
@@ -97,7 +97,7 @@ public:
   WebRequestQueue(WebRequestQueue const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19171 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19169 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

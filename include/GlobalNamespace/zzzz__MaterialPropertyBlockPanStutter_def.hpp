@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MaterialPropertyBlockPanStutter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__Vector4_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -54,7 +54,7 @@ namespace GlobalNamespace {
 struct CORDL_TYPE MaterialPropertyBlockPanStutter_PannedLayer {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x5cc025c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca7e7c, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor(::StringW scaleOffsetPropertyName, ::StringW speedPropertyName, float_t panRatePerSec);
 
   // Ctor Parameters []
@@ -66,7 +66,7 @@ public:
   constexpr MaterialPropertyBlockPanStutter_PannedLayer(int32_t scaleOffsetPropertyId, int32_t speedPropertyId, float_t panRatePerSec) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19972 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19970 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xc };
@@ -108,7 +108,7 @@ public:
   constexpr MaterialPropertyBlockPanStutter_LayerCache(::UnityEngine::Vector4 baseScaleOffset, ::UnityEngine::Vector4 panSpeed, bool isEnabled) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19973 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19971 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x24 };
@@ -235,33 +235,33 @@ public:
   /// @brief Field kTimeOffsetPropertyId, offset 0xffffffff, size 0x4
   __declspec(property(get = getStaticF_kTimeOffsetPropertyId, put = setStaticF_kTimeOffsetPropertyId)) int32_t kTimeOffsetPropertyId;
 
-  /// @brief Method AdvancePhase, addr 0x5cbfaac, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method AdvancePhase, addr 0x5ca76cc, size 0xc4, virtual false, abstract: false, final false
   inline void AdvancePhase();
 
-  /// @brief Method ApplyLayerOffsets, addr 0x5cbfb70, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method ApplyLayerOffsets, addr 0x5ca7790, size 0xdc, virtual false, abstract: false, final false
   inline void ApplyLayerOffsets(::UnityEngine::MaterialPropertyBlock* materialPropertyBlock);
 
-  /// @brief Method GetFirstSharedMaterial, addr 0x5cbfc4c, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method GetFirstSharedMaterial, addr 0x5ca786c, size 0x38, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Material> GetFirstSharedMaterial(::ArrayW<::UnityEngine::Renderer*> renderers);
 
-  /// @brief Method IsLayerGlitchEnabled, addr 0x5cbfd8c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method IsLayerGlitchEnabled, addr 0x5ca79ac, size 0x30, virtual false, abstract: false, final false
   inline bool IsLayerGlitchEnabled(int32_t index);
 
   static inline ::GlobalNamespace::MaterialPropertyBlockPanStutter* New_ctor();
 
-  /// @brief Method OnEnable, addr 0x5cbf458, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5ca7078, size 0xac, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method RefreshLayerCaches, addr 0x5cbf504, size 0x420, virtual false, abstract: false, final false
+  /// @brief Method RefreshLayerCaches, addr 0x5ca7124, size 0x420, virtual false, abstract: false, final false
   inline void RefreshLayerCaches(bool shouldWarnIfUnsupported);
 
-  /// @brief Method ResolveLayers, addr 0x5cbfc84, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method ResolveLayers, addr 0x5ca78a4, size 0x108, virtual false, abstract: false, final false
   static inline ::ArrayW<::GlobalNamespace::MaterialPropertyBlockPanStutter_PannedLayer> ResolveLayers(::UnityEngine::Material* material);
 
-  /// @brief Method SetLayerEnabled, addr 0x5cbfdbc, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method SetLayerEnabled, addr 0x5ca79dc, size 0x4c, virtual false, abstract: false, final false
   inline bool SetLayerEnabled(int32_t index, bool isEnabled);
 
-  /// @brief Method Update, addr 0x5cbf924, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5ca7544, size 0x188, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::ArrayW<::GlobalNamespace::MaterialPropertyBlockPanStutter_PannedLayer> const& __cordl_internal_get__activeLayers() const;
@@ -420,7 +420,7 @@ public:
 
   constexpr void __cordl_internal_set__wasUsingSharedTimeOffset(bool value);
 
-  /// @brief Method .ctor, addr 0x5cbfe08, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca7a28, size 0x24, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<::GlobalNamespace::MaterialPropertyBlockPanStutter_PannedLayer> getStaticF_kEmissionTexLayers();
@@ -450,7 +450,7 @@ public:
   MaterialPropertyBlockPanStutter(MaterialPropertyBlockPanStutter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19974 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19972 };
 
   /// @brief Field kDistortionPanRatePerSec offset 0xffffffff size 0x4
   static constexpr float_t kDistortionPanRatePerSec{ static_cast<float_t>(0.1f) };

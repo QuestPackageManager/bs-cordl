@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/CreateXmlSerializableDelegate.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
@@ -28,12 +28,12 @@ namespace System::Runtime::Serialization {
 class CORDL_TYPE CreateXmlSerializableDelegate : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method Invoke, addr 0x65c65a4, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x65ad81c, size 0x14, virtual true, abstract: false, final false
   inline ::System::Xml::Serialization::IXmlSerializable* Invoke();
 
   static inline ::System::Runtime::Serialization::CreateXmlSerializableDelegate* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x65c653c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65ad7b4, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -51,7 +51,7 @@ public:
   CreateXmlSerializableDelegate(CreateXmlSerializableDelegate const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16537 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16535 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

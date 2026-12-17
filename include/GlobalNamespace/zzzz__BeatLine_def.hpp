@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatLine.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__LightWithIdMonoBehaviour_def.hpp"
@@ -50,7 +50,7 @@ public:
   // Declarations
   static inline ::GlobalNamespace::BeatLine_Pool* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5d100c4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cf7ce4, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -117,16 +117,16 @@ public:
 
   __declspec(property(get = get_rotation)) float_t rotation;
 
-  /// @brief Method AddHighlight, addr 0x5d0fdb4, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method AddHighlight, addr 0x5cf79d4, size 0xb4, virtual false, abstract: false, final false
   inline void AddHighlight(float_t noteTime);
 
-  /// @brief Method ColorWasSet, addr 0x5d0fda8, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method ColorWasSet, addr 0x5cf79c8, size 0xc, virtual true, abstract: false, final false
   inline void ColorWasSet(::UnityEngine::Color color);
 
-  /// @brief Method Init, addr 0x5d0fcdc, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5cf78fc, size 0xcc, virtual false, abstract: false, final false
   inline void Init(::UnityEngine::Vector3 position, float_t rotation);
 
-  /// @brief Method ManualUpdate, addr 0x5d0fe68, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method ManualUpdate, addr 0x5cf7a88, size 0x190, virtual false, abstract: false, final false
   inline void ManualUpdate(float_t songTime);
 
   static inline ::GlobalNamespace::BeatLine* New_ctor();
@@ -185,13 +185,13 @@ public:
 
   constexpr void __cordl_internal_set__variableMovementDataProvider(::GlobalNamespace::VariableMovementDataProvider* value);
 
-  /// @brief Method .ctor, addr 0x5d0fff8, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cf7c18, size 0xcc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_isFinished, addr 0x5d0fc7c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method get_isFinished, addr 0x5cf789c, size 0x58, virtual false, abstract: false, final false
   inline bool get_isFinished();
 
-  /// @brief Method get_rotation, addr 0x5d0fcd4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rotation, addr 0x5cf78f4, size 0x8, virtual false, abstract: false, final false
   inline float_t get_rotation();
 
 protected:

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RenderPipelineAsset.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__ScriptableObject_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(RenderPipelineAsset)
 namespace System {
 class Type;
@@ -95,18 +95,18 @@ public:
   /// @brief Method CreatePipeline, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::UnityEngine::Rendering::RenderPipeline* CreatePipeline();
 
-  /// @brief Method EnsureGlobalSettings, addr 0x6fbe8d8, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method EnsureGlobalSettings, addr 0x6fa5b5c, size 0x4, virtual true, abstract: false, final false
   inline void EnsureGlobalSettings();
 
-  /// @brief Method InternalCreatePipeline, addr 0x6fbe618, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method InternalCreatePipeline, addr 0x6fa589c, size 0xe8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderPipeline* InternalCreatePipeline();
 
   static inline ::UnityEngine::Rendering::RenderPipelineAsset* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x6fbe97c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x6fa5c00, size 0x4, virtual true, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnValidate, addr 0x6fbe8dc, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnValidate, addr 0x6fa5b60, size 0x4, virtual true, abstract: false, final false
   inline void OnValidate();
 
   constexpr bool const& __cordl_internal_get__requiresCompatibleRenderPipelineGlobalSettings_k__BackingField() const;
@@ -115,86 +115,86 @@ public:
 
   constexpr void __cordl_internal_set__requiresCompatibleRenderPipelineGlobalSettings_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x6fbeb94, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fa5e18, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_autodeskInteractiveMaskedShader, addr 0x6fbe718, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_autodeskInteractiveMaskedShader, addr 0x6fa599c, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> get_autodeskInteractiveMaskedShader();
 
-  /// @brief Method get_autodeskInteractiveShader, addr 0x6fbe708, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_autodeskInteractiveShader, addr 0x6fa598c, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> get_autodeskInteractiveShader();
 
-  /// @brief Method get_autodeskInteractiveTransparentShader, addr 0x6fbe710, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_autodeskInteractiveTransparentShader, addr 0x6fa5994, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> get_autodeskInteractiveTransparentShader();
 
-  /// @brief Method get_default2DMaskMaterial, addr 0x6fbe770, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_default2DMaskMaterial, addr 0x6fa59f4, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> get_default2DMaskMaterial();
 
-  /// @brief Method get_default2DMaterial, addr 0x6fbe768, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_default2DMaterial, addr 0x6fa59ec, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> get_default2DMaterial();
 
-  /// @brief Method get_defaultLineMaterial, addr 0x6fbe740, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_defaultLineMaterial, addr 0x6fa59c4, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> get_defaultLineMaterial();
 
-  /// @brief Method get_defaultMaterial, addr 0x6fbe700, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_defaultMaterial, addr 0x6fa5984, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> get_defaultMaterial();
 
-  /// @brief Method get_defaultParticleMaterial, addr 0x6fbe738, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_defaultParticleMaterial, addr 0x6fa59bc, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> get_defaultParticleMaterial();
 
-  /// @brief Method get_defaultShader, addr 0x6fbe778, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_defaultShader, addr 0x6fa59fc, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> get_defaultShader();
 
-  /// @brief Method get_defaultSpeedTree7Shader, addr 0x6fbe780, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_defaultSpeedTree7Shader, addr 0x6fa5a04, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> get_defaultSpeedTree7Shader();
 
-  /// @brief Method get_defaultSpeedTree8Shader, addr 0x6fbe788, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_defaultSpeedTree8Shader, addr 0x6fa5a0c, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> get_defaultSpeedTree8Shader();
 
-  /// @brief Method get_defaultSpeedTree9Shader, addr 0x6fbe790, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_defaultSpeedTree9Shader, addr 0x6fa5a14, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> get_defaultSpeedTree9Shader();
 
-  /// @brief Method get_defaultTerrainMaterial, addr 0x6fbe748, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_defaultTerrainMaterial, addr 0x6fa59cc, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> get_defaultTerrainMaterial();
 
-  /// @brief Method get_defaultUIETC1SupportedMaterial, addr 0x6fbe760, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_defaultUIETC1SupportedMaterial, addr 0x6fa59e4, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> get_defaultUIETC1SupportedMaterial();
 
-  /// @brief Method get_defaultUIMaterial, addr 0x6fbe750, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_defaultUIMaterial, addr 0x6fa59d4, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> get_defaultUIMaterial();
 
-  /// @brief Method get_defaultUIOverdrawMaterial, addr 0x6fbe758, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_defaultUIOverdrawMaterial, addr 0x6fa59dc, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> get_defaultUIOverdrawMaterial();
 
-  /// @brief Method get_pipelineType, addr 0x6fbe81c, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method get_pipelineType, addr 0x6fa5aa0, size 0x78, virtual true, abstract: false, final false
   inline ::System::Type* get_pipelineType();
 
-  /// @brief Method get_pipelineTypeFullName, addr 0x6fbe894, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_pipelineTypeFullName, addr 0x6fa5b18, size 0x44, virtual false, abstract: false, final false
   inline ::StringW get_pipelineTypeFullName();
 
-  /// @brief Method get_prefixedRenderingLayerMaskNames, addr 0x6fbeb8c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_prefixedRenderingLayerMaskNames, addr 0x6fa5e10, size 0x8, virtual true, abstract: false, final false
   inline ::ArrayW<::StringW> get_prefixedRenderingLayerMaskNames();
 
-  /// @brief Method get_renderPipelineShaderTag, addr 0x6fbe798, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method get_renderPipelineShaderTag, addr 0x6fa5a1c, size 0x84, virtual true, abstract: false, final false
   inline ::StringW get_renderPipelineShaderTag();
 
-  /// @brief Method get_renderPipelineType, addr 0x6fbeb0c, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method get_renderPipelineType, addr 0x6fa5d90, size 0x78, virtual true, abstract: false, final false
   inline ::System::Type* get_renderPipelineType();
 
-  /// @brief Method get_renderingLayerMaskNames, addr 0x6fbeb84, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_renderingLayerMaskNames, addr 0x6fa5e08, size 0x8, virtual true, abstract: false, final false
   inline ::ArrayW<::StringW> get_renderingLayerMaskNames();
 
   /// [CompilerGenerated]
-  /// @brief Method get_requiresCompatibleRenderPipelineGlobalSettings, addr 0x6fbeb04, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_requiresCompatibleRenderPipelineGlobalSettings, addr 0x6fa5d88, size 0x8, virtual true, abstract: false, final false
   inline bool get_requiresCompatibleRenderPipelineGlobalSettings();
 
-  /// @brief Method get_terrainDetailGrassBillboardShader, addr 0x6fbe730, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_terrainDetailGrassBillboardShader, addr 0x6fa59b4, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> get_terrainDetailGrassBillboardShader();
 
-  /// @brief Method get_terrainDetailGrassShader, addr 0x6fbe728, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_terrainDetailGrassShader, addr 0x6fa59ac, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> get_terrainDetailGrassShader();
 
-  /// @brief Method get_terrainDetailLitShader, addr 0x6fbe720, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_terrainDetailLitShader, addr 0x6fa59a4, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> get_terrainDetailLitShader();
 
 protected:
@@ -212,7 +212,7 @@ public:
   RenderPipelineAsset(RenderPipelineAsset const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10431 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10429 };
 
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]
   /// [CompilerGenerated]

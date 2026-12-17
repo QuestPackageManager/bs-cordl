@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/ExceptionTrace.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Exception_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ExceptionTrace)
 namespace System::Diagnostics {
 struct TraceEventType;
@@ -42,10 +42,10 @@ public:
   /// @brief Field eventSourceName, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_eventSourceName, put = __cordl_internal_set_eventSourceName)) ::StringW eventSourceName;
 
-  /// @brief Method ArgumentOutOfRange, addr 0x65ea728, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method ArgumentOutOfRange, addr 0x65d19a0, size 0xac, virtual false, abstract: false, final false
   inline ::System::ArgumentOutOfRangeException* ArgumentOutOfRange(::StringW paramName, ::System::Object* actualValue, ::StringW message);
 
-  /// @brief Method BreakOnException, addr 0x65eb4dc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method BreakOnException, addr 0x65d2754, size 0x4, virtual false, abstract: false, final false
   inline void BreakOnException(::System::Exception* exception);
 
   static inline ::System::Runtime::ExceptionTrace* New_ctor(::StringW eventSourceName, ::System::Runtime::Diagnostics::EtwDiagnosticTrace* diagnosticTrace);
@@ -60,7 +60,7 @@ public:
     requires(::cordl_internals::type_constraint<TException, ::System::Exception*>)
   inline TException TraceException(TException exception, ::StringW eventSource);
 
-  /// @brief Method TraceHandledException, addr 0x65ea7d4, size 0x238, virtual false, abstract: false, final false
+  /// @brief Method TraceHandledException, addr 0x65d1a4c, size 0x238, virtual false, abstract: false, final false
   inline void TraceHandledException(::System::Exception* exception, ::System::Diagnostics::TraceEventType traceEventType);
 
   constexpr ::System::Runtime::Diagnostics::EtwDiagnosticTrace* const& __cordl_internal_get_diagnosticTrace() const;
@@ -75,7 +75,7 @@ public:
 
   constexpr void __cordl_internal_set_eventSourceName(::StringW value);
 
-  /// @brief Method .ctor, addr 0x65ea720, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65d1998, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW eventSourceName, ::System::Runtime::Diagnostics::EtwDiagnosticTrace* diagnosticTrace);
 
 protected:
@@ -93,7 +93,7 @@ public:
   ExceptionTrace(ExceptionTrace const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22080 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21996 };
 
   /// @brief Field eventSourceName, offset: 0x10, size: 0x8, def value: None
   ::StringW ___eventSourceName;

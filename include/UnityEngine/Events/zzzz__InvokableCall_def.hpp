@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Events/InvokableCall.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Events/zzzz__BaseInvokableCall_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(InvokableCall)
 namespace System::Reflection {
 class MethodInfo;
@@ -32,13 +32,13 @@ public:
   /// @brief Field Delegate, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_Delegate, put = __cordl_internal_set_Delegate)) ::UnityEngine::Events::UnityAction* Delegate;
 
-  /// @brief Method Find, addr 0x6f960ac, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method Find, addr 0x6f7d330, size 0x50, virtual true, abstract: false, final false
   inline bool Find(::System::Object* targetObj, ::System::Reflection::MethodInfo* method);
 
-  /// @brief Method Invoke, addr 0x6f96070, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Invoke, addr 0x6f7d2f4, size 0x3c, virtual false, abstract: false, final false
   inline void Invoke();
 
-  /// @brief Method Invoke, addr 0x6f96034, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x6f7d2b8, size 0x3c, virtual true, abstract: false, final false
   inline void Invoke(::ArrayW<::System::Object*> args);
 
   static inline ::UnityEngine::Events::InvokableCall* New_ctor(::UnityEngine::Events::UnityAction* action);
@@ -51,18 +51,18 @@ public:
 
   constexpr void __cordl_internal_set_Delegate(::UnityEngine::Events::UnityAction* value);
 
-  /// @brief Method .ctor, addr 0x6f96030, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f7d2b4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Events::UnityAction* action);
 
-  /// @brief Method .ctor, addr 0x6f95f58, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f7d1dc, size 0xd8, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* target, ::System::Reflection::MethodInfo* theFunction);
 
   /// [CompilerGenerated]
-  /// @brief Method add_Delegate, addr 0x6f95e00, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_Delegate, addr 0x6f7d084, size 0xac, virtual false, abstract: false, final false
   inline void add_Delegate(::UnityEngine::Events::UnityAction* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_Delegate, addr 0x6f95eac, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_Delegate, addr 0x6f7d130, size 0xac, virtual false, abstract: false, final false
   inline void remove_Delegate(::UnityEngine::Events::UnityAction* value);
 
 protected:
@@ -80,7 +80,7 @@ public:
   InvokableCall(InvokableCall const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10040 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10038 };
 
   /// [CompilerGenerated]
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "HMUI/UIKeyboardKey.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__KeyCode_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(UIKeyboardKey)
 namespace TMPro {
 class TextMeshProUGUI;
@@ -48,12 +48,12 @@ public:
 
   __declspec(property(get = get_textComponent)) ::UnityW<::TMPro::TextMeshProUGUI> textComponent;
 
-  /// @brief Method Awake, addr 0x5cca4c0, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5cb20e0, size 0xa4, virtual false, abstract: false, final false
   inline void Awake();
 
   static inline ::HMUI::UIKeyboardKey* New_ctor();
 
-  /// @brief Method OnValidate, addr 0x5cca564, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method OnValidate, addr 0x5cb2184, size 0xe4, virtual false, abstract: false, final false
   inline void OnValidate();
 
   constexpr bool const& __cordl_internal_get__canBeUppercase() const;
@@ -86,16 +86,16 @@ public:
 
   constexpr void __cordl_internal_set__text(::UnityW<::TMPro::TextMeshProUGUI> value);
 
-  /// @brief Method .ctor, addr 0x5cca648, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cb2268, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_canBeUppercase, addr 0x5cca4b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_canBeUppercase, addr 0x5cb20d0, size 0x8, virtual false, abstract: false, final false
   inline bool get_canBeUppercase();
 
-  /// @brief Method get_keyCode, addr 0x5cca4a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_keyCode, addr 0x5cb20c8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::KeyCode get_keyCode();
 
-  /// @brief Method get_textComponent, addr 0x5cca4b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_textComponent, addr 0x5cb20d8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::TMPro::TextMeshProUGUI> get_textComponent();
 
 protected:
@@ -113,7 +113,7 @@ public:
   UIKeyboardKey(UIKeyboardKey const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19647 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19645 };
 
   /// [SerializeField]
   /// @brief Field _keyCode, offset: 0x20, size: 0x4, def value: None

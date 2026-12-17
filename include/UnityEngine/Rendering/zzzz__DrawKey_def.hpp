@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/DrawKey.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__BatchDrawCommandFlags_def.hpp"
@@ -30,10 +30,10 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::Rendering::DrawKey>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::Rendering::DrawKey>*();
 
-  /// @brief Method Equals, addr 0x6c85fb0, size 0x168, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6c6d228, size 0x168, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::Rendering::DrawKey other);
 
-  /// @brief Method GetHashCode, addr 0x6c86118, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6c6d390, size 0x78, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::Rendering::DrawKey>"
@@ -54,7 +54,7 @@ public:
                     int32_t lightmapIndex) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18198 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18196 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x3c };

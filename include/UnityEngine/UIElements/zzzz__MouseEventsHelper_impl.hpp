@@ -12,7 +12,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::UIElements::VisualElement*, ::UnityEngine::UIElements::VisualElement*, ::UnityEngine::UIElements::IMouseEvent*,
                                                                 ::UnityEngine::Vector2)>(&::UnityEngine::UIElements::MouseEventsHelper::SendMouseOverMouseOut)> {
   constexpr static std::size_t size = 0x2b0;
-  constexpr static std::size_t addrs = 0x7263870;
+  constexpr static std::size_t addrs = 0x724aaf4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -36,7 +36,7 @@ inline void UnityEngine::UIElements::MouseEventsHelper::SendEnterLeave(::UnityEn
                                                              { ::i2c::class_of<TLeaveEvent>(), ::i2c::class_of<TEnterEvent>() },
                                                              { ::i2c::type_of<::UnityEngine::UIElements::VisualElement*>(), ::i2c::type_of<::UnityEngine::UIElements::VisualElement*>(),
                                                                ::i2c::type_of<::UnityEngine::UIElements::IMouseEvent*>(), ::i2c::type_of<::UnityEngine::Vector2>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TLeaveEvent>(), ::i2c::class_of<TEnterEvent>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TLeaveEvent>(), ::i2c::class_of<TEnterEvent>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, previousTopElementUnderMouse, currentTopElementUnderMouse, triggerEvent, mousePosition);
 }
 inline void UnityEngine::UIElements::MouseEventsHelper::SendMouseOverMouseOut(::UnityEngine::UIElements::VisualElement* previousTopElementUnderMouse,

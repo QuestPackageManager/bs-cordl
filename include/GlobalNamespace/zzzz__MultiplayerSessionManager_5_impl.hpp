@@ -855,7 +855,7 @@ inline void GlobalNamespace::MultiplayerSessionManager_5<TMessageType, TConnecte
       (::i2c::find_method(
           ::i2c::class_of<::GlobalNamespace::MultiplayerSessionManager_5<TMessageType, TConnectedPlayerSessionManager, TConnectedPlayer, TConnectedPlayerImpl, TGameSpecificIdentityData>*>(),
           { "RegisterCallback", { ::i2c::class_of<T>() }, { ::i2c::type_of<TMessageType>(), ::i2c::type_of<::System::Action_2<T, TConnectedPlayer>*>(), ::i2c::type_of<::System::Func_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, serializerType, callback, constructor);
 }
 template <typename TMessageType, typename TConnectedPlayerSessionManager, typename TConnectedPlayer, typename TConnectedPlayerImpl, typename TGameSpecificIdentityData>
@@ -868,7 +868,7 @@ inline void GlobalNamespace::MultiplayerSessionManager_5<TMessageType, TConnecte
       (::i2c::find_method(
           ::i2c::class_of<::GlobalNamespace::MultiplayerSessionManager_5<TMessageType, TConnectedPlayerSessionManager, TConnectedPlayer, TConnectedPlayerImpl, TGameSpecificIdentityData>*>(),
           { "UnregisterCallback", { ::i2c::class_of<T>() }, { ::i2c::type_of<TMessageType>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, serializerType);
 }
 template <typename TMessageType, typename TConnectedPlayerSessionManager, typename TConnectedPlayer, typename TConnectedPlayerImpl, typename TGameSpecificIdentityData>
@@ -942,7 +942,7 @@ inline void GlobalNamespace::MultiplayerSessionManager_5<TMessageType, TConnecte
       (::i2c::find_method(
           ::i2c::class_of<::GlobalNamespace::MultiplayerSessionManager_5<TMessageType, TConnectedPlayerSessionManager, TConnectedPlayer, TConnectedPlayerImpl, TGameSpecificIdentityData>*>(),
           { "Send", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, message);
 }
 template <typename TMessageType, typename TConnectedPlayerSessionManager, typename TConnectedPlayer, typename TConnectedPlayerImpl, typename TGameSpecificIdentityData>
@@ -955,7 +955,7 @@ inline void GlobalNamespace::MultiplayerSessionManager_5<TMessageType, TConnecte
       (::i2c::find_method(
           ::i2c::class_of<::GlobalNamespace::MultiplayerSessionManager_5<TMessageType, TConnectedPlayerSessionManager, TConnectedPlayer, TConnectedPlayerImpl, TGameSpecificIdentityData>*>(),
           { "SendToPlayer", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>(), ::i2c::type_of<::GlobalNamespace::IConnectedPlayer*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, message, player);
 }
 template <typename TMessageType, typename TConnectedPlayerSessionManager, typename TConnectedPlayer, typename TConnectedPlayerImpl, typename TGameSpecificIdentityData>
@@ -967,7 +967,7 @@ inline void GlobalNamespace::MultiplayerSessionManager_5<TMessageType, TConnecte
       (::i2c::find_method(
           ::i2c::class_of<::GlobalNamespace::MultiplayerSessionManager_5<TMessageType, TConnectedPlayerSessionManager, TConnectedPlayer, TConnectedPlayerImpl, TGameSpecificIdentityData>*>(),
           { "SendUnreliable", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, message);
 }
 template <typename TMessageType, typename TConnectedPlayerSessionManager, typename TConnectedPlayer, typename TConnectedPlayerImpl, typename TGameSpecificIdentityData>
@@ -981,7 +981,7 @@ GlobalNamespace::MultiplayerSessionManager_5<TMessageType, TConnectedPlayerSessi
       (::i2c::find_method(
           ::i2c::class_of<::GlobalNamespace::MultiplayerSessionManager_5<TMessageType, TConnectedPlayerSessionManager, TConnectedPlayer, TConnectedPlayerImpl, TGameSpecificIdentityData>*>(),
           { "SendUnreliableEncryptedToPlayer", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>(), ::i2c::type_of<::GlobalNamespace::IConnectedPlayer*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, message, player);
 }
 template <typename TMessageType, typename TConnectedPlayerSessionManager, typename TConnectedPlayer, typename TConnectedPlayerImpl, typename TGameSpecificIdentityData>
@@ -994,7 +994,7 @@ inline void GlobalNamespace::MultiplayerSessionManager_5<TMessageType, TConnecte
       (::i2c::find_method(
           ::i2c::class_of<::GlobalNamespace::MultiplayerSessionManager_5<TMessageType, TConnectedPlayerSessionManager, TConnectedPlayer, TConnectedPlayerImpl, TGameSpecificIdentityData>*>(),
           { "SendUnreliableOnlyToFirstDegreeConnections", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, message);
 }
 template <typename TMessageType, typename TConnectedPlayerSessionManager, typename TConnectedPlayer, typename TConnectedPlayerImpl, typename TGameSpecificIdentityData>
@@ -1010,7 +1010,7 @@ GlobalNamespace::MultiplayerSessionManager_5<TMessageType, TConnectedPlayerSessi
           { "SendUnreliableFromPlayerToPlayer",
             { ::i2c::class_of<T>() },
             { ::i2c::type_of<T>(), ::i2c::type_of<::GlobalNamespace::IConnectedPlayer*>(), ::i2c::type_of<::GlobalNamespace::IConnectedPlayer*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, message, fromPlayer, toPlayer);
 }
 template <typename TMessageType, typename TConnectedPlayerSessionManager, typename TConnectedPlayer, typename TConnectedPlayerImpl, typename TGameSpecificIdentityData>

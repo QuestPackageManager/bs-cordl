@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Serialization/XmlSerializer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(XmlSerializer)
 namespace System::Collections {
@@ -111,7 +111,7 @@ public:
   /// @brief Field WriterType, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_WriterType, put = __cordl_internal_set_WriterType)) ::System::Type* WriterType;
 
-  /// @brief Method CreateWriter, addr 0x6776e00, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method CreateWriter, addr 0x675e078, size 0xc4, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::XmlSerializationWriter* CreateWriter();
 
   constexpr ::System::Xml::Serialization::XmlSerializerImplementation* const& __cordl_internal_get_Implementation() const;
@@ -153,7 +153,7 @@ public:
   XmlSerializer_SerializerData(XmlSerializer_SerializerData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11512 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11510 };
 
   /// @brief Field ReaderMethod, offset: 0x10, size: 0x8, def value: None
   ::System::Reflection::MethodInfo* ___ReaderMethod;
@@ -229,52 +229,52 @@ public:
   /// @brief Field typeMapping, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_typeMapping, put = __cordl_internal_set_typeMapping)) ::System::Xml::Serialization::XmlMapping* typeMapping;
 
-  /// @brief Method CreateReader, addr 0x6776118, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method CreateReader, addr 0x675d390, size 0x38, virtual true, abstract: false, final false
   inline ::System::Xml::Serialization::XmlSerializationReader* CreateReader();
 
-  /// @brief Method CreateReader, addr 0x6776298, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method CreateReader, addr 0x675d510, size 0x60, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::XmlSerializationReader* CreateReader(::System::Xml::Serialization::XmlMapping* typeMapping);
 
-  /// @brief Method CreateWriter, addr 0x6776150, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method CreateWriter, addr 0x675d3c8, size 0x38, virtual true, abstract: false, final false
   inline ::System::Xml::Serialization::XmlSerializationWriter* CreateWriter();
 
-  /// @brief Method CreateWriter, addr 0x6776c08, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method CreateWriter, addr 0x675de80, size 0x1f8, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::XmlSerializationWriter* CreateWriter(::System::Xml::Serialization::XmlMapping* typeMapping);
 
-  /// @brief Method Deserialize, addr 0x67762f8, size 0x310, virtual true, abstract: false, final false
+  /// @brief Method Deserialize, addr 0x675d570, size 0x310, virtual true, abstract: false, final false
   inline ::System::Object* Deserialize(::System::Xml::Serialization::XmlSerializationReader* reader);
 
-  /// @brief Method Deserialize, addr 0x6776188, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method Deserialize, addr 0x675d400, size 0xa0, virtual false, abstract: false, final false
   inline ::System::Object* Deserialize(::System::IO::TextReader* textReader);
 
-  /// @brief Method Deserialize, addr 0x6776228, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method Deserialize, addr 0x675d4a0, size 0x70, virtual false, abstract: false, final false
   inline ::System::Object* Deserialize(::System::Xml::XmlReader* xmlReader);
 
   static inline ::System::Xml::Serialization::XmlSerializer* New_ctor(::System::Type* type, ::System::Xml::Serialization::XmlAttributeOverrides* overrides, ::ArrayW<::System::Type*> extraTypes,
                                                                       ::System::Xml::Serialization::XmlRootAttribute* root, ::StringW defaultNamespace);
 
-  /// @brief Method OnUnknownAttribute, addr 0x6776078, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method OnUnknownAttribute, addr 0x675d2f0, size 0x28, virtual true, abstract: false, final false
   inline void OnUnknownAttribute(::System::Xml::Serialization::XmlAttributeEventArgs* e);
 
-  /// @brief Method OnUnknownElement, addr 0x67760a0, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method OnUnknownElement, addr 0x675d318, size 0x28, virtual true, abstract: false, final false
   inline void OnUnknownElement(::System::Xml::Serialization::XmlElementEventArgs* e);
 
-  /// @brief Method OnUnknownNode, addr 0x67760c8, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method OnUnknownNode, addr 0x675d340, size 0x28, virtual true, abstract: false, final false
   inline void OnUnknownNode(::System::Xml::Serialization::XmlNodeEventArgs* e);
 
-  /// @brief Method OnUnreferencedObject, addr 0x67760f0, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method OnUnreferencedObject, addr 0x675d368, size 0x28, virtual true, abstract: false, final false
   inline void OnUnreferencedObject(::System::Xml::Serialization::UnreferencedObjectEventArgs* e);
 
-  /// @brief Method Serialize, addr 0x6776608, size 0x224, virtual true, abstract: false, final false
+  /// @brief Method Serialize, addr 0x675d880, size 0x224, virtual true, abstract: false, final false
   inline void Serialize(::System::Object* o, ::System::Xml::Serialization::XmlSerializationWriter* writer);
 
-  /// @brief Method Serialize, addr 0x677682c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method Serialize, addr 0x675daa4, size 0x90, virtual false, abstract: false, final false
   inline void Serialize(::System::IO::TextWriter* textWriter, ::System::Object* o);
 
-  /// @brief Method Serialize, addr 0x6776c00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Serialize, addr 0x675de78, size 0x8, virtual false, abstract: false, final false
   inline void Serialize(::System::Xml::XmlWriter* xmlWriter, ::System::Object* o);
 
-  /// @brief Method Serialize, addr 0x67768bc, size 0x344, virtual false, abstract: false, final false
+  /// @brief Method Serialize, addr 0x675db34, size 0x344, virtual false, abstract: false, final false
   inline void Serialize(::System::Xml::XmlWriter* xmlWriter, ::System::Object* o, ::System::Xml::Serialization::XmlSerializerNamespaces* namespaces);
 
   constexpr bool const& __cordl_internal_get_customSerializer() const;
@@ -319,7 +319,7 @@ public:
 
   constexpr void __cordl_internal_set_typeMapping(::System::Xml::Serialization::XmlMapping* value);
 
-  /// @brief Method .ctor, addr 0x6775f10, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x675d188, size 0x160, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* type, ::System::Xml::Serialization::XmlAttributeOverrides* overrides, ::ArrayW<::System::Type*> extraTypes, ::System::Xml::Serialization::XmlRootAttribute* root,
                     ::StringW defaultNamespace);
 
@@ -333,7 +333,7 @@ public:
 
   static inline ::System::Collections::Hashtable* getStaticF_serializerTypes();
 
-  /// @brief Method get_Mapping, addr 0x6776070, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Mapping, addr 0x675d2e8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::XmlMapping* get_Mapping();
 
   static inline void setStaticF_backgroundGeneration(bool value);
@@ -361,7 +361,7 @@ public:
   XmlSerializer(XmlSerializer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11513 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11511 };
 
   /// @brief Field customSerializer, offset: 0x10, size: 0x1, def value: None
   bool ___customSerializer;

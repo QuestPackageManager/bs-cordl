@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/MeshGizmo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(MeshGizmo)
@@ -68,7 +68,7 @@ public:
   constexpr MeshGizmo___c__DisplayClass10_0(::UnityEngine::Rendering::MeshGizmo* __4__this, ::UnityEngine::Color color) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9196 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9194 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -125,25 +125,25 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method AddWireCube, addr 0x6c23114, size 0x220, virtual false, abstract: false, final false
+  /// @brief Method AddWireCube, addr 0x6c0a38c, size 0x220, virtual false, abstract: false, final false
   inline void AddWireCube(::UnityEngine::Vector3 center, ::UnityEngine::Vector3 size, ::UnityEngine::Color color);
 
-  /// @brief Method Clear, addr 0x6c2306c, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x6c0a2e4, size 0xa8, virtual false, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method Dispose, addr 0x6c23850, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6c0aac8, size 0x5c, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method DrawMesh, addr 0x6c23658, size 0x1bc, virtual false, abstract: false, final false
+  /// @brief Method DrawMesh, addr 0x6c0a8d0, size 0x1bc, virtual false, abstract: false, final false
   inline void DrawMesh(::UnityEngine::Matrix4x4 trs, ::UnityEngine::Material* mat, ::UnityEngine::MeshTopology topology, ::UnityEngine::Rendering::CompareFunction depthTest, ::StringW gizmoName);
 
   static inline ::UnityEngine::Rendering::MeshGizmo* New_ctor(int32_t capacity);
 
-  /// @brief Method RenderWireframe, addr 0x6c23814, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method RenderWireframe, addr 0x6c0aa8c, size 0x3c, virtual false, abstract: false, final false
   inline void RenderWireframe(::UnityEngine::Matrix4x4 trs, ::UnityEngine::Rendering::CompareFunction depthTest, ::StringW gizmoName);
 
   /// [CompilerGenerated]
-  /// @brief Method <AddWireCube>g__AddEdge|10_0, addr 0x6c23334, size 0x324, virtual false, abstract: false, final false
+  /// @brief Method <AddWireCube>g__AddEdge|10_0, addr 0x6c0a5ac, size 0x324, virtual false, abstract: false, final false
   inline void _AddWireCube_g__AddEdge_10_0(::UnityEngine::Vector3 p1, ::UnityEngine::Vector3 p2,
                                            ::by_ref<::UnityEngine::Rendering::MeshGizmo___c__DisplayClass10_0> _cordl_fixed_empty_name_whitespace);
 
@@ -189,7 +189,7 @@ public:
 
   constexpr void __cordl_internal_set_wireMaterial(::UnityW<::UnityEngine::Material> value);
 
-  /// @brief Method .ctor, addr 0x6c22ef8, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c0a170, size 0x174, virtual false, abstract: false, final false
   inline void _ctor(int32_t capacity);
 
   static inline int32_t getStaticF_vertexCountPerCube();
@@ -214,7 +214,7 @@ public:
   MeshGizmo(MeshGizmo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9197 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9195 };
 
   /// @brief Field mesh, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::UnityEngine::Mesh> ___mesh;

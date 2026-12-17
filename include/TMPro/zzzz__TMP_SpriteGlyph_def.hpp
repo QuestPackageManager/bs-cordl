@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "TMPro/TMP_SpriteGlyph.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/TextCore/zzzz__Glyph_def.hpp"
@@ -46,13 +46,13 @@ public:
 
   constexpr void __cordl_internal_set_sprite(::UnityW<::UnityEngine::Sprite> value);
 
-  /// @brief Method .ctor, addr 0x6de70d0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6dce348, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6de72bc, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6dce534, size 0x34, virtual false, abstract: false, final false
   inline void _ctor(uint32_t index, ::UnityEngine::TextCore::GlyphMetrics metrics, ::UnityEngine::TextCore::GlyphRect glyphRect, float_t scale, int32_t atlasIndex);
 
-  /// @brief Method .ctor, addr 0x6de72f0, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6dce568, size 0x38, virtual false, abstract: false, final false
   inline void _ctor(uint32_t index, ::UnityEngine::TextCore::GlyphMetrics metrics, ::UnityEngine::TextCore::GlyphRect glyphRect, float_t scale, int32_t atlasIndex, ::UnityEngine::Sprite* sprite);
 
 protected:
@@ -70,7 +70,7 @@ public:
   TMP_SpriteGlyph(TMP_SpriteGlyph const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16241 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16239 };
 
   /// @brief Field sprite, offset: 0x48, size: 0x8, def value: None
   ::UnityW<::UnityEngine::Sprite> ___sprite;

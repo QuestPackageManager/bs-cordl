@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/CompilerServices/AsyncTaskMethodBuilder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__AsyncTaskMethodBuilder_1_def.hpp"
@@ -57,16 +57,16 @@ public:
              ::cordl_internals::type_constraint<TStateMachine, ::System::Runtime::CompilerServices::IAsyncStateMachine*>)
   inline void AwaitUnsafeOnCompleted(::by_ref<TAwaiter> awaiter, ::by_ref<TStateMachine> stateMachine);
 
-  /// @brief Method Create, addr 0x5fc67ec, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x5fada58, size 0xc, virtual false, abstract: false, final false
   static inline ::System::Runtime::CompilerServices::AsyncTaskMethodBuilder Create();
 
-  /// @brief Method SetException, addr 0x5fc4604, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method SetException, addr 0x5fab870, size 0x84, virtual false, abstract: false, final false
   inline void SetException(::System::Exception* exception);
 
-  /// @brief Method SetResult, addr 0x5fc44ec, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method SetResult, addr 0x5fab758, size 0xb0, virtual false, abstract: false, final false
   inline void SetResult();
 
-  /// @brief Method SetStateMachine, addr 0x5fc43fc, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method SetStateMachine, addr 0x5fab668, size 0x7c, virtual false, abstract: false, final false
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// [DebuggerStepThrough]
@@ -77,7 +77,7 @@ public:
 
   static inline ::System::Threading::Tasks::Task_1<::System::Threading::Tasks::VoidTaskResult>* getStaticF_s_cachedCompleted();
 
-  /// @brief Method get_Task, addr 0x5fc4714, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method get_Task, addr 0x5fab980, size 0x74, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* get_Task();
 
   static inline void setStaticF_s_cachedCompleted(::System::Threading::Tasks::Task_1<::System::Threading::Tasks::VoidTaskResult>* value);

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIToolkitInteroperabilityBridge.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -97,7 +97,7 @@ public:
   static ::UnityEngine::UIElements::UIToolkitInteroperabilityBridge_EventHandlerTypes const WorldSpace;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18080 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18078 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -129,7 +129,7 @@ public:
 
   static inline ::UnityEngine::UIElements::UIToolkitInteroperabilityBridge___c__DisplayClass37_0* New_ctor();
 
-  /// @brief Method <CreatePanelGameObject>b__0, addr 0x72f0884, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <CreatePanelGameObject>b__0, addr 0x72d7b08, size 0x1c, virtual false, abstract: false, final false
   inline void _CreatePanelGameObject_b__0();
 
   constexpr ::UnityEngine::UIElements::UIToolkitInteroperabilityBridge* const& __cordl_internal_get___4__this() const;
@@ -144,7 +144,7 @@ public:
 
   constexpr void __cordl_internal_set_panel(::UnityEngine::UIElements::BaseRuntimePanel* value);
 
-  /// @brief Method .ctor, addr 0x72efb10, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72d6d94, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -162,7 +162,7 @@ public:
   UIToolkitInteroperabilityBridge___c__DisplayClass37_0(UIToolkitInteroperabilityBridge___c__DisplayClass37_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18081 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18079 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::UIElements::UIToolkitInteroperabilityBridge* _____4__this;
@@ -267,60 +267,60 @@ public:
 
   __declspec(property(get = get_worldPickingMaxDistance, put = set_worldPickingMaxDistance)) float_t worldPickingMaxDistance;
 
-  /// @brief Method Apply, addr 0x72f0078, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method Apply, addr 0x72d72fc, size 0x194, virtual false, abstract: false, final false
   inline void Apply(::UnityEngine::UIElements::PanelInputConfiguration* input);
 
-  /// @brief Method ApplyCameraProperties, addr 0x72efce4, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method ApplyCameraProperties, addr 0x72d6f68, size 0x174, virtual false, abstract: false, final false
   inline void ApplyCameraProperties();
 
-  /// @brief Method ApplyOtherProperties, addr 0x72ef1b4, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method ApplyOtherProperties, addr 0x72d6438, size 0x48, virtual false, abstract: false, final false
   inline void ApplyOtherProperties();
 
-  /// @brief Method ApplyOverrideUIToolkitEvents, addr 0x72ef0f8, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method ApplyOverrideUIToolkitEvents, addr 0x72d637c, size 0xac, virtual false, abstract: false, final false
   inline void ApplyOverrideUIToolkitEvents();
 
-  /// @brief Method CreatePanelGameObject, addr 0x72ef7f4, size 0x31c, virtual false, abstract: false, final false
+  /// @brief Method CreatePanelGameObject, addr 0x72d6a78, size 0x31c, virtual false, abstract: false, final false
   inline void CreatePanelGameObject(::UnityEngine::UIElements::BaseRuntimePanel* panel);
 
-  /// @brief Method CreateWorldSpacePanelGameObject, addr 0x72efb14, size 0x1d0, virtual false, abstract: false, final false
+  /// @brief Method CreateWorldSpacePanelGameObject, addr 0x72d6d98, size 0x1d0, virtual false, abstract: false, final false
   inline void CreateWorldSpacePanelGameObject();
 
-  /// @brief Method DestroyPanelGameObject, addr 0x72ef654, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method DestroyPanelGameObject, addr 0x72d68d8, size 0x10c, virtual false, abstract: false, final false
   inline void DestroyPanelGameObject(::UnityEngine::UIElements::BaseRuntimePanel* panel);
 
-  /// @brief Method DestroyWorldSpacePanelGameObject, addr 0x72ef760, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method DestroyWorldSpacePanelGameObject, addr 0x72d69e4, size 0x64, virtual false, abstract: false, final false
   inline void DestroyWorldSpacePanelGameObject();
 
   static inline ::UnityEngine::UIElements::UIToolkitInteroperabilityBridge* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x72f020c, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x72d7490, size 0x15c, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x72efe64, size 0x214, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x72d70e8, size 0x214, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method Start, addr 0x72efe58, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x72d70dc, size 0xc, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method StartTrackingPanel, addr 0x72ef420, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method StartTrackingPanel, addr 0x72d66a4, size 0x70, virtual false, abstract: false, final false
   inline void StartTrackingPanel(::UnityEngine::UIElements::BaseRuntimePanel* panel);
 
-  /// @brief Method StartTrackingUIToolkitPanels, addr 0x72ef25c, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method StartTrackingUIToolkitPanels, addr 0x72d64e0, size 0x1c4, virtual false, abstract: false, final false
   inline void StartTrackingUIToolkitPanels();
 
-  /// @brief Method StopTrackingUIToolkitPanels, addr 0x72ef490, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method StopTrackingUIToolkitPanels, addr 0x72d6714, size 0x1c4, virtual false, abstract: false, final false
   inline void StopTrackingUIToolkitPanels();
 
-  /// @brief Method Update, addr 0x72f0368, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x72d75ec, size 0x4, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdatePanelGameObject, addr 0x72ef7c4, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method UpdatePanelGameObject, addr 0x72d6a48, size 0x30, virtual false, abstract: false, final false
   inline void UpdatePanelGameObject(::UnityEngine::UIElements::BaseRuntimePanel* panel);
 
-  /// @brief Method UpdatePanelGameObjects, addr 0x72f036c, size 0x314, virtual false, abstract: false, final false
+  /// @brief Method UpdatePanelGameObjects, addr 0x72d75f0, size 0x314, virtual false, abstract: false, final false
   inline void UpdatePanelGameObjects();
 
-  /// @brief Method UpdatePanelTracking, addr 0x72f0680, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method UpdatePanelTracking, addr 0x72d7904, size 0x28, virtual false, abstract: false, final false
   inline void UpdatePanelTracking();
 
   constexpr ::System::Collections::Generic::Dictionary_2<::UnityEngine::UIElements::BaseRuntimePanel*, ::System::Action*>* const& __cordl_internal_get_destroyedActions() const;
@@ -437,46 +437,46 @@ public:
 
   constexpr void __cordl_internal_set_trackedPanels(::System::Collections::Generic::HashSet_1<::UnityEngine::UIElements::BaseRuntimePanel*>* value);
 
-  /// @brief Method .ctor, addr 0x72f06a8, size 0x1dc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72d792c, size 0x1dc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_createDefaultPanelComponents, addr 0x72ef21c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_createDefaultPanelComponents, addr 0x72d64a0, size 0x8, virtual false, abstract: false, final false
   inline bool get_createDefaultPanelComponents();
 
-  /// @brief Method get_eventSystem, addr 0x72ef064, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_eventSystem, addr 0x72d62e8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::EventSystems::EventSystem> get_eventSystem();
 
-  /// @brief Method get_handlerTypes, addr 0x72ef1a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_handlerTypes, addr 0x72d6428, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIToolkitInteroperabilityBridge_EventHandlerTypes get_handlerTypes();
 
-  /// @brief Method get_overrideUIToolkitEvents, addr 0x72ef0e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_overrideUIToolkitEvents, addr 0x72d636c, size 0x8, virtual false, abstract: false, final false
   inline bool get_overrideUIToolkitEvents();
 
-  /// @brief Method get_shouldTrackPanels, addr 0x72ef22c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method get_shouldTrackPanels, addr 0x72d64b0, size 0x30, virtual false, abstract: false, final false
   inline bool get_shouldTrackPanels();
 
-  /// @brief Method get_worldPickingLayers, addr 0x72ef1fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_worldPickingLayers, addr 0x72d6480, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_worldPickingLayers();
 
-  /// @brief Method get_worldPickingMaxDistance, addr 0x72ef20c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_worldPickingMaxDistance, addr 0x72d6490, size 0x8, virtual false, abstract: false, final false
   inline float_t get_worldPickingMaxDistance();
 
-  /// @brief Method set_createDefaultPanelComponents, addr 0x72ef224, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_createDefaultPanelComponents, addr 0x72d64a8, size 0x8, virtual false, abstract: false, final false
   inline void set_createDefaultPanelComponents(bool value);
 
-  /// @brief Method set_eventSystem, addr 0x72ef06c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method set_eventSystem, addr 0x72d62f0, size 0x7c, virtual false, abstract: false, final false
   inline void set_eventSystem(::UnityEngine::EventSystems::EventSystem* value);
 
-  /// @brief Method set_handlerTypes, addr 0x72ef1ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_handlerTypes, addr 0x72d6430, size 0x8, virtual false, abstract: false, final false
   inline void set_handlerTypes(::UnityEngine::UIElements::UIToolkitInteroperabilityBridge_EventHandlerTypes value);
 
-  /// @brief Method set_overrideUIToolkitEvents, addr 0x72ef0f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_overrideUIToolkitEvents, addr 0x72d6374, size 0x8, virtual false, abstract: false, final false
   inline void set_overrideUIToolkitEvents(bool value);
 
-  /// @brief Method set_worldPickingLayers, addr 0x72ef204, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_worldPickingLayers, addr 0x72d6488, size 0x8, virtual false, abstract: false, final false
   inline void set_worldPickingLayers(int32_t value);
 
-  /// @brief Method set_worldPickingMaxDistance, addr 0x72ef214, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_worldPickingMaxDistance, addr 0x72d6498, size 0x8, virtual false, abstract: false, final false
   inline void set_worldPickingMaxDistance(float_t value);
 
 protected:
@@ -494,7 +494,7 @@ public:
   UIToolkitInteroperabilityBridge(UIToolkitInteroperabilityBridge const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18082 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18080 };
 
   /// @brief Field m_EventSystem, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::UnityEngine::EventSystems::EventSystem> ___m_EventSystem;

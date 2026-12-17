@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/FormatterServices.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "System/zzzz__Type_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(FormatterServices)
 namespace System::Collections::Concurrent {
@@ -64,7 +64,7 @@ public:
 
   static inline ::System::Runtime::Serialization::FormatterServices___c__DisplayClass9_0* New_ctor();
 
-  /// @brief Method <GetSerializableMembers>b__0, addr 0x5fa41bc, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method <GetSerializableMembers>b__0, addr 0x5f8b428, size 0xb4, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Reflection::MemberInfo*> _GetSerializableMembers_b__0(::System::Runtime::Serialization::MemberHolder* _);
 
   constexpr ::System::Type* const& __cordl_internal_get_type() const;
@@ -73,7 +73,7 @@ public:
 
   constexpr void __cordl_internal_set_type(::System::Type* value);
 
-  /// @brief Method .ctor, addr 0x5fa2e64, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f8a0d0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -131,58 +131,58 @@ public:
   /// @brief Field unsafeTypeForwardersIsEnabledInitialized, offset 0xffffffff, size 0x1
   __declspec(property(get = getStaticF_unsafeTypeForwardersIsEnabledInitialized, put = setStaticF_unsafeTypeForwardersIsEnabledInitialized)) bool unsafeTypeForwardersIsEnabledInitialized;
 
-  /// @brief Method CheckSerializable, addr 0x5fa20a8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method CheckSerializable, addr 0x5f89314, size 0x1c, virtual false, abstract: false, final false
   static inline bool CheckSerializable(::System::RuntimeType* type);
 
-  /// @brief Method GetClrAssemblyName, addr 0x5fa3ad0, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method GetClrAssemblyName, addr 0x5f8ad3c, size 0x16c, virtual false, abstract: false, final false
   static inline ::StringW GetClrAssemblyName(::System::Type* type, ::by_ref<bool> hasTypeForwardedFrom);
 
-  /// @brief Method GetClrTypeFullName, addr 0x5fa3c3c, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method GetClrTypeFullName, addr 0x5f8aea8, size 0x94, virtual false, abstract: false, final false
   static inline ::StringW GetClrTypeFullName(::System::Type* type);
 
-  /// @brief Method GetClrTypeFullNameForArray, addr 0x5fa3cd0, size 0x27c, virtual false, abstract: false, final false
+  /// @brief Method GetClrTypeFullNameForArray, addr 0x5f8af3c, size 0x27c, virtual false, abstract: false, final false
   static inline ::StringW GetClrTypeFullNameForArray(::System::Type* type);
 
-  /// @brief Method GetClrTypeFullNameForNonArrayTypes, addr 0x5fa3f4c, size 0x270, virtual false, abstract: false, final false
+  /// @brief Method GetClrTypeFullNameForNonArrayTypes, addr 0x5f8b1b8, size 0x270, virtual false, abstract: false, final false
   static inline ::StringW GetClrTypeFullNameForNonArrayTypes(::System::Type* type);
 
-  /// @brief Method GetEnableUnsafeTypeForwarders, addr 0x5fa3028, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetEnableUnsafeTypeForwarders, addr 0x5f8a294, size 0x8, virtual false, abstract: false, final false
   static inline bool GetEnableUnsafeTypeForwarders();
 
-  /// @brief Method GetObjectData, addr 0x5fa35d8, size 0x330, virtual false, abstract: false, final false
+  /// @brief Method GetObjectData, addr 0x5f8a844, size 0x330, virtual false, abstract: false, final false
   static inline ::ArrayW<::System::Object*> GetObjectData(::System::Object* obj, ::ArrayW<::System::Reflection::MemberInfo*> members);
 
-  /// @brief Method GetParentTypes, addr 0x5fa27a8, size 0x3a8, virtual false, abstract: false, final false
+  /// @brief Method GetParentTypes, addr 0x5f89a14, size 0x3a8, virtual false, abstract: false, final false
   static inline bool GetParentTypes(::System::RuntimeType* parentType, ::by_ref<::ArrayW<::System::RuntimeType*>> parentTypes, ::by_ref<int32_t> parentTypeCount);
 
-  /// @brief Method GetSerializableMembers, addr 0x5fa1f14, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method GetSerializableMembers, addr 0x5f89180, size 0x194, virtual false, abstract: false, final false
   static inline ::ArrayW<::System::Reflection::MemberInfo*> GetSerializableMembers(::System::RuntimeType* type);
 
-  /// @brief Method GetSerializableMembers, addr 0x5fa2bd8, size 0x28c, virtual false, abstract: false, final false
+  /// @brief Method GetSerializableMembers, addr 0x5f89e44, size 0x28c, virtual false, abstract: false, final false
   static inline ::ArrayW<::System::Reflection::MemberInfo*> GetSerializableMembers(::System::Type* type, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method GetTypeFromAssembly, addr 0x5fa3954, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method GetTypeFromAssembly, addr 0x5f8abc0, size 0x98, virtual false, abstract: false, final false
   static inline ::System::Type* GetTypeFromAssembly(::System::Reflection::Assembly* assem, ::StringW name);
 
-  /// @brief Method GetUninitializedObject, addr 0x5fa2e68, size 0x1bc, virtual false, abstract: false, final false
+  /// @brief Method GetUninitializedObject, addr 0x5f8a0d4, size 0x1bc, virtual false, abstract: false, final false
   static inline ::System::Object* GetUninitializedObject(::System::Type* type);
 
-  /// @brief Method InternalGetSerializableMembers, addr 0x5fa20c4, size 0x6e4, virtual false, abstract: false, final false
+  /// @brief Method InternalGetSerializableMembers, addr 0x5f89330, size 0x6e4, virtual false, abstract: false, final false
   static inline ::ArrayW<::System::Reflection::MemberInfo*> InternalGetSerializableMembers(::System::RuntimeType* type);
 
-  /// @brief Method LoadAssemblyFromString, addr 0x5fa39ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method LoadAssemblyFromString, addr 0x5f8ac58, size 0x8, virtual false, abstract: false, final false
   static inline ::System::Reflection::Assembly* LoadAssemblyFromString(::StringW assemblyName);
 
-  /// @brief Method LoadAssemblyFromStringNoThrow, addr 0x5fa39f4, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method LoadAssemblyFromStringNoThrow, addr 0x5f8ac60, size 0xdc, virtual false, abstract: false, final false
   static inline ::System::Reflection::Assembly* LoadAssemblyFromStringNoThrow(::StringW assemblyName);
 
-  /// @brief Method PopulateObjectMembers, addr 0x5fa32f4, size 0x2e4, virtual false, abstract: false, final false
+  /// @brief Method PopulateObjectMembers, addr 0x5f8a560, size 0x2e4, virtual false, abstract: false, final false
   static inline ::System::Object* PopulateObjectMembers(::System::Object* obj, ::ArrayW<::System::Reflection::MemberInfo*> members, ::ArrayW<::System::Object*> data);
 
-  /// @brief Method SerializationSetValue, addr 0x5fa30dc, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method SerializationSetValue, addr 0x5f8a348, size 0x19c, virtual false, abstract: false, final false
   static inline void SerializationSetValue(::System::Reflection::MemberInfo* fi, ::System::Object* target, ::System::Object* value);
 
-  /// @brief Method UnsafeTypeForwardersIsEnabled, addr 0x5fa3030, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method UnsafeTypeForwardersIsEnabled, addr 0x5f8a29c, size 0xac, virtual false, abstract: false, final false
   static inline bool UnsafeTypeForwardersIsEnabled();
 
   static inline ::ArrayW<::System::Type*> getStaticF_advancedTypes();
@@ -195,7 +195,7 @@ public:
 
   static inline bool getStaticF_unsafeTypeForwardersIsEnabledInitialized();
 
-  /// @brief Method nativeGetUninitializedObject, addr 0x5fa3024, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method nativeGetUninitializedObject, addr 0x5f8a290, size 0x4, virtual false, abstract: false, final false
   static inline ::System::Object* nativeGetUninitializedObject(::System::RuntimeType* type);
 
   static inline void setStaticF_advancedTypes(::ArrayW<::System::Type*> value);

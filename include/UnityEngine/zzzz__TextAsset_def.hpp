@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/TextAsset.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/Generic/zzzz__KeyValuePair_2_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(TextAsset)
@@ -88,7 +88,7 @@ public:
   static ::UnityEngine::TextAsset_CreateOptions const None;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9962 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9960 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -141,7 +141,7 @@ public:
   TextAsset_EncodingUtility(TextAsset_EncodingUtility const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9963 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9961 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -167,7 +167,7 @@ public:
 
   __declspec(property(get = get_text)) ::StringW text;
 
-  /// @brief Method DecodeString, addr 0x6f7fe24, size 0x294, virtual false, abstract: false, final false
+  /// @brief Method DecodeString, addr 0x6f6709c, size 0x294, virtual false, abstract: false, final false
   static inline ::StringW DecodeString(::ArrayW<uint8_t> bytes);
 
   /// @brief Method GetData, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -175,37 +175,37 @@ public:
     requires(::cordl_internals::value_type_constraint<T> && ::cordl_internals::default_constructor_constraint<T>)
   inline ::Unity::Collections::NativeArray_1<T> GetData();
 
-  /// @brief Method GetDataPtr, addr 0x6f7fc74, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method GetDataPtr, addr 0x6f66eec, size 0x80, virtual false, abstract: false, final false
   inline ::System::IntPtr GetDataPtr();
 
-  /// @brief Method GetDataPtr_Injected, addr 0x6f7fcf4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetDataPtr_Injected, addr 0x6f66f6c, size 0x3c, virtual false, abstract: false, final false
   static inline ::System::IntPtr GetDataPtr_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method GetDataSize, addr 0x6f7fd30, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method GetDataSize, addr 0x6f66fa8, size 0x80, virtual false, abstract: false, final false
   inline int64_t GetDataSize();
 
-  /// @brief Method GetDataSize_Injected, addr 0x6f7fdb0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetDataSize_Injected, addr 0x6f67028, size 0x3c, virtual false, abstract: false, final false
   static inline int64_t GetDataSize_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method GetPreview, addr 0x6f80204, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetPreview, addr 0x6f6747c, size 0x14, virtual false, abstract: false, final false
   inline ::StringW GetPreview(int32_t maxChars);
 
-  /// @brief Method GetPreviewBytes, addr 0x6f7f93c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method GetPreviewBytes, addr 0x6f66bb4, size 0x90, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetPreviewBytes(int32_t maxByteCount);
 
-  /// @brief Method GetPreviewBytes_Injected, addr 0x6f7f9cc, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetPreviewBytes_Injected, addr 0x6f66c44, size 0x44, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> GetPreviewBytes_Injected(::System::IntPtr _unity_self, int32_t maxByteCount);
 
-  /// @brief Method Internal_CreateInstance, addr 0x6f7fa10, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method Internal_CreateInstance, addr 0x6f66c88, size 0x134, virtual false, abstract: false, final false
   static inline void Internal_CreateInstance(/* [Writable] */ ::UnityEngine::TextAsset* self, ::StringW text);
 
-  /// @brief Method Internal_CreateInstanceFromBytes, addr 0x6f7fb88, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method Internal_CreateInstanceFromBytes, addr 0x6f66e00, size 0xa8, virtual false, abstract: false, final false
   static inline void Internal_CreateInstanceFromBytes(/* [Writable] */ ::UnityEngine::TextAsset* self, ::System::ReadOnlySpan_1<uint8_t> bytes);
 
-  /// @brief Method Internal_CreateInstanceFromBytes_Injected, addr 0x6f7fc30, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method Internal_CreateInstanceFromBytes_Injected, addr 0x6f66ea8, size 0x44, virtual false, abstract: false, final false
   static inline void Internal_CreateInstanceFromBytes_Injected(/* [Writable] */ ::UnityEngine::TextAsset* self, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> bytes);
 
-  /// @brief Method Internal_CreateInstance_Injected, addr 0x6f7fb44, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method Internal_CreateInstance_Injected, addr 0x6f66dbc, size 0x44, virtual false, abstract: false, final false
   static inline void Internal_CreateInstance_Injected(/* [Writable] */ ::UnityEngine::TextAsset* self, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> text);
 
   static inline ::UnityEngine::TextAsset* New_ctor();
@@ -218,34 +218,34 @@ public:
 
   static inline ::UnityEngine::TextAsset* New_ctor(::StringW text);
 
-  /// @brief Method ToString, addr 0x6f800bc, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6f67334, size 0x4, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x6f800c0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f67338, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6f8015c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f673d4, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::System::ReadOnlySpan_1<uint8_t> bytes);
 
-  /// @brief Method .ctor, addr 0x6f8016c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f673e4, size 0x98, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::TextAsset_CreateOptions options, ::System::ReadOnlySpan_1<uint8_t> bytes);
 
-  /// @brief Method .ctor, addr 0x6f800cc, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f67344, size 0x84, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::TextAsset_CreateOptions options, ::StringW text);
 
-  /// @brief Method .ctor, addr 0x6f80150, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f673c8, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW text);
 
-  /// @brief Method get_bytes, addr 0x6f7f880, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_bytes, addr 0x6f66af8, size 0x80, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> get_bytes();
 
-  /// @brief Method get_bytes_Injected, addr 0x6f7f900, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_bytes_Injected, addr 0x6f66b78, size 0x3c, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> get_bytes_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_dataSize, addr 0x6f800b8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method get_dataSize, addr 0x6f67330, size 0x4, virtual false, abstract: false, final false
   inline int64_t get_dataSize();
 
-  /// @brief Method get_text, addr 0x6f7fdec, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method get_text, addr 0x6f67064, size 0x38, virtual false, abstract: false, final false
   inline ::StringW get_text();
 
 protected:
@@ -263,7 +263,7 @@ public:
   TextAsset(TextAsset const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9964 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9962 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

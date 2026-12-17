@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Cms/OriginatorID.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/X509/Store/zzzz__X509CertStoreSelector_def.hpp"
@@ -23,15 +23,15 @@ namespace Org::BouncyCastle::Cms {
 class CORDL_TYPE OriginatorID : public ::Org::BouncyCastle::X509::Store::X509CertStoreSelector {
 public:
   // Declarations
-  /// @brief Method Equals, addr 0x39817d8, size 0x144, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x396bff0, size 0x144, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetHashCode, addr 0x3981730, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x396bf48, size 0xa8, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::Org::BouncyCastle::Cms::OriginatorID* New_ctor();
 
-  /// @brief Method .ctor, addr 0x397f1c0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39699d8, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

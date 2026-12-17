@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/AsnEncodedData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(AsnEncodedData)
 namespace System::Security::Cryptography {
@@ -35,25 +35,25 @@ public:
   /// @brief Field _raw, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get__raw, put = __cordl_internal_set__raw)) ::ArrayW<uint8_t> _raw;
 
-  /// @brief Method BasicConstraintsExtension, addr 0x6808450, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method BasicConstraintsExtension, addr 0x67ef6c8, size 0x108, virtual false, abstract: false, final false
   inline ::StringW BasicConstraintsExtension(bool multiLine);
 
-  /// @brief Method CopyFrom, addr 0x6808020, size 0x100, virtual true, abstract: false, final false
+  /// @brief Method CopyFrom, addr 0x67ef298, size 0x100, virtual true, abstract: false, final false
   inline void CopyFrom(::System::Security::Cryptography::AsnEncodedData* asnEncodedData);
 
-  /// @brief Method Default, addr 0x680815c, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method Default, addr 0x67ef3d4, size 0x124, virtual false, abstract: false, final false
   inline ::StringW Default(bool multiLine);
 
-  /// @brief Method EnhancedKeyUsageExtension, addr 0x6808558, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method EnhancedKeyUsageExtension, addr 0x67ef7d0, size 0x10c, virtual false, abstract: false, final false
   inline ::StringW EnhancedKeyUsageExtension(bool multiLine);
 
-  /// @brief Method Format, addr 0x6808120, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method Format, addr 0x67ef398, size 0x3c, virtual true, abstract: false, final false
   inline ::StringW Format(bool multiLine);
 
-  /// @brief Method KeyUsageExtension, addr 0x6808664, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method KeyUsageExtension, addr 0x67ef8dc, size 0x10c, virtual false, abstract: false, final false
   inline ::StringW KeyUsageExtension(bool multiLine);
 
-  /// @brief Method NetscapeCertType, addr 0x6808c88, size 0x3fc, virtual false, abstract: false, final false
+  /// @brief Method NetscapeCertType, addr 0x67eff00, size 0x3fc, virtual false, abstract: false, final false
   inline ::StringW NetscapeCertType(bool multiLine);
 
   static inline ::System::Security::Cryptography::AsnEncodedData* New_ctor();
@@ -64,13 +64,13 @@ public:
 
   static inline ::System::Security::Cryptography::AsnEncodedData* New_ctor(::System::Security::Cryptography::Oid* oid, ::ArrayW<uint8_t> rawData);
 
-  /// @brief Method SubjectAltName, addr 0x680887c, size 0x40c, virtual false, abstract: false, final false
+  /// @brief Method SubjectAltName, addr 0x67efaf4, size 0x40c, virtual false, abstract: false, final false
   inline ::StringW SubjectAltName(bool multiLine);
 
-  /// @brief Method SubjectKeyIdentifierExtension, addr 0x6808770, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method SubjectKeyIdentifierExtension, addr 0x67ef9e8, size 0x10c, virtual false, abstract: false, final false
   inline ::StringW SubjectKeyIdentifierExtension(bool multiLine);
 
-  /// @brief Method ToString, addr 0x6808280, size 0x1d0, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x67ef4f8, size 0x1d0, virtual true, abstract: false, final false
   inline ::StringW ToString(bool multiLine);
 
   constexpr ::System::Security::Cryptography::Oid* const& __cordl_internal_get__oid() const;
@@ -85,28 +85,28 @@ public:
 
   constexpr void __cordl_internal_set__raw(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x6807d44, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67eefbc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6807f40, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67ef1b8, size 0xd0, virtual false, abstract: false, final false
   inline void _ctor(::System::Security::Cryptography::AsnEncodedData* asnEncodedData);
 
-  /// @brief Method .ctor, addr 0x6807d48, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67eefc0, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(::StringW oid, ::ArrayW<uint8_t> rawData);
 
-  /// @brief Method .ctor, addr 0x6807ea0, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67ef118, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::System::Security::Cryptography::Oid* oid, ::ArrayW<uint8_t> rawData);
 
-  /// @brief Method get_Oid, addr 0x6808010, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Oid, addr 0x67ef288, size 0x8, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::Oid* get_Oid();
 
-  /// @brief Method get_RawData, addr 0x6808018, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RawData, addr 0x67ef290, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> get_RawData();
 
-  /// @brief Method set_Oid, addr 0x6807ec8, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method set_Oid, addr 0x67ef140, size 0x78, virtual false, abstract: false, final false
   inline void set_Oid(::System::Security::Cryptography::Oid* value);
 
-  /// @brief Method set_RawData, addr 0x6807dbc, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method set_RawData, addr 0x67ef034, size 0xe4, virtual false, abstract: false, final false
   inline void set_RawData(::ArrayW<uint8_t> value);
 
 protected:
@@ -124,7 +124,7 @@ public:
   AsnEncodedData(AsnEncodedData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12116 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12114 };
 
   /// @brief Field _oid, offset: 0x10, size: 0x8, def value: None
   ::System::Security::Cryptography::Oid* ____oid;

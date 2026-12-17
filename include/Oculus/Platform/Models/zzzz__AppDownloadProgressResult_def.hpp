@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Oculus/Platform/Models/AppDownloadProgressResult.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Oculus/Platform/zzzz__AppStatus_def.hpp"
@@ -53,7 +53,7 @@ public:
 
   constexpr void __cordl_internal_set_StatusCode(::Oculus::Platform::AppStatus value);
 
-  /// @brief Method .ctor, addr 0x623013c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x62173a8, size 0x84, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr o);
 
 protected:
@@ -71,7 +71,7 @@ public:
   AppDownloadProgressResult(AppDownloadProgressResult const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18589 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18587 };
 
   /// @brief Field DownloadBytes, offset: 0x10, size: 0x8, def value: None
   int64_t ___DownloadBytes;

@@ -7,7 +7,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::XR::OpenXR::NativeTypes::XrFovf::*)(float_t, float_t, float_t, float_t)>(
     &::UnityEngine::XR::OpenXR::NativeTypes::XrFovf::_ctor)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6e7b914;
+  constexpr static std::size_t addrs = 0x6e62b8c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

@@ -1,10 +1,8 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SoloFreePlayFlowCoordinator.hpp"
-#include "GlobalNamespace/zzzz__BeatmapKey_impl.hpp"
 #include "GlobalNamespace/zzzz__SinglePlayerLevelSelectionFlowCoordinator_impl.hpp"
 #include "System/zzzz__Object_impl.hpp"
 #include "GlobalNamespace/zzzz__SoloFreePlayFlowCoordinator_def.hpp"
-#include "BeatSaber/Main/Leaderboards/zzzz__BeatLeaderboards_def.hpp"
 #include "GlobalNamespace/zzzz__BeatmapKey_def.hpp"
 #include "GlobalNamespace/zzzz__BeatmapLevel_def.hpp"
 #include "GlobalNamespace/zzzz__GameMode_def.hpp"
@@ -20,106 +18,13 @@
 #include "GlobalNamespace/zzzz__ResultsViewController_def.hpp"
 #include "GlobalNamespace/zzzz__RunLevelMenuDestination_def.hpp"
 #include "GlobalNamespace/zzzz__SoloFreePlayFlowCoordinator_def.hpp"
-#include "GlobalNamespace/zzzz__StandardLevelScenesTransitionSetupData_def.hpp"
-#include "System/Threading/Tasks/zzzz__Task_def.hpp"
-//  Writing Method size for method: ::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0._ctor
-template <>
-
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0::*)()>(
-    &::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0::_ctor)> {
-  constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x5d8e9f0;
-
-  inline static ::MethodInfo const* method_info() {
-    static auto* ___internal_method =
-        THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0*>(), { ".ctor", {}, {} })));
-    return ___internal_method;
-  }
-};
-//  Writing Method size for method: ::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0._ProcessLevelCompletionResultsAfterLevelDidFinish_b__0
-template <>
-
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Threading::Tasks::Task* (::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0::*)()>(
-    &::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0::_ProcessLevelCompletionResultsAfterLevelDidFinish_b__0)> {
-  constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x5d8ee24;
-
-  inline static ::MethodInfo const* method_info() {
-    static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0*>(),
-                                                                                           { "<ProcessLevelCompletionResultsAfterLevelDidFinish>b__0", {}, {} })));
-    return ___internal_method;
-  }
-};
-constexpr ::UnityW<::GlobalNamespace::SoloFreePlayFlowCoordinator>& GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0::__cordl_internal_get___4__this() {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  return this->_____4__this;
-}
-constexpr ::UnityW<::GlobalNamespace::SoloFreePlayFlowCoordinator> const& GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0::__cordl_internal_get___4__this() const {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  return this->_____4__this;
-}
-constexpr void GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0::__cordl_internal_set___4__this(::UnityW<::GlobalNamespace::SoloFreePlayFlowCoordinator> value) {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  this->_____4__this = value;
-}
-constexpr ::GlobalNamespace::LevelCompletionResults*& GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0::__cordl_internal_get_levelCompletionResults() {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  return this->___levelCompletionResults;
-}
-constexpr ::GlobalNamespace::LevelCompletionResults* const& GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0::__cordl_internal_get_levelCompletionResults() const {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  return this->___levelCompletionResults;
-}
-constexpr void GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0::__cordl_internal_set_levelCompletionResults(::GlobalNamespace::LevelCompletionResults* value) {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  this->___levelCompletionResults = value;
-}
-constexpr ::GlobalNamespace::BeatmapKey& GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0::__cordl_internal_get_beatmapKey() {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  return this->___beatmapKey;
-}
-constexpr ::GlobalNamespace::BeatmapKey const& GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0::__cordl_internal_get_beatmapKey() const {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  return this->___beatmapKey;
-}
-constexpr void GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0::__cordl_internal_set_beatmapKey(::GlobalNamespace::BeatmapKey value) {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  this->___beatmapKey = value;
-}
-constexpr ::GlobalNamespace::GameplayModifiers*& GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0::__cordl_internal_get_modifiers() {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  return this->___modifiers;
-}
-constexpr ::GlobalNamespace::GameplayModifiers* const& GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0::__cordl_internal_get_modifiers() const {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  return this->___modifiers;
-}
-constexpr void GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0::__cordl_internal_set_modifiers(::GlobalNamespace::GameplayModifiers* value) {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  this->___modifiers = value;
-}
-inline void GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0::_ctor() {
-  static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0*>(), { ".ctor", {}, {} })));
-  return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method);
-}
-inline ::System::Threading::Tasks::Task* GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0::_ProcessLevelCompletionResultsAfterLevelDidFinish_b__0() {
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0*>(),
-                                                                                         { "<ProcessLevelCompletionResultsAfterLevelDidFinish>b__0", {}, {} })));
-  return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task*>(this, ___internal_method);
-}
-inline ::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0* GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0::New_ctor() {
-  return THROW_UNLESS(::i2c::no_logger{}, ::i2c::new_ctor<::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0*>());
-}
-// Ctor Parameters []
-constexpr ::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass18_0::SoloFreePlayFlowCoordinator___c__DisplayClass18_0() {}
 //  Writing Method size for method: ::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0._ctor
 template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0::*)()>(
     &::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x5d8eb6c;
+  constexpr static std::size_t addrs = 0x5d7638c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -127,17 +32,17 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::
     return ___internal_method;
   }
 };
-//  Writing Method size for method: ::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0._HandleStandardLevelWasRestarted_b__0
+//  Writing Method size for method: ::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0._HandleResultsViewControllerRestartButtonPressed_b__0
 template <>
 
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Threading::Tasks::Task* (::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0::*)()>(
-    &::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0::_HandleStandardLevelWasRestarted_b__0)> {
-  constexpr static std::size_t size = 0x58;
-  constexpr static std::size_t addrs = 0x5d8ee70;
+struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0::*)()>(
+    &::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0::_HandleResultsViewControllerRestartButtonPressed_b__0)> {
+  constexpr static std::size_t size = 0x54;
+  constexpr static std::size_t addrs = 0x5d76504;
 
   inline static ::MethodInfo const* method_info() {
-    static auto* ___internal_method = THROW_UNLESS(
-        ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0*>(), { "<HandleStandardLevelWasRestarted>b__0", {}, {} })));
+    static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0*>(),
+                                                                                           { "<HandleResultsViewControllerRestartButtonPressed>b__0", {}, {} })));
     return ___internal_method;
   }
 };
@@ -153,120 +58,41 @@ constexpr void GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
   this->_____4__this = value;
 }
-constexpr ::GlobalNamespace::LevelCompletionResults*& GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0::__cordl_internal_get_results() {
+constexpr ::UnityW<::GlobalNamespace::ResultsViewController>& GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0::__cordl_internal_get_resultsViewController() {
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  return this->___results;
+  return this->___resultsViewController;
 }
-constexpr ::GlobalNamespace::LevelCompletionResults* const& GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0::__cordl_internal_get_results() const {
+constexpr ::UnityW<::GlobalNamespace::ResultsViewController> const& GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0::__cordl_internal_get_resultsViewController() const {
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  return this->___results;
+  return this->___resultsViewController;
 }
-constexpr void GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0::__cordl_internal_set_results(::GlobalNamespace::LevelCompletionResults* value) {
+constexpr void GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0::__cordl_internal_set_resultsViewController(::UnityW<::GlobalNamespace::ResultsViewController> value) {
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  this->___results = value;
-}
-constexpr ::GlobalNamespace::StandardLevelScenesTransitionSetupData*& GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0::__cordl_internal_get_transitionSetupData() {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  return this->___transitionSetupData;
-}
-constexpr ::GlobalNamespace::StandardLevelScenesTransitionSetupData* const& GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0::__cordl_internal_get_transitionSetupData() const {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  return this->___transitionSetupData;
-}
-constexpr void GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0::__cordl_internal_set_transitionSetupData(::GlobalNamespace::StandardLevelScenesTransitionSetupData* value) {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  this->___transitionSetupData = value;
+  this->___resultsViewController = value;
 }
 inline void GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0::_ctor() {
   static auto* ___internal_method =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0*>(), { ".ctor", {}, {} })));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method);
 }
-inline ::System::Threading::Tasks::Task* GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0::_HandleStandardLevelWasRestarted_b__0() {
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0*>(), { "<HandleStandardLevelWasRestarted>b__0", {}, {} })));
-  return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task*>(this, ___internal_method);
+inline void GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0::_HandleResultsViewControllerRestartButtonPressed_b__0() {
+  static auto* ___internal_method =
+      THROW_UNLESS(::i2c::no_logger{},
+                   (::i2c::find_method(::i2c::class_of<::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0*>(), { "<HandleResultsViewControllerRestartButtonPressed>b__0", {}, {} })));
+  return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method);
 }
 inline ::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0* GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0::New_ctor() {
   return THROW_UNLESS(::i2c::no_logger{}, ::i2c::new_ctor<::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0*>());
 }
 // Ctor Parameters []
 constexpr ::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass21_0::SoloFreePlayFlowCoordinator___c__DisplayClass21_0() {}
-//  Writing Method size for method: ::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass23_0._ctor
-template <>
-
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass23_0::*)()>(
-    &::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass23_0::_ctor)> {
-  constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x5d8ecac;
-
-  inline static ::MethodInfo const* method_info() {
-    static auto* ___internal_method =
-        THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass23_0*>(), { ".ctor", {}, {} })));
-    return ___internal_method;
-  }
-};
-//  Writing Method size for method: ::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass23_0._HandleResultsViewControllerRestartButtonPressed_b__0
-template <>
-
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass23_0::*)()>(
-    &::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass23_0::_HandleResultsViewControllerRestartButtonPressed_b__0)> {
-  constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x5d8eec8;
-
-  inline static ::MethodInfo const* method_info() {
-    static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass23_0*>(),
-                                                                                           { "<HandleResultsViewControllerRestartButtonPressed>b__0", {}, {} })));
-    return ___internal_method;
-  }
-};
-constexpr ::UnityW<::GlobalNamespace::SoloFreePlayFlowCoordinator>& GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass23_0::__cordl_internal_get___4__this() {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  return this->_____4__this;
-}
-constexpr ::UnityW<::GlobalNamespace::SoloFreePlayFlowCoordinator> const& GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass23_0::__cordl_internal_get___4__this() const {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  return this->_____4__this;
-}
-constexpr void GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass23_0::__cordl_internal_set___4__this(::UnityW<::GlobalNamespace::SoloFreePlayFlowCoordinator> value) {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  this->_____4__this = value;
-}
-constexpr ::UnityW<::GlobalNamespace::ResultsViewController>& GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass23_0::__cordl_internal_get_resultsViewController() {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  return this->___resultsViewController;
-}
-constexpr ::UnityW<::GlobalNamespace::ResultsViewController> const& GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass23_0::__cordl_internal_get_resultsViewController() const {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  return this->___resultsViewController;
-}
-constexpr void GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass23_0::__cordl_internal_set_resultsViewController(::UnityW<::GlobalNamespace::ResultsViewController> value) {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  this->___resultsViewController = value;
-}
-inline void GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass23_0::_ctor() {
-  static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass23_0*>(), { ".ctor", {}, {} })));
-  return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method);
-}
-inline void GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass23_0::_HandleResultsViewControllerRestartButtonPressed_b__0() {
-  static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{},
-                   (::i2c::find_method(::i2c::class_of<::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass23_0*>(), { "<HandleResultsViewControllerRestartButtonPressed>b__0", {}, {} })));
-  return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method);
-}
-inline ::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass23_0* GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass23_0::New_ctor() {
-  return THROW_UNLESS(::i2c::no_logger{}, ::i2c::new_ctor<::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass23_0*>());
-}
-// Ctor Parameters []
-constexpr ::GlobalNamespace::SoloFreePlayFlowCoordinator___c__DisplayClass23_0::SoloFreePlayFlowCoordinator___c__DisplayClass23_0() {}
 //  Writing Method size for method: ::GlobalNamespace::SoloFreePlayFlowCoordinator.get_gameMode
 template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::GlobalNamespace::GameMode (::GlobalNamespace::SoloFreePlayFlowCoordinator::*)()>(
     &::GlobalNamespace::SoloFreePlayFlowCoordinator::get_gameMode)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5d8e3a4;
+  constexpr static std::size_t addrs = 0x5d75c68;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -280,7 +106,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::GlobalNamespace::LeaderboardViewController> (::GlobalNamespace::SoloFreePlayFlowCoordinator::*)()>(
     &::GlobalNamespace::SoloFreePlayFlowCoordinator::get_leaderboardViewController)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5d8e3ac;
+  constexpr static std::size_t addrs = 0x5d75c70;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -294,7 +120,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::GlobalNamespace::SoloFreePlayFlowCoordinator::*)()>(
     &::GlobalNamespace::SoloFreePlayFlowCoordinator::get_showBackButtonForMainViewController)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5d8e3b4;
+  constexpr static std::size_t addrs = 0x5d75c78;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -307,7 +133,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::GlobalNamespace::SoloFreePlayFlowCoordinator::*)()>(&::GlobalNamespace::SoloFreePlayFlowCoordinator::get_mainTitle)> {
   constexpr static std::size_t size = 0x48;
-  constexpr static std::size_t addrs = 0x5d8e3bc;
+  constexpr static std::size_t addrs = 0x5d75c80;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -321,7 +147,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::SoloFreePlayFlowCoordinator::*)(bool, bool)>(
     &::GlobalNamespace::SoloFreePlayFlowCoordinator::SinglePlayerLevelSelectionFlowCoordinatorDidActivate)> {
   constexpr static std::size_t size = 0x1d4;
-  constexpr static std::size_t addrs = 0x5d8e404;
+  constexpr static std::size_t addrs = 0x5d75cc8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -335,7 +161,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::SoloFreePlayFlowCoordinator::*)(bool)>(
     &::GlobalNamespace::SoloFreePlayFlowCoordinator::SinglePlayerLevelSelectionFlowCoordinatorDidDeactivate)> {
   constexpr static std::size_t size = 0x13c;
-  constexpr static std::size_t addrs = 0x5d8e5d8;
+  constexpr static std::size_t addrs = 0x5d75e9c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -349,8 +175,8 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::SoloFreePlayFlowCoordinator::*)(
     ::GlobalNamespace::LevelCompletionResults*, ::GlobalNamespace::IReadonlyBeatmapData*, ::GlobalNamespace::BeatmapKey, ::GlobalNamespace::BeatmapLevel*, ::GlobalNamespace::GameplayModifiers*,
     bool)>(&::GlobalNamespace::SoloFreePlayFlowCoordinator::ProcessLevelCompletionResultsAfterLevelDidFinish)> {
-  constexpr static std::size_t size = 0x2dc;
-  constexpr static std::size_t addrs = 0x5d8e714;
+  constexpr static std::size_t size = 0x210;
+  constexpr static std::size_t addrs = 0x5d75fd8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -364,7 +190,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::GlobalNamespace::SoloFreePlayFlowCoordinator::*)(::GlobalNamespace::PlayerLevelStatsData*, ::GlobalNamespace::LevelCompletionResults*)>(
     &::GlobalNamespace::SoloFreePlayFlowCoordinator::IsNewHighScore)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x5d8e9f4;
+  constexpr static std::size_t addrs = 0x5d761e8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -379,25 +205,11 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::SoloFreePlayFlowCoordinator::*)()>(&::GlobalNamespace::SoloFreePlayFlowCoordinator::Refresh)> {
   constexpr static std::size_t size = 0x40;
-  constexpr static std::size_t addrs = 0x5d8ea1c;
+  constexpr static std::size_t addrs = 0x5d76210;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
         ::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::GlobalNamespace::SoloFreePlayFlowCoordinator*>(), { ::i2c::class_of<::GlobalNamespace::SoloFreePlayFlowCoordinator*>(), 32 }));
-    return ___internal_method;
-  }
-};
-//  Writing Method size for method: ::GlobalNamespace::SoloFreePlayFlowCoordinator.HandleStandardLevelWasRestarted
-template <>
-
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::SoloFreePlayFlowCoordinator::*)(
-    ::GlobalNamespace::StandardLevelScenesTransitionSetupData*, ::GlobalNamespace::LevelCompletionResults*)>(&::GlobalNamespace::SoloFreePlayFlowCoordinator::HandleStandardLevelWasRestarted)> {
-  constexpr static std::size_t size = 0x110;
-  constexpr static std::size_t addrs = 0x5d8ea5c;
-
-  inline static ::MethodInfo const* method_info() {
-    static auto* ___internal_method = THROW_UNLESS(
-        ::i2c::no_logger{}, ::i2c::find_method(::i2c::class_of<::GlobalNamespace::SoloFreePlayFlowCoordinator*>(), { ::i2c::class_of<::GlobalNamespace::SoloFreePlayFlowCoordinator*>(), 39 }));
     return ___internal_method;
   }
 };
@@ -407,7 +219,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::SoloFreePlayFlowCoordinator::*)(::GlobalNamespace::ResultsViewController*)>(
     &::GlobalNamespace::SoloFreePlayFlowCoordinator::HandleResultsViewControllerContinueButtonPressed)> {
   constexpr static std::size_t size = 0x40;
-  constexpr static std::size_t addrs = 0x5d8eb70;
+  constexpr static std::size_t addrs = 0x5d76250;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -422,7 +234,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::SoloFreePlayFlowCoordinator::*)(::GlobalNamespace::ResultsViewController*)>(
     &::GlobalNamespace::SoloFreePlayFlowCoordinator::HandleResultsViewControllerRestartButtonPressed)> {
   constexpr static std::size_t size = 0xfc;
-  constexpr static std::size_t addrs = 0x5d8ebb0;
+  constexpr static std::size_t addrs = 0x5d76290;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -437,7 +249,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::SoloFreePlayFlowCoordinator::*)(::GlobalNamespace::RunLevelMenuDestination*)>(
     &::GlobalNamespace::SoloFreePlayFlowCoordinator::__SetupFromDestination)> {
   constexpr static std::size_t size = 0x16c;
-  constexpr static std::size_t addrs = 0x5d8ecb0;
+  constexpr static std::size_t addrs = 0x5d76390;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::SoloFreePlayFlowCoordinator*>(),
@@ -450,7 +262,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::SoloFreePlayFlowCoordinator::*)()>(&::GlobalNamespace::SoloFreePlayFlowCoordinator::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x5d8ee1c;
+  constexpr static std::size_t addrs = 0x5d764fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::SoloFreePlayFlowCoordinator*>(), { ".ctor", {}, {} })));
@@ -541,18 +353,6 @@ constexpr void GlobalNamespace::SoloFreePlayFlowCoordinator::__cordl_internal_se
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
   this->____platformLeaderboardsModel = value;
 }
-constexpr ::BeatSaber::Main::Leaderboards::BeatLeaderboards*& GlobalNamespace::SoloFreePlayFlowCoordinator::__cordl_internal_get__beatLeaderboards() {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  return this->____beatLeaderboards;
-}
-constexpr ::BeatSaber::Main::Leaderboards::BeatLeaderboards* const& GlobalNamespace::SoloFreePlayFlowCoordinator::__cordl_internal_get__beatLeaderboards() const {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  return this->____beatLeaderboards;
-}
-constexpr void GlobalNamespace::SoloFreePlayFlowCoordinator::__cordl_internal_set__beatLeaderboards(::BeatSaber::Main::Leaderboards::BeatLeaderboards* value) {
-  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
-  this->____beatLeaderboards = value;
-}
 inline ::GlobalNamespace::GameMode GlobalNamespace::SoloFreePlayFlowCoordinator::get_gameMode() {
   auto* ___internal_method =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::GlobalNamespace::SoloFreePlayFlowCoordinator*>(), 33 })));
@@ -601,12 +401,6 @@ inline void GlobalNamespace::SoloFreePlayFlowCoordinator::Refresh() {
   auto* ___internal_method =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::GlobalNamespace::SoloFreePlayFlowCoordinator*>(), 32 })));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method);
-}
-inline void GlobalNamespace::SoloFreePlayFlowCoordinator::HandleStandardLevelWasRestarted(::GlobalNamespace::StandardLevelScenesTransitionSetupData* transitionSetupData,
-                                                                                          ::GlobalNamespace::LevelCompletionResults* results) {
-  auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::GlobalNamespace::SoloFreePlayFlowCoordinator*>(), 39 })));
-  return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, transitionSetupData, results);
 }
 inline void GlobalNamespace::SoloFreePlayFlowCoordinator::HandleResultsViewControllerContinueButtonPressed(::GlobalNamespace::ResultsViewController* viewController) {
   static auto* ___internal_method =

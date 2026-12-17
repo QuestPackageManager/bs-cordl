@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "TMPro/TMP_ColorGradient.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "TMPro/zzzz__ColorMode_def.hpp"
@@ -79,13 +79,13 @@ public:
 
   constexpr void __cordl_internal_set_topRight(::UnityEngine::Color value);
 
-  /// @brief Method .ctor, addr 0x6d8ee38, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d760b0, size 0xa0, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6d8eed8, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d76150, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Color color);
 
-  /// @brief Method .ctor, addr 0x6d8ef44, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d761bc, size 0xa4, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Color color0, ::UnityEngine::Color color1, ::UnityEngine::Color color2, ::UnityEngine::Color color3);
 
   static inline ::UnityEngine::Color getStaticF_k_DefaultColor();
@@ -107,7 +107,7 @@ public:
   TMP_ColorGradient(TMP_ColorGradient const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16148 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16146 };
 
   /// @brief Field k_DefaultColorMode value: I32(3)
   static ::TMPro::ColorMode const k_DefaultColorMode;

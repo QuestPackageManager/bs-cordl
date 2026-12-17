@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/Messaging/MethodReturnDictionary.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Remoting/Messaging/zzzz__MessageDictionary_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MethodReturnDictionary)
 namespace System::Runtime::Remoting::Messaging {
 class IMethodReturnMessage;
@@ -32,7 +32,7 @@ public:
 
   static inline ::System::Runtime::Remoting::Messaging::MethodReturnDictionary* New_ctor(::System::Runtime::Remoting::Messaging::IMethodReturnMessage* message);
 
-  /// @brief Method .ctor, addr 0x5f9d7c0, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f84a2c, size 0x10c, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Remoting::Messaging::IMethodReturnMessage* message);
 
   static inline ::ArrayW<::StringW> getStaticF_InternalExceptionKeys();

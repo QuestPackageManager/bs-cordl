@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/X509/SubjectPublicKeyInfoFactory.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SubjectPublicKeyInfoFactory)
 namespace Org::BouncyCastle::Asn1::X509 {
@@ -30,18 +30,18 @@ namespace Org::BouncyCastle::X509 {
 class CORDL_TYPE SubjectPublicKeyInfoFactory : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method CreateSubjectPublicKeyInfo, addr 0x38f544c, size 0xdf0, virtual false, abstract: false, final false
+  /// @brief Method CreateSubjectPublicKeyInfo, addr 0x38dfc64, size 0xdf0, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::X509::SubjectPublicKeyInfo* CreateSubjectPublicKeyInfo(::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* publicKey);
 
-  /// @brief Method ExtractBytes, addr 0x38f6350, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method ExtractBytes, addr 0x38e0b68, size 0xc0, virtual false, abstract: false, final false
   static inline void ExtractBytes(::ArrayW<uint8_t> encKey, int32_t offset, ::Org::BouncyCastle::Math::BigInteger* bI);
 
-  /// @brief Method ExtractBytes, addr 0x38f623c, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method ExtractBytes, addr 0x38e0a54, size 0x114, virtual false, abstract: false, final false
   static inline void ExtractBytes(::ArrayW<uint8_t> encKey, int32_t size, int32_t offSet, ::Org::BouncyCastle::Math::BigInteger* bI);
 
   static inline ::Org::BouncyCastle::X509::SubjectPublicKeyInfoFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x38f5448, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38dfc60, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/AudioManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -98,7 +98,7 @@ public:
   static ::GlobalNamespace::AudioManager_AudioFadeType const FadeOut;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23586 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23502 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -159,26 +159,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x350fae4, size 0x12c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x35032ec, size 0x12c, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::GlobalNamespace::AudioManager__FadeMainVolume_d__46* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x350fc10, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x3503418, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x350fc18, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x3503420, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x350fc50, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x3503458, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x350fae0, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x35032e8, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -230,7 +230,7 @@ public:
   constexpr void __cordl_internal_set_fadeType(::GlobalNamespace::AudioManager_AudioFadeType value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x350faa8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35032b0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -257,7 +257,7 @@ public:
   AudioManager__FadeMainVolume_d__46(AudioManager__FadeMainVolume_d__46 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23587 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23503 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -375,31 +375,31 @@ public:
   __declspec(property(get = get_sfxVolume, put = set_sfxVolume)) float_t sfxVolume;
 
   /// [IteratorStateMachine(typeof(AudioManager::<FadeMainVolume>d__46))]
-  /// @brief Method FadeMainVolume, addr 0x350fa34, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method FadeMainVolume, addr 0x350323c, size 0x74, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* FadeMainVolume(::GlobalNamespace::AudioManager_AudioFadeType fadeType, float_t duration);
 
   static inline ::GlobalNamespace::AudioManager* New_ctor(::GlobalNamespace::AudioManagerConfigSO* audioManagerConfig, ::GlobalNamespace::GameScenesManager* gameScenesManager,
                                                           ::GlobalNamespace::ICoroutineStarter* coroutineStarter);
 
-  /// @brief Method OnResetAudio, addr 0x350fab0, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method OnResetAudio, addr 0x35032b8, size 0x30, virtual false, abstract: false, final false
   inline void OnResetAudio();
 
-  /// @brief Method StartMainVolumeFade, addr 0x350f8e8, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method StartMainVolumeFade, addr 0x35030f0, size 0x14c, virtual false, abstract: false, final false
   inline void StartMainVolumeFade(::GlobalNamespace::AudioManager_AudioFadeType fadeType, float_t duration);
 
-  /// @brief Method UpdateMainVolume, addr 0x350f5e8, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method UpdateMainVolume, addr 0x3502df0, size 0x8c, virtual false, abstract: false, final false
   inline void UpdateMainVolume();
 
-  /// @brief Method UpdateMusicPitch, addr 0x350f770, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method UpdateMusicPitch, addr 0x3502f78, size 0x114, virtual false, abstract: false, final false
   inline void UpdateMusicPitch();
 
-  /// @brief Method UpdateMusicSpeed, addr 0x350f88c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method UpdateMusicSpeed, addr 0x3503094, size 0x5c, virtual false, abstract: false, final false
   inline void UpdateMusicSpeed();
 
-  /// @brief Method UpdateMusicVolume, addr 0x350f67c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method UpdateMusicVolume, addr 0x3502e84, size 0x60, virtual false, abstract: false, final false
   inline void UpdateMusicVolume();
 
-  /// @brief Method UpdateSfxVolume, addr 0x350f6e4, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method UpdateSfxVolume, addr 0x3502eec, size 0x74, virtual false, abstract: false, final false
   inline void UpdateSfxVolume();
 
   constexpr ::UnityW<::GlobalNamespace::AudioManagerConfigSO> const& __cordl_internal_get__audioManagerConfig() const;
@@ -486,40 +486,40 @@ public:
 
   constexpr void __cordl_internal_set__sfxVolumeOffset(float_t value);
 
-  /// @brief Method .ctor, addr 0x350f4dc, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3502ce4, size 0xf4, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::AudioManagerConfigSO* audioManagerConfig, ::GlobalNamespace::GameScenesManager* gameScenesManager, ::GlobalNamespace::ICoroutineStarter* coroutineStarter);
 
-  /// @brief Method get_mainVolume, addr 0x350f5d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_mainVolume, addr 0x3502de0, size 0x8, virtual false, abstract: false, final false
   inline float_t get_mainVolume();
 
-  /// @brief Method get_mainVolumeFade, addr 0x350f5d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_mainVolumeFade, addr 0x3502dd8, size 0x8, virtual false, abstract: false, final false
   inline float_t get_mainVolumeFade();
 
-  /// @brief Method get_sfxEnabled, addr 0x350f758, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_sfxEnabled, addr 0x3502f60, size 0x8, virtual false, abstract: false, final false
   inline bool get_sfxEnabled();
 
-  /// @brief Method get_sfxLatency, addr 0x350f470, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method get_sfxLatency, addr 0x3502c78, size 0x6c, virtual false, abstract: false, final false
   inline float_t get_sfxLatency();
 
-  /// @brief Method get_sfxVolume, addr 0x350f6dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_sfxVolume, addr 0x3502ee4, size 0x8, virtual false, abstract: false, final false
   inline float_t get_sfxVolume();
 
-  /// @brief Method set_mainVolume, addr 0x350f5e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_mainVolume, addr 0x3502de8, size 0x8, virtual false, abstract: false, final false
   inline void set_mainVolume(float_t value);
 
-  /// @brief Method set_musicPitch, addr 0x350f768, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_musicPitch, addr 0x3502f70, size 0x8, virtual false, abstract: false, final false
   inline void set_musicPitch(float_t value);
 
-  /// @brief Method set_musicSpeed, addr 0x350f884, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_musicSpeed, addr 0x350308c, size 0x8, virtual false, abstract: false, final false
   inline void set_musicSpeed(float_t value);
 
-  /// @brief Method set_musicVolume, addr 0x350f674, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_musicVolume, addr 0x3502e7c, size 0x8, virtual false, abstract: false, final false
   inline void set_musicVolume(float_t value);
 
-  /// @brief Method set_sfxEnabled, addr 0x350f760, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_sfxEnabled, addr 0x3502f68, size 0x8, virtual false, abstract: false, final false
   inline void set_sfxEnabled(bool value);
 
-  /// @brief Method set_sfxVolume, addr 0x350e7ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_sfxVolume, addr 0x3501ff4, size 0x8, virtual false, abstract: false, final false
   inline void set_sfxVolume(float_t value);
 
 protected:
@@ -537,7 +537,7 @@ public:
   AudioManager(AudioManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23588 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23504 };
 
   /// @brief Field kDefaultMusicVolume offset 0xffffffff size 0x4
   static constexpr float_t kDefaultMusicVolume{ static_cast<float_t>(-4.0f) };

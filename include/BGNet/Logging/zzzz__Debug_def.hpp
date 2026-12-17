@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BGNet/Logging/Debug.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(Debug)
 namespace BGNet::Logging {
@@ -71,7 +71,7 @@ public:
 
   constexpr void __cordl_internal_set_next(::BGNet::Logging::Debug_LoggerLinkedList* value);
 
-  /// @brief Method .ctor, addr 0x35f42bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35dead4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::BGNet::Logging::Debug_ILogger* logger);
 
 protected:
@@ -89,7 +89,7 @@ public:
   Debug_LoggerLinkedList(Debug_LoggerLinkedList const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24378 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24294 };
 
   /// @brief Field logger, offset: 0x10, size: 0x8, def value: None
   ::BGNet::Logging::Debug_ILogger* ___logger;
@@ -131,7 +131,7 @@ public:
   Debug_ILogger(Debug_ILogger const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24379 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24295 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -153,7 +153,7 @@ public:
   constexpr Debug___c__DisplayClass7_0(::BGNet::Logging::Debug_ILogger* logger) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24380 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24296 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };
@@ -188,33 +188,33 @@ public:
   /// @brief Field _loggersMutex, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF__loggersMutex, put = setStaticF__loggersMutex)) ::System::Object* _loggersMutex;
 
-  /// @brief Method AddLogger, addr 0x35f40f4, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method AddLogger, addr 0x35de90c, size 0x15c, virtual false, abstract: false, final false
   static inline void AddLogger(::BGNet::Logging::Debug_ILogger* logger);
 
-  /// @brief Method ClearAllLoggers, addr 0x35f49c0, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method ClearAllLoggers, addr 0x35df1d8, size 0x98, virtual false, abstract: false, final false
   static inline void ClearAllLoggers();
 
-  /// @brief Method Log, addr 0x35f45bc, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method Log, addr 0x35dedd4, size 0xfc, virtual false, abstract: false, final false
   static inline void Log(::StringW message);
 
-  /// @brief Method LogError, addr 0x35f46b8, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method LogError, addr 0x35deed0, size 0x100, virtual false, abstract: false, final false
   static inline void LogError(::StringW message);
 
-  /// @brief Method LogException, addr 0x35f47b8, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method LogException, addr 0x35defd0, size 0x108, virtual false, abstract: false, final false
   static inline void LogException(::System::Exception* exception, ::StringW message);
 
-  /// @brief Method LogWarning, addr 0x35f48c0, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method LogWarning, addr 0x35df0d8, size 0x100, virtual false, abstract: false, final false
   static inline void LogWarning(::StringW message);
 
   /// [RuntimeInitializeOnLoadMethod((UnityEngine.RuntimeInitializeLoadType)4)]
-  /// @brief Method NoDomainReloadInit, addr 0x35f4070, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method NoDomainReloadInit, addr 0x35de888, size 0x80, virtual false, abstract: false, final false
   static inline void NoDomainReloadInit();
 
-  /// @brief Method RemoveAndDisposeLogger, addr 0x35f42c4, size 0x240, virtual false, abstract: false, final false
+  /// @brief Method RemoveAndDisposeLogger, addr 0x35deadc, size 0x240, virtual false, abstract: false, final false
   static inline void RemoveAndDisposeLogger(::BGNet::Logging::Debug_ILogger* logger);
 
   /// [CompilerGenerated]
-  /// @brief Method <RemoveAndDisposeLogger>g__DisposeLogger|7_0, addr 0x35f4504, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method <RemoveAndDisposeLogger>g__DisposeLogger|7_0, addr 0x35ded1c, size 0xb8, virtual false, abstract: false, final false
   static inline void _RemoveAndDisposeLogger_g__DisposeLogger_7_0(::by_ref<::BGNet::Logging::Debug___c__DisplayClass7_0> _cordl_fixed_empty_name_whitespace);
 
   static inline ::BGNet::Logging::Debug_LoggerLinkedList* getStaticF__loggers();
@@ -240,7 +240,7 @@ public:
   Debug(Debug const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24381 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24297 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

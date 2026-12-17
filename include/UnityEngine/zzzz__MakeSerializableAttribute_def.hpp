@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/MakeSerializableAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
@@ -28,7 +28,7 @@ public:
   __declspec(property(get = __cordl_internal_get_serializableType, put = __cordl_internal_set_serializableType)) ::System::Type* serializableType;
 
   /// [RequiredByNativeCode]
-  /// @brief Method GetSerializableType, addr 0x6f85028, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetSerializableType, addr 0x6f6c2a0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* GetSerializableType();
 
   constexpr ::System::Type* const& __cordl_internal_get_serializableType() const;
@@ -52,7 +52,7 @@ public:
   MakeSerializableAttribute(MakeSerializableAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9985 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9983 };
 
   /// @brief Field serializableType, offset: 0x10, size: 0x8, def value: None
   ::System::Type* ___serializableType;

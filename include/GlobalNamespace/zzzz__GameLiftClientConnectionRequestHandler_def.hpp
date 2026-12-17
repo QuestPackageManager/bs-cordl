@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/GameLiftClientConnectionRequestHandler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(GameLiftClientConnectionRequestHandler)
 namespace GlobalNamespace {
 class IConnectionRequestHandler;
@@ -37,12 +37,12 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IConnectionRequestHandler"
   constexpr operator ::GlobalNamespace::IConnectionRequestHandler*() noexcept;
 
-  /// @brief Method GetConnectionMessage, addr 0x3554ab0, size 0x84, virtual true, abstract: false, final true
+  /// @brief Method GetConnectionMessage, addr 0x353f2c8, size 0x84, virtual true, abstract: false, final true
   inline void GetConnectionMessage(::LiteNetLib::Utils::NetDataWriter* writer, ::StringW userId, ::StringW userName, bool isConnectionOwner, ::StringW compatibilityVersion);
 
   static inline ::GlobalNamespace::GameLiftClientConnectionRequestHandler* New_ctor();
 
-  /// @brief Method ValidateConnectionMessage, addr 0x3554b34, size 0x78, virtual true, abstract: false, final true
+  /// @brief Method ValidateConnectionMessage, addr 0x353f34c, size 0x78, virtual true, abstract: false, final true
   inline bool ValidateConnectionMessage(::LiteNetLib::Utils::NetDataReader* reader, ::by_ref<::StringW> userId, ::by_ref<::StringW> userName, ::by_ref<bool> isConnectionOwner,
                                         ::by_ref<::StringW> compatibilityVersion);
 
@@ -52,18 +52,18 @@ public:
 
   constexpr void __cordl_internal_set__playerSessionId_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x3554bac, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x353f3c4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_playerSessionId, addr 0x3554aa0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_playerSessionId, addr 0x353f2b8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_playerSessionId();
 
   /// @brief Convert to "::GlobalNamespace::IConnectionRequestHandler"
   constexpr ::GlobalNamespace::IConnectionRequestHandler* i___GlobalNamespace__IConnectionRequestHandler() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_playerSessionId, addr 0x3554aa8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_playerSessionId, addr 0x353f2c0, size 0x8, virtual false, abstract: false, final false
   inline void set_playerSessionId(::StringW value);
 
 protected:
@@ -81,7 +81,7 @@ public:
   GameLiftClientConnectionRequestHandler(GameLiftClientConnectionRequestHandler const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19450 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19448 };
 
   /// [CompilerGenerated]
   /// @brief Field <playerSessionId>k__BackingField, offset: 0x10, size: 0x8, def value: None

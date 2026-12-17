@@ -1,14 +1,14 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/XmlTextWriter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/zzzz__Formatting_def.hpp"
 #include "System/Xml/zzzz__XmlCharType_def.hpp"
 #include "System/Xml/zzzz__XmlSpace_def.hpp"
 #include "System/Xml/zzzz__XmlWriter_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(XmlTextWriter)
@@ -141,7 +141,7 @@ public:
   static ::System::Xml::XmlTextWriter_NamespaceState const Uninitialized;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11309 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11307 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -164,7 +164,7 @@ namespace System::Xml {
 struct CORDL_TYPE XmlTextWriter_TagInfo {
 public:
   // Declarations
-  /// @brief Method Init, addr 0x66fc528, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x66e37a0, size 0x28, virtual false, abstract: false, final false
   inline void Init(int32_t nsTop);
 
   // Ctor Parameters []
@@ -180,7 +180,7 @@ public:
                                   ::StringW xmlLang, int32_t prevNsTop, int32_t prefixCount, bool mixed) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11310 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11308 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x38 };
@@ -243,7 +243,7 @@ namespace System::Xml {
 struct CORDL_TYPE XmlTextWriter_Namespace {
 public:
   // Declarations
-  /// @brief Method Set, addr 0x6700dfc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Set, addr 0x66e8074, size 0x14, virtual false, abstract: false, final false
   inline void Set(::StringW prefix, ::StringW ns, bool declared);
 
   // Ctor Parameters []
@@ -255,7 +255,7 @@ public:
   constexpr XmlTextWriter_Namespace(::StringW prefix, ::StringW ns, bool declared, int32_t prevNsIndex) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11311 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11309 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -333,7 +333,7 @@ public:
   static ::System::Xml::XmlTextWriter_SpecialAttr const XmlSpace;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11312 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11310 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -420,7 +420,7 @@ public:
   static ::System::Xml::XmlTextWriter_State const Start;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11313 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11311 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -523,7 +523,7 @@ public:
   static ::System::Xml::XmlTextWriter_Token const Whitespace;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11314 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11312 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -658,55 +658,55 @@ public:
   /// @brief Field xmlEncoder, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_xmlEncoder, put = __cordl_internal_set_xmlEncoder)) ::System::Xml::XmlTextEncoder* xmlEncoder;
 
-  /// @brief Method AddNamespace, addr 0x6700c28, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method AddNamespace, addr 0x66e7ea0, size 0x1d4, virtual false, abstract: false, final false
   inline void AddNamespace(::StringW prefix, ::StringW ns, bool declared);
 
-  /// @brief Method AddToNamespaceHashtable, addr 0x6700e10, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method AddToNamespaceHashtable, addr 0x66e8088, size 0xfc, virtual false, abstract: false, final false
   inline void AddToNamespaceHashtable(int32_t namespaceIndex);
 
-  /// @brief Method AutoComplete, addr 0x66fd360, size 0x51c, virtual false, abstract: false, final false
+  /// @brief Method AutoComplete, addr 0x66e45d8, size 0x51c, virtual false, abstract: false, final false
   inline void AutoComplete(::System::Xml::XmlTextWriter_Token token);
 
-  /// @brief Method AutoCompleteAll, addr 0x66fcd0c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method AutoCompleteAll, addr 0x66e3f84, size 0x54, virtual false, abstract: false, final false
   inline void AutoCompleteAll();
 
-  /// @brief Method Close, addr 0x66ffeb4, size 0x124, virtual true, abstract: false, final false
+  /// @brief Method Close, addr 0x66e712c, size 0x124, virtual true, abstract: false, final false
   inline void Close();
 
-  /// @brief Method FindPrefix, addr 0x66fde30, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method FindPrefix, addr 0x66e50a8, size 0xc4, virtual false, abstract: false, final false
   inline ::StringW FindPrefix(::StringW ns);
 
-  /// @brief Method Flush, addr 0x66fffd8, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method Flush, addr 0x66e7250, size 0x1c, virtual true, abstract: false, final false
   inline void Flush();
 
-  /// @brief Method FlushEncoders, addr 0x6700904, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method FlushEncoders, addr 0x66e7b7c, size 0x24, virtual false, abstract: false, final false
   inline void FlushEncoders();
 
-  /// @brief Method GeneratePrefix, addr 0x66fecc8, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method GeneratePrefix, addr 0x66e5f40, size 0x118, virtual false, abstract: false, final false
   inline ::StringW GeneratePrefix();
 
-  /// @brief Method HandleSpecialAttribute, addr 0x6700a18, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method HandleSpecialAttribute, addr 0x66e7c90, size 0x210, virtual false, abstract: false, final false
   inline void HandleSpecialAttribute();
 
-  /// @brief Method Indent, addr 0x6700488, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method Indent, addr 0x66e7700, size 0xd0, virtual false, abstract: false, final false
   inline void Indent(bool beforeEndElement);
 
-  /// @brief Method InternalWriteEndElement, addr 0x66fe208, size 0x2e8, virtual false, abstract: false, final false
+  /// @brief Method InternalWriteEndElement, addr 0x66e5480, size 0x2e8, virtual false, abstract: false, final false
   inline void InternalWriteEndElement(bool longFormat);
 
-  /// @brief Method InternalWriteName, addr 0x67002d8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method InternalWriteName, addr 0x66e7550, size 0x3c, virtual false, abstract: false, final false
   inline void InternalWriteName(::StringW name, bool isNCName);
 
-  /// @brief Method InternalWriteProcessingInstruction, addr 0x66ff4e0, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method InternalWriteProcessingInstruction, addr 0x66e6758, size 0x100, virtual false, abstract: false, final false
   inline void InternalWriteProcessingInstruction(::StringW name, ::StringW text);
 
-  /// @brief Method LookupNamespace, addr 0x66fdd54, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method LookupNamespace, addr 0x66e4fcc, size 0xdc, virtual false, abstract: false, final false
   inline int32_t LookupNamespace(::StringW prefix);
 
-  /// @brief Method LookupNamespaceInCurrentScope, addr 0x66feb94, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method LookupNamespaceInCurrentScope, addr 0x66e5e0c, size 0x134, virtual false, abstract: false, final false
   inline int32_t LookupNamespaceInCurrentScope(::StringW prefix);
 
-  /// @brief Method LookupPrefix, addr 0x6700314, size 0xcc, virtual true, abstract: false, final false
+  /// @brief Method LookupPrefix, addr 0x66e758c, size 0xcc, virtual true, abstract: false, final false
   inline ::StringW LookupPrefix(::StringW ns);
 
   static inline ::System::Xml::XmlTextWriter* New_ctor();
@@ -717,97 +717,97 @@ public:
 
   static inline ::System::Xml::XmlTextWriter* New_ctor(::System::IO::TextWriter* w);
 
-  /// @brief Method PopNamespaces, addr 0x6700928, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method PopNamespaces, addr 0x66e7ba0, size 0xf0, virtual false, abstract: false, final false
   inline void PopNamespaces(int32_t indexFrom, int32_t indexTo);
 
-  /// @brief Method PushNamespace, addr 0x66fdef4, size 0x224, virtual false, abstract: false, final false
+  /// @brief Method PushNamespace, addr 0x66e516c, size 0x224, virtual false, abstract: false, final false
   inline void PushNamespace(::StringW prefix, ::StringW ns, bool declared);
 
-  /// @brief Method PushStack, addr 0x66fdc60, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method PushStack, addr 0x66e4ed8, size 0xf4, virtual false, abstract: false, final false
   inline void PushStack();
 
-  /// @brief Method StartDocument, addr 0x66fc76c, size 0x3b4, virtual false, abstract: false, final false
+  /// @brief Method StartDocument, addr 0x66e39e4, size 0x3b4, virtual false, abstract: false, final false
   inline void StartDocument(int32_t standalone);
 
-  /// @brief Method ValidateName, addr 0x66fd190, size 0x1d0, virtual false, abstract: false, final false
+  /// @brief Method ValidateName, addr 0x66e4408, size 0x1d0, virtual false, abstract: false, final false
   inline void ValidateName(::StringW name, bool isNCName);
 
-  /// @brief Method VerifyPrefixXml, addr 0x66fe118, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method VerifyPrefixXml, addr 0x66e5390, size 0xe8, virtual false, abstract: false, final false
   inline void VerifyPrefixXml(::StringW prefix, ::StringW ns);
 
-  /// @brief Method WriteBase64, addr 0x66ffc88, size 0x13c, virtual true, abstract: false, final false
+  /// @brief Method WriteBase64, addr 0x66e6f00, size 0x13c, virtual true, abstract: false, final false
   inline void WriteBase64(::ArrayW<uint8_t> buffer, int32_t index, int32_t count);
 
-  /// @brief Method WriteBinHex, addr 0x66ffdc4, size 0xcc, virtual true, abstract: false, final false
+  /// @brief Method WriteBinHex, addr 0x66e703c, size 0xcc, virtual true, abstract: false, final false
   inline void WriteBinHex(::ArrayW<uint8_t> buffer, int32_t index, int32_t count);
 
-  /// @brief Method WriteCData, addr 0x66fee7c, size 0x1e0, virtual true, abstract: false, final false
+  /// @brief Method WriteCData, addr 0x66e60f4, size 0x1e0, virtual true, abstract: false, final false
   inline void WriteCData(::StringW text);
 
-  /// @brief Method WriteCharEntity, addr 0x66ff6a4, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method WriteCharEntity, addr 0x66e691c, size 0xb8, virtual true, abstract: false, final false
   inline void WriteCharEntity(char16_t ch);
 
-  /// @brief Method WriteChars, addr 0x66ffa30, size 0xd0, virtual true, abstract: false, final false
+  /// @brief Method WriteChars, addr 0x66e6ca8, size 0xd0, virtual true, abstract: false, final false
   inline void WriteChars(::ArrayW<char16_t> buffer, int32_t index, int32_t count);
 
-  /// @brief Method WriteComment, addr 0x66ff05c, size 0x228, virtual true, abstract: false, final false
+  /// @brief Method WriteComment, addr 0x66e62d4, size 0x228, virtual true, abstract: false, final false
   inline void WriteComment(::StringW text);
 
-  /// @brief Method WriteDocType, addr 0x66fcd60, size 0x430, virtual true, abstract: false, final false
+  /// @brief Method WriteDocType, addr 0x66e3fd8, size 0x430, virtual true, abstract: false, final false
   inline void WriteDocType(::StringW name, ::StringW pubid, ::StringW sysid, ::StringW subset);
 
-  /// @brief Method WriteEndAttribute, addr 0x66fede0, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method WriteEndAttribute, addr 0x66e6058, size 0x9c, virtual true, abstract: false, final false
   inline void WriteEndAttribute();
 
-  /// @brief Method WriteEndAttributeQuote, addr 0x6700558, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method WriteEndAttributeQuote, addr 0x66e77d0, size 0x48, virtual false, abstract: false, final false
   inline void WriteEndAttributeQuote();
 
-  /// @brief Method WriteEndDocument, addr 0x66fcb34, size 0x1d8, virtual true, abstract: false, final false
+  /// @brief Method WriteEndDocument, addr 0x66e3dac, size 0x1d8, virtual true, abstract: false, final false
   inline void WriteEndDocument();
 
-  /// @brief Method WriteEndElement, addr 0x66fe200, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method WriteEndElement, addr 0x66e5478, size 0x8, virtual true, abstract: false, final false
   inline void WriteEndElement();
 
-  /// @brief Method WriteEndStartTag, addr 0x67005a0, size 0x364, virtual false, abstract: false, final false
+  /// @brief Method WriteEndStartTag, addr 0x66e7818, size 0x364, virtual false, abstract: false, final false
   inline void WriteEndStartTag(bool empty);
 
-  /// @brief Method WriteEntityRef, addr 0x66ff5e0, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method WriteEntityRef, addr 0x66e6858, size 0xc4, virtual true, abstract: false, final false
   inline void WriteEntityRef(::StringW name);
 
-  /// @brief Method WriteFullEndElement, addr 0x66fe4f0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method WriteFullEndElement, addr 0x66e5768, size 0x8, virtual true, abstract: false, final false
   inline void WriteFullEndElement();
 
-  /// @brief Method WriteProcessingInstruction, addr 0x66ff284, size 0x25c, virtual true, abstract: false, final false
+  /// @brief Method WriteProcessingInstruction, addr 0x66e64fc, size 0x25c, virtual true, abstract: false, final false
   inline void WriteProcessingInstruction(::StringW name, ::StringW text);
 
-  /// @brief Method WriteQualifiedName, addr 0x66ffff4, size 0x2e4, virtual true, abstract: false, final false
+  /// @brief Method WriteQualifiedName, addr 0x66e726c, size 0x2e4, virtual true, abstract: false, final false
   inline void WriteQualifiedName(::StringW localName, ::StringW ns);
 
-  /// @brief Method WriteRaw, addr 0x66ffb00, size 0xd0, virtual true, abstract: false, final false
+  /// @brief Method WriteRaw, addr 0x66e6d78, size 0xd0, virtual true, abstract: false, final false
   inline void WriteRaw(::ArrayW<char16_t> buffer, int32_t index, int32_t count);
 
-  /// @brief Method WriteRaw, addr 0x66ffbd0, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method WriteRaw, addr 0x66e6e48, size 0xb8, virtual true, abstract: false, final false
   inline void WriteRaw(::StringW data);
 
-  /// @brief Method WriteStartAttribute, addr 0x66fe4f8, size 0x69c, virtual true, abstract: false, final false
+  /// @brief Method WriteStartAttribute, addr 0x66e5770, size 0x69c, virtual true, abstract: false, final false
   inline void WriteStartAttribute(::StringW prefix, ::StringW localName, ::StringW ns);
 
-  /// @brief Method WriteStartDocument, addr 0x66fc764, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method WriteStartDocument, addr 0x66e39dc, size 0x8, virtual true, abstract: false, final false
   inline void WriteStartDocument();
 
-  /// @brief Method WriteStartDocument, addr 0x66fcb20, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method WriteStartDocument, addr 0x66e3d98, size 0x14, virtual true, abstract: false, final false
   inline void WriteStartDocument(bool standalone);
 
-  /// @brief Method WriteStartElement, addr 0x66fd87c, size 0x3e4, virtual true, abstract: false, final false
+  /// @brief Method WriteStartElement, addr 0x66e4af4, size 0x3e4, virtual true, abstract: false, final false
   inline void WriteStartElement(::StringW prefix, ::StringW localName, ::StringW ns);
 
-  /// @brief Method WriteString, addr 0x66ff8ac, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method WriteString, addr 0x66e6b24, size 0xc4, virtual true, abstract: false, final false
   inline void WriteString(::StringW text);
 
-  /// @brief Method WriteSurrogateCharEntity, addr 0x66ff970, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method WriteSurrogateCharEntity, addr 0x66e6be8, size 0xc0, virtual true, abstract: false, final false
   inline void WriteSurrogateCharEntity(char16_t lowChar, char16_t highChar);
 
-  /// @brief Method WriteWhitespace, addr 0x66ff75c, size 0x150, virtual true, abstract: false, final false
+  /// @brief Method WriteWhitespace, addr 0x66e69d4, size 0x150, virtual true, abstract: false, final false
   inline void WriteWhitespace(::StringW ws);
 
   constexpr ::System::Xml::XmlTextWriterBase64Encoder* const& __cordl_internal_get_base64Encoder() const;
@@ -954,16 +954,16 @@ public:
 
   constexpr void __cordl_internal_set_xmlEncoder(::System::Xml::XmlTextEncoder* value);
 
-  /// @brief Method .ctor, addr 0x66fc3ec, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66e3664, size 0x13c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x66fc62c, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66e38a4, size 0x94, virtual false, abstract: false, final false
   inline void _ctor(::StringW filename, ::System::Text::Encoding* encoding);
 
-  /// @brief Method .ctor, addr 0x66fc550, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66e37c8, size 0xdc, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* w, ::System::Text::Encoding* encoding);
 
-  /// @brief Method .ctor, addr 0x66f7908, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66deb80, size 0xb0, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::TextWriter* w);
 
   static inline ::ArrayW<::StringW> getStaticF_stateName();
@@ -974,16 +974,16 @@ public:
 
   static inline ::ArrayW<::StringW> getStaticF_tokenName();
 
-  /// @brief Method get_BaseStream, addr 0x66fc6c0, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method get_BaseStream, addr 0x66e3938, size 0x90, virtual false, abstract: false, final false
   inline ::System::IO::Stream* get_BaseStream();
 
-  /// @brief Method get_WriteState, addr 0x66ffe90, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method get_WriteState, addr 0x66e7108, size 0x24, virtual true, abstract: false, final false
   inline ::System::Xml::WriteState get_WriteState();
 
-  /// @brief Method get_XmlLang, addr 0x6700434, size 0x54, virtual true, abstract: false, final false
+  /// @brief Method get_XmlLang, addr 0x66e76ac, size 0x54, virtual true, abstract: false, final false
   inline ::StringW get_XmlLang();
 
-  /// @brief Method get_XmlSpace, addr 0x67003e0, size 0x54, virtual true, abstract: false, final false
+  /// @brief Method get_XmlSpace, addr 0x66e7658, size 0x54, virtual true, abstract: false, final false
   inline ::System::Xml::XmlSpace get_XmlSpace();
 
   static inline void setStaticF_stateName(::ArrayW<::StringW> value);
@@ -994,13 +994,13 @@ public:
 
   static inline void setStaticF_tokenName(::ArrayW<::StringW> value);
 
-  /// @brief Method set_Formatting, addr 0x66fc750, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method set_Formatting, addr 0x66e39c8, size 0x14, virtual false, abstract: false, final false
   inline void set_Formatting(::System::Xml::Formatting value);
 
-  /// @brief Method set_Namespaces, addr 0x66f7ad4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method set_Namespaces, addr 0x66ded4c, size 0x64, virtual false, abstract: false, final false
   inline void set_Namespaces(bool value);
 
-  /// @brief Method set_QuoteChar, addr 0x66f731c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method set_QuoteChar, addr 0x66de594, size 0x84, virtual false, abstract: false, final false
   inline void set_QuoteChar(char16_t value);
 
 protected:
@@ -1018,7 +1018,7 @@ public:
   XmlTextWriter(XmlTextWriter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11315 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11313 };
 
   /// @brief Field textWriter, offset: 0x18, size: 0x8, def value: None
   ::System::IO::TextWriter* ___textWriter;

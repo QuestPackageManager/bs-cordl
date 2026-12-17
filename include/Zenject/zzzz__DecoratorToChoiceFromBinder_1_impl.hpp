@@ -55,7 +55,7 @@ template <typename TConcrete>
 inline ::Zenject::FactoryFromBinder_2<TContract, TConcrete>* Zenject::DecoratorToChoiceFromBinder_1<TContract>::With() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Zenject::DecoratorToChoiceFromBinder_1<TContract>*>(), { "With", { ::i2c::class_of<TConcrete>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TConcrete>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TConcrete>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::FactoryFromBinder_2<TContract, TConcrete>*>(this, ___internal_method);
 }
 template <typename TContract>

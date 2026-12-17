@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/CustomBinding.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__Binding_def.hpp"
@@ -26,7 +26,7 @@ namespace UnityEngine::UIElements {
 class CORDL_TYPE CustomBinding : public ::UnityEngine::UIElements::Binding {
 public:
   // Declarations
-  /// @brief Method Update, addr 0x70c61d8, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method Update, addr 0x70ad45c, size 0xc, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::BindingResult Update(/* [IsReadOnly] */ ::by_ref<::UnityEngine::UIElements::BindingContext const> context);
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/LowLevel/PlayerLoop.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PlayerLoop)
 namespace System::Collections::Generic {
@@ -31,25 +31,25 @@ namespace UnityEngine::LowLevel {
 class CORDL_TYPE PlayerLoop : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetCurrentPlayerLoop, addr 0x6f9a928, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method GetCurrentPlayerLoop, addr 0x6f81bac, size 0x6c, virtual false, abstract: false, final false
   static inline ::UnityEngine::LowLevel::PlayerLoopSystem GetCurrentPlayerLoop();
 
   /// [NativeMethod(IsFreeFunction = true)]
-  /// @brief Method GetCurrentPlayerLoopInternal, addr 0x6f9a994, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method GetCurrentPlayerLoopInternal, addr 0x6f81c18, size 0x28, virtual false, abstract: false, final false
   static inline ::ArrayW<::UnityEngine::LowLevel::PlayerLoopSystemInternal> GetCurrentPlayerLoopInternal();
 
-  /// @brief Method InternalToPlayerLoopSystem, addr 0x6f9a9bc, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method InternalToPlayerLoopSystem, addr 0x6f81c40, size 0x1f8, virtual false, abstract: false, final false
   static inline ::UnityEngine::LowLevel::PlayerLoopSystem InternalToPlayerLoopSystem(::ArrayW<::UnityEngine::LowLevel::PlayerLoopSystemInternal> internalSys, ::by_ref<int32_t> offset);
 
-  /// @brief Method PlayerLoopSystemToInternal, addr 0x6f9ac9c, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method PlayerLoopSystemToInternal, addr 0x6f81f20, size 0x1ac, virtual false, abstract: false, final false
   static inline int32_t PlayerLoopSystemToInternal(::UnityEngine::LowLevel::PlayerLoopSystem sys,
                                                    ::by_ref<::System::Collections::Generic::List_1<::UnityEngine::LowLevel::PlayerLoopSystemInternal>*> internalSys);
 
-  /// @brief Method SetPlayerLoop, addr 0x6f9abb4, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method SetPlayerLoop, addr 0x6f81e38, size 0xe8, virtual false, abstract: false, final false
   static inline void SetPlayerLoop(::UnityEngine::LowLevel::PlayerLoopSystem loop);
 
   /// [NativeMethod(IsFreeFunction = true)]
-  /// @brief Method SetPlayerLoopInternal, addr 0x6f9ae48, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method SetPlayerLoopInternal, addr 0x6f820cc, size 0x3c, virtual false, abstract: false, final false
   static inline void SetPlayerLoopInternal(::ArrayW<::UnityEngine::LowLevel::PlayerLoopSystemInternal> loop);
 
 protected:
@@ -67,7 +67,7 @@ public:
   PlayerLoop(PlayerLoop const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10095 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10093 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

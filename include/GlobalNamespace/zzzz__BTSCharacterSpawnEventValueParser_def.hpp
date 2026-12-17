@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BTSCharacterSpawnEventValueParser.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -20,16 +20,16 @@ namespace GlobalNamespace {
 class CORDL_TYPE BTSCharacterSpawnEventValueParser : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetAnimationId, addr 0x352e258, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetAnimationId, addr 0x3521a60, size 0x8, virtual false, abstract: false, final false
   static inline int32_t GetAnimationId(int32_t value);
 
-  /// @brief Method GetIsAlternativeMaterial, addr 0x352e6ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetIsAlternativeMaterial, addr 0x3521ef4, size 0x8, virtual false, abstract: false, final false
   static inline bool GetIsAlternativeMaterial(int32_t value);
 
-  /// @brief Method GetPrefabId, addr 0x352e250, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetPrefabId, addr 0x3521a58, size 0x8, virtual false, abstract: false, final false
   static inline int32_t GetPrefabId(int32_t value);
 
-  /// @brief Method MergeValuesIntoOneInt, addr 0x352e890, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method MergeValuesIntoOneInt, addr 0x3522098, size 0x18, virtual false, abstract: false, final false
   static inline int32_t MergeValuesIntoOneInt(int32_t prefabId, int32_t animationId, bool isAlternativeMaterial);
 
 protected:
@@ -47,7 +47,7 @@ public:
   BTSCharacterSpawnEventValueParser(BTSCharacterSpawnEventValueParser const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22991 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22907 };
 
   /// @brief Field kAlternativeMaterialMask offset 0xffffffff size 0x4
   static constexpr int32_t kAlternativeMaterialMask{ static_cast<int32_t>(0x10000) };

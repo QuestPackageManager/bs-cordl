@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Keyboard.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/Controls/zzzz__KeyControl_def.hpp"
 #include "UnityEngine/InputSystem/Utilities/zzzz__InlinedArray_1_def.hpp"
 #include "UnityEngine/InputSystem/zzzz__InputDevice_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Keyboard)
 namespace System {
@@ -385,36 +385,36 @@ public:
   /// @brief Convert operator to "::UnityEngine::InputSystem::LowLevel::ITextInputReceiver"
   constexpr operator ::UnityEngine::InputSystem::LowLevel::ITextInputReceiver*() noexcept;
 
-  /// @brief Method FindKeyOnCurrentKeyboardLayout, addr 0x69c4c6c, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method FindKeyOnCurrentKeyboardLayout, addr 0x69abee4, size 0xe0, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* FindKeyOnCurrentKeyboardLayout(::StringW displayName);
 
-  /// @brief Method FinishSetup, addr 0x69c34f0, size 0x1610, virtual true, abstract: false, final false
+  /// @brief Method FinishSetup, addr 0x69aa768, size 0x1610, virtual true, abstract: false, final false
   inline void FinishSetup();
 
-  /// @brief Method MakeCurrent, addr 0x69c3410, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method MakeCurrent, addr 0x69aa688, size 0x50, virtual true, abstract: false, final false
   inline void MakeCurrent();
 
   static inline ::UnityEngine::InputSystem::Keyboard* New_ctor();
 
-  /// @brief Method OnIMECompositionChanged, addr 0x69c4d4c, size 0xf4, virtual true, abstract: false, final true
+  /// @brief Method OnIMECompositionChanged, addr 0x69abfc4, size 0xf4, virtual true, abstract: false, final true
   inline void OnIMECompositionChanged(::UnityEngine::InputSystem::LowLevel::IMECompositionString compositionString);
 
-  /// @brief Method OnRemoved, addr 0x69c3460, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method OnRemoved, addr 0x69aa6d8, size 0x90, virtual true, abstract: false, final false
   inline void OnRemoved();
 
-  /// @brief Method OnTextInput, addr 0x69c4bc8, size 0xa4, virtual true, abstract: false, final true
+  /// @brief Method OnTextInput, addr 0x69abe40, size 0xa4, virtual true, abstract: false, final true
   inline void OnTextInput(char16_t character);
 
-  /// @brief Method RefreshConfiguration, addr 0x69c4b00, size 0xc8, virtual true, abstract: false, final false
+  /// @brief Method RefreshConfiguration, addr 0x69abd78, size 0xc8, virtual true, abstract: false, final false
   inline void RefreshConfiguration();
 
-  /// @brief Method SetIMECursorPosition, addr 0x69c2cf4, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method SetIMECursorPosition, addr 0x69a9f6c, size 0xb0, virtual false, abstract: false, final false
   inline void SetIMECursorPosition(::UnityEngine::Vector2 position);
 
-  /// @brief Method SetIMEEnabled, addr 0x69c2c74, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method SetIMEEnabled, addr 0x69a9eec, size 0x80, virtual false, abstract: false, final false
   inline void SetIMEEnabled(bool enabled);
 
-  /// @brief Method UnityEngine.InputSystem.LowLevel.IEventPreProcessor.PreProcessEvent, addr 0x69c4e40, size 0x50, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.InputSystem.LowLevel.IEventPreProcessor.PreProcessEvent, addr 0x69ac0b8, size 0x50, virtual true, abstract: false, final true
   inline bool UnityEngine_InputSystem_LowLevel_IEventPreProcessor_PreProcessEvent(::UnityEngine::InputSystem::LowLevel::InputEventPtr currentEventPtr);
 
   constexpr ::UnityEngine::InputSystem::Controls::ButtonControl* const& __cordl_internal_get__altKey_k__BackingField() const;
@@ -473,444 +473,444 @@ public:
 
   constexpr void __cordl_internal_set_m_TextInputListeners(::UnityEngine::InputSystem::Utilities::InlinedArray_1<::System::Action_1<char16_t>*> value);
 
-  /// @brief Method .ctor, addr 0x69c4ea0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69ac118, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method add_onIMECompositionChange, addr 0x69c2b24, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method add_onIMECompositionChange, addr 0x69a9d9c, size 0xf4, virtual false, abstract: false, final false
   inline void add_onIMECompositionChange(::System::Action_1<::UnityEngine::InputSystem::LowLevel::IMECompositionString>* value);
 
-  /// @brief Method add_onTextInput, addr 0x69c29d8, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method add_onTextInput, addr 0x69a9c50, size 0xf0, virtual false, abstract: false, final false
   inline void add_onTextInput(::System::Action_1<char16_t>* value);
 
   static inline ::UnityEngine::InputSystem::Keyboard* getStaticF__current_k__BackingField();
 
-  /// @brief Method get_Item, addr 0x69c2e00, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x69aa078, size 0xcc, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_Item(::UnityEngine::InputSystem::Key key);
 
-  /// @brief Method get_aKey, addr 0x69c2f34, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_aKey, addr 0x69aa1ac, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_aKey();
 
-  /// @brief Method get_allKeys, addr 0x69c331c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method get_allKeys, addr 0x69aa594, size 0x58, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<::UnityEngine::InputSystem::Controls::KeyControl*> get_allKeys();
 
   /// [CompilerGenerated]
-  /// @brief Method get_altKey, addr 0x69c32fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_altKey, addr 0x69aa574, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_altKey();
 
   /// [CompilerGenerated]
-  /// @brief Method get_anyKey, addr 0x69c2de8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_anyKey, addr 0x69aa060, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::AnyKeyControl* get_anyKey();
 
-  /// @brief Method get_bKey, addr 0x69c2f3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bKey, addr 0x69aa1b4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_bKey();
 
-  /// @brief Method get_backquoteKey, addr 0x69c2edc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_backquoteKey, addr 0x69aa154, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_backquoteKey();
 
-  /// @brief Method get_backslashKey, addr 0x69c2f0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_backslashKey, addr 0x69aa184, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_backslashKey();
 
-  /// @brief Method get_backspaceKey, addr 0x69c30f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_backspaceKey, addr 0x69aa36c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_backspaceKey();
 
-  /// @brief Method get_cKey, addr 0x69c2f44, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_cKey, addr 0x69aa1bc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_cKey();
 
-  /// @brief Method get_capsLockKey, addr 0x69c312c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_capsLockKey, addr 0x69aa3a4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_capsLockKey();
 
-  /// @brief Method get_commaKey, addr 0x69c2ef4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_commaKey, addr 0x69aa16c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_commaKey();
 
-  /// @brief Method get_contextMenuKey, addr 0x69c30c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_contextMenuKey, addr 0x69aa33c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_contextMenuKey();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ctrlKey, addr 0x69c32ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ctrlKey, addr 0x69aa564, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_ctrlKey();
 
   /// [CompilerGenerated]
-  /// @brief Method get_current, addr 0x69c3374, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_current, addr 0x69aa5ec, size 0x4c, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::Keyboard* get_current();
 
-  /// @brief Method get_dKey, addr 0x69c2f4c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_dKey, addr 0x69aa1c4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_dKey();
 
-  /// @brief Method get_deleteKey, addr 0x69c3124, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_deleteKey, addr 0x69aa39c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_deleteKey();
 
-  /// @brief Method get_digit0Key, addr 0x69c304c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_digit0Key, addr 0x69aa2c4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_digit0Key();
 
-  /// @brief Method get_digit1Key, addr 0x69c3004, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_digit1Key, addr 0x69aa27c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_digit1Key();
 
-  /// @brief Method get_digit2Key, addr 0x69c300c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_digit2Key, addr 0x69aa284, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_digit2Key();
 
-  /// @brief Method get_digit3Key, addr 0x69c3014, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_digit3Key, addr 0x69aa28c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_digit3Key();
 
-  /// @brief Method get_digit4Key, addr 0x69c301c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_digit4Key, addr 0x69aa294, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_digit4Key();
 
-  /// @brief Method get_digit5Key, addr 0x69c3024, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_digit5Key, addr 0x69aa29c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_digit5Key();
 
-  /// @brief Method get_digit6Key, addr 0x69c302c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_digit6Key, addr 0x69aa2a4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_digit6Key();
 
-  /// @brief Method get_digit7Key, addr 0x69c3034, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_digit7Key, addr 0x69aa2ac, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_digit7Key();
 
-  /// @brief Method get_digit8Key, addr 0x69c303c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_digit8Key, addr 0x69aa2b4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_digit8Key();
 
-  /// @brief Method get_digit9Key, addr 0x69c3044, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_digit9Key, addr 0x69aa2bc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_digit9Key();
 
-  /// @brief Method get_downArrowKey, addr 0x69c30ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_downArrowKey, addr 0x69aa364, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_downArrowKey();
 
-  /// @brief Method get_eKey, addr 0x69c2f54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_eKey, addr 0x69aa1cc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_eKey();
 
-  /// @brief Method get_endKey, addr 0x69c3114, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_endKey, addr 0x69aa38c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_endKey();
 
-  /// @brief Method get_enterKey, addr 0x69c2ecc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_enterKey, addr 0x69aa144, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_enterKey();
 
-  /// @brief Method get_equalsKey, addr 0x69c2f2c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_equalsKey, addr 0x69aa1a4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_equalsKey();
 
-  /// @brief Method get_escapeKey, addr 0x69c30cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_escapeKey, addr 0x69aa344, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_escapeKey();
 
-  /// @brief Method get_f10Key, addr 0x69c3224, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_f10Key, addr 0x69aa49c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_f10Key();
 
-  /// @brief Method get_f11Key, addr 0x69c322c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_f11Key, addr 0x69aa4a4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_f11Key();
 
-  /// @brief Method get_f12Key, addr 0x69c3234, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_f12Key, addr 0x69aa4ac, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_f12Key();
 
-  /// @brief Method get_f13Key, addr 0x69c3264, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_f13Key, addr 0x69aa4dc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_f13Key();
 
-  /// @brief Method get_f14Key, addr 0x69c326c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_f14Key, addr 0x69aa4e4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_f14Key();
 
-  /// @brief Method get_f15Key, addr 0x69c3274, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_f15Key, addr 0x69aa4ec, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_f15Key();
 
-  /// @brief Method get_f16Key, addr 0x69c327c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_f16Key, addr 0x69aa4f4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_f16Key();
 
-  /// @brief Method get_f17Key, addr 0x69c3284, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_f17Key, addr 0x69aa4fc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_f17Key();
 
-  /// @brief Method get_f18Key, addr 0x69c328c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_f18Key, addr 0x69aa504, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_f18Key();
 
-  /// @brief Method get_f19Key, addr 0x69c3294, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_f19Key, addr 0x69aa50c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_f19Key();
 
-  /// @brief Method get_f1Key, addr 0x69c31dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_f1Key, addr 0x69aa454, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_f1Key();
 
-  /// @brief Method get_f20Key, addr 0x69c329c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_f20Key, addr 0x69aa514, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_f20Key();
 
-  /// @brief Method get_f21Key, addr 0x69c32a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_f21Key, addr 0x69aa51c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_f21Key();
 
-  /// @brief Method get_f22Key, addr 0x69c32ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_f22Key, addr 0x69aa524, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_f22Key();
 
-  /// @brief Method get_f23Key, addr 0x69c32b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_f23Key, addr 0x69aa52c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_f23Key();
 
-  /// @brief Method get_f24Key, addr 0x69c32bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_f24Key, addr 0x69aa534, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_f24Key();
 
-  /// @brief Method get_f2Key, addr 0x69c31e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_f2Key, addr 0x69aa45c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_f2Key();
 
-  /// @brief Method get_f3Key, addr 0x69c31ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_f3Key, addr 0x69aa464, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_f3Key();
 
-  /// @brief Method get_f4Key, addr 0x69c31f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_f4Key, addr 0x69aa46c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_f4Key();
 
-  /// @brief Method get_f5Key, addr 0x69c31fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_f5Key, addr 0x69aa474, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_f5Key();
 
-  /// @brief Method get_f6Key, addr 0x69c3204, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_f6Key, addr 0x69aa47c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_f6Key();
 
-  /// @brief Method get_f7Key, addr 0x69c320c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_f7Key, addr 0x69aa484, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_f7Key();
 
-  /// @brief Method get_f8Key, addr 0x69c3214, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_f8Key, addr 0x69aa48c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_f8Key();
 
-  /// @brief Method get_f9Key, addr 0x69c321c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_f9Key, addr 0x69aa494, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_f9Key();
 
-  /// @brief Method get_fKey, addr 0x69c2f5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_fKey, addr 0x69aa1d4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_fKey();
 
-  /// @brief Method get_gKey, addr 0x69c2f64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_gKey, addr 0x69aa1dc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_gKey();
 
-  /// @brief Method get_hKey, addr 0x69c2f6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_hKey, addr 0x69aa1e4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_hKey();
 
-  /// @brief Method get_homeKey, addr 0x69c310c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_homeKey, addr 0x69aa384, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_homeKey();
 
-  /// @brief Method get_iKey, addr 0x69c2f74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_iKey, addr 0x69aa1ec, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_iKey();
 
   /// [CompilerGenerated]
-  /// @brief Method get_imeSelected, addr 0x69c330c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_imeSelected, addr 0x69aa584, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_imeSelected();
 
-  /// @brief Method get_insertKey, addr 0x69c311c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_insertKey, addr 0x69aa394, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_insertKey();
 
-  /// @brief Method get_jKey, addr 0x69c2f7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_jKey, addr 0x69aa1f4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_jKey();
 
-  /// @brief Method get_kKey, addr 0x69c2f84, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_kKey, addr 0x69aa1fc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_kKey();
 
-  /// @brief Method get_keyboardLayout, addr 0x69c2da4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_keyboardLayout, addr 0x69aa01c, size 0x3c, virtual false, abstract: false, final false
   inline ::StringW get_keyboardLayout();
 
-  /// @brief Method get_keys, addr 0x69c4e90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_keys, addr 0x69ac108, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::InputSystem::Controls::KeyControl*> get_keys();
 
-  /// @brief Method get_lKey, addr 0x69c2f8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lKey, addr 0x69aa204, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_lKey();
 
-  /// @brief Method get_leftAltKey, addr 0x69c3064, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_leftAltKey, addr 0x69aa2dc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_leftAltKey();
 
-  /// @brief Method get_leftAppleKey, addr 0x69c30a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_leftAppleKey, addr 0x69aa31c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_leftAppleKey();
 
-  /// @brief Method get_leftArrowKey, addr 0x69c30d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_leftArrowKey, addr 0x69aa34c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_leftArrowKey();
 
-  /// @brief Method get_leftBracketKey, addr 0x69c2f14, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_leftBracketKey, addr 0x69aa18c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_leftBracketKey();
 
-  /// @brief Method get_leftCommandKey, addr 0x69c30b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_leftCommandKey, addr 0x69aa32c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_leftCommandKey();
 
-  /// @brief Method get_leftCtrlKey, addr 0x69c3074, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_leftCtrlKey, addr 0x69aa2ec, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_leftCtrlKey();
 
-  /// @brief Method get_leftMetaKey, addr 0x69c3084, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_leftMetaKey, addr 0x69aa2fc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_leftMetaKey();
 
-  /// @brief Method get_leftShiftKey, addr 0x69c3054, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_leftShiftKey, addr 0x69aa2cc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_leftShiftKey();
 
-  /// @brief Method get_leftWindowsKey, addr 0x69c3094, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_leftWindowsKey, addr 0x69aa30c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_leftWindowsKey();
 
-  /// @brief Method get_mKey, addr 0x69c2f94, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_mKey, addr 0x69aa20c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_mKey();
 
-  /// @brief Method get_mediaForward, addr 0x69c32d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_mediaForward, addr 0x69aa54c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_mediaForward();
 
-  /// @brief Method get_mediaPlayPause, addr 0x69c32c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_mediaPlayPause, addr 0x69aa53c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_mediaPlayPause();
 
-  /// @brief Method get_mediaRewind, addr 0x69c32cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_mediaRewind, addr 0x69aa544, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_mediaRewind();
 
-  /// @brief Method get_minusKey, addr 0x69c2f24, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_minusKey, addr 0x69aa19c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_minusKey();
 
-  /// @brief Method get_nKey, addr 0x69c2f9c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_nKey, addr 0x69aa214, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_nKey();
 
-  /// @brief Method get_numLockKey, addr 0x69c313c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_numLockKey, addr 0x69aa3b4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_numLockKey();
 
-  /// @brief Method get_numpad0Key, addr 0x69c318c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_numpad0Key, addr 0x69aa404, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_numpad0Key();
 
-  /// @brief Method get_numpad1Key, addr 0x69c3194, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_numpad1Key, addr 0x69aa40c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_numpad1Key();
 
-  /// @brief Method get_numpad2Key, addr 0x69c319c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_numpad2Key, addr 0x69aa414, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_numpad2Key();
 
-  /// @brief Method get_numpad3Key, addr 0x69c31a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_numpad3Key, addr 0x69aa41c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_numpad3Key();
 
-  /// @brief Method get_numpad4Key, addr 0x69c31ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_numpad4Key, addr 0x69aa424, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_numpad4Key();
 
-  /// @brief Method get_numpad5Key, addr 0x69c31b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_numpad5Key, addr 0x69aa42c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_numpad5Key();
 
-  /// @brief Method get_numpad6Key, addr 0x69c31bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_numpad6Key, addr 0x69aa434, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_numpad6Key();
 
-  /// @brief Method get_numpad7Key, addr 0x69c31c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_numpad7Key, addr 0x69aa43c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_numpad7Key();
 
-  /// @brief Method get_numpad8Key, addr 0x69c31cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_numpad8Key, addr 0x69aa444, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_numpad8Key();
 
-  /// @brief Method get_numpad9Key, addr 0x69c31d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_numpad9Key, addr 0x69aa44c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_numpad9Key();
 
-  /// @brief Method get_numpadDivideKey, addr 0x69c315c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_numpadDivideKey, addr 0x69aa3d4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_numpadDivideKey();
 
-  /// @brief Method get_numpadEnterKey, addr 0x69c3154, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_numpadEnterKey, addr 0x69aa3cc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_numpadEnterKey();
 
-  /// @brief Method get_numpadEqualsKey, addr 0x69c3184, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_numpadEqualsKey, addr 0x69aa3fc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_numpadEqualsKey();
 
-  /// @brief Method get_numpadMinusKey, addr 0x69c316c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_numpadMinusKey, addr 0x69aa3e4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_numpadMinusKey();
 
-  /// @brief Method get_numpadMultiplyKey, addr 0x69c3164, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_numpadMultiplyKey, addr 0x69aa3dc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_numpadMultiplyKey();
 
-  /// @brief Method get_numpadPeriodKey, addr 0x69c317c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_numpadPeriodKey, addr 0x69aa3f4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_numpadPeriodKey();
 
-  /// @brief Method get_numpadPlusKey, addr 0x69c3174, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_numpadPlusKey, addr 0x69aa3ec, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_numpadPlusKey();
 
-  /// @brief Method get_oKey, addr 0x69c2fa4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_oKey, addr 0x69aa21c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_oKey();
 
-  /// @brief Method get_oem1Key, addr 0x69c323c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_oem1Key, addr 0x69aa4b4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_oem1Key();
 
-  /// @brief Method get_oem2Key, addr 0x69c3244, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_oem2Key, addr 0x69aa4bc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_oem2Key();
 
-  /// @brief Method get_oem3Key, addr 0x69c324c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_oem3Key, addr 0x69aa4c4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_oem3Key();
 
-  /// @brief Method get_oem4Key, addr 0x69c3254, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_oem4Key, addr 0x69aa4cc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_oem4Key();
 
-  /// @brief Method get_oem5Key, addr 0x69c325c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_oem5Key, addr 0x69aa4d4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_oem5Key();
 
-  /// @brief Method get_pKey, addr 0x69c2fac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pKey, addr 0x69aa224, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_pKey();
 
-  /// @brief Method get_pageDownKey, addr 0x69c30fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pageDownKey, addr 0x69aa374, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_pageDownKey();
 
-  /// @brief Method get_pageUpKey, addr 0x69c3104, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pageUpKey, addr 0x69aa37c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_pageUpKey();
 
-  /// @brief Method get_pauseKey, addr 0x69c314c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pauseKey, addr 0x69aa3c4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_pauseKey();
 
-  /// @brief Method get_periodKey, addr 0x69c2efc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_periodKey, addr 0x69aa174, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_periodKey();
 
-  /// @brief Method get_printScreenKey, addr 0x69c3144, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_printScreenKey, addr 0x69aa3bc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_printScreenKey();
 
-  /// @brief Method get_qKey, addr 0x69c2fb4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_qKey, addr 0x69aa22c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_qKey();
 
-  /// @brief Method get_quoteKey, addr 0x69c2ee4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_quoteKey, addr 0x69aa15c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_quoteKey();
 
-  /// @brief Method get_rKey, addr 0x69c2fbc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rKey, addr 0x69aa234, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_rKey();
 
-  /// @brief Method get_rightAltKey, addr 0x69c306c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rightAltKey, addr 0x69aa2e4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_rightAltKey();
 
-  /// @brief Method get_rightAppleKey, addr 0x69c30ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rightAppleKey, addr 0x69aa324, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_rightAppleKey();
 
-  /// @brief Method get_rightArrowKey, addr 0x69c30dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rightArrowKey, addr 0x69aa354, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_rightArrowKey();
 
-  /// @brief Method get_rightBracketKey, addr 0x69c2f1c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rightBracketKey, addr 0x69aa194, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_rightBracketKey();
 
-  /// @brief Method get_rightCommandKey, addr 0x69c30bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rightCommandKey, addr 0x69aa334, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_rightCommandKey();
 
-  /// @brief Method get_rightCtrlKey, addr 0x69c307c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rightCtrlKey, addr 0x69aa2f4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_rightCtrlKey();
 
-  /// @brief Method get_rightMetaKey, addr 0x69c308c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rightMetaKey, addr 0x69aa304, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_rightMetaKey();
 
-  /// @brief Method get_rightShiftKey, addr 0x69c305c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rightShiftKey, addr 0x69aa2d4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_rightShiftKey();
 
-  /// @brief Method get_rightWindowsKey, addr 0x69c309c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rightWindowsKey, addr 0x69aa314, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_rightWindowsKey();
 
-  /// @brief Method get_sKey, addr 0x69c2fc4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_sKey, addr 0x69aa23c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_sKey();
 
-  /// @brief Method get_scrollLockKey, addr 0x69c3134, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_scrollLockKey, addr 0x69aa3ac, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_scrollLockKey();
 
-  /// @brief Method get_semicolonKey, addr 0x69c2eec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_semicolonKey, addr 0x69aa164, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_semicolonKey();
 
   /// [CompilerGenerated]
-  /// @brief Method get_shiftKey, addr 0x69c32dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_shiftKey, addr 0x69aa554, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::ButtonControl* get_shiftKey();
 
-  /// @brief Method get_slashKey, addr 0x69c2f04, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_slashKey, addr 0x69aa17c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_slashKey();
 
-  /// @brief Method get_spaceKey, addr 0x69c2df8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_spaceKey, addr 0x69aa070, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_spaceKey();
 
-  /// @brief Method get_tKey, addr 0x69c2fcc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_tKey, addr 0x69aa244, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_tKey();
 
-  /// @brief Method get_tabKey, addr 0x69c2ed4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_tabKey, addr 0x69aa14c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_tabKey();
 
-  /// @brief Method get_uKey, addr 0x69c2fd4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_uKey, addr 0x69aa24c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_uKey();
 
-  /// @brief Method get_upArrowKey, addr 0x69c30e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_upArrowKey, addr 0x69aa35c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_upArrowKey();
 
-  /// @brief Method get_vKey, addr 0x69c2fdc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_vKey, addr 0x69aa254, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_vKey();
 
-  /// @brief Method get_wKey, addr 0x69c2fe4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_wKey, addr 0x69aa25c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_wKey();
 
-  /// @brief Method get_xKey, addr 0x69c2fec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_xKey, addr 0x69aa264, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_xKey();
 
-  /// @brief Method get_yKey, addr 0x69c2ff4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_yKey, addr 0x69aa26c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_yKey();
 
-  /// @brief Method get_zKey, addr 0x69c2ffc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_zKey, addr 0x69aa274, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::KeyControl* get_zKey();
 
   /// @brief Convert to "::UnityEngine::InputSystem::LowLevel::IEventPreProcessor"
@@ -919,42 +919,42 @@ public:
   /// @brief Convert to "::UnityEngine::InputSystem::LowLevel::ITextInputReceiver"
   constexpr ::UnityEngine::InputSystem::LowLevel::ITextInputReceiver* i___UnityEngine__InputSystem__LowLevel__ITextInputReceiver() noexcept;
 
-  /// @brief Method remove_onIMECompositionChange, addr 0x69c2c18, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method remove_onIMECompositionChange, addr 0x69a9e90, size 0x5c, virtual false, abstract: false, final false
   inline void remove_onIMECompositionChange(::System::Action_1<::UnityEngine::InputSystem::LowLevel::IMECompositionString>* value);
 
-  /// @brief Method remove_onTextInput, addr 0x69c2ac8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method remove_onTextInput, addr 0x69a9d40, size 0x5c, virtual false, abstract: false, final false
   inline void remove_onTextInput(::System::Action_1<char16_t>* value);
 
   static inline void setStaticF__current_k__BackingField(::UnityEngine::InputSystem::Keyboard* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_altKey, addr 0x69c3304, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_altKey, addr 0x69aa57c, size 0x8, virtual false, abstract: false, final false
   inline void set_altKey(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_anyKey, addr 0x69c2df0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_anyKey, addr 0x69aa068, size 0x8, virtual false, abstract: false, final false
   inline void set_anyKey(::UnityEngine::InputSystem::Controls::AnyKeyControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ctrlKey, addr 0x69c32f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ctrlKey, addr 0x69aa56c, size 0x8, virtual false, abstract: false, final false
   inline void set_ctrlKey(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_current, addr 0x69c33c0, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method set_current, addr 0x69aa638, size 0x50, virtual false, abstract: false, final false
   static inline void set_current(::UnityEngine::InputSystem::Keyboard* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_imeSelected, addr 0x69c3314, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_imeSelected, addr 0x69aa58c, size 0x8, virtual false, abstract: false, final false
   inline void set_imeSelected(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
-  /// @brief Method set_keyboardLayout, addr 0x69c2de0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_keyboardLayout, addr 0x69aa058, size 0x8, virtual false, abstract: false, final false
   inline void set_keyboardLayout(::StringW value);
 
-  /// @brief Method set_keys, addr 0x69c4e98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_keys, addr 0x69ac110, size 0x8, virtual false, abstract: false, final false
   inline void set_keys(::ArrayW<::UnityEngine::InputSystem::Controls::KeyControl*> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_shiftKey, addr 0x69c32e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_shiftKey, addr 0x69aa55c, size 0x8, virtual false, abstract: false, final false
   inline void set_shiftKey(::UnityEngine::InputSystem::Controls::ButtonControl* value);
 
 protected:
@@ -978,7 +978,7 @@ public:
   static constexpr int32_t KeyCount{ static_cast<int32_t>(0x6e) };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10697 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10695 };
 
   /// [CompilerGenerated]
   /// @brief Field <anyKey>k__BackingField, offset: 0x188, size: 0x8, def value: None

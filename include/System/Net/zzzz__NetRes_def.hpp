@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/NetRes.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(NetRes)
 namespace System::Net {
 struct FtpStatusCode;
@@ -26,13 +26,13 @@ namespace System::Net {
 class CORDL_TYPE NetRes : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetWebStatusCodeString, addr 0x687d0ec, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method GetWebStatusCodeString, addr 0x6864364, size 0x1e0, virtual false, abstract: false, final false
   static inline ::StringW GetWebStatusCodeString(::System::Net::FtpStatusCode statusCode, ::StringW statusDescription);
 
-  /// @brief Method GetWebStatusString, addr 0x68738c0, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method GetWebStatusString, addr 0x685ab38, size 0xdc, virtual false, abstract: false, final false
   static inline ::StringW GetWebStatusString(::StringW Res, ::System::Net::WebExceptionStatus Status);
 
-  /// @brief Method GetWebStatusString, addr 0x687d094, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method GetWebStatusString, addr 0x686430c, size 0x58, virtual false, abstract: false, final false
   static inline ::StringW GetWebStatusString(::System::Net::WebExceptionStatus Status);
 
 protected:
@@ -50,7 +50,7 @@ public:
   NetRes(NetRes const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12473 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12471 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

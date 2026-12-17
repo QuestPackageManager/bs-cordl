@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/FullScreenPassRendererFeature.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/Universal/zzzz__ScriptableRenderPassInput_def.hpp"
 #include "UnityEngine/Rendering/Universal/zzzz__ScriptableRenderPass_def.hpp"
 #include "UnityEngine/Rendering/Universal/zzzz__ScriptableRendererFeature_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(FullScreenPassRendererFeature)
@@ -164,7 +164,7 @@ public:
   static ::UnityEngine::Rendering::Universal::FullScreenPassRendererFeature_InjectionPoint const BeforeRenderingTransparents;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13160 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13158 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -198,7 +198,7 @@ public:
 
   constexpr void __cordl_internal_set_inputTexture(::UnityEngine::Rendering::RenderGraphModule::TextureHandle value);
 
-  /// @brief Method .ctor, addr 0x6d2689c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d0db14, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -216,7 +216,7 @@ public:
   FullScreenRenderPass_FullScreenPassRendererFeature_CopyPassData(FullScreenRenderPass_FullScreenPassRendererFeature_CopyPassData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13161 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13159 };
 
   /// @brief Field inputTexture, offset: 0x10, size: 0x10, def value: None
   ::UnityEngine::Rendering::RenderGraphModule::TextureHandle ___inputTexture;
@@ -265,7 +265,7 @@ public:
 
   constexpr void __cordl_internal_set_passIndex(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6d268a0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d0db18, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -283,7 +283,7 @@ public:
   FullScreenRenderPass_FullScreenPassRendererFeature_MainPassData(FullScreenRenderPass_FullScreenPassRendererFeature_MainPassData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13162 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13160 };
 
   /// @brief Field material, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::UnityEngine::Material> ___material;
@@ -327,15 +327,15 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::FullScreenRenderPass_FullScreenPassRendererFeature___c* New_ctor();
 
-  /// @brief Method <AddCopyPassRenderPassFullscreen>b__12_0, addr 0x6d269c4, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method <AddCopyPassRenderPassFullscreen>b__12_0, addr 0x6d0dc3c, size 0xb4, virtual false, abstract: false, final false
   inline void _AddCopyPassRenderPassFullscreen_b__12_0(::UnityEngine::Rendering::Universal::FullScreenRenderPass_FullScreenPassRendererFeature_CopyPassData* data,
                                                        ::UnityEngine::Rendering::RenderGraphModule::RasterGraphContext rgContext);
 
-  /// @brief Method <AddFullscreenRenderPassInputPass>b__11_0, addr 0x6d268fc, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method <AddFullscreenRenderPassInputPass>b__11_0, addr 0x6d0db74, size 0xc8, virtual false, abstract: false, final false
   inline void _AddFullscreenRenderPassInputPass_b__11_0(::UnityEngine::Rendering::Universal::FullScreenRenderPass_FullScreenPassRendererFeature_MainPassData* data,
                                                         ::UnityEngine::Rendering::RenderGraphModule::RasterGraphContext rgContext);
 
-  /// @brief Method .ctor, addr 0x6d268f8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d0db70, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Rendering::Universal::FullScreenRenderPass_FullScreenPassRendererFeature___c* getStaticF___9();
@@ -373,7 +373,7 @@ public:
   FullScreenRenderPass_FullScreenPassRendererFeature___c(FullScreenRenderPass_FullScreenPassRendererFeature___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13163 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13161 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -409,30 +409,30 @@ public:
   /// @brief Field s_SharedPropertyBlock, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_SharedPropertyBlock, put = setStaticF_s_SharedPropertyBlock)) ::UnityEngine::MaterialPropertyBlock* s_SharedPropertyBlock;
 
-  /// @brief Method AddCopyPassRenderPassFullscreen, addr 0x6d263f0, size 0x414, virtual false, abstract: false, final false
+  /// @brief Method AddCopyPassRenderPassFullscreen, addr 0x6d0d668, size 0x414, virtual false, abstract: false, final false
   inline void AddCopyPassRenderPassFullscreen(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph, ::UnityEngine::Rendering::RenderGraphModule::TextureHandle source,
                                               ::UnityEngine::Rendering::RenderGraphModule::TextureHandle destination);
 
-  /// @brief Method AddFullscreenRenderPassInputPass, addr 0x6d25aac, size 0x944, virtual false, abstract: false, final false
+  /// @brief Method AddFullscreenRenderPassInputPass, addr 0x6d0cd24, size 0x944, virtual false, abstract: false, final false
   inline void AddFullscreenRenderPassInputPass(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph, ::UnityEngine::Rendering::Universal::UniversalResourceData* resourcesData,
                                                ::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData, ::UnityEngine::Rendering::RenderGraphModule::TextureHandle source,
                                                ::UnityEngine::Rendering::RenderGraphModule::TextureHandle destination);
 
-  /// @brief Method ExecuteCopyColorPass, addr 0x6d25428, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method ExecuteCopyColorPass, addr 0x6d0c6a0, size 0x84, virtual false, abstract: false, final false
   static inline void ExecuteCopyColorPass(::UnityEngine::Rendering::RasterCommandBuffer* cmd, ::UnityEngine::Rendering::RTHandle* sourceTexture);
 
-  /// @brief Method ExecuteMainPass, addr 0x6d254ac, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method ExecuteMainPass, addr 0x6d0c724, size 0x1e4, virtual false, abstract: false, final false
   static inline void ExecuteMainPass(::UnityEngine::Rendering::RasterCommandBuffer* cmd, ::UnityEngine::Rendering::RTHandle* sourceTexture, ::UnityEngine::Material* material, int32_t passIndex);
 
   static inline ::UnityEngine::Rendering::Universal::FullScreenPassRendererFeature_FullScreenRenderPass* New_ctor(::StringW passName);
 
-  /// @brief Method ReAllocate, addr 0x6d25424, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method ReAllocate, addr 0x6d0c69c, size 0x4, virtual false, abstract: false, final false
   inline void ReAllocate(::UnityEngine::RenderTextureDescriptor desc);
 
-  /// @brief Method RecordRenderGraph, addr 0x6d25690, size 0x41c, virtual true, abstract: false, final false
+  /// @brief Method RecordRenderGraph, addr 0x6d0c908, size 0x41c, virtual true, abstract: false, final false
   inline void RecordRenderGraph(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph, ::UnityEngine::Rendering::ContextContainer* frameData);
 
-  /// @brief Method SetupMembers, addr 0x6d253b4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method SetupMembers, addr 0x6d0c62c, size 0x14, virtual false, abstract: false, final false
   inline void SetupMembers(::UnityEngine::Material* material, int32_t passIndex, bool fetchActiveColor, bool bindDepthStencilAttachment);
 
   constexpr bool const& __cordl_internal_get_m_BindDepthStencilAttachment() const;
@@ -459,7 +459,7 @@ public:
 
   constexpr void __cordl_internal_set_m_PassIndex(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6d250f8, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d0c370, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::StringW passName);
 
   static inline ::UnityEngine::MaterialPropertyBlock* getStaticF_s_SharedPropertyBlock();
@@ -481,7 +481,7 @@ public:
   FullScreenPassRendererFeature_FullScreenRenderPass(FullScreenPassRendererFeature_FullScreenRenderPass const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13164 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13162 };
 
   /// @brief Field m_Material, offset: 0x60, size: 0x8, def value: None
   ::UnityW<::UnityEngine::Material> ___m_Material;
@@ -560,7 +560,7 @@ public:
   static ::UnityEngine::Rendering::Universal::FullScreenPassRendererFeature_Version const Uninitialised;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13165 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13163 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -620,25 +620,25 @@ public:
   /// @brief Convert operator to "::UnityEngine::ISerializationCallbackReceiver"
   constexpr operator ::UnityEngine::ISerializationCallbackReceiver*() noexcept;
 
-  /// @brief Method AddRenderPasses, addr 0x6d2518c, size 0x228, virtual true, abstract: false, final false
+  /// @brief Method AddRenderPasses, addr 0x6d0c404, size 0x228, virtual true, abstract: false, final false
   inline void AddRenderPasses(::UnityEngine::Rendering::Universal::ScriptableRenderer* renderer, ::by_ref<::UnityEngine::Rendering::Universal::RenderingData> renderingData);
 
-  /// @brief Method Create, addr 0x6d2508c, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method Create, addr 0x6d0c304, size 0x6c, virtual true, abstract: false, final false
   inline void Create();
 
   static inline ::UnityEngine::Rendering::Universal::FullScreenPassRendererFeature* New_ctor();
 
-  /// @brief Method RequireRenderingLayers, addr 0x6d25178, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method RequireRenderingLayers, addr 0x6d0c3f0, size 0x14, virtual true, abstract: false, final false
   inline bool RequireRenderingLayers(bool isDeferred, bool needsGBufferAccurateNormals, ::by_ref<::UnityEngine::Rendering::Universal::RenderingLayerUtils_Event> atEvent,
                                      ::by_ref<::UnityEngine::Rendering::Universal::RenderingLayerUtils_MaskSize> maskSize);
 
-  /// @brief Method UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize, addr 0x6d253e8, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize, addr 0x6d0c660, size 0x18, virtual true, abstract: false, final true
   inline void UnityEngine_ISerializationCallbackReceiver_OnAfterDeserialize();
 
-  /// @brief Method UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize, addr 0x6d253cc, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize, addr 0x6d0c644, size 0x1c, virtual true, abstract: false, final true
   inline void UnityEngine_ISerializationCallbackReceiver_OnBeforeSerialize();
 
-  /// @brief Method UpgradeIfNeeded, addr 0x6d253c8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method UpgradeIfNeeded, addr 0x6d0c640, size 0x4, virtual false, abstract: false, final false
   inline void UpgradeIfNeeded();
 
   constexpr bool const& __cordl_internal_get_bindDepthStencilAttachment() const;
@@ -689,7 +689,7 @@ public:
 
   constexpr void __cordl_internal_set_requirements(::UnityEngine::Rendering::Universal::ScriptableRenderPassInput value);
 
-  /// @brief Method .ctor, addr 0x6d25400, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d0c678, size 0x24, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::UnityEngine::ISerializationCallbackReceiver"
@@ -710,7 +710,7 @@ public:
   FullScreenPassRendererFeature(FullScreenPassRendererFeature const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13166 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13164 };
 
   /// @brief Field injectionPoint, offset: 0x1c, size: 0x4, def value: None
   ::UnityEngine::Rendering::Universal::FullScreenPassRendererFeature_InjectionPoint ___injectionPoint;

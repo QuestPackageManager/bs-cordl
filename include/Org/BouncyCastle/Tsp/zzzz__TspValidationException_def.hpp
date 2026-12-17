@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Tsp/TspValidationException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Tsp/zzzz__TspException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TspValidationException)
 // Forward declare root types
@@ -36,13 +36,13 @@ public:
 
   constexpr void __cordl_internal_set_failureCode(int32_t value);
 
-  /// @brief Method .ctor, addr 0x38d12ec, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38bbb04, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x38cfea0, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38ba6b8, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, int32_t failureCode);
 
-  /// @brief Method get_FailureCode, addr 0x38d6e84, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FailureCode, addr 0x38c169c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_FailureCode();
 
 protected:

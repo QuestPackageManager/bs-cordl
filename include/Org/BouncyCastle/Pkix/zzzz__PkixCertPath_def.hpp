@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Pkix/PkixCertPath.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PkixCertPath)
 namespace Org::BouncyCastle::Asn1 {
@@ -56,16 +56,16 @@ public:
   /// @brief Field certificates, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_certificates, put = __cordl_internal_set_certificates)) ::System::Collections::IList* certificates;
 
-  /// @brief Method Equals, addr 0x3875488, size 0x43c, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x385fca0, size 0x43c, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetEncoded, addr 0x38758ec, size 0x304, virtual true, abstract: false, final false
+  /// @brief Method GetEncoded, addr 0x3860104, size 0x304, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> GetEncoded();
 
-  /// @brief Method GetEncoded, addr 0x3875bf0, size 0x898, virtual true, abstract: false, final false
+  /// @brief Method GetEncoded, addr 0x3860408, size 0x898, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> GetEncoded(::StringW encoding);
 
-  /// @brief Method GetHashCode, addr 0x38758c4, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x38600dc, size 0x28, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::Org::BouncyCastle::Pkix::PkixCertPath* New_ctor(::System::Collections::ICollection* certificates);
@@ -74,13 +74,13 @@ public:
 
   static inline ::Org::BouncyCastle::Pkix::PkixCertPath* New_ctor(::System::IO::Stream* inStream, ::StringW encoding);
 
-  /// @brief Method SortCerts, addr 0x3873e90, size 0xcec, virtual false, abstract: false, final false
+  /// @brief Method SortCerts, addr 0x385e6a8, size 0xcec, virtual false, abstract: false, final false
   static inline ::System::Collections::IList* SortCerts(::System::Collections::IList* certs);
 
-  /// @brief Method ToAsn1Object, addr 0x3876488, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method ToAsn1Object, addr 0x3860ca0, size 0x104, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ToAsn1Object(::Org::BouncyCastle::X509::X509Certificate* cert);
 
-  /// @brief Method ToDerEncoded, addr 0x387658c, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method ToDerEncoded, addr 0x3860da4, size 0x120, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> ToDerEncoded(::Org::BouncyCastle::Asn1::Asn1Encodable* obj);
 
   constexpr ::System::Collections::IList* const& __cordl_internal_get_certificates() const;
@@ -89,21 +89,21 @@ public:
 
   constexpr void __cordl_internal_set_certificates(::System::Collections::IList* value);
 
-  /// @brief Method .ctor, addr 0x386f2bc, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3859ad4, size 0xa8, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::ICollection* certificates);
 
-  /// @brief Method .ctor, addr 0x3874b7c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x385f394, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* inStream);
 
-  /// @brief Method .ctor, addr 0x3874bd8, size 0x820, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x385f3f0, size 0x820, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* inStream, ::StringW encoding);
 
   static inline ::System::Collections::IList* getStaticF_certPathEncodings();
 
-  /// @brief Method get_Certificates, addr 0x38766ac, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method get_Certificates, addr 0x3860ec4, size 0xc, virtual true, abstract: false, final false
   inline ::System::Collections::IList* get_Certificates();
 
-  /// @brief Method get_Encodings, addr 0x38753f8, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method get_Encodings, addr 0x385fc10, size 0x90, virtual true, abstract: false, final false
   inline ::System::Collections::IEnumerable* get_Encodings();
 
   static inline void setStaticF_certPathEncodings(::System::Collections::IList* value);

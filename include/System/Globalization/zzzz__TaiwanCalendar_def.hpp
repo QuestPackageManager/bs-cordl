@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Globalization/TaiwanCalendar.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Globalization/zzzz__Calendar_def.hpp"
 #include "System/Globalization/zzzz__EraInfo_def.hpp"
 #include "System/zzzz__DateTime_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TaiwanCalendar)
 namespace System::Globalization {
@@ -60,42 +60,42 @@ public:
   /// @brief Field taiwanEraInfo, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_taiwanEraInfo, put = setStaticF_taiwanEraInfo)) ::ArrayW<::System::Globalization::EraInfo*> taiwanEraInfo;
 
-  /// @brief Method GetDayOfMonth, addr 0x6022ac4, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method GetDayOfMonth, addr 0x6009d30, size 0x14, virtual true, abstract: false, final false
   inline int32_t GetDayOfMonth(::System::DateTime time);
 
-  /// @brief Method GetDayOfWeek, addr 0x6022ad8, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method GetDayOfWeek, addr 0x6009d44, size 0x14, virtual true, abstract: false, final false
   inline ::System::DayOfWeek GetDayOfWeek(::System::DateTime time);
 
-  /// @brief Method GetDaysInMonth, addr 0x6022a9c, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method GetDaysInMonth, addr 0x6009d08, size 0x14, virtual true, abstract: false, final false
   inline int32_t GetDaysInMonth(int32_t year, int32_t month, int32_t era);
 
-  /// @brief Method GetDaysInYear, addr 0x6022ab0, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method GetDaysInYear, addr 0x6009d1c, size 0x14, virtual true, abstract: false, final false
   inline int32_t GetDaysInYear(int32_t year, int32_t era);
 
-  /// @brief Method GetDefaultInstance, addr 0x6022768, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultInstance, addr 0x60099d4, size 0xb0, virtual false, abstract: false, final false
   static inline ::System::Globalization::Calendar* GetDefaultInstance();
 
-  /// @brief Method GetEra, addr 0x6022b10, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method GetEra, addr 0x6009d7c, size 0x14, virtual true, abstract: false, final false
   inline int32_t GetEra(::System::DateTime time);
 
-  /// @brief Method GetMonth, addr 0x6022b24, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method GetMonth, addr 0x6009d90, size 0x14, virtual true, abstract: false, final false
   inline int32_t GetMonth(::System::DateTime time);
 
-  /// @brief Method GetMonthsInYear, addr 0x6022aec, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method GetMonthsInYear, addr 0x6009d58, size 0x24, virtual true, abstract: false, final false
   inline int32_t GetMonthsInYear(int32_t year, int32_t era);
 
-  /// @brief Method GetYear, addr 0x6022b38, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method GetYear, addr 0x6009da4, size 0x14, virtual true, abstract: false, final false
   inline int32_t GetYear(::System::DateTime time);
 
-  /// @brief Method IsLeapYear, addr 0x6022b4c, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method IsLeapYear, addr 0x6009db8, size 0x14, virtual true, abstract: false, final false
   inline bool IsLeapYear(int32_t year, int32_t era);
 
   static inline ::System::Globalization::TaiwanCalendar* New_ctor();
 
-  /// @brief Method ToDateTime, addr 0x6022b60, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method ToDateTime, addr 0x6009dcc, size 0x20, virtual true, abstract: false, final false
   inline ::System::DateTime ToDateTime(int32_t year, int32_t month, int32_t day, int32_t hour, int32_t minute, int32_t second, int32_t millisecond, int32_t era);
 
-  /// @brief Method ToFourDigitYear, addr 0x6022cfc, size 0x130, virtual true, abstract: false, final false
+  /// @brief Method ToFourDigitYear, addr 0x6009f68, size 0x130, virtual true, abstract: false, final false
   inline int32_t ToFourDigitYear(int32_t year);
 
   constexpr ::System::Globalization::GregorianCalendarHelper* const& __cordl_internal_get_helper() const;
@@ -104,7 +104,7 @@ public:
 
   constexpr void __cordl_internal_set_helper(::System::Globalization::GregorianCalendarHelper* value);
 
-  /// @brief Method .ctor, addr 0x6022818, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6009a84, size 0x1c4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::DateTime getStaticF_calendarMinValue();
@@ -113,19 +113,19 @@ public:
 
   static inline ::ArrayW<::System::Globalization::EraInfo*> getStaticF_taiwanEraInfo();
 
-  /// @brief Method get_Eras, addr 0x6022b80, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method get_Eras, addr 0x6009dec, size 0x14, virtual true, abstract: false, final false
   inline ::ArrayW<int32_t> get_Eras();
 
-  /// @brief Method get_ID, addr 0x6022a94, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ID, addr 0x6009d00, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_ID();
 
-  /// @brief Method get_MaxSupportedDateTime, addr 0x6022a38, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method get_MaxSupportedDateTime, addr 0x6009ca4, size 0x5c, virtual true, abstract: false, final false
   inline ::System::DateTime get_MaxSupportedDateTime();
 
-  /// @brief Method get_MinSupportedDateTime, addr 0x60229dc, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method get_MinSupportedDateTime, addr 0x6009c48, size 0x5c, virtual true, abstract: false, final false
   inline ::System::DateTime get_MinSupportedDateTime();
 
-  /// @brief Method get_TwoDigitYearMax, addr 0x6022b94, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_TwoDigitYearMax, addr 0x6009e00, size 0x44, virtual true, abstract: false, final false
   inline int32_t get_TwoDigitYearMax();
 
   static inline void setStaticF_calendarMinValue(::System::DateTime value);
@@ -134,7 +134,7 @@ public:
 
   static inline void setStaticF_taiwanEraInfo(::ArrayW<::System::Globalization::EraInfo*> value);
 
-  /// @brief Method set_TwoDigitYearMax, addr 0x6022bd8, size 0x124, virtual true, abstract: false, final false
+  /// @brief Method set_TwoDigitYearMax, addr 0x6009e44, size 0x124, virtual true, abstract: false, final false
   inline void set_TwoDigitYearMax(int32_t value);
 
 protected:

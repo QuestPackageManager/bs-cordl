@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatmapSaveDataVersion4/LightshowSaveData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatmapSaveDataVersion4/zzzz__BasicEvent_def.hpp"
@@ -19,8 +19,8 @@ CORDL_MODULE_INIT
 #include "BeatmapSaveDataVersion4/zzzz__LightTranslationEvent_def.hpp"
 #include "BeatmapSaveDataVersion4/zzzz__Waypoint_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(LightshowSaveData)
 namespace BeatmapSaveDataCommon {
 class BasicEventTypesWithKeywords;
@@ -219,7 +219,7 @@ public:
 
   constexpr void __cordl_internal_set_waypointsData(::ArrayW<::BeatmapSaveDataVersion4::Waypoint> value);
 
-  /// @brief Method .ctor, addr 0x3a15d9c, size 0x7e0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a005b4, size 0x7e0, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -237,7 +237,7 @@ public:
   LightshowSaveData(LightshowSaveData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14822 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14820 };
 
   /// @brief Field kCurrentVersion offset 0xffffffff size 0x8
   static constexpr ::ConstString kCurrentVersion{ u"4.0.0" };

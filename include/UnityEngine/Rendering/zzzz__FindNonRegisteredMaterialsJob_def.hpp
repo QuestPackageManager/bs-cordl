@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/FindNonRegisteredMaterialsJob.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Collections/zzzz__NativeArray_1_def.hpp"
@@ -34,7 +34,7 @@ public:
   /// @brief Convert operator to "::Unity::Jobs::IJobParallelForBatch"
   constexpr operator ::Unity::Jobs::IJobParallelForBatch*();
 
-  /// @brief Method Execute, addr 0x6c8d444, size 0x2f0, virtual true, abstract: false, final true
+  /// @brief Method Execute, addr 0x6c746bc, size 0x2f0, virtual true, abstract: false, final true
   inline void Execute(int32_t startIndex, int32_t count);
 
   /// @brief Convert to "::Unity::Jobs::IJobParallelForBatch"
@@ -56,7 +56,7 @@ public:
                                           ::Unity::Collections::NativeList_1_ParallelWriter<::UnityEngine::Rendering::GPUDrivenPackedMaterialData> outPackedMaterialDatasWriter) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18231 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18229 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x40 };

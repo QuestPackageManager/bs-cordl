@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/ChannelData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ChannelData)
 namespace System::Collections {
 class ArrayList;
@@ -53,7 +53,7 @@ public:
   /// @brief Field _serverProviders, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get__serverProviders, put = __cordl_internal_set__serverProviders)) ::System::Collections::ArrayList* _serverProviders;
 
-  /// @brief Method CopyFrom, addr 0x5f7ccb4, size 0x888, virtual false, abstract: false, final false
+  /// @brief Method CopyFrom, addr 0x5f63f20, size 0x888, virtual false, abstract: false, final false
   inline void CopyFrom(::System::Runtime::Remoting::ChannelData* other);
 
   static inline ::System::Runtime::Remoting::ChannelData* New_ctor();
@@ -100,16 +100,16 @@ public:
 
   constexpr void __cordl_internal_set__serverProviders(::System::Collections::ArrayList* value);
 
-  /// @brief Method .ctor, addr 0x5f7dc38, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f64ea4, size 0xa8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_ClientProviders, addr 0x5f7cbe0, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method get_ClientProviders, addr 0x5f63e4c, size 0x68, virtual false, abstract: false, final false
   inline ::System::Collections::ArrayList* get_ClientProviders();
 
-  /// @brief Method get_CustomProperties, addr 0x5f7cc48, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method get_CustomProperties, addr 0x5f63eb4, size 0x6c, virtual false, abstract: false, final false
   inline ::System::Collections::Hashtable* get_CustomProperties();
 
-  /// @brief Method get_ServerProviders, addr 0x5f7cb78, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method get_ServerProviders, addr 0x5f63de4, size 0x68, virtual false, abstract: false, final false
   inline ::System::Collections::ArrayList* get_ServerProviders();
 
 protected:

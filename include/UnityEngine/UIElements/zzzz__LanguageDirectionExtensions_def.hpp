@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/LanguageDirectionExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -27,7 +27,7 @@ class CORDL_TYPE LanguageDirectionExtensions : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method toTextCore, addr 0x7190eac, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method toTextCore, addr 0x7178130, size 0xa4, virtual false, abstract: false, final false
   static inline ::UnityEngine::TextCore::LanguageDirection toTextCore(::UnityEngine::UIElements::LanguageDirection dir);
 
 protected:

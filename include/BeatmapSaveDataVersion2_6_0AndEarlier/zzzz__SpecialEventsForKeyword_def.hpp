@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BeatmapSaveDataVersion2_6_0AndEarlier/SpecialEventsForKeyword.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SpecialEventsForKeyword)
 namespace BeatmapSaveDataCommon {
 struct BeatmapEventType;
@@ -52,13 +52,13 @@ public:
 
   constexpr void __cordl_internal_set__specialEvents(::System::Collections::Generic::List_1<::BeatmapSaveDataCommon::BeatmapEventType>* value);
 
-  /// @brief Method .ctor, addr 0x3a17c40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a02458, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW keyword, ::System::Collections::Generic::List_1<::BeatmapSaveDataCommon::BeatmapEventType>* specialEvents);
 
-  /// @brief Method get_keyword, addr 0x3a17c30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_keyword, addr 0x3a02448, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_keyword();
 
-  /// @brief Method get_specialEvents, addr 0x3a17c38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_specialEvents, addr 0x3a02450, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::BeatmapSaveDataCommon::BeatmapEventType>* get_specialEvents();
 
 protected:
@@ -76,7 +76,7 @@ public:
   SpecialEventsForKeyword(SpecialEventsForKeyword const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14878 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14876 };
 
   /// [SerializeField]
   /// @brief Field _keyword, offset: 0x10, size: 0x8, def value: None

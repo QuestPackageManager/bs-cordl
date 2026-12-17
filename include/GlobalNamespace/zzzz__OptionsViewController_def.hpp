@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OptionsViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__ViewController_def.hpp"
@@ -71,7 +71,7 @@ public:
   static ::GlobalNamespace::OptionsViewController_OptionsButton const Settings;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7112 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7110 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -108,21 +108,21 @@ public:
   /// @brief Field didFinishEvent, offset 0x90, size 0x8
   __declspec(property(get = __cordl_internal_get_didFinishEvent, put = __cordl_internal_set_didFinishEvent)) ::System::Action_1<::GlobalNamespace::OptionsViewController_OptionsButton>* didFinishEvent;
 
-  /// @brief Method DidActivate, addr 0x5dbb574, size 0x1c0, virtual true, abstract: false, final false
+  /// @brief Method DidActivate, addr 0x5da26e0, size 0x1c0, virtual true, abstract: false, final false
   inline void DidActivate(bool firstActivation, bool addedToHierarchy, bool screenSystemEnabling);
 
   static inline ::GlobalNamespace::OptionsViewController* New_ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__7_0, addr 0x5dbb738, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__7_0, addr 0x5da28a4, size 0x20, virtual false, abstract: false, final false
   inline void _DidActivate_b__7_0();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__7_1, addr 0x5dbb758, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__7_1, addr 0x5da28c4, size 0x20, virtual false, abstract: false, final false
   inline void _DidActivate_b__7_1();
 
   /// [CompilerGenerated]
-  /// @brief Method <DidActivate>b__7_2, addr 0x5dbb778, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <DidActivate>b__7_2, addr 0x5da28e4, size 0x20, virtual false, abstract: false, final false
   inline void _DidActivate_b__7_2();
 
   constexpr ::UnityW<::UnityEngine::UI::Button> const& __cordl_internal_get__editAvatarButton() const;
@@ -149,15 +149,15 @@ public:
 
   constexpr void __cordl_internal_set_didFinishEvent(::System::Action_1<::GlobalNamespace::OptionsViewController_OptionsButton>* value);
 
-  /// @brief Method .ctor, addr 0x5dbb734, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5da28a0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didFinishEvent, addr 0x5dbb3f4, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didFinishEvent, addr 0x5da2560, size 0xc0, virtual false, abstract: false, final false
   inline void add_didFinishEvent(::System::Action_1<::GlobalNamespace::OptionsViewController_OptionsButton>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didFinishEvent, addr 0x5dbb4b4, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didFinishEvent, addr 0x5da2620, size 0xc0, virtual false, abstract: false, final false
   inline void remove_didFinishEvent(::System::Action_1<::GlobalNamespace::OptionsViewController_OptionsButton>* value);
 
 protected:
@@ -175,7 +175,7 @@ public:
   OptionsViewController(OptionsViewController const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7113 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7111 };
 
   /// [SerializeField]
   /// @brief Field _editAvatarButton, offset: 0x78, size: 0x8, def value: None

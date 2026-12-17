@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/UnifiedRayTracing/TerrainDesc.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Matrix4x4_def.hpp"
@@ -24,7 +24,7 @@ namespace UnityEngine::Rendering::UnifiedRayTracing {
 struct CORDL_TYPE TerrainDesc {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x6e3fcbc, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e26f34, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Terrain* terrain);
 
   // Ctor Parameters []
@@ -40,7 +40,7 @@ public:
                         bool enableTriangleCulling, bool frontTriangleCounterClockwise) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20512 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20510 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x58 };

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/VisualTreeUpdater.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/UIElements/zzzz__IVisualTreeUpdater_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(VisualTreeUpdater)
 namespace System {
@@ -64,16 +64,16 @@ public:
 
   constexpr void __cordl_internal_set_m_VisualTreeUpdaters(::ArrayW<::UnityEngine::UIElements::IVisualTreeUpdater*> value);
 
-  /// @brief Method .ctor, addr 0x719b7f0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7182a74, size 0x54, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Item, addr 0x719ba7c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x7182d00, size 0x30, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::IVisualTreeUpdater* get_Item(int32_t index);
 
-  /// @brief Method get_Item, addr 0x719bd60, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x7182fe4, size 0x30, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::IVisualTreeUpdater* get_Item(::UnityEngine::UIElements::VisualTreeUpdatePhase phase);
 
-  /// @brief Method set_Item, addr 0x719bfd4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method set_Item, addr 0x7183258, size 0x64, virtual false, abstract: false, final false
   inline void set_Item(::UnityEngine::UIElements::VisualTreeUpdatePhase phase, ::UnityEngine::UIElements::IVisualTreeUpdater* value);
 
 protected:
@@ -122,18 +122,18 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Dispose, addr 0x719b9ac, size 0xd0, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x7182c30, size 0xd0, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method GetUpdater, addr 0x719c038, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetUpdater, addr 0x71832bc, size 0x14, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::IVisualTreeUpdater* GetUpdater(::UnityEngine::UIElements::VisualTreeUpdatePhase phase);
 
   static inline ::UnityEngine::UIElements::VisualTreeUpdater* New_ctor(::UnityEngine::UIElements::BaseVisualElementPanel* panel);
 
-  /// @brief Method OnVersionChanged, addr 0x719bd90, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method OnVersionChanged, addr 0x7183014, size 0xec, virtual false, abstract: false, final false
   inline void OnVersionChanged(::UnityEngine::UIElements::VisualElement* ve, ::UnityEngine::UIElements::VersionChangeType versionChangeType);
 
-  /// @brief Method SetDefaultUpdaters, addr 0x719b844, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method SetDefaultUpdaters, addr 0x7182ac8, size 0x168, virtual false, abstract: false, final false
   inline void SetDefaultUpdaters();
 
   /// @brief Method SetUpdater, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -141,10 +141,10 @@ public:
     requires(::cordl_internals::type_constraint<T, ::UnityEngine::UIElements::IVisualTreeUpdater*> && ::cordl_internals::default_constructor_constraint<T>)
   inline void SetUpdater(::UnityEngine::UIElements::VisualTreeUpdatePhase phase);
 
-  /// @brief Method SetUpdater, addr 0x719be7c, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method SetUpdater, addr 0x7183100, size 0x158, virtual false, abstract: false, final false
   inline void SetUpdater(::UnityEngine::UIElements::IVisualTreeUpdater* updater, ::UnityEngine::UIElements::VisualTreeUpdatePhase phase);
 
-  /// @brief Method UpdateVisualTreePhase, addr 0x719baac, size 0x2b4, virtual false, abstract: false, final false
+  /// @brief Method UpdateVisualTreePhase, addr 0x7182d30, size 0x2b4, virtual false, abstract: false, final false
   inline void UpdateVisualTreePhase(::UnityEngine::UIElements::VisualTreeUpdatePhase phase);
 
   constexpr ::UnityEngine::UIElements::BaseVisualElementPanel* const& __cordl_internal_get_m_Panel() const;
@@ -159,7 +159,7 @@ public:
 
   constexpr void __cordl_internal_set_m_UpdaterArray(::UnityEngine::UIElements::VisualTreeUpdater_UpdaterArray* value);
 
-  /// @brief Method .ctor, addr 0x719b784, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7182a08, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::BaseVisualElementPanel* panel);
 
   /// @brief Convert to "::System::IDisposable"

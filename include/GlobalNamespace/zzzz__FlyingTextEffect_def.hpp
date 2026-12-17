@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/FlyingTextEffect.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__FlyingObjectEffect_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
 #include "Zenject/zzzz__MonoMemoryPool_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(FlyingTextEffect)
 namespace GlobalNamespace {
@@ -48,7 +48,7 @@ public:
   // Declarations
   static inline ::GlobalNamespace::FlyingTextEffect_Pool* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5ddffb4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dc7124, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -92,10 +92,10 @@ public:
   /// @brief Field _text, offset 0x88, size 0x8
   __declspec(property(get = __cordl_internal_get__text, put = __cordl_internal_set__text)) ::UnityW<::TMPro::TextMeshPro> _text;
 
-  /// @brief Method InitAndPresent, addr 0x5ddfe9c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method InitAndPresent, addr 0x5dc700c, size 0x7c, virtual false, abstract: false, final false
   inline void InitAndPresent(::StringW text, float_t duration, ::UnityEngine::Vector3 targetPos, ::UnityEngine::Quaternion rotation, ::UnityEngine::Color color, float_t fontSize, bool shake);
 
-  /// @brief Method ManualUpdate, addr 0x5ddff18, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method ManualUpdate, addr 0x5dc7088, size 0x64, virtual true, abstract: false, final false
   inline void ManualUpdate(float_t t);
 
   static inline ::GlobalNamespace::FlyingTextEffect* New_ctor();
@@ -118,7 +118,7 @@ public:
 
   constexpr void __cordl_internal_set__text(::UnityW<::TMPro::TextMeshPro> value);
 
-  /// @brief Method .ctor, addr 0x5ddff7c, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dc70ec, size 0x38, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

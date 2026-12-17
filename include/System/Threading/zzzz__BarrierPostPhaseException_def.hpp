@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Threading/BarrierPostPhaseException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Exception_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(BarrierPostPhaseException)
 namespace System::Runtime::Serialization {
 class SerializationInfo;
@@ -39,19 +39,19 @@ public:
 
   static inline ::System::Threading::BarrierPostPhaseException* New_ctor(::StringW message, ::System::Exception* innerException);
 
-  /// @brief Method .ctor, addr 0x67e06bc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67c7934, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x67e0774, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67c79ec, size 0x84, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x67e06d0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67c7948, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Exception* innerException);
 
-  /// @brief Method .ctor, addr 0x67e06c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67c7940, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x67e06dc, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67c7954, size 0x98, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::System::Exception* innerException);
 
 protected:
@@ -69,7 +69,7 @@ public:
   BarrierPostPhaseException(BarrierPostPhaseException const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12032 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12030 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

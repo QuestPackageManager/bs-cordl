@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Tayx/Graphy/Advanced/G_AdvancedData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Tayx/Graphy/zzzz__GraphyManager_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(G_AdvancedData)
 namespace System::Collections::Generic {
@@ -111,30 +111,30 @@ public:
   /// @brief Convert operator to "::Tayx::Graphy::UI::IMovable"
   constexpr operator ::Tayx::Graphy::UI::IMovable*() noexcept;
 
-  /// @brief Method Init, addr 0x68a1638, size 0xd6c, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x68888b0, size 0xd6c, virtual false, abstract: false, final false
   inline void Init();
 
   static inline ::Tayx::Graphy::Advanced::G_AdvancedData* New_ctor();
 
-  /// @brief Method OnEnable, addr 0x68a76ac, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x688e924, size 0x4, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method RefreshParameters, addr 0x68a2e60, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method RefreshParameters, addr 0x688a0d8, size 0x148, virtual false, abstract: false, final false
   inline void RefreshParameters();
 
-  /// @brief Method RestorePreviousState, addr 0x68a05e4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method RestorePreviousState, addr 0x688785c, size 0xc, virtual false, abstract: false, final false
   inline void RestorePreviousState();
 
-  /// @brief Method SetPosition, addr 0x689eec4, size 0x814, virtual true, abstract: false, final true
+  /// @brief Method SetPosition, addr 0x688613c, size 0x814, virtual true, abstract: false, final true
   inline void SetPosition(::Tayx::Graphy::GraphyManager_ModulePosition newModulePosition);
 
-  /// @brief Method SetState, addr 0x689ee28, size 0x78, virtual true, abstract: false, final true
+  /// @brief Method SetState, addr 0x68860a0, size 0x78, virtual true, abstract: false, final true
   inline void SetState(::Tayx::Graphy::GraphyManager_ModuleState state, bool silentUpdate);
 
-  /// @brief Method Update, addr 0x68a76b0, size 0x2e4, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x688e928, size 0x2e4, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdateParameters, addr 0x68a28c4, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method UpdateParameters, addr 0x6889b3c, size 0x150, virtual false, abstract: false, final false
   inline void UpdateParameters();
 
   constexpr ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::UI::Image>>* const& __cordl_internal_get_m_backgroundImages() const;
@@ -239,7 +239,7 @@ public:
 
   constexpr void __cordl_internal_set_m_windowStrings(::ArrayW<::StringW> value);
 
-  /// @brief Method .ctor, addr 0x68a7994, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x688ec0c, size 0x1a8, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::Tayx::Graphy::UI::IModifiableState"
@@ -263,7 +263,7 @@ public:
   G_AdvancedData(G_AdvancedData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22287 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22203 };
 
   /// [SerializeField]
   /// @brief Field m_backgroundImages, offset: 0x20, size: 0x8, def value: None

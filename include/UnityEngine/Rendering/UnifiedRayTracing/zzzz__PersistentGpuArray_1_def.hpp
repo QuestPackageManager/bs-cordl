@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/UnifiedRayTracing/PersistentGpuArray_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Unity/Collections/zzzz__NativeArray_1_def.hpp"
 #include "UnityEngine/Rendering/UnifiedRayTracing/zzzz__BlockAllocator_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PersistentGpuArray_1)
 namespace System::Collections {
@@ -158,7 +158,7 @@ public:
   PersistentGpuArray_1(PersistentGpuArray_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20540 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20538 };
 
   /// @brief Field m_SlotAllocator, offset: 0x10, size: 0x20, def value: None
   ::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator ___m_SlotAllocator;

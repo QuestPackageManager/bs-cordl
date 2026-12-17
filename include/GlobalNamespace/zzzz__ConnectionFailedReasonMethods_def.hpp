@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ConnectionFailedReasonMethods.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ConnectionFailedReasonMethods)
 namespace GlobalNamespace {
 struct ConnectionFailedReason;
@@ -25,11 +25,11 @@ class CORDL_TYPE ConnectionFailedReasonMethods : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method ErrorCode, addr 0x39eb56c, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method ErrorCode, addr 0x39d5d84, size 0x94, virtual false, abstract: false, final false
   static inline ::StringW ErrorCode(::GlobalNamespace::ConnectionFailedReason connectionFailedReason);
 
   /// [Extension]
-  /// @brief Method LocalizedKey, addr 0x39eb43c, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method LocalizedKey, addr 0x39d5c54, size 0x130, virtual false, abstract: false, final false
   static inline ::StringW LocalizedKey(::GlobalNamespace::ConnectionFailedReason connectionFailedReason);
 
 protected:
@@ -47,7 +47,7 @@ public:
   ConnectionFailedReasonMethods(ConnectionFailedReasonMethods const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14555 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14553 };
 
   /// @brief Field kConnectionFailedFailedToFindMatch offset 0xffffffff size 0x8
   static constexpr ::ConstString kConnectionFailedFailedToFindMatch{ u"CONNECTION_FAILED_FAILED_TO_FIND_MATCH" };

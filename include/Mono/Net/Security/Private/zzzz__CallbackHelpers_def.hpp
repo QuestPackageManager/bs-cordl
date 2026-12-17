@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Mono/Net/Security/Private/CallbackHelpers.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(CallbackHelpers)
 namespace Mono::Net::Security::Private {
 class CallbackHelpers___c__DisplayClass0_0;
@@ -67,7 +67,7 @@ public:
 
   static inline ::Mono::Net::Security::Private::CallbackHelpers___c__DisplayClass0_0* New_ctor();
 
-  /// @brief Method <PublicToMono>b__0, addr 0x6437f34, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <PublicToMono>b__0, addr 0x641f1ac, size 0x20, virtual false, abstract: false, final false
   inline bool _PublicToMono_b__0(::StringW h, ::System::Security::Cryptography::X509Certificates::X509Certificate* c, ::System::Security::Cryptography::X509Certificates::X509Chain* ch,
                                  ::Mono::Security::Interface::MonoSslPolicyErrors e);
 
@@ -77,7 +77,7 @@ public:
 
   constexpr void __cordl_internal_set_callback(::System::Net::Security::RemoteCertificateValidationCallback* value);
 
-  /// @brief Method .ctor, addr 0x6437f2c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x641f1a4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -95,7 +95,7 @@ public:
   CallbackHelpers___c__DisplayClass0_0(CallbackHelpers___c__DisplayClass0_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11979 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11977 };
 
   /// @brief Field callback, offset: 0x10, size: 0x8, def value: None
   ::System::Net::Security::RemoteCertificateValidationCallback* ___callback;
@@ -121,7 +121,7 @@ public:
 
   static inline ::Mono::Net::Security::Private::CallbackHelpers___c__DisplayClass6_0* New_ctor();
 
-  /// @brief Method <MonoToInternal>b__0, addr 0x6437f54, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <MonoToInternal>b__0, addr 0x641f1cc, size 0x20, virtual false, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509Certificate* _MonoToInternal_b__0(::StringW t, ::System::Security::Cryptography::X509Certificates::X509CertificateCollection* lc,
                                                                                                    ::System::Security::Cryptography::X509Certificates::X509Certificate* rc, ::ArrayW<::StringW> ai);
 
@@ -131,7 +131,7 @@ public:
 
   constexpr void __cordl_internal_set_callback(::Mono::Security::Interface::MonoLocalCertificateSelectionCallback* value);
 
-  /// @brief Method .ctor, addr 0x6437f30, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x641f1a8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -149,7 +149,7 @@ public:
   CallbackHelpers___c__DisplayClass6_0(CallbackHelpers___c__DisplayClass6_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11980 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11978 };
 
   /// @brief Field callback, offset: 0x10, size: 0x8, def value: None
   ::Mono::Security::Interface::MonoLocalCertificateSelectionCallback* ___callback;
@@ -173,10 +173,10 @@ public:
 
   using __c__DisplayClass6_0 = ::Mono::Net::Security::Private::CallbackHelpers___c__DisplayClass6_0;
 
-  /// @brief Method MonoToInternal, addr 0x643211c, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method MonoToInternal, addr 0x6419394, size 0xb0, virtual false, abstract: false, final false
   static inline ::System::Net::Security::LocalCertSelectionCallback* MonoToInternal(::Mono::Security::Interface::MonoLocalCertificateSelectionCallback* callback);
 
-  /// @brief Method PublicToMono, addr 0x6437464, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method PublicToMono, addr 0x641e6dc, size 0xb0, virtual false, abstract: false, final false
   static inline ::Mono::Security::Interface::MonoRemoteCertificateValidationCallback* PublicToMono(::System::Net::Security::RemoteCertificateValidationCallback* callback);
 
 protected:
@@ -194,7 +194,7 @@ public:
   CallbackHelpers(CallbackHelpers const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11981 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11979 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Threading/PlatformHelper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -35,7 +35,7 @@ public:
 
   static inline int32_t getStaticF_s_processorCount();
 
-  /// @brief Method get_ProcessorCount, addr 0x6101e34, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method get_ProcessorCount, addr 0x60e90a0, size 0xe4, virtual false, abstract: false, final false
   static inline int32_t get_ProcessorCount();
 
   static inline void setStaticF_IsSingleProcessor(bool value);

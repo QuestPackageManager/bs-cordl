@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatmapSaveDataVersion4/BeatmapSaveData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatmapSaveDataVersion4/zzzz__ArcBeatIndex_def.hpp"
@@ -14,8 +14,8 @@ CORDL_MODULE_INIT
 #include "BeatmapSaveDataVersion4/zzzz__NoteJumpMovementSpeedEvent_def.hpp"
 #include "BeatmapSaveDataVersion4/zzzz__Obstacle_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(BeatmapSaveData)
 // Forward declare root types
 namespace BeatmapSaveDataVersion4 {
@@ -152,7 +152,7 @@ public:
 
   constexpr void __cordl_internal_set_version(::StringW value);
 
-  /// @brief Method .ctor, addr 0x3a15804, size 0x58c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a0001c, size 0x58c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -170,7 +170,7 @@ public:
   BeatmapSaveData(BeatmapSaveData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14806 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14804 };
 
   /// @brief Field kCurrentVersion offset 0xffffffff size 0x8
   static constexpr ::ConstString kCurrentVersion{ u"4.1.0" };

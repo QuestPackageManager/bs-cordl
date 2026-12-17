@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Burst/CompilerServices/Aliasing.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -35,7 +35,7 @@ public:
     requires(::cordl_internals::value_type_constraint<B> && ::cordl_internals::default_constructor_constraint<B>)
   static inline void ExpectAliased(void* a, /* [IsReadOnly] */ ::by_ref<B const> b);
 
-  /// @brief Method ExpectAliased, addr 0x690daa8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method ExpectAliased, addr 0x68f4d20, size 0x4, virtual false, abstract: false, final false
   static inline void ExpectAliased(void* a, void* b);
 
   /// @brief Method ExpectNotAliased, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -54,7 +54,7 @@ public:
     requires(::cordl_internals::value_type_constraint<B> && ::cordl_internals::default_constructor_constraint<B>)
   static inline void ExpectNotAliased(void* a, /* [IsReadOnly] */ ::by_ref<B const> b);
 
-  /// @brief Method ExpectNotAliased, addr 0x690daac, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method ExpectNotAliased, addr 0x68f4d24, size 0x4, virtual false, abstract: false, final false
   static inline void ExpectNotAliased(void* a, void* b);
 
 protected:
@@ -72,7 +72,7 @@ public:
   Aliasing(Aliasing const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17798 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17796 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

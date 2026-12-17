@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/UI/DebugUIHandlerCanvas.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(DebugUIHandlerCanvas)
@@ -84,13 +84,13 @@ public:
 
   static inline ::UnityEngine::Rendering::UI::DebugUIHandlerCanvas___c* New_ctor();
 
-  /// @brief Method <ActivatePanel>b__15_0, addr 0x6c6dd90, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method <ActivatePanel>b__15_0, addr 0x6c55008, size 0x2c, virtual false, abstract: false, final false
   inline void _ActivatePanel_b__15_0(::UnityEngine::Rendering::UI::DebugUIHandlerPanel* p);
 
-  /// @brief Method <Rebuild>b__12_0, addr 0x6c6dd44, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method <Rebuild>b__12_0, addr 0x6c54fbc, size 0x4c, virtual false, abstract: false, final false
   inline bool _Rebuild_b__12_0(::UnityEngine::Rendering::DebugUI_Widget* x);
 
-  /// @brief Method .ctor, addr 0x6c6dd40, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c54fb8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Rendering::UI::DebugUIHandlerCanvas___c* getStaticF___9();
@@ -120,7 +120,7 @@ public:
   DebugUIHandlerCanvas___c(DebugUIHandlerCanvas___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9434 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9432 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -141,7 +141,7 @@ public:
 
   static inline ::UnityEngine::Rendering::UI::DebugUIHandlerCanvas___c__DisplayClass14_0* New_ctor();
 
-  /// @brief Method <GetWidgetFromPath>b__0, addr 0x6c6ddbc, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method <GetWidgetFromPath>b__0, addr 0x6c55034, size 0x28, virtual false, abstract: false, final false
   inline bool _GetWidgetFromPath_b__0(::UnityEngine::Rendering::UI::DebugUIHandlerWidget* w);
 
   constexpr ::StringW const& __cordl_internal_get_queryPath() const;
@@ -150,7 +150,7 @@ public:
 
   constexpr void __cordl_internal_set_queryPath(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6c6d60c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c54884, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -168,7 +168,7 @@ public:
   DebugUIHandlerCanvas___c__DisplayClass14_0(DebugUIHandlerCanvas___c__DisplayClass14_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9435 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9433 };
 
   /// @brief Field queryPath, offset: 0x10, size: 0x8, def value: None
   ::StringW ___queryPath;
@@ -218,58 +218,58 @@ public:
   /// @brief Field prefabs, offset 0x38, size 0x8
   __declspec(property(get = __cordl_internal_get_prefabs, put = __cordl_internal_set_prefabs)) ::System::Collections::Generic::List_1<::UnityEngine::Rendering::UI::DebugUIPrefabBundle*>* prefabs;
 
-  /// @brief Method ActivatePanel, addr 0x6c6d2ac, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method ActivatePanel, addr 0x6c54524, size 0x210, virtual false, abstract: false, final false
   inline void ActivatePanel(int32_t index, ::UnityEngine::Rendering::UI::DebugUIHandlerWidget* selectedWidget);
 
-  /// @brief Method ActivateSelection, addr 0x6c6dc5c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method ActivateSelection, addr 0x6c54ed4, size 0x8c, virtual false, abstract: false, final false
   inline void ActivateSelection();
 
-  /// @brief Method ChangeSelection, addr 0x6c6d668, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method ChangeSelection, addr 0x6c548e0, size 0x168, virtual false, abstract: false, final false
   inline void ChangeSelection(::UnityEngine::Rendering::UI::DebugUIHandlerWidget* widget, bool fromNext);
 
-  /// @brief Method ChangeSelectionValue, addr 0x6c6db50, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method ChangeSelectionValue, addr 0x6c54dc8, size 0x10c, virtual false, abstract: false, final false
   inline void ChangeSelectionValue(float_t multiplier);
 
-  /// @brief Method GetWidgetFromPath, addr 0x6c6d4bc, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method GetWidgetFromPath, addr 0x6c54734, size 0x150, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Rendering::UI::DebugUIHandlerWidget> GetWidgetFromPath(::StringW queryPath);
 
-  /// @brief Method HandleInput, addr 0x6c6be14, size 0x21c, virtual false, abstract: false, final false
+  /// @brief Method HandleInput, addr 0x6c5308c, size 0x21c, virtual false, abstract: false, final false
   inline void HandleInput();
 
   static inline ::UnityEngine::Rendering::UI::DebugUIHandlerCanvas* New_ctor();
 
-  /// @brief Method OnEnable, addr 0x6c6b864, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x6c52adc, size 0x18c, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method Rebuild, addr 0x6c6c210, size 0xa08, virtual false, abstract: false, final false
+  /// @brief Method Rebuild, addr 0x6c53488, size 0xa08, virtual false, abstract: false, final false
   inline void Rebuild();
 
-  /// @brief Method RequestHierarchyReset, addr 0x6c6c204, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method RequestHierarchyReset, addr 0x6c5347c, size 0xc, virtual false, abstract: false, final false
   inline void RequestHierarchyReset();
 
-  /// @brief Method ResetAllHierarchy, addr 0x6c6bb2c, size 0x2e8, virtual false, abstract: false, final false
+  /// @brief Method ResetAllHierarchy, addr 0x6c52da4, size 0x2e8, virtual false, abstract: false, final false
   inline void ResetAllHierarchy();
 
-  /// @brief Method SelectNextItem, addr 0x6c6d8b8, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method SelectNextItem, addr 0x6c54b30, size 0xc8, virtual false, abstract: false, final false
   inline void SelectNextItem();
 
-  /// @brief Method SelectNextPanel, addr 0x6c6da48, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method SelectNextPanel, addr 0x6c54cc0, size 0x7c, virtual false, abstract: false, final false
   inline void SelectNextPanel();
 
-  /// @brief Method SelectPreviousItem, addr 0x6c6d980, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method SelectPreviousItem, addr 0x6c54bf8, size 0xc8, virtual false, abstract: false, final false
   inline void SelectPreviousItem();
 
-  /// @brief Method SelectPreviousPanel, addr 0x6c6dac4, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method SelectPreviousPanel, addr 0x6c54d3c, size 0x8c, virtual false, abstract: false, final false
   inline void SelectPreviousPanel();
 
-  /// @brief Method SetScrollTarget, addr 0x6c6d7d0, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method SetScrollTarget, addr 0x6c54a48, size 0xe8, virtual false, abstract: false, final false
   inline void SetScrollTarget(::UnityEngine::Rendering::UI::DebugUIHandlerWidget* widget);
 
-  /// @brief Method Traverse, addr 0x6c6cc48, size 0x664, virtual false, abstract: false, final false
+  /// @brief Method Traverse, addr 0x6c53ec0, size 0x664, virtual false, abstract: false, final false
   inline void Traverse(::UnityEngine::Rendering::DebugUI_IContainer* container, ::UnityEngine::Transform* parentTransform, ::UnityEngine::Rendering::UI::DebugUIHandlerWidget* parentUIHandler,
                        ::by_ref<::UnityEngine::Rendering::UI::DebugUIHandlerWidget*> selectedHandler);
 
-  /// @brief Method Update, addr 0x6c6b9f0, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x6c52c68, size 0x13c, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::StringW const& __cordl_internal_get_m_CurrentQueryPath() const;
@@ -320,7 +320,7 @@ public:
 
   constexpr void __cordl_internal_set_prefabs(::System::Collections::Generic::List_1<::UnityEngine::Rendering::UI::DebugUIPrefabBundle*>* value);
 
-  /// @brief Method .ctor, addr 0x6c6dce8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c54f60, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -338,7 +338,7 @@ public:
   DebugUIHandlerCanvas(DebugUIHandlerCanvas const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9436 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9434 };
 
   /// @brief Field m_DebugTreeState, offset: 0x20, size: 0x4, def value: None
   int32_t ___m_DebugTreeState;

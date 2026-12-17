@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LightPairSinMoveEventEffect.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BasicBeatmapEventType_def.hpp"
@@ -118,7 +118,7 @@ public:
 
   constexpr void __cordl_internal_set_transform(::UnityW<::UnityEngine::Transform> value);
 
-  /// @brief Method .ctor, addr 0x5df4f5c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ddc0cc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -246,21 +246,21 @@ public:
   /// @brief Field _transformR, offset 0x58, size 0x8
   __declspec(property(get = __cordl_internal_get__transformR, put = __cordl_internal_set__transformR)) ::UnityW<::UnityEngine::Transform> _transformR;
 
-  /// @brief Method HandleBeatmapEvent, addr 0x5df5158, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method HandleBeatmapEvent, addr 0x5ddc2c8, size 0x18c, virtual false, abstract: false, final false
   inline void HandleBeatmapEvent(::GlobalNamespace::BasicBeatmapEventData* basicBeatmapEventData);
 
   static inline ::GlobalNamespace::LightPairSinMoveEventEffect* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5df513c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5ddc2ac, size 0x1c, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x5df4c6c, size 0x2f0, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5ddbddc, size 0x2f0, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x5df4f60, size 0x1dc, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5ddc0d0, size 0x1dc, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdateMovementData, addr 0x5df52e4, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method UpdateMovementData, addr 0x5ddc454, size 0x140, virtual false, abstract: false, final false
   inline void UpdateMovementData(int32_t beatmapEventDataValue, ::GlobalNamespace::LightPairSinMoveEventEffect_MovementData* movementData, float_t movementValueOffset);
 
   constexpr ::GlobalNamespace::IAudioTimeSource* const& __cordl_internal_get__audioTimeSource() const;
@@ -371,7 +371,7 @@ public:
 
   constexpr void __cordl_internal_set__transformR(::UnityW<::UnityEngine::Transform> value);
 
-  /// @brief Method .ctor, addr 0x5df5424, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ddc594, size 0x24, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/RuntimeInitializeOnLoadMethodAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Scripting/zzzz__PreserveAttribute_def.hpp"
@@ -40,13 +40,13 @@ public:
 
   constexpr void __cordl_internal_set_m_LoadType(::UnityEngine::RuntimeInitializeLoadType value);
 
-  /// @brief Method .ctor, addr 0x6f7e578, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f657f0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6f7e588, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f65800, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::RuntimeInitializeLoadType loadType);
 
-  /// @brief Method set_loadType, addr 0x6f7e580, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_loadType, addr 0x6f657f8, size 0x8, virtual false, abstract: false, final false
   inline void set_loadType(::UnityEngine::RuntimeInitializeLoadType value);
 
 protected:
@@ -64,7 +64,7 @@ public:
   RuntimeInitializeOnLoadMethodAttribute(RuntimeInitializeOnLoadMethodAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9952 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9950 };
 
   /// @brief Field m_LoadType, offset: 0x10, size: 0x4, def value: None
   ::UnityEngine::RuntimeInitializeLoadType ___m_LoadType;

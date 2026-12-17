@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Timeline/NotificationUtilities.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -46,22 +46,22 @@ namespace UnityEngine::Timeline {
 class CORDL_TYPE NotificationUtilities : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method CreateNotificationsPlayable, addr 0x6e34ca8, size 0x80c, virtual false, abstract: false, final false
+  /// @brief Method CreateNotificationsPlayable, addr 0x6e1bf20, size 0x80c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Playables::ScriptPlayable_1<::UnityEngine::Timeline::TimeNotificationBehaviour*>
   CreateNotificationsPlayable(::UnityEngine::Playables::PlayableGraph graph, ::System::Collections::Generic::IEnumerable_1<::UnityEngine::Timeline::IMarker*>* markers,
                               ::UnityEngine::Playables::IPlayableAsset* asset, ::UnityEngine::Playables::PlayableDirector* director);
 
-  /// @brief Method CreateNotificationsPlayable, addr 0x6e34c9c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method CreateNotificationsPlayable, addr 0x6e1bf14, size 0xc, virtual false, abstract: false, final false
   static inline ::UnityEngine::Playables::ScriptPlayable_1<::UnityEngine::Timeline::TimeNotificationBehaviour*>
   CreateNotificationsPlayable(::UnityEngine::Playables::PlayableGraph graph, ::System::Collections::Generic::IEnumerable_1<::UnityEngine::Timeline::IMarker*>* markers,
                               ::UnityEngine::Playables::PlayableDirector* director);
 
-  /// @brief Method CreateNotificationsPlayable, addr 0x6e354b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method CreateNotificationsPlayable, addr 0x6e1c72c, size 0x8, virtual false, abstract: false, final false
   static inline ::UnityEngine::Playables::ScriptPlayable_1<::UnityEngine::Timeline::TimeNotificationBehaviour*>
   CreateNotificationsPlayable(::UnityEngine::Playables::PlayableGraph graph, ::System::Collections::Generic::IEnumerable_1<::UnityEngine::Timeline::IMarker*>* markers,
                               ::UnityEngine::Timeline::TimelineAsset* timelineAsset);
 
-  /// @brief Method TrackTypeSupportsNotifications, addr 0x6e354bc, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method TrackTypeSupportsNotifications, addr 0x6e1c734, size 0x180, virtual false, abstract: false, final false
   static inline bool TrackTypeSupportsNotifications(::System::Type* type);
 
 protected:
@@ -79,7 +79,7 @@ public:
   NotificationUtilities(NotificationUtilities const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19414 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19412 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

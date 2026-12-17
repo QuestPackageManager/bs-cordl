@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Tls/DefaultTlsAgreementCredentials.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Crypto/Tls/zzzz__AbstractTlsAgreementCredentials_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DefaultTlsAgreementCredentials)
 namespace Org::BouncyCastle::Crypto::Tls {
@@ -44,7 +44,7 @@ public:
   /// @brief Field mTruncateAgreement, offset 0x28, size 0x1
   __declspec(property(get = __cordl_internal_get_mTruncateAgreement, put = __cordl_internal_set_mTruncateAgreement)) bool mTruncateAgreement;
 
-  /// @brief Method GenerateAgreement, addr 0x36ede68, size 0x1b8, virtual true, abstract: false, final false
+  /// @brief Method GenerateAgreement, addr 0x36d8680, size 0x1b8, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> GenerateAgreement(::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* peerPublicKey);
 
   static inline ::Org::BouncyCastle::Crypto::Tls::DefaultTlsAgreementCredentials* New_ctor(::Org::BouncyCastle::Crypto::Tls::Certificate* certificate,
@@ -74,10 +74,10 @@ public:
 
   constexpr void __cordl_internal_set_mTruncateAgreement(bool value);
 
-  /// @brief Method .ctor, addr 0x36edbc0, size 0x2a0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36d83d8, size 0x2a0, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::Tls::Certificate* certificate, ::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* privateKey);
 
-  /// @brief Method get_Certificate, addr 0x36ede60, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Certificate, addr 0x36d8678, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Tls::Certificate* get_Certificate();
 
 protected:

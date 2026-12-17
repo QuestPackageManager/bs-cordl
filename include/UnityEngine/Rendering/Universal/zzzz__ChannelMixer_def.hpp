@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/ChannelMixer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__VolumeComponent_def.hpp"
@@ -57,11 +57,11 @@ public:
   /// @brief Convert operator to "::UnityEngine::Rendering::IPostProcessComponent"
   constexpr operator ::UnityEngine::Rendering::IPostProcessComponent*() noexcept;
 
-  /// @brief Method IsActive, addr 0x6cfabb4, size 0x154, virtual true, abstract: false, final true
+  /// @brief Method IsActive, addr 0x6ce1e2c, size 0x154, virtual true, abstract: false, final true
   inline bool IsActive();
 
   /// [Obsolete("Unused. #from(2023.1)")]
-  /// @brief Method IsTileCompatible, addr 0x6cfad08, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method IsTileCompatible, addr 0x6ce1f80, size 0x8, virtual true, abstract: false, final true
   inline bool IsTileCompatible();
 
   static inline ::UnityEngine::Rendering::Universal::ChannelMixer* New_ctor();
@@ -120,7 +120,7 @@ public:
 
   constexpr void __cordl_internal_set_redOutRedIn(::UnityEngine::Rendering::ClampedFloatParameter* value);
 
-  /// @brief Method .ctor, addr 0x6cfad10, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ce1f88, size 0x18c, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::UnityEngine::Rendering::IPostProcessComponent"
@@ -141,7 +141,7 @@ public:
   ChannelMixer(ChannelMixer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13034 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13032 };
 
   /// [Tooltip("Modify influence of the red channel in the overall mix.")]
   /// @brief Field redOutRedIn, offset: 0x38, size: 0x8, def value: None

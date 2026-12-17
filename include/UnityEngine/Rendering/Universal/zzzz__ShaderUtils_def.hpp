@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/ShaderUtils.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(ShaderUtils)
 namespace UnityEngine::Rendering::Universal {
@@ -42,7 +42,7 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::ShaderUtils___c__DisplayClass2_0* New_ctor();
 
-  /// @brief Method <GetEnumFromPath>b__0, addr 0x6d2ff68, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method <GetEnumFromPath>b__0, addr 0x6d171e0, size 0x10, virtual false, abstract: false, final false
   inline bool _GetEnumFromPath_b__0(::StringW m);
 
   constexpr ::StringW const& __cordl_internal_get_path() const;
@@ -51,7 +51,7 @@ public:
 
   constexpr void __cordl_internal_set_path(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6d2fc24, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d16e9c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -69,7 +69,7 @@ public:
   ShaderUtils___c__DisplayClass2_0(ShaderUtils___c__DisplayClass2_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13207 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13205 };
 
   /// @brief Field path, offset: 0x10, size: 0x8, def value: None
   ::StringW ___path;
@@ -94,18 +94,18 @@ public:
   /// @brief Field s_ShaderPaths, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_ShaderPaths, put = setStaticF_s_ShaderPaths)) ::ArrayW<::StringW> s_ShaderPaths;
 
-  /// @brief Method GetEnumFromPath, addr 0x6d2fb24, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method GetEnumFromPath, addr 0x6d16d9c, size 0x100, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::Universal::ShaderPathID GetEnumFromPath(::StringW path);
 
-  /// @brief Method GetShaderPath, addr 0x6d2f8f8, size 0x22c, virtual false, abstract: false, final false
+  /// @brief Method GetShaderPath, addr 0x6d16b70, size 0x22c, virtual false, abstract: false, final false
   static inline ::StringW GetShaderPath(::UnityEngine::Rendering::Universal::ShaderPathID id);
 
-  /// @brief Method IsLWShader, addr 0x6d2fc28, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method IsLWShader, addr 0x6d16ea0, size 0x94, virtual false, abstract: false, final false
   static inline bool IsLWShader(::UnityEngine::Shader* shader);
 
   static inline ::ArrayW<::StringW> getStaticF_s_ShaderPaths();
 
-  /// @brief Method get_PersistentDeltaTime, addr 0x6d2fcbc, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_PersistentDeltaTime, addr 0x6d16f34, size 0x28, virtual false, abstract: false, final false
   static inline float_t get_PersistentDeltaTime();
 
   static inline void setStaticF_s_ShaderPaths(::ArrayW<::StringW> value);
@@ -125,7 +125,7 @@ public:
   ShaderUtils(ShaderUtils const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13208 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13206 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

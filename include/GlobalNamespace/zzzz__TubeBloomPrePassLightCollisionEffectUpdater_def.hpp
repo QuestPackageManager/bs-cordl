@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/TubeBloomPrePassLightCollisionEffectUpdater.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__TubeBloomPrePassLightCollisionEffect_def.hpp"
@@ -12,7 +12,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__RaycastCommand_def.hpp"
 #include "UnityEngine/zzzz__RaycastHit_def.hpp"
 #include "UnityEngine/zzzz__Transform_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -135,7 +135,7 @@ public:
   /// @brief Convert operator to "::UnityEngine::Jobs::IJobParallelForTransform"
   constexpr operator ::UnityEngine::Jobs::IJobParallelForTransform*();
 
-  /// @brief Method Execute, addr 0x5dfbd98, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method Execute, addr 0x5de2f08, size 0xc0, virtual true, abstract: false, final true
   inline void Execute(int32_t index, ::UnityEngine::Jobs::TransformAccess transform);
 
   /// @brief Convert to "::UnityEngine::Jobs::IJobParallelForTransform"
@@ -178,7 +178,7 @@ public:
   /// @brief Convert operator to "::UnityEngine::Jobs::IJobParallelForTransform"
   constexpr operator ::UnityEngine::Jobs::IJobParallelForTransform*();
 
-  /// @brief Method Execute, addr 0x5dfbe58, size 0x120, virtual true, abstract: false, final true
+  /// @brief Method Execute, addr 0x5de2fc8, size 0x120, virtual true, abstract: false, final true
   inline void Execute(int32_t index, ::UnityEngine::Jobs::TransformAccess transform);
 
   /// @brief Convert to "::UnityEngine::Jobs::IJobParallelForTransform"
@@ -226,7 +226,7 @@ public:
   /// @brief Convert operator to "::UnityEngine::Jobs::IJobParallelForTransform"
   constexpr operator ::UnityEngine::Jobs::IJobParallelForTransform*();
 
-  /// @brief Method Execute, addr 0x5dfbf78, size 0x218, virtual true, abstract: false, final true
+  /// @brief Method Execute, addr 0x5de30e8, size 0x218, virtual true, abstract: false, final true
   inline void Execute(int32_t index, ::UnityEngine::Jobs::TransformAccess transform);
 
   /// @brief Convert to "::UnityEngine::Jobs::IJobParallelForTransform"
@@ -312,27 +312,27 @@ public:
   /// @brief Field _scalingTransforms, offset 0x50, size 0x8
   __declspec(property(get = __cordl_internal_get__scalingTransforms, put = __cordl_internal_set__scalingTransforms)) ::UnityEngine::Jobs::TransformAccessArray _scalingTransforms;
 
-  /// @brief Method Add, addr 0x5dfafcc, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x5de213c, size 0x1f4, virtual false, abstract: false, final false
   inline void Add(::GlobalNamespace::TubeBloomPrePassLightCollisionEffect* effect);
 
-  /// @brief Method Awake, addr 0x5dfb644, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5de27b4, size 0x74, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method ExpandCapacity, addr 0x5dfb6b8, size 0x204, virtual false, abstract: false, final false
+  /// @brief Method ExpandCapacity, addr 0x5de2828, size 0x204, virtual false, abstract: false, final false
   inline void ExpandCapacity(int32_t size);
 
-  /// @brief Method LateUpdate, addr 0x5dfbb24, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method LateUpdate, addr 0x5de2c94, size 0x130, virtual false, abstract: false, final false
   inline void LateUpdate();
 
   static inline ::GlobalNamespace::TubeBloomPrePassLightCollisionEffectUpdater* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5dfbc54, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5de2dc4, size 0x140, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Remove, addr 0x5dfb3a0, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method Remove, addr 0x5de2510, size 0x190, virtual false, abstract: false, final false
   inline void Remove(::GlobalNamespace::TubeBloomPrePassLightCollisionEffect* effect);
 
-  /// @brief Method Update, addr 0x5dfb8bc, size 0x268, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5de2a2c, size 0x268, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::Unity::Collections::NativeArray_1<::GlobalNamespace::TubeBloomPrePassLightCollisionEffectUpdater_EffectData> const& __cordl_internal_get__effectData() const;
@@ -395,7 +395,7 @@ public:
 
   constexpr void __cordl_internal_set__scalingTransforms(::UnityEngine::Jobs::TransformAccessArray value);
 
-  /// @brief Method .ctor, addr 0x5dfbd94, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5de2f04, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

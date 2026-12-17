@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRAudioSourceTest.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -28,10 +28,10 @@ public:
 
   static inline ::GlobalNamespace::OVRAudioSourceTest* New_ctor();
 
-  /// @brief Method Start, addr 0x6348780, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x632f9ec, size 0x114, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x6348894, size 0x1e8, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x632fb00, size 0x1e8, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr float_t const& __cordl_internal_get_nextActionTime() const;
@@ -46,7 +46,7 @@ public:
 
   constexpr void __cordl_internal_set_period(float_t value);
 
-  /// @brief Method .ctor, addr 0x6348a7c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x632fce8, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -64,7 +64,7 @@ public:
   OVRAudioSourceTest(OVRAudioSourceTest const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7991 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7989 };
 
   /// @brief Field period, offset: 0x20, size: 0x4, def value: None
   float_t ___period;

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/FPSCounter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -50,12 +50,12 @@ public:
 
   __declspec(property(get = get_lowestFPS, put = set_lowestFPS)) int32_t lowestFPS;
 
-  /// @brief Method Awake, addr 0x5c9e078, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5c85c98, size 0x10, virtual false, abstract: false, final false
   inline void Awake();
 
   static inline ::GlobalNamespace::FPSCounter* New_ctor();
 
-  /// @brief Method Update, addr 0x5c9e088, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5c85ca8, size 0xd0, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr int32_t const& __cordl_internal_get__currentFPS_k__BackingField() const;
@@ -100,39 +100,39 @@ public:
 
   constexpr void __cordl_internal_set__timeBuffer(float_t value);
 
-  /// @brief Method .ctor, addr 0x5c9e158, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5c85d78, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_currentFPS, addr 0x5c9e038, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_currentFPS, addr 0x5c85c58, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_currentFPS();
 
   /// [CompilerGenerated]
-  /// @brief Method get_droppedFrames, addr 0x5c9e068, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_droppedFrames, addr 0x5c85c88, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_droppedFrames();
 
   /// [CompilerGenerated]
-  /// @brief Method get_highestFPS, addr 0x5c9e058, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_highestFPS, addr 0x5c85c78, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_highestFPS();
 
   /// [CompilerGenerated]
-  /// @brief Method get_lowestFPS, addr 0x5c9e048, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lowestFPS, addr 0x5c85c68, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_lowestFPS();
 
   /// [CompilerGenerated]
-  /// @brief Method set_currentFPS, addr 0x5c9e040, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_currentFPS, addr 0x5c85c60, size 0x8, virtual false, abstract: false, final false
   inline void set_currentFPS(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_droppedFrames, addr 0x5c9e070, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_droppedFrames, addr 0x5c85c90, size 0x8, virtual false, abstract: false, final false
   inline void set_droppedFrames(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_highestFPS, addr 0x5c9e060, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_highestFPS, addr 0x5c85c80, size 0x8, virtual false, abstract: false, final false
   inline void set_highestFPS(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_lowestFPS, addr 0x5c9e050, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_lowestFPS, addr 0x5c85c70, size 0x8, virtual false, abstract: false, final false
   inline void set_lowestFPS(int32_t value);
 
 protected:
@@ -150,7 +150,7 @@ public:
   FPSCounter(FPSCounter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23622 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23538 };
 
   /// [CompilerGenerated]
   /// @brief Field <currentFPS>k__BackingField, offset: 0x20, size: 0x4, def value: None

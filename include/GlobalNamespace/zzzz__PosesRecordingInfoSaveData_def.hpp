@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PosesRecordingInfoSaveData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(PosesRecordingInfoSaveData)
 namespace GlobalNamespace {
@@ -88,22 +88,22 @@ public:
 
   constexpr void __cordl_internal_set__nearOffset(float_t value);
 
-  /// @brief Method .ctor, addr 0x5d3d850, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d25110, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(float_t fieldOfVision, float_t nearClip, float_t farClip, float_t hmdOffset, float_t nearOffset);
 
-  /// @brief Method get_farClip, addr 0x5d3d838, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_farClip, addr 0x5d250f8, size 0x8, virtual false, abstract: false, final false
   inline float_t get_farClip();
 
-  /// @brief Method get_fieldOfVision, addr 0x5d3d828, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_fieldOfVision, addr 0x5d250e8, size 0x8, virtual false, abstract: false, final false
   inline float_t get_fieldOfVision();
 
-  /// @brief Method get_hmdOffset, addr 0x5d3d840, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_hmdOffset, addr 0x5d25100, size 0x8, virtual false, abstract: false, final false
   inline float_t get_hmdOffset();
 
-  /// @brief Method get_nearClip, addr 0x5d3d830, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_nearClip, addr 0x5d250f0, size 0x8, virtual false, abstract: false, final false
   inline float_t get_nearClip();
 
-  /// @brief Method get_nearOffset, addr 0x5d3d848, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_nearOffset, addr 0x5d25108, size 0x8, virtual false, abstract: false, final false
   inline float_t get_nearOffset();
 
 protected:
@@ -216,19 +216,19 @@ public:
 
   constexpr void __cordl_internal_set__version(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5d3d7bc, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d2507c, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::StringW> objectIds, ::GlobalNamespace::PosesRecordingInfoSaveData_ExternalCameraCalibrationSaveData* externalCameraCalibration, ::StringW dataFileName);
 
-  /// @brief Method get_dataFileName, addr 0x5d3d7b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_dataFileName, addr 0x5d25074, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_dataFileName();
 
-  /// @brief Method get_externalCameraCalibration, addr 0x5d3d7ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_externalCameraCalibration, addr 0x5d2506c, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::PosesRecordingInfoSaveData_ExternalCameraCalibrationSaveData* get_externalCameraCalibration();
 
-  /// @brief Method get_objectIds, addr 0x5d3d7a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_objectIds, addr 0x5d25064, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::StringW> get_objectIds();
 
-  /// @brief Method get_version, addr 0x5d3d79c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_version, addr 0x5d2505c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_version();
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ShaderWarmupScenesTransitionSetupData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ScenesTransitionSetupData_def.hpp"
@@ -22,12 +22,12 @@ namespace GlobalNamespace {
 class CORDL_TYPE ShaderWarmupScenesTransitionSetupData : public ::GlobalNamespace::ScenesTransitionSetupData {
 public:
   // Declarations
-  /// @brief Method Init, addr 0x5d668c0, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5d4e180, size 0xc4, virtual false, abstract: false, final false
   inline void Init(::GlobalNamespace::ShaderWarmupSceneSetupData* shaderWarmupSceneSetupData);
 
   static inline ::GlobalNamespace::ShaderWarmupScenesTransitionSetupData* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5d66984, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d4e244, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

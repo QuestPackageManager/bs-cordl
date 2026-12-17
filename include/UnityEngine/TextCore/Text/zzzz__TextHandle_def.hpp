@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/TextCore/Text/TextHandle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
@@ -11,8 +11,8 @@ CORDL_MODULE_INIT
 #include "UnityEngine/TextCore/zzzz__NativeTextGenerationSettings_def.hpp"
 #include "UnityEngine/zzzz__Rect_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -122,7 +122,7 @@ public:
   static ::UnityEngine::TextCore::Text::TextHandle_TextHandleFlags const IsCachedPermanentTextCore;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17906 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17904 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -169,25 +169,25 @@ public:
 
   static inline ::UnityEngine::TextCore::Text::TextHandle___c* New_ctor();
 
-  /// @brief Method <InitThreadArrays>b__3_0, addr 0x70a17ec, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method <InitThreadArrays>b__3_0, addr 0x7088a70, size 0x94, virtual false, abstract: false, final false
   inline ::UnityEngine::TextCore::Text::TextGenerationSettings* _InitThreadArrays_b__3_0();
 
-  /// @brief Method <InitThreadArrays>b__3_1, addr 0x70a1880, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method <InitThreadArrays>b__3_1, addr 0x7088b04, size 0x58, virtual false, abstract: false, final false
   inline ::UnityEngine::TextCore::Text::TextGenerator* _InitThreadArrays_b__3_1();
 
-  /// @brief Method <InitThreadArrays>b__3_2, addr 0x70a18d8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method <InitThreadArrays>b__3_2, addr 0x7088b5c, size 0x54, virtual false, abstract: false, final false
   inline ::UnityEngine::TextCore::Text::TextInfo* _InitThreadArrays_b__3_2();
 
-  /// @brief Method .ctor, addr 0x70a17e8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7088a6c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method <get_generators>b__9_0, addr 0x70a1b5c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method <get_generators>b__9_0, addr 0x7088de0, size 0x58, virtual false, abstract: false, final false
   inline ::UnityEngine::TextCore::Text::TextGenerator* _get_generators_b__9_0();
 
-  /// @brief Method <get_settingsArray>b__6_0, addr 0x70a1ac8, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method <get_settingsArray>b__6_0, addr 0x7088d4c, size 0x94, virtual false, abstract: false, final false
   inline ::UnityEngine::TextCore::Text::TextGenerationSettings* _get_settingsArray_b__6_0();
 
-  /// @brief Method <get_textInfosCommon>b__12_0, addr 0x70a1bb4, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method <get_textInfosCommon>b__12_0, addr 0x7088e38, size 0x54, virtual false, abstract: false, final false
   inline ::UnityEngine::TextCore::Text::TextInfo* _get_textInfosCommon_b__12_0();
 
   static inline ::UnityEngine::TextCore::Text::TextHandle___c* getStaticF___9();
@@ -233,7 +233,7 @@ public:
   TextHandle___c(TextHandle___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17907 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17905 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -338,174 +338,174 @@ public:
 
   __declspec(property(get = get_useAdvancedText)) bool useAdvancedText;
 
-  /// @brief Method AddTextInfoToTemporaryCache, addr 0x709f610, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method AddTextInfoToTemporaryCache, addr 0x7086894, size 0xa4, virtual false, abstract: false, final false
   inline void AddTextInfoToTemporaryCache(int32_t hashCode);
 
-  /// @brief Method AddToPermanentCacheAndGenerateMesh, addr 0x709f544, size 0xcc, virtual true, abstract: false, final false
+  /// @brief Method AddToPermanentCacheAndGenerateMesh, addr 0x70867c8, size 0xcc, virtual true, abstract: false, final false
   inline void AddToPermanentCacheAndGenerateMesh();
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.UIElementsModule" })]
-  /// @brief Method ConvertPixelUnitsToTextCoreRelativeUnits, addr 0x709ffcc, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method ConvertPixelUnitsToTextCoreRelativeUnits, addr 0x7087250, size 0x2c, virtual false, abstract: false, final false
   static inline float_t ConvertPixelUnitsToTextCoreRelativeUnits(float_t fontSize, ::UnityEngine::TextCore::Text::FontAsset* fontAsset);
 
-  /// @brief Method Finalize, addr 0x709e41c, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method Finalize, addr 0x70856a0, size 0x60, virtual true, abstract: false, final false
   inline void Finalize();
 
-  /// @brief Method FindIntersectingLink, addr 0x70a04f4, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method FindIntersectingLink, addr 0x7087778, size 0x10c, virtual false, abstract: false, final false
   inline int32_t FindIntersectingLink(::UnityEngine::Vector3 position, bool inverseYAxis);
 
-  /// @brief Method GetCharacterHeightFromIndex, addr 0x70a0938, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method GetCharacterHeightFromIndex, addr 0x7087bbc, size 0xb0, virtual false, abstract: false, final false
   inline float_t GetCharacterHeightFromIndex(int32_t index);
 
-  /// @brief Method GetCorrespondingStringIndex, addr 0x70a0600, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method GetCorrespondingStringIndex, addr 0x7087884, size 0x58, virtual false, abstract: false, final false
   inline int32_t GetCorrespondingStringIndex(int32_t index);
 
-  /// @brief Method GetCursorIndexFromPosition, addr 0x70a031c, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method GetCursorIndexFromPosition, addr 0x70875a0, size 0xc8, virtual false, abstract: false, final false
   inline int32_t GetCursorIndexFromPosition(::UnityEngine::Vector2 position, bool inverseYAxis);
 
-  /// @brief Method GetCursorPositionFromStringIndexUsingCharacterHeight, addr 0x709fff8, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method GetCursorPositionFromStringIndexUsingCharacterHeight, addr 0x708727c, size 0xb4, virtual true, abstract: false, final false
   inline ::UnityEngine::Vector2 GetCursorPositionFromStringIndexUsingCharacterHeight(int32_t index, bool inverseYAxis);
 
-  /// @brief Method GetCursorPositionFromStringIndexUsingLineHeight, addr 0x70a00ac, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method GetCursorPositionFromStringIndexUsingLineHeight, addr 0x7087330, size 0xc0, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 GetCursorPositionFromStringIndexUsingLineHeight(int32_t index, bool useXAdvance, bool inverseYAxis);
 
-  /// @brief Method GetEndOfPreviousWord, addr 0x70a0cf4, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method GetEndOfPreviousWord, addr 0x7087f78, size 0xe0, virtual false, abstract: false, final false
   inline int32_t GetEndOfPreviousWord(int32_t currentIndex);
 
-  /// @brief Method GetFirstCharacterIndexOnLine, addr 0x70a0dd4, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method GetFirstCharacterIndexOnLine, addr 0x7088058, size 0x90, virtual false, abstract: false, final false
   inline int32_t GetFirstCharacterIndexOnLine(int32_t currentIndex);
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule" })]
-  /// @brief Method GetHighlightRectangles, addr 0x70a016c, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method GetHighlightRectangles, addr 0x70873f0, size 0x1b0, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Rect> GetHighlightRectangles(int32_t cursorIndex, int32_t selectIndex);
 
-  /// @brief Method GetLastCharacterIndexOnLine, addr 0x70a0e64, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method GetLastCharacterIndexOnLine, addr 0x70880e8, size 0x8c, virtual false, abstract: false, final false
   inline int32_t GetLastCharacterIndexOnLine(int32_t currentIndex);
 
-  /// @brief Method GetLineHeight, addr 0x70a07d8, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method GetLineHeight, addr 0x7087a5c, size 0xb0, virtual false, abstract: false, final false
   inline float_t GetLineHeight(int32_t lineNumber);
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.IMGUIModule" })]
-  /// @brief Method GetLineHeightDefault, addr 0x709fb9c, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method GetLineHeightDefault, addr 0x7086e20, size 0xcc, virtual false, abstract: false, final false
   static inline float_t GetLineHeightDefault(::UnityEngine::TextCore::Text::TextGenerationSettings* settings);
 
-  /// @brief Method GetLineHeightFromCharacterIndex, addr 0x70a0888, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method GetLineHeightFromCharacterIndex, addr 0x7087b0c, size 0xb0, virtual false, abstract: false, final false
   inline float_t GetLineHeightFromCharacterIndex(int32_t index);
 
-  /// @brief Method GetLineInfoFromCharacterIndex, addr 0x70a0658, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method GetLineInfoFromCharacterIndex, addr 0x70878dc, size 0xf8, virtual false, abstract: false, final false
   inline ::UnityEngine::TextCore::Text::LineInfo GetLineInfoFromCharacterIndex(int32_t index);
 
-  /// @brief Method GetLineNumber, addr 0x70a0750, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method GetLineNumber, addr 0x70879d4, size 0x88, virtual false, abstract: false, final false
   inline int32_t GetLineNumber(int32_t index);
 
-  /// @brief Method GetPixelsPerPoint, addr 0x709ef60, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetPixelsPerPoint, addr 0x70861e4, size 0x8, virtual true, abstract: false, final false
   inline float_t GetPixelsPerPoint();
 
-  /// @brief Method GetStartOfNextWord, addr 0x70a0c14, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method GetStartOfNextWord, addr 0x7087e98, size 0xe0, virtual false, abstract: false, final false
   inline int32_t GetStartOfNextWord(int32_t currentIndex);
 
-  /// @brief Method IndexOf, addr 0x70a0ef0, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method IndexOf, addr 0x7088174, size 0xcc, virtual false, abstract: false, final false
   inline int32_t IndexOf(char16_t value, int32_t startIndex);
 
   /// @brief Method InitArray, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> static inline void InitArray(::by_ref<::ArrayW<T>> array, ::System::Func_1<T>* createInstance);
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule" })]
-  /// @brief Method InitThreadArrays, addr 0x709e50c, size 0x34c, virtual false, abstract: false, final false
+  /// @brief Method InitThreadArrays, addr 0x7085790, size 0x34c, virtual false, abstract: false, final false
   static inline void InitThreadArrays();
 
-  /// @brief Method IsAdvancedTextEnabledForElement, addr 0x70a15bc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method IsAdvancedTextEnabledForElement, addr 0x7088840, size 0x8, virtual true, abstract: false, final false
   inline bool IsAdvancedTextEnabledForElement();
 
-  /// @brief Method IsDirty, addr 0x709f824, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method IsDirty, addr 0x7086aa8, size 0x3c, virtual false, abstract: false, final false
   inline bool IsDirty(int32_t hashCode);
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.IMGUIModule" })]
-  /// @brief Method IsMainDirectionRTL, addr 0x70a15c4, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method IsMainDirectionRTL, addr 0x7088848, size 0xcc, virtual false, abstract: false, final false
   inline bool IsMainDirectionRTL();
 
-  /// @brief Method LastIndexOf, addr 0x70a0fbc, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method LastIndexOf, addr 0x7088240, size 0xcc, virtual false, abstract: false, final false
   inline int32_t LastIndexOf(char16_t value, int32_t startIndex);
 
-  /// @brief Method LineDownCharacterPosition, addr 0x70a03e4, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method LineDownCharacterPosition, addr 0x7087668, size 0x88, virtual false, abstract: false, final false
   inline int32_t LineDownCharacterPosition(int32_t originalLogicalPos);
 
-  /// @brief Method LineUpCharacterPosition, addr 0x70a046c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method LineUpCharacterPosition, addr 0x70876f0, size 0x88, virtual false, abstract: false, final false
   inline int32_t LineUpCharacterPosition(int32_t originalLogicalPos);
 
   static inline ::UnityEngine::TextCore::Text::TextHandle* New_ctor();
 
-  /// @brief Method NextCodePointIndex, addr 0x70a0b34, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method NextCodePointIndex, addr 0x7087db8, size 0xe0, virtual false, abstract: false, final false
   inline int32_t NextCodePointIndex(int32_t currentIndex);
 
-  /// @brief Method PixelsToPoints, addr 0x709eed0, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method PixelsToPoints, addr 0x7086154, size 0x34, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 PixelsToPoints(::UnityEngine::Vector2 pixel);
 
-  /// @brief Method PixelsToPoints, addr 0x709ef04, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method PixelsToPoints, addr 0x7086188, size 0x28, virtual false, abstract: false, final false
   inline float_t PixelsToPoints(float_t pixel);
 
-  /// @brief Method PointsToPixels, addr 0x709ef2c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method PointsToPixels, addr 0x70861b0, size 0x34, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 PointsToPixels(::UnityEngine::Vector2 point);
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule" })]
-  /// @brief Method PrepareFontAsset, addr 0x709fc68, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method PrepareFontAsset, addr 0x7086eec, size 0x134, virtual false, abstract: false, final false
   inline bool PrepareFontAsset();
 
-  /// @brief Method PreviousCodePointIndex, addr 0x70a0a54, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method PreviousCodePointIndex, addr 0x7087cd8, size 0xe0, virtual false, abstract: false, final false
   inline int32_t PreviousCodePointIndex(int32_t currentIndex);
 
-  /// @brief Method RemoveFromPermanentCache, addr 0x709e4ec, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method RemoveFromPermanentCache, addr 0x7085770, size 0x20, virtual false, abstract: false, final false
   inline void RemoveFromPermanentCache();
 
-  /// @brief Method RemoveFromPermanentCacheATG, addr 0x709f724, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method RemoveFromPermanentCacheATG, addr 0x70869a8, size 0x6c, virtual true, abstract: false, final false
   inline void RemoveFromPermanentCacheATG();
 
-  /// @brief Method RemoveFromPermanentCacheTextCore, addr 0x709f6b4, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method RemoveFromPermanentCacheTextCore, addr 0x7086938, size 0x70, virtual false, abstract: false, final false
   inline void RemoveFromPermanentCacheTextCore();
 
-  /// @brief Method RemoveFromTemporaryCache, addr 0x709e47c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method RemoveFromTemporaryCache, addr 0x7085700, size 0x70, virtual false, abstract: false, final false
   inline void RemoveFromTemporaryCache();
 
-  /// @brief Method SelectCurrentParagraph, addr 0x70a117c, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method SelectCurrentParagraph, addr 0x7088400, size 0xe0, virtual false, abstract: false, final false
   inline void SelectCurrentParagraph(::by_ref<int32_t> cursorIndex, ::by_ref<int32_t> selectIndex);
 
-  /// @brief Method SelectCurrentWord, addr 0x70a1088, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method SelectCurrentWord, addr 0x708830c, size 0xf4, virtual false, abstract: false, final false
   inline void SelectCurrentWord(int32_t index, ::by_ref<int32_t> cursorIndex, ::by_ref<int32_t> selectIndex);
 
-  /// @brief Method SelectToEndOfParagraph, addr 0x70a14e4, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method SelectToEndOfParagraph, addr 0x7088768, size 0xd8, virtual false, abstract: false, final false
   inline void SelectToEndOfParagraph(::by_ref<int32_t> cursorIndex);
 
-  /// @brief Method SelectToNextParagraph, addr 0x70a1334, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method SelectToNextParagraph, addr 0x70885b8, size 0xd8, virtual false, abstract: false, final false
   inline void SelectToNextParagraph(::by_ref<int32_t> cursorIndex);
 
-  /// @brief Method SelectToPreviousParagraph, addr 0x70a125c, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method SelectToPreviousParagraph, addr 0x70884e0, size 0xd8, virtual false, abstract: false, final false
   inline void SelectToPreviousParagraph(::by_ref<int32_t> cursorIndex);
 
-  /// @brief Method SelectToStartOfParagraph, addr 0x70a140c, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method SelectToStartOfParagraph, addr 0x7088690, size 0xd8, virtual false, abstract: false, final false
   inline void SelectToStartOfParagraph(::by_ref<int32_t> cursorIndex);
 
-  /// @brief Method SetDirty, addr 0x709f818, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method SetDirty, addr 0x7086a9c, size 0xc, virtual true, abstract: false, final false
   inline void SetDirty();
 
-  /// @brief Method Substring, addr 0x70a09e8, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Substring, addr 0x7087c6c, size 0x6c, virtual false, abstract: false, final false
   inline ::StringW Substring(int32_t startIndex, int32_t length);
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule" })]
-  /// @brief Method Update, addr 0x709f8f4, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x7086b78, size 0xe4, virtual false, abstract: false, final false
   inline ::UnityEngine::TextCore::Text::TextInfo* Update();
 
-  /// @brief Method UpdateCurrentFrame, addr 0x709f790, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method UpdateCurrentFrame, addr 0x7086a14, size 0x88, virtual false, abstract: false, final false
   static inline void UpdateCurrentFrame();
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.IMGUIModule" })]
-  /// @brief Method UpdatePreferredSize, addr 0x709fd9c, size 0x230, virtual false, abstract: false, final false
+  /// @brief Method UpdatePreferredSize, addr 0x7087020, size 0x230, virtual false, abstract: false, final false
   inline void UpdatePreferredSize();
 
-  /// @brief Method UpdatePreferredValues, addr 0x709f868, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method UpdatePreferredValues, addr 0x7086aec, size 0x8c, virtual false, abstract: false, final false
   inline void UpdatePreferredValues(::UnityEngine::TextCore::Text::TextGenerationSettings* tgs);
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule" })]
-  /// @brief Method UpdateWithHash, addr 0x709f9d8, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method UpdateWithHash, addr 0x7086c5c, size 0x1c4, virtual false, abstract: false, final false
   inline ::UnityEngine::TextCore::Text::TextInfo* UpdateWithHash(int32_t hashCode);
 
   constexpr bool const& __cordl_internal_get__IsCachedTemporary_k__BackingField() const;
@@ -586,7 +586,7 @@ public:
 
   constexpr void __cordl_internal_set_pixelPreferedSize(::UnityEngine::Vector2 value);
 
-  /// @brief Method .ctor, addr 0x70a1690, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7088914, size 0x54, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<::UnityEngine::TextCore::Text::TextGenerator*> getStaticF_s_Generators();
@@ -599,62 +599,62 @@ public:
 
   static inline ::ArrayW<::UnityEngine::TextCore::Text::TextInfo*> getStaticF_s_TextInfosCommon();
 
-  /// @brief Method get_IsCachedPermanent, addr 0x709f1d8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_IsCachedPermanent, addr 0x708645c, size 0x10, virtual false, abstract: false, final false
   inline bool get_IsCachedPermanent();
 
-  /// @brief Method get_IsCachedPermanentATG, addr 0x709f058, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method get_IsCachedPermanentATG, addr 0x70862dc, size 0x90, virtual false, abstract: false, final false
   inline bool get_IsCachedPermanentATG();
 
-  /// @brief Method get_IsCachedPermanentTextCore, addr 0x709f204, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method get_IsCachedPermanentTextCore, addr 0x7086488, size 0x1b0, virtual false, abstract: false, final false
   inline bool get_IsCachedPermanentTextCore();
 
   /// [CompilerGenerated]
-  /// @brief Method get_IsCachedTemporary, addr 0x709f3d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsCachedTemporary, addr 0x7086654, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsCachedTemporary();
 
-  /// @brief Method get_IsPlaceholder, addr 0x709f860, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsPlaceholder, addr 0x7086ae4, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsPlaceholder();
 
   /// [CompilerGenerated]
-  /// @brief Method get_TextInfoNode, addr 0x709f1c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_TextInfoNode, addr 0x708644c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::LinkedListNode_1<::UnityEngine::TextCore::Text::TextCacheEntry>* get_TextInfoNode();
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule" })]
-  /// @brief Method get_characterCount, addr 0x709f3ec, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method get_characterCount, addr 0x7086670, size 0x78, virtual false, abstract: false, final false
   inline int32_t get_characterCount();
 
-  /// @brief Method get_generator, addr 0x709ed68, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method get_generator, addr 0x7085fec, size 0x9c, virtual false, abstract: false, final false
   static inline ::UnityEngine::TextCore::Text::TextGenerator* get_generator();
 
-  /// @brief Method get_generators, addr 0x709e9d4, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method get_generators, addr 0x7085c58, size 0x17c, virtual false, abstract: false, final false
   static inline ::ArrayW<::UnityEngine::TextCore::Text::TextGenerator*> get_generators();
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule" })]
-  /// @brief Method get_preferredSize, addr 0x709eea0, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method get_preferredSize, addr 0x7086124, size 0x30, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_preferredSize();
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule" })]
-  /// @brief Method get_settings, addr 0x709ee04, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method get_settings, addr 0x7086088, size 0x9c, virtual false, abstract: false, final false
   static inline ::UnityEngine::TextCore::Text::TextGenerationSettings* get_settings();
 
-  /// @brief Method get_settingsArray, addr 0x709e858, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method get_settingsArray, addr 0x7085adc, size 0x17c, virtual false, abstract: false, final false
   static inline ::ArrayW<::UnityEngine::TextCore::Text::TextGenerationSettings*> get_settingsArray();
 
-  /// @brief Method get_textGenerationInfo, addr 0x709ef68, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method get_textGenerationInfo, addr 0x70861ec, size 0xf0, virtual false, abstract: false, final false
   inline ::System::IntPtr get_textGenerationInfo();
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule" })]
-  /// @brief Method get_textInfo, addr 0x709f464, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method get_textInfo, addr 0x70866e8, size 0xe0, virtual false, abstract: false, final false
   inline ::UnityEngine::TextCore::Text::TextInfo* get_textInfo();
 
-  /// @brief Method get_textInfoCommon, addr 0x709eccc, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method get_textInfoCommon, addr 0x7085f50, size 0x9c, virtual false, abstract: false, final false
   static inline ::UnityEngine::TextCore::Text::TextInfo* get_textInfoCommon();
 
-  /// @brief Method get_textInfosCommon, addr 0x709eb50, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method get_textInfosCommon, addr 0x7085dd4, size 0x17c, virtual false, abstract: false, final false
   static inline ::ArrayW<::UnityEngine::TextCore::Text::TextInfo*> get_textInfosCommon();
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule" })]
-  /// @brief Method get_useAdvancedText, addr 0x709f3e0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_useAdvancedText, addr 0x7086664, size 0xc, virtual false, abstract: false, final false
   inline bool get_useAdvancedText();
 
   static inline void setStaticF_s_Generators(::ArrayW<::UnityEngine::TextCore::Text::TextGenerator*> value);
@@ -667,21 +667,21 @@ public:
 
   static inline void setStaticF_s_TextInfosCommon(::ArrayW<::UnityEngine::TextCore::Text::TextInfo*> value);
 
-  /// @brief Method set_IsCachedPermanentATG, addr 0x709f1e8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_IsCachedPermanentATG, addr 0x708646c, size 0x1c, virtual false, abstract: false, final false
   inline void set_IsCachedPermanentATG(bool value);
 
-  /// @brief Method set_IsCachedPermanentTextCore, addr 0x709f3b4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_IsCachedPermanentTextCore, addr 0x7086638, size 0x1c, virtual false, abstract: false, final false
   inline void set_IsCachedPermanentTextCore(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_IsCachedTemporary, addr 0x709f3d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_IsCachedTemporary, addr 0x708665c, size 0x8, virtual false, abstract: false, final false
   inline void set_IsCachedTemporary(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_TextInfoNode, addr 0x709f1d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_TextInfoNode, addr 0x7086454, size 0x8, virtual false, abstract: false, final false
   inline void set_TextInfoNode(::System::Collections::Generic::LinkedListNode_1<::UnityEngine::TextCore::Text::TextCacheEntry>* value);
 
-  /// @brief Method set_textGenerationInfo, addr 0x709f0e8, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method set_textGenerationInfo, addr 0x708636c, size 0xe0, virtual false, abstract: false, final false
   inline void set_textGenerationInfo(::System::IntPtr value);
 
 protected:
@@ -699,7 +699,7 @@ public:
   TextHandle(TextHandle const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17908 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17906 };
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.UIElementsModule" })]
   /// @brief Field nativeSettings, offset: 0x10, size: 0x70, def value: None

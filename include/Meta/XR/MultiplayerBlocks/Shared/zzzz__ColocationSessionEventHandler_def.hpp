@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/MultiplayerBlocks/Shared/ColocationSessionEventHandler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__AsyncVoidMethodBuilder_def.hpp"
@@ -73,11 +73,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5ec6350, size 0x32c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5ead5bc, size 0x32c, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5ec6940, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5eadbac, size 0x8, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -98,7 +98,7 @@ public:
                                                                  ::System::Runtime::CompilerServices::TaskAwaiter_1<bool> __u__2) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21663 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21577 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x50 };
@@ -150,11 +150,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x5ec6948, size 0x38c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5eadbb4, size 0x38c, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x5ec6df4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x5eae060, size 0x8, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -175,7 +175,7 @@ public:
       ::System::Guid groupUuid, ::System::Runtime::CompilerServices::TaskAwaiter_1<::System::Collections::Generic::IReadOnlyList_1<::UnityW<::GlobalNamespace::OVRSpatialAnchor>>*> __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21664 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21578 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x48 };
@@ -240,23 +240,23 @@ public:
   __declspec(property(get = __cordl_internal_get__sharedAnchorManager,
                       put = __cordl_internal_set__sharedAnchorManager)) ::Meta::XR::MultiplayerBlocks::Colocation::SharedAnchorManager* _sharedAnchorManager;
 
-  /// @brief Method Awake, addr 0x5ec5c80, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5eaceec, size 0xa0, virtual false, abstract: false, final false
   inline void Awake();
 
   static inline ::Meta::XR::MultiplayerBlocks::Shared::ColocationSessionEventHandler* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5ec6210, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5ead47c, size 0x13c, virtual false, abstract: false, final false
   inline void OnDestroy();
 
   /// [AsyncStateMachine(typeof(Meta.XR.MultiplayerBlocks.Shared.ColocationSessionEventHandler::<OnSessionCreated>d__7))]
-  /// @brief Method OnSessionCreated, addr 0x5ec60a0, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method OnSessionCreated, addr 0x5ead30c, size 0xb8, virtual false, abstract: false, final false
   inline void OnSessionCreated(::System::Guid groupUuid);
 
   /// [AsyncStateMachine(typeof(Meta.XR.MultiplayerBlocks.Shared.ColocationSessionEventHandler::<OnSessionDiscovered>d__8))]
-  /// @brief Method OnSessionDiscovered, addr 0x5ec6158, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method OnSessionDiscovered, addr 0x5ead3c4, size 0xb8, virtual false, abstract: false, final false
   inline void OnSessionDiscovered(::System::Guid groupUuid);
 
-  /// @brief Method Start, addr 0x5ec5d20, size 0x29c, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5eacf8c, size 0x29c, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::UnityW<::UnityEngine::GameObject> const& __cordl_internal_get_AnchorPrefab() const;
@@ -289,7 +289,7 @@ public:
 
   constexpr void __cordl_internal_set__sharedAnchorManager(::Meta::XR::MultiplayerBlocks::Colocation::SharedAnchorManager* value);
 
-  /// @brief Method .ctor, addr 0x5ec634c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ead5b8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -307,7 +307,7 @@ public:
   ColocationSessionEventHandler(ColocationSessionEventHandler const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21665 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21579 };
 
   /// [SerializeField]
   /// @brief Field AnchorPrefab, offset: 0x20, size: 0x8, def value: None

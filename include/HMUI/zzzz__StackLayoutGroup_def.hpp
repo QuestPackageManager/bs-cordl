@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "HMUI/StackLayoutGroup.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UI/zzzz__LayoutGroup_def.hpp"
@@ -30,24 +30,24 @@ public:
   /// @brief Field m_ChildForceExpandWidth, offset 0x60, size 0x1
   __declspec(property(get = __cordl_internal_get_m_ChildForceExpandWidth, put = __cordl_internal_set_m_ChildForceExpandWidth)) bool m_ChildForceExpandWidth;
 
-  /// @brief Method CalcAlongAxis, addr 0x5ccee54, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method CalcAlongAxis, addr 0x5cb6a74, size 0x18c, virtual false, abstract: false, final false
   inline void CalcAlongAxis(int32_t axis);
 
-  /// @brief Method CalculateLayoutInputHorizontal, addr 0x5ccee34, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method CalculateLayoutInputHorizontal, addr 0x5cb6a54, size 0x20, virtual true, abstract: false, final false
   inline void CalculateLayoutInputHorizontal();
 
-  /// @brief Method CalculateLayoutInputVertical, addr 0x5ccefe0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method CalculateLayoutInputVertical, addr 0x5cb6c00, size 0x8, virtual true, abstract: false, final false
   inline void CalculateLayoutInputVertical();
 
   static inline ::HMUI::StackLayoutGroup* New_ctor();
 
-  /// @brief Method SetChildrenAlongAxis, addr 0x5cceff0, size 0x240, virtual false, abstract: false, final false
+  /// @brief Method SetChildrenAlongAxis, addr 0x5cb6c10, size 0x240, virtual false, abstract: false, final false
   inline void SetChildrenAlongAxis(int32_t axis);
 
-  /// @brief Method SetLayoutHorizontal, addr 0x5ccefe8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method SetLayoutHorizontal, addr 0x5cb6c08, size 0x8, virtual true, abstract: false, final false
   inline void SetLayoutHorizontal();
 
-  /// @brief Method SetLayoutVertical, addr 0x5ccf230, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method SetLayoutVertical, addr 0x5cb6e50, size 0x8, virtual true, abstract: false, final false
   inline void SetLayoutVertical();
 
   constexpr bool const& __cordl_internal_get_m_ChildForceExpandHeight() const;
@@ -62,19 +62,19 @@ public:
 
   constexpr void __cordl_internal_set_m_ChildForceExpandWidth(bool value);
 
-  /// @brief Method .ctor, addr 0x5ccee24, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cb6a44, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_childForceExpandHeight, addr 0x5ccedbc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_childForceExpandHeight, addr 0x5cb69dc, size 0x8, virtual false, abstract: false, final false
   inline bool get_childForceExpandHeight();
 
-  /// @brief Method get_childForceExpandWidth, addr 0x5cced54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_childForceExpandWidth, addr 0x5cb6974, size 0x8, virtual false, abstract: false, final false
   inline bool get_childForceExpandWidth();
 
-  /// @brief Method set_childForceExpandHeight, addr 0x5ccedc4, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method set_childForceExpandHeight, addr 0x5cb69e4, size 0x60, virtual false, abstract: false, final false
   inline void set_childForceExpandHeight(bool value);
 
-  /// @brief Method set_childForceExpandWidth, addr 0x5cced5c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method set_childForceExpandWidth, addr 0x5cb697c, size 0x60, virtual false, abstract: false, final false
   inline void set_childForceExpandWidth(bool value);
 
 protected:
@@ -92,7 +92,7 @@ public:
   StackLayoutGroup(StackLayoutGroup const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19663 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19661 };
 
   /// [SerializeField]
   /// @brief Field m_ChildForceExpandWidth, offset: 0x60, size: 0x1, def value: None

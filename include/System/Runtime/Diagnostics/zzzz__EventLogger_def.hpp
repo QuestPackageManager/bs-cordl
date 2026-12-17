@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Diagnostics/EventLogger.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(EventLogger)
 namespace System::Diagnostics {
@@ -49,13 +49,13 @@ public:
   /// @brief Field logCountForPT, offset 0xffffffff, size 0x4
   __declspec(property(get = getStaticF_logCountForPT, put = setStaticF_logCountForPT)) int32_t logCountForPT;
 
-  /// @brief Method EventLogEntryTypeFromEventType, addr 0x65f68d0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method EventLogEntryTypeFromEventType, addr 0x65ddb48, size 0x20, virtual false, abstract: false, final false
   static inline ::System::Diagnostics::EventLogEntryType EventLogEntryTypeFromEventType(::System::Diagnostics::TraceEventType type);
 
-  /// @brief Method IsInPartialTrust, addr 0x65f6124, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method IsInPartialTrust, addr 0x65dd39c, size 0x1cc, virtual false, abstract: false, final false
   inline bool IsInPartialTrust();
 
-  /// @brief Method LogEvent, addr 0x65f21f8, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method LogEvent, addr 0x65d9470, size 0x154, virtual false, abstract: false, final false
   inline void LogEvent(::System::Diagnostics::TraceEventType type, uint16_t eventLogCategory, uint32_t eventId, bool shouldTrace, /* [ParamArray] */ ::ArrayW<::StringW> values);
 
   static inline ::System::Runtime::Diagnostics::EventLogger* New_ctor();
@@ -63,31 +63,31 @@ public:
   /// @brief [Obsolete("For System.Runtime.dll use only. Call FxTrace.EventLog instead")]
   static inline ::System::Runtime::Diagnostics::EventLogger* New_ctor(::StringW eventLogSourceName, ::System::Runtime::Diagnostics::DiagnosticTraceBase* diagnosticTrace);
 
-  /// @brief Method NormalizeEventLogParameter, addr 0x65f62f8, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method NormalizeEventLogParameter, addr 0x65dd570, size 0x194, virtual false, abstract: false, final false
   static inline ::StringW NormalizeEventLogParameter(::StringW eventLogParameter);
 
-  /// @brief Method SafeLogEvent, addr 0x65f68c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SafeLogEvent, addr 0x65ddb40, size 0x8, virtual false, abstract: false, final false
   inline void SafeLogEvent(::System::Diagnostics::TraceEventType type, uint16_t eventLogCategory, uint32_t eventId, bool shouldTrace, /* [ParamArray] */ ::ArrayW<::StringW> values);
 
-  /// @brief Method SafeSetLogSourceName, addr 0x65f68f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SafeSetLogSourceName, addr 0x65ddb68, size 0x8, virtual false, abstract: false, final false
   inline void SafeSetLogSourceName(::StringW eventLogSourceName);
 
-  /// @brief Method SetLogSourceName, addr 0x65f62f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetLogSourceName, addr 0x65dd568, size 0x8, virtual false, abstract: false, final false
   inline void SetLogSourceName(::StringW eventLogSourceName, ::System::Runtime::Diagnostics::DiagnosticTraceBase* diagnosticTrace);
 
-  /// @brief Method UnsafeCreateEventLogger, addr 0x65f144c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method UnsafeCreateEventLogger, addr 0x65d86c4, size 0x70, virtual false, abstract: false, final false
   static inline ::System::Runtime::Diagnostics::EventLogger* UnsafeCreateEventLogger(::StringW eventLogSourceName, ::System::Runtime::Diagnostics::DiagnosticTraceBase* diagnosticTrace);
 
-  /// @brief Method UnsafeGetProcessId, addr 0x65f65bc, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method UnsafeGetProcessId, addr 0x65dd834, size 0x134, virtual false, abstract: false, final false
   inline int32_t UnsafeGetProcessId();
 
-  /// @brief Method UnsafeGetProcessName, addr 0x65f648c, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method UnsafeGetProcessName, addr 0x65dd704, size 0x130, virtual false, abstract: false, final false
   inline ::StringW UnsafeGetProcessName();
 
-  /// @brief Method UnsafeLogEvent, addr 0x65f14bc, size 0x554, virtual false, abstract: false, final false
+  /// @brief Method UnsafeLogEvent, addr 0x65d8734, size 0x554, virtual false, abstract: false, final false
   inline void UnsafeLogEvent(::System::Diagnostics::TraceEventType type, uint16_t eventLogCategory, uint32_t eventId, bool shouldTrace, /* [ParamArray] */ ::ArrayW<::StringW> values);
 
-  /// @brief Method UnsafeWriteEventLog, addr 0x65f66f0, size 0x1d8, virtual false, abstract: false, final false
+  /// @brief Method UnsafeWriteEventLog, addr 0x65dd968, size 0x1d8, virtual false, abstract: false, final false
   inline void UnsafeWriteEventLog(::System::Diagnostics::TraceEventType type, uint16_t eventLogCategory, uint32_t eventId, ::ArrayW<::StringW> logValues, ::ArrayW<uint8_t> sidBA,
                                   ::System::Runtime::InteropServices::GCHandle stringsRootHandle);
 
@@ -109,11 +109,11 @@ public:
 
   constexpr void __cordl_internal_set_isInPartialTrust(bool value);
 
-  /// @brief Method .ctor, addr 0x65f6108, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65dd380, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [Obsolete("For System.Runtime.dll use only. Call FxTrace.EventLog instead")]
-  /// @brief Method .ctor, addr 0x65f20d4, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65d934c, size 0x124, virtual false, abstract: false, final false
   inline void _ctor(::StringW eventLogSourceName, ::System::Runtime::Diagnostics::DiagnosticTraceBase* diagnosticTrace);
 
   static inline bool getStaticF_canLogEvent();
@@ -139,7 +139,7 @@ public:
   EventLogger(EventLogger const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22108 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22024 };
 
   /// @brief Field diagnosticTrace, offset: 0x10, size: 0x8, def value: None
   ::System::Runtime::Diagnostics::DiagnosticTraceBase* ___diagnosticTrace;

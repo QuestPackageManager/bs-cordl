@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIR/TextureSlotManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/UIElements/zzzz__TextureId_def.hpp"
 #include "UnityEngine/zzzz__Vector4_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(TextureSlotManager)
@@ -74,31 +74,31 @@ public:
   /// @brief Field textureTableId, offset 0xffffffff, size 0x4
   __declspec(property(get = getStaticF_textureTableId, put = setStaticF_textureTableId)) int32_t textureTableId;
 
-  /// @brief Method Bind, addr 0x71c5214, size 0x294, virtual false, abstract: false, final false
+  /// @brief Method Bind, addr 0x71ac498, size 0x294, virtual false, abstract: false, final false
   inline void Bind(::UnityEngine::UIElements::TextureId id, float_t sdfScale, float_t sharpness, bool isPremultiplied, int32_t slot, ::UnityEngine::MaterialPropertyBlock* mat,
                    ::UnityEngine::UIElements::UIR::CommandList* commandList);
 
-  /// @brief Method FindOldestSlot, addr 0x71c519c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method FindOldestSlot, addr 0x71ac420, size 0x78, virtual false, abstract: false, final false
   inline int32_t FindOldestSlot();
 
-  /// @brief Method IndexOf, addr 0x71c5080, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method IndexOf, addr 0x71ac304, size 0xb4, virtual false, abstract: false, final false
   inline int32_t IndexOf(::UnityEngine::UIElements::TextureId id);
 
-  /// @brief Method MarkUsed, addr 0x71c5134, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method MarkUsed, addr 0x71ac3b8, size 0x58, virtual false, abstract: false, final false
   inline void MarkUsed(int32_t slotIndex);
 
   static inline ::UnityEngine::UIElements::UIR::TextureSlotManager* New_ctor();
 
-  /// @brief Method Reset, addr 0x71c4d78, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x71abffc, size 0x6c, virtual false, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method SetGpuData, addr 0x71c4ef4, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method SetGpuData, addr 0x71ac178, size 0x148, virtual false, abstract: false, final false
   inline void SetGpuData(int32_t slotIndex, ::UnityEngine::UIElements::TextureId id, int32_t textureWidth, int32_t textureHeight, float_t sdfScale, float_t sharpness, bool isPremultiplied);
 
-  /// @brief Method StartNewBatch, addr 0x71c503c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method StartNewBatch, addr 0x71ac2c0, size 0x44, virtual false, abstract: false, final false
   inline void StartNewBatch(int32_t slotCount);
 
-  /// @brief Method Unbind, addr 0x71c4de4, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method Unbind, addr 0x71ac068, size 0x110, virtual false, abstract: false, final false
   inline void Unbind(int32_t first, int32_t count);
 
   constexpr int32_t const& __cordl_internal_get__FreeSlots_k__BackingField() const;
@@ -149,7 +149,7 @@ public:
 
   constexpr void __cordl_internal_set_textureRegistry(::UnityEngine::UIElements::TextureRegistry* value);
 
-  /// @brief Method .ctor, addr 0x71c4bfc, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71abe80, size 0x17c, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline int32_t getStaticF_k_MaxSlotCount();
@@ -161,7 +161,7 @@ public:
   static inline int32_t getStaticF_textureTableId();
 
   /// [CompilerGenerated]
-  /// @brief Method get_FreeSlots, addr 0x71c518c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FreeSlots, addr 0x71ac410, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_FreeSlots();
 
   static inline void setStaticF_k_MaxSlotCount(int32_t value);
@@ -173,7 +173,7 @@ public:
   static inline void setStaticF_textureTableId(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_FreeSlots, addr 0x71c5194, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_FreeSlots, addr 0x71ac418, size 0x8, virtual false, abstract: false, final false
   inline void set_FreeSlots(int32_t value);
 
 protected:

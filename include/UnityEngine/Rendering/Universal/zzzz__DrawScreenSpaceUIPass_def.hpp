@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/DrawScreenSpaceUIPass.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -103,7 +103,7 @@ public:
 
   constexpr void __cordl_internal_set_rendererList(::UnityEngine::Rendering::RenderGraphModule::RendererListHandle value);
 
-  /// @brief Method .ctor, addr 0x6d0064c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ce78c4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -121,7 +121,7 @@ public:
   DrawScreenSpaceUIPass_PassData(DrawScreenSpaceUIPass_PassData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13074 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13072 };
 
   /// @brief Field rendererList, offset: 0x10, size: 0xc, def value: None
   ::UnityEngine::Rendering::RenderGraphModule::RendererListHandle ___rendererList;
@@ -161,7 +161,7 @@ public:
 
   constexpr void __cordl_internal_set_rendererList(::UnityEngine::Rendering::RenderGraphModule::RendererListHandle value);
 
-  /// @brief Method .ctor, addr 0x6d00650, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ce78c8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -179,7 +179,7 @@ public:
   DrawScreenSpaceUIPass_UnsafePassData(DrawScreenSpaceUIPass_UnsafePassData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13075 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13073 };
 
   /// @brief Field rendererList, offset: 0x10, size: 0xc, def value: None
   ::UnityEngine::Rendering::RenderGraphModule::RendererListHandle ___rendererList;
@@ -230,19 +230,19 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::DrawScreenSpaceUIPass___c* New_ctor();
 
-  /// @brief Method <RenderOffscreen>b__13_0, addr 0x6d006ac, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method <RenderOffscreen>b__13_0, addr 0x6ce7924, size 0x78, virtual false, abstract: false, final false
   inline void _RenderOffscreen_b__13_0(::UnityEngine::Rendering::Universal::DrawScreenSpaceUIPass_PassData* data, ::UnityEngine::Rendering::RenderGraphModule::RasterGraphContext context);
 
-  /// @brief Method <RenderOffscreen>b__13_1, addr 0x6d00724, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method <RenderOffscreen>b__13_1, addr 0x6ce799c, size 0xf8, virtual false, abstract: false, final false
   inline void _RenderOffscreen_b__13_1(::UnityEngine::Rendering::Universal::DrawScreenSpaceUIPass_UnsafePassData* data, ::UnityEngine::Rendering::RenderGraphModule::UnsafeGraphContext* context);
 
-  /// @brief Method <RenderOverlay>b__14_0, addr 0x6d0081c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method <RenderOverlay>b__14_0, addr 0x6ce7a94, size 0x58, virtual false, abstract: false, final false
   inline void _RenderOverlay_b__14_0(::UnityEngine::Rendering::Universal::DrawScreenSpaceUIPass_PassData* data, ::UnityEngine::Rendering::RenderGraphModule::RasterGraphContext context);
 
-  /// @brief Method <RenderOverlay>b__14_1, addr 0x6d00874, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method <RenderOverlay>b__14_1, addr 0x6ce7aec, size 0xf8, virtual false, abstract: false, final false
   inline void _RenderOverlay_b__14_1(::UnityEngine::Rendering::Universal::DrawScreenSpaceUIPass_UnsafePassData* data, ::UnityEngine::Rendering::RenderGraphModule::UnsafeGraphContext* context);
 
-  /// @brief Method .ctor, addr 0x6d006a8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ce7920, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Rendering::Universal::DrawScreenSpaceUIPass___c* getStaticF___9();
@@ -292,7 +292,7 @@ public:
   DrawScreenSpaceUIPass___c(DrawScreenSpaceUIPass___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13076 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13074 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -322,39 +322,39 @@ public:
   /// @brief Field m_RenderOffscreen, offset 0x70, size 0x1
   __declspec(property(get = __cordl_internal_get_m_RenderOffscreen, put = __cordl_internal_set_m_RenderOffscreen)) bool m_RenderOffscreen;
 
-  /// @brief Method ConfigureColorDescriptor, addr 0x6cfeeb0, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method ConfigureColorDescriptor, addr 0x6ce6128, size 0x34, virtual false, abstract: false, final false
   static inline void ConfigureColorDescriptor(::by_ref<::UnityEngine::RenderTextureDescriptor> descriptor, int32_t cameraWidth, int32_t cameraHeight);
 
-  /// @brief Method ConfigureDepthDescriptor, addr 0x6cfef5c, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method ConfigureDepthDescriptor, addr 0x6ce61d4, size 0x40, virtual false, abstract: false, final false
   static inline void ConfigureDepthDescriptor(::by_ref<::UnityEngine::RenderTextureDescriptor> descriptor, ::UnityEngine::Experimental::Rendering::GraphicsFormat depthStencilFormat,
                                               int32_t targetWidth, int32_t targetHeight);
 
-  /// @brief Method ConfigureOffscreenUITextureDesc, addr 0x6cfeee4, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method ConfigureOffscreenUITextureDesc, addr 0x6ce615c, size 0x78, virtual false, abstract: false, final false
   static inline void ConfigureOffscreenUITextureDesc(::by_ref<::UnityEngine::Rendering::RenderGraphModule::TextureDesc> textureDesc);
 
-  /// @brief Method Dispose, addr 0x6cff00c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x6ce6284, size 0x34, virtual false, abstract: false, final false
   inline void Dispose();
 
-  /// @brief Method ExecutePass, addr 0x6cfef9c, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method ExecutePass, addr 0x6ce6214, size 0x38, virtual false, abstract: false, final false
   static inline void ExecutePass(::UnityEngine::Rendering::RasterCommandBuffer* commandBuffer, ::UnityEngine::Rendering::Universal::DrawScreenSpaceUIPass_PassData* passData,
                                  ::UnityEngine::Rendering::RendererList rendererList);
 
-  /// @brief Method ExecutePass, addr 0x6cfefd4, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method ExecutePass, addr 0x6ce624c, size 0x38, virtual false, abstract: false, final false
   static inline void ExecutePass(::UnityEngine::Rendering::UnsafeCommandBuffer* commandBuffer, ::UnityEngine::Rendering::Universal::DrawScreenSpaceUIPass_UnsafePassData* passData,
                                  ::UnityEngine::Rendering::RendererList rendererList);
 
   static inline ::UnityEngine::Rendering::Universal::DrawScreenSpaceUIPass* New_ctor(::UnityEngine::Rendering::Universal::RenderPassEvent evt, bool renderOffscreen);
 
-  /// @brief Method RenderOffscreen, addr 0x6cff1a8, size 0xb78, virtual false, abstract: false, final false
+  /// @brief Method RenderOffscreen, addr 0x6ce6420, size 0xb78, virtual false, abstract: false, final false
   inline void RenderOffscreen(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph, ::UnityEngine::Rendering::ContextContainer* frameData,
                               ::UnityEngine::Experimental::Rendering::GraphicsFormat depthStencilFormat, ::UnityEngine::Rendering::RenderGraphModule::TextureHandle overlayUITexture);
 
-  /// @brief Method RenderOverlay, addr 0x6cffd20, size 0x92c, virtual false, abstract: false, final false
+  /// @brief Method RenderOverlay, addr 0x6ce6f98, size 0x92c, virtual false, abstract: false, final false
   inline void RenderOverlay(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph, ::UnityEngine::Rendering::ContextContainer* frameData,
                             /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::TextureHandle const> colorBuffer,
                             /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RenderGraphModule::TextureHandle const> depthBuffer);
 
-  /// @brief Method Setup, addr 0x6cff040, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method Setup, addr 0x6ce62b8, size 0x168, virtual false, abstract: false, final false
   inline void Setup(::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData, ::UnityEngine::Experimental::Rendering::GraphicsFormat depthStencilFormat);
 
   constexpr ::UnityEngine::Rendering::RTHandle* const& __cordl_internal_get_m_ColorTarget() const;
@@ -375,7 +375,7 @@ public:
 
   constexpr void __cordl_internal_set_m_RenderOffscreen(bool value);
 
-  /// @brief Method .ctor, addr 0x6cfee38, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ce60b0, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::Universal::RenderPassEvent evt, bool renderOffscreen);
 
 protected:
@@ -393,7 +393,7 @@ public:
   DrawScreenSpaceUIPass(DrawScreenSpaceUIPass const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13077 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13075 };
 
   /// @brief Field m_ColorTarget, offset: 0x60, size: 0x8, def value: None
   ::UnityEngine::Rendering::RTHandle* ___m_ColorTarget;

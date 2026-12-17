@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/AvatarCore/AvatarSystem.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatSaber/AvatarCore/zzzz__AvatarSystemIdentifier_def.hpp"
@@ -122,7 +122,7 @@ public:
   static inline ::BeatSaber::AvatarCore::AvatarSystem* New_ctor(::BeatSaber::AvatarCore::AvatarSystemIdentifier identifier, bool isFallbackSystem, bool selectableByUser, int32_t selectionSortOrder,
                                                                 ::System::Collections::Generic::IReadOnlyCollection_1<uint32_t>* supportedOptionalAvatarDataTypes);
 
-  /// @brief Method RaiseAvatarDidChangeEvent, addr 0x3515210, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method RaiseAvatarDidChangeEvent, addr 0x3508a18, size 0x1c, virtual false, abstract: false, final false
   inline void RaiseAvatarDidChangeEvent();
 
   /// @brief Method __GetRandomizedMultiplayerAvatarsData, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -164,30 +164,30 @@ public:
 
   constexpr void __cordl_internal_set_avatarDidChangeEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x3515074, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x350887c, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::BeatSaber::AvatarCore::AvatarSystemIdentifier identifier, bool isFallbackSystem, bool selectableByUser, int32_t selectionSortOrder,
                     ::System::Collections::Generic::IReadOnlyCollection_1<uint32_t>* supportedOptionalAvatarDataTypes);
 
   /// [CompilerGenerated]
-  /// @brief Method add_avatarDidChangeEvent, addr 0x351508c, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method add_avatarDidChangeEvent, addr 0x3508894, size 0xac, virtual true, abstract: false, final true
   inline void add_avatarDidChangeEvent(::System::Action* value);
 
   /// @brief Method get_avatarCreated, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::System::Threading::Tasks::Task_1<bool>* get_avatarCreated();
 
-  /// @brief Method get_isFallbackSystem, addr 0x35151f8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_isFallbackSystem, addr 0x3508a00, size 0x8, virtual true, abstract: false, final true
   inline bool get_isFallbackSystem();
 
-  /// @brief Method get_selectableByUser, addr 0x35151f0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_selectableByUser, addr 0x35089f8, size 0x8, virtual true, abstract: false, final true
   inline bool get_selectableByUser();
 
-  /// @brief Method get_selectionSortOrder, addr 0x3515200, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_selectionSortOrder, addr 0x3508a08, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_selectionSortOrder();
 
-  /// @brief Method get_supportedOptionalAvatarDataTypes, addr 0x3515208, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_supportedOptionalAvatarDataTypes, addr 0x3508a10, size 0x8, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IReadOnlyCollection_1<uint32_t>* get_supportedOptionalAvatarDataTypes();
 
-  /// @brief Method get_typeIdentifier, addr 0x35151e4, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method get_typeIdentifier, addr 0x35089ec, size 0xc, virtual true, abstract: false, final true
   inline ::BeatSaber::AvatarCore::AvatarSystemIdentifier get_typeIdentifier();
 
   /// @brief Convert to "::BeatSaber::AvatarCore::IAvatarSystem"
@@ -197,7 +197,7 @@ public:
   constexpr ::BeatSaber::AvatarCore::IAvatarSystemMetadata* i___BeatSaber__AvatarCore__IAvatarSystemMetadata() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_avatarDidChangeEvent, addr 0x3515138, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method remove_avatarDidChangeEvent, addr 0x3508940, size 0xac, virtual true, abstract: false, final true
   inline void remove_avatarDidChangeEvent(::System::Action* value);
 
 protected:
@@ -215,7 +215,7 @@ public:
   AvatarSystem(AvatarSystem const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22426 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22342 };
 
   /// [CompilerGenerated]
   /// @brief Field avatarDidChangeEvent, offset: 0x10, size: 0x8, def value: None

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "AddressablesInternalBridge/Runtime/Extensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Extensions)
 namespace AddressablesInternalBridge::Runtime {
@@ -100,13 +100,13 @@ public:
 
   static inline ::AddressablesInternalBridge::Runtime::Extensions___c* New_ctor();
 
-  /// @brief Method <GetUpdateableCatalogLocationDatas>b__1_0, addr 0x68b0834, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <GetUpdateableCatalogLocationDatas>b__1_0, addr 0x6897aac, size 0x14, virtual false, abstract: false, final false
   inline bool _GetUpdateableCatalogLocationDatas_b__1_0(::UnityEngine::AddressableAssets::ResourceLocatorInfo* locatorInfo);
 
-  /// @brief Method <GetUpdateableCatalogLocationDatas>b__1_1, addr 0x68b09f4, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method <GetUpdateableCatalogLocationDatas>b__1_1, addr 0x6897c6c, size 0xec, virtual false, abstract: false, final false
   inline ::AddressablesInternalBridge::Runtime::CatalogLocationData* _GetUpdateableCatalogLocationDatas_b__1_1(::UnityEngine::AddressableAssets::ResourceLocatorInfo* locatorInfo);
 
-  /// @brief Method .ctor, addr 0x68b0830, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6897aa8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::AddressablesInternalBridge::Runtime::Extensions___c* getStaticF___9();
@@ -136,7 +136,7 @@ public:
   Extensions___c(Extensions___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20096 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20094 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -157,7 +157,7 @@ public:
 
   static inline ::AddressablesInternalBridge::Runtime::Extensions___c__DisplayClass2_0* New_ctor();
 
-  /// @brief Method <WaitForUnloadingAssetBundlesAsync>b__0, addr 0x68b0c04, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method <WaitForUnloadingAssetBundlesAsync>b__0, addr 0x6897e7c, size 0x58, virtual false, abstract: false, final false
   inline void _WaitForUnloadingAssetBundlesAsync_b__0(::UnityEngine::AsyncOperation* _);
 
   constexpr ::System::Threading::Tasks::TaskCompletionSource_1<bool>* const& __cordl_internal_get_taskSource() const;
@@ -166,7 +166,7 @@ public:
 
   constexpr void __cordl_internal_set_taskSource(::System::Threading::Tasks::TaskCompletionSource_1<bool>* value);
 
-  /// @brief Method .ctor, addr 0x68aff34, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68971ac, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -184,7 +184,7 @@ public:
   Extensions___c__DisplayClass2_0(Extensions___c__DisplayClass2_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20097 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20095 };
 
   /// @brief Field taskSource, offset: 0x10, size: 0x8, def value: None
   ::System::Threading::Tasks::TaskCompletionSource_1<bool>* ___taskSource;
@@ -218,11 +218,11 @@ public:
 
   static inline ::AddressablesInternalBridge::Runtime::Extensions___c__DisplayClass4_0* New_ctor();
 
-  /// @brief Method <LoadCachedContentCatalogOrNull>b__1, addr 0x68b0e08, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method <LoadCachedContentCatalogOrNull>b__1, addr 0x6898080, size 0x40, virtual false, abstract: false, final false
   inline ::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle_1<::UnityEngine::AddressableAssets::ResourceLocators::IResourceLocator*>
   _LoadCachedContentCatalogOrNull_b__1(::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle _);
 
-  /// @brief Method <LoadCachedContentCatalogOrNull>g__LoadCatalog|0, addr 0x68b05f4, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method <LoadCachedContentCatalogOrNull>g__LoadCatalog|0, addr 0x689786c, size 0x40, virtual false, abstract: false, final false
   inline ::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle_1<::UnityEngine::AddressableAssets::ResourceLocators::IResourceLocator*>
   _LoadCachedContentCatalogOrNull_g__LoadCatalog_0();
 
@@ -244,7 +244,7 @@ public:
 
   constexpr void __cordl_internal_set_remoteHashLocation(::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation* value);
 
-  /// @brief Method .ctor, addr 0x68b0508, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6897780, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -262,7 +262,7 @@ public:
   Extensions___c__DisplayClass4_0(Extensions___c__DisplayClass4_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20098 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20096 };
 
   /// @brief Field addressables, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::AddressableAssets::AddressablesImpl* ___addressables;
@@ -298,20 +298,20 @@ public:
 
   using __c__DisplayClass4_0 = ::AddressablesInternalBridge::Runtime::Extensions___c__DisplayClass4_0;
 
-  /// @brief Method GetCatalogLocationData, addr 0x68af668, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method GetCatalogLocationData, addr 0x68968e0, size 0xb8, virtual false, abstract: false, final false
   static inline ::AddressablesInternalBridge::Runtime::CatalogLocationData* GetCatalogLocationData(::StringW locatorId);
 
-  /// @brief Method GetUpdateableCatalogLocationDatas, addr 0x68af964, size 0x1fc, virtual false, abstract: false, final false
+  /// @brief Method GetUpdateableCatalogLocationDatas, addr 0x6896bdc, size 0x1fc, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::IEnumerable_1<::AddressablesInternalBridge::Runtime::CatalogLocationData*>* GetUpdateableCatalogLocationDatas();
 
-  /// @brief Method LoadCachedContentCatalogOrNull, addr 0x68aff9c, size 0x56c, virtual false, abstract: false, final false
+  /// @brief Method LoadCachedContentCatalogOrNull, addr 0x6897214, size 0x56c, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle_1<::UnityEngine::AddressableAssets::ResourceLocators::IResourceLocator*>>
   LoadCachedContentCatalogOrNull(::StringW catalogPath);
 
-  /// @brief Method SetCatalogRequestsTimeout, addr 0x68aff38, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method SetCatalogRequestsTimeout, addr 0x68971b0, size 0x64, virtual false, abstract: false, final false
   static inline void SetCatalogRequestsTimeout(int32_t timeoutInSeconds);
 
-  /// @brief Method WaitForUnloadingAssetBundlesAsync, addr 0x68afb60, size 0x3d4, virtual false, abstract: false, final false
+  /// @brief Method WaitForUnloadingAssetBundlesAsync, addr 0x6896dd8, size 0x3d4, virtual false, abstract: false, final false
   static inline ::System::Threading::Tasks::Task* WaitForUnloadingAssetBundlesAsync();
 
 protected:
@@ -329,7 +329,7 @@ public:
   Extensions(Extensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20099 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20097 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

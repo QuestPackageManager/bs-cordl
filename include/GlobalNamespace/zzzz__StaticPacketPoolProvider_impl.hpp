@@ -12,7 +12,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::System::Type*, ::by_ref<::GlobalNamespace::IPacketPool*>)>(&::GlobalNamespace::StaticPacketPoolProvider::TryGetPacketPool)> {
   constexpr static std::size_t size = 0x98;
-  constexpr static std::size_t addrs = 0x35e31a8;
+  constexpr static std::size_t addrs = 0x35cd9c0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -35,7 +35,7 @@ template <typename T>
 inline ::GlobalNamespace::PacketPool_1<T>* GlobalNamespace::StaticPacketPoolProvider::GetPacketPool() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::StaticPacketPoolProvider*>(), { "GetPacketPool", { ::i2c::class_of<T>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::GlobalNamespace::PacketPool_1<T>*>(nullptr, ___internal_method);
 }
 inline bool GlobalNamespace::StaticPacketPoolProvider::TryGetPacketPool(::System::Type* t, ::by_ref<::GlobalNamespace::IPacketPool*> pool) {

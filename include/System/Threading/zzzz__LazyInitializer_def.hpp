@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Threading/LazyInitializer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -61,7 +61,7 @@ public:
     requires(::cordl_internals::reference_type_constraint<T>)
   static inline T EnsureInitializedCore(::by_ref<T> target, ::System::Func_1<T>* valueFactory);
 
-  /// @brief Method EnsureLockInitialized, addr 0x60ff404, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method EnsureLockInitialized, addr 0x60e6670, size 0x74, virtual false, abstract: false, final false
   static inline ::System::Object* EnsureLockInitialized(::by_ref<::System::Object*> syncLock);
 
 protected:

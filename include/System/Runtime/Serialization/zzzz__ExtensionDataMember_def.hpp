@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/ExtensionDataMember.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ExtensionDataMember)
 namespace System::Runtime::Serialization {
@@ -70,31 +70,31 @@ public:
 
   constexpr void __cordl_internal_set_value(::System::Runtime::Serialization::IDataNode* value);
 
-  /// @brief Method .ctor, addr 0x65b37c0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x659aa38, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_MemberIndex, addr 0x65b37b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MemberIndex, addr 0x659aa28, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_MemberIndex();
 
-  /// @brief Method get_Name, addr 0x65b3780, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x659a9f8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_Namespace, addr 0x65b3790, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Namespace, addr 0x659aa08, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Namespace();
 
-  /// @brief Method get_Value, addr 0x65b37a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x659aa18, size 0x8, virtual false, abstract: false, final false
   inline ::System::Runtime::Serialization::IDataNode* get_Value();
 
-  /// @brief Method set_MemberIndex, addr 0x65b37b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_MemberIndex, addr 0x659aa30, size 0x8, virtual false, abstract: false, final false
   inline void set_MemberIndex(int32_t value);
 
-  /// @brief Method set_Name, addr 0x65b3788, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Name, addr 0x659aa00, size 0x8, virtual false, abstract: false, final false
   inline void set_Name(::StringW value);
 
-  /// @brief Method set_Namespace, addr 0x65b3798, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Namespace, addr 0x659aa10, size 0x8, virtual false, abstract: false, final false
   inline void set_Namespace(::StringW value);
 
-  /// @brief Method set_Value, addr 0x65b37a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Value, addr 0x659aa20, size 0x8, virtual false, abstract: false, final false
   inline void set_Value(::System::Runtime::Serialization::IDataNode* value);
 
 protected:
@@ -112,7 +112,7 @@ public:
   ExtensionDataMember(ExtensionDataMember const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16453 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16451 };
 
   /// @brief Field name, offset: 0x10, size: 0x8, def value: None
   ::StringW ___name;

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/URPHelpURLAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__CoreRPHelpURLAttribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(URPHelpURLAttribute)
 // Forward declare root types
 namespace UnityEngine::Rendering::Universal {
@@ -23,7 +23,7 @@ public:
   // Declarations
   static inline ::UnityEngine::Rendering::Universal::URPHelpURLAttribute* New_ctor(::StringW pageName, ::StringW pageHash);
 
-  /// @brief Method .ctor, addr 0x6cf3258, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cda4d0, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::StringW pageName, ::StringW pageHash);
 
 protected:
@@ -41,7 +41,7 @@ public:
   URPHelpURLAttribute(URPHelpURLAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12994 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12992 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

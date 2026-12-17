@@ -7,7 +7,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Globalization::HebrewNumberParsingContext::*)(int32_t)>(&::System::Globalization::HebrewNumberParsingContext::_ctor)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6011c94;
+  constexpr static std::size_t addrs = 0x5ff8f00;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

@@ -116,7 +116,7 @@ template <typename TData>
 inline TData UnityEngine::Rendering::DebugDisplaySettings_1<T>::Add(TData newData) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::DebugDisplaySettings_1<T>*>(), { "Add", { ::i2c::class_of<TData>() }, { ::i2c::type_of<TData>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TData>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TData>() }));
   return ::cordl_internals::RunMethodRethrow<TData>(this, ___internal_method, newData);
 }
 template <typename T>

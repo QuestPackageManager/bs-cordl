@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/TextSelectingUtilities.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__TextEditor_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(TextSelectingUtilities)
@@ -120,7 +120,7 @@ public:
   static ::UnityEngine::TextSelectingUtilities_CharacterType const WhiteSpace;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20237 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20235 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -175,7 +175,7 @@ public:
   static ::UnityEngine::TextSelectingUtilities_Direction const Forward;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20238 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20236 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -279,187 +279,187 @@ public:
   /// @brief Field textHandle, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_textHandle, put = __cordl_internal_set_textHandle)) ::UnityEngine::TextCore::Text::TextHandle* textHandle;
 
-  /// @brief Method ClampTextIndex, addr 0x6ff1e20, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method ClampTextIndex, addr 0x6fd90a4, size 0x24, virtual false, abstract: false, final false
   inline int32_t ClampTextIndex(int32_t index);
 
-  /// @brief Method ClassifyChar, addr 0x6ff54dc, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method ClassifyChar, addr 0x6fdc760, size 0xe0, virtual false, abstract: false, final false
   inline ::UnityEngine::TextSelectingUtilities_CharacterType ClassifyChar(int32_t index);
 
-  /// @brief Method ClearCursorPos, addr 0x6ff32b0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method ClearCursorPos, addr 0x6fda534, size 0x10, virtual false, abstract: false, final false
   inline void ClearCursorPos();
 
-  /// @brief Method Copy, addr 0x6ff3168, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method Copy, addr 0x6fda3ec, size 0x94, virtual false, abstract: false, final false
   inline void Copy();
 
-  /// @brief Method DblClickSnap, addr 0x6ff4ed4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method DblClickSnap, addr 0x6fdc158, size 0x8, virtual false, abstract: false, final false
   inline void DblClickSnap(::UnityEngine::TextEditor_DblClickSnapping snapping);
 
-  /// @brief Method ExpandSelectGraphicalLineEnd, addr 0x6ff2c84, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method ExpandSelectGraphicalLineEnd, addr 0x6fd9f08, size 0xf8, virtual false, abstract: false, final false
   inline void ExpandSelectGraphicalLineEnd();
 
-  /// @brief Method ExpandSelectGraphicalLineStart, addr 0x6ff2b8c, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method ExpandSelectGraphicalLineStart, addr 0x6fd9e10, size 0xf8, virtual false, abstract: false, final false
   inline void ExpandSelectGraphicalLineStart();
 
-  /// @brief Method FindEndOfClassification, addr 0x6ff3b5c, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method FindEndOfClassification, addr 0x6fdade0, size 0x14c, virtual false, abstract: false, final false
   inline int32_t FindEndOfClassification(int32_t p, ::UnityEngine::TextSelectingUtilities_Direction dir);
 
-  /// @brief Method FindEndOfPreviousWord, addr 0x6ff35cc, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method FindEndOfPreviousWord, addr 0x6fda850, size 0x114, virtual false, abstract: false, final false
   inline int32_t FindEndOfPreviousWord(int32_t p);
 
-  /// @brief Method FindNextSeperator, addr 0x6ff4bbc, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method FindNextSeperator, addr 0x6fdbe40, size 0x84, virtual false, abstract: false, final false
   inline int32_t FindNextSeperator(int32_t startPos);
 
-  /// @brief Method FindPrevSeperator, addr 0x6ff4db8, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method FindPrevSeperator, addr 0x6fdc03c, size 0x9c, virtual false, abstract: false, final false
   inline int32_t FindPrevSeperator(int32_t startPos);
 
-  /// @brief Method FindStartOfNextWord, addr 0x6ff33cc, size 0x200, virtual false, abstract: false, final false
+  /// @brief Method FindStartOfNextWord, addr 0x6fda650, size 0x200, virtual false, abstract: false, final false
   inline int32_t FindStartOfNextWord(int32_t p);
 
-  /// @brief Method GetGraphicalLineEnd, addr 0x6ff3910, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method GetGraphicalLineEnd, addr 0x6fdab94, size 0x18, virtual false, abstract: false, final false
   inline int32_t GetGraphicalLineEnd(int32_t p);
 
-  /// @brief Method GetGraphicalLineStart, addr 0x6ff38f8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method GetGraphicalLineStart, addr 0x6fdab7c, size 0x18, virtual false, abstract: false, final false
   inline int32_t GetGraphicalLineStart(int32_t p);
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.UIElementsModule" })]
-  /// @brief Method HandleKeyEvent, addr 0x6ff1ffc, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method HandleKeyEvent, addr 0x6fd9280, size 0xe4, virtual false, abstract: false, final false
   inline bool HandleKeyEvent(::UnityEngine::KeyCode key, ::UnityEngine::EventModifiers modifiers);
 
-  /// @brief Method IndexOfEndOfLine, addr 0x6ff3928, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method IndexOfEndOfLine, addr 0x6fdabac, size 0x40, virtual false, abstract: false, final false
   inline int32_t IndexOfEndOfLine(int32_t startIndex);
 
-  /// @brief Method MouseDragSelectsWholeWords, addr 0x6ff4e54, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method MouseDragSelectsWholeWords, addr 0x6fdc0d8, size 0x80, virtual false, abstract: false, final false
   inline void MouseDragSelectsWholeWords(bool on);
 
-  /// @brief Method MoveCursorToPosition_Internal, addr 0x6ff4edc, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method MoveCursorToPosition_Internal, addr 0x6fdc160, size 0x98, virtual false, abstract: false, final false
   inline void MoveCursorToPosition_Internal(::UnityEngine::Vector2 cursorPosition, bool shift);
 
-  /// @brief Method MoveDown, addr 0x6ff4134, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method MoveDown, addr 0x6fdb3b8, size 0x124, virtual false, abstract: false, final false
   inline void MoveDown();
 
-  /// @brief Method MoveGraphicalLineEnd, addr 0x6ff46bc, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method MoveGraphicalLineEnd, addr 0x6fdb940, size 0xbc, virtual false, abstract: false, final false
   inline void MoveGraphicalLineEnd();
 
-  /// @brief Method MoveGraphicalLineStart, addr 0x6ff4600, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method MoveGraphicalLineStart, addr 0x6fdb884, size 0xbc, virtual false, abstract: false, final false
   inline void MoveGraphicalLineStart();
 
-  /// @brief Method MoveLeft, addr 0x6ff3f30, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method MoveLeft, addr 0x6fdb1b4, size 0xec, virtual false, abstract: false, final false
   inline void MoveLeft();
 
-  /// @brief Method MoveLineEnd, addr 0x6ff441c, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method MoveLineEnd, addr 0x6fdb6a0, size 0x1e4, virtual false, abstract: false, final false
   inline void MoveLineEnd();
 
-  /// @brief Method MoveLineStart, addr 0x6ff4258, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method MoveLineStart, addr 0x6fdb4dc, size 0x1c4, virtual false, abstract: false, final false
   inline void MoveLineStart();
 
-  /// @brief Method MoveParagraphBackward, addr 0x6ff49e4, size 0x1d8, virtual false, abstract: false, final false
+  /// @brief Method MoveParagraphBackward, addr 0x6fdbc68, size 0x1d8, virtual false, abstract: false, final false
   inline void MoveParagraphBackward();
 
-  /// @brief Method MoveParagraphForward, addr 0x6ff484c, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method MoveParagraphForward, addr 0x6fdbad0, size 0x198, virtual false, abstract: false, final false
   inline void MoveParagraphForward();
 
-  /// @brief Method MoveRight, addr 0x6ff3e3c, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method MoveRight, addr 0x6fdb0c0, size 0xf4, virtual false, abstract: false, final false
   inline void MoveRight();
 
-  /// @brief Method MoveTextEnd, addr 0x6ff47d4, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method MoveTextEnd, addr 0x6fdba58, size 0x78, virtual false, abstract: false, final false
   inline void MoveTextEnd();
 
-  /// @brief Method MoveTextStart, addr 0x6ff4778, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method MoveTextStart, addr 0x6fdb9fc, size 0x5c, virtual false, abstract: false, final false
   inline void MoveTextStart();
 
-  /// @brief Method MoveToEndOfPreviousWord, addr 0x6ff4cfc, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method MoveToEndOfPreviousWord, addr 0x6fdbf80, size 0xbc, virtual false, abstract: false, final false
   inline void MoveToEndOfPreviousWord();
 
-  /// @brief Method MoveToStartOfNextWord, addr 0x6ff4c40, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method MoveToStartOfNextWord, addr 0x6fdbec4, size 0xbc, virtual false, abstract: false, final false
   inline void MoveToStartOfNextWord();
 
-  /// @brief Method MoveUp, addr 0x6ff401c, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method MoveUp, addr 0x6fdb2a0, size 0x118, virtual false, abstract: false, final false
   inline void MoveUp();
 
-  /// @brief Method MoveWordLeft, addr 0x6ff37ec, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method MoveWordLeft, addr 0x6fdaa70, size 0x10c, virtual false, abstract: false, final false
   inline void MoveWordLeft();
 
-  /// @brief Method MoveWordRight, addr 0x6ff36e0, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method MoveWordRight, addr 0x6fda964, size 0x10c, virtual false, abstract: false, final false
   inline void MoveWordRight();
 
   static inline ::UnityEngine::TextSelectingUtilities* New_ctor(::UnityEngine::TextCore::Text::TextHandle* textHandle);
 
-  /// @brief Method NextCodePointIndex, addr 0x6ff3368, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method NextCodePointIndex, addr 0x6fda5ec, size 0x64, virtual false, abstract: false, final false
   inline int32_t NextCodePointIndex(int32_t index);
 
-  /// @brief Method OnFocus, addr 0x6ff32c0, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method OnFocus, addr 0x6fda544, size 0x48, virtual false, abstract: false, final false
   inline void OnFocus(bool selectAll);
 
-  /// @brief Method PerformOperation, addr 0x6ff2310, size 0x204, virtual false, abstract: false, final false
+  /// @brief Method PerformOperation, addr 0x6fd9594, size 0x204, virtual false, abstract: false, final false
   inline bool PerformOperation(::UnityEngine::TextSelectOp operation);
 
-  /// @brief Method PreviousCodePointIndex, addr 0x6ff3308, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method PreviousCodePointIndex, addr 0x6fda58c, size 0x60, virtual false, abstract: false, final false
   inline int32_t PreviousCodePointIndex(int32_t index);
 
-  /// @brief Method SelectAll, addr 0x6ff31fc, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method SelectAll, addr 0x6fda480, size 0x6c, virtual false, abstract: false, final false
   inline void SelectAll();
 
-  /// @brief Method SelectCurrentParagraph, addr 0x6ff3ca8, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method SelectCurrentParagraph, addr 0x6fdaf2c, size 0x194, virtual false, abstract: false, final false
   inline void SelectCurrentParagraph();
 
-  /// @brief Method SelectCurrentWord, addr 0x6ff3968, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method SelectCurrentWord, addr 0x6fdabec, size 0x1f4, virtual false, abstract: false, final false
   inline void SelectCurrentWord();
 
-  /// @brief Method SelectDown, addr 0x6ff274c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method SelectDown, addr 0x6fd99d0, size 0x68, virtual false, abstract: false, final false
   inline void SelectDown();
 
-  /// @brief Method SelectGraphicalLineEnd, addr 0x6ff3100, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method SelectGraphicalLineEnd, addr 0x6fda384, size 0x68, virtual false, abstract: false, final false
   inline void SelectGraphicalLineEnd();
 
-  /// @brief Method SelectGraphicalLineStart, addr 0x6ff3098, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method SelectGraphicalLineStart, addr 0x6fda31c, size 0x68, virtual false, abstract: false, final false
   inline void SelectGraphicalLineStart();
 
-  /// @brief Method SelectLeft, addr 0x6ff2514, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method SelectLeft, addr 0x6fd9798, size 0xe8, virtual false, abstract: false, final false
   inline void SelectLeft();
 
-  /// @brief Method SelectNone, addr 0x6ff3268, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method SelectNone, addr 0x6fda4ec, size 0x48, virtual false, abstract: false, final false
   inline void SelectNone();
 
-  /// @brief Method SelectParagraphBackward, addr 0x6ff2eec, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method SelectParagraphBackward, addr 0x6fda170, size 0x1ac, virtual false, abstract: false, final false
   inline void SelectParagraphBackward();
 
-  /// @brief Method SelectParagraphForward, addr 0x6ff2d7c, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method SelectParagraphForward, addr 0x6fda000, size 0x170, virtual false, abstract: false, final false
   inline void SelectParagraphForward();
 
-  /// @brief Method SelectRight, addr 0x6ff25fc, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method SelectRight, addr 0x6fd9880, size 0xe8, virtual false, abstract: false, final false
   inline void SelectRight();
 
-  /// @brief Method SelectTextEnd, addr 0x6ff2b4c, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method SelectTextEnd, addr 0x6fd9dd0, size 0x40, virtual false, abstract: false, final false
   inline void SelectTextEnd();
 
-  /// @brief Method SelectTextStart, addr 0x6ff2b24, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method SelectTextStart, addr 0x6fd9da8, size 0x28, virtual false, abstract: false, final false
   inline void SelectTextStart();
 
-  /// @brief Method SelectToEndOfPreviousWord, addr 0x6ff2a74, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method SelectToEndOfPreviousWord, addr 0x6fd9cf8, size 0x58, virtual false, abstract: false, final false
   inline void SelectToEndOfPreviousWord();
 
-  /// @brief Method SelectToPosition, addr 0x6ff4f74, size 0x568, virtual false, abstract: false, final false
+  /// @brief Method SelectToPosition, addr 0x6fdc1f8, size 0x568, virtual false, abstract: false, final false
   inline void SelectToPosition(::UnityEngine::Vector2 cursorPosition);
 
-  /// @brief Method SelectToStartOfNextWord, addr 0x6ff2acc, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method SelectToStartOfNextWord, addr 0x6fd9d50, size 0x58, virtual false, abstract: false, final false
   inline void SelectToStartOfNextWord();
 
-  /// @brief Method SelectUp, addr 0x6ff26e4, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method SelectUp, addr 0x6fd9968, size 0x68, virtual false, abstract: false, final false
   inline void SelectUp();
 
-  /// @brief Method SelectWordLeft, addr 0x6ff2914, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method SelectWordLeft, addr 0x6fd9b98, size 0x160, virtual false, abstract: false, final false
   inline void SelectWordLeft();
 
-  /// @brief Method SelectWordRight, addr 0x6ff27b4, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method SelectWordRight, addr 0x6fd9a38, size 0x160, virtual false, abstract: false, final false
   inline void SelectWordRight();
 
-  /// @brief Method SetCursorIndexWithoutNotify, addr 0x6ff1e9c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetCursorIndexWithoutNotify, addr 0x6fd9120, size 0x8, virtual false, abstract: false, final false
   inline void SetCursorIndexWithoutNotify(int32_t index);
 
-  /// @brief Method SetSelectIndexWithoutNotify, addr 0x6ff1ed0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetSelectIndexWithoutNotify, addr 0x6fd9154, size 0x8, virtual false, abstract: false, final false
   inline void SetSelectIndexWithoutNotify(int32_t index);
 
-  /// @brief Method TextSelectOpFromEnum, addr 0x6ff20e0, size 0x230, virtual false, abstract: false, final false
+  /// @brief Method TextSelectOpFromEnum, addr 0x6fd9364, size 0x230, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<::UnityEngine::TextSelectOp> TextSelectOpFromEnum(::UnityEngine::KeyCode key, ::UnityEngine::EventModifiers modifiers, bool IsMacOsFamily);
 
   constexpr ::System::Action* const& __cordl_internal_get_OnCursorIndexChange() const;
@@ -546,7 +546,7 @@ public:
 
   constexpr void __cordl_internal_set_textHandle(::UnityEngine::TextCore::Text::TextHandle* value);
 
-  /// @brief Method .ctor, addr 0x6ff166c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fd88f0, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::TextCore::Text::TextHandle* textHandle);
 
   static inline ::System::Collections::Generic::List_1<::System::ValueTuple_2<::UnityEngine::TextEditingUtilities_KeyEvent, ::UnityEngine::TextSelectOp>>* getStaticF_s_GlobalKeyMappings();
@@ -555,31 +555,31 @@ public:
 
   static inline ::System::Collections::Generic::List_1<::System::ValueTuple_2<::UnityEngine::TextEditingUtilities_KeyEvent, ::UnityEngine::TextSelectOp>>* getStaticF_s_WindowsLinuxKeyMappings();
 
-  /// @brief Method get_characterCount, addr 0x6ff1d24, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method get_characterCount, addr 0x6fd8fa8, size 0xd4, virtual false, abstract: false, final false
   inline int32_t get_characterCount();
 
-  /// @brief Method get_cursorIndex, addr 0x6ff1c24, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method get_cursorIndex, addr 0x6fd8ea8, size 0x58, virtual false, abstract: false, final false
   inline int32_t get_cursorIndex();
 
-  /// @brief Method get_cursorIndexNoValidation, addr 0x6ff1be4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_cursorIndexNoValidation, addr 0x6fd8e68, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_cursorIndexNoValidation();
 
-  /// @brief Method get_hasSelection, addr 0x6ff1bf4, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method get_hasSelection, addr 0x6fd8e78, size 0x30, virtual false, abstract: false, final false
   inline bool get_hasSelection();
 
-  /// @brief Method get_m_CharacterCount, addr 0x6ff1d0c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_m_CharacterCount, addr 0x6fd8f90, size 0x18, virtual false, abstract: false, final false
   inline int32_t get_m_CharacterCount();
 
-  /// @brief Method get_m_TextElementInfos, addr 0x6ff1df8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_m_TextElementInfos, addr 0x6fd907c, size 0x28, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::TextCore::Text::TextElementInfo> get_m_TextElementInfos();
 
-  /// @brief Method get_revealCursor, addr 0x6ff1cd4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_revealCursor, addr 0x6fd8f58, size 0x8, virtual false, abstract: false, final false
   inline bool get_revealCursor();
 
-  /// @brief Method get_selectIndex, addr 0x6ff1c7c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method get_selectIndex, addr 0x6fd8f00, size 0x58, virtual false, abstract: false, final false
   inline int32_t get_selectIndex();
 
-  /// @brief Method get_selectedText, addr 0x6ff1f04, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method get_selectedText, addr 0x6fd9188, size 0xf8, virtual false, abstract: false, final false
   inline ::StringW get_selectedText();
 
   static inline void setStaticF_s_GlobalKeyMappings(::System::Collections::Generic::List_1<::System::ValueTuple_2<::UnityEngine::TextEditingUtilities_KeyEvent, ::UnityEngine::TextSelectOp>>* value);
@@ -589,19 +589,19 @@ public:
   static inline void
   setStaticF_s_WindowsLinuxKeyMappings(::System::Collections::Generic::List_1<::System::ValueTuple_2<::UnityEngine::TextEditingUtilities_KeyEvent, ::UnityEngine::TextSelectOp>>* value);
 
-  /// @brief Method set_cursorIndex, addr 0x6ff1e44, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method set_cursorIndex, addr 0x6fd90c8, size 0x2c, virtual false, abstract: false, final false
   inline void set_cursorIndex(int32_t value);
 
-  /// @brief Method set_cursorIndexNoValidation, addr 0x6ff1e70, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method set_cursorIndexNoValidation, addr 0x6fd90f4, size 0x2c, virtual false, abstract: false, final false
   inline void set_cursorIndexNoValidation(int32_t value);
 
-  /// @brief Method set_revealCursor, addr 0x6ff1cdc, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method set_revealCursor, addr 0x6fd8f60, size 0x30, virtual false, abstract: false, final false
   inline void set_revealCursor(bool value);
 
-  /// @brief Method set_selectIndex, addr 0x6ff1ea4, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method set_selectIndex, addr 0x6fd9128, size 0x2c, virtual false, abstract: false, final false
   inline void set_selectIndex(int32_t value);
 
-  /// @brief Method set_selectIndexNoValidation, addr 0x6ff1ed8, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method set_selectIndexNoValidation, addr 0x6fd915c, size 0x2c, virtual false, abstract: false, final false
   inline void set_selectIndexNoValidation(int32_t value);
 
 protected:
@@ -619,7 +619,7 @@ public:
   TextSelectingUtilities(TextSelectingUtilities const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20239 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20237 };
 
   /// @brief Field kMoveDownHeight offset 0xffffffff size 0x4
   static constexpr int32_t kMoveDownHeight{ static_cast<int32_t>(0x5) };

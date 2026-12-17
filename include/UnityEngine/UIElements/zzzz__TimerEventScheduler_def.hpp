@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/TimerEventScheduler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -63,19 +63,19 @@ public:
 
   static inline ::UnityEngine::UIElements::TimerEventScheduler* New_ctor(::UnityEngine::UIElements::BaseVisualElementPanel* p);
 
-  /// @brief Method PrivateUnSchedule, addr 0x72b73a0, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method PrivateUnSchedule, addr 0x729e624, size 0xcc, virtual false, abstract: false, final false
   inline bool PrivateUnSchedule(::UnityEngine::UIElements::ScheduledItem* sItem);
 
-  /// @brief Method RemovedScheduledItemAt, addr 0x72b7160, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method RemovedScheduledItemAt, addr 0x729e3e4, size 0x88, virtual false, abstract: false, final false
   inline bool RemovedScheduledItemAt(int32_t index);
 
-  /// @brief Method Schedule, addr 0x72b6f94, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method Schedule, addr 0x729e218, size 0x1cc, virtual false, abstract: false, final false
   inline void Schedule(::UnityEngine::UIElements::ScheduledItem* item);
 
-  /// @brief Method Unschedule, addr 0x72b71e8, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method Unschedule, addr 0x729e46c, size 0x1b8, virtual false, abstract: false, final false
   inline void Unschedule(::UnityEngine::UIElements::ScheduledItem* item);
 
-  /// @brief Method UpdateScheduledEvents, addr 0x72ac568, size 0x37c, virtual false, abstract: false, final false
+  /// @brief Method UpdateScheduledEvents, addr 0x72937ec, size 0x37c, virtual false, abstract: false, final false
   inline void UpdateScheduledEvents();
 
   constexpr bool const& __cordl_internal_get_disableThrottling() const;
@@ -126,13 +126,13 @@ public:
 
   constexpr void __cordl_internal_set_panel(::UnityEngine::UIElements::BaseVisualElementPanel* value);
 
-  /// @brief Method .ctor, addr 0x72a979c, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7290a20, size 0xf0, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::BaseVisualElementPanel* p);
 
-  /// @brief Method get_FrameCount, addr 0x72b746c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FrameCount, addr 0x729e6f0, size 0x8, virtual false, abstract: false, final false
   inline int64_t get_FrameCount();
 
-  /// @brief Method set_FrameCount, addr 0x72b7474, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_FrameCount, addr 0x729e6f8, size 0x8, virtual false, abstract: false, final false
   inline void set_FrameCount(int64_t value);
 
 protected:

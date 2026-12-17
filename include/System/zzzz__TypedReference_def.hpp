@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/TypedReference.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
 #include "System/zzzz__RuntimeTypeHandle_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(TypedReference)
@@ -41,24 +41,24 @@ public:
   // Declarations
   __declspec(property(get = get_IsNull)) bool IsNull;
 
-  /// @brief Method Equals, addr 0x60e0ecc, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x60c8138, size 0x50, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* o);
 
-  /// @brief Method GetHashCode, addr 0x60e0e74, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x60c80e0, size 0x58, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method InternalMakeTypedReference, addr 0x60e0e70, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method InternalMakeTypedReference, addr 0x60c80dc, size 0x4, virtual false, abstract: false, final false
   static inline void InternalMakeTypedReference(void* result, ::System::Object* target, ::ArrayW<::System::IntPtr> flds, ::System::RuntimeType* lastFieldType);
 
   /// [CLSCompliant(false)]
-  /// @brief Method MakeTypedReference, addr 0x60e0a4c, size 0x418, virtual false, abstract: false, final false
+  /// @brief Method MakeTypedReference, addr 0x60c7cb8, size 0x418, virtual false, abstract: false, final false
   static inline ::System::TypedReference MakeTypedReference(::System::Object* target, ::ArrayW<::System::Reflection::FieldInfo*> flds);
 
   /// [CLSCompliant(false)]
-  /// @brief Method SetTypedReference, addr 0x60e0f3c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method SetTypedReference, addr 0x60c81a8, size 0x4c, virtual false, abstract: false, final false
   static inline void SetTypedReference(::System::TypedReference target, ::System::Object* value);
 
-  /// @brief Method get_IsNull, addr 0x60e0f1c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_IsNull, addr 0x60c8188, size 0x20, virtual false, abstract: false, final false
   inline bool get_IsNull();
 
   // Ctor Parameters []

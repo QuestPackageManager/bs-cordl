@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/TriggerFloatFxGroupEffectManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__FloatFxGroup_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(TriggerFloatFxGroupEffectManager)
 namespace GlobalNamespace {
 class FloatFxGroup;
@@ -54,10 +54,10 @@ public:
 
   static inline ::GlobalNamespace::TriggerFloatFxGroupEffectManager___c* New_ctor();
 
-  /// @brief Method <Start>b__3_0, addr 0x5df0c40, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <Start>b__3_0, addr 0x5dd7db0, size 0x14, virtual false, abstract: false, final false
   inline bool _Start_b__3_0(::GlobalNamespace::FloatFxGroup* group);
 
-  /// @brief Method .ctor, addr 0x5df0c3c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dd7dac, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::TriggerFloatFxGroupEffectManager___c* getStaticF___9();
@@ -112,10 +112,10 @@ public:
 
   static inline ::GlobalNamespace::TriggerFloatFxGroupEffectManager* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5df0a40, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5dd7bb0, size 0x114, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x5df0558, size 0x4e8, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5dd76c8, size 0x4e8, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::Zenject::DiContainer* const& __cordl_internal_get__container() const;
@@ -136,7 +136,7 @@ public:
 
   constexpr void __cordl_internal_set__floatFxGroups(::ArrayW<::UnityW<::GlobalNamespace::FloatFxGroup>> value);
 
-  /// @brief Method .ctor, addr 0x5df0b70, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dd7ce0, size 0x78, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

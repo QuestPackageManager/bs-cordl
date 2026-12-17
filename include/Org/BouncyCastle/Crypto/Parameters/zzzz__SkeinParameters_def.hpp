@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Parameters/SkeinParameters.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SkeinParameters)
 namespace Org::BouncyCastle::Crypto::Parameters {
@@ -42,7 +42,7 @@ public:
   /// @brief Field parameters, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_parameters, put = __cordl_internal_set_parameters)) ::System::Collections::IDictionary* parameters;
 
-  /// @brief Method Build, addr 0x36c747c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Build, addr 0x36b1c94, size 0x54, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Parameters::SkeinParameters* Build();
 
   static inline ::Org::BouncyCastle::Crypto::Parameters::SkeinParameters_Builder* New_ctor();
@@ -51,25 +51,25 @@ public:
 
   static inline ::Org::BouncyCastle::Crypto::Parameters::SkeinParameters_Builder* New_ctor(::System::Collections::IDictionary* paramsMap);
 
-  /// @brief Method Set, addr 0x36c6fa0, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method Set, addr 0x36b17b8, size 0x16c, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Parameters::SkeinParameters_Builder* Set(int32_t type, ::ArrayW<uint8_t> value);
 
-  /// @brief Method SetKey, addr 0x36c710c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method SetKey, addr 0x36b1924, size 0xc, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Parameters::SkeinParameters_Builder* SetKey(::ArrayW<uint8_t> key);
 
-  /// @brief Method SetKeyIdentifier, addr 0x36c7464, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method SetKeyIdentifier, addr 0x36b1c7c, size 0xc, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Parameters::SkeinParameters_Builder* SetKeyIdentifier(::ArrayW<uint8_t> keyIdentifier);
 
-  /// @brief Method SetNonce, addr 0x36c7470, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method SetNonce, addr 0x36b1c88, size 0xc, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Parameters::SkeinParameters_Builder* SetNonce(::ArrayW<uint8_t> nonce);
 
-  /// @brief Method SetPersonalisation, addr 0x36c7124, size 0x334, virtual false, abstract: false, final false
+  /// @brief Method SetPersonalisation, addr 0x36b193c, size 0x334, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Parameters::SkeinParameters_Builder* SetPersonalisation(::System::DateTime date, ::StringW emailAddress, ::StringW distinguisher);
 
-  /// @brief Method SetPersonalisation, addr 0x36c7118, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method SetPersonalisation, addr 0x36b1930, size 0xc, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Parameters::SkeinParameters_Builder* SetPersonalisation(::ArrayW<uint8_t> personalisation);
 
-  /// @brief Method SetPublicKey, addr 0x36c7458, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method SetPublicKey, addr 0x36b1c70, size 0xc, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Parameters::SkeinParameters_Builder* SetPublicKey(::ArrayW<uint8_t> publicKey);
 
   constexpr ::System::Collections::IDictionary* const& __cordl_internal_get_parameters() const;
@@ -78,13 +78,13 @@ public:
 
   constexpr void __cordl_internal_set_parameters(::System::Collections::IDictionary* value);
 
-  /// @brief Method .ctor, addr 0x36c6848, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36b1060, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x36c6c1c, size 0x384, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36b1434, size 0x384, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::Parameters::SkeinParameters* parameters);
 
-  /// @brief Method .ctor, addr 0x36c68a8, size 0x374, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36b10c0, size 0x374, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::IDictionary* paramsMap);
 
 protected:
@@ -130,22 +130,22 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::ICipherParameters"
   constexpr operator ::Org::BouncyCastle::Crypto::ICipherParameters*() noexcept;
 
-  /// @brief Method GetKey, addr 0x36c6310, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method GetKey, addr 0x36b0b28, size 0x108, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetKey();
 
-  /// @brief Method GetKeyIdentifier, addr 0x36c6630, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method GetKeyIdentifier, addr 0x36b0e48, size 0x10c, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetKeyIdentifier();
 
-  /// @brief Method GetNonce, addr 0x36c673c, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method GetNonce, addr 0x36b0f54, size 0x10c, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetNonce();
 
-  /// @brief Method GetParameters, addr 0x36c6308, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetParameters, addr 0x36b0b20, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::IDictionary* GetParameters();
 
-  /// @brief Method GetPersonalisation, addr 0x36c6418, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method GetPersonalisation, addr 0x36b0c30, size 0x10c, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetPersonalisation();
 
-  /// @brief Method GetPublicKey, addr 0x36c6524, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method GetPublicKey, addr 0x36b0d3c, size 0x10c, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetPublicKey();
 
   static inline ::Org::BouncyCastle::Crypto::Parameters::SkeinParameters* New_ctor();
@@ -158,10 +158,10 @@ public:
 
   constexpr void __cordl_internal_set_parameters(::System::Collections::IDictionary* value);
 
-  /// @brief Method .ctor, addr 0x36c62a0, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36b0ab8, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x36c6300, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36b0b18, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::IDictionary* parameters);
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::ICipherParameters"

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/TabDragPreview.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__VisualElement_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(TabDragPreview)
 // Forward declare root types
 namespace UnityEngine::UIElements {
@@ -25,7 +25,7 @@ public:
 
   static inline ::UnityEngine::UIElements::TabDragPreview* New_ctor();
 
-  /// @brief Method .ctor, addr 0x724433c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x722b5c0, size 0xac, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::StringW getStaticF_ussClassName();

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Oculus/Platform/Application.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Application)
 namespace Oculus::Platform::Models {
@@ -36,22 +36,22 @@ namespace Oculus::Platform {
 class CORDL_TYPE Application : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method CancelAppDownload, addr 0x623b66c, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method CancelAppDownload, addr 0x62228d8, size 0x158, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::AppDownloadResult*>* CancelAppDownload();
 
-  /// @brief Method CheckAppDownloadProgress, addr 0x623b7c4, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method CheckAppDownloadProgress, addr 0x6222a30, size 0x158, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::AppDownloadProgressResult*>* CheckAppDownloadProgress();
 
-  /// @brief Method GetVersion, addr 0x623b91c, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method GetVersion, addr 0x6222b88, size 0x158, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::ApplicationVersion*>* GetVersion();
 
-  /// @brief Method InstallAppUpdateAndRelaunch, addr 0x623ba74, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method InstallAppUpdateAndRelaunch, addr 0x6222ce0, size 0x170, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::AppDownloadResult*>* InstallAppUpdateAndRelaunch(::Oculus::Platform::ApplicationOptions* deeplink_options);
 
-  /// @brief Method LaunchOtherApp, addr 0x623bbe4, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method LaunchOtherApp, addr 0x6222e50, size 0x178, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::StringW>* LaunchOtherApp(uint64_t appID, ::Oculus::Platform::ApplicationOptions* deeplink_options);
 
-  /// @brief Method StartAppDownload, addr 0x623bd5c, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method StartAppDownload, addr 0x6222fc8, size 0x158, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::AppDownloadResult*>* StartAppDownload();
 
 protected:
@@ -69,7 +69,7 @@ public:
   Application(Application const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18527 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18525 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

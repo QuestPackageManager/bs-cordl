@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Serialization/TypeMember.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TypeMember)
 namespace System {
@@ -33,18 +33,18 @@ public:
   /// @brief Field type, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_type, put = __cordl_internal_set_type)) ::System::Type* type;
 
-  /// @brief Method Equals, addr 0x6754070, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x673b2e8, size 0x80, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x67540f0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method Equals, addr 0x673b368, size 0x80, virtual false, abstract: false, final false
   static inline bool Equals(::System::Xml::Serialization::TypeMember* tm1, ::System::Xml::Serialization::TypeMember* tm2);
 
-  /// @brief Method GetHashCode, addr 0x6754028, size 0x48, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x673b2a0, size 0x48, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::System::Xml::Serialization::TypeMember* New_ctor(::System::Type* type, ::StringW member);
 
-  /// @brief Method ToString, addr 0x6754170, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x673b3e8, size 0x68, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::StringW const& __cordl_internal_get_member() const;
@@ -59,7 +59,7 @@ public:
 
   constexpr void __cordl_internal_set_type(::System::Type* value);
 
-  /// @brief Method .ctor, addr 0x6754020, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x673b298, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* type, ::StringW member);
 
 protected:
@@ -77,7 +77,7 @@ public:
   TypeMember(TypeMember const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11466 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11464 };
 
   /// @brief Field type, offset: 0x10, size: 0x8, def value: None
   ::System::Type* ___type;

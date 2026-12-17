@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/LightProbes.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Hash128_def.hpp"
 #include "UnityEngine/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -83,7 +83,7 @@ public:
   constexpr LightProbes_Hash128IntPair(::UnityEngine::Hash128 Hash, int32_t Value) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9734 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9732 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -153,126 +153,126 @@ public:
   __declspec(property(get = getStaticF_tetrahedralizationCompleted, put = setStaticF_tetrahedralizationCompleted)) ::System::Action* tetrahedralizationCompleted;
 
   /// [FreeFunction]
-  /// @brief Method AreLightProbesAllowed, addr 0x6f1b20c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method AreLightProbesAllowed, addr 0x6f02484, size 0x80, virtual false, abstract: false, final false
   static inline bool AreLightProbesAllowed(::UnityEngine::Renderer* renderer);
 
-  /// @brief Method AreLightProbesAllowed_Injected, addr 0x6f1b28c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method AreLightProbesAllowed_Injected, addr 0x6f02504, size 0x3c, virtual false, abstract: false, final false
   static inline bool AreLightProbesAllowed_Injected(::System::IntPtr renderer);
 
-  /// @brief Method CalculateInterpolatedLightAndOcclusionProbes, addr 0x6f1b2c8, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method CalculateInterpolatedLightAndOcclusionProbes, addr 0x6f02540, size 0x148, virtual false, abstract: false, final false
   static inline void CalculateInterpolatedLightAndOcclusionProbes(::ArrayW<::UnityEngine::Vector3> positions, ::ArrayW<::UnityEngine::Rendering::SphericalHarmonicsL2> lightProbes,
                                                                   ::ArrayW<::UnityEngine::Vector4> occlusionProbes);
 
-  /// @brief Method CalculateInterpolatedLightAndOcclusionProbes, addr 0x6f1b5cc, size 0x1d8, virtual false, abstract: false, final false
+  /// @brief Method CalculateInterpolatedLightAndOcclusionProbes, addr 0x6f02844, size 0x1d8, virtual false, abstract: false, final false
   static inline void CalculateInterpolatedLightAndOcclusionProbes(::System::Collections::Generic::List_1<::UnityEngine::Vector3>* positions,
                                                                   ::System::Collections::Generic::List_1<::UnityEngine::Rendering::SphericalHarmonicsL2>* lightProbes,
                                                                   ::System::Collections::Generic::List_1<::UnityEngine::Vector4>* occlusionProbes);
 
   /// [NativeName("CalculateInterpolatedLightAndOcclusionProbes")]
   /// [FreeFunction]
-  /// @brief Method CalculateInterpolatedLightAndOcclusionProbes_Internal, addr 0x6f1b410, size 0x1bc, virtual false, abstract: false, final false
+  /// @brief Method CalculateInterpolatedLightAndOcclusionProbes_Internal, addr 0x6f02688, size 0x1bc, virtual false, abstract: false, final false
   static inline void CalculateInterpolatedLightAndOcclusionProbes_Internal(::ArrayW<::UnityEngine::Vector3> positions, int32_t positionsCount,
                                                                            ::ArrayW<::UnityEngine::Rendering::SphericalHarmonicsL2> lightProbes, ::ArrayW<::UnityEngine::Vector4> occlusionProbes);
 
-  /// @brief Method CalculateInterpolatedLightAndOcclusionProbes_Internal_Injected, addr 0x6f1b7a4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method CalculateInterpolatedLightAndOcclusionProbes_Internal_Injected, addr 0x6f02a1c, size 0x5c, virtual false, abstract: false, final false
   static inline void CalculateInterpolatedLightAndOcclusionProbes_Internal_Injected(::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> positions, int32_t positionsCount,
                                                                                     ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> lightProbes,
                                                                                     ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> occlusionProbes);
 
   /// [FreeFunction]
   /// [NativeName("GetLightProbeCount")]
-  /// @brief Method GetCount, addr 0x6f1d834, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method GetCount, addr 0x6f04aac, size 0x28, virtual false, abstract: false, final false
   static inline int32_t GetCount();
 
   /// [FreeFunction]
   /// [NativeName("GetInstantiatedLightProbesForScene")]
-  /// @brief Method GetInstantiatedLightProbesForScene, addr 0x6f1b95c, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method GetInstantiatedLightProbesForScene, addr 0x6f02bd4, size 0x120, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::LightProbes> GetInstantiatedLightProbesForScene(::UnityEngine::SceneManagement::Scene scene);
 
-  /// @brief Method GetInstantiatedLightProbesForScene_Injected, addr 0x6f1ba7c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetInstantiatedLightProbesForScene_Injected, addr 0x6f02cf4, size 0x3c, virtual false, abstract: false, final false
   static inline ::System::IntPtr GetInstantiatedLightProbesForScene_Injected(::by_ref<::UnityEngine::SceneManagement::Scene const> scene);
 
   /// [Obsolete("Use GetInterpolatedProbe instead.", true)]
   /// [EditorBrowsable((System.ComponentModel.EditorBrowsableState)1)]
-  /// @brief Method GetInterpolatedLightProbe, addr 0x6f1d85c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetInterpolatedLightProbe, addr 0x6f04ad4, size 0x4, virtual false, abstract: false, final false
   inline void GetInterpolatedLightProbe(::UnityEngine::Vector3 position, ::UnityEngine::Renderer* renderer, ::ArrayW<float_t> coefficients);
 
   /// [FreeFunction]
-  /// @brief Method GetInterpolatedProbe, addr 0x6f1b110, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method GetInterpolatedProbe, addr 0x6f02388, size 0xa8, virtual false, abstract: false, final false
   static inline void GetInterpolatedProbe(::UnityEngine::Vector3 position, ::UnityEngine::Renderer* renderer, ::by_ref<::UnityEngine::Rendering::SphericalHarmonicsL2> probe);
 
-  /// @brief Method GetInterpolatedProbe_Injected, addr 0x6f1b1b8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method GetInterpolatedProbe_Injected, addr 0x6f02430, size 0x54, virtual false, abstract: false, final false
   static inline void GetInterpolatedProbe_Injected(::by_ref<::UnityEngine::Vector3 const> position, ::System::IntPtr renderer, ::by_ref<::UnityEngine::Rendering::SphericalHarmonicsL2> probe);
 
   /// [NativeName("GetLightProbePositionsSelf")]
   /// [FreeFunction(HasExplicitThis = true)]
-  /// @brief Method GetPositionsSelf, addr 0x6f1bda4, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method GetPositionsSelf, addr 0x6f0301c, size 0x160, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Vector3> GetPositionsSelf();
 
-  /// @brief Method GetPositionsSelf_Injected, addr 0x6f1bf04, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetPositionsSelf_Injected, addr 0x6f0317c, size 0x44, virtual false, abstract: false, final false
   static inline void GetPositionsSelf_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::BlittableArrayWrapper> ret);
 
   /// [FreeFunction]
   /// [NativeName("GetSharedLightProbesForScene")]
-  /// @brief Method GetSharedLightProbesForScene, addr 0x6f1b800, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method GetSharedLightProbesForScene, addr 0x6f02a78, size 0x120, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::LightProbes> GetSharedLightProbesForScene(::UnityEngine::SceneManagement::Scene scene);
 
-  /// @brief Method GetSharedLightProbesForScene_Injected, addr 0x6f1b920, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetSharedLightProbesForScene_Injected, addr 0x6f02b98, size 0x3c, virtual false, abstract: false, final false
   static inline ::System::IntPtr GetSharedLightProbesForScene_Injected(::by_ref<::UnityEngine::SceneManagement::Scene const> scene);
 
   /// [RequiredByNativeCode]
-  /// @brief Method Internal_CallLightProbesUpdatedFunction, addr 0x6f1ac48, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method Internal_CallLightProbesUpdatedFunction, addr 0x6f01ec0, size 0x68, virtual false, abstract: false, final false
   static inline void Internal_CallLightProbesUpdatedFunction();
 
   /// [RequiredByNativeCode]
-  /// @brief Method Internal_CallNeedsRetetrahedralizationFunction, addr 0x6f1b058, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method Internal_CallNeedsRetetrahedralizationFunction, addr 0x6f022d0, size 0x68, virtual false, abstract: false, final false
   static inline void Internal_CallNeedsRetetrahedralizationFunction();
 
   /// [RequiredByNativeCode]
-  /// @brief Method Internal_CallTetrahedralizationCompletedFunction, addr 0x6f1ae50, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method Internal_CallTetrahedralizationCompletedFunction, addr 0x6f020c8, size 0x68, virtual false, abstract: false, final false
   static inline void Internal_CallTetrahedralizationCompletedFunction();
 
-  /// @brief Method Internal_Create, addr 0x6f1aa74, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Internal_Create, addr 0x6f01cec, size 0x3c, virtual false, abstract: false, final false
   static inline void Internal_Create(/* [Writable] */ ::UnityEngine::LightProbes* self);
 
   static inline ::UnityEngine::LightProbes* New_ctor();
 
   /// [FreeFunction(HasExplicitThis = true)]
-  /// @brief Method SetBakedCoefficients_Internal, addr 0x6f1c398, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method SetBakedCoefficients_Internal, addr 0x6f03610, size 0x104, virtual false, abstract: false, final false
   inline void SetBakedCoefficients_Internal(::ArrayW<::UnityEngine::Rendering::SphericalHarmonicsL2> coefficients);
 
-  /// @brief Method SetBakedCoefficients_Internal_Injected, addr 0x6f1c49c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method SetBakedCoefficients_Internal_Injected, addr 0x6f03714, size 0x44, virtual false, abstract: false, final false
   static inline void SetBakedCoefficients_Internal_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> coefficients);
 
   /// [NativeName("SetLightProbePositionsSelf")]
   /// [FreeFunction(HasExplicitThis = true)]
-  /// @brief Method SetPositionsSelf, addr 0x6f1bf48, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method SetPositionsSelf, addr 0x6f031c0, size 0x110, virtual false, abstract: false, final false
   inline bool SetPositionsSelf(::ArrayW<::UnityEngine::Vector3> positions, bool checkForDuplicatePositions);
 
-  /// @brief Method SetPositionsSelf_Injected, addr 0x6f1c058, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method SetPositionsSelf_Injected, addr 0x6f032d0, size 0x54, virtual false, abstract: false, final false
   static inline bool SetPositionsSelf_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> positions, bool checkForDuplicatePositions);
 
   /// [FreeFunction]
-  /// @brief Method Tetrahedralize, addr 0x6f1b0c0, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Tetrahedralize, addr 0x6f02338, size 0x28, virtual false, abstract: false, final false
   static inline void Tetrahedralize();
 
   /// [FreeFunction]
-  /// @brief Method TetrahedralizeAsync, addr 0x6f1b0e8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method TetrahedralizeAsync, addr 0x6f02360, size 0x28, virtual false, abstract: false, final false
   static inline void TetrahedralizeAsync();
 
-  /// @brief Method .ctor, addr 0x6f1a9fc, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f01c74, size 0x78, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_lightProbesUpdated, addr 0x6f1aab0, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method add_lightProbesUpdated, addr 0x6f01d28, size 0xcc, virtual false, abstract: false, final false
   static inline void add_lightProbesUpdated(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_needsRetetrahedralization, addr 0x6f1aeb8, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method add_needsRetetrahedralization, addr 0x6f02130, size 0xd0, virtual false, abstract: false, final false
   static inline void add_needsRetetrahedralization(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_tetrahedralizationCompleted, addr 0x6f1acb0, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method add_tetrahedralizationCompleted, addr 0x6f01f28, size 0xd0, virtual false, abstract: false, final false
   static inline void add_tetrahedralizationCompleted(::System::Action* value);
 
   static inline ::System::Action* getStaticF_lightProbesUpdated();
@@ -283,113 +283,113 @@ public:
 
   /// [NativeName("GetBakedLightOcclusion")]
   /// [FreeFunction(HasExplicitThis = true)]
-  /// @brief Method get_bakedLightOcclusion, addr 0x6f1cabc, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method get_bakedLightOcclusion, addr 0x6f03d34, size 0x160, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::LightProbeOcclusion> get_bakedLightOcclusion();
 
-  /// @brief Method get_bakedLightOcclusion_Injected, addr 0x6f1cc1c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_bakedLightOcclusion_Injected, addr 0x6f03e94, size 0x44, virtual false, abstract: false, final false
   static inline void get_bakedLightOcclusion_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::BlittableArrayWrapper> ret);
 
   /// [FreeFunction(HasExplicitThis = true)]
   /// [NativeName("GetBakedCoefficients")]
-  /// @brief Method get_bakedProbes, addr 0x6f1c0ac, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method get_bakedProbes, addr 0x6f03324, size 0x160, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Rendering::SphericalHarmonicsL2> get_bakedProbes();
 
-  /// @brief Method get_bakedProbes_Injected, addr 0x6f1c20c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_bakedProbes_Injected, addr 0x6f03484, size 0x44, virtual false, abstract: false, final false
   static inline void get_bakedProbes_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::BlittableArrayWrapper> ret);
 
   /// [NativeName("GetBoundingBox")]
   /// [FreeFunction(HasExplicitThis = true)]
-  /// @brief Method get_boundingBox, addr 0x6f1cda8, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method get_boundingBox, addr 0x6f04020, size 0xb0, virtual false, abstract: false, final false
   inline ::UnityEngine::Bounds get_boundingBox();
 
-  /// @brief Method get_boundingBox_Injected, addr 0x6f1ce58, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_boundingBox_Injected, addr 0x6f040d0, size 0x44, virtual false, abstract: false, final false
   static inline void get_boundingBox_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bounds> ret);
 
   /// [NativeName("GetTetrahedraSize")]
   /// [FreeFunction(HasExplicitThis = true)]
-  /// @brief Method get_cellCount, addr 0x6f1c658, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_cellCount, addr 0x6f038d0, size 0x80, virtual false, abstract: false, final false
   inline int32_t get_cellCount();
 
   /// [NativeName("GetTetrahedraSizeSelf")]
   /// [FreeFunction(HasExplicitThis = true)]
-  /// @brief Method get_cellCountSelf, addr 0x6f1c714, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_cellCountSelf, addr 0x6f0398c, size 0x80, virtual false, abstract: false, final false
   inline int32_t get_cellCountSelf();
 
-  /// @brief Method get_cellCountSelf_Injected, addr 0x6f1c794, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_cellCountSelf_Injected, addr 0x6f03a0c, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_cellCountSelf_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_cellCount_Injected, addr 0x6f1c6d8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_cellCount_Injected, addr 0x6f03950, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_cellCount_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_coefficients, addr 0x6f1d860, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method get_coefficients, addr 0x6f04ad8, size 0x48, virtual false, abstract: false, final false
   inline ::ArrayW<float_t> get_coefficients();
 
   /// [FreeFunction(HasExplicitThis = true)]
   /// [NativeName("GetLightProbeCount")]
-  /// @brief Method get_count, addr 0x6f1c4e0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_count, addr 0x6f03758, size 0x80, virtual false, abstract: false, final false
   inline int32_t get_count();
 
   /// [NativeName("GetLightProbeCountSelf")]
   /// [FreeFunction(HasExplicitThis = true)]
-  /// @brief Method get_countSelf, addr 0x6f1c59c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_countSelf, addr 0x6f03814, size 0x80, virtual false, abstract: false, final false
   inline int32_t get_countSelf();
 
-  /// @brief Method get_countSelf_Injected, addr 0x6f1c61c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_countSelf_Injected, addr 0x6f03894, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_countSelf_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_count_Injected, addr 0x6f1c560, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_count_Injected, addr 0x6f037d8, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_count_Injected(::System::IntPtr _unity_self);
 
   /// [FreeFunction(HasExplicitThis = true)]
   /// [NativeName("GetHullRays")]
-  /// @brief Method get_hullRays, addr 0x6f1d548, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method get_hullRays, addr 0x6f047c0, size 0x160, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Vector3> get_hullRays();
 
-  /// @brief Method get_hullRays_Injected, addr 0x6f1d6a8, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_hullRays_Injected, addr 0x6f04920, size 0x44, virtual false, abstract: false, final false
   static inline void get_hullRays_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::BlittableArrayWrapper> ret);
 
   /// [FreeFunction(HasExplicitThis = true)]
   /// [NativeName("GetNonTetrahedralizedProbeSetIndexMap")]
-  /// @brief Method get_nonTetrahedralizedProbeSetIndexMap, addr 0x6f1c7d0, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method get_nonTetrahedralizedProbeSetIndexMap, addr 0x6f03a48, size 0x160, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::LightProbes_Hash128IntPair> get_nonTetrahedralizedProbeSetIndexMap();
 
-  /// @brief Method get_nonTetrahedralizedProbeSetIndexMap_Injected, addr 0x6f1c930, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_nonTetrahedralizedProbeSetIndexMap_Injected, addr 0x6f03ba8, size 0x44, virtual false, abstract: false, final false
   static inline void get_nonTetrahedralizedProbeSetIndexMap_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::BlittableArrayWrapper> ret);
 
   /// [NativeName("GetLightProbePositions")]
   /// [FreeFunction(HasExplicitThis = true)]
-  /// @brief Method get_positions, addr 0x6f1bab8, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method get_positions, addr 0x6f02d30, size 0x160, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Vector3> get_positions();
 
-  /// @brief Method get_positions_Injected, addr 0x6f1bc18, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_positions_Injected, addr 0x6f02e90, size 0x44, virtual false, abstract: false, final false
   static inline void get_positions_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::BlittableArrayWrapper> ret);
 
   /// [FreeFunction(HasExplicitThis = true)]
   /// [NativeName("GetProbeSets")]
-  /// @brief Method get_probeSets, addr 0x6f1cf70, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method get_probeSets, addr 0x6f041e8, size 0x160, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::ProbeSetIndex> get_probeSets();
 
-  /// @brief Method get_probeSets_Injected, addr 0x6f1d0d0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_probeSets_Injected, addr 0x6f04348, size 0x44, virtual false, abstract: false, final false
   static inline void get_probeSets_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::BlittableArrayWrapper> ret);
 
   /// [NativeName("GetTetrahedra")]
   /// [FreeFunction(HasExplicitThis = true)]
-  /// @brief Method get_tetrahedra, addr 0x6f1d25c, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method get_tetrahedra, addr 0x6f044d4, size 0x160, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Tetrahedron> get_tetrahedra();
 
-  /// @brief Method get_tetrahedra_Injected, addr 0x6f1d3bc, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_tetrahedra_Injected, addr 0x6f04634, size 0x44, virtual false, abstract: false, final false
   static inline void get_tetrahedra_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::BlittableArrayWrapper> ret);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_lightProbesUpdated, addr 0x6f1ab7c, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method remove_lightProbesUpdated, addr 0x6f01df4, size 0xcc, virtual false, abstract: false, final false
   static inline void remove_lightProbesUpdated(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_needsRetetrahedralization, addr 0x6f1af88, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method remove_needsRetetrahedralization, addr 0x6f02200, size 0xd0, virtual false, abstract: false, final false
   static inline void remove_needsRetetrahedralization(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_tetrahedralizationCompleted, addr 0x6f1ad80, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method remove_tetrahedralizationCompleted, addr 0x6f01ff8, size 0xd0, virtual false, abstract: false, final false
   static inline void remove_tetrahedralizationCompleted(::System::Action* value);
 
   static inline void setStaticF_lightProbesUpdated(::System::Action* value);
@@ -400,69 +400,69 @@ public:
 
   /// [NativeName("SetBakedLightOcclusion")]
   /// [FreeFunction(HasExplicitThis = true)]
-  /// @brief Method set_bakedLightOcclusion, addr 0x6f1cc60, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method set_bakedLightOcclusion, addr 0x6f03ed8, size 0x104, virtual false, abstract: false, final false
   inline void set_bakedLightOcclusion(::ArrayW<::UnityEngine::LightProbeOcclusion> value);
 
-  /// @brief Method set_bakedLightOcclusion_Injected, addr 0x6f1cd64, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_bakedLightOcclusion_Injected, addr 0x6f03fdc, size 0x44, virtual false, abstract: false, final false
   static inline void set_bakedLightOcclusion_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> value);
 
   /// [NativeName("SetBakedCoefficients")]
   /// [FreeFunction(HasExplicitThis = true)]
-  /// @brief Method set_bakedProbes, addr 0x6f1c250, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method set_bakedProbes, addr 0x6f034c8, size 0x104, virtual false, abstract: false, final false
   inline void set_bakedProbes(::ArrayW<::UnityEngine::Rendering::SphericalHarmonicsL2> value);
 
-  /// @brief Method set_bakedProbes_Injected, addr 0x6f1c354, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_bakedProbes_Injected, addr 0x6f035cc, size 0x44, virtual false, abstract: false, final false
   static inline void set_bakedProbes_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> value);
 
   /// [FreeFunction(HasExplicitThis = true)]
   /// [NativeName("SetBoundingBox")]
-  /// @brief Method set_boundingBox, addr 0x6f1ce9c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_boundingBox, addr 0x6f04114, size 0x90, virtual false, abstract: false, final false
   inline void set_boundingBox(::UnityEngine::Bounds value);
 
-  /// @brief Method set_boundingBox_Injected, addr 0x6f1cf2c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_boundingBox_Injected, addr 0x6f041a4, size 0x44, virtual false, abstract: false, final false
   static inline void set_boundingBox_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bounds const> value);
 
-  /// @brief Method set_coefficients, addr 0x6f1d8a8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method set_coefficients, addr 0x6f04b20, size 0x4, virtual false, abstract: false, final false
   inline void set_coefficients(::ArrayW<float_t> value);
 
   /// [FreeFunction(HasExplicitThis = true)]
   /// [NativeName("SetHullRays")]
-  /// @brief Method set_hullRays, addr 0x6f1d6ec, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method set_hullRays, addr 0x6f04964, size 0x104, virtual false, abstract: false, final false
   inline void set_hullRays(::ArrayW<::UnityEngine::Vector3> value);
 
-  /// @brief Method set_hullRays_Injected, addr 0x6f1d7f0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_hullRays_Injected, addr 0x6f04a68, size 0x44, virtual false, abstract: false, final false
   static inline void set_hullRays_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> value);
 
   /// [NativeName("SetNonTetrahedralizedProbeSetIndexMap")]
   /// [FreeFunction(HasExplicitThis = true)]
-  /// @brief Method set_nonTetrahedralizedProbeSetIndexMap, addr 0x6f1c974, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method set_nonTetrahedralizedProbeSetIndexMap, addr 0x6f03bec, size 0x104, virtual false, abstract: false, final false
   inline void set_nonTetrahedralizedProbeSetIndexMap(::ArrayW<::UnityEngine::LightProbes_Hash128IntPair> value);
 
-  /// @brief Method set_nonTetrahedralizedProbeSetIndexMap_Injected, addr 0x6f1ca78, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_nonTetrahedralizedProbeSetIndexMap_Injected, addr 0x6f03cf0, size 0x44, virtual false, abstract: false, final false
   static inline void set_nonTetrahedralizedProbeSetIndexMap_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> value);
 
   /// [FreeFunction(HasExplicitThis = true)]
   /// [NativeName("SetLightProbePositions")]
-  /// @brief Method set_positions, addr 0x6f1bc5c, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method set_positions, addr 0x6f02ed4, size 0x104, virtual false, abstract: false, final false
   inline void set_positions(::ArrayW<::UnityEngine::Vector3> value);
 
-  /// @brief Method set_positions_Injected, addr 0x6f1bd60, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_positions_Injected, addr 0x6f02fd8, size 0x44, virtual false, abstract: false, final false
   static inline void set_positions_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> value);
 
   /// [FreeFunction(HasExplicitThis = true)]
   /// [NativeName("SetProbeSets")]
-  /// @brief Method set_probeSets, addr 0x6f1d114, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method set_probeSets, addr 0x6f0438c, size 0x104, virtual false, abstract: false, final false
   inline void set_probeSets(::ArrayW<::UnityEngine::ProbeSetIndex> value);
 
-  /// @brief Method set_probeSets_Injected, addr 0x6f1d218, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_probeSets_Injected, addr 0x6f04490, size 0x44, virtual false, abstract: false, final false
   static inline void set_probeSets_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> value);
 
   /// [NativeName("SetTetrahedra")]
   /// [FreeFunction(HasExplicitThis = true)]
-  /// @brief Method set_tetrahedra, addr 0x6f1d400, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method set_tetrahedra, addr 0x6f04678, size 0x104, virtual false, abstract: false, final false
   inline void set_tetrahedra(::ArrayW<::UnityEngine::Tetrahedron> value);
 
-  /// @brief Method set_tetrahedra_Injected, addr 0x6f1d504, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_tetrahedra_Injected, addr 0x6f0477c, size 0x44, virtual false, abstract: false, final false
   static inline void set_tetrahedra_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> value);
 
 protected:
@@ -480,7 +480,7 @@ public:
   LightProbes(LightProbes const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9735 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9733 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Threading/Tasks/TaskAwaiters.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -27,7 +27,7 @@ class CORDL_TYPE TaskAwaiters : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method ForceAsync, addr 0x6112f68, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method ForceAsync, addr 0x60fa1d4, size 0x4, virtual false, abstract: false, final false
   static inline ::System::Threading::Tasks::ForceAsyncAwaiter ForceAsync(::System::Threading::Tasks::Task* task);
 
 protected:

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PackDefinitionSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__PersistentScriptableObject_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(PackDefinitionSO)
@@ -133,7 +133,7 @@ public:
   static ::GlobalNamespace::PackDefinitionSO_Tags const InDevelopment;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14486 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14484 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -191,25 +191,25 @@ public:
 
   constexpr void __cordl_internal_set__steamLeaderboardIds(::UnityW<::GlobalNamespace::LeaderboardIdsSO> value);
 
-  /// @brief Method .ctor, addr 0x39e3fb0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39ce7c8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_questLeaderboardIds, addr 0x39e3f90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_questLeaderboardIds, addr 0x39ce7a8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::LeaderboardIdsSO> get_questLeaderboardIds();
 
-  /// @brief Method get_riftLeaderboardIds, addr 0x39e3f80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_riftLeaderboardIds, addr 0x39ce798, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::LeaderboardIdsSO> get_riftLeaderboardIds();
 
-  /// @brief Method get_steamLeaderboardIds, addr 0x39e3fa0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_steamLeaderboardIds, addr 0x39ce7b8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::LeaderboardIdsSO> get_steamLeaderboardIds();
 
-  /// @brief Method set_questLeaderboardIds, addr 0x39e3f98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_questLeaderboardIds, addr 0x39ce7b0, size 0x8, virtual false, abstract: false, final false
   inline void set_questLeaderboardIds(::GlobalNamespace::LeaderboardIdsSO* value);
 
-  /// @brief Method set_riftLeaderboardIds, addr 0x39e3f88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_riftLeaderboardIds, addr 0x39ce7a0, size 0x8, virtual false, abstract: false, final false
   inline void set_riftLeaderboardIds(::GlobalNamespace::LeaderboardIdsSO* value);
 
-  /// @brief Method set_steamLeaderboardIds, addr 0x39e3fa8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_steamLeaderboardIds, addr 0x39ce7c0, size 0x8, virtual false, abstract: false, final false
   inline void set_steamLeaderboardIds(::GlobalNamespace::LeaderboardIdsSO* value);
 
 protected:
@@ -227,7 +227,7 @@ public:
   PackDefinitionSO_LeaderboardIds(PackDefinitionSO_LeaderboardIds const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14487 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14485 };
 
   /// [SerializeField]
   /// [NullAllowed((NullAllowedContext)0)]
@@ -289,19 +289,19 @@ public:
 
   constexpr void __cordl_internal_set__steamLevelProductPacks(::UnityW<::GlobalNamespace::SteamLevelProductPacksSO> value);
 
-  /// @brief Method .ctor, addr 0x39e3fd4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39ce7ec, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_oculusLevelProductPacks, addr 0x39e3fc4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_oculusLevelProductPacks, addr 0x39ce7dc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::OculusLevelProductPacksSO> get_oculusLevelProductPacks();
 
-  /// @brief Method get_steamLevelProductPacks, addr 0x39e3fb4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_steamLevelProductPacks, addr 0x39ce7cc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::SteamLevelProductPacksSO> get_steamLevelProductPacks();
 
-  /// @brief Method set_oculusLevelProductPacks, addr 0x39e3fcc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_oculusLevelProductPacks, addr 0x39ce7e4, size 0x8, virtual false, abstract: false, final false
   inline void set_oculusLevelProductPacks(::GlobalNamespace::OculusLevelProductPacksSO* value);
 
-  /// @brief Method set_steamLevelProductPacks, addr 0x39e3fbc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_steamLevelProductPacks, addr 0x39ce7d4, size 0x8, virtual false, abstract: false, final false
   inline void set_steamLevelProductPacks(::GlobalNamespace::SteamLevelProductPacksSO* value);
 
 protected:
@@ -319,7 +319,7 @@ public:
   PackDefinitionSO_LevelProductPacks(PackDefinitionSO_LevelProductPacks const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14488 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14486 };
 
   /// [SerializeField]
   /// [NullAllowed((NullAllowedContext)0)]
@@ -368,7 +368,7 @@ public:
 
   constexpr void __cordl_internal_set_order(int32_t value);
 
-  /// @brief Method .ctor, addr 0x39e3fd8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39ce7f0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -386,7 +386,7 @@ public:
   PackDefinitionSO_Credits(PackDefinitionSO_Credits const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14489 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14487 };
 
   /// @brief Field order, offset: 0x10, size: 0x4, def value: None
   int32_t ___order;
@@ -551,97 +551,97 @@ public:
 
   constexpr void __cordl_internal_set__tags(::GlobalNamespace::PackDefinitionSO_Tags value);
 
-  /// @brief Method .ctor, addr 0x39e3f78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39ce790, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_allowUnsortedLevels, addr 0x39e3a98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_allowUnsortedLevels, addr 0x39ce2b0, size 0x8, virtual false, abstract: false, final false
   inline bool get_allowUnsortedLevels();
 
-  /// @brief Method get_content, addr 0x39e3aa8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_content, addr 0x39ce2c0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::BeatmapLevelPackSO> get_content();
 
-  /// @brief Method get_credits, addr 0x39e3f70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_credits, addr 0x39ce788, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::PackDefinitionSO_Credits* get_credits();
 
-  /// @brief Method get_discontinuedLevelIds, addr 0x39dd008, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_discontinuedLevelIds, addr 0x39c7820, size 0x20, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::StringW>* get_discontinuedLevelIds();
 
-  /// @brief Method get_hasCredits, addr 0x39e3c50, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method get_hasCredits, addr 0x39ce468, size 0x48, virtual false, abstract: false, final false
   inline bool get_hasCredits();
 
-  /// @brief Method get_isBuiltIn, addr 0x39e3b00, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_isBuiltIn, addr 0x39ce318, size 0xc, virtual false, abstract: false, final false
   inline bool get_isBuiltIn();
 
-  /// @brief Method get_isBuiltInContent, addr 0x39e3b0c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_isBuiltInContent, addr 0x39ce324, size 0x14, virtual false, abstract: false, final false
   inline bool get_isBuiltInContent();
 
-  /// @brief Method get_isCampaignOnly, addr 0x39e3b20, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_isCampaignOnly, addr 0x39ce338, size 0xc, virtual false, abstract: false, final false
   inline bool get_isCampaignOnly();
 
-  /// @brief Method get_isDLC, addr 0x39dcf2c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_isDLC, addr 0x39c7744, size 0xc, virtual false, abstract: false, final false
   inline bool get_isDLC();
 
-  /// @brief Method get_isDiscontinued, addr 0x39dcf50, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_isDiscontinued, addr 0x39c7768, size 0x20, virtual false, abstract: false, final false
   inline bool get_isDiscontinued();
 
-  /// @brief Method get_isEntitlementCheckSkipped, addr 0x39dcf38, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_isEntitlementCheckSkipped, addr 0x39c7750, size 0x14, virtual false, abstract: false, final false
   inline bool get_isEntitlementCheckSkipped();
 
-  /// @brief Method get_isExportedToBackend, addr 0x39e3b3c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_isExportedToBackend, addr 0x39ce354, size 0x14, virtual false, abstract: false, final false
   inline bool get_isExportedToBackend();
 
-  /// @brief Method get_isHidden, addr 0x39e3b2c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_isHidden, addr 0x39ce344, size 0x10, virtual false, abstract: false, final false
   inline bool get_isHidden();
 
-  /// @brief Method get_isInDevelopment, addr 0x39e3b50, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_isInDevelopment, addr 0x39ce368, size 0xc, virtual false, abstract: false, final false
   inline bool get_isInDevelopment();
 
-  /// @brief Method get_isIndividualSongs, addr 0x39e3b5c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_isIndividualSongs, addr 0x39ce374, size 0x20, virtual false, abstract: false, final false
   inline bool get_isIndividualSongs();
 
-  /// @brief Method get_isOST, addr 0x39dcf18, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_isOST, addr 0x39c7730, size 0x14, virtual false, abstract: false, final false
   inline bool get_isOST();
 
-  /// @brief Method get_leaderboardIds, addr 0x39e3ae8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_leaderboardIds, addr 0x39ce300, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::PackDefinitionSO_LeaderboardIds* get_leaderboardIds();
 
-  /// @brief Method get_levelPackProductData, addr 0x39e3b7c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_levelPackProductData, addr 0x39ce394, size 0x20, virtual false, abstract: false, final false
   inline ::GlobalNamespace::ILevelPackProductData_1<::GlobalNamespace::ILevelProductData*>* get_levelPackProductData();
 
-  /// @brief Method get_levelProductPacks, addr 0x39e3ad8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_levelProductPacks, addr 0x39ce2f0, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::PackDefinitionSO_LevelProductPacks* get_levelProductPacks();
 
-  /// @brief Method get_order, addr 0x39e3ab8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_order, addr 0x39ce2d0, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_order();
 
-  /// @brief Method get_packPromoInfoReference, addr 0x39e3af0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_packPromoInfoReference, addr 0x39ce308, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::AddressableAssets::AssetReferenceT_1<::UnityW<::GlobalNamespace::PackPromoInfoSO>>* get_packPromoInfoReference();
 
-  /// @brief Method get_perceivedLoudness, addr 0x39e3f60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_perceivedLoudness, addr 0x39ce778, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::PerceivedLoudnessSO> get_perceivedLoudness();
 
-  /// @brief Method get_tags, addr 0x39e3ac8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_tags, addr 0x39ce2e0, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::PackDefinitionSO_Tags get_tags();
 
-  /// @brief Method set_allowUnsortedLevels, addr 0x39e3aa0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_allowUnsortedLevels, addr 0x39ce2b8, size 0x8, virtual false, abstract: false, final false
   inline void set_allowUnsortedLevels(bool value);
 
-  /// @brief Method set_content, addr 0x39e3ab0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_content, addr 0x39ce2c8, size 0x8, virtual false, abstract: false, final false
   inline void set_content(::GlobalNamespace::BeatmapLevelPackSO* value);
 
-  /// @brief Method set_levelProductPacks, addr 0x39e3ae0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_levelProductPacks, addr 0x39ce2f8, size 0x8, virtual false, abstract: false, final false
   inline void set_levelProductPacks(::GlobalNamespace::PackDefinitionSO_LevelProductPacks* value);
 
-  /// @brief Method set_order, addr 0x39e3ac0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_order, addr 0x39ce2d8, size 0x8, virtual false, abstract: false, final false
   inline void set_order(int32_t value);
 
-  /// @brief Method set_packPromoInfoReference, addr 0x39e3af8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_packPromoInfoReference, addr 0x39ce310, size 0x8, virtual false, abstract: false, final false
   inline void set_packPromoInfoReference(::UnityEngine::AddressableAssets::AssetReferenceT_1<::UnityW<::GlobalNamespace::PackPromoInfoSO>>* value);
 
-  /// @brief Method set_perceivedLoudness, addr 0x39e3f68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_perceivedLoudness, addr 0x39ce780, size 0x8, virtual false, abstract: false, final false
   inline void set_perceivedLoudness(::GlobalNamespace::PerceivedLoudnessSO* value);
 
-  /// @brief Method set_tags, addr 0x39e3ad0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_tags, addr 0x39ce2e8, size 0x8, virtual false, abstract: false, final false
   inline void set_tags(::GlobalNamespace::PackDefinitionSO_Tags value);
 
 protected:
@@ -659,7 +659,7 @@ public:
   PackDefinitionSO(PackDefinitionSO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14490 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14488 };
 
   /// [SerializeField]
   /// @brief Field _beatmapLevelPack, offset: 0x18, size: 0x8, def value: None

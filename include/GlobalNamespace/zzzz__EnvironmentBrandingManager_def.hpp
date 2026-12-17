@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/EnvironmentBrandingManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__GameObject_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(EnvironmentBrandingManager)
 namespace GlobalNamespace {
 class EnvironmentBrandingManager_InitData;
@@ -41,7 +41,7 @@ public:
 
   constexpr void __cordl_internal_set_hideBranding(bool value);
 
-  /// @brief Method .ctor, addr 0x5d0f950, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cf7570, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(bool hideBranding);
 
 protected:
@@ -93,7 +93,7 @@ public:
 
   static inline ::GlobalNamespace::EnvironmentBrandingManager* New_ctor();
 
-  /// @brief Method Start, addr 0x5d0f894, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5cf74b4, size 0xb8, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::ArrayW<::UnityW<::UnityEngine::GameObject>> const& __cordl_internal_get__brandingObjects() const;
@@ -114,7 +114,7 @@ public:
 
   constexpr void __cordl_internal_set__replacementBrandingObjects(::ArrayW<::UnityW<::UnityEngine::GameObject>> value);
 
-  /// @brief Method .ctor, addr 0x5d0f94c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cf756c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

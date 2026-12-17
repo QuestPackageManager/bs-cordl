@@ -12,7 +12,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Org::BouncyCastle::Cms::CmsProcessableFile::*)(::System::IO::FileInfo*)>(&::Org::BouncyCastle::Cms::CmsProcessableFile::_ctor)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x39605a4;
+  constexpr static std::size_t addrs = 0x394adbc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -26,7 +26,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Org::BouncyCastle::Cms::CmsProcessableFile::*)(::System::IO::FileInfo*, int32_t)>(
     &::Org::BouncyCastle::Cms::CmsProcessableFile::_ctor)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x39605b4;
+  constexpr static std::size_t addrs = 0x394adcc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -40,7 +40,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::IO::Stream* (::Org::BouncyCastle::Cms::CmsProcessableFile::*)()>(&::Org::BouncyCastle::Cms::CmsProcessableFile::GetInputStream)> {
   constexpr static std::size_t size = 0xa0;
-  constexpr static std::size_t addrs = 0x39605c0;
+  constexpr static std::size_t addrs = 0x394add8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -53,7 +53,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Org::BouncyCastle::Cms::CmsProcessableFile::*)(::System::IO::Stream*)>(&::Org::BouncyCastle::Cms::CmsProcessableFile::Write)> {
   constexpr static std::size_t size = 0x98;
-  constexpr static std::size_t addrs = 0x3960660;
+  constexpr static std::size_t addrs = 0x394ae78;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -66,7 +66,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (::Org::BouncyCastle::Cms::CmsProcessableFile::*)()>(&::Org::BouncyCastle::Cms::CmsProcessableFile::GetContent)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x39606f8;
+  constexpr static std::size_t addrs = 0x394af10;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIR/JobManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(JobManager)
 namespace System {
 class IDisposable;
@@ -61,28 +61,28 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Add, addr 0x71a8aa0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x718fd24, size 0x64, virtual false, abstract: false, final false
   inline void Add(::by_ref<::UnityEngine::UIElements::UIR::ConvertMeshJobData> job);
 
-  /// @brief Method Add, addr 0x71a8cd4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x718ff58, size 0x64, virtual false, abstract: false, final false
   inline void Add(::by_ref<::UnityEngine::UIElements::UIR::CopyMeshJobData> job);
 
-  /// @brief Method Add, addr 0x71aa9bc, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x7191c40, size 0x64, virtual false, abstract: false, final false
   inline void Add(::by_ref<::UnityEngine::UIElements::UIR::NudgeJobData> job);
 
-  /// @brief Method CompleteConvertMeshJobs, addr 0x71aacf4, size 0x1dc, virtual false, abstract: false, final false
+  /// @brief Method CompleteConvertMeshJobs, addr 0x7191f78, size 0x1dc, virtual false, abstract: false, final false
   inline void CompleteConvertMeshJobs();
 
-  /// @brief Method CompleteCopyMeshJobs, addr 0x71aaed0, size 0x1dc, virtual false, abstract: false, final false
+  /// @brief Method CompleteCopyMeshJobs, addr 0x7192154, size 0x1dc, virtual false, abstract: false, final false
   inline void CompleteCopyMeshJobs();
 
-  /// @brief Method CompleteNudgeJobs, addr 0x71aaa20, size 0x1dc, virtual false, abstract: false, final false
+  /// @brief Method CompleteNudgeJobs, addr 0x7191ca4, size 0x1dc, virtual false, abstract: false, final false
   inline void CompleteNudgeJobs();
 
-  /// @brief Method Dispose, addr 0x71ab0bc, size 0x68, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x7192340, size 0x68, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x71ab124, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x71923a8, size 0xd4, virtual false, abstract: false, final false
   inline void Dispose(bool disposing);
 
   static inline ::UnityEngine::UIElements::UIR::JobManager* New_ctor();
@@ -117,18 +117,18 @@ public:
 
   constexpr void __cordl_internal_set_m_NudgeJobs(::UnityEngine::UIElements::UIR::NativePagedList_1<::UnityEngine::UIElements::UIR::NudgeJobData>* value);
 
-  /// @brief Method .ctor, addr 0x71ab260, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71924e4, size 0x17c, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_disposed, addr 0x71ab0ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_disposed, addr 0x7192330, size 0x8, virtual false, abstract: false, final false
   inline bool get_disposed();
 
   /// @brief Convert to "::System::IDisposable"
   constexpr ::System::IDisposable* i___System__IDisposable() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_disposed, addr 0x71ab0b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_disposed, addr 0x7192338, size 0x8, virtual false, abstract: false, final false
   inline void set_disposed(bool value);
 
 protected:

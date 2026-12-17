@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Math/EC/Custom/Sec/SecT113Field.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SecT113Field)
 namespace Org::BouncyCastle::Math {
@@ -24,66 +24,66 @@ namespace Org::BouncyCastle::Math::EC::Custom::Sec {
 class CORDL_TYPE SecT113Field : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method Add, addr 0x3789418, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x3773c30, size 0x78, virtual false, abstract: false, final false
   static inline void Add(::ArrayW<uint64_t> x, ::ArrayW<uint64_t> y, ::ArrayW<uint64_t> z);
 
-  /// @brief Method AddExt, addr 0x3789490, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method AddExt, addr 0x3773ca8, size 0xd8, virtual false, abstract: false, final false
   static inline void AddExt(::ArrayW<uint64_t> xx, ::ArrayW<uint64_t> yy, ::ArrayW<uint64_t> zz);
 
-  /// @brief Method AddOne, addr 0x3789568, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method AddOne, addr 0x3773d80, size 0x54, virtual false, abstract: false, final false
   static inline void AddOne(::ArrayW<uint64_t> x, ::ArrayW<uint64_t> z);
 
-  /// @brief Method AddTo, addr 0x37895bc, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method AddTo, addr 0x3773dd4, size 0x60, virtual false, abstract: false, final false
   static inline void AddTo(::ArrayW<uint64_t> x, ::ArrayW<uint64_t> z);
 
-  /// @brief Method FromBigInteger, addr 0x378961c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method FromBigInteger, addr 0x3773e34, size 0x10, virtual false, abstract: false, final false
   static inline ::ArrayW<uint64_t> FromBigInteger(::Org::BouncyCastle::Math::BigInteger* x);
 
-  /// @brief Method HalfTrace, addr 0x378962c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method HalfTrace, addr 0x3773e44, size 0x8c, virtual false, abstract: false, final false
   static inline void HalfTrace(::ArrayW<uint64_t> x, ::ArrayW<uint64_t> z);
 
-  /// @brief Method ImplMultiply, addr 0x3789a24, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method ImplMultiply, addr 0x377423c, size 0x198, virtual false, abstract: false, final false
   static inline void ImplMultiply(::ArrayW<uint64_t> x, ::ArrayW<uint64_t> y, ::ArrayW<uint64_t> zz);
 
-  /// @brief Method ImplMulw, addr 0x3789d68, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method ImplMulw, addr 0x3774580, size 0x1a4, virtual false, abstract: false, final false
   static inline void ImplMulw(uint64_t x, uint64_t y, ::ArrayW<uint64_t> z, int32_t zOff);
 
-  /// @brief Method ImplSquare, addr 0x37896b8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method ImplSquare, addr 0x3773ed0, size 0x5c, virtual false, abstract: false, final false
   static inline void ImplSquare(::ArrayW<uint64_t> x, ::ArrayW<uint64_t> zz);
 
-  /// @brief Method Invert, addr 0x37897a8, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method Invert, addr 0x3773fc0, size 0x178, virtual false, abstract: false, final false
   static inline void Invert(::ArrayW<uint64_t> x, ::ArrayW<uint64_t> z);
 
-  /// @brief Method Multiply, addr 0x378995c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method Multiply, addr 0x3774174, size 0x4c, virtual false, abstract: false, final false
   static inline void Multiply(::ArrayW<uint64_t> x, ::ArrayW<uint64_t> y, ::ArrayW<uint64_t> z);
 
-  /// @brief Method MultiplyAddToExt, addr 0x3789bbc, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method MultiplyAddToExt, addr 0x37743d4, size 0x50, virtual false, abstract: false, final false
   static inline void MultiplyAddToExt(::ArrayW<uint64_t> x, ::ArrayW<uint64_t> y, ::ArrayW<uint64_t> zz);
 
   static inline ::Org::BouncyCastle::Math::EC::Custom::Sec::SecT113Field* New_ctor();
 
-  /// @brief Method Reduce, addr 0x3789714, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method Reduce, addr 0x3773f2c, size 0x94, virtual false, abstract: false, final false
   static inline void Reduce(::ArrayW<uint64_t> xx, ::ArrayW<uint64_t> z);
 
-  /// @brief Method Reduce15, addr 0x3789c0c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Reduce15, addr 0x3774424, size 0x64, virtual false, abstract: false, final false
   static inline void Reduce15(::ArrayW<uint64_t> z, int32_t zOff);
 
-  /// @brief Method Sqrt, addr 0x3789c70, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method Sqrt, addr 0x3774488, size 0x90, virtual false, abstract: false, final false
   static inline void Sqrt(::ArrayW<uint64_t> x, ::ArrayW<uint64_t> z);
 
-  /// @brief Method Square, addr 0x3789920, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Square, addr 0x3774138, size 0x3c, virtual false, abstract: false, final false
   static inline void Square(::ArrayW<uint64_t> x, ::ArrayW<uint64_t> z);
 
-  /// @brief Method SquareAddToExt, addr 0x3789d00, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method SquareAddToExt, addr 0x3774518, size 0x40, virtual false, abstract: false, final false
   static inline void SquareAddToExt(::ArrayW<uint64_t> x, ::ArrayW<uint64_t> zz);
 
-  /// @brief Method SquareN, addr 0x37899a8, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method SquareN, addr 0x37741c0, size 0x7c, virtual false, abstract: false, final false
   static inline void SquareN(::ArrayW<uint64_t> x, int32_t n, ::ArrayW<uint64_t> z);
 
-  /// @brief Method Trace, addr 0x3789d40, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method Trace, addr 0x3774558, size 0x28, virtual false, abstract: false, final false
   static inline uint32_t Trace(::ArrayW<uint64_t> x);
 
-  /// @brief Method .ctor, addr 0x3789f0c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3774724, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

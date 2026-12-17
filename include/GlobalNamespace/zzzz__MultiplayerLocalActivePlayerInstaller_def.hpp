@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerLocalActivePlayerInstaller.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__MonoInstaller_def.hpp"
@@ -38,7 +38,7 @@ public:
   /// @brief Field _sceneSetupData, offset 0x38, size 0x8
   __declspec(property(get = __cordl_internal_get__sceneSetupData, put = __cordl_internal_set__sceneSetupData)) ::GlobalNamespace::GameplayCoreSceneSetupData* _sceneSetupData;
 
-  /// @brief Method InstallBindings, addr 0x5e1fff0, size 0x150, virtual true, abstract: false, final false
+  /// @brief Method InstallBindings, addr 0x5e07160, size 0x150, virtual true, abstract: false, final false
   inline void InstallBindings();
 
   static inline ::GlobalNamespace::MultiplayerLocalActivePlayerInstaller* New_ctor();
@@ -61,7 +61,7 @@ public:
 
   constexpr void __cordl_internal_set__sceneSetupData(::GlobalNamespace::GameplayCoreSceneSetupData* value);
 
-  /// @brief Method .ctor, addr 0x5e20140, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e072b0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

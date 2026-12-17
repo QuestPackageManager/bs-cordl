@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/TextureProcessor3DTrack.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Timeline/zzzz__TrackAsset_def.hpp"
@@ -32,12 +32,12 @@ namespace GlobalNamespace {
 class CORDL_TYPE TextureProcessor3DTrack : public ::UnityEngine::Timeline::TrackAsset {
 public:
   // Declarations
-  /// @brief Method CreateTrackMixer, addr 0x5d5e3c4, size 0xac, virtual true, abstract: false, final false
+  /// @brief Method CreateTrackMixer, addr 0x5d45c84, size 0xac, virtual true, abstract: false, final false
   inline ::UnityEngine::Playables::Playable CreateTrackMixer(::UnityEngine::Playables::PlayableGraph graph, ::UnityEngine::GameObject* go, int32_t inputCount);
 
   static inline ::GlobalNamespace::TextureProcessor3DTrack* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5d5e470, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d45d30, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

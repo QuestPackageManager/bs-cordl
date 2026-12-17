@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "TMPro/TMP_GlyphAdjustmentRecord.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "TMPro/zzzz__TMP_GlyphValueRecord_def.hpp"
@@ -31,22 +31,22 @@ public:
 
   __declspec(property(get = get_glyphValueRecord, put = set_glyphValueRecord)) ::TMPro::TMP_GlyphValueRecord glyphValueRecord;
 
-  /// @brief Method .ctor, addr 0x6da4560, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d8b7d8, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::TextCore::LowLevel::GlyphAdjustmentRecord adjustmentRecord);
 
-  /// @brief Method .ctor, addr 0x6da4550, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d8b7c8, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(uint32_t glyphIndex, ::TMPro::TMP_GlyphValueRecord glyphValueRecord);
 
-  /// @brief Method get_glyphIndex, addr 0x6da4528, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_glyphIndex, addr 0x6d8b7a0, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_glyphIndex();
 
-  /// @brief Method get_glyphValueRecord, addr 0x6da4538, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_glyphValueRecord, addr 0x6d8b7b0, size 0xc, virtual false, abstract: false, final false
   inline ::TMPro::TMP_GlyphValueRecord get_glyphValueRecord();
 
-  /// @brief Method set_glyphIndex, addr 0x6da4530, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_glyphIndex, addr 0x6d8b7a8, size 0x8, virtual false, abstract: false, final false
   inline void set_glyphIndex(uint32_t value);
 
-  /// @brief Method set_glyphValueRecord, addr 0x6da4544, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_glyphValueRecord, addr 0x6d8b7bc, size 0xc, virtual false, abstract: false, final false
   inline void set_glyphValueRecord(::TMPro::TMP_GlyphValueRecord value);
 
   // Ctor Parameters []
@@ -58,7 +58,7 @@ public:
   constexpr TMP_GlyphAdjustmentRecord(uint32_t m_GlyphIndex, ::TMPro::TMP_GlyphValueRecord m_GlyphValueRecord) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16192 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16190 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x14 };

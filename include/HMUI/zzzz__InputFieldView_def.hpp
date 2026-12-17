@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "HMUI/InputFieldView.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/Events/zzzz__UnityEvent_1_def.hpp"
 #include "UnityEngine/UI/zzzz__Selectable_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -139,7 +139,7 @@ public:
   static ::HMUI::InputFieldView_SelectionState const Selected;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19685 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19683 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -164,7 +164,7 @@ public:
   // Declarations
   static inline ::HMUI::InputFieldView_InputFieldChanged* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5cd5d84, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cbd9a4, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -182,7 +182,7 @@ public:
   InputFieldView_InputFieldChanged(InputFieldView_InputFieldChanged const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19686 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19684 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -220,26 +220,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x5cd5e64, size 0x8c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x5cbda84, size 0x8c, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::HMUI::InputFieldView__BlinkingCaretCoroutine_d__46* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x5cd5ef0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x5cbdb10, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x5cd5ef8, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x5cbdb18, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x5cd5f30, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x5cbdb50, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x5cd5e60, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x5cbda80, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -261,7 +261,7 @@ public:
   constexpr void __cordl_internal_set___4__this(::UnityW<::HMUI::InputFieldView> value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x5cd5c50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cbd870, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -288,7 +288,7 @@ public:
   InputFieldView__BlinkingCaretCoroutine_d__46(InputFieldView__BlinkingCaretCoroutine_d__46 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19687 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19685 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -391,50 +391,50 @@ public:
 
   __declspec(property(get = get_useSystemKeyboardIfAvailable)) bool useSystemKeyboardIfAvailable;
 
-  /// @brief Method ActivateKeyboard, addr 0x5cd54f0, size 0x238, virtual false, abstract: false, final false
+  /// @brief Method ActivateKeyboard, addr 0x5cbd110, size 0x238, virtual false, abstract: false, final false
   inline void ActivateKeyboard(::HMUI::UIKeyboard* keyboard);
 
-  /// @brief Method Awake, addr 0x5cd5360, size 0x11c, virtual true, abstract: false, final false
+  /// @brief Method Awake, addr 0x5cbcf80, size 0x11c, virtual true, abstract: false, final false
   inline void Awake();
 
   /// [IteratorStateMachine(typeof(HMUI.InputFieldView::<BlinkingCaretCoroutine>d__46))]
-  /// @brief Method BlinkingCaretCoroutine, addr 0x5cd5728, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method BlinkingCaretCoroutine, addr 0x5cbd348, size 0x54, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* BlinkingCaretCoroutine();
 
-  /// @brief Method ClearInput, addr 0x5cd59e4, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method ClearInput, addr 0x5cbd604, size 0x54, virtual false, abstract: false, final false
   inline void ClearInput();
 
-  /// @brief Method DeactivateKeyboard, addr 0x5cd57b4, size 0x218, virtual false, abstract: false, final false
+  /// @brief Method DeactivateKeyboard, addr 0x5cbd3d4, size 0x218, virtual false, abstract: false, final false
   inline void DeactivateKeyboard(::HMUI::UIKeyboard* keyboard);
 
-  /// @brief Method DoStateTransition, addr 0x5cd5490, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method DoStateTransition, addr 0x5cbd0b0, size 0x60, virtual true, abstract: false, final false
   inline void DoStateTransition(::UnityEngine::UI::Selectable_SelectionState state, bool instant);
 
-  /// @brief Method KeyboardDeletePressed, addr 0x5cd5b64, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method KeyboardDeletePressed, addr 0x5cbd784, size 0xec, virtual false, abstract: false, final false
   inline void KeyboardDeletePressed();
 
-  /// @brief Method KeyboardKeyPressed, addr 0x5cd5a38, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method KeyboardKeyPressed, addr 0x5cbd658, size 0x12c, virtual false, abstract: false, final false
   inline void KeyboardKeyPressed(char16_t letter);
 
   static inline ::HMUI::InputFieldView* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5cd547c, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5cbd09c, size 0x14, virtual true, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method SetText, addr 0x5cd59cc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method SetText, addr 0x5cbd5ec, size 0x18, virtual false, abstract: false, final false
   inline void SetText(::StringW value);
 
-  /// @brief Method UpdateCaretPosition, addr 0x5cd522c, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method UpdateCaretPosition, addr 0x5cbce4c, size 0xfc, virtual false, abstract: false, final false
   inline void UpdateCaretPosition();
 
-  /// @brief Method UpdateClearButton, addr 0x5cd577c, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method UpdateClearButton, addr 0x5cbd39c, size 0x38, virtual false, abstract: false, final false
   inline void UpdateClearButton();
 
-  /// @brief Method UpdatePlaceholder, addr 0x5cd5328, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method UpdatePlaceholder, addr 0x5cbcf48, size 0x38, virtual false, abstract: false, final false
   inline void UpdatePlaceholder();
 
   /// [CompilerGenerated]
-  /// @brief Method <Awake>b__37_0, addr 0x5cd5dd0, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method <Awake>b__37_0, addr 0x5cbd9f0, size 0x90, virtual false, abstract: false, final false
   inline void _Awake_b__37_0();
 
   constexpr ::UnityEngine::YieldInstruction* const& __cordl_internal_get__blinkWaitYieldInstruction() const;
@@ -545,39 +545,39 @@ public:
 
   constexpr void __cordl_internal_set_selectionStateDidChangeEvent(::System::Action_1<::HMUI::InputFieldView_SelectionState>* value);
 
-  /// @brief Method .ctor, addr 0x5cd5c58, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cbd878, size 0x12c, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_selectionStateDidChangeEvent, addr 0x5cd5028, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_selectionStateDidChangeEvent, addr 0x5cbcc48, size 0xc0, virtual false, abstract: false, final false
   inline void add_selectionStateDidChangeEvent(::System::Action_1<::HMUI::InputFieldView_SelectionState>* value);
 
-  /// @brief Method get_keyboardPositionOffset, addr 0x5cd51c0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_keyboardPositionOffset, addr 0x5cbcde0, size 0x10, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_keyboardPositionOffset();
 
-  /// @brief Method get_onValueChanged, addr 0x5cd5018, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_onValueChanged, addr 0x5cbcc38, size 0x8, virtual false, abstract: false, final false
   inline ::HMUI::InputFieldView_InputFieldChanged* get_onValueChanged();
 
-  /// @brief Method get_selectionState, addr 0x5cd51a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_selectionState, addr 0x5cbcdc8, size 0x8, virtual false, abstract: false, final false
   inline ::HMUI::InputFieldView_SelectionState get_selectionState();
 
-  /// @brief Method get_text, addr 0x5cd51d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_text, addr 0x5cbcdf0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_text();
 
-  /// @brief Method get_useGlobalKeyboard, addr 0x5cd51b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_useGlobalKeyboard, addr 0x5cbcdd0, size 0x8, virtual false, abstract: false, final false
   inline bool get_useGlobalKeyboard();
 
-  /// @brief Method get_useSystemKeyboardIfAvailable, addr 0x5cd51b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_useSystemKeyboardIfAvailable, addr 0x5cbcdd8, size 0x8, virtual false, abstract: false, final false
   inline bool get_useSystemKeyboardIfAvailable();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_selectionStateDidChangeEvent, addr 0x5cd50e8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_selectionStateDidChangeEvent, addr 0x5cbcd08, size 0xc0, virtual false, abstract: false, final false
   inline void remove_selectionStateDidChangeEvent(::System::Action_1<::HMUI::InputFieldView_SelectionState>* value);
 
-  /// @brief Method set_onValueChanged, addr 0x5cd5020, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_onValueChanged, addr 0x5cbcc40, size 0x8, virtual false, abstract: false, final false
   inline void set_onValueChanged(::HMUI::InputFieldView_InputFieldChanged* value);
 
-  /// @brief Method set_text, addr 0x5cd51d8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method set_text, addr 0x5cbcdf8, size 0x54, virtual false, abstract: false, final false
   inline void set_text(::StringW value);
 
 protected:
@@ -595,7 +595,7 @@ public:
   InputFieldView(InputFieldView const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19688 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19686 };
 
   /// @brief Field kBlinkingRate offset 0xffffffff size 0x4
   static constexpr float_t kBlinkingRate{ static_cast<float_t>(0.4f) };

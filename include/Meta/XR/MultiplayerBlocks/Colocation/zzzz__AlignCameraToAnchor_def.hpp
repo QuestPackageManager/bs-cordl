@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/MultiplayerBlocks/Colocation/AlignCameraToAnchor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -33,15 +33,15 @@ public:
                       put = __cordl_internal_set__CameraAlignmentAnchor_k__BackingField)) ::UnityW<::GlobalNamespace::OVRSpatialAnchor>
       _CameraAlignmentAnchor_k__BackingField;
 
-  /// @brief Method Align, addr 0x5eced40, size 0x204, virtual false, abstract: false, final false
+  /// @brief Method Align, addr 0x5eb5fac, size 0x204, virtual false, abstract: false, final false
   inline void Align(::UnityEngine::Transform* anchorTransform);
 
   static inline ::Meta::XR::MultiplayerBlocks::Colocation::AlignCameraToAnchor* New_ctor();
 
-  /// @brief Method RealignToAnchor, addr 0x5ec6dc8, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method RealignToAnchor, addr 0x5eae034, size 0x2c, virtual false, abstract: false, final false
   inline void RealignToAnchor();
 
-  /// @brief Method Update, addr 0x5eced3c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5eb5fa8, size 0x4, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::UnityW<::GlobalNamespace::OVRSpatialAnchor> const& __cordl_internal_get__CameraAlignmentAnchor_k__BackingField() const;
@@ -50,15 +50,15 @@ public:
 
   constexpr void __cordl_internal_set__CameraAlignmentAnchor_k__BackingField(::UnityW<::GlobalNamespace::OVRSpatialAnchor> value);
 
-  /// @brief Method .ctor, addr 0x5ecef44, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5eb61b0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_CameraAlignmentAnchor, addr 0x5eced2c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CameraAlignmentAnchor, addr 0x5eb5f98, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::OVRSpatialAnchor> get_CameraAlignmentAnchor();
 
   /// [CompilerGenerated]
-  /// @brief Method set_CameraAlignmentAnchor, addr 0x5eced34, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CameraAlignmentAnchor, addr 0x5eb5fa0, size 0x8, virtual false, abstract: false, final false
   inline void set_CameraAlignmentAnchor(::GlobalNamespace::OVRSpatialAnchor* value);
 
 protected:
@@ -76,7 +76,7 @@ public:
   AlignCameraToAnchor(AlignCameraToAnchor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21711 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21625 };
 
   /// [CompilerGenerated]
   /// @brief Field <CameraAlignmentAnchor>k__BackingField, offset: 0x20, size: 0x8, def value: None

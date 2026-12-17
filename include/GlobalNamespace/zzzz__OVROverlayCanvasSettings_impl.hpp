@@ -9,7 +9,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::GlobalNamespace::OVROverlayCanvasSettings> (*)()>(&::GlobalNamespace::OVROverlayCanvasSettings::get_Instance)> {
   constexpr static std::size_t size = 0xa4;
-  constexpr static std::size_t addrs = 0x62f0b28;
+  constexpr static std::size_t addrs = 0x62d7d94;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::OVROverlayCanvasSettings*>(), { "get_Instance", {}, {} })));
@@ -21,7 +21,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::GlobalNamespace::OVROverlayCanvasSettings> (*)()>(&::GlobalNamespace::OVROverlayCanvasSettings::GetOverlayCanvasSettings)> {
   constexpr static std::size_t size = 0x134;
-  constexpr static std::size_t addrs = 0x62f0bcc;
+  constexpr static std::size_t addrs = 0x62d7e38;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::OVROverlayCanvasSettings*>(), { "GetOverlayCanvasSettings", {}, {} })));
@@ -33,7 +33,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::OVROverlayCanvasSettings::*)()>(&::GlobalNamespace::OVROverlayCanvasSettings::ApplyGlobalSettings)> {
   constexpr static std::size_t size = 0x38;
-  constexpr static std::size_t addrs = 0x62f0dfc;
+  constexpr static std::size_t addrs = 0x62d8068;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::OVROverlayCanvasSettings*>(), { "ApplyGlobalSettings", {}, {} })));
@@ -46,7 +46,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::UnityEngine::Shader> (::GlobalNamespace::OVROverlayCanvasSettings::*)(::GlobalNamespace::OVROverlayCanvas_DrawMode)>(
     &::GlobalNamespace::OVROverlayCanvasSettings::GetShader)> {
   constexpr static std::size_t size = 0x30;
-  constexpr static std::size_t addrs = 0x62f0e34;
+  constexpr static std::size_t addrs = 0x62d80a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -60,7 +60,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)()>(&::GlobalNamespace::OVROverlayCanvasSettings::UsingBuiltInRenderPipeline)> {
   constexpr static std::size_t size = 0x94;
-  constexpr static std::size_t addrs = 0x62f0e64;
+  constexpr static std::size_t addrs = 0x62d80d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::OVROverlayCanvasSettings*>(), { "UsingBuiltInRenderPipeline", {}, {} })));
@@ -72,7 +72,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::by_ref<::UnityEngine::Shader*>, ::StringW, ::StringW)>(&::GlobalNamespace::OVROverlayCanvasSettings::EnsureShaderInitialized)> {
   constexpr static std::size_t size = 0x160;
-  constexpr static std::size_t addrs = 0x62f0ef8;
+  constexpr static std::size_t addrs = 0x62d8164;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -86,7 +86,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::OVROverlayCanvasSettings::*)()>(&::GlobalNamespace::OVROverlayCanvasSettings::EnsureInitialized)> {
   constexpr static std::size_t size = 0xfc;
-  constexpr static std::size_t addrs = 0x62f0d00;
+  constexpr static std::size_t addrs = 0x62d7f6c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::OVROverlayCanvasSettings*>(), { "EnsureInitialized", {}, {} })));
@@ -98,7 +98,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::OVROverlayCanvasSettings::*)()>(&::GlobalNamespace::OVROverlayCanvasSettings::OnValidate)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x62f1058;
+  constexpr static std::size_t addrs = 0x62d82c4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::OVROverlayCanvasSettings*>(), { "OnValidate", {}, {} })));
@@ -110,7 +110,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::OVROverlayCanvasSettings::*)()>(&::GlobalNamespace::OVROverlayCanvasSettings::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x62f105c;
+  constexpr static std::size_t addrs = 0x62d82c8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::OVROverlayCanvasSettings*>(), { ".ctor", {}, {} })));

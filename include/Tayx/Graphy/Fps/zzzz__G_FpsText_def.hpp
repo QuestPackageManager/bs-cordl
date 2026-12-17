@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Tayx/Graphy/Fps/G_FpsText.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(G_FpsText)
@@ -73,24 +73,24 @@ public:
   /// @brief Field m_zero1PercentFpsText, offset 0x48, size 0x8
   __declspec(property(get = __cordl_internal_get_m_zero1PercentFpsText, put = __cordl_internal_set_m_zero1PercentFpsText)) ::UnityW<::UnityEngine::UI::Text> m_zero1PercentFpsText;
 
-  /// @brief Method Awake, addr 0x68a5e5c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x688d0d4, size 0x4, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method Init, addr 0x68a57b4, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x688ca2c, size 0x154, virtual false, abstract: false, final false
   inline void Init();
 
   static inline ::Tayx::Graphy::Fps::G_FpsText* New_ctor();
 
-  /// @brief Method SetFpsRelatedTextColor, addr 0x68a61e4, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method SetFpsRelatedTextColor, addr 0x688d45c, size 0xa0, virtual false, abstract: false, final false
   inline void SetFpsRelatedTextColor(::UnityEngine::UI::Text* text, float_t fps);
 
-  /// @brief Method SetFrameTimeRelatedTextColor, addr 0x68a6284, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method SetFrameTimeRelatedTextColor, addr 0x688d4fc, size 0xb4, virtual false, abstract: false, final false
   inline void SetFrameTimeRelatedTextColor(::UnityEngine::UI::Text* text, float_t frameTime);
 
-  /// @brief Method Update, addr 0x68a5e60, size 0x384, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x688d0d8, size 0x384, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdateParameters, addr 0x68a5798, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method UpdateParameters, addr 0x688ca10, size 0x1c, virtual false, abstract: false, final false
   inline void UpdateParameters();
 
   constexpr ::UnityW<::UnityEngine::UI::Text> const& __cordl_internal_get_m_avgFpsText() const;
@@ -177,7 +177,7 @@ public:
 
   constexpr void __cordl_internal_set_m_zero1PercentFpsText(::UnityW<::UnityEngine::UI::Text> value);
 
-  /// @brief Method .ctor, addr 0x68a6338, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x688d5b0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -195,7 +195,7 @@ public:
   G_FpsText(G_FpsText const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22282 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22198 };
 
   /// @brief Field m_msStringFormat offset 0xffffffff size 0x8
   static constexpr ::ConstString m_msStringFormat{ u"0.0" };

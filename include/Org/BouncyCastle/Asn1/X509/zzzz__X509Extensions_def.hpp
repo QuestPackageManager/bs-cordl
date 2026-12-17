@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/X509/X509Extensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Encodable_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(X509Extensions)
 namespace Org::BouncyCastle::Asn1::X509 {
 class X509Extension;
@@ -163,37 +163,37 @@ public:
   /// @brief Field ordering, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_ordering, put = __cordl_internal_set_ordering)) ::System::Collections::IList* ordering;
 
-  /// @brief Method Equivalent, addr 0x391e5a0, size 0x5a0, virtual false, abstract: false, final false
+  /// @brief Method Equivalent, addr 0x3908db8, size 0x5a0, virtual false, abstract: false, final false
   inline bool Equivalent(::Org::BouncyCastle::Asn1::X509::X509Extensions* other);
 
-  /// @brief Method GetCriticalExtensionOids, addr 0x391f1e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetCriticalExtensionOids, addr 0x39099fc, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Asn1::DerObjectIdentifier*> GetCriticalExtensionOids();
 
-  /// @brief Method GetExtension, addr 0x391c7d8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GetExtension, addr 0x3906ff0, size 0xc, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::X509::X509Extension* GetExtension(::Org::BouncyCastle::Asn1::X509::X509Extensions* extensions, ::Org::BouncyCastle::Asn1::DerObjectIdentifier* oid);
 
-  /// @brief Method GetExtension, addr 0x391b834, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method GetExtension, addr 0x390604c, size 0x104, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::X509Extension* GetExtension(::Org::BouncyCastle::Asn1::DerObjectIdentifier* oid);
 
-  /// @brief Method GetExtensionOids, addr 0x391eb40, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetExtensionOids, addr 0x3909358, size 0x5c, virtual false, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Asn1::DerObjectIdentifier*> GetExtensionOids();
 
-  /// @brief Method GetExtensionOids, addr 0x391ecdc, size 0x508, virtual false, abstract: false, final false
+  /// @brief Method GetExtensionOids, addr 0x39094f4, size 0x508, virtual false, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Asn1::DerObjectIdentifier*> GetExtensionOids(bool isCritical);
 
-  /// @brief Method GetExtensionParsedValue, addr 0x3909e88, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GetExtensionParsedValue, addr 0x38f46a0, size 0xc, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Asn1Encodable* GetExtensionParsedValue(::Org::BouncyCastle::Asn1::X509::X509Extensions* extensions, ::Org::BouncyCastle::Asn1::DerObjectIdentifier* oid);
 
-  /// @brief Method GetExtensionParsedValue, addr 0x391c7e4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method GetExtensionParsedValue, addr 0x3906ffc, size 0x1c, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Encodable* GetExtensionParsedValue(::Org::BouncyCastle::Asn1::DerObjectIdentifier* oid);
 
-  /// @brief Method GetInstance, addr 0x391c800, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x3907018, size 0x7c, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::X509::X509Extensions* GetInstance(::Org::BouncyCastle::Asn1::Asn1TaggedObject* obj, bool explicitly);
 
-  /// @brief Method GetInstance, addr 0x3917ab0, size 0x220, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x39022c8, size 0x220, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::X509::X509Extensions* GetInstance(::System::Object* obj);
 
-  /// @brief Method GetNonCriticalExtensionOids, addr 0x391ecd4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetNonCriticalExtensionOids, addr 0x39094ec, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Asn1::DerObjectIdentifier*> GetNonCriticalExtensionOids();
 
   /// @brief [Obsolete]
@@ -214,13 +214,13 @@ public:
   static inline ::Org::BouncyCastle::Asn1::X509::X509Extensions* New_ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
   /// [Obsolete("Use ExtensionOids IEnumerable property")]
-  /// @brief Method Oids, addr 0x391deb4, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method Oids, addr 0x39086cc, size 0xac, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* Oids();
 
-  /// @brief Method ToAsn1Object, addr 0x391dfc4, size 0x5dc, virtual true, abstract: false, final false
+  /// @brief Method ToAsn1Object, addr 0x39087dc, size 0x5dc, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ToAsn1Object();
 
-  /// @brief Method ToOidArray, addr 0x391eb9c, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method ToOidArray, addr 0x39093b4, size 0x138, virtual false, abstract: false, final false
   static inline ::ArrayW<::Org::BouncyCastle::Asn1::DerObjectIdentifier*> ToOidArray(::System::Collections::IList* oids);
 
   constexpr ::System::Collections::IDictionary* const& __cordl_internal_get_extensions() const;
@@ -236,27 +236,27 @@ public:
   constexpr void __cordl_internal_set_ordering(::System::Collections::IList* value);
 
   /// [Obsolete]
-  /// @brief Method .ctor, addr 0x391d580, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3907d98, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Hashtable* extensions);
 
-  /// @brief Method .ctor, addr 0x391d03c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3907854, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::IDictionary* extensions);
 
   /// [Obsolete]
-  /// @brief Method .ctor, addr 0x391da38, size 0x47c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3908250, size 0x47c, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::ArrayList* oids, ::System::Collections::ArrayList* values);
 
-  /// @brief Method .ctor, addr 0x391aacc, size 0x4d4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39052e4, size 0x4d4, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::IList* oids, ::System::Collections::IList* values);
 
   /// [Obsolete]
-  /// @brief Method .ctor, addr 0x391d58c, size 0x4ac, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3907da4, size 0x4ac, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::ArrayList* ordering, ::System::Collections::Hashtable* extensions);
 
-  /// @brief Method .ctor, addr 0x391d048, size 0x538, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3907860, size 0x538, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::IList* ordering, ::System::Collections::IDictionary* extensions);
 
-  /// @brief Method .ctor, addr 0x391c87c, size 0x7c0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3907094, size 0x7c0, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
   static inline ::Org::BouncyCastle::Asn1::DerObjectIdentifier* getStaticF_AuditIdentity();
@@ -323,7 +323,7 @@ public:
 
   static inline ::Org::BouncyCastle::Asn1::DerObjectIdentifier* getStaticF_TargetInformation();
 
-  /// @brief Method get_ExtensionOids, addr 0x391df60, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_ExtensionOids, addr 0x3908778, size 0x64, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerable* get_ExtensionOids();
 
   static inline void setStaticF_AuditIdentity(::Org::BouncyCastle::Asn1::DerObjectIdentifier* value);

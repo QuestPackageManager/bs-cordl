@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/XmlParserContext.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/zzzz__XmlSpace_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlParserContext)
 namespace System::Text {
 class Encoding;
@@ -153,48 +153,48 @@ public:
 
   constexpr void __cordl_internal_set__xmlSpace(::System::Xml::XmlSpace value);
 
-  /// @brief Method .ctor, addr 0x66f3e78, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66db0f0, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::XmlNameTable* nt, ::System::Xml::XmlNamespaceManager* nsMgr, ::StringW docTypeName, ::StringW pubId, ::StringW sysId, ::StringW internalSubset, ::StringW baseURI,
                     ::StringW xmlLang, ::System::Xml::XmlSpace xmlSpace);
 
-  /// @brief Method .ctor, addr 0x66f3ea4, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66db11c, size 0x178, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::XmlNameTable* nt, ::System::Xml::XmlNamespaceManager* nsMgr, ::StringW docTypeName, ::StringW pubId, ::StringW sysId, ::StringW internalSubset, ::StringW baseURI,
                     ::StringW xmlLang, ::System::Xml::XmlSpace xmlSpace, ::System::Text::Encoding* enc);
 
-  /// @brief Method .ctor, addr 0x66f3e2c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66db0a4, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::XmlNameTable* nt, ::System::Xml::XmlNamespaceManager* nsMgr, ::StringW xmlLang, ::System::Xml::XmlSpace xmlSpace);
 
-  /// @brief Method get_BaseURI, addr 0x66f4044, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BaseURI, addr 0x66db2bc, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_BaseURI();
 
-  /// @brief Method get_DocTypeName, addr 0x66f402c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DocTypeName, addr 0x66db2a4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_DocTypeName();
 
-  /// @brief Method get_Encoding, addr 0x66f4064, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Encoding, addr 0x66db2dc, size 0x8, virtual false, abstract: false, final false
   inline ::System::Text::Encoding* get_Encoding();
 
-  /// @brief Method get_HasDtdInfo, addr 0x66f406c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method get_HasDtdInfo, addr 0x66db2e4, size 0x70, virtual false, abstract: false, final false
   inline bool get_HasDtdInfo();
 
-  /// @brief Method get_InternalSubset, addr 0x66f404c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_InternalSubset, addr 0x66db2c4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_InternalSubset();
 
-  /// @brief Method get_NameTable, addr 0x66f401c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_NameTable, addr 0x66db294, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlNameTable* get_NameTable();
 
-  /// @brief Method get_NamespaceManager, addr 0x66f4024, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_NamespaceManager, addr 0x66db29c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlNamespaceManager* get_NamespaceManager();
 
-  /// @brief Method get_PublicId, addr 0x66f4034, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_PublicId, addr 0x66db2ac, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_PublicId();
 
-  /// @brief Method get_SystemId, addr 0x66f403c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SystemId, addr 0x66db2b4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_SystemId();
 
-  /// @brief Method get_XmlLang, addr 0x66f4054, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_XmlLang, addr 0x66db2cc, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_XmlLang();
 
-  /// @brief Method get_XmlSpace, addr 0x66f405c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_XmlSpace, addr 0x66db2d4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlSpace get_XmlSpace();
 
 protected:
@@ -212,7 +212,7 @@ public:
   XmlParserContext(XmlParserContext const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11286 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11284 };
 
   /// @brief Field _nt, offset: 0x10, size: 0x8, def value: None
   ::System::Xml::XmlNameTable* ____nt;

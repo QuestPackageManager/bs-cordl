@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Tls/CombinedHash.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CombinedHash)
 namespace Org::BouncyCastle::Crypto::Tls {
@@ -48,50 +48,50 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::Tls::TlsHandshakeHash"
   constexpr operator ::Org::BouncyCastle::Crypto::Tls::TlsHandshakeHash*() noexcept;
 
-  /// @brief Method BlockUpdate, addr 0x36ed434, size 0x140, virtual true, abstract: false, final false
+  /// @brief Method BlockUpdate, addr 0x36d7c4c, size 0x140, virtual true, abstract: false, final false
   inline void BlockUpdate(::ArrayW<uint8_t> input, int32_t inOff, int32_t len);
 
-  /// @brief Method DoFinal, addr 0x36ed574, size 0x1f4, virtual true, abstract: false, final false
+  /// @brief Method DoFinal, addr 0x36d7d8c, size 0x1f4, virtual true, abstract: false, final false
   inline int32_t DoFinal(::ArrayW<uint8_t> output, int32_t outOff);
 
-  /// @brief Method ForkPrfHash, addr 0x36eced4, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method ForkPrfHash, addr 0x36d76ec, size 0x5c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::IDigest* ForkPrfHash();
 
-  /// @brief Method GetByteLength, addr 0x36ed0b0, size 0x14c, virtual true, abstract: false, final false
+  /// @brief Method GetByteLength, addr 0x36d78c8, size 0x14c, virtual true, abstract: false, final false
   inline int32_t GetByteLength();
 
-  /// @brief Method GetDigestSize, addr 0x36ed1fc, size 0x118, virtual true, abstract: false, final false
+  /// @brief Method GetDigestSize, addr 0x36d7a14, size 0x118, virtual true, abstract: false, final false
   inline int32_t GetDigestSize();
 
-  /// @brief Method GetFinalHash, addr 0x36ecf30, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method GetFinalHash, addr 0x36d7748, size 0x4c, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> GetFinalHash(uint8_t hashAlgorithm);
 
-  /// @brief Method Init, addr 0x36ece1c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x36d7634, size 0x8, virtual true, abstract: false, final false
   inline void Init(::Org::BouncyCastle::Crypto::Tls::TlsContext* context);
 
   static inline ::Org::BouncyCastle::Crypto::Tls::CombinedHash* New_ctor();
 
   static inline ::Org::BouncyCastle::Crypto::Tls::CombinedHash* New_ctor(::Org::BouncyCastle::Crypto::Tls::CombinedHash* t);
 
-  /// @brief Method NotifyPrfDetermined, addr 0x36ece24, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method NotifyPrfDetermined, addr 0x36d763c, size 0x4, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Tls::TlsHandshakeHash* NotifyPrfDetermined();
 
-  /// @brief Method Reset, addr 0x36ed768, size 0x10c, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x36d7f80, size 0x10c, virtual true, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method SealHashAlgorithms, addr 0x36ece74, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method SealHashAlgorithms, addr 0x36d768c, size 0x4, virtual true, abstract: false, final false
   inline void SealHashAlgorithms();
 
-  /// @brief Method Ssl3Complete, addr 0x36ed874, size 0x340, virtual true, abstract: false, final false
+  /// @brief Method Ssl3Complete, addr 0x36d808c, size 0x340, virtual true, abstract: false, final false
   inline void Ssl3Complete(::Org::BouncyCastle::Crypto::IDigest* d, ::ArrayW<uint8_t> ipad, ::ArrayW<uint8_t> opad, int32_t padLength);
 
-  /// @brief Method StopTracking, addr 0x36ece78, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method StopTracking, addr 0x36d7690, size 0x5c, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Tls::TlsHandshakeHash* StopTracking();
 
-  /// @brief Method TrackHashAlgorithm, addr 0x36ece28, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method TrackHashAlgorithm, addr 0x36d7640, size 0x4c, virtual true, abstract: false, final false
   inline void TrackHashAlgorithm(uint8_t hashAlgorithm);
 
-  /// @brief Method Update, addr 0x36ed314, size 0x120, virtual true, abstract: false, final false
+  /// @brief Method Update, addr 0x36d7b2c, size 0x120, virtual true, abstract: false, final false
   inline void Update(uint8_t input);
 
   constexpr ::Org::BouncyCastle::Crypto::Tls::TlsContext* const& __cordl_internal_get_mContext() const;
@@ -112,13 +112,13 @@ public:
 
   constexpr void __cordl_internal_set_mSha1(::Org::BouncyCastle::Crypto::IDigest* value);
 
-  /// @brief Method .ctor, addr 0x36ecd10, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36d7528, size 0x74, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x36ecd84, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36d759c, size 0x98, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::Tls::CombinedHash* t);
 
-  /// @brief Method get_AlgorithmName, addr 0x36ecf7c, size 0x134, virtual true, abstract: false, final false
+  /// @brief Method get_AlgorithmName, addr 0x36d7794, size 0x134, virtual true, abstract: false, final false
   inline ::StringW get_AlgorithmName();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::IDigest"

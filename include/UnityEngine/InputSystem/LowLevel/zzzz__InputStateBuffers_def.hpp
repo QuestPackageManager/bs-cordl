@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/LowLevel/InputStateBuffers.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(InputStateBuffers)
@@ -37,22 +37,22 @@ public:
   // Declarations
   __declspec(property(get = get_valid)) bool valid;
 
-  /// @brief Method GetBackBuffer, addr 0x6a24cf4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method GetBackBuffer, addr 0x6a0bf6c, size 0x28, virtual false, abstract: false, final false
   inline void* GetBackBuffer(int32_t deviceIndex);
 
-  /// @brief Method GetFrontBuffer, addr 0x6a24c60, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method GetFrontBuffer, addr 0x6a0bed8, size 0x24, virtual false, abstract: false, final false
   inline void* GetFrontBuffer(int32_t deviceIndex);
 
-  /// @brief Method SetBackBuffer, addr 0x6a24f70, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method SetBackBuffer, addr 0x6a0c1e8, size 0x20, virtual false, abstract: false, final false
   inline void SetBackBuffer(int32_t deviceIndex, void* ptr);
 
-  /// @brief Method SetFrontBuffer, addr 0x6a24f54, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method SetFrontBuffer, addr 0x6a0c1cc, size 0x1c, virtual false, abstract: false, final false
   inline void SetFrontBuffer(int32_t deviceIndex, void* ptr);
 
-  /// @brief Method SwapBuffers, addr 0x6a2562c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method SwapBuffers, addr 0x6a0c8a4, size 0x34, virtual false, abstract: false, final false
   inline void SwapBuffers(int32_t deviceIndex);
 
-  /// @brief Method get_valid, addr 0x6a2561c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_valid, addr 0x6a0c894, size 0x10, virtual false, abstract: false, final false
   inline bool get_valid();
 
   // Ctor Parameters []
@@ -64,7 +64,7 @@ public:
   constexpr InputStateBuffers_DoubleBuffers(void* deviceToBufferMapping, int32_t deviceCount) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11033 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11031 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -106,42 +106,42 @@ public:
   /// @brief Field s_ResetMaskBuffer, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_ResetMaskBuffer, put = setStaticF_s_ResetMaskBuffer)) void* s_ResetMaskBuffer;
 
-  /// @brief Method AllocateAll, addr 0x6a24d84, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method AllocateAll, addr 0x6a0bffc, size 0x104, virtual false, abstract: false, final false
   inline void AllocateAll(::ArrayW<::UnityEngine::InputSystem::InputDevice*> devices, int32_t deviceCount);
 
-  /// @brief Method ComputeSizeOfSingleStateBuffer, addr 0x6a24e88, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method ComputeSizeOfSingleStateBuffer, addr 0x6a0c100, size 0x6c, virtual false, abstract: false, final false
   static inline uint32_t ComputeSizeOfSingleStateBuffer(::ArrayW<::UnityEngine::InputSystem::InputDevice*> devices, int32_t deviceCount);
 
-  /// @brief Method FreeAll, addr 0x6a24f90, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method FreeAll, addr 0x6a0c208, size 0xe4, virtual false, abstract: false, final false
   inline void FreeAll();
 
-  /// @brief Method GetBackBufferForDevice, addr 0x6a24c84, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method GetBackBufferForDevice, addr 0x6a0befc, size 0x70, virtual false, abstract: false, final false
   static inline void* GetBackBufferForDevice(int32_t deviceIndex);
 
-  /// @brief Method GetDoubleBuffersFor, addr 0x6a24b28, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method GetDoubleBuffersFor, addr 0x6a0bda0, size 0xcc, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::LowLevel::InputStateBuffers_DoubleBuffers GetDoubleBuffersFor(::UnityEngine::InputSystem::LowLevel::InputUpdateType updateType);
 
-  /// @brief Method GetFrontBufferForDevice, addr 0x6a24bf4, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method GetFrontBufferForDevice, addr 0x6a0be6c, size 0x6c, virtual false, abstract: false, final false
   static inline void* GetFrontBufferForDevice(int32_t deviceIndex);
 
-  /// @brief Method MigrateAll, addr 0x6a25074, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method MigrateAll, addr 0x6a0c2ec, size 0x160, virtual false, abstract: false, final false
   inline void MigrateAll(::ArrayW<::UnityEngine::InputSystem::InputDevice*> devices, int32_t deviceCount, ::UnityEngine::InputSystem::LowLevel::InputStateBuffers oldBuffers);
 
-  /// @brief Method MigrateDoubleBuffer, addr 0x6a251d4, size 0x224, virtual false, abstract: false, final false
+  /// @brief Method MigrateDoubleBuffer, addr 0x6a0c44c, size 0x224, virtual false, abstract: false, final false
   static inline void MigrateDoubleBuffer(::UnityEngine::InputSystem::LowLevel::InputStateBuffers_DoubleBuffers newBuffer, ::ArrayW<::UnityEngine::InputSystem::InputDevice*> devices,
                                          int32_t deviceCount, ::UnityEngine::InputSystem::LowLevel::InputStateBuffers_DoubleBuffers oldBuffer);
 
-  /// @brief Method MigrateSingleBuffer, addr 0x6a253f8, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method MigrateSingleBuffer, addr 0x6a0c670, size 0x134, virtual false, abstract: false, final false
   static inline void MigrateSingleBuffer(void* newBuffer, ::ArrayW<::UnityEngine::InputSystem::InputDevice*> devices, int32_t deviceCount, void* oldBuffer);
 
-  /// @brief Method NextDeviceOffset, addr 0x6a2552c, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method NextDeviceOffset, addr 0x6a0c7a4, size 0xf0, virtual false, abstract: false, final false
   static inline uint32_t NextDeviceOffset(uint32_t currentOffset, ::UnityEngine::InputSystem::InputDevice* device);
 
-  /// @brief Method SetUpDeviceToBufferMappings, addr 0x6a24ef4, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method SetUpDeviceToBufferMappings, addr 0x6a0c16c, size 0x60, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::LowLevel::InputStateBuffers_DoubleBuffers SetUpDeviceToBufferMappings(int32_t deviceCount, ::by_ref<uint8_t*> bufferPtr, uint32_t sizePerBuffer,
                                                                                                                   uint32_t mappingTableSizePerBuffer);
 
-  /// @brief Method SwitchTo, addr 0x6a24d1c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method SwitchTo, addr 0x6a0bf94, size 0x68, virtual false, abstract: false, final false
   static inline void SwitchTo(::UnityEngine::InputSystem::LowLevel::InputStateBuffers buffers, ::UnityEngine::InputSystem::LowLevel::InputUpdateType update);
 
   static inline ::UnityEngine::InputSystem::LowLevel::InputStateBuffers_DoubleBuffers getStaticF_s_CurrentBuffers();
@@ -172,7 +172,7 @@ public:
                               ::UnityEngine::InputSystem::LowLevel::InputStateBuffers_DoubleBuffers m_PlayerStateBuffers) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11034 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11032 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x38 };

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Dynamic/GetMemberBinder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Dynamic/zzzz__DynamicMetaObjectBinder_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(GetMemberBinder)
 namespace System::Dynamic {
 class DynamicMetaObject;
@@ -41,10 +41,10 @@ public:
   /// @brief Field <Name>k__BackingField, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get__Name_k__BackingField, put = __cordl_internal_set__Name_k__BackingField)) ::StringW _Name_k__BackingField;
 
-  /// @brief Method Bind, addr 0x6421a84, size 0xb0, virtual true, abstract: false, final true
+  /// @brief Method Bind, addr 0x6408cfc, size 0xb0, virtual true, abstract: false, final true
   inline ::System::Dynamic::DynamicMetaObject* Bind(::System::Dynamic::DynamicMetaObject* target, ::ArrayW<::System::Dynamic::DynamicMetaObject*> args);
 
-  /// @brief Method FallbackGetMember, addr 0x6420734, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method FallbackGetMember, addr 0x64079ac, size 0x10, virtual false, abstract: false, final false
   inline ::System::Dynamic::DynamicMetaObject* FallbackGetMember(::System::Dynamic::DynamicMetaObject* target);
 
   /// @brief Method FallbackGetMember, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -64,21 +64,21 @@ public:
 
   constexpr void __cordl_internal_set__Name_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x64219cc, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6408c44, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(::StringW name, bool ignoreCase);
 
   /// [CompilerGenerated]
-  /// @brief Method get_IgnoreCase, addr 0x6421a7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IgnoreCase, addr 0x6408cf4, size 0x8, virtual false, abstract: false, final false
   inline bool get_IgnoreCase();
 
-  /// @brief Method get_IsStandardBinder, addr 0x6421b68, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_IsStandardBinder, addr 0x6408de0, size 0x8, virtual true, abstract: false, final true
   inline bool get_IsStandardBinder();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Name, addr 0x6421a74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x6408cec, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ReturnType, addr 0x6421a44, size 0x30, virtual true, abstract: false, final true
+  /// @brief Method get_ReturnType, addr 0x6408cbc, size 0x30, virtual true, abstract: false, final true
   inline ::System::Type* get_ReturnType();
 
 protected:
@@ -96,7 +96,7 @@ public:
   GetMemberBinder(GetMemberBinder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17228 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17226 };
 
   /// [CompilerGenerated]
   /// @brief Field <Name>k__BackingField, offset: 0x18, size: 0x8, def value: None

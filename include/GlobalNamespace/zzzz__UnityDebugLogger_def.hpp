@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/UnityDebugLogger.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(UnityDebugLogger)
 namespace GlobalNamespace {
 class IBeatSaberLogger;
@@ -32,33 +32,33 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IBeatSaberLogger"
   constexpr operator ::GlobalNamespace::IBeatSaberLogger*() noexcept;
 
-  /// @brief Method Log, addr 0x5d39610, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method Log, addr 0x5d20ed0, size 0x5c, virtual true, abstract: false, final true
   inline void Log(::StringW message);
 
-  /// @brief Method Log, addr 0x5d3966c, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method Log, addr 0x5d20f2c, size 0xc0, virtual true, abstract: false, final true
   inline void Log(::StringW message, ::System::Object* context);
 
-  /// @brief Method LogError, addr 0x5d39848, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method LogError, addr 0x5d21108, size 0x5c, virtual true, abstract: false, final true
   inline void LogError(::StringW message);
 
-  /// @brief Method LogError, addr 0x5d398a4, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method LogError, addr 0x5d21164, size 0xc0, virtual true, abstract: false, final true
   inline void LogError(::StringW message, ::System::Object* context);
 
-  /// @brief Method LogException, addr 0x5d39964, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method LogException, addr 0x5d21224, size 0x5c, virtual true, abstract: false, final true
   inline void LogException(::System::Exception* exception);
 
-  /// @brief Method LogException, addr 0x5d399c0, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method LogException, addr 0x5d21280, size 0xc0, virtual true, abstract: false, final true
   inline void LogException(::System::Exception* exception, ::System::Object* context);
 
-  /// @brief Method LogWarning, addr 0x5d3972c, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method LogWarning, addr 0x5d20fec, size 0x5c, virtual true, abstract: false, final true
   inline void LogWarning(::StringW message);
 
-  /// @brief Method LogWarning, addr 0x5d39788, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method LogWarning, addr 0x5d21048, size 0xc0, virtual true, abstract: false, final true
   inline void LogWarning(::StringW message, ::System::Object* context);
 
   static inline ::GlobalNamespace::UnityDebugLogger* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5d39a80, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d21340, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::GlobalNamespace::IBeatSaberLogger"

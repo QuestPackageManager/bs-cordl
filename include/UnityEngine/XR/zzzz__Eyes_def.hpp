@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/Eyes.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -39,19 +39,19 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::XR::Eyes>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::XR::Eyes>*();
 
-  /// @brief Method Equals, addr 0x731253c, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x72f97c4, size 0x8c, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x73125c8, size 0x24, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x72f9850, size 0x24, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::XR::Eyes other);
 
-  /// @brief Method GetHashCode, addr 0x73125ec, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x72f9874, size 0x14, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method get_deviceId, addr 0x731252c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_deviceId, addr 0x72f97b4, size 0x8, virtual false, abstract: false, final false
   inline uint64_t get_deviceId();
 
-  /// @brief Method get_featureIndex, addr 0x7312534, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_featureIndex, addr 0x72f97bc, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_featureIndex();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::XR::Eyes>"
@@ -66,7 +66,7 @@ public:
   constexpr Eyes(uint64_t m_DeviceId, uint32_t m_FeatureIndex) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22475 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22391 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

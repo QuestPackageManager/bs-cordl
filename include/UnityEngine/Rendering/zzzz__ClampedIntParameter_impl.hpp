@@ -7,7 +7,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Rendering::ClampedIntParameter::*)()>(&::UnityEngine::Rendering::ClampedIntParameter::get_value)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6c28894;
+  constexpr static std::size_t addrs = 0x6c0fb0c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -20,7 +20,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::ClampedIntParameter::*)(int32_t)>(&::UnityEngine::Rendering::ClampedIntParameter::set_value)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x6c2889c;
+  constexpr static std::size_t addrs = 0x6c0fb14;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -34,7 +34,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::ClampedIntParameter::*)(int32_t, int32_t, int32_t, bool)>(
     &::UnityEngine::Rendering::ClampedIntParameter::_ctor)> {
   constexpr static std::size_t size = 0x2c;
-  constexpr static std::size_t addrs = 0x6c288b8;
+  constexpr static std::size_t addrs = 0x6c0fb30;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

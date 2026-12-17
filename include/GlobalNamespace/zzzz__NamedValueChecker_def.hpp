@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/NamedValueChecker.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(NamedValueChecker)
 namespace System::Text {
 class StringBuilder;
@@ -26,12 +26,12 @@ namespace GlobalNamespace {
 class CORDL_TYPE NamedValueChecker : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method Check, addr 0x5d3a5d0, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method Check, addr 0x5d21e90, size 0xe8, virtual false, abstract: false, final false
   static inline bool Check(::StringW fieldName, ::System::Object* value, ::System::Object* expectedValue, ::System::Text::StringBuilder* assertMessageSb);
 
   static inline ::GlobalNamespace::NamedValueChecker* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5d3a6b8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d21f78, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

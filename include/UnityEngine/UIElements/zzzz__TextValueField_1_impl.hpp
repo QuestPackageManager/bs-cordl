@@ -203,7 +203,7 @@ template <typename TValueType> inline bool UnityEngine::UIElements::TextValueFie
 template <typename TValueType> template <typename TDraggerType> inline void UnityEngine::UIElements::TextValueField_1<TValueType>::AddLabelDragger() {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::TextValueField_1<TValueType>*>(), { "AddLabelDragger", { ::i2c::class_of<TDraggerType>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDraggerType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDraggerType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method);
 }
 template <typename TValueType> inline void UnityEngine::UIElements::TextValueField_1<TValueType>::EnableLabelDragger(bool enable) {

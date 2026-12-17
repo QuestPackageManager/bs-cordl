@@ -573,7 +573,7 @@ System::Threading::Tasks::TaskFactory_1<TResult>::FromAsync(::System::Func_4<TAr
                                                 { ::i2c::class_of<TArg1>() },
                                                 { ::i2c::type_of<::System::Func_4<TArg1, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>*>(),
                                                   ::i2c::type_of<::System::Func_2<::System::IAsyncResult*, TResult>*>(), ::i2c::type_of<TArg1>(), ::i2c::type_of<::System::Object*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TArg1>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TArg1>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<TResult>*>(this, ___internal_method, beginMethod, endMethod, arg1, state);
 }
 template <typename TResult>
@@ -589,7 +589,7 @@ System::Threading::Tasks::TaskFactory_1<TResult>::FromAsyncImpl(::System::Func_4
                                                              { ::i2c::type_of<::System::Func_4<TArg1, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>*>(),
                                                                ::i2c::type_of<::System::Func_2<::System::IAsyncResult*, TResult>*>(), ::i2c::type_of<::System::Action_1<::System::IAsyncResult*>*>(),
                                                                ::i2c::type_of<TArg1>(), ::i2c::type_of<::System::Object*>(), ::i2c::type_of<::System::Threading::Tasks::TaskCreationOptions>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TArg1>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TArg1>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<TResult>*>(nullptr, ___internal_method, beginMethod, endFunction, endAction, arg1, state, creationOptions);
 }
 template <typename TResult>
@@ -606,7 +606,7 @@ System::Threading::Tasks::TaskFactory_1<TResult>::FromAsyncImpl(::System::Func_5
                             { ::i2c::type_of<::System::Func_5<TArg1, TArg2, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>*>(),
                               ::i2c::type_of<::System::Func_2<::System::IAsyncResult*, TResult>*>(), ::i2c::type_of<::System::Action_1<::System::IAsyncResult*>*>(), ::i2c::type_of<TArg1>(),
                               ::i2c::type_of<TArg2>(), ::i2c::type_of<::System::Object*>(), ::i2c::type_of<::System::Threading::Tasks::TaskCreationOptions>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TArg1>(), ::i2c::class_of<TArg2>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TArg1>(), ::i2c::class_of<TArg2>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<TResult>*>(nullptr, ___internal_method, beginMethod, endFunction, endAction, arg1, arg2, state, creationOptions);
 }
 template <typename TResult>
@@ -621,7 +621,7 @@ System::Threading::Tasks::TaskFactory_1<TResult>::FromAsync(::System::Func_6<TAr
                                                              { ::i2c::type_of<::System::Func_6<TArg1, TArg2, TArg3, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>*>(),
                                                                ::i2c::type_of<::System::Func_2<::System::IAsyncResult*, TResult>*>(), ::i2c::type_of<TArg1>(), ::i2c::type_of<TArg2>(),
                                                                ::i2c::type_of<TArg3>(), ::i2c::type_of<::System::Object*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TArg1>(), ::i2c::class_of<TArg2>(), ::i2c::class_of<TArg3>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TArg1>(), ::i2c::class_of<TArg2>(), ::i2c::class_of<TArg3>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<TResult>*>(this, ___internal_method, beginMethod, endMethod, arg1, arg2, arg3, state);
 }
 template <typename TResult>
@@ -638,7 +638,7 @@ System::Threading::Tasks::TaskFactory_1<TResult>::FromAsyncImpl(::System::Func_6
                             { ::i2c::type_of<::System::Func_6<TArg1, TArg2, TArg3, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>*>(),
                               ::i2c::type_of<::System::Func_2<::System::IAsyncResult*, TResult>*>(), ::i2c::type_of<::System::Action_1<::System::IAsyncResult*>*>(), ::i2c::type_of<TArg1>(),
                               ::i2c::type_of<TArg2>(), ::i2c::type_of<TArg3>(), ::i2c::type_of<::System::Object*>(), ::i2c::type_of<::System::Threading::Tasks::TaskCreationOptions>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TArg1>(), ::i2c::class_of<TArg2>(), ::i2c::class_of<TArg3>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TArg1>(), ::i2c::class_of<TArg2>(), ::i2c::class_of<TArg3>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<TResult>*>(nullptr, ___internal_method, beginMethod, endFunction, endAction, arg1, arg2, arg3, state, creationOptions);
 }
 template <typename TResult>
@@ -655,7 +655,7 @@ System::Threading::Tasks::TaskFactory_1<TResult>::FromAsyncTrim(TInstance thisRe
                                                              { ::i2c::type_of<TInstance>(), ::i2c::type_of<TArgs>(),
                                                                ::i2c::type_of<::System::Func_5<TInstance, TArgs, ::System::AsyncCallback*, ::System::Object*, ::System::IAsyncResult*>*>(),
                                                                ::i2c::type_of<::System::Func_3<TInstance, ::System::IAsyncResult*, TResult>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TInstance>(), ::i2c::class_of<TArgs>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TInstance>(), ::i2c::class_of<TArgs>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<TResult>*>(nullptr, ___internal_method, thisRef, args, beginMethod, endMethod);
 }
 template <typename TResult> inline ::System::Threading::Tasks::TaskFactory_1<TResult>* System::Threading::Tasks::TaskFactory_1<TResult>::New_ctor() {

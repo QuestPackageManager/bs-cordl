@@ -76,7 +76,7 @@ inline U UnityEngine::UIElements::UxmlEnumAttributeDescription_1<T>::ConvertValu
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::UxmlEnumAttributeDescription_1<T>*>(),
                                                            { "ConvertValueToEnum", { ::i2c::class_of<U>() }, { ::i2c::type_of<::StringW>(), ::i2c::type_of<U>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<U>(nullptr, ___internal_method, v, defaultValue);
 }
 template <typename T> inline ::StringW UnityEngine::UIElements::UxmlEnumAttributeDescription_1<T>::GetEnumNameErrorMessage(::StringW v, ::System::Type* enumType) {

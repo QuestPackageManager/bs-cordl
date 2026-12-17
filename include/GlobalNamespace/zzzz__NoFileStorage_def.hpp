@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/NoFileStorage.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(NoFileStorage)
 namespace GlobalNamespace {
 class IFileStorage;
@@ -38,21 +38,21 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IFileStorage"
   constexpr operator ::GlobalNamespace::IFileStorage*() noexcept;
 
-  /// @brief Method DeleteFileAsync, addr 0x35c4e40, size 0x94, virtual true, abstract: false, final true
+  /// @brief Method DeleteFileAsync, addr 0x35af658, size 0x94, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task* DeleteFileAsync(::StringW fileName, ::GlobalNamespace::StoragePreference storageLocation);
 
-  /// @brief Method FileExistsAsync, addr 0x35c4ed4, size 0x70, virtual true, abstract: false, final true
+  /// @brief Method FileExistsAsync, addr 0x35af6ec, size 0x70, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task_1<bool>* FileExistsAsync(::StringW fileName, ::GlobalNamespace::StoragePreference storageLocation);
 
-  /// @brief Method LoadFileAsync, addr 0x35c4dd0, size 0x70, virtual true, abstract: false, final true
+  /// @brief Method LoadFileAsync, addr 0x35af5e8, size 0x70, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task_1<::StringW>* LoadFileAsync(::StringW fileName, ::GlobalNamespace::StoragePreference storageLocation);
 
   static inline ::GlobalNamespace::NoFileStorage* New_ctor();
 
-  /// @brief Method SaveFileAsync, addr 0x35c4d3c, size 0x94, virtual true, abstract: false, final true
+  /// @brief Method SaveFileAsync, addr 0x35af554, size 0x94, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task* SaveFileAsync(::StringW fileName, ::StringW value, ::GlobalNamespace::StoragePreference storageLocation);
 
-  /// @brief Method .ctor, addr 0x35c4f44, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35af75c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::GlobalNamespace::IFileStorage"
@@ -73,7 +73,7 @@ public:
   NoFileStorage(NoFileStorage const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24132 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24048 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

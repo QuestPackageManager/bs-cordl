@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Experimental/Rendering/XROcclusionMesh.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -53,24 +53,24 @@ public:
   /// @brief Field m_Pass, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_m_Pass, put = __cordl_internal_set_m_Pass)) ::UnityEngine::Experimental::Rendering::XRPass* m_Pass;
 
-  /// @brief Method CreateOcclusionMeshCombined, addr 0x6b9bdc4, size 0x354, virtual false, abstract: false, final false
+  /// @brief Method CreateOcclusionMeshCombined, addr 0x6b8303c, size 0x354, virtual false, abstract: false, final false
   inline void CreateOcclusionMeshCombined();
 
-  /// @brief Method IsOcclusionMeshSupported, addr 0x6b9b42c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method IsOcclusionMeshSupported, addr 0x6b826a4, size 0x8c, virtual false, abstract: false, final false
   inline bool IsOcclusionMeshSupported();
 
   static inline ::UnityEngine::Experimental::Rendering::XROcclusionMesh* New_ctor(::UnityEngine::Experimental::Rendering::XRPass* xrPass);
 
-  /// @brief Method RenderOcclusionMesh, addr 0x6b9b530, size 0x3bc, virtual false, abstract: false, final false
+  /// @brief Method RenderOcclusionMesh, addr 0x6b827a8, size 0x3bc, virtual false, abstract: false, final false
   inline void RenderOcclusionMesh(::UnityEngine::Rendering::CommandBuffer* cmd, float_t occlusionMeshScale, bool yFlip);
 
-  /// @brief Method SetMaterial, addr 0x6b9b36c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetMaterial, addr 0x6b825e4, size 0x8, virtual false, abstract: false, final false
   inline void SetMaterial(::UnityEngine::Material* mat);
 
-  /// @brief Method TryGetOcclusionMeshCombinedHashCode, addr 0x6b9bccc, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method TryGetOcclusionMeshCombinedHashCode, addr 0x6b82f44, size 0xf8, virtual false, abstract: false, final false
   inline bool TryGetOcclusionMeshCombinedHashCode(::by_ref<int32_t> hashCode);
 
-  /// @brief Method UpdateCombinedMesh, addr 0x6b9bbf8, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method UpdateCombinedMesh, addr 0x6b82e70, size 0xd4, virtual false, abstract: false, final false
   inline void UpdateCombinedMesh();
 
   constexpr ::UnityW<::UnityEngine::Mesh> const& __cordl_internal_get_m_CombinedMesh() const;
@@ -97,12 +97,12 @@ public:
 
   constexpr void __cordl_internal_set_m_Pass(::UnityEngine::Experimental::Rendering::XRPass* value);
 
-  /// @brief Method .ctor, addr 0x6b9b364, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b825dc, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Experimental::Rendering::XRPass* xrPass);
 
   static inline ::UnityEngine::Rendering::ProfilingSampler* getStaticF_k_OcclusionMeshProfilingSampler();
 
-  /// @brief Method get_hasValidOcclusionMesh, addr 0x6b9b374, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method get_hasValidOcclusionMesh, addr 0x6b825ec, size 0xb8, virtual false, abstract: false, final false
   inline bool get_hasValidOcclusionMesh();
 
   static inline void setStaticF_k_OcclusionMeshProfilingSampler(::UnityEngine::Rendering::ProfilingSampler* value);
@@ -122,7 +122,7 @@ public:
   XROcclusionMesh(XROcclusionMesh const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8727 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8725 };
 
   /// @brief Field m_Pass, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Experimental::Rendering::XRPass* ___m_Pass;

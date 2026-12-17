@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/TestSceneUsage.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -58,18 +58,18 @@ public:
 
   static inline ::GlobalNamespace::TestSceneUsage* New_ctor();
 
-  /// @brief Method Start, addr 0x5e93770, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e7a9dc, size 0x54, virtual false, abstract: false, final false
   inline void Start();
 
   /// [DebugMember((Meta.XR.ImmersiveDebugger.DebugColor)1)]
-  /// @brief Method TogglePassthrough, addr 0x5e93a10, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method TogglePassthrough, addr 0x5e7ac7c, size 0x4, virtual false, abstract: false, final false
   inline void TogglePassthrough();
 
   /// [DebugMember((Meta.XR.ImmersiveDebugger.DebugColor)1)]
-  /// @brief Method TogglePassthroughStatic, addr 0x5e93a14, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method TogglePassthroughStatic, addr 0x5e7ac80, size 0xa8, virtual false, abstract: false, final false
   static inline void TogglePassthroughStatic();
 
-  /// @brief Method Update, addr 0x5e937c4, size 0x24c, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5e7aa30, size 0x24c, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr float_t const& __cordl_internal_get__confidence() const;
@@ -120,7 +120,7 @@ public:
 
   constexpr void __cordl_internal_set_previousPassthroughEnabled(bool value);
 
-  /// @brief Method .ctor, addr 0x5e93abc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e7ad28, size 0x18, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -138,7 +138,7 @@ public:
   TestSceneUsage(TestSceneUsage const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18896 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18894 };
 
   /// @brief Field _eyeGazeComponent, offset: 0x20, size: 0x8, def value: None
   ::UnityW<::GlobalNamespace::OVREyeGaze> ____eyeGazeComponent;

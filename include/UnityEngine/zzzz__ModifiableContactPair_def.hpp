@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ModifiableContactPair.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
@@ -62,122 +62,122 @@ public:
   __declspec(property(get = get_otherColliderInstanceID)) int32_t otherColliderInstanceID;
 
   /// [FreeFunction("Physics::PhysXContactModificationExtension::GetActorAngularVelocity", true)]
-  /// @brief Method GetActorAngularVelocity, addr 0x703951c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetActorAngularVelocity, addr 0x70207a0, size 0x5c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3 GetActorAngularVelocity(::System::IntPtr actorPtr);
 
-  /// @brief Method GetActorAngularVelocity_Injected, addr 0x7039578, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetActorAngularVelocity_Injected, addr 0x70207fc, size 0x44, virtual false, abstract: false, final false
   static inline void GetActorAngularVelocity_Injected(::System::IntPtr actorPtr, ::by_ref<::UnityEngine::Vector3> ret);
 
   /// [FreeFunction("Physics::PhysXContactModificationExtension::GetActorLinearVelocity", true)]
-  /// @brief Method GetActorLinearVelocity, addr 0x703947c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetActorLinearVelocity, addr 0x7020700, size 0x5c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Vector3 GetActorLinearVelocity(::System::IntPtr actorPtr);
 
-  /// @brief Method GetActorLinearVelocity_Injected, addr 0x70394d8, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetActorLinearVelocity_Injected, addr 0x702075c, size 0x44, virtual false, abstract: false, final false
   static inline void GetActorLinearVelocity_Injected(::System::IntPtr actorPtr, ::by_ref<::UnityEngine::Vector3> ret);
 
-  /// @brief Method GetBounciness, addr 0x70398e8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetBounciness, addr 0x7020b6c, size 0x20, virtual false, abstract: false, final false
   inline float_t GetBounciness(int32_t i);
 
-  /// @brief Method GetContact, addr 0x7039784, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method GetContact, addr 0x7020a08, size 0x10, virtual false, abstract: false, final false
   inline ::UnityEngine::ModifiableContact* GetContact(int32_t index);
 
-  /// @brief Method GetContactPatch, addr 0x7039708, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method GetContactPatch, addr 0x702098c, size 0x18, virtual false, abstract: false, final false
   inline ::UnityEngine::ModifiableContactPatch* GetContactPatch();
 
-  /// @brief Method GetDynamicFriction, addr 0x70399c0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetDynamicFriction, addr 0x7020c44, size 0x20, virtual false, abstract: false, final false
   inline float_t GetDynamicFriction(int32_t i);
 
-  /// @brief Method GetFaceIndex, addr 0x7039aa0, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method GetFaceIndex, addr 0x7020d24, size 0x90, virtual false, abstract: false, final false
   inline uint32_t GetFaceIndex(int32_t i);
 
-  /// @brief Method GetMaxImpulse, addr 0x7039a2c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetMaxImpulse, addr 0x7020cb0, size 0x20, virtual false, abstract: false, final false
   inline float_t GetMaxImpulse(int32_t i);
 
-  /// @brief Method GetNormal, addr 0x70397b8, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method GetNormal, addr 0x7020a3c, size 0x24, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 GetNormal(int32_t i);
 
-  /// @brief Method GetPoint, addr 0x7039760, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method GetPoint, addr 0x70209e4, size 0x24, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 GetPoint(int32_t i);
 
-  /// @brief Method GetSeparation, addr 0x7039830, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetSeparation, addr 0x7020ab4, size 0x20, virtual false, abstract: false, final false
   inline float_t GetSeparation(int32_t i);
 
-  /// @brief Method GetStaticFriction, addr 0x7039954, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetStaticFriction, addr 0x7020bd8, size 0x20, virtual false, abstract: false, final false
   inline float_t GetStaticFriction(int32_t i);
 
-  /// @brief Method GetTargetVelocity, addr 0x7039870, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method GetTargetVelocity, addr 0x7020af4, size 0x24, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 GetTargetVelocity(int32_t i);
 
-  /// @brief Method IgnoreContact, addr 0x7039a98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method IgnoreContact, addr 0x7020d1c, size 0x8, virtual false, abstract: false, final false
   inline void IgnoreContact(int32_t i);
 
   /// [FreeFunction("Physics::PhysXContactModificationExtension::ResolveActorToInstanceID", true)]
-  /// @brief Method ResolveActorToInstanceID, addr 0x7039440, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method ResolveActorToInstanceID, addr 0x70206c4, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t ResolveActorToInstanceID(::System::IntPtr actorPtr);
 
   /// [FreeFunction("Physics::PhysXContactModificationExtension::ResolveShapeToInstanceID", true)]
-  /// @brief Method ResolveShapeToInstanceID, addr 0x7039404, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method ResolveShapeToInstanceID, addr 0x7020688, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t ResolveShapeToInstanceID(::System::IntPtr shapePtr);
 
-  /// @brief Method SetBounciness, addr 0x7039908, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method SetBounciness, addr 0x7020b8c, size 0x4c, virtual false, abstract: false, final false
   inline void SetBounciness(int32_t i, float_t bounciness);
 
-  /// @brief Method SetDynamicFriction, addr 0x70399e0, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method SetDynamicFriction, addr 0x7020c64, size 0x4c, virtual false, abstract: false, final false
   inline void SetDynamicFriction(int32_t i, float_t dynamicFriction);
 
-  /// @brief Method SetMaxImpulse, addr 0x7039a4c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method SetMaxImpulse, addr 0x7020cd0, size 0x4c, virtual false, abstract: false, final false
   inline void SetMaxImpulse(int32_t i, float_t value);
 
-  /// @brief Method SetNormal, addr 0x70397dc, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method SetNormal, addr 0x7020a60, size 0x54, virtual false, abstract: false, final false
   inline void SetNormal(int32_t i, ::UnityEngine::Vector3 normal);
 
-  /// @brief Method SetPoint, addr 0x7039794, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method SetPoint, addr 0x7020a18, size 0x24, virtual false, abstract: false, final false
   inline void SetPoint(int32_t i, ::UnityEngine::Vector3 v);
 
-  /// @brief Method SetSeparation, addr 0x7039850, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method SetSeparation, addr 0x7020ad4, size 0x20, virtual false, abstract: false, final false
   inline void SetSeparation(int32_t i, float_t separation);
 
-  /// @brief Method SetStaticFriction, addr 0x7039974, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method SetStaticFriction, addr 0x7020bf8, size 0x4c, virtual false, abstract: false, final false
   inline void SetStaticFriction(int32_t i, float_t staticFriction);
 
-  /// @brief Method SetTargetVelocity, addr 0x7039894, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method SetTargetVelocity, addr 0x7020b18, size 0x54, virtual false, abstract: false, final false
   inline void SetTargetVelocity(int32_t i, ::UnityEngine::Vector3 velocity);
 
   /// [FreeFunction("Physics::PhysXGeometryExtension::TranslateTriangleIndex", true)]
-  /// @brief Method TranslateTriangleIndex, addr 0x70393c0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method TranslateTriangleIndex, addr 0x7020644, size 0x44, virtual false, abstract: false, final false
   static inline uint32_t TranslateTriangleIndex(::System::IntPtr shapePtr, uint32_t rawIndex);
 
-  /// @brief Method get_bodyAngularVelocity, addr 0x70396b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bodyAngularVelocity, addr 0x7020938, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_bodyAngularVelocity();
 
-  /// @brief Method get_bodyInstanceID, addr 0x7039634, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_bodyInstanceID, addr 0x70208b8, size 0x3c, virtual false, abstract: false, final false
   inline int32_t get_bodyInstanceID();
 
-  /// @brief Method get_bodyVelocity, addr 0x70396ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bodyVelocity, addr 0x7020930, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_bodyVelocity();
 
-  /// @brief Method get_colliderInstanceID, addr 0x70395bc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_colliderInstanceID, addr 0x7020840, size 0x3c, virtual false, abstract: false, final false
   inline int32_t get_colliderInstanceID();
 
-  /// @brief Method get_contactCount, addr 0x70396cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_contactCount, addr 0x7020950, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_contactCount();
 
-  /// @brief Method get_massProperties, addr 0x70396d4, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method get_massProperties, addr 0x7020958, size 0x34, virtual false, abstract: false, final false
   inline ::UnityEngine::ModifiableMassProperties get_massProperties();
 
-  /// @brief Method get_otherBodyAngularVelocity, addr 0x70396c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_otherBodyAngularVelocity, addr 0x7020948, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_otherBodyAngularVelocity();
 
-  /// @brief Method get_otherBodyInstanceID, addr 0x7039670, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_otherBodyInstanceID, addr 0x70208f4, size 0x3c, virtual false, abstract: false, final false
   inline int32_t get_otherBodyInstanceID();
 
-  /// @brief Method get_otherBodyVelocity, addr 0x70396bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_otherBodyVelocity, addr 0x7020940, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_otherBodyVelocity();
 
-  /// @brief Method get_otherColliderInstanceID, addr 0x70395f8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_otherColliderInstanceID, addr 0x702087c, size 0x3c, virtual false, abstract: false, final false
   inline int32_t get_otherColliderInstanceID();
 
-  /// @brief Method set_massProperties, addr 0x7039720, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method set_massProperties, addr 0x70209a4, size 0x40, virtual false, abstract: false, final false
   inline void set_massProperties(::UnityEngine::ModifiableMassProperties value);
 
   // Ctor Parameters []
@@ -195,7 +195,7 @@ public:
                                   ::System::IntPtr contacts) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19097 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19095 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x68 };

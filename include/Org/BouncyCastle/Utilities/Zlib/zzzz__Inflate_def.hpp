@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Utilities/Zlib/Inflate.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Inflate)
 namespace Org::BouncyCastle::Utilities::Zlib {
@@ -104,30 +104,30 @@ public:
 
   constexpr void __cordl_internal_set_wbits(int32_t value);
 
-  /// @brief Method .ctor, addr 0x38e7e54, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38d266c, size 0x54, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<uint8_t> getStaticF_mark();
 
-  /// @brief Method inflate, addr 0x38e7480, size 0x654, virtual false, abstract: false, final false
+  /// @brief Method inflate, addr 0x38d1c98, size 0x654, virtual false, abstract: false, final false
   inline int32_t inflate(::Org::BouncyCastle::Utilities::Zlib::ZStream* z, int32_t f);
 
-  /// @brief Method inflateEnd, addr 0x38e7378, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method inflateEnd, addr 0x38d1b90, size 0x38, virtual false, abstract: false, final false
   inline int32_t inflateEnd(::Org::BouncyCastle::Utilities::Zlib::ZStream* z);
 
-  /// @brief Method inflateInit, addr 0x38e73b0, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method inflateInit, addr 0x38d1bc8, size 0xd0, virtual false, abstract: false, final false
   inline int32_t inflateInit(::Org::BouncyCastle::Utilities::Zlib::ZStream* z, int32_t w);
 
-  /// @brief Method inflateReset, addr 0x38e7324, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method inflateReset, addr 0x38d1b3c, size 0x54, virtual false, abstract: false, final false
   inline int32_t inflateReset(::Org::BouncyCastle::Utilities::Zlib::ZStream* z);
 
-  /// @brief Method inflateSetDictionary, addr 0x38e7ad4, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method inflateSetDictionary, addr 0x38d22ec, size 0x100, virtual false, abstract: false, final false
   inline int32_t inflateSetDictionary(::Org::BouncyCastle::Utilities::Zlib::ZStream* z, ::ArrayW<uint8_t> dictionary, int32_t dictLength);
 
-  /// @brief Method inflateSync, addr 0x38e7bd4, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method inflateSync, addr 0x38d23ec, size 0x1b8, virtual false, abstract: false, final false
   inline int32_t inflateSync(::Org::BouncyCastle::Utilities::Zlib::ZStream* z);
 
-  /// @brief Method inflateSyncPoint, addr 0x38e7d8c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method inflateSyncPoint, addr 0x38d25a4, size 0x2c, virtual false, abstract: false, final false
   inline int32_t inflateSyncPoint(::Org::BouncyCastle::Utilities::Zlib::ZStream* z);
 
   static inline void setStaticF_mark(::ArrayW<uint8_t> value);

@@ -16,6 +16,7 @@
 #include "GlobalNamespace/zzzz__MainSettingsAsyncLoader_def.hpp"
 #include "GlobalNamespace/zzzz__MockPlatformAdditionalContentModelInitialDataSO_def.hpp"
 #include "GlobalNamespace/zzzz__PlatformLoader_def.hpp"
+#include "GlobalNamespace/zzzz__PlatformPersistenceContainer_def.hpp"
 #include "OSCE/Analytics/zzzz__AnalyticsManager_def.hpp"
 #include "OculusStudios/Platform/Core/zzzz__IPlatform_def.hpp"
 #include "OculusStudios/Platform/Core/zzzz__PlatformInitParams_def.hpp"
@@ -30,24 +31,24 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLoader___c::*)()>(&::GlobalNamespace::PlatformLoader___c::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x3a31330;
+  constexpr static std::size_t addrs = 0x3a1bb58;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader___c*>(), { ".ctor", {}, {} })));
     return ___internal_method;
   }
 };
-//  Writing Method size for method: ::GlobalNamespace::PlatformLoader___c._GetPlatformInitParams_b__12_0
+//  Writing Method size for method: ::GlobalNamespace::PlatformLoader___c._GetPlatformInitParams_b__13_0
 template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::GlobalNamespace::PlatformLoader___c::*)(::GlobalNamespace::AchievementSO*)>(
-    &::GlobalNamespace::PlatformLoader___c::_GetPlatformInitParams_b__12_0)> {
+    &::GlobalNamespace::PlatformLoader___c::_GetPlatformInitParams_b__13_0)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x3a31334;
+  constexpr static std::size_t addrs = 0x3a1bb5c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader___c*>(),
-                                                                                           { "<GetPlatformInitParams>b__12_0", {}, { ::i2c::type_of<::GlobalNamespace::AchievementSO*>() } })));
+                                                                                           { "<GetPlatformInitParams>b__13_0", {}, { ::i2c::type_of<::GlobalNamespace::AchievementSO*>() } })));
     return ___internal_method;
   }
 };
@@ -57,21 +58,21 @@ inline void GlobalNamespace::PlatformLoader___c::setStaticF___9(::GlobalNamespac
 inline ::GlobalNamespace::PlatformLoader___c* GlobalNamespace::PlatformLoader___c::getStaticF___9() {
   return ::cordl_internals::getStaticField<::GlobalNamespace::PlatformLoader___c*, "<>9", ::GlobalNamespace::PlatformLoader___c*>();
 }
-inline void GlobalNamespace::PlatformLoader___c::setStaticF___9__12_0(::System::Func_2<::UnityW<::GlobalNamespace::AchievementSO>, ::StringW>* value) {
-  ::cordl_internals::setStaticField<::System::Func_2<::UnityW<::GlobalNamespace::AchievementSO>, ::StringW>*, "<>9__12_0", ::GlobalNamespace::PlatformLoader___c*>(
+inline void GlobalNamespace::PlatformLoader___c::setStaticF___9__13_0(::System::Func_2<::UnityW<::GlobalNamespace::AchievementSO>, ::StringW>* value) {
+  ::cordl_internals::setStaticField<::System::Func_2<::UnityW<::GlobalNamespace::AchievementSO>, ::StringW>*, "<>9__13_0", ::GlobalNamespace::PlatformLoader___c*>(
       std::forward<::System::Func_2<::UnityW<::GlobalNamespace::AchievementSO>, ::StringW>*>(value));
 }
-inline ::System::Func_2<::UnityW<::GlobalNamespace::AchievementSO>, ::StringW>* GlobalNamespace::PlatformLoader___c::getStaticF___9__12_0() {
-  return ::cordl_internals::getStaticField<::System::Func_2<::UnityW<::GlobalNamespace::AchievementSO>, ::StringW>*, "<>9__12_0", ::GlobalNamespace::PlatformLoader___c*>();
+inline ::System::Func_2<::UnityW<::GlobalNamespace::AchievementSO>, ::StringW>* GlobalNamespace::PlatformLoader___c::getStaticF___9__13_0() {
+  return ::cordl_internals::getStaticField<::System::Func_2<::UnityW<::GlobalNamespace::AchievementSO>, ::StringW>*, "<>9__13_0", ::GlobalNamespace::PlatformLoader___c*>();
 }
 inline void GlobalNamespace::PlatformLoader___c::_ctor() {
   static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader___c*>(), { ".ctor", {}, {} })));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method);
 }
-inline ::StringW GlobalNamespace::PlatformLoader___c::_GetPlatformInitParams_b__12_0(::GlobalNamespace::AchievementSO* x) {
+inline ::StringW GlobalNamespace::PlatformLoader___c::_GetPlatformInitParams_b__13_0(::GlobalNamespace::AchievementSO* x) {
   static auto* ___internal_method =
       THROW_UNLESS(::i2c::no_logger{},
-                   (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader___c*>(), { "<GetPlatformInitParams>b__12_0", {}, { ::i2c::type_of<::GlobalNamespace::AchievementSO*>() } })));
+                   (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader___c*>(), { "<GetPlatformInitParams>b__13_0", {}, { ::i2c::type_of<::GlobalNamespace::AchievementSO*>() } })));
   return ::cordl_internals::RunMethodRethrow<::StringW>(this, ___internal_method, x);
 }
 inline ::GlobalNamespace::PlatformLoader___c* GlobalNamespace::PlatformLoader___c::New_ctor() {
@@ -79,51 +80,51 @@ inline ::GlobalNamespace::PlatformLoader___c* GlobalNamespace::PlatformLoader___
 }
 // Ctor Parameters []
 constexpr ::GlobalNamespace::PlatformLoader___c::PlatformLoader___c() {}
-//  Writing Method size for method: ::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__15.MoveNext
+//  Writing Method size for method: ::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__16.MoveNext
 template <>
 
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__15::*)()>(
-    &::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__15::MoveNext)> {
+struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__16::*)()>(
+    &::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__16::MoveNext)> {
   constexpr static std::size_t size = 0x374;
-  constexpr static std::size_t addrs = 0x3a31348;
+  constexpr static std::size_t addrs = 0x3a1bb70;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
-        THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__15>(), { "MoveNext", {}, {} })));
+        THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__16>(), { "MoveNext", {}, {} })));
     return ___internal_method;
   }
 };
-//  Writing Method size for method: ::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__15.SetStateMachine
+//  Writing Method size for method: ::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__16.SetStateMachine
 template <>
 
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__15::*)(
-    ::System::Runtime::CompilerServices::IAsyncStateMachine*)>(&::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__15::SetStateMachine)> {
+struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__16::*)(
+    ::System::Runtime::CompilerServices::IAsyncStateMachine*)>(&::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__16::SetStateMachine)> {
   constexpr static std::size_t size = 0x6c;
-  constexpr static std::size_t addrs = 0x3a316bc;
+  constexpr static std::size_t addrs = 0x3a1bee4;
 
   inline static ::MethodInfo const* method_info() {
-    static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__15>(),
+    static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__16>(),
                                                                                            { "SetStateMachine", {}, { ::i2c::type_of<::System::Runtime::CompilerServices::IAsyncStateMachine*>() } })));
     return ___internal_method;
   }
 };
-inline void GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__15::MoveNext() {
+inline void GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__16::MoveNext() {
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__15>(), { "MoveNext", {}, {} })));
+      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__16>(), { "MoveNext", {}, {} })));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method);
 }
-inline void GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__15::SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine) {
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__15>(),
+inline void GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__16::SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine) {
+  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__16>(),
                                                                                          { "SetStateMachine", {}, { ::i2c::type_of<::System::Runtime::CompilerServices::IAsyncStateMachine*>() } })));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method, stateMachine);
 }
 /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
-constexpr GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__15::operator ::System::Runtime::CompilerServices::IAsyncStateMachine*() {
+constexpr GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__16::operator ::System::Runtime::CompilerServices::IAsyncStateMachine*() {
   return static_cast<::System::Runtime::CompilerServices::IAsyncStateMachine*>(static_cast<void*>(::i2c::to_object<true>(*this, false)));
 }
 /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
 constexpr ::System::Runtime::CompilerServices::IAsyncStateMachine*
-GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__15::i___System__Runtime__CompilerServices__IAsyncStateMachine() {
+GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__16::i___System__Runtime__CompilerServices__IAsyncStateMachine() {
   return static_cast<::System::Runtime::CompilerServices::IAsyncStateMachine*>(static_cast<void*>(::i2c::to_object<true>(*this, false)));
 }
 // Ctor Parameters [CppParam { name: "__1__state", ty: "int32_t", modifiers: "", def_value: Some("{}"), comment: None }, CppParam { name: "__t__builder", ty:
@@ -131,7 +132,7 @@ GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__15:
 // modifiers: "", def_value: Some("{}"), comment: None }, CppParam { name: "analyticsManager", ty: "::UnityW<::OSCE::Analytics::AnalyticsManager>", modifiers: "", def_value: Some("{}"), comment: None
 // }, CppParam { name: "telemetry", ty: "::Analytics::Model::TelemetryModel*", modifiers: "", def_value: Some("{}"), comment: None }, CppParam { name: "__u__1", ty:
 // "::System::Runtime::CompilerServices::TaskAwaiter_1<::StringW>", modifiers: "", def_value: Some("{}"), comment: None }]
-constexpr ::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__15::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__15(
+constexpr ::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__16::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__16(
     int32_t __1__state, ::System::Runtime::CompilerServices::AsyncTaskMethodBuilder __t__builder, ::OculusStudios::Platform::Core::IPlatform* platform,
     ::UnityW<::OSCE::Analytics::AnalyticsManager> analyticsManager, ::Analytics::Model::TelemetryModel* telemetry, ::System::Runtime::CompilerServices::TaskAwaiter_1<::StringW> __u__1) noexcept {
   this->__1__state = __1__state;
@@ -142,58 +143,58 @@ constexpr ::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcher
   this->__u__1 = __u__1;
 }
 // Ctor Parameters []
-constexpr ::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__15::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__15() {}
-//  Writing Method size for method: ::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__13.MoveNext
+constexpr ::GlobalNamespace::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__16::PlatformLoader__InitializeAnalyticsEventsDispatcherAsync_d__16() {}
+//  Writing Method size for method: ::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__14.MoveNext
 template <>
 
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__13::*)()>(
-    &::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__13::MoveNext)> {
+struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__14::*)()>(
+    &::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__14::MoveNext)> {
   constexpr static std::size_t size = 0x318;
-  constexpr static std::size_t addrs = 0x3a31728;
+  constexpr static std::size_t addrs = 0x3a1bf50;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
-        THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__13>(), { "MoveNext", {}, {} })));
+        THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__14>(), { "MoveNext", {}, {} })));
     return ___internal_method;
   }
 };
-//  Writing Method size for method: ::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__13.SetStateMachine
+//  Writing Method size for method: ::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__14.SetStateMachine
 template <>
 
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__13::*)(::System::Runtime::CompilerServices::IAsyncStateMachine*)>(
-    &::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__13::SetStateMachine)> {
+struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__14::*)(::System::Runtime::CompilerServices::IAsyncStateMachine*)>(
+    &::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__14::SetStateMachine)> {
   constexpr static std::size_t size = 0x6c;
-  constexpr static std::size_t addrs = 0x3a31a48;
+  constexpr static std::size_t addrs = 0x3a1c270;
 
   inline static ::MethodInfo const* method_info() {
-    static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__13>(),
+    static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__14>(),
                                                                                            { "SetStateMachine", {}, { ::i2c::type_of<::System::Runtime::CompilerServices::IAsyncStateMachine*>() } })));
     return ___internal_method;
   }
 };
-inline void GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__13::MoveNext() {
+inline void GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__14::MoveNext() {
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__13>(), { "MoveNext", {}, {} })));
+      THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__14>(), { "MoveNext", {}, {} })));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method);
 }
-inline void GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__13::SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine) {
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__13>(),
+inline void GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__14::SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine) {
+  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__14>(),
                                                                                          { "SetStateMachine", {}, { ::i2c::type_of<::System::Runtime::CompilerServices::IAsyncStateMachine*>() } })));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method, stateMachine);
 }
 /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
-constexpr GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__13::operator ::System::Runtime::CompilerServices::IAsyncStateMachine*() {
+constexpr GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__14::operator ::System::Runtime::CompilerServices::IAsyncStateMachine*() {
   return static_cast<::System::Runtime::CompilerServices::IAsyncStateMachine*>(static_cast<void*>(::i2c::to_object<true>(*this, false)));
 }
 /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
-constexpr ::System::Runtime::CompilerServices::IAsyncStateMachine* GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__13::i___System__Runtime__CompilerServices__IAsyncStateMachine() {
+constexpr ::System::Runtime::CompilerServices::IAsyncStateMachine* GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__14::i___System__Runtime__CompilerServices__IAsyncStateMachine() {
   return static_cast<::System::Runtime::CompilerServices::IAsyncStateMachine*>(static_cast<void*>(::i2c::to_object<true>(*this, false)));
 }
 // Ctor Parameters [CppParam { name: "__1__state", ty: "int32_t", modifiers: "", def_value: Some("{}"), comment: None }, CppParam { name: "__t__builder", ty:
 // "::System::Runtime::CompilerServices::AsyncTaskMethodBuilder", modifiers: "", def_value: Some("{}"), comment: None }, CppParam { name: "__4__this", ty:
 // "::UnityW<::GlobalNamespace::PlatformLoader>", modifiers: "", def_value: Some("{}"), comment: None }, CppParam { name: "__u__1", ty:
 // "::System::Runtime::CompilerServices::TaskAwaiter_1<::OculusStudios::Platform::Core::IPlatform*>", modifiers: "", def_value: Some("{}"), comment: None }]
-constexpr ::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__13::PlatformLoader__InitializeMockedPlatformAsync_d__13(
+constexpr ::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__14::PlatformLoader__InitializeMockedPlatformAsync_d__14(
     int32_t __1__state, ::System::Runtime::CompilerServices::AsyncTaskMethodBuilder __t__builder, ::UnityW<::GlobalNamespace::PlatformLoader> __4__this,
     ::System::Runtime::CompilerServices::TaskAwaiter_1<::OculusStudios::Platform::Core::IPlatform*> __u__1) noexcept {
   this->__1__state = __1__state;
@@ -202,114 +203,120 @@ constexpr ::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__13
   this->__u__1 = __u__1;
 }
 // Ctor Parameters []
-constexpr ::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__13::PlatformLoader__InitializeMockedPlatformAsync_d__13() {}
-//  Writing Method size for method: ::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__11.MoveNext
+constexpr ::GlobalNamespace::PlatformLoader__InitializeMockedPlatformAsync_d__14::PlatformLoader__InitializeMockedPlatformAsync_d__14() {}
+//  Writing Method size for method: ::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__12.MoveNext
 template <>
 
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__11::*)()>(
-    &::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__11::MoveNext)> {
-  constexpr static std::size_t size = 0x8c0;
-  constexpr static std::size_t addrs = 0x3a31ab4;
+struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__12::*)()>(
+    &::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__12::MoveNext)> {
+  constexpr static std::size_t size = 0x9c8;
+  constexpr static std::size_t addrs = 0x3a1c2dc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
-        THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__11>(), { "MoveNext", {}, {} })));
+        THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__12>(), { "MoveNext", {}, {} })));
     return ___internal_method;
   }
 };
-//  Writing Method size for method: ::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__11.SetStateMachine
+//  Writing Method size for method: ::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__12.SetStateMachine
 template <>
 
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__11::*)(::System::Runtime::CompilerServices::IAsyncStateMachine*)>(
-    &::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__11::SetStateMachine)> {
+struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__12::*)(::System::Runtime::CompilerServices::IAsyncStateMachine*)>(
+    &::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__12::SetStateMachine)> {
   constexpr static std::size_t size = 0x6c;
-  constexpr static std::size_t addrs = 0x3a32374;
+  constexpr static std::size_t addrs = 0x3a1cca4;
 
   inline static ::MethodInfo const* method_info() {
-    static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__11>(),
+    static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__12>(),
                                                                                            { "SetStateMachine", {}, { ::i2c::type_of<::System::Runtime::CompilerServices::IAsyncStateMachine*>() } })));
     return ___internal_method;
   }
 };
-inline void GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__11::MoveNext() {
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__11>(), { "MoveNext", {}, {} })));
+inline void GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__12::MoveNext() {
+  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__12>(), { "MoveNext", {}, {} })));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method);
 }
-inline void GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__11::SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine) {
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__11>(),
+inline void GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__12::SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine) {
+  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__12>(),
                                                                                          { "SetStateMachine", {}, { ::i2c::type_of<::System::Runtime::CompilerServices::IAsyncStateMachine*>() } })));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method, stateMachine);
 }
 /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
-constexpr GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__11::operator ::System::Runtime::CompilerServices::IAsyncStateMachine*() {
+constexpr GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__12::operator ::System::Runtime::CompilerServices::IAsyncStateMachine*() {
   return static_cast<::System::Runtime::CompilerServices::IAsyncStateMachine*>(static_cast<void*>(::i2c::to_object<true>(*this, false)));
 }
 /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
-constexpr ::System::Runtime::CompilerServices::IAsyncStateMachine* GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__11::i___System__Runtime__CompilerServices__IAsyncStateMachine() {
+constexpr ::System::Runtime::CompilerServices::IAsyncStateMachine* GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__12::i___System__Runtime__CompilerServices__IAsyncStateMachine() {
   return static_cast<::System::Runtime::CompilerServices::IAsyncStateMachine*>(static_cast<void*>(::i2c::to_object<true>(*this, false)));
 }
 // Ctor Parameters [CppParam { name: "__1__state", ty: "int32_t", modifiers: "", def_value: Some("{}"), comment: None }, CppParam { name: "__t__builder", ty:
 // "::System::Runtime::CompilerServices::AsyncTaskMethodBuilder", modifiers: "", def_value: Some("{}"), comment: None }, CppParam { name: "useMock", ty: "bool", modifiers: "", def_value: Some("{}"),
 // comment: None }, CppParam { name: "__4__this", ty: "::UnityW<::GlobalNamespace::PlatformLoader>", modifiers: "", def_value: Some("{}"), comment: None }, CppParam { name: "container", ty:
 // "::Zenject::DiContainer*", modifiers: "", def_value: Some("{}"), comment: None }, CppParam { name: "_stopwatch_5__2", ty: "::System::Diagnostics::Stopwatch*", modifiers: "", def_value: Some("{}"),
-// comment: None }, CppParam { name: "__u__1", ty: "::System::Runtime::CompilerServices::TaskAwaiter", modifiers: "", def_value: Some("{}"), comment: None }, CppParam { name: "__u__2", ty:
-// "::System::Runtime::CompilerServices::TaskAwaiter_1<::OculusStudios::Platform::Core::IPlatform*>", modifiers: "", def_value: Some("{}"), comment: None }]
-constexpr ::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__11::PlatformLoader__InitializePlatformAsync_d__11(
+// comment: None }, CppParam { name: "_wasPlatformReused_5__3", ty: "bool", modifiers: "", def_value: Some("{}"), comment: None }, CppParam { name: "_platformPersistenceContainer_5__4", ty:
+// "::GlobalNamespace::PlatformPersistenceContainer*", modifiers: "", def_value: Some("{}"), comment: None }, CppParam { name: "__u__1", ty: "::System::Runtime::CompilerServices::TaskAwaiter",
+// modifiers: "", def_value: Some("{}"), comment: None }, CppParam { name: "__7__wrap4", ty: "::GlobalNamespace::PlatformPersistenceContainer*", modifiers: "", def_value: Some("{}"), comment: None },
+// CppParam { name: "__u__2", ty: "::System::Runtime::CompilerServices::TaskAwaiter_1<::OculusStudios::Platform::Core::IPlatform*>", modifiers: "", def_value: Some("{}"), comment: None }]
+constexpr ::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__12::PlatformLoader__InitializePlatformAsync_d__12(
     int32_t __1__state, ::System::Runtime::CompilerServices::AsyncTaskMethodBuilder __t__builder, bool useMock, ::UnityW<::GlobalNamespace::PlatformLoader> __4__this,
-    ::Zenject::DiContainer* container, ::System::Diagnostics::Stopwatch* _stopwatch_5__2, ::System::Runtime::CompilerServices::TaskAwaiter __u__1,
-    ::System::Runtime::CompilerServices::TaskAwaiter_1<::OculusStudios::Platform::Core::IPlatform*> __u__2) noexcept {
+    ::Zenject::DiContainer* container, ::System::Diagnostics::Stopwatch* _stopwatch_5__2, bool _wasPlatformReused_5__3,
+    ::GlobalNamespace::PlatformPersistenceContainer* _platformPersistenceContainer_5__4, ::System::Runtime::CompilerServices::TaskAwaiter __u__1,
+    ::GlobalNamespace::PlatformPersistenceContainer* __7__wrap4, ::System::Runtime::CompilerServices::TaskAwaiter_1<::OculusStudios::Platform::Core::IPlatform*> __u__2) noexcept {
   this->__1__state = __1__state;
   this->__t__builder = __t__builder;
   this->useMock = useMock;
   this->__4__this = __4__this;
   this->container = container;
   this->_stopwatch_5__2 = _stopwatch_5__2;
+  this->_wasPlatformReused_5__3 = _wasPlatformReused_5__3;
+  this->_platformPersistenceContainer_5__4 = _platformPersistenceContainer_5__4;
   this->__u__1 = __u__1;
+  this->__7__wrap4 = __7__wrap4;
   this->__u__2 = __u__2;
 }
 // Ctor Parameters []
-constexpr ::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__11::PlatformLoader__InitializePlatformAsync_d__11() {}
-//  Writing Method size for method: ::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__10.MoveNext
+constexpr ::GlobalNamespace::PlatformLoader__InitializePlatformAsync_d__12::PlatformLoader__InitializePlatformAsync_d__12() {}
+//  Writing Method size for method: ::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__11.MoveNext
 template <>
 
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__10::*)()>(&::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__10::MoveNext)> {
-  constexpr static std::size_t size = 0x66c;
-  constexpr static std::size_t addrs = 0x3a323e0;
+struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__11::*)()>(&::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__11::MoveNext)> {
+  constexpr static std::size_t size = 0x680;
+  constexpr static std::size_t addrs = 0x3a1cd10;
 
   inline static ::MethodInfo const* method_info() {
-    static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__10>(), { "MoveNext", {}, {} })));
+    static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__11>(), { "MoveNext", {}, {} })));
     return ___internal_method;
   }
 };
-//  Writing Method size for method: ::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__10.SetStateMachine
+//  Writing Method size for method: ::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__11.SetStateMachine
 template <>
 
-struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__10::*)(::System::Runtime::CompilerServices::IAsyncStateMachine*)>(
-    &::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__10::SetStateMachine)> {
+struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__11::*)(::System::Runtime::CompilerServices::IAsyncStateMachine*)>(
+    &::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__11::SetStateMachine)> {
   constexpr static std::size_t size = 0x6c;
-  constexpr static std::size_t addrs = 0x3a32a4c;
+  constexpr static std::size_t addrs = 0x3a1d390;
 
   inline static ::MethodInfo const* method_info() {
-    static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__10>(),
+    static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__11>(),
                                                                                            { "SetStateMachine", {}, { ::i2c::type_of<::System::Runtime::CompilerServices::IAsyncStateMachine*>() } })));
     return ___internal_method;
   }
 };
-inline void GlobalNamespace::PlatformLoader__LoadInternalAsync_d__10::MoveNext() {
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__10>(), { "MoveNext", {}, {} })));
+inline void GlobalNamespace::PlatformLoader__LoadInternalAsync_d__11::MoveNext() {
+  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__11>(), { "MoveNext", {}, {} })));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method);
 }
-inline void GlobalNamespace::PlatformLoader__LoadInternalAsync_d__10::SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine) {
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__10>(),
+inline void GlobalNamespace::PlatformLoader__LoadInternalAsync_d__11::SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine) {
+  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__11>(),
                                                                                          { "SetStateMachine", {}, { ::i2c::type_of<::System::Runtime::CompilerServices::IAsyncStateMachine*>() } })));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method, stateMachine);
 }
 /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
-constexpr GlobalNamespace::PlatformLoader__LoadInternalAsync_d__10::operator ::System::Runtime::CompilerServices::IAsyncStateMachine*() {
+constexpr GlobalNamespace::PlatformLoader__LoadInternalAsync_d__11::operator ::System::Runtime::CompilerServices::IAsyncStateMachine*() {
   return static_cast<::System::Runtime::CompilerServices::IAsyncStateMachine*>(static_cast<void*>(::i2c::to_object<true>(*this, false)));
 }
 /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
-constexpr ::System::Runtime::CompilerServices::IAsyncStateMachine* GlobalNamespace::PlatformLoader__LoadInternalAsync_d__10::i___System__Runtime__CompilerServices__IAsyncStateMachine() {
+constexpr ::System::Runtime::CompilerServices::IAsyncStateMachine* GlobalNamespace::PlatformLoader__LoadInternalAsync_d__11::i___System__Runtime__CompilerServices__IAsyncStateMachine() {
   return static_cast<::System::Runtime::CompilerServices::IAsyncStateMachine*>(static_cast<void*>(::i2c::to_object<true>(*this, false)));
 }
 // Ctor Parameters [CppParam { name: "__1__state", ty: "int32_t", modifiers: "", def_value: Some("{}"), comment: None }, CppParam { name: "__t__builder", ty:
@@ -318,7 +325,7 @@ constexpr ::System::Runtime::CompilerServices::IAsyncStateMachine* GlobalNamespa
 // Some("{}"), comment: None }, CppParam { name: "registry", ty: "::BGLib::AppFlow::Initialization::IInstallerRegistry*", modifiers: "", def_value: Some("{}"), comment: None }, CppParam { name:
 // "_useMock_5__2", ty: "bool", modifiers: "", def_value: Some("{}"), comment: None }, CppParam { name: "__u__1", ty: "::System::Runtime::CompilerServices::TaskAwaiter", modifiers: "", def_value:
 // Some("{}"), comment: None }]
-constexpr ::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__10::PlatformLoader__LoadInternalAsync_d__10(int32_t __1__state,
+constexpr ::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__11::PlatformLoader__LoadInternalAsync_d__11(int32_t __1__state,
                                                                                                               ::System::Runtime::CompilerServices::AsyncTaskMethodBuilder __t__builder,
                                                                                                               ::UnityW<::GlobalNamespace::PlatformLoader> __4__this, ::Zenject::DiContainer* container,
                                                                                                               ::BGLib::AppFlow::Initialization::IInstallerRegistry* registry, bool _useMock_5__2,
@@ -332,14 +339,14 @@ constexpr ::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__10::PlatformLo
   this->__u__1 = __u__1;
 }
 // Ctor Parameters []
-constexpr ::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__10::PlatformLoader__LoadInternalAsync_d__10() {}
+constexpr ::GlobalNamespace::PlatformLoader__LoadInternalAsync_d__11::PlatformLoader__LoadInternalAsync_d__11() {}
 //  Writing Method size for method: ::GlobalNamespace::PlatformLoader.get_synchronizationStep
 template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::BGLib::AppFlow::Initialization::AsyncLoader_SynchronizationStep (::GlobalNamespace::PlatformLoader::*)()>(
     &::GlobalNamespace::PlatformLoader::get_synchronizationStep)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x3a30c08;
+  constexpr static std::size_t addrs = 0x3a1b42c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -354,7 +361,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Threading::Task
                                                                                                                                 ::Zenject::DiContainer*, ::System::Threading::CancellationToken)>(
     &::GlobalNamespace::PlatformLoader::LoadInternalAsync)> {
   constexpr static std::size_t size = 0xc8;
-  constexpr static std::size_t addrs = 0x3a30c10;
+  constexpr static std::size_t addrs = 0x3a1b434;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -367,8 +374,8 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Threading::Tasks::Task* (::GlobalNamespace::PlatformLoader::*)(bool, ::Zenject::DiContainer*)>(
     &::GlobalNamespace::PlatformLoader::InitializePlatformAsync)> {
-  constexpr static std::size_t size = 0xd0;
-  constexpr static std::size_t addrs = 0x3a30cd8;
+  constexpr static std::size_t size = 0xd4;
+  constexpr static std::size_t addrs = 0x3a1b4fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader*>(),
@@ -382,7 +389,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::OculusStudios::Platform::Core::PlatformInitParams* (::GlobalNamespace::PlatformLoader::*)()>(
     &::GlobalNamespace::PlatformLoader::GetPlatformInitParams)> {
   constexpr static std::size_t size = 0x298;
-  constexpr static std::size_t addrs = 0x3a30da8;
+  constexpr static std::size_t addrs = 0x3a1b5d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader*>(), { "GetPlatformInitParams", {}, {} })));
@@ -394,7 +401,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Threading::Tasks::Task* (::GlobalNamespace::PlatformLoader::*)()>(&::GlobalNamespace::PlatformLoader::InitializeMockedPlatformAsync)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x3a31040;
+  constexpr static std::size_t addrs = 0x3a1b868;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader*>(), { "InitializeMockedPlatformAsync", {}, {} })));
@@ -406,7 +413,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::OSCE::Analytics::AnalyticsManager> (*)()>(&::GlobalNamespace::PlatformLoader::FindOrCreateAnalyticsManager)> {
   constexpr static std::size_t size = 0x124;
-  constexpr static std::size_t addrs = 0x3a310f0;
+  constexpr static std::size_t addrs = 0x3a1b918;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader*>(), { "FindOrCreateAnalyticsManager", {}, {} })));
@@ -420,7 +427,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::System::Threading::Tasks::Task* (*)(::Analytics::Model::TelemetryModel*, ::OculusStudios::Platform::Core::IPlatform*, ::OSCE::Analytics::AnalyticsManager*)>(
         &::GlobalNamespace::PlatformLoader::InitializeAnalyticsEventsDispatcherAsync)> {
   constexpr static std::size_t size = 0xc4;
-  constexpr static std::size_t addrs = 0x3a31214;
+  constexpr static std::size_t addrs = 0x3a1ba3c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -437,7 +444,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::PlatformLoader::*)()>(&::GlobalNamespace::PlatformLoader::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x3a312d8;
+  constexpr static std::size_t addrs = 0x3a1bb00;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::PlatformLoader*>(), { ".ctor", {}, {} })));
@@ -517,6 +524,18 @@ constexpr ::OculusStudios::Platform::Core::IPlatform* const& GlobalNamespace::Pl
 constexpr void GlobalNamespace::PlatformLoader::__cordl_internal_set__platform(::OculusStudios::Platform::Core::IPlatform* value) {
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
   this->____platform = value;
+}
+constexpr bool& GlobalNamespace::PlatformLoader::__cordl_internal_get__isPlatformPersisted() {
+  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
+  return this->____isPlatformPersisted;
+}
+constexpr bool const& GlobalNamespace::PlatformLoader::__cordl_internal_get__isPlatformPersisted() const {
+  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
+  return this->____isPlatformPersisted;
+}
+constexpr void GlobalNamespace::PlatformLoader::__cordl_internal_set__isPlatformPersisted(bool value) {
+  CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));
+  this->____isPlatformPersisted = value;
 }
 constexpr ::StringW& GlobalNamespace::PlatformLoader::__cordl_internal_get__loggingCategory() {
   CORDL_FIELD_NULL_CHECK(static_cast<void const*>(this));

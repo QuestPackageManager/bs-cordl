@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BTSCharacterMaterialSwitcher.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BTSCharacterMaterialSwitcher)
 namespace GlobalNamespace {
@@ -72,13 +72,13 @@ public:
 
   constexpr void __cordl_internal_set__renderer(::UnityW<::UnityEngine::Renderer> value);
 
-  /// @brief Method .ctor, addr 0x352bd90, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x351f598, size 0x84, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Renderer* renderer);
 
-  /// @brief Method get_materialPairs, addr 0x352bd88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_materialPairs, addr 0x351f590, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::GlobalNamespace::BTSCharacterMaterialSwitcher_MaterialPairs*>* get_materialPairs();
 
-  /// @brief Method get_renderer, addr 0x352bd80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_renderer, addr 0x351f588, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Renderer> get_renderer();
 
 protected:
@@ -96,7 +96,7 @@ public:
   BTSCharacterMaterialSwitcher_RendererMaterialsPairs(BTSCharacterMaterialSwitcher_RendererMaterialsPairs const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22985 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22901 };
 
   /// [SerializeField]
   /// @brief Field _renderer, offset: 0x10, size: 0x8, def value: None
@@ -152,7 +152,7 @@ public:
 
   constexpr void __cordl_internal_set_materialIndex(int32_t value);
 
-  /// @brief Method .ctor, addr 0x352be14, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x351f61c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -170,7 +170,7 @@ public:
   BTSCharacterMaterialSwitcher_MaterialPairs(BTSCharacterMaterialSwitcher_MaterialPairs const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22986 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22902 };
 
   /// @brief Field materialIndex, offset: 0x10, size: 0x4, def value: None
   int32_t ___materialIndex;
@@ -211,7 +211,7 @@ public:
 
   static inline ::GlobalNamespace::BTSCharacterMaterialSwitcher* New_ctor();
 
-  /// @brief Method SwapMaterials, addr 0x352bb28, size 0x214, virtual false, abstract: false, final false
+  /// @brief Method SwapMaterials, addr 0x351f330, size 0x214, virtual false, abstract: false, final false
   inline void SwapMaterials(bool alternative);
 
   constexpr ::ArrayW<::GlobalNamespace::BTSCharacterMaterialSwitcher_RendererMaterialsPairs*> const& __cordl_internal_get__rendererMaterialsPairs() const;
@@ -220,7 +220,7 @@ public:
 
   constexpr void __cordl_internal_set__rendererMaterialsPairs(::ArrayW<::GlobalNamespace::BTSCharacterMaterialSwitcher_RendererMaterialsPairs*> value);
 
-  /// @brief Method .ctor, addr 0x352bd7c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x351f584, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -238,7 +238,7 @@ public:
   BTSCharacterMaterialSwitcher(BTSCharacterMaterialSwitcher const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22987 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22903 };
 
   /// [SerializeField]
   /// @brief Field _rendererMaterialsPairs, offset: 0x20, size: 0x8, def value: None

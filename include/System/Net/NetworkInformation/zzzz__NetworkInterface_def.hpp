@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Net/NetworkInformation/NetworkInterface.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(NetworkInterface)
 namespace System::Net::NetworkInformation {
 class IPInterfaceProperties;
@@ -36,24 +36,24 @@ public:
 
   __declspec(property(get = get_OperationalStatus)) ::System::Net::NetworkInformation::OperationalStatus OperationalStatus;
 
-  /// @brief Method GetAllNetworkInterfaces, addr 0x67b7580, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method GetAllNetworkInterfaces, addr 0x679e7f8, size 0x50, virtual false, abstract: false, final false
   static inline ::ArrayW<::System::Net::NetworkInformation::NetworkInterface*> GetAllNetworkInterfaces();
 
-  /// @brief Method GetIPProperties, addr 0x67b7708, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method GetIPProperties, addr 0x679e980, size 0x38, virtual true, abstract: false, final false
   inline ::System::Net::NetworkInformation::IPInterfaceProperties* GetIPProperties();
 
   static inline ::System::Net::NetworkInformation::NetworkInterface* New_ctor();
 
-  /// @brief Method .ctor, addr 0x67b77b0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x679ea28, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Name, addr 0x67b76d0, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x679e948, size 0x38, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_NetworkInterfaceType, addr 0x67b7778, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method get_NetworkInterfaceType, addr 0x679e9f0, size 0x38, virtual true, abstract: false, final false
   inline ::System::Net::NetworkInformation::NetworkInterfaceType get_NetworkInterfaceType();
 
-  /// @brief Method get_OperationalStatus, addr 0x67b7740, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method get_OperationalStatus, addr 0x679e9b8, size 0x38, virtual true, abstract: false, final false
   inline ::System::Net::NetworkInformation::OperationalStatus get_OperationalStatus();
 
 protected:
@@ -71,7 +71,7 @@ public:
   NetworkInterface(NetworkInterface const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12617 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12615 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

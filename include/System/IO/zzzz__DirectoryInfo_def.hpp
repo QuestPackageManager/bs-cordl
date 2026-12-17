@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/IO/DirectoryInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__FileSystemInfo_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DirectoryInfo)
 namespace System::Runtime::Serialization {
 class SerializationInfo;
@@ -26,7 +26,7 @@ namespace System::IO {
 class CORDL_TYPE DirectoryInfo : public ::System::IO::FileSystemInfo {
 public:
   // Declarations
-  /// @brief Method Init, addr 0x605c16c, size 0x27c, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x60433d8, size 0x27c, virtual false, abstract: false, final false
   inline void Init(::StringW originalPath, ::StringW fullPath, ::StringW fileName, bool isNormalized);
 
   static inline ::System::IO::DirectoryInfo* New_ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
@@ -35,13 +35,13 @@ public:
 
   static inline ::System::IO::DirectoryInfo* New_ctor(::StringW path);
 
-  /// @brief Method .ctor, addr 0x605c3e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6043654, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x605b9ec, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6042c58, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor(::StringW originalPath, ::StringW fullPath, ::StringW fileName, bool isNormalized);
 
-  /// @brief Method .ctor, addr 0x604a810, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6031a7c, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor(::StringW path);
 
 protected:

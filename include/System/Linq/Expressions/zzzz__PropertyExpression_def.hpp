@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/PropertyExpression.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/zzzz__MemberExpression_def.hpp"
@@ -36,7 +36,7 @@ public:
   /// @brief Field _property, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get__property, put = __cordl_internal_set__property)) ::System::Reflection::PropertyInfo* _property;
 
-  /// @brief Method GetMember, addr 0x63dffc0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetMember, addr 0x63c7238, size 0x8, virtual true, abstract: false, final false
   inline ::System::Reflection::MemberInfo* GetMember();
 
   static inline ::System::Linq::Expressions::PropertyExpression* New_ctor(::System::Linq::Expressions::Expression* expression, ::System::Reflection::PropertyInfo* member);
@@ -47,10 +47,10 @@ public:
 
   constexpr void __cordl_internal_set__property(::System::Reflection::PropertyInfo* value);
 
-  /// @brief Method .ctor, addr 0x63dfe8c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63c7104, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::System::Linq::Expressions::Expression* expression, ::System::Reflection::PropertyInfo* member);
 
-  /// @brief Method get_Type, addr 0x63dffc8, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method get_Type, addr 0x63c7240, size 0x20, virtual true, abstract: false, final true
   inline ::System::Type* get_Type();
 
 protected:
@@ -68,7 +68,7 @@ public:
   PropertyExpression(PropertyExpression const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16760 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16758 };
 
   /// @brief Field _property, offset: 0x18, size: 0x8, def value: None
   ::System::Reflection::PropertyInfo* ____property;

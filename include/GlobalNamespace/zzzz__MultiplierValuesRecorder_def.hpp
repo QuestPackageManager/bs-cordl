@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplierValuesRecorder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -39,7 +39,7 @@ namespace GlobalNamespace {
 struct CORDL_TYPE MultiplierValuesRecorder_MultiplierValue {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x5e45218, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e2c388, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(int32_t multiplier, float_t time);
 
   // Ctor Parameters []
@@ -95,15 +95,15 @@ public:
 
   __declspec(property(get = get_multiplierValues)) ::System::Collections::Generic::List_1<::GlobalNamespace::MultiplierValuesRecorder_MultiplierValue>* multiplierValues;
 
-  /// @brief Method HandleScoreControllerMultiplierDidChange, addr 0x5e45104, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method HandleScoreControllerMultiplierDidChange, addr 0x5e2c274, size 0x114, virtual false, abstract: false, final false
   inline void HandleScoreControllerMultiplierDidChange(int32_t multiplier, float_t multiplierProgress);
 
   static inline ::GlobalNamespace::MultiplierValuesRecorder* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e44fc8, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5e2c138, size 0x13c, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x5e44ed0, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e2c040, size 0xf8, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::UnityW<::GlobalNamespace::AudioTimeSyncController> const& __cordl_internal_get__audioTimeSyncController() const;
@@ -124,10 +124,10 @@ public:
 
   constexpr void __cordl_internal_set__scoreController(::GlobalNamespace::IScoreController* value);
 
-  /// @brief Method .ctor, addr 0x5e45224, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e2c394, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_multiplierValues, addr 0x5e44ec8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_multiplierValues, addr 0x5e2c038, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::GlobalNamespace::MultiplierValuesRecorder_MultiplierValue>* get_multiplierValues();
 
 protected:

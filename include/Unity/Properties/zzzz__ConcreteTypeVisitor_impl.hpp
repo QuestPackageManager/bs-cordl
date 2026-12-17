@@ -9,7 +9,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Unity::Properties::ConcreteTypeVisitor::*)()>(&::Unity::Properties::ConcreteTypeVisitor::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x704ba0c;
+  constexpr static std::size_t addrs = 0x7032c90;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Properties::ConcreteTypeVisitor*>(), { ".ctor", {}, {} })));
@@ -19,7 +19,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Unity::Properties
 template <typename TContainer> inline void Unity::Properties::ConcreteTypeVisitor::VisitContainer(::by_ref<TContainer> container) {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::Unity::Properties::ConcreteTypeVisitor*>(), 5 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, container);
 }
 template <typename TContainer>
@@ -29,7 +29,7 @@ inline void Unity::Properties::ConcreteTypeVisitor::Unity_Properties_IPropertyBa
                                                            { "Unity.Properties.IPropertyBagVisitor.Visit",
                                                              { ::i2c::class_of<TContainer>() },
                                                              { ::i2c::type_of<::Unity::Properties::IPropertyBag_1<TContainer>*>(), ::i2c::type_of<::by_ref<TContainer>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TContainer>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, properties, container);
 }
 inline void Unity::Properties::ConcreteTypeVisitor::_ctor() {

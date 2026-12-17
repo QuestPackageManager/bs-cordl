@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/MissingFieldException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MissingMemberException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MissingFieldException)
 namespace System::Runtime::Serialization {
 class ISerializable;
@@ -42,19 +42,19 @@ public:
 
   static inline ::System::MissingFieldException* New_ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x60c0b58, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a7dc4, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x60c0bf4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a7e60, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::StringW className, ::StringW fieldName);
 
-  /// @brief Method .ctor, addr 0x60c0c78, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a7ee4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x60c0bd4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a7e40, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method get_Message, addr 0x60c0df8, size 0xf4, virtual true, abstract: false, final false
+  /// @brief Method get_Message, addr 0x60a8064, size 0xf4, virtual true, abstract: false, final false
   inline ::StringW get_Message();
 
   /// @brief Convert to "::System::Runtime::Serialization::ISerializable"

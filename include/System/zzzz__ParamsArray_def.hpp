@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/ParamsArray.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ParamsArray)
@@ -40,19 +40,19 @@ public:
   /// @brief Field s_twoArgArray, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_twoArgArray, put = setStaticF_s_twoArgArray)) ::ArrayW<::System::Object*> s_twoArgArray;
 
-  /// @brief Method GetAtSlow, addr 0x60ae018, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method GetAtSlow, addr 0x6095284, size 0x54, virtual false, abstract: false, final false
   inline ::System::Object* GetAtSlow(int32_t index);
 
-  /// @brief Method .ctor, addr 0x60adda8, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6095014, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* arg0);
 
-  /// @brief Method .ctor, addr 0x60ade20, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x609508c, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* arg0, ::System::Object* arg1);
 
-  /// @brief Method .ctor, addr 0x60ade9c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6095108, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* arg0, ::System::Object* arg1, ::System::Object* arg2);
 
-  /// @brief Method .ctor, addr 0x60adf24, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6095190, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::System::Object*> args);
 
   static inline ::ArrayW<::System::Object*> getStaticF_s_oneArgArray();
@@ -61,10 +61,10 @@ public:
 
   static inline ::ArrayW<::System::Object*> getStaticF_s_twoArgArray();
 
-  /// @brief Method get_Item, addr 0x60adf98, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x6095204, size 0x80, virtual false, abstract: false, final false
   inline ::System::Object* get_Item(int32_t index);
 
-  /// @brief Method get_Length, addr 0x60adf80, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_Length, addr 0x60951ec, size 0x18, virtual false, abstract: false, final false
   inline int32_t get_Length();
 
   static inline void setStaticF_s_oneArgArray(::ArrayW<::System::Object*> value);

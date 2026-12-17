@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Math/Raw/Interleave.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Interleave)
 // Forward declare root types
@@ -21,42 +21,42 @@ namespace Org::BouncyCastle::Math::Raw {
 class CORDL_TYPE Interleave : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method Expand16to32, addr 0x37e33dc, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method Expand16to32, addr 0x37cdbf4, size 0x24, virtual false, abstract: false, final false
   static inline uint32_t Expand16to32(uint32_t x);
 
-  /// @brief Method Expand32to64, addr 0x37e3400, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method Expand32to64, addr 0x37cdc18, size 0x58, virtual false, abstract: false, final false
   static inline uint64_t Expand32to64(uint32_t x);
 
-  /// @brief Method Expand64To128, addr 0x37e3458, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method Expand64To128, addr 0x37cdc70, size 0xa8, virtual false, abstract: false, final false
   static inline void Expand64To128(uint64_t x, ::ArrayW<uint64_t> z, int32_t zOff);
 
-  /// @brief Method Expand64To128Rev, addr 0x37e3500, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method Expand64To128Rev, addr 0x37cdd18, size 0xa8, virtual false, abstract: false, final false
   static inline void Expand64To128Rev(uint64_t x, ::ArrayW<uint64_t> z, int32_t zOff);
 
-  /// @brief Method Expand8to16, addr 0x37e33bc, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Expand8to16, addr 0x37cdbd4, size 0x20, virtual false, abstract: false, final false
   static inline uint32_t Expand8to16(uint32_t x);
 
   static inline ::Org::BouncyCastle::Math::Raw::Interleave* New_ctor();
 
-  /// @brief Method Shuffle, addr 0x37e35a8, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method Shuffle, addr 0x37cddc0, size 0x48, virtual false, abstract: false, final false
   static inline uint32_t Shuffle(uint32_t x);
 
-  /// @brief Method Shuffle, addr 0x37e35f0, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Shuffle, addr 0x37cde08, size 0x5c, virtual false, abstract: false, final false
   static inline uint64_t Shuffle(uint64_t x);
 
-  /// @brief Method Shuffle2, addr 0x37e364c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Shuffle2, addr 0x37cde64, size 0x54, virtual false, abstract: false, final false
   static inline uint32_t Shuffle2(uint32_t x);
 
-  /// @brief Method Unshuffle, addr 0x37e36a0, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method Unshuffle, addr 0x37cdeb8, size 0x48, virtual false, abstract: false, final false
   static inline uint32_t Unshuffle(uint32_t x);
 
-  /// @brief Method Unshuffle, addr 0x37e36e8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Unshuffle, addr 0x37cdf00, size 0x5c, virtual false, abstract: false, final false
   static inline uint64_t Unshuffle(uint64_t x);
 
-  /// @brief Method Unshuffle2, addr 0x37e3744, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Unshuffle2, addr 0x37cdf5c, size 0x54, virtual false, abstract: false, final false
   static inline uint32_t Unshuffle2(uint32_t x);
 
-  /// @brief Method .ctor, addr 0x37e3798, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37cdfb0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

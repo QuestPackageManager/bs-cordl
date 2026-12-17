@@ -341,7 +341,7 @@ inline ::Zenject::BindSignalFromBinder_2<TObject, TSignal>* Zenject::BindSignalT
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::Zenject::BindSignalToBinder_1<TSignal>*>(), { "ToMethod", { ::i2c::class_of<TObject>() }, { ::i2c::type_of<::System::Action_2<TObject, TSignal>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TObject>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TObject>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::BindSignalFromBinder_2<TObject, TSignal>*>(this, ___internal_method, handler);
 }
 template <typename TSignal>
@@ -350,7 +350,7 @@ inline ::Zenject::BindSignalFromBinder_2<TObject, TSignal>* Zenject::BindSignalT
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Zenject::BindSignalToBinder_1<TSignal>*>(),
                                                            { "ToMethod", { ::i2c::class_of<TObject>() }, { ::i2c::type_of<::System::Func_2<TObject, ::System::Action*>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TObject>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TObject>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::BindSignalFromBinder_2<TObject, TSignal>*>(this, ___internal_method, handlerGetter);
 }
 template <typename TSignal>
@@ -359,7 +359,7 @@ inline ::Zenject::BindSignalFromBinder_2<TObject, TSignal>* Zenject::BindSignalT
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Zenject::BindSignalToBinder_1<TSignal>*>(),
                                                            { "ToMethod", { ::i2c::class_of<TObject>() }, { ::i2c::type_of<::System::Func_2<TObject, ::System::Action_1<TSignal>*>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TObject>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TObject>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::BindSignalFromBinder_2<TObject, TSignal>*>(this, ___internal_method, handlerGetter);
 }
 template <typename TSignal> inline ::System::Object* Zenject::BindSignalToBinder_1<TSignal>::__zenCreate(::ArrayW<::System::Object*> P_0) {

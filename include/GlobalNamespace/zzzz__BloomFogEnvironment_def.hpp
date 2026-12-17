@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BloomFogEnvironment.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -36,10 +36,10 @@ public:
 
   static inline ::GlobalNamespace::BloomFogEnvironment* New_ctor();
 
-  /// @brief Method OnEnable, addr 0x5caabe4, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5c92804, size 0x40, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnValidate, addr 0x5caac44, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method OnValidate, addr 0x5c92864, size 0xc4, virtual false, abstract: false, final false
   inline void OnValidate();
 
   constexpr ::UnityW<::GlobalNamespace::BloomFogSO> const& __cordl_internal_get__bloomFog() const;
@@ -54,10 +54,10 @@ public:
 
   constexpr void __cordl_internal_set__fogParams(::UnityW<::GlobalNamespace::BloomFogEnvironmentParams> value);
 
-  /// @brief Method .ctor, addr 0x5caaec4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5c92ae4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_fogParams, addr 0x5caabdc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_fogParams, addr 0x5c927fc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::BloomFogEnvironmentParams> get_fogParams();
 
 protected:
@@ -75,7 +75,7 @@ public:
   BloomFogEnvironment(BloomFogEnvironment const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19829 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19827 };
 
   /// [SerializeField]
   /// @brief Field _bloomFog, offset: 0x20, size: 0x8, def value: None

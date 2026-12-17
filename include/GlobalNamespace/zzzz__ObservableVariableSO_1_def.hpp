@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ObservableVariableSO_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__PersistentScriptableObject_def.hpp"
@@ -99,7 +99,7 @@ public:
   ObservableVariableSO_1(ObservableVariableSO_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21417 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21415 };
 
   /// [CompilerGenerated]
   /// @brief Field didChangeEvent, offset: 0x18, size: 0x8, def value: None

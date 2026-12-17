@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/VFX/Utility/VFXSphereBinder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/VFX/Utility/zzzz__VFXSpaceableBinder_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(VFXSphereBinder)
 namespace UnityEngine::VFX::Utility {
@@ -52,27 +52,27 @@ public:
   /// @brief Field m_Radius, offset 0x50, size 0x8
   __declspec(property(get = __cordl_internal_get_m_Radius, put = __cordl_internal_set_m_Radius)) ::UnityEngine::VFX::Utility::ExposedProperty* m_Radius;
 
-  /// @brief Method GetSphereColliderScale, addr 0x6e62dac, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetSphereColliderScale, addr 0x6e4a024, size 0x14, virtual false, abstract: false, final false
   inline float_t GetSphereColliderScale(::UnityEngine::Vector3 scale);
 
-  /// @brief Method IsValid, addr 0x6e62b78, size 0xec, virtual true, abstract: false, final false
+  /// @brief Method IsValid, addr 0x6e49df0, size 0xec, virtual true, abstract: false, final false
   inline bool IsValid(::UnityEngine::VFX::VisualEffect* component);
 
   static inline ::UnityEngine::VFX::Utility::VFXSphereBinder* New_ctor();
 
-  /// @brief Method OnEnable, addr 0x6e62b5c, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x6e49dd4, size 0x18, virtual true, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnValidate, addr 0x6e62b74, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnValidate, addr 0x6e49dec, size 0x4, virtual false, abstract: false, final false
   inline void OnValidate();
 
-  /// @brief Method ToString, addr 0x6e62dc0, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6e4a038, size 0xfc, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method UpdateBinding, addr 0x6e62c64, size 0x148, virtual true, abstract: false, final false
+  /// @brief Method UpdateBinding, addr 0x6e49edc, size 0x148, virtual true, abstract: false, final false
   inline void UpdateBinding(::UnityEngine::VFX::VisualEffect* component);
 
-  /// @brief Method UpdateSubProperties, addr 0x6e62a74, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method UpdateSubProperties, addr 0x6e49cec, size 0xe8, virtual false, abstract: false, final false
   inline void UpdateSubProperties();
 
   constexpr ::UnityW<::UnityEngine::SphereCollider> const& __cordl_internal_get_Target() const;
@@ -105,13 +105,13 @@ public:
 
   constexpr void __cordl_internal_set_m_Radius(::UnityEngine::VFX::Utility::ExposedProperty* value);
 
-  /// @brief Method .ctor, addr 0x6e62ebc, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e4a134, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Property, addr 0x6e62a34, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_Property, addr 0x6e49cac, size 0x18, virtual false, abstract: false, final false
   inline ::StringW get_Property();
 
-  /// @brief Method set_Property, addr 0x6e62a4c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method set_Property, addr 0x6e49cc4, size 0x28, virtual false, abstract: false, final false
   inline void set_Property(::StringW value);
 
 protected:
@@ -129,7 +129,7 @@ public:
   VFXSphereBinder(VFXSphereBinder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20333 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20331 };
 
   /// [VFXPropertyBinding(new[] { "UnityEditor.VFX.Sphere", "UnityEditor.VFX.TSphere" })]
   /// [SerializeField]

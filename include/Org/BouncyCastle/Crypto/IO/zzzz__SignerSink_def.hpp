@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/IO/SignerSink.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Utilities/IO/zzzz__BaseOutputStream_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SignerSink)
 namespace Org::BouncyCastle::Crypto {
@@ -31,10 +31,10 @@ public:
 
   static inline ::Org::BouncyCastle::Crypto::IO::SignerSink* New_ctor(::Org::BouncyCastle::Crypto::ISigner* signer);
 
-  /// @brief Method Write, addr 0x369703c, size 0xec, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x3681854, size 0xec, virtual true, abstract: false, final false
   inline void Write(::ArrayW<uint8_t> buf, int32_t off, int32_t len);
 
-  /// @brief Method WriteByte, addr 0x3696f84, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method WriteByte, addr 0x368179c, size 0xb8, virtual true, abstract: false, final false
   inline void WriteByte(uint8_t b);
 
   constexpr ::Org::BouncyCastle::Crypto::ISigner* const& __cordl_internal_get_mSigner() const;
@@ -43,10 +43,10 @@ public:
 
   constexpr void __cordl_internal_set_mSigner(::Org::BouncyCastle::Crypto::ISigner* value);
 
-  /// @brief Method .ctor, addr 0x3696f54, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x368176c, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::ISigner* signer);
 
-  /// @brief Method get_Signer, addr 0x3696f7c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Signer, addr 0x3681794, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::ISigner* get_Signer();
 
 protected:

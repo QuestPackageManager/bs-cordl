@@ -87,7 +87,7 @@ inline T GlobalNamespace::BloomFilterUtil::ToBloomFilter(::StringW value, int32_
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::BloomFilterUtil*>(),
                                                            { "ToBloomFilter", { ::i2c::class_of<T>() }, { ::i2c::type_of<::StringW>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(nullptr, ___internal_method, value, hashCount, hashBits);
 }
 template <typename T>
@@ -98,7 +98,7 @@ inline T GlobalNamespace::BloomFilterUtil::ToBloomFilter(::System::Collections::
       (::i2c::find_method(
           ::i2c::class_of<::GlobalNamespace::BloomFilterUtil*>(),
           { "ToBloomFilter", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<::StringW>*>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(nullptr, ___internal_method, strings, hashCount, hashBits);
 }
 template <typename T>
@@ -109,7 +109,7 @@ inline T GlobalNamespace::BloomFilterUtil::ToBloomFilter(::System::Collections::
       (::i2c::find_method(
           ::i2c::class_of<::GlobalNamespace::BloomFilterUtil*>(),
           { "ToBloomFilter", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<uint32_t>*>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(nullptr, ___internal_method, hashes, hashCount, hashBits);
 }
 template <typename T>
@@ -119,7 +119,7 @@ inline T GlobalNamespace::BloomFilterUtil::AddBloomFilterEntry(T bitMask, ::Stri
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::GlobalNamespace::BloomFilterUtil*>(),
                           { "AddBloomFilterEntry", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>(), ::i2c::type_of<::StringW>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(nullptr, ___internal_method, bitMask, value, hashCount, hashBits);
 }
 template <typename T>
@@ -129,7 +129,7 @@ inline T GlobalNamespace::BloomFilterUtil::AddBloomFilterEntryHash(T bitMask, ui
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::GlobalNamespace::BloomFilterUtil*>(),
                           { "AddBloomFilterEntryHash", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>(), ::i2c::type_of<uint32_t>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(nullptr, ___internal_method, bitMask, hash, hashCount, hashBits);
 }
 template <typename T>
@@ -139,7 +139,7 @@ inline bool GlobalNamespace::BloomFilterUtil::ContainsBloomFilterEntry(T bitMask
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::GlobalNamespace::BloomFilterUtil*>(),
                           { "ContainsBloomFilterEntry", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>(), ::i2c::type_of<::StringW>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, bitMask, value, hashCount, hashBits);
 }
 template <typename T>
@@ -149,7 +149,7 @@ inline bool GlobalNamespace::BloomFilterUtil::ContainsBloomFilterEntryHash(T bit
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::GlobalNamespace::BloomFilterUtil*>(),
                           { "ContainsBloomFilterEntryHash", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>(), ::i2c::type_of<uint32_t>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, bitMask, hash, hashCount, hashBits);
 }
 // Ctor Parameters []

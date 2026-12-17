@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "System/Threading/InternalThread.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/ConstrainedExecution/zzzz__CriticalFinalizerObject_def.hpp"
 #include "System/Threading/zzzz__ThreadState_def.hpp"
 #include "System/zzzz__IntPtr_def.hpp"
 #include "System/zzzz__UIntPtr_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(InternalThread)
 namespace System {
@@ -148,12 +148,12 @@ public:
   __declspec(property(get = __cordl_internal_get_threadpool_thread, put = __cordl_internal_set_threadpool_thread)) bool threadpool_thread;
 
   /// [ReliabilityContract((System.Runtime.ConstrainedExecution.Consistency)3, (System.Runtime.ConstrainedExecution.Cer)2)]
-  /// @brief Method Finalize, addr 0x61104fc, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method Finalize, addr 0x60f7768, size 0x44, virtual true, abstract: false, final false
   inline void Finalize();
 
   static inline ::System::Threading::InternalThread* New_ctor();
 
-  /// @brief Method Thread_free_internal, addr 0x61104f8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Thread_free_internal, addr 0x60f7764, size 0x4, virtual false, abstract: false, final false
   inline void Thread_free_internal();
 
   constexpr ::ArrayW<uint8_t> const& __cordl_internal_get__serialized_principal() const;
@@ -396,7 +396,7 @@ public:
 
   constexpr void __cordl_internal_set_threadpool_thread(bool value);
 
-  /// @brief Method .ctor, addr 0x6110540, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60f77ac, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

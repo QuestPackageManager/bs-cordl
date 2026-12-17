@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerLocalActivePlayerInGameMenuViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -110,40 +110,40 @@ public:
   /// @brief Field didPressResumeButtonEvent, offset 0x98, size 0x8
   __declspec(property(get = __cordl_internal_get_didPressResumeButtonEvent, put = __cordl_internal_set_didPressResumeButtonEvent)) ::System::Action* didPressResumeButtonEvent;
 
-  /// @brief Method Awake, addr 0x5e09c74, size 0x26c, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5df0de4, size 0x26c, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method DisconnectButtonPressed, addr 0x5e0a19c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method DisconnectButtonPressed, addr 0x5df130c, size 0x34, virtual false, abstract: false, final false
   inline void DisconnectButtonPressed();
 
-  /// @brief Method GiveUpButtonPressed, addr 0x5e0a2b4, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method GiveUpButtonPressed, addr 0x5df1424, size 0x4c, virtual false, abstract: false, final false
   inline void GiveUpButtonPressed();
 
-  /// @brief Method HandleDisconnectPromptViewDidViewFinish, addr 0x5e0a1d0, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method HandleDisconnectPromptViewDidViewFinish, addr 0x5df1340, size 0xe4, virtual false, abstract: false, final false
   inline void HandleDisconnectPromptViewDidViewFinish(bool disconnect);
 
-  /// @brief Method HideMenu, addr 0x5e099cc, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method HideMenu, addr 0x5df0b3c, size 0x44, virtual false, abstract: false, final false
   inline void HideMenu();
 
   static inline ::GlobalNamespace::MultiplayerLocalActivePlayerInGameMenuViewController* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e09f88, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5df10f8, size 0xd8, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method ResumeButtonPressed, addr 0x5e0a164, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method ResumeButtonPressed, addr 0x5df12d4, size 0x38, virtual false, abstract: false, final false
   inline void ResumeButtonPressed();
 
-  /// @brief Method ShowMenu, addr 0x5e0997c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method ShowMenu, addr 0x5df0aec, size 0x50, virtual false, abstract: false, final false
   inline void ShowMenu();
 
-  /// @brief Method Start, addr 0x5e09ee0, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5df1050, size 0xa8, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x5e0a060, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5df11d0, size 0x104, virtual false, abstract: false, final false
   inline void Update();
 
   /// [CompilerGenerated]
-  /// @brief Method <HandleDisconnectPromptViewDidViewFinish>b__32_0, addr 0x5e0a304, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <HandleDisconnectPromptViewDidViewFinish>b__32_0, addr 0x5df1474, size 0x1c, virtual false, abstract: false, final false
   inline void _HandleDisconnectPromptViewDidViewFinish_b__32_0();
 
   constexpr ::HMUI::ButtonBinder* const& __cordl_internal_get__buttonBinder() const;
@@ -254,31 +254,31 @@ public:
 
   constexpr void __cordl_internal_set_didPressResumeButtonEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5e0a300, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5df1470, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didPressDisconnectButtonEvent, addr 0x5e08f5c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_didPressDisconnectButtonEvent, addr 0x5df00cc, size 0xac, virtual false, abstract: false, final false
   inline void add_didPressDisconnectButtonEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_didPressGiveUpButtonEvent, addr 0x5e090b4, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_didPressGiveUpButtonEvent, addr 0x5df0224, size 0xac, virtual false, abstract: false, final false
   inline void add_didPressGiveUpButtonEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_didPressResumeButtonEvent, addr 0x5e09008, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_didPressResumeButtonEvent, addr 0x5df0178, size 0xac, virtual false, abstract: false, final false
   inline void add_didPressResumeButtonEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didPressDisconnectButtonEvent, addr 0x5e09614, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_didPressDisconnectButtonEvent, addr 0x5df0784, size 0xac, virtual false, abstract: false, final false
   inline void remove_didPressDisconnectButtonEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didPressGiveUpButtonEvent, addr 0x5e0976c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_didPressGiveUpButtonEvent, addr 0x5df08dc, size 0xac, virtual false, abstract: false, final false
   inline void remove_didPressGiveUpButtonEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didPressResumeButtonEvent, addr 0x5e096c0, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_didPressResumeButtonEvent, addr 0x5df0830, size 0xac, virtual false, abstract: false, final false
   inline void remove_didPressResumeButtonEvent(::System::Action* value);
 
 protected:

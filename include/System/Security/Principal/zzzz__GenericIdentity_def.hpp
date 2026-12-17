@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Principal/GenericIdentity.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Claims/zzzz__ClaimsIdentity_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(GenericIdentity)
 namespace System::Collections::Generic {
 template <typename T> class IEnumerable_1;
@@ -41,10 +41,10 @@ public:
   /// @brief Field m_type, offset 0x80, size 0x8
   __declspec(property(get = __cordl_internal_get_m_type, put = __cordl_internal_set_m_type)) ::StringW m_type;
 
-  /// @brief Method AddNameClaim, addr 0x5f67a9c, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method AddNameClaim, addr 0x5f4ed08, size 0xdc, virtual false, abstract: false, final false
   inline void AddNameClaim();
 
-  /// @brief Method Clone, addr 0x5f67da8, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method Clone, addr 0x5f4f014, size 0x5c, virtual true, abstract: false, final false
   inline ::System::Security::Claims::ClaimsIdentity* Clone();
 
   static inline ::System::Security::Principal::GenericIdentity* New_ctor();
@@ -65,22 +65,22 @@ public:
 
   constexpr void __cordl_internal_set_m_type(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5f67b78, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f4ede4, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5f67b94, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f4ee00, size 0x30, virtual false, abstract: false, final false
   inline void _ctor(::System::Security::Principal::GenericIdentity* identity);
 
-  /// @brief Method .ctor, addr 0x5f679cc, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f4ec38, size 0xb4, virtual false, abstract: false, final false
   inline void _ctor(::StringW name, ::StringW type);
 
-  /// @brief Method get_AuthenticationType, addr 0x5f67e80, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_AuthenticationType, addr 0x5f4f0ec, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_AuthenticationType();
 
-  /// @brief Method get_Claims, addr 0x5f67e04, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method get_Claims, addr 0x5f4f070, size 0x4, virtual true, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::System::Security::Claims::Claim*>* get_Claims();
 
-  /// @brief Method get_Name, addr 0x5f67e78, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x5f4f0e4, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
 protected:

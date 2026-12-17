@@ -419,7 +419,7 @@ inline void GlobalNamespace::NetworkPacketSerializer_2<TType, TData>::RegisterCa
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::NetworkPacketSerializer_2<TType, TData>*>(),
                                                            { "RegisterCallback", { ::i2c::class_of<TPacket>() }, { ::i2c::type_of<TType>(), ::i2c::type_of<::System::Action_1<TPacket>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TPacket>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TPacket>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, packetType, callback);
 }
 template <typename TType, typename TData>
@@ -431,7 +431,7 @@ inline void GlobalNamespace::NetworkPacketSerializer_2<TType, TData>::RegisterCa
       (::i2c::find_method(
           ::i2c::class_of<::GlobalNamespace::NetworkPacketSerializer_2<TType, TData>*>(),
           { "RegisterCallback", { ::i2c::class_of<TPacket>() }, { ::i2c::type_of<TType>(), ::i2c::type_of<::System::Action_1<TPacket>*>(), ::i2c::type_of<::System::Func_1<TPacket>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TPacket>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TPacket>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, packetType, callback, constructor);
 }
 template <typename TType, typename TData>
@@ -441,7 +441,7 @@ inline void GlobalNamespace::NetworkPacketSerializer_2<TType, TData>::RegisterCa
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::NetworkPacketSerializer_2<TType, TData>*>(),
                                               { "RegisterCallback", { ::i2c::class_of<TPacket>() }, { ::i2c::type_of<TType>(), ::i2c::type_of<::System::Action_2<TPacket, TData>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TPacket>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TPacket>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, packetType, callback);
 }
 template <typename TType, typename TData>
@@ -453,7 +453,7 @@ inline void GlobalNamespace::NetworkPacketSerializer_2<TType, TData>::RegisterCa
       (::i2c::find_method(
           ::i2c::class_of<::GlobalNamespace::NetworkPacketSerializer_2<TType, TData>*>(),
           { "RegisterCallback", { ::i2c::class_of<TPacket>() }, { ::i2c::type_of<TType>(), ::i2c::type_of<::System::Action_2<TPacket, TData>*>(), ::i2c::type_of<::System::Func_1<TPacket>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TPacket>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TPacket>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, packetType, callback, constructor);
 }
 template <typename TType, typename TData>
@@ -465,13 +465,13 @@ inline void GlobalNamespace::NetworkPacketSerializer_2<TType, TData>::RegisterCa
                                               { "RegisterCallback",
                                                 { ::i2c::class_of<TPacket>() },
                                                 { ::i2c::type_of<TType>(), ::i2c::type_of<::System::Action_2<TPacket, TData>*>(), ::i2c::type_of<::System::Func_2<TData, TPacket>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TPacket>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TPacket>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, packetType, callback, constructor);
 }
 template <typename TType, typename TData> template <typename TPacket> inline void GlobalNamespace::NetworkPacketSerializer_2<TType, TData>::UnregisterCallback(TType packetType) {
   static auto* ___internal_method_base = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::NetworkPacketSerializer_2<TType, TData>*>(),
                                                                                               { "UnregisterCallback", { ::i2c::class_of<TPacket>() }, { ::i2c::type_of<TType>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TPacket>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TPacket>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, packetType);
 }
 template <typename TType, typename TData>

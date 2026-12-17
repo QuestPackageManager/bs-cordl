@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Bson/BsonRegex.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/Bson/zzzz__BsonToken_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(BsonRegex)
 namespace Newtonsoft::Json::Bson {
 class BsonString;
@@ -52,26 +52,26 @@ public:
 
   constexpr void __cordl_internal_set__Pattern_k__BackingField(::Newtonsoft::Json::Bson::BsonString* value);
 
-  /// @brief Method .ctor, addr 0x6205178, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61ec3e4, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor(::StringW pattern, ::StringW options);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Options, addr 0x6205168, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Options, addr 0x61ec3d4, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Bson::BsonString* get_Options();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Pattern, addr 0x6205158, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Pattern, addr 0x61ec3c4, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Bson::BsonString* get_Pattern();
 
-  /// @brief Method get_Type, addr 0x6205204, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Type, addr 0x61ec470, size 0x8, virtual true, abstract: false, final false
   inline ::Newtonsoft::Json::Bson::BsonType get_Type();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Options, addr 0x6205170, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Options, addr 0x61ec3dc, size 0x8, virtual false, abstract: false, final false
   inline void set_Options(::Newtonsoft::Json::Bson::BsonString* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Pattern, addr 0x6205160, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Pattern, addr 0x61ec3cc, size 0x8, virtual false, abstract: false, final false
   inline void set_Pattern(::Newtonsoft::Json::Bson::BsonString* value);
 
 protected:
@@ -89,7 +89,7 @@ public:
   BsonRegex(BsonRegex const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13950 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13948 };
 
   /// [CompilerGenerated]
   /// @brief Field <Pattern>k__BackingField, offset: 0x20, size: 0x8, def value: None

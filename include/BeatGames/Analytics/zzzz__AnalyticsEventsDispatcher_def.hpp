@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BeatGames/Analytics/AnalyticsEventsDispatcher.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(AnalyticsEventsDispatcher)
 namespace BeatGames::Analytics::Events {
 class SessionEventSender;
@@ -76,16 +76,16 @@ public:
 
   constexpr void __cordl_internal_set__telemetryEventSender(::BeatGames::Analytics::Events::TelemetryEventSender* value);
 
-  /// @brief Method .ctor, addr 0x34f7704, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x34eaf0c, size 0x178, virtual false, abstract: false, final false
   inline void _ctor(::OSCE::Analytics::AnalyticsManager* analyticsManager, ::StringW oculusAuthToken);
 
-  /// @brief Method get_Navigation, addr 0x34f76ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Navigation, addr 0x34eaef4, size 0x8, virtual false, abstract: false, final false
   inline ::BeatGames::Analytics::NavigationEventSender* get_Navigation();
 
-  /// @brief Method get_Session, addr 0x34f76f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Session, addr 0x34eaefc, size 0x8, virtual false, abstract: false, final false
   inline ::BeatGames::Analytics::Events::SessionEventSender* get_Session();
 
-  /// @brief Method get_Telemetry, addr 0x34f76fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Telemetry, addr 0x34eaf04, size 0x8, virtual false, abstract: false, final false
   inline ::BeatGames::Analytics::Events::TelemetryEventSender* get_Telemetry();
 
 protected:
@@ -103,7 +103,7 @@ public:
   AnalyticsEventsDispatcher(AnalyticsEventsDispatcher const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24159 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24075 };
 
   /// @brief Field _navigationEventSender, offset: 0x10, size: 0x8, def value: None
   ::BeatGames::Analytics::NavigationEventSender* ____navigationEventSender;

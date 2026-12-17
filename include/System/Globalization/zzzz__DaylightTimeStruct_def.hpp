@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Globalization/DaylightTimeStruct.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__DateTime_def.hpp"
@@ -28,7 +28,7 @@ namespace System::Globalization {
 struct CORDL_TYPE DaylightTimeStruct {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x6011c88, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ff8ef4, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::DateTime start, ::System::DateTime end, ::System::TimeSpan delta);
 
   // Ctor Parameters []

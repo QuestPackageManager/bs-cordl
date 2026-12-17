@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BloomPrePassBackgroundColorsGradientFromColorSchemeColors.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -149,7 +149,7 @@ public:
 
   constexpr void __cordl_internal_set_loadFromColorScheme(bool value);
 
-  /// @brief Method .ctor, addr 0x5d2de7c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d1573c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -221,18 +221,18 @@ public:
   __declspec(property(get = __cordl_internal_get__elements, put = __cordl_internal_set__elements)) ::ArrayW<::GlobalNamespace::BloomPrePassBackgroundColorsGradientFromColorSchemeColors_Element*>
       _elements;
 
-  /// @brief Method HandleColorProviderDidChangeColor, addr 0x5d2e380, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method HandleColorProviderDidChangeColor, addr 0x5d15c40, size 0x4, virtual false, abstract: false, final false
   inline void HandleColorProviderDidChangeColor();
 
   static inline ::GlobalNamespace::BloomPrePassBackgroundColorsGradientFromColorSchemeColors* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5d2e248, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5d15b08, size 0x138, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method SetColorsToElements, addr 0x5d2df80, size 0x2c8, virtual false, abstract: false, final false
+  /// @brief Method SetColorsToElements, addr 0x5d15840, size 0x2c8, virtual false, abstract: false, final false
   inline void SetColorsToElements();
 
-  /// @brief Method Start, addr 0x5d2de80, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5d15740, size 0x100, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::UnityW<::GlobalNamespace::BloomPrePassBackgroundColorsGradient> const& __cordl_internal_get__bloomPrePassBackgroundColorsGradient() const;
@@ -253,7 +253,7 @@ public:
 
   constexpr void __cordl_internal_set__elements(::ArrayW<::GlobalNamespace::BloomPrePassBackgroundColorsGradientFromColorSchemeColors_Element*> value);
 
-  /// @brief Method .ctor, addr 0x5d2dbd4, size 0x2a8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d15494, size 0x2a8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

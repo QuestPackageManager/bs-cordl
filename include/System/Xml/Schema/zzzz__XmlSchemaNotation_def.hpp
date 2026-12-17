@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlSchemaNotation.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__XmlSchemaAnnotated_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlSchemaNotation)
 namespace System::Xml {
 class XmlQualifiedName;
@@ -76,37 +76,37 @@ public:
 
   constexpr void __cordl_internal_set_systemId(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6696b94, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x667de0c, size 0x64, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Name, addr 0x6696b44, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x667ddbc, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_NameAttribute, addr 0x6696b84, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_NameAttribute, addr 0x667ddfc, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_NameAttribute();
 
-  /// @brief Method get_Public, addr 0x6696b54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Public, addr 0x667ddcc, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Public();
 
-  /// @brief Method get_QualifiedName, addr 0x6696b74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_QualifiedName, addr 0x667ddec, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlQualifiedName* get_QualifiedName();
 
-  /// @brief Method get_System, addr 0x6696b64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_System, addr 0x667dddc, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_System();
 
-  /// @brief Method set_Name, addr 0x6696b4c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Name, addr 0x667ddc4, size 0x8, virtual false, abstract: false, final false
   inline void set_Name(::StringW value);
 
-  /// @brief Method set_NameAttribute, addr 0x6696b8c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_NameAttribute, addr 0x667de04, size 0x8, virtual true, abstract: false, final false
   inline void set_NameAttribute(::StringW value);
 
-  /// @brief Method set_Public, addr 0x6696b5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Public, addr 0x667ddd4, size 0x8, virtual false, abstract: false, final false
   inline void set_Public(::StringW value);
 
-  /// @brief Method set_QualifiedName, addr 0x6696b7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_QualifiedName, addr 0x667ddf4, size 0x8, virtual false, abstract: false, final false
   inline void set_QualifiedName(::System::Xml::XmlQualifiedName* value);
 
-  /// @brief Method set_System, addr 0x6696b6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_System, addr 0x667dde4, size 0x8, virtual false, abstract: false, final false
   inline void set_System(::StringW value);
 
 protected:
@@ -124,7 +124,7 @@ public:
   XmlSchemaNotation(XmlSchemaNotation const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11767 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11765 };
 
   /// @brief Field name, offset: 0x50, size: 0x8, def value: None
   ::StringW ___name;

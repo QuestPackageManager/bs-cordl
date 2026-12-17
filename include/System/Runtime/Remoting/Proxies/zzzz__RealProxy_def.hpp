@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/Proxies/RealProxy.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RealProxy)
 namespace System::Runtime::Remoting::Contexts {
@@ -88,25 +88,25 @@ public:
   /// @brief Field class_to_proxy, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_class_to_proxy, put = __cordl_internal_set_class_to_proxy)) ::System::Type* class_to_proxy;
 
-  /// @brief Method AttachServer, addr 0x5f879a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method AttachServer, addr 0x5f6ec0c, size 0x8, virtual false, abstract: false, final false
   inline void AttachServer(::System::MarshalByRefObject* s);
 
-  /// @brief Method GetAppDomainTarget, addr 0x5f879b0, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method GetAppDomainTarget, addr 0x5f6ec1c, size 0x124, virtual false, abstract: false, final false
   inline ::System::Object* GetAppDomainTarget();
 
-  /// @brief Method GetObjectData, addr 0x5f86e74, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method GetObjectData, addr 0x5f6e0e0, size 0x68, virtual true, abstract: false, final false
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method GetProxiedType, addr 0x5f7f45c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method GetProxiedType, addr 0x5f666c8, size 0x98, virtual false, abstract: false, final false
   inline ::System::Type* GetProxiedType();
 
-  /// @brief Method GetTransparentProxy, addr 0x5f87848, size 0x158, virtual true, abstract: false, final false
+  /// @brief Method GetTransparentProxy, addr 0x5f6eab4, size 0x158, virtual true, abstract: false, final false
   inline ::System::Object* GetTransparentProxy();
 
-  /// @brief Method InternalGetProxyType, addr 0x5f86e6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method InternalGetProxyType, addr 0x5f6e0d8, size 0x8, virtual false, abstract: false, final false
   static inline ::System::Type* InternalGetProxyType(::System::Object* transparentProxy);
 
-  /// @brief Method InternalGetTransparentProxy, addr 0x5f87840, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method InternalGetTransparentProxy, addr 0x5f6eaac, size 0x8, virtual true, abstract: false, final false
   inline ::System::Object* InternalGetTransparentProxy(::StringW className);
 
   /// @brief Method Invoke, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -120,14 +120,14 @@ public:
 
   static inline ::System::Runtime::Remoting::Proxies::RealProxy* New_ctor(::System::Type* classToProxy, ::System::IntPtr stub, ::System::Object* stubData);
 
-  /// @brief Method PrivateInvoke, addr 0x5f861b4, size 0x8f4, virtual false, abstract: false, final false
+  /// @brief Method PrivateInvoke, addr 0x5f6d420, size 0x8f4, virtual false, abstract: false, final false
   static inline ::System::Object* PrivateInvoke(::System::Runtime::Remoting::Proxies::RealProxy* rp, ::System::Runtime::Remoting::Messaging::IMessage* msg, ::by_ref<::System::Exception*> exc,
                                                 ::by_ref<::ArrayW<::System::Object*>> out_args);
 
-  /// @brief Method ProcessResponse, addr 0x5f87124, size 0x71c, virtual false, abstract: false, final false
+  /// @brief Method ProcessResponse, addr 0x5f6e390, size 0x71c, virtual false, abstract: false, final false
   static inline ::ArrayW<::System::Object*> ProcessResponse(::System::Runtime::Remoting::Messaging::IMethodReturnMessage* mrm, ::System::Runtime::Remoting::Messaging::MonoMethodMessage* call);
 
-  /// @brief Method SetTargetDomain, addr 0x5f879a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetTargetDomain, addr 0x5f6ec14, size 0x8, virtual false, abstract: false, final false
   inline void SetTargetDomain(int32_t domainId);
 
   constexpr ::System::Object* const& __cordl_internal_get__objTP() const;
@@ -178,22 +178,22 @@ public:
 
   constexpr void __cordl_internal_set_class_to_proxy(::System::Type* value);
 
-  /// @brief Method .ctor, addr 0x5f86d54, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f6dfc0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5f86d60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f6dfcc, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* classToProxy);
 
-  /// @brief Method .ctor, addr 0x5f86e44, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f6e0b0, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* classToProxy, ::System::Runtime::Remoting::ClientIdentity* identity);
 
-  /// @brief Method .ctor, addr 0x5f86d68, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f6dfd4, size 0xdc, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* classToProxy, ::System::IntPtr stub, ::System::Object* stubData);
 
-  /// @brief Method get_ObjectIdentity, addr 0x5f86edc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ObjectIdentity, addr 0x5f6e148, size 0x8, virtual false, abstract: false, final false
   inline ::System::Runtime::Remoting::Identity* get_ObjectIdentity();
 
-  /// @brief Method set_ObjectIdentity, addr 0x5f86ee4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ObjectIdentity, addr 0x5f6e150, size 0x8, virtual false, abstract: false, final false
   inline void set_ObjectIdentity(::System::Runtime::Remoting::Identity* value);
 
 protected:

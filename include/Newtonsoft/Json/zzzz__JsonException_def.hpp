@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/JsonException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Exception_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(JsonException)
 namespace Newtonsoft::Json {
 class IJsonLineInfo;
@@ -34,7 +34,7 @@ namespace Newtonsoft::Json {
 class CORDL_TYPE JsonException : public ::System::Exception {
 public:
   // Declarations
-  /// @brief Method Create, addr 0x612d978, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x6114be4, size 0xac, virtual false, abstract: false, final false
   static inline ::Newtonsoft::Json::JsonException* Create(::Newtonsoft::Json::IJsonLineInfo* lineInfo, ::StringW path, ::StringW message);
 
   static inline ::Newtonsoft::Json::JsonException* New_ctor();
@@ -45,16 +45,16 @@ public:
 
   static inline ::Newtonsoft::Json::JsonException* New_ctor(::StringW message, /* [Nullable(2)] */ ::System::Exception* innerException);
 
-  /// @brief Method .ctor, addr 0x612d7bc, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6114a28, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x612d8f4, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6114b60, size 0x84, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x612d814, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6114a80, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x612d880, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6114aec, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, /* [Nullable(2)] */ ::System::Exception* innerException);
 
 protected:
@@ -72,7 +72,7 @@ public:
   JsonException(JsonException const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13500 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13498 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

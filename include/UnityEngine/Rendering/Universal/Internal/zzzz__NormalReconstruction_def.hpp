@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/Internal/NormalReconstruction.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Matrix4x4_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(NormalReconstruction)
 namespace UnityEngine::Rendering::Universal {
@@ -40,16 +40,16 @@ public:
   /// @brief Field s_NormalReconstructionMatrixID, offset 0xffffffff, size 0x4
   __declspec(property(get = getStaticF_s_NormalReconstructionMatrixID, put = setStaticF_s_NormalReconstructionMatrixID)) int32_t s_NormalReconstructionMatrixID;
 
-  /// @brief Method SetupProperties, addr 0x6d6cf60, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method SetupProperties, addr 0x6d541d8, size 0xe4, virtual false, abstract: false, final false
   static inline void SetupProperties(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData);
 
-  /// @brief Method SetupProperties, addr 0x6d6cb48, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method SetupProperties, addr 0x6d53dc0, size 0xe0, virtual false, abstract: false, final false
   static inline void SetupProperties(::UnityEngine::Rendering::CommandBuffer* cmd, /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::Universal::CameraData const> cameraData);
 
-  /// @brief Method SetupProperties, addr 0x6d6cc28, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method SetupProperties, addr 0x6d53ea0, size 0x90, virtual false, abstract: false, final false
   static inline void SetupProperties(::UnityEngine::Rendering::RasterCommandBuffer* cmd, /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::Universal::CameraData const> cameraData);
 
-  /// @brief Method SetupProperties, addr 0x6d6ccb8, size 0x2a8, virtual false, abstract: false, final false
+  /// @brief Method SetupProperties, addr 0x6d53f30, size 0x2a8, virtual false, abstract: false, final false
   static inline void SetupProperties(::UnityEngine::Rendering::RasterCommandBuffer* cmd, /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::Universal::UniversalCameraData* const> cameraData);
 
   static inline ::ArrayW<::UnityEngine::Matrix4x4> getStaticF_s_NormalReconstructionMatrix();
@@ -75,7 +75,7 @@ public:
   NormalReconstruction(NormalReconstruction const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13345 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13343 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

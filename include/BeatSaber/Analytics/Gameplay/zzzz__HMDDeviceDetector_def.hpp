@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Analytics/Gameplay/HMDDeviceDetector.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(HMDDeviceDetector)
 // Forward declare root types
 namespace BeatSaber::Analytics::Gameplay {
@@ -28,16 +28,16 @@ public:
   /// @brief Field _osVersion, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF__osVersion, put = setStaticF__osVersion)) ::StringW _osVersion;
 
-  /// @brief Method DetectHMDPlatform, addr 0x3503cc0, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method DetectHMDPlatform, addr 0x34f74c8, size 0xa0, virtual false, abstract: false, final false
   static inline ::StringW DetectHMDPlatform();
 
-  /// @brief Method EnsureOSBuildInfoCached, addr 0x3503e30, size 0x5e0, virtual false, abstract: false, final false
+  /// @brief Method EnsureOSBuildInfoCached, addr 0x34f7638, size 0x5e0, virtual false, abstract: false, final false
   static inline void EnsureOSBuildInfoCached();
 
-  /// @brief Method GetOSBuildNumber, addr 0x3504410, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method GetOSBuildNumber, addr 0x34f7c18, size 0x50, virtual false, abstract: false, final false
   static inline ::StringW GetOSBuildNumber();
 
-  /// @brief Method GetOSVersion, addr 0x3503de0, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method GetOSVersion, addr 0x34f75e8, size 0x50, virtual false, abstract: false, final false
   static inline ::StringW GetOSVersion();
 
   static inline ::StringW getStaticF__osBuildNumber();
@@ -63,7 +63,7 @@ public:
   HMDDeviceDetector(HMDDeviceDetector const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22899 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22815 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

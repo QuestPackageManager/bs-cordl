@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MaterialLightWithId.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__LightWithIdMonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(MaterialLightWithId)
@@ -73,10 +73,10 @@ public:
 
   __declspec(property(get = get_color)) ::UnityEngine::Color color;
 
-  /// @brief Method Awake, addr 0x5cbccbc, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5ca48dc, size 0x70, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method ColorWasSet, addr 0x5cbcd2c, size 0x1b0, virtual true, abstract: false, final false
+  /// @brief Method ColorWasSet, addr 0x5ca494c, size 0x1b0, virtual true, abstract: false, final false
   inline void ColorWasSet(::UnityEngine::Color color);
 
   static inline ::GlobalNamespace::MaterialLightWithId* New_ctor();
@@ -153,12 +153,12 @@ public:
 
   constexpr void __cordl_internal_set__setColorOnly(bool value);
 
-  /// @brief Method .ctor, addr 0x5cbcedc, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca4afc, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::MaterialPropertyBlock* getStaticF__materialPropertyBlock();
 
-  /// @brief Method get_color, addr 0x5cbccb0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_color, addr 0x5ca48d0, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_color();
 
   static inline void setStaticF__materialPropertyBlock(::UnityEngine::MaterialPropertyBlock* value);
@@ -178,7 +178,7 @@ public:
   MaterialLightWithId(MaterialLightWithId const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19943 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19941 };
 
   /// [SerializeField]
   /// @brief Field _meshRenderer, offset: 0x40, size: 0x8, def value: None

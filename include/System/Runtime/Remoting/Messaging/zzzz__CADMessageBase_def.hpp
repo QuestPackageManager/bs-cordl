@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/Messaging/CADMessageBase.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CADMessageBase)
 namespace System::Collections {
@@ -60,39 +60,39 @@ public:
   /// @brief Field serializedMethod, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get_serializedMethod, put = __cordl_internal_set_serializedMethod)) ::ArrayW<uint8_t> serializedMethod;
 
-  /// @brief Method GetLogicalCallContext, addr 0x5f96ea0, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method GetLogicalCallContext, addr 0x5f7e10c, size 0x94, virtual false, abstract: false, final false
   inline ::System::Runtime::Remoting::Messaging::LogicalCallContext* GetLogicalCallContext(::System::Collections::ArrayList* args);
 
-  /// @brief Method GetMethod, addr 0x5f95450, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method GetMethod, addr 0x5f7c6bc, size 0x84, virtual false, abstract: false, final false
   inline ::System::Reflection::MethodBase* GetMethod();
 
-  /// @brief Method GetSignature, addr 0x5f954d4, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method GetSignature, addr 0x5f7c740, size 0x1c0, virtual false, abstract: false, final false
   static inline ::ArrayW<::System::Type*> GetSignature(::System::Reflection::MethodBase* methodBase, bool load);
 
-  /// @brief Method IsPossibleToIgnoreMarshal, addr 0x5f96058, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method IsPossibleToIgnoreMarshal, addr 0x5f7d2c4, size 0x17c, virtual false, abstract: false, final false
   static inline bool IsPossibleToIgnoreMarshal(::System::Object* obj);
 
-  /// @brief Method MarshalArgument, addr 0x5f961d4, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method MarshalArgument, addr 0x5f7d440, size 0x16c, virtual false, abstract: false, final false
   inline ::System::Object* MarshalArgument(::System::Object* arg, ::by_ref<::System::Collections::ArrayList*> args);
 
-  /// @brief Method MarshalArguments, addr 0x5f96a8c, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method MarshalArguments, addr 0x5f7dcf8, size 0xf4, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Object*> MarshalArguments(::ArrayW<::System::Object*> arguments, ::by_ref<::System::Collections::ArrayList*> args);
 
-  /// @brief Method MarshalProperties, addr 0x5f95694, size 0x6e4, virtual false, abstract: false, final false
+  /// @brief Method MarshalProperties, addr 0x5f7c900, size 0x6e4, virtual false, abstract: false, final false
   static inline int32_t MarshalProperties(::System::Collections::IDictionary* dict, ::by_ref<::System::Collections::ArrayList*> args);
 
   static inline ::System::Runtime::Remoting::Messaging::CADMessageBase* New_ctor(::System::Runtime::Remoting::Messaging::IMethodMessage* msg);
 
-  /// @brief Method SaveLogicalCallContext, addr 0x5f96c74, size 0x22c, virtual false, abstract: false, final false
+  /// @brief Method SaveLogicalCallContext, addr 0x5f7dee0, size 0x22c, virtual false, abstract: false, final false
   inline void SaveLogicalCallContext(::System::Runtime::Remoting::Messaging::IMethodMessage* msg, ::by_ref<::System::Collections::ArrayList*> serializeList);
 
-  /// @brief Method UnmarshalArgument, addr 0x5f96340, size 0x74c, virtual false, abstract: false, final false
+  /// @brief Method UnmarshalArgument, addr 0x5f7d5ac, size 0x74c, virtual false, abstract: false, final false
   inline ::System::Object* UnmarshalArgument(::System::Object* arg, ::System::Collections::ArrayList* args);
 
-  /// @brief Method UnmarshalArguments, addr 0x5f96b80, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method UnmarshalArguments, addr 0x5f7ddec, size 0xf4, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Object*> UnmarshalArguments(::ArrayW<::System::Object*> arguments, ::System::Collections::ArrayList* args);
 
-  /// @brief Method UnmarshalProperties, addr 0x5f95f18, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method UnmarshalProperties, addr 0x5f7d184, size 0x140, virtual false, abstract: false, final false
   static inline void UnmarshalProperties(::System::Collections::IDictionary* dict, int32_t count, ::System::Collections::ArrayList* args);
 
   constexpr ::ArrayW<::System::Object*> const& __cordl_internal_get__args() const;
@@ -125,7 +125,7 @@ public:
 
   constexpr void __cordl_internal_set_serializedMethod(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x5f953d0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f7c63c, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Remoting::Messaging::IMethodMessage* msg);
 
 protected:

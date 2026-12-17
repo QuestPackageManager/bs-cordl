@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/Formatters/Binary/SerObjectInfoInit.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -55,7 +55,7 @@ public:
 
   constexpr void __cordl_internal_set_seenBeforeTable(::System::Collections::Hashtable* value);
 
-  /// @brief Method .ctor, addr 0x5fb52d0, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f9c53c, size 0xb0, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

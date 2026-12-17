@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Label.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__TextElement_def.hpp"
 #include "UnityEngine/UIElements/zzzz__UxmlFactory_2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Label)
 namespace UnityEngine::UIElements {
 class Label_UxmlFactory;
@@ -40,7 +40,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::Label_UxmlFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x721c288, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x720350c, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -76,7 +76,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::Label_UxmlTraits* New_ctor();
 
-  /// @brief Method .ctor, addr 0x721c2f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7203574, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -120,10 +120,10 @@ public:
 
   static inline ::UnityEngine::UIElements::Label* New_ctor(::StringW text);
 
-  /// @brief Method .ctor, addr 0x721c14c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72033d0, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x721c160, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72033e4, size 0xc0, virtual false, abstract: false, final false
   inline void _ctor(::StringW text);
 
   static inline ::StringW getStaticF_ussClassName();

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SongProgressUIController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(SongProgressUIController)
@@ -99,21 +99,21 @@ public:
   /// @brief Field _stringBuilder, offset 0x78, size 0x8
   __declspec(property(get = __cordl_internal_get__stringBuilder, put = __cordl_internal_set__stringBuilder)) ::System::Text::StringBuilder* _stringBuilder;
 
-  /// @brief Method HandleSongDidFinish, addr 0x5e05dbc, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method HandleSongDidFinish, addr 0x5decf2c, size 0xcc, virtual false, abstract: false, final false
   inline void HandleSongDidFinish();
 
   static inline ::GlobalNamespace::SongProgressUIController* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e058f4, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5deca64, size 0x110, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x5e055c8, size 0x32c, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5dec738, size 0x32c, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x5e05a04, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5decb74, size 0x170, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdateSongProgressUIElements, addr 0x5e05b74, size 0x248, virtual false, abstract: false, final false
+  /// @brief Method UpdateSongProgressUIElements, addr 0x5decce4, size 0x248, virtual false, abstract: false, final false
   inline void UpdateSongProgressUIElements(int32_t minutes, int32_t seconds);
 
   constexpr ::GlobalNamespace::IAudioTimeSource* const& __cordl_internal_get__audioTimeSource() const;
@@ -224,7 +224,7 @@ public:
 
   constexpr void __cordl_internal_set__stringBuilder(::System::Text::StringBuilder* value);
 
-  /// @brief Method .ctor, addr 0x5e05e88, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5decff8, size 0x18, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

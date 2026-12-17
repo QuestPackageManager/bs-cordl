@@ -139,7 +139,7 @@ inline int32_t GlobalNamespace::BeatmapDataSortedListForTypeAndIds_1<TBase>::Get
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::GlobalNamespace::BeatmapDataSortedListForTypeAndIds_1<TBase>*>(), { "GetCount", { ::i2c::class_of<T>() }, { ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(this, ___internal_method, typeIdentifier);
 }
 template <typename TBase>
@@ -149,7 +149,7 @@ inline ::System::Collections::Generic::IEnumerable_1<T>* GlobalNamespace::Beatma
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::GlobalNamespace::BeatmapDataSortedListForTypeAndIds_1<TBase>*>(), { "GetItems", { ::i2c::class_of<T>() }, { ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<T>*>(this, ___internal_method, typeIdentifier);
 }
 template <typename TBase> inline ::GlobalNamespace::ISortedList_1<TBase>* GlobalNamespace::BeatmapDataSortedListForTypeAndIds_1<TBase>::GetList(::System::Type* type, int32_t typeIdentifier) {

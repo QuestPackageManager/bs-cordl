@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlSchemaObject.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(XmlSchemaObject)
 namespace System::Xml::Schema {
@@ -79,24 +79,24 @@ public:
   /// @brief Field sourceUri, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_sourceUri, put = __cordl_internal_set_sourceUri)) ::StringW sourceUri;
 
-  /// @brief Method AddAnnotation, addr 0x6696c5c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method AddAnnotation, addr 0x667ded4, size 0x4, virtual true, abstract: false, final false
   inline void AddAnnotation(::System::Xml::Schema::XmlSchemaAnnotation* annotation);
 
-  /// @brief Method Clone, addr 0x6696c7c, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method Clone, addr 0x667def4, size 0x80, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaObject* Clone();
 
   static inline ::System::Xml::Schema::XmlSchemaObject* New_ctor();
 
-  /// @brief Method OnAdd, addr 0x6696c40, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnAdd, addr 0x667deb8, size 0x4, virtual true, abstract: false, final false
   inline void OnAdd(::System::Xml::Schema::XmlSchemaObjectCollection* container, ::System::Object* item);
 
-  /// @brief Method OnClear, addr 0x6696c48, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnClear, addr 0x667dec0, size 0x4, virtual true, abstract: false, final false
   inline void OnClear(::System::Xml::Schema::XmlSchemaObjectCollection* container);
 
-  /// @brief Method OnRemove, addr 0x6696c44, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnRemove, addr 0x667debc, size 0x4, virtual true, abstract: false, final false
   inline void OnRemove(::System::Xml::Schema::XmlSchemaObjectCollection* container, ::System::Object* item);
 
-  /// @brief Method SetUnhandledAttributes, addr 0x6696c58, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method SetUnhandledAttributes, addr 0x667ded0, size 0x4, virtual true, abstract: false, final false
   inline void SetUnhandledAttributes(::ArrayW<::System::Xml::XmlAttribute*> moreAttributes);
 
   constexpr bool const& __cordl_internal_get_isProcessing() const;
@@ -135,55 +135,55 @@ public:
 
   constexpr void __cordl_internal_set_sourceUri(::StringW value);
 
-  /// @brief Method .ctor, addr 0x668f1a4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x667641c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IdAttribute, addr 0x6696c4c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IdAttribute, addr 0x667dec4, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_IdAttribute();
 
-  /// @brief Method get_IsProcessing, addr 0x6696c6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsProcessing, addr 0x667dee4, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsProcessing();
 
-  /// @brief Method get_LineNumber, addr 0x6696bf8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_LineNumber, addr 0x667de70, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_LineNumber();
 
-  /// @brief Method get_LinePosition, addr 0x6696c08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_LinePosition, addr 0x667de80, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_LinePosition();
 
-  /// @brief Method get_NameAttribute, addr 0x6696c60, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_NameAttribute, addr 0x667ded8, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_NameAttribute();
 
-  /// @brief Method get_Namespaces, addr 0x668fa2c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method get_Namespaces, addr 0x6676ca4, size 0x58, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::XmlSerializerNamespaces* get_Namespaces();
 
-  /// @brief Method get_Parent, addr 0x6696c28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Parent, addr 0x667dea0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaObject* get_Parent();
 
-  /// @brief Method get_SourceUri, addr 0x6696c18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SourceUri, addr 0x667de90, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_SourceUri();
 
-  /// @brief Method set_IdAttribute, addr 0x6696c54, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method set_IdAttribute, addr 0x667decc, size 0x4, virtual true, abstract: false, final false
   inline void set_IdAttribute(::StringW value);
 
-  /// @brief Method set_IsProcessing, addr 0x6696c74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_IsProcessing, addr 0x667deec, size 0x8, virtual false, abstract: false, final false
   inline void set_IsProcessing(bool value);
 
-  /// @brief Method set_LineNumber, addr 0x6696c00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_LineNumber, addr 0x667de78, size 0x8, virtual false, abstract: false, final false
   inline void set_LineNumber(int32_t value);
 
-  /// @brief Method set_LinePosition, addr 0x6696c10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_LinePosition, addr 0x667de88, size 0x8, virtual false, abstract: false, final false
   inline void set_LinePosition(int32_t value);
 
-  /// @brief Method set_NameAttribute, addr 0x6696c68, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method set_NameAttribute, addr 0x667dee0, size 0x4, virtual true, abstract: false, final false
   inline void set_NameAttribute(::StringW value);
 
-  /// @brief Method set_Namespaces, addr 0x6696c38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Namespaces, addr 0x667deb0, size 0x8, virtual false, abstract: false, final false
   inline void set_Namespaces(::System::Xml::Serialization::XmlSerializerNamespaces* value);
 
-  /// @brief Method set_Parent, addr 0x6696c30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Parent, addr 0x667dea8, size 0x8, virtual false, abstract: false, final false
   inline void set_Parent(::System::Xml::Schema::XmlSchemaObject* value);
 
-  /// @brief Method set_SourceUri, addr 0x6696c20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_SourceUri, addr 0x667de98, size 0x8, virtual false, abstract: false, final false
   inline void set_SourceUri(::StringW value);
 
 protected:
@@ -201,7 +201,7 @@ public:
   XmlSchemaObject(XmlSchemaObject const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11768 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11766 };
 
   /// @brief Field lineNum, offset: 0x10, size: 0x4, def value: None
   int32_t ___lineNum;

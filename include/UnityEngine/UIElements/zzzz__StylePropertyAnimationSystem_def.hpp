@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/StylePropertyAnimationSystem.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -20,7 +20,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__Translate_def.hpp"
 #include "UnityEngine/UIElements/zzzz__VisualElement_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -543,15 +543,15 @@ public:
   /// @brief Convert operator to "::System::Collections::Generic::IEqualityComparer_1<::UnityEngine::UIElements::StylePropertyAnimationSystem_ElementPropertyPair>"
   constexpr operator ::System::Collections::Generic::IEqualityComparer_1<::UnityEngine::UIElements::StylePropertyAnimationSystem_ElementPropertyPair>*() noexcept;
 
-  /// @brief Method Equals, addr 0x714c2c4, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x7133548, size 0x10, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::UIElements::StylePropertyAnimationSystem_ElementPropertyPair x, ::UnityEngine::UIElements::StylePropertyAnimationSystem_ElementPropertyPair y);
 
-  /// @brief Method GetHashCode, addr 0x714c2d4, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method GetHashCode, addr 0x7133558, size 0x38, virtual true, abstract: false, final true
   inline int32_t GetHashCode(::UnityEngine::UIElements::StylePropertyAnimationSystem_ElementPropertyPair obj);
 
   static inline ::UnityEngine::UIElements::ElementPropertyPair_StylePropertyAnimationSystem_EqualityComparer* New_ctor();
 
-  /// @brief Method .ctor, addr 0x714c2c0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7133544, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::System::Collections::Generic::IEqualityComparer_1<::UnityEngine::UIElements::StylePropertyAnimationSystem_ElementPropertyPair>"
@@ -594,7 +594,7 @@ public:
   __declspec(property(get = getStaticF_Comparer,
                       put = setStaticF_Comparer)) ::System::Collections::Generic::IEqualityComparer_1<::UnityEngine::UIElements::StylePropertyAnimationSystem_ElementPropertyPair>* Comparer;
 
-  /// @brief Method .ctor, addr 0x714c248, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71334cc, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::VisualElement* element, ::UnityEngine::UIElements::StyleSheets::StylePropertyId property);
 
   static inline ::System::Collections::Generic::IEqualityComparer_1<::UnityEngine::UIElements::StylePropertyAnimationSystem_ElementPropertyPair>* getStaticF_Comparer();
@@ -667,7 +667,7 @@ public:
   /// @brief Method UpdateValues, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void UpdateValues();
 
-  /// @brief Method .ctor, addr 0x714c30c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7133590, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1200,21 +1200,21 @@ public:
   /// @brief Field <SameFunc>k__BackingField, offset 0x88, size 0x8
   __declspec(property(get = __cordl_internal_get__SameFunc_k__BackingField, put = __cordl_internal_set__SameFunc_k__BackingField)) ::System::Func_3<float_t, float_t, bool>* _SameFunc_k__BackingField;
 
-  /// @brief Method IsSame, addr 0x714c318, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method IsSame, addr 0x713359c, size 0x94, virtual false, abstract: false, final false
   static inline bool IsSame(float_t a, float_t b);
 
-  /// @brief Method Lerp, addr 0x714c3ac, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Lerp, addr 0x7133630, size 0x14, virtual false, abstract: false, final false
   static inline void Lerp(float_t a, float_t b, ::by_ref<float_t> result, float_t t);
 
   static inline ::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesFloat* New_ctor();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714c440, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x71336c4, size 0xac, virtual true, abstract: false, final true
   inline void UpdateComputedStyle();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714c4ec, size 0x7c, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7133770, size 0x7c, virtual true, abstract: false, final true
   inline void UpdateComputedStyle(int32_t i);
 
-  /// @brief Method UpdateValues, addr 0x714c3c0, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method UpdateValues, addr 0x7133644, size 0x80, virtual true, abstract: false, final true
   inline void UpdateValues();
 
   constexpr ::System::Func_3<float_t, float_t, bool>* const& __cordl_internal_get__SameFunc_k__BackingField() const;
@@ -1223,11 +1223,11 @@ public:
 
   constexpr void __cordl_internal_set__SameFunc_k__BackingField(::System::Func_3<float_t, float_t, bool>* value);
 
-  /// @brief Method .ctor, addr 0x714c568, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71337ec, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SameFunc, addr 0x714c310, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_SameFunc, addr 0x7133594, size 0x8, virtual true, abstract: false, final false
   inline ::System::Func_3<float_t, float_t, bool>* get_SameFunc();
 
 protected:
@@ -1272,21 +1272,21 @@ public:
   /// @brief Field <SameFunc>k__BackingField, offset 0x88, size 0x8
   __declspec(property(get = __cordl_internal_get__SameFunc_k__BackingField, put = __cordl_internal_set__SameFunc_k__BackingField)) ::System::Func_3<int32_t, int32_t, bool>* _SameFunc_k__BackingField;
 
-  /// @brief Method IsSame, addr 0x714c60c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method IsSame, addr 0x7133890, size 0xc, virtual false, abstract: false, final false
   static inline bool IsSame(int32_t a, int32_t b);
 
-  /// @brief Method Lerp, addr 0x714c618, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method Lerp, addr 0x713389c, size 0xf0, virtual false, abstract: false, final false
   static inline int32_t Lerp(int32_t a, int32_t b, float_t t);
 
   static inline ::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesInt* New_ctor();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714c7a4, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7133a28, size 0xac, virtual true, abstract: false, final true
   inline void UpdateComputedStyle();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714c850, size 0x7c, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7133ad4, size 0x7c, virtual true, abstract: false, final true
   inline void UpdateComputedStyle(int32_t i);
 
-  /// @brief Method UpdateValues, addr 0x714c708, size 0x9c, virtual true, abstract: false, final true
+  /// @brief Method UpdateValues, addr 0x713398c, size 0x9c, virtual true, abstract: false, final true
   inline void UpdateValues();
 
   constexpr ::System::Func_3<int32_t, int32_t, bool>* const& __cordl_internal_get__SameFunc_k__BackingField() const;
@@ -1295,11 +1295,11 @@ public:
 
   constexpr void __cordl_internal_set__SameFunc_k__BackingField(::System::Func_3<int32_t, int32_t, bool>* value);
 
-  /// @brief Method .ctor, addr 0x714c8cc, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7133b50, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SameFunc, addr 0x714c604, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_SameFunc, addr 0x7133888, size 0x8, virtual true, abstract: false, final false
   inline ::System::Func_3<int32_t, int32_t, bool>* get_SameFunc();
 
 protected:
@@ -1345,25 +1345,25 @@ public:
   __declspec(property(get = __cordl_internal_get__SameFunc_k__BackingField,
                       put = __cordl_internal_set__SameFunc_k__BackingField)) ::System::Func_3<::UnityEngine::UIElements::Length, ::UnityEngine::UIElements::Length, bool>* _SameFunc_k__BackingField;
 
-  /// @brief Method ConvertUnits, addr 0x714ca18, size 0x28, virtual true, abstract: false, final true
+  /// @brief Method ConvertUnits, addr 0x7133c9c, size 0x28, virtual true, abstract: false, final true
   inline bool ConvertUnits(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop, ::by_ref<::UnityEngine::UIElements::Length> a,
                            ::by_ref<::UnityEngine::UIElements::Length> b);
 
-  /// @brief Method IsSame, addr 0x714c970, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method IsSame, addr 0x7133bf4, size 0xa8, virtual false, abstract: false, final false
   static inline bool IsSame(::UnityEngine::UIElements::Length a, ::UnityEngine::UIElements::Length b);
 
-  /// @brief Method Lerp, addr 0x714ca40, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Lerp, addr 0x7133cc4, size 0x3c, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::Length Lerp(::UnityEngine::UIElements::Length a, ::UnityEngine::UIElements::Length b, float_t t);
 
   static inline ::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesLength* New_ctor();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714cb30, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7133db4, size 0xac, virtual true, abstract: false, final true
   inline void UpdateComputedStyle();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714cbdc, size 0x7c, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7133e60, size 0x7c, virtual true, abstract: false, final true
   inline void UpdateComputedStyle(int32_t i);
 
-  /// @brief Method UpdateValues, addr 0x714ca7c, size 0xb4, virtual true, abstract: false, final true
+  /// @brief Method UpdateValues, addr 0x7133d00, size 0xb4, virtual true, abstract: false, final true
   inline void UpdateValues();
 
   constexpr ::System::Func_3<::UnityEngine::UIElements::Length, ::UnityEngine::UIElements::Length, bool>* const& __cordl_internal_get__SameFunc_k__BackingField() const;
@@ -1372,11 +1372,11 @@ public:
 
   constexpr void __cordl_internal_set__SameFunc_k__BackingField(::System::Func_3<::UnityEngine::UIElements::Length, ::UnityEngine::UIElements::Length, bool>* value);
 
-  /// @brief Method .ctor, addr 0x714cc58, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7133edc, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SameFunc, addr 0x714c968, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_SameFunc, addr 0x7133bec, size 0x8, virtual true, abstract: false, final false
   inline ::System::Func_3<::UnityEngine::UIElements::Length, ::UnityEngine::UIElements::Length, bool>* get_SameFunc();
 
 protected:
@@ -1422,21 +1422,21 @@ public:
   __declspec(property(get = __cordl_internal_get__SameFunc_k__BackingField,
                       put = __cordl_internal_set__SameFunc_k__BackingField)) ::System::Func_3<::UnityEngine::Color, ::UnityEngine::Color, bool>* _SameFunc_k__BackingField;
 
-  /// @brief Method IsSame, addr 0x714ccfc, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method IsSame, addr 0x7133f80, size 0x144, virtual false, abstract: false, final false
   static inline bool IsSame(::UnityEngine::Color c, ::UnityEngine::Color d);
 
-  /// @brief Method Lerp, addr 0x714ce40, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method Lerp, addr 0x71340c4, size 0x38, virtual false, abstract: false, final false
   static inline ::UnityEngine::Color Lerp(::UnityEngine::Color a, ::UnityEngine::Color b, float_t t);
 
   static inline ::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesColor* New_ctor();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714cf00, size 0xb8, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7134184, size 0xb8, virtual true, abstract: false, final true
   inline void UpdateComputedStyle();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714cfb8, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x713423c, size 0x80, virtual true, abstract: false, final true
   inline void UpdateComputedStyle(int32_t i);
 
-  /// @brief Method UpdateValues, addr 0x714ce78, size 0x88, virtual true, abstract: false, final true
+  /// @brief Method UpdateValues, addr 0x71340fc, size 0x88, virtual true, abstract: false, final true
   inline void UpdateValues();
 
   constexpr ::System::Func_3<::UnityEngine::Color, ::UnityEngine::Color, bool>* const& __cordl_internal_get__SameFunc_k__BackingField() const;
@@ -1445,11 +1445,11 @@ public:
 
   constexpr void __cordl_internal_set__SameFunc_k__BackingField(::System::Func_3<::UnityEngine::Color, ::UnityEngine::Color, bool>* value);
 
-  /// @brief Method .ctor, addr 0x714d038, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71342bc, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SameFunc, addr 0x714ccf4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_SameFunc, addr 0x7133f78, size 0x8, virtual true, abstract: false, final false
   inline ::System::Func_3<::UnityEngine::Color, ::UnityEngine::Color, bool>* get_SameFunc();
 
 protected:
@@ -1555,13 +1555,13 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesEnum* New_ctor();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714d0d4, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7134358, size 0xac, virtual true, abstract: false, final true
   inline void UpdateComputedStyle();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714d180, size 0x7c, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7134404, size 0x7c, virtual true, abstract: false, final true
   inline void UpdateComputedStyle(int32_t i);
 
-  /// @brief Method .ctor, addr 0x714d1fc, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7134480, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1596,13 +1596,13 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesBackground* New_ctor();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714d248, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x71344cc, size 0xc0, virtual true, abstract: false, final true
   inline void UpdateComputedStyle();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714d308, size 0x90, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x713458c, size 0x90, virtual true, abstract: false, final true
   inline void UpdateComputedStyle(int32_t i);
 
-  /// @brief Method .ctor, addr 0x714d398, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x713461c, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1637,13 +1637,13 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesFontDefinition* New_ctor();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714d3e4, size 0xb0, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7134668, size 0xb0, virtual true, abstract: false, final true
   inline void UpdateComputedStyle();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714d494, size 0x7c, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7134718, size 0x7c, virtual true, abstract: false, final true
   inline void UpdateComputedStyle(int32_t i);
 
-  /// @brief Method .ctor, addr 0x714d510, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7134794, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1678,13 +1678,13 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesFont* New_ctor();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714d55c, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x71347e0, size 0xac, virtual true, abstract: false, final true
   inline void UpdateComputedStyle();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714d608, size 0x7c, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x713488c, size 0x7c, virtual true, abstract: false, final true
   inline void UpdateComputedStyle(int32_t i);
 
-  /// @brief Method .ctor, addr 0x714d684, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7134908, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1724,21 +1724,21 @@ public:
       get = __cordl_internal_get__SameFunc_k__BackingField,
       put = __cordl_internal_set__SameFunc_k__BackingField)) ::System::Func_3<::UnityEngine::UIElements::TextShadow, ::UnityEngine::UIElements::TextShadow, bool>* _SameFunc_k__BackingField;
 
-  /// @brief Method IsSame, addr 0x714d6d8, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method IsSame, addr 0x713495c, size 0x44, virtual false, abstract: false, final false
   static inline bool IsSame(::UnityEngine::UIElements::TextShadow a, ::UnityEngine::UIElements::TextShadow b);
 
-  /// @brief Method Lerp, addr 0x714d71c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method Lerp, addr 0x71349a0, size 0x50, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::TextShadow Lerp(::UnityEngine::UIElements::TextShadow a, ::UnityEngine::UIElements::TextShadow b, float_t t);
 
   static inline ::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesTextShadow* New_ctor();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714d830, size 0xc8, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7134ab4, size 0xc8, virtual true, abstract: false, final true
   inline void UpdateComputedStyle();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714d8f8, size 0x9c, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7134b7c, size 0x9c, virtual true, abstract: false, final true
   inline void UpdateComputedStyle(int32_t i);
 
-  /// @brief Method UpdateValues, addr 0x714d76c, size 0xc4, virtual true, abstract: false, final true
+  /// @brief Method UpdateValues, addr 0x71349f0, size 0xc4, virtual true, abstract: false, final true
   inline void UpdateValues();
 
   constexpr ::System::Func_3<::UnityEngine::UIElements::TextShadow, ::UnityEngine::UIElements::TextShadow, bool>* const& __cordl_internal_get__SameFunc_k__BackingField() const;
@@ -1747,11 +1747,11 @@ public:
 
   constexpr void __cordl_internal_set__SameFunc_k__BackingField(::System::Func_3<::UnityEngine::UIElements::TextShadow, ::UnityEngine::UIElements::TextShadow, bool>* value);
 
-  /// @brief Method .ctor, addr 0x714d994, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7134c18, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SameFunc, addr 0x714d6d0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_SameFunc, addr 0x7134954, size 0x8, virtual true, abstract: false, final false
   inline ::System::Func_3<::UnityEngine::UIElements::TextShadow, ::UnityEngine::UIElements::TextShadow, bool>* get_SameFunc();
 
 protected:
@@ -1797,21 +1797,21 @@ public:
   __declspec(property(get = __cordl_internal_get__SameFunc_k__BackingField,
                       put = __cordl_internal_set__SameFunc_k__BackingField)) ::System::Func_3<::UnityEngine::UIElements::Scale, ::UnityEngine::UIElements::Scale, bool>* _SameFunc_k__BackingField;
 
-  /// @brief Method IsSame, addr 0x714da38, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method IsSame, addr 0x7134cbc, size 0x54, virtual false, abstract: false, final false
   static inline bool IsSame(::UnityEngine::UIElements::Scale a, ::UnityEngine::UIElements::Scale b);
 
-  /// @brief Method Lerp, addr 0x714dbb8, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method Lerp, addr 0x7134e3c, size 0x58, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::Scale Lerp(::UnityEngine::UIElements::Scale a, ::UnityEngine::UIElements::Scale b, float_t t);
 
   static inline ::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesScale* New_ctor();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714da8c, size 0xb0, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7134d10, size 0xb0, virtual true, abstract: false, final true
   inline void UpdateComputedStyle();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714db3c, size 0x7c, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7134dc0, size 0x7c, virtual true, abstract: false, final true
   inline void UpdateComputedStyle(int32_t i);
 
-  /// @brief Method UpdateValues, addr 0x714dc10, size 0xbc, virtual true, abstract: false, final true
+  /// @brief Method UpdateValues, addr 0x7134e94, size 0xbc, virtual true, abstract: false, final true
   inline void UpdateValues();
 
   constexpr ::System::Func_3<::UnityEngine::UIElements::Scale, ::UnityEngine::UIElements::Scale, bool>* const& __cordl_internal_get__SameFunc_k__BackingField() const;
@@ -1820,11 +1820,11 @@ public:
 
   constexpr void __cordl_internal_set__SameFunc_k__BackingField(::System::Func_3<::UnityEngine::UIElements::Scale, ::UnityEngine::UIElements::Scale, bool>* value);
 
-  /// @brief Method .ctor, addr 0x714dccc, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7134f50, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SameFunc, addr 0x714da30, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_SameFunc, addr 0x7134cb4, size 0x8, virtual true, abstract: false, final false
   inline ::System::Func_3<::UnityEngine::UIElements::Scale, ::UnityEngine::UIElements::Scale, bool>* get_SameFunc();
 
 protected:
@@ -1870,21 +1870,21 @@ public:
   __declspec(property(get = __cordl_internal_get__SameFunc_k__BackingField,
                       put = __cordl_internal_set__SameFunc_k__BackingField)) ::System::Func_3<::UnityEngine::UIElements::Rotate, ::UnityEngine::UIElements::Rotate, bool>* _SameFunc_k__BackingField;
 
-  /// @brief Method IsSame, addr 0x714dd70, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method IsSame, addr 0x7134ff4, size 0x44, virtual false, abstract: false, final false
   static inline bool IsSame(::UnityEngine::UIElements::Rotate a, ::UnityEngine::UIElements::Rotate b);
 
-  /// @brief Method Lerp, addr 0x714df18, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method Lerp, addr 0x713519c, size 0x19c, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::Rotate Lerp(::UnityEngine::UIElements::Rotate a, ::UnityEngine::UIElements::Rotate b, float_t t);
 
   static inline ::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesRotate* New_ctor();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714ddb4, size 0xc8, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7135038, size 0xc8, virtual true, abstract: false, final true
   inline void UpdateComputedStyle();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714de7c, size 0x9c, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7135100, size 0x9c, virtual true, abstract: false, final true
   inline void UpdateComputedStyle(int32_t i);
 
-  /// @brief Method UpdateValues, addr 0x714e0b4, size 0xdc, virtual true, abstract: false, final true
+  /// @brief Method UpdateValues, addr 0x7135338, size 0xdc, virtual true, abstract: false, final true
   inline void UpdateValues();
 
   constexpr ::System::Func_3<::UnityEngine::UIElements::Rotate, ::UnityEngine::UIElements::Rotate, bool>* const& __cordl_internal_get__SameFunc_k__BackingField() const;
@@ -1893,11 +1893,11 @@ public:
 
   constexpr void __cordl_internal_set__SameFunc_k__BackingField(::System::Func_3<::UnityEngine::UIElements::Rotate, ::UnityEngine::UIElements::Rotate, bool>* value);
 
-  /// @brief Method .ctor, addr 0x714e190, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7135414, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SameFunc, addr 0x714dd68, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_SameFunc, addr 0x7134fec, size 0x8, virtual true, abstract: false, final false
   inline ::System::Func_3<::UnityEngine::UIElements::Rotate, ::UnityEngine::UIElements::Rotate, bool>* get_SameFunc();
 
 protected:
@@ -1943,25 +1943,25 @@ public:
   __declspec(property(get = __cordl_internal_get__SameFunc_k__BackingField,
                       put = __cordl_internal_set__SameFunc_k__BackingField)) ::System::Func_3<::UnityEngine::UIElements::Ratio, ::UnityEngine::UIElements::Ratio, bool>* _SameFunc_k__BackingField;
 
-  /// @brief Method ConvertUnits, addr 0x714e268, size 0x28c, virtual true, abstract: false, final true
+  /// @brief Method ConvertUnits, addr 0x71354ec, size 0x28c, virtual true, abstract: false, final true
   inline bool ConvertUnits(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop, ::by_ref<::UnityEngine::UIElements::Ratio> a,
                            ::by_ref<::UnityEngine::UIElements::Ratio> b);
 
-  /// @brief Method IsSame, addr 0x714e234, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method IsSame, addr 0x71354b8, size 0x34, virtual false, abstract: false, final false
   static inline bool IsSame(::UnityEngine::UIElements::Ratio a, ::UnityEngine::UIElements::Ratio b);
 
-  /// @brief Method Lerp, addr 0x714e61c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Lerp, addr 0x71358a0, size 0x10, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::Ratio Lerp(::UnityEngine::UIElements::Ratio a, ::UnityEngine::UIElements::Ratio b, float_t t);
 
   static inline ::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesRatio* New_ctor();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714e4f4, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7135778, size 0xac, virtual true, abstract: false, final true
   inline void UpdateComputedStyle();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714e5a0, size 0x7c, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7135824, size 0x7c, virtual true, abstract: false, final true
   inline void UpdateComputedStyle(int32_t i);
 
-  /// @brief Method UpdateValues, addr 0x714e62c, size 0x88, virtual true, abstract: false, final true
+  /// @brief Method UpdateValues, addr 0x71358b0, size 0x88, virtual true, abstract: false, final true
   inline void UpdateValues();
 
   constexpr ::System::Func_3<::UnityEngine::UIElements::Ratio, ::UnityEngine::UIElements::Ratio, bool>* const& __cordl_internal_get__SameFunc_k__BackingField() const;
@@ -1970,11 +1970,11 @@ public:
 
   constexpr void __cordl_internal_set__SameFunc_k__BackingField(::System::Func_3<::UnityEngine::UIElements::Ratio, ::UnityEngine::UIElements::Ratio, bool>* value);
 
-  /// @brief Method .ctor, addr 0x714e6b4, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7135938, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SameFunc, addr 0x714e22c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_SameFunc, addr 0x71354b0, size 0x8, virtual true, abstract: false, final false
   inline ::System::Func_3<::UnityEngine::UIElements::Ratio, ::UnityEngine::UIElements::Ratio, bool>* get_SameFunc();
 
 protected:
@@ -2021,25 +2021,25 @@ public:
       get = __cordl_internal_get__SameFunc_k__BackingField,
       put = __cordl_internal_set__SameFunc_k__BackingField)) ::System::Func_3<::UnityEngine::UIElements::Translate, ::UnityEngine::UIElements::Translate, bool>* _SameFunc_k__BackingField;
 
-  /// @brief Method ConvertUnits, addr 0x714e7d8, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method ConvertUnits, addr 0x7135a5c, size 0x20, virtual true, abstract: false, final true
   inline bool ConvertUnits(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop, ::by_ref<::UnityEngine::UIElements::Translate> a,
                            ::by_ref<::UnityEngine::UIElements::Translate> b);
 
-  /// @brief Method IsSame, addr 0x714e758, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method IsSame, addr 0x71359dc, size 0x80, virtual false, abstract: false, final false
   static inline bool IsSame(::UnityEngine::UIElements::Translate a, ::UnityEngine::UIElements::Translate b);
 
-  /// @brief Method Lerp, addr 0x714e95c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method Lerp, addr 0x7135be0, size 0x80, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::Translate Lerp(::UnityEngine::UIElements::Translate a, ::UnityEngine::UIElements::Translate b, float_t t);
 
   static inline ::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesTranslate* New_ctor();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714e7f8, size 0xc8, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7135a7c, size 0xc8, virtual true, abstract: false, final true
   inline void UpdateComputedStyle();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714e8c0, size 0x9c, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7135b44, size 0x9c, virtual true, abstract: false, final true
   inline void UpdateComputedStyle(int32_t i);
 
-  /// @brief Method UpdateValues, addr 0x714e9dc, size 0xf4, virtual true, abstract: false, final true
+  /// @brief Method UpdateValues, addr 0x7135c60, size 0xf4, virtual true, abstract: false, final true
   inline void UpdateValues();
 
   constexpr ::System::Func_3<::UnityEngine::UIElements::Translate, ::UnityEngine::UIElements::Translate, bool>* const& __cordl_internal_get__SameFunc_k__BackingField() const;
@@ -2048,11 +2048,11 @@ public:
 
   constexpr void __cordl_internal_set__SameFunc_k__BackingField(::System::Func_3<::UnityEngine::UIElements::Translate, ::UnityEngine::UIElements::Translate, bool>* value);
 
-  /// @brief Method .ctor, addr 0x714ead0, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7135d54, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SameFunc, addr 0x714e750, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_SameFunc, addr 0x71359d4, size 0x8, virtual true, abstract: false, final false
   inline ::System::Func_3<::UnityEngine::UIElements::Translate, ::UnityEngine::UIElements::Translate, bool>* get_SameFunc();
 
 protected:
@@ -2099,25 +2099,25 @@ public:
       get = __cordl_internal_get__SameFunc_k__BackingField,
       put = __cordl_internal_set__SameFunc_k__BackingField)) ::System::Func_3<::UnityEngine::UIElements::TransformOrigin, ::UnityEngine::UIElements::TransformOrigin, bool>* _SameFunc_k__BackingField;
 
-  /// @brief Method ConvertUnits, addr 0x714ebdc, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method ConvertUnits, addr 0x7135e60, size 0x20, virtual true, abstract: false, final true
   inline bool ConvertUnits(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop, ::by_ref<::UnityEngine::UIElements::TransformOrigin> a,
                            ::by_ref<::UnityEngine::UIElements::TransformOrigin> b);
 
-  /// @brief Method IsSame, addr 0x714eb74, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method IsSame, addr 0x7135df8, size 0x68, virtual false, abstract: false, final false
   static inline bool IsSame(::UnityEngine::UIElements::TransformOrigin a, ::UnityEngine::UIElements::TransformOrigin b);
 
-  /// @brief Method Lerp, addr 0x714ed60, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Lerp, addr 0x7135fe4, size 0x7c, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::TransformOrigin Lerp(::UnityEngine::UIElements::TransformOrigin a, ::UnityEngine::UIElements::TransformOrigin b, float_t t);
 
   static inline ::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesTransformOrigin* New_ctor();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714ebfc, size 0xc8, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7135e80, size 0xc8, virtual true, abstract: false, final true
   inline void UpdateComputedStyle();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714ecc4, size 0x9c, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7135f48, size 0x9c, virtual true, abstract: false, final true
   inline void UpdateComputedStyle(int32_t i);
 
-  /// @brief Method UpdateValues, addr 0x714eddc, size 0xf0, virtual true, abstract: false, final true
+  /// @brief Method UpdateValues, addr 0x7136060, size 0xf0, virtual true, abstract: false, final true
   inline void UpdateValues();
 
   constexpr ::System::Func_3<::UnityEngine::UIElements::TransformOrigin, ::UnityEngine::UIElements::TransformOrigin, bool>* const& __cordl_internal_get__SameFunc_k__BackingField() const;
@@ -2126,11 +2126,11 @@ public:
 
   constexpr void __cordl_internal_set__SameFunc_k__BackingField(::System::Func_3<::UnityEngine::UIElements::TransformOrigin, ::UnityEngine::UIElements::TransformOrigin, bool>* value);
 
-  /// @brief Method .ctor, addr 0x714eecc, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7136150, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SameFunc, addr 0x714eb6c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_SameFunc, addr 0x7135df0, size 0x8, virtual true, abstract: false, final false
   inline ::System::Func_3<::UnityEngine::UIElements::TransformOrigin, ::UnityEngine::UIElements::TransformOrigin, bool>* get_SameFunc();
 
 protected:
@@ -2173,13 +2173,13 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesBackgroundPosition* New_ctor();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714ef68, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x71361ec, size 0xc0, virtual true, abstract: false, final true
   inline void UpdateComputedStyle();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714f028, size 0x84, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x71362ac, size 0x84, virtual true, abstract: false, final true
   inline void UpdateComputedStyle(int32_t i);
 
-  /// @brief Method .ctor, addr 0x714f0ac, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7136330, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -2214,13 +2214,13 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesBackgroundRepeat* New_ctor();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714f0f8, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x713637c, size 0xac, virtual true, abstract: false, final true
   inline void UpdateComputedStyle();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714f1a4, size 0x7c, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7136428, size 0x7c, virtual true, abstract: false, final true
   inline void UpdateComputedStyle(int32_t i);
 
-  /// @brief Method .ctor, addr 0x714f220, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71364a4, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -2260,25 +2260,25 @@ public:
       get = __cordl_internal_get__SameFunc_k__BackingField,
       put = __cordl_internal_set__SameFunc_k__BackingField)) ::System::Func_3<::UnityEngine::UIElements::BackgroundSize, ::UnityEngine::UIElements::BackgroundSize, bool>* _SameFunc_k__BackingField;
 
-  /// @brief Method ConvertUnits, addr 0x714f2d8, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method ConvertUnits, addr 0x713655c, size 0x20, virtual true, abstract: false, final true
   inline bool ConvertUnits(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop, ::by_ref<::UnityEngine::UIElements::BackgroundSize> a,
                            ::by_ref<::UnityEngine::UIElements::BackgroundSize> b);
 
-  /// @brief Method IsSame, addr 0x714f274, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method IsSame, addr 0x71364f8, size 0x64, virtual false, abstract: false, final false
   static inline bool IsSame(::UnityEngine::UIElements::BackgroundSize a, ::UnityEngine::UIElements::BackgroundSize b);
 
-  /// @brief Method Lerp, addr 0x714f45c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method Lerp, addr 0x71366e0, size 0x50, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::BackgroundSize Lerp(::UnityEngine::UIElements::BackgroundSize a, ::UnityEngine::UIElements::BackgroundSize b, float_t t);
 
   static inline ::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesBackgroundSize* New_ctor();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714f2f8, size 0xc8, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x713657c, size 0xc8, virtual true, abstract: false, final true
   inline void UpdateComputedStyle();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714f3c0, size 0x9c, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7136644, size 0x9c, virtual true, abstract: false, final true
   inline void UpdateComputedStyle(int32_t i);
 
-  /// @brief Method UpdateValues, addr 0x714f4ac, size 0xc4, virtual true, abstract: false, final true
+  /// @brief Method UpdateValues, addr 0x7136730, size 0xc4, virtual true, abstract: false, final true
   inline void UpdateValues();
 
   constexpr ::System::Func_3<::UnityEngine::UIElements::BackgroundSize, ::UnityEngine::UIElements::BackgroundSize, bool>* const& __cordl_internal_get__SameFunc_k__BackingField() const;
@@ -2287,11 +2287,11 @@ public:
 
   constexpr void __cordl_internal_set__SameFunc_k__BackingField(::System::Func_3<::UnityEngine::UIElements::BackgroundSize, ::UnityEngine::UIElements::BackgroundSize, bool>* value);
 
-  /// @brief Method .ctor, addr 0x714f570, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71367f4, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SameFunc, addr 0x714f26c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_SameFunc, addr 0x71364f0, size 0x8, virtual true, abstract: false, final false
   inline ::System::Func_3<::UnityEngine::UIElements::BackgroundSize, ::UnityEngine::UIElements::BackgroundSize, bool>* get_SameFunc();
 
 protected:
@@ -2341,40 +2341,40 @@ public:
       put = __cordl_internal_set__SameFunc_k__BackingField)) ::System::Func_3<::System::Collections::Generic::List_1<::UnityEngine::UIElements::FilterFunction>*,
                                                                               ::System::Collections::Generic::List_1<::UnityEngine::UIElements::FilterFunction>*, bool>* _SameFunc_k__BackingField;
 
-  /// @brief Method AreFilterDefinitionsCompatible, addr 0x714f934, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method AreFilterDefinitionsCompatible, addr 0x7136bb8, size 0xac, virtual false, abstract: false, final false
   static inline bool AreFilterDefinitionsCompatible(::UnityEngine::UIElements::FilterFunctionDefinition* filterDef1, ::UnityEngine::UIElements::FilterFunctionDefinition* filterDef2);
 
-  /// @brief Method ConvertUnits, addr 0x714f79c, size 0x198, virtual true, abstract: false, final true
+  /// @brief Method ConvertUnits, addr 0x7136a20, size 0x198, virtual true, abstract: false, final true
   inline bool ConvertUnits(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop,
                            ::by_ref<::System::Collections::Generic::List_1<::UnityEngine::UIElements::FilterFunction>*> a,
                            ::by_ref<::System::Collections::Generic::List_1<::UnityEngine::UIElements::FilterFunction>*> b);
 
-  /// @brief Method Copy, addr 0x714f60c, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method Copy, addr 0x7136890, size 0x78, virtual true, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityEngine::UIElements::FilterFunction>* Copy(::System::Collections::Generic::List_1<::UnityEngine::UIElements::FilterFunction>* value);
 
-  /// @brief Method GetFunctionOrDefault, addr 0x714ff04, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method GetFunctionOrDefault, addr 0x7137188, size 0x1ac, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::FilterFunction GetFunctionOrDefault(::by_ref<::System::Collections::Generic::List_1<::UnityEngine::UIElements::FilterFunction>*> srcList,
                                                                                ::by_ref<::System::Collections::Generic::List_1<::UnityEngine::UIElements::FilterFunction>*> refList, int32_t index);
 
-  /// @brief Method IsSame, addr 0x714f68c, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method IsSame, addr 0x7136910, size 0x110, virtual false, abstract: false, final false
   static inline bool IsSame(::System::Collections::Generic::List_1<::UnityEngine::UIElements::FilterFunction>* a, ::System::Collections::Generic::List_1<::UnityEngine::UIElements::FilterFunction>* b);
 
-  /// @brief Method Lerp, addr 0x714fbd4, size 0x330, virtual false, abstract: false, final false
+  /// @brief Method Lerp, addr 0x7136e58, size 0x330, virtual false, abstract: false, final false
   static inline void Lerp(::System::Collections::Generic::List_1<::UnityEngine::UIElements::FilterFunction>* a, ::System::Collections::Generic::List_1<::UnityEngine::UIElements::FilterFunction>* b,
                           ::by_ref<::System::Collections::Generic::List_1<::UnityEngine::UIElements::FilterFunction>*> result, float_t t);
 
-  /// @brief Method LerpFilterParameters, addr 0x714fb08, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method LerpFilterParameters, addr 0x7136d8c, size 0xcc, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::FilterParameter LerpFilterParameters(::UnityEngine::UIElements::FilterParameter a, ::UnityEngine::UIElements::FilterParameter b, float_t t);
 
   static inline ::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesListFilterFunction* New_ctor();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714f9e0, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7136c64, size 0xac, virtual true, abstract: false, final true
   inline void UpdateComputedStyle();
 
-  /// @brief Method UpdateComputedStyle, addr 0x714fa8c, size 0x7c, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x7136d10, size 0x7c, virtual true, abstract: false, final true
   inline void UpdateComputedStyle(int32_t i);
 
-  /// @brief Method UpdateValues, addr 0x71500b0, size 0x94, virtual true, abstract: false, final true
+  /// @brief Method UpdateValues, addr 0x7137334, size 0x94, virtual true, abstract: false, final true
   inline void UpdateValues();
 
   constexpr ::System::Func_3<::System::Collections::Generic::List_1<::UnityEngine::UIElements::FilterFunction>*, ::System::Collections::Generic::List_1<::UnityEngine::UIElements::FilterFunction>*,
@@ -2388,11 +2388,11 @@ public:
   constexpr void __cordl_internal_set__SameFunc_k__BackingField(::System::Func_3<::System::Collections::Generic::List_1<::UnityEngine::UIElements::FilterFunction>*,
                                                                                  ::System::Collections::Generic::List_1<::UnityEngine::UIElements::FilterFunction>*, bool>* value);
 
-  /// @brief Method .ctor, addr 0x7150144, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71373c8, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SameFunc, addr 0x714f684, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_SameFunc, addr 0x7136908, size 0x8, virtual true, abstract: false, final false
   inline ::System::Func_3<::System::Collections::Generic::List_1<::UnityEngine::UIElements::FilterFunction>*, ::System::Collections::Generic::List_1<::UnityEngine::UIElements::FilterFunction>*, bool>*
   get_SameFunc();
 
@@ -2441,35 +2441,35 @@ public:
                       put = __cordl_internal_set__SameFunc_k__BackingField)) ::System::Func_3<::UnityEngine::UIElements::MaterialDefinition, ::UnityEngine::UIElements::MaterialDefinition, bool>*
       _SameFunc_k__BackingField;
 
-  /// @brief Method ConvertUnits, addr 0x71503e4, size 0x254, virtual true, abstract: false, final true
+  /// @brief Method ConvertUnits, addr 0x7137668, size 0x254, virtual true, abstract: false, final true
   inline bool ConvertUnits(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop, ::by_ref<::UnityEngine::UIElements::MaterialDefinition> a,
                            ::by_ref<::UnityEngine::UIElements::MaterialDefinition> b);
 
-  /// @brief Method Copy, addr 0x71501e0, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method Copy, addr 0x7137464, size 0x24, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::MaterialDefinition Copy(::UnityEngine::UIElements::MaterialDefinition value);
 
-  /// @brief Method GetValueOrDefault, addr 0x715085c, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method GetValueOrDefault, addr 0x7137ae0, size 0x174, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::MaterialPropertyValue GetValueOrDefault(::System::Collections::Generic::List_1<::UnityEngine::UIElements::MaterialPropertyValue>* srcList,
                                                                                    ::System::Collections::Generic::List_1<::UnityEngine::UIElements::MaterialPropertyValue>* refList, int32_t index);
 
-  /// @brief Method IsSame, addr 0x715020c, size 0x1d8, virtual false, abstract: false, final false
+  /// @brief Method IsSame, addr 0x7137490, size 0x1d8, virtual false, abstract: false, final false
   static inline bool IsSame(::UnityEngine::UIElements::MaterialDefinition a, ::UnityEngine::UIElements::MaterialDefinition b);
 
-  /// @brief Method Lerp, addr 0x71509d0, size 0x31c, virtual false, abstract: false, final false
+  /// @brief Method Lerp, addr 0x7137c54, size 0x31c, virtual false, abstract: false, final false
   static inline void Lerp(::UnityEngine::UIElements::MaterialDefinition a, ::UnityEngine::UIElements::MaterialDefinition b, ::by_ref<::UnityEngine::UIElements::MaterialDefinition> result, float_t t);
 
-  /// @brief Method LerpPropertyValues, addr 0x7150764, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method LerpPropertyValues, addr 0x71379e8, size 0xf8, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::MaterialPropertyValue LerpPropertyValues(::UnityEngine::UIElements::MaterialPropertyValue a, ::UnityEngine::UIElements::MaterialPropertyValue b, float_t t);
 
   static inline ::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesMaterialDefinition* New_ctor();
 
-  /// @brief Method UpdateComputedStyle, addr 0x7150638, size 0xb0, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x71378bc, size 0xb0, virtual true, abstract: false, final true
   inline void UpdateComputedStyle();
 
-  /// @brief Method UpdateComputedStyle, addr 0x71506e8, size 0x7c, virtual true, abstract: false, final true
+  /// @brief Method UpdateComputedStyle, addr 0x713796c, size 0x7c, virtual true, abstract: false, final true
   inline void UpdateComputedStyle(int32_t i);
 
-  /// @brief Method UpdateValues, addr 0x7150cec, size 0x98, virtual true, abstract: false, final true
+  /// @brief Method UpdateValues, addr 0x7137f70, size 0x98, virtual true, abstract: false, final true
   inline void UpdateValues();
 
   constexpr ::System::Func_3<::UnityEngine::UIElements::MaterialDefinition, ::UnityEngine::UIElements::MaterialDefinition, bool>* const& __cordl_internal_get__SameFunc_k__BackingField() const;
@@ -2478,11 +2478,11 @@ public:
 
   constexpr void __cordl_internal_set__SameFunc_k__BackingField(::System::Func_3<::UnityEngine::UIElements::MaterialDefinition, ::UnityEngine::UIElements::MaterialDefinition, bool>* value);
 
-  /// @brief Method .ctor, addr 0x7150d84, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7138008, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SameFunc, addr 0x7150204, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_SameFunc, addr 0x7137488, size 0x8, virtual true, abstract: false, final false
   inline ::System::Func_3<::UnityEngine::UIElements::MaterialDefinition, ::UnityEngine::UIElements::MaterialDefinition, bool>* get_SameFunc();
 
 protected:
@@ -2652,19 +2652,19 @@ public:
   /// @brief Convert operator to "::UnityEngine::UIElements::IStylePropertyAnimationSystem"
   constexpr operator ::UnityEngine::UIElements::IStylePropertyAnimationSystem*() noexcept;
 
-  /// @brief Method CancelAllAnimations, addr 0x714bbbc, size 0x10c, virtual true, abstract: false, final true
+  /// @brief Method CancelAllAnimations, addr 0x7132e40, size 0x10c, virtual true, abstract: false, final true
   inline void CancelAllAnimations();
 
-  /// @brief Method CancelAllAnimations, addr 0x714bcc8, size 0x23c, virtual true, abstract: false, final true
+  /// @brief Method CancelAllAnimations, addr 0x7132f4c, size 0x23c, virtual true, abstract: false, final true
   inline void CancelAllAnimations(::UnityEngine::UIElements::VisualElement* owner);
 
-  /// @brief Method CancelAnimation, addr 0x714bf04, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method CancelAnimation, addr 0x7133188, size 0xac, virtual true, abstract: false, final true
   inline void CancelAnimation(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId id);
 
-  /// @brief Method CurrentTimeSeconds, addr 0x714c180, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method CurrentTimeSeconds, addr 0x7133404, size 0x8, virtual false, abstract: false, final false
   inline double_t CurrentTimeSeconds();
 
-  /// @brief Method GetAllAnimations, addr 0x714c05c, size 0x124, virtual true, abstract: false, final true
+  /// @brief Method GetAllAnimations, addr 0x71332e0, size 0x124, virtual true, abstract: false, final true
   inline void GetAllAnimations(::UnityEngine::UIElements::VisualElement* owner, ::System::Collections::Generic::List_1<::UnityEngine::UIElements::StyleSheets::StylePropertyId>* propertyIds);
 
   /// @brief Method GetOrCreate, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -2674,69 +2674,69 @@ public:
 
   static inline ::UnityEngine::UIElements::StylePropertyAnimationSystem* New_ctor(::UnityEngine::UIElements::BaseVisualElementPanel* p);
 
-  /// @brief Method StartTransition, addr 0x714b9e8, size 0xe4, virtual true, abstract: false, final true
+  /// @brief Method StartTransition, addr 0x7132c6c, size 0xe4, virtual true, abstract: false, final true
   inline bool StartTransition(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop,
                               ::System::Collections::Generic::List_1<::UnityEngine::UIElements::FilterFunction>* startValue,
                               ::System::Collections::Generic::List_1<::UnityEngine::UIElements::FilterFunction>* endValue, int32_t durationMs, int32_t delayMs,
                               /* [NotNull] */ ::System::Func_2<float_t, float_t>* easingCurve);
 
-  /// @brief Method StartTransition, addr 0x714ac7c, size 0x118, virtual true, abstract: false, final true
+  /// @brief Method StartTransition, addr 0x7131f00, size 0x118, virtual true, abstract: false, final true
   inline bool StartTransition(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop, ::UnityEngine::Color startValue,
                               ::UnityEngine::Color endValue, int32_t durationMs, int32_t delayMs, /* [NotNull] */ ::System::Func_2<float_t, float_t>* easingCurve);
 
-  /// @brief Method StartTransition, addr 0x714b05c, size 0xe4, virtual true, abstract: false, final true
+  /// @brief Method StartTransition, addr 0x71322e0, size 0xe4, virtual true, abstract: false, final true
   inline bool StartTransition(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop, ::UnityEngine::Font* startValue,
                               ::UnityEngine::Font* endValue, int32_t durationMs, int32_t delayMs, /* [NotNull] */ ::System::Func_2<float_t, float_t>* easingCurve);
 
-  /// @brief Method StartTransition, addr 0x714ae78, size 0xf4, virtual true, abstract: false, final true
+  /// @brief Method StartTransition, addr 0x71320fc, size 0xf4, virtual true, abstract: false, final true
   inline bool StartTransition(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop, ::UnityEngine::UIElements::Background startValue,
                               ::UnityEngine::UIElements::Background endValue, int32_t durationMs, int32_t delayMs, /* [NotNull] */ ::System::Func_2<float_t, float_t>* easingCurve);
 
-  /// @brief Method StartTransition, addr 0x714b710, size 0xf0, virtual true, abstract: false, final true
+  /// @brief Method StartTransition, addr 0x7132994, size 0xf0, virtual true, abstract: false, final true
   inline bool StartTransition(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop, ::UnityEngine::UIElements::BackgroundPosition startValue,
                               ::UnityEngine::UIElements::BackgroundPosition endValue, int32_t durationMs, int32_t delayMs, /* [NotNull] */ ::System::Func_2<float_t, float_t>* easingCurve);
 
-  /// @brief Method StartTransition, addr 0x714b800, size 0xe4, virtual true, abstract: false, final true
+  /// @brief Method StartTransition, addr 0x7132a84, size 0xe4, virtual true, abstract: false, final true
   inline bool StartTransition(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop, ::UnityEngine::UIElements::BackgroundRepeat startValue,
                               ::UnityEngine::UIElements::BackgroundRepeat endValue, int32_t durationMs, int32_t delayMs, /* [NotNull] */ ::System::Func_2<float_t, float_t>* easingCurve);
 
-  /// @brief Method StartTransition, addr 0x714b8e4, size 0x104, virtual true, abstract: false, final true
+  /// @brief Method StartTransition, addr 0x7132b68, size 0x104, virtual true, abstract: false, final true
   inline bool StartTransition(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop, ::UnityEngine::UIElements::BackgroundSize startValue,
                               ::UnityEngine::UIElements::BackgroundSize endValue, int32_t durationMs, int32_t delayMs, /* [NotNull] */ ::System::Func_2<float_t, float_t>* easingCurve);
 
-  /// @brief Method StartTransition, addr 0x714af6c, size 0xf0, virtual true, abstract: false, final true
+  /// @brief Method StartTransition, addr 0x71321f0, size 0xf0, virtual true, abstract: false, final true
   inline bool StartTransition(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop, ::UnityEngine::UIElements::FontDefinition startValue,
                               ::UnityEngine::UIElements::FontDefinition endValue, int32_t durationMs, int32_t delayMs, /* [NotNull] */ ::System::Func_2<float_t, float_t>* easingCurve);
 
-  /// @brief Method StartTransition, addr 0x714ab98, size 0xe4, virtual true, abstract: false, final true
+  /// @brief Method StartTransition, addr 0x7131e1c, size 0xe4, virtual true, abstract: false, final true
   inline bool StartTransition(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop, ::UnityEngine::UIElements::Length startValue,
                               ::UnityEngine::UIElements::Length endValue, int32_t durationMs, int32_t delayMs, /* [NotNull] */ ::System::Func_2<float_t, float_t>* easingCurve);
 
-  /// @brief Method StartTransition, addr 0x714bacc, size 0xf0, virtual true, abstract: false, final true
+  /// @brief Method StartTransition, addr 0x7132d50, size 0xf0, virtual true, abstract: false, final true
   inline bool StartTransition(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop, ::UnityEngine::UIElements::MaterialDefinition startValue,
                               ::UnityEngine::UIElements::MaterialDefinition endValue, int32_t durationMs, int32_t delayMs, /* [NotNull] */ ::System::Func_2<float_t, float_t>* easingCurve);
 
-  /// @brief Method StartTransition, addr 0x714b53c, size 0xd0, virtual true, abstract: false, final true
+  /// @brief Method StartTransition, addr 0x71327c0, size 0xd0, virtual true, abstract: false, final true
   inline bool StartTransition(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop, ::UnityEngine::UIElements::Ratio startValue,
                               ::UnityEngine::UIElements::Ratio endValue, int32_t durationMs, int32_t delayMs, /* [NotNull] */ ::System::Func_2<float_t, float_t>* easingCurve);
 
-  /// @brief Method StartTransition, addr 0x714b334, size 0x104, virtual true, abstract: false, final true
+  /// @brief Method StartTransition, addr 0x71325b8, size 0x104, virtual true, abstract: false, final true
   inline bool StartTransition(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop, ::UnityEngine::UIElements::Rotate startValue,
                               ::UnityEngine::UIElements::Rotate endValue, int32_t durationMs, int32_t delayMs, /* [NotNull] */ ::System::Func_2<float_t, float_t>* easingCurve);
 
-  /// @brief Method StartTransition, addr 0x714b244, size 0xf0, virtual true, abstract: false, final true
+  /// @brief Method StartTransition, addr 0x71324c8, size 0xf0, virtual true, abstract: false, final true
   inline bool StartTransition(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop, ::UnityEngine::UIElements::Scale startValue,
                               ::UnityEngine::UIElements::Scale endValue, int32_t durationMs, int32_t delayMs, /* [NotNull] */ ::System::Func_2<float_t, float_t>* easingCurve);
 
-  /// @brief Method StartTransition, addr 0x714b140, size 0x104, virtual true, abstract: false, final true
+  /// @brief Method StartTransition, addr 0x71323c4, size 0x104, virtual true, abstract: false, final true
   inline bool StartTransition(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop, ::UnityEngine::UIElements::TextShadow startValue,
                               ::UnityEngine::UIElements::TextShadow endValue, int32_t durationMs, int32_t delayMs, /* [NotNull] */ ::System::Func_2<float_t, float_t>* easingCurve);
 
-  /// @brief Method StartTransition, addr 0x714b60c, size 0x104, virtual true, abstract: false, final true
+  /// @brief Method StartTransition, addr 0x7132890, size 0x104, virtual true, abstract: false, final true
   inline bool StartTransition(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop, ::UnityEngine::UIElements::TransformOrigin startValue,
                               ::UnityEngine::UIElements::TransformOrigin endValue, int32_t durationMs, int32_t delayMs, /* [NotNull] */ ::System::Func_2<float_t, float_t>* easingCurve);
 
-  /// @brief Method StartTransition, addr 0x714b438, size 0x104, virtual true, abstract: false, final true
+  /// @brief Method StartTransition, addr 0x71326bc, size 0x104, virtual true, abstract: false, final true
   inline bool StartTransition(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop, ::UnityEngine::UIElements::Translate startValue,
                               ::UnityEngine::UIElements::Translate endValue, int32_t durationMs, int32_t delayMs, /* [NotNull] */ ::System::Func_2<float_t, float_t>* easingCurve);
 
@@ -2745,22 +2745,22 @@ public:
   inline bool StartTransition(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop, T startValue, T endValue, int32_t durationMs,
                               int32_t delayMs, ::System::Func_2<float_t, float_t>* easingCurve, ::UnityEngine::UIElements::StylePropertyAnimationSystem_Values_1<T>* values);
 
-  /// @brief Method StartTransition, addr 0x714a9e4, size 0xd0, virtual true, abstract: false, final true
+  /// @brief Method StartTransition, addr 0x7131c68, size 0xd0, virtual true, abstract: false, final true
   inline bool StartTransition(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop, float_t startValue, float_t endValue, int32_t durationMs,
                               int32_t delayMs, /* [NotNull] */ ::System::Func_2<float_t, float_t>* easingCurve);
 
-  /// @brief Method StartTransition, addr 0x714aab4, size 0xe4, virtual true, abstract: false, final true
+  /// @brief Method StartTransition, addr 0x7131d38, size 0xe4, virtual true, abstract: false, final true
   inline bool StartTransition(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop, int32_t startValue, int32_t endValue, int32_t durationMs,
                               int32_t delayMs, /* [NotNull] */ ::System::Func_2<float_t, float_t>* easingCurve);
 
-  /// @brief Method StartTransitionEnum, addr 0x714ad94, size 0xe4, virtual true, abstract: false, final true
+  /// @brief Method StartTransitionEnum, addr 0x7132018, size 0xe4, virtual true, abstract: false, final true
   inline bool StartTransitionEnum(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId prop, int32_t startValue, int32_t endValue,
                                   int32_t durationMs, int32_t delayMs, /* [NotNull] */ ::System::Func_2<float_t, float_t>* easingCurve);
 
-  /// @brief Method Update, addr 0x714c188, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method Update, addr 0x713340c, size 0xc0, virtual true, abstract: false, final true
   inline void Update(double_t updateTime);
 
-  /// @brief Method UpdateAnimation, addr 0x714bfb0, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method UpdateAnimation, addr 0x7133234, size 0xac, virtual true, abstract: false, final true
   inline void UpdateAnimation(::UnityEngine::UIElements::VisualElement* owner, ::UnityEngine::UIElements::StyleSheets::StylePropertyId id);
 
   /// @brief Method UpdateTracking, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -2901,7 +2901,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Translate(::UnityEngine::UIElements::StylePropertyAnimationSystem_ValuesTranslate* value);
 
-  /// @brief Method .ctor, addr 0x714a8dc, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7131b60, size 0x108, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::BaseVisualElementPanel* p);
 
   /// @brief Convert to "::UnityEngine::UIElements::IStylePropertyAnimationSystem"

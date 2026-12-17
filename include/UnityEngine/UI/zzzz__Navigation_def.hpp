@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UI/Navigation.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -79,7 +79,7 @@ public:
   static ::UnityEngine::UI::Navigation_Mode const Vertical;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18022 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18020 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -119,49 +119,49 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::UI::Navigation>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::UI::Navigation>*();
 
-  /// @brief Method Equals, addr 0x72d85ac, size 0x11c, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x72bf830, size 0x11c, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::UI::Navigation other);
 
-  /// @brief Method get_defaultNavigation, addr 0x72d8590, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_defaultNavigation, addr 0x72bf814, size 0x1c, virtual false, abstract: false, final false
   static inline ::UnityEngine::UI::Navigation get_defaultNavigation();
 
-  /// @brief Method get_mode, addr 0x72d8530, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_mode, addr 0x72bf7b4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UI::Navigation_Mode get_mode();
 
-  /// @brief Method get_selectOnDown, addr 0x72d8560, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_selectOnDown, addr 0x72bf7e4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UI::Selectable> get_selectOnDown();
 
-  /// @brief Method get_selectOnLeft, addr 0x72d8570, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_selectOnLeft, addr 0x72bf7f4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UI::Selectable> get_selectOnLeft();
 
-  /// @brief Method get_selectOnRight, addr 0x72d8580, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_selectOnRight, addr 0x72bf804, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UI::Selectable> get_selectOnRight();
 
-  /// @brief Method get_selectOnUp, addr 0x72d8550, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_selectOnUp, addr 0x72bf7d4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UI::Selectable> get_selectOnUp();
 
-  /// @brief Method get_wrapAround, addr 0x72d8540, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_wrapAround, addr 0x72bf7c4, size 0x8, virtual false, abstract: false, final false
   inline bool get_wrapAround();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::UI::Navigation>"
   constexpr ::System::IEquatable_1<::UnityEngine::UI::Navigation>* i___System__IEquatable_1___UnityEngine__UI__Navigation_();
 
-  /// @brief Method set_mode, addr 0x72d8538, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_mode, addr 0x72bf7bc, size 0x8, virtual false, abstract: false, final false
   inline void set_mode(::UnityEngine::UI::Navigation_Mode value);
 
-  /// @brief Method set_selectOnDown, addr 0x72d8568, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_selectOnDown, addr 0x72bf7ec, size 0x8, virtual false, abstract: false, final false
   inline void set_selectOnDown(::UnityEngine::UI::Selectable* value);
 
-  /// @brief Method set_selectOnLeft, addr 0x72d8578, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_selectOnLeft, addr 0x72bf7fc, size 0x8, virtual false, abstract: false, final false
   inline void set_selectOnLeft(::UnityEngine::UI::Selectable* value);
 
-  /// @brief Method set_selectOnRight, addr 0x72d8588, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_selectOnRight, addr 0x72bf80c, size 0x8, virtual false, abstract: false, final false
   inline void set_selectOnRight(::UnityEngine::UI::Selectable* value);
 
-  /// @brief Method set_selectOnUp, addr 0x72d8558, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_selectOnUp, addr 0x72bf7dc, size 0x8, virtual false, abstract: false, final false
   inline void set_selectOnUp(::UnityEngine::UI::Selectable* value);
 
-  /// @brief Method set_wrapAround, addr 0x72d8548, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_wrapAround, addr 0x72bf7cc, size 0x8, virtual false, abstract: false, final false
   inline void set_wrapAround(bool value);
 
   // Ctor Parameters []
@@ -176,7 +176,7 @@ public:
                        ::UnityW<::UnityEngine::UI::Selectable> m_SelectOnLeft, ::UnityW<::UnityEngine::UI::Selectable> m_SelectOnRight) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18023 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18021 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x28 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OculusRichPresencePlatformHandler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -28,15 +28,15 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IRichPresencePlatformHandler"
   constexpr operator ::GlobalNamespace::IRichPresencePlatformHandler*() noexcept;
 
-  /// @brief Method Clear, addr 0x5d538d4, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method Clear, addr 0x5d3b194, size 0xa8, virtual true, abstract: false, final true
   inline void Clear();
 
   static inline ::GlobalNamespace::OculusRichPresencePlatformHandler* New_ctor();
 
-  /// @brief Method SetPresence, addr 0x5d535a0, size 0x334, virtual true, abstract: false, final true
+  /// @brief Method SetPresence, addr 0x5d3ae60, size 0x334, virtual true, abstract: false, final true
   inline void SetPresence(::GlobalNamespace::IRichPresenceData* richPresenceData);
 
-  /// @brief Method .ctor, addr 0x5d5397c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d3b23c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::GlobalNamespace::IRichPresencePlatformHandler"

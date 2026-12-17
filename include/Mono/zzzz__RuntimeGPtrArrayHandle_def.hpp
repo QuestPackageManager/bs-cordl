@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Mono/RuntimeGPtrArrayHandle.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -31,22 +31,22 @@ public:
 
   __declspec(property(get = get_Length)) int32_t Length;
 
-  /// @brief Method DestroyAndFree, addr 0x5f028ec, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method DestroyAndFree, addr 0x5ee9b58, size 0x48, virtual false, abstract: false, final false
   static inline void DestroyAndFree(::by_ref<::Mono::RuntimeGPtrArrayHandle> h);
 
-  /// @brief Method GPtrArrayFree, addr 0x5f028ac, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method GPtrArrayFree, addr 0x5ee9b18, size 0x40, virtual false, abstract: false, final false
   static inline void GPtrArrayFree(::Mono::RuntimeStructs_GPtrArray* value);
 
-  /// @brief Method Lookup, addr 0x5f02848, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Lookup, addr 0x5ee9ab4, size 0x64, virtual false, abstract: false, final false
   inline ::System::IntPtr Lookup(int32_t i);
 
-  /// @brief Method .ctor, addr 0x5f02824, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ee9a90, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr ptr);
 
-  /// @brief Method get_Item, addr 0x5f02844, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x5ee9ab0, size 0x4, virtual false, abstract: false, final false
   inline ::System::IntPtr get_Item(int32_t i);
 
-  /// @brief Method get_Length, addr 0x5f0282c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_Length, addr 0x5ee9a98, size 0x18, virtual false, abstract: false, final false
   inline int32_t get_Length();
 
   // Ctor Parameters []

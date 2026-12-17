@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Properties/PropertyBag.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -38,7 +38,7 @@ public:
   template <typename TContainer>
   static inline void AcceptWithSpecializedVisitor(::Unity::Properties::IPropertyBag_1<TContainer>* properties, ::Unity::Properties::IPropertyBagVisitor* visitor, ::by_ref<TContainer> container);
 
-  /// @brief Method GetPropertyBag, addr 0x704b744, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method GetPropertyBag, addr 0x70329c8, size 0x58, virtual false, abstract: false, final false
   static inline ::Unity::Properties::IPropertyBag* GetPropertyBag(::System::Type* type);
 
   /// @brief Method GetPropertyBag, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -65,7 +65,7 @@ public:
   PropertyBag(PropertyBag const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20810 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20808 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

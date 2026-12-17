@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/OperatingSystem.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "System/zzzz__PlatformID_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(OperatingSystem)
 namespace System::Runtime::Serialization {
 class ISerializable;
@@ -66,17 +66,17 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*() noexcept;
 
-  /// @brief Method Clone, addr 0x60c0810, size 0x78, virtual true, abstract: false, final true
+  /// @brief Method Clone, addr 0x60a7a7c, size 0x78, virtual true, abstract: false, final true
   inline ::System::Object* Clone();
 
-  /// @brief Method GetObjectData, addr 0x60c07cc, size 0x34, virtual true, abstract: false, final true
+  /// @brief Method GetObjectData, addr 0x60a7a38, size 0x34, virtual true, abstract: false, final true
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
   static inline ::System::OperatingSystem* New_ctor(::System::PlatformID platform, ::System::Version* version);
 
   static inline ::System::OperatingSystem* New_ctor(::System::PlatformID platform, ::System::Version* version, ::StringW servicePack);
 
-  /// @brief Method ToString, addr 0x60c0888, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x60a7af4, size 0x4, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::System::PlatformID const& __cordl_internal_get__platform() const;
@@ -103,19 +103,19 @@ public:
 
   constexpr void __cordl_internal_set__versionString(::StringW value);
 
-  /// @brief Method .ctor, addr 0x60c06a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a790c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::PlatformID platform, ::System::Version* version);
 
-  /// @brief Method .ctor, addr 0x60c06a8, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60a7914, size 0x124, virtual false, abstract: false, final false
   inline void _ctor(::System::PlatformID platform, ::System::Version* version, ::StringW servicePack);
 
-  /// @brief Method get_Platform, addr 0x60c0800, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Platform, addr 0x60a7a6c, size 0x8, virtual false, abstract: false, final false
   inline ::System::PlatformID get_Platform();
 
-  /// @brief Method get_Version, addr 0x60c0808, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Version, addr 0x60a7a74, size 0x8, virtual false, abstract: false, final false
   inline ::System::Version* get_Version();
 
-  /// @brief Method get_VersionString, addr 0x60c088c, size 0x248, virtual false, abstract: false, final false
+  /// @brief Method get_VersionString, addr 0x60a7af8, size 0x248, virtual false, abstract: false, final false
   inline ::StringW get_VersionString();
 
   /// @brief Convert to "::System::ICloneable"

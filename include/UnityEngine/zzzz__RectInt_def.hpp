@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/RectInt.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(RectInt)
@@ -60,71 +60,71 @@ public:
   constexpr operator ::System::IFormattable*();
 
   /// [IsReadOnly]
-  /// @brief Method Equals, addr 0x6f1349c, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6efa714, size 0xb0, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* other);
 
   /// [IsReadOnly]
-  /// @brief Method Equals, addr 0x6f1354c, size 0x44, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6efa7c4, size 0x44, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::RectInt other);
 
   /// [IsReadOnly]
-  /// @brief Method Equals, addr 0x6f13590, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method Equals, addr 0x6efa808, size 0x4c, virtual false, abstract: false, final false
   inline bool Equals(/* [IsReadOnly] */ ::by_ref<::UnityEngine::RectInt const> other);
 
   /// [IsReadOnly]
-  /// @brief Method GetHashCode, addr 0x6f13478, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6efa6f0, size 0x24, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   /// [IsReadOnly]
-  /// @brief Method Overlaps, addr 0x6f12fe0, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method Overlaps, addr 0x6efa258, size 0x13c, virtual false, abstract: false, final false
   inline bool Overlaps(::UnityEngine::RectInt other);
 
   /// [IsReadOnly]
-  /// @brief Method ToString, addr 0x6f1311c, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6efa394, size 0x64, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   /// [IsReadOnly]
-  /// @brief Method ToString, addr 0x6f13180, size 0x23c, virtual true, abstract: false, final true
+  /// @brief Method ToString, addr 0x6efa3f8, size 0x23c, virtual true, abstract: false, final true
   inline ::StringW ToString(::StringW format, ::System::IFormatProvider* formatProvider);
 
-  /// @brief Method .ctor, addr 0x6f12f78, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6efa1f0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(int32_t xMin, int32_t yMin, int32_t width, int32_t height);
 
   static inline ::UnityEngine::RectInt getStaticF_kZero();
 
   /// [IsReadOnly]
-  /// @brief Method get_height, addr 0x6f12f08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_height, addr 0x6efa180, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_height();
 
   /// [IsReadOnly]
-  /// @brief Method get_width, addr 0x6f12ef8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_width, addr 0x6efa170, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_width();
 
   /// [IsReadOnly]
-  /// @brief Method get_x, addr 0x6f12ed8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_x, addr 0x6efa150, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_x();
 
   /// [IsReadOnly]
-  /// @brief Method get_xMax, addr 0x6f12f48, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_xMax, addr 0x6efa1c0, size 0x18, virtual false, abstract: false, final false
   inline int32_t get_xMax();
 
   /// [IsReadOnly]
-  /// @brief Method get_xMin, addr 0x6f12f18, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_xMin, addr 0x6efa190, size 0x18, virtual false, abstract: false, final false
   inline int32_t get_xMin();
 
   /// [IsReadOnly]
-  /// @brief Method get_y, addr 0x6f12ee8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_y, addr 0x6efa160, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_y();
 
   /// [IsReadOnly]
-  /// @brief Method get_yMax, addr 0x6f12f60, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_yMax, addr 0x6efa1d8, size 0x18, virtual false, abstract: false, final false
   inline int32_t get_yMax();
 
   /// [IsReadOnly]
-  /// @brief Method get_yMin, addr 0x6f12f30, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_yMin, addr 0x6efa1a8, size 0x18, virtual false, abstract: false, final false
   inline int32_t get_yMin();
 
-  /// @brief Method get_zero, addr 0x6f12f84, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_zero, addr 0x6efa1fc, size 0x5c, virtual false, abstract: false, final false
   static inline ::UnityEngine::RectInt get_zero();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::RectInt>"
@@ -133,24 +133,24 @@ public:
   /// @brief Convert to "::System::IFormattable"
   constexpr ::System::IFormattable* i___System__IFormattable();
 
-  /// @brief Method op_Equality, addr 0x6f13450, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6efa6c8, size 0x28, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::RectInt lhs, ::UnityEngine::RectInt rhs);
 
-  /// @brief Method op_Inequality, addr 0x6f133bc, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x6efa634, size 0x94, virtual false, abstract: false, final false
   static inline bool op_Inequality(::UnityEngine::RectInt lhs, ::UnityEngine::RectInt rhs);
 
   static inline void setStaticF_kZero(::UnityEngine::RectInt value);
 
-  /// @brief Method set_height, addr 0x6f12f10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_height, addr 0x6efa188, size 0x8, virtual false, abstract: false, final false
   inline void set_height(int32_t value);
 
-  /// @brief Method set_width, addr 0x6f12f00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_width, addr 0x6efa178, size 0x8, virtual false, abstract: false, final false
   inline void set_width(int32_t value);
 
-  /// @brief Method set_x, addr 0x6f12ee0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_x, addr 0x6efa158, size 0x8, virtual false, abstract: false, final false
   inline void set_x(int32_t value);
 
-  /// @brief Method set_y, addr 0x6f12ef0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_y, addr 0x6efa168, size 0x8, virtual false, abstract: false, final false
   inline void set_y(int32_t value);
 
   // Ctor Parameters []
@@ -162,7 +162,7 @@ public:
   constexpr RectInt(int32_t m_XMin, int32_t m_YMin, int32_t m_Width, int32_t m_Height) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9699 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9697 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

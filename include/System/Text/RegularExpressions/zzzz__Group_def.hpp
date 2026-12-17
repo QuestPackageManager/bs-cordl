@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Text/RegularExpressions/Group.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Text/RegularExpressions/zzzz__Capture_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Group)
 namespace System::Text::RegularExpressions {
@@ -70,15 +70,15 @@ public:
 
   constexpr void __cordl_internal_set__caps(::ArrayW<int32_t> value);
 
-  /// @brief Method .ctor, addr 0x67e26a4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67c991c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x67e2540, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67c97b8, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor(::StringW text, ::ArrayW<int32_t> caps, int32_t capcount, ::StringW name);
 
   static inline ::System::Text::RegularExpressions::Group* getStaticF_s_emptyGroup();
 
-  /// @brief Method get_Success, addr 0x67e259c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_Success, addr 0x67c9814, size 0x10, virtual false, abstract: false, final false
   inline bool get_Success();
 
   static inline void setStaticF_s_emptyGroup(::System::Text::RegularExpressions::Group* value);
@@ -98,7 +98,7 @@ public:
   Group(Group const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12038 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12036 };
 
   /// @brief Field _caps, offset: 0x20, size: 0x8, def value: None
   ::ArrayW<int32_t> ____caps;

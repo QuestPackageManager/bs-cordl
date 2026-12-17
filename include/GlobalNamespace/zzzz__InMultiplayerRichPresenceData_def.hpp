@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/InMultiplayerRichPresenceData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(InMultiplayerRichPresenceData)
 namespace GlobalNamespace {
 class IMultiplayerRichPresenceData;
@@ -92,30 +92,30 @@ public:
 
   constexpr void __cordl_internal_set__multiplayerSecret_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5d53378, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d3ac38, size 0xa0, virtual false, abstract: false, final false
   inline void _ctor(::StringW multiplayerSecret, bool canInvite, bool atMaxPartySize);
 
   /// [CompilerGenerated]
-  /// @brief Method get_apiName, addr 0x5d532f8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_apiName, addr 0x5d3abb8, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_apiName();
 
   /// [CompilerGenerated]
-  /// @brief Method get_atMaxPartySize, addr 0x5d53328, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_atMaxPartySize, addr 0x5d3abe8, size 0x8, virtual true, abstract: false, final true
   inline bool get_atMaxPartySize();
 
   /// [CompilerGenerated]
-  /// @brief Method get_canInvite, addr 0x5d53338, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_canInvite, addr 0x5d3abf8, size 0x8, virtual true, abstract: false, final true
   inline bool get_canInvite();
 
-  /// @brief Method get_isJoinable, addr 0x5d53348, size 0x30, virtual true, abstract: false, final true
+  /// @brief Method get_isJoinable, addr 0x5d3ac08, size 0x30, virtual true, abstract: false, final true
   inline bool get_isJoinable();
 
   /// [CompilerGenerated]
-  /// @brief Method get_localizedDescription, addr 0x5d53308, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_localizedDescription, addr 0x5d3abc8, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_localizedDescription();
 
   /// [CompilerGenerated]
-  /// @brief Method get_multiplayerSecret, addr 0x5d53318, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_multiplayerSecret, addr 0x5d3abd8, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_multiplayerSecret();
 
   /// @brief Convert to "::GlobalNamespace::IMultiplayerRichPresenceData"
@@ -125,23 +125,23 @@ public:
   constexpr ::GlobalNamespace::IRichPresenceData* i___GlobalNamespace__IRichPresenceData() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_apiName, addr 0x5d53300, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_apiName, addr 0x5d3abc0, size 0x8, virtual false, abstract: false, final false
   inline void set_apiName(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_atMaxPartySize, addr 0x5d53330, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method set_atMaxPartySize, addr 0x5d3abf0, size 0x8, virtual true, abstract: false, final true
   inline void set_atMaxPartySize(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_canInvite, addr 0x5d53340, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method set_canInvite, addr 0x5d3ac00, size 0x8, virtual true, abstract: false, final true
   inline void set_canInvite(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_localizedDescription, addr 0x5d53310, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_localizedDescription, addr 0x5d3abd0, size 0x8, virtual false, abstract: false, final false
   inline void set_localizedDescription(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_multiplayerSecret, addr 0x5d53320, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method set_multiplayerSecret, addr 0x5d3abe0, size 0x8, virtual true, abstract: false, final true
   inline void set_multiplayerSecret(::StringW value);
 
 protected:

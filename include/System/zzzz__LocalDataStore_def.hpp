@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/LocalDataStore.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__LocalDataStoreElement_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(LocalDataStore)
 namespace System {
@@ -40,21 +40,21 @@ public:
   /// @brief Field m_Manager, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_m_Manager, put = __cordl_internal_set_m_Manager)) ::System::LocalDataStoreMgr* m_Manager;
 
-  /// @brief Method Dispose, addr 0x60c7388, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x60ae5f4, size 0x18, virtual false, abstract: false, final false
   inline void Dispose();
 
-  /// @brief Method FreeData, addr 0x60c79a8, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method FreeData, addr 0x60aec14, size 0x48, virtual false, abstract: false, final false
   inline void FreeData(int32_t slot, int64_t cookie);
 
-  /// @brief Method GetData, addr 0x60c7538, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method GetData, addr 0x60ae7a4, size 0xbc, virtual false, abstract: false, final false
   inline ::System::Object* GetData(::System::LocalDataStoreSlot* slot);
 
   static inline ::System::LocalDataStore* New_ctor(::System::LocalDataStoreMgr* mgr, int32_t InitialCapacity);
 
-  /// @brief Method PopulateElement, addr 0x60c7720, size 0x288, virtual false, abstract: false, final false
+  /// @brief Method PopulateElement, addr 0x60ae98c, size 0x288, virtual false, abstract: false, final false
   inline ::System::LocalDataStoreElement* PopulateElement(::System::LocalDataStoreSlot* slot);
 
-  /// @brief Method SetData, addr 0x60c7658, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method SetData, addr 0x60ae8c4, size 0xc8, virtual false, abstract: false, final false
   inline void SetData(::System::LocalDataStoreSlot* slot, ::System::Object* data);
 
   constexpr ::ArrayW<::System::LocalDataStoreElement*> const& __cordl_internal_get_m_DataTable() const;
@@ -69,7 +69,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Manager(::System::LocalDataStoreMgr* value);
 
-  /// @brief Method .ctor, addr 0x60c73c8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60ae634, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::System::LocalDataStoreMgr* mgr, int32_t InitialCapacity);
 
 protected:

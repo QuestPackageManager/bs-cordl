@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/Shapes/Stairs.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/ProBuilder/Shapes/zzzz__Shape_def.hpp"
@@ -67,24 +67,24 @@ public:
 
   __declspec(property(get = get_stepsCount, put = set_stepsCount)) int32_t stepsCount;
 
-  /// @brief Method BuildCurvedStairs, addr 0x6b5cd68, size 0x1090, virtual false, abstract: false, final false
+  /// @brief Method BuildCurvedStairs, addr 0x6b43fe0, size 0x1090, virtual false, abstract: false, final false
   inline ::UnityEngine::Bounds BuildCurvedStairs(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::UnityEngine::Vector3 size, ::UnityEngine::Quaternion rotation);
 
-  /// @brief Method BuildStairs, addr 0x6b5ddf8, size 0xec0, virtual false, abstract: false, final false
+  /// @brief Method BuildStairs, addr 0x6b45070, size 0xec0, virtual false, abstract: false, final false
   inline ::UnityEngine::Bounds BuildStairs(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::UnityEngine::Vector3 size, ::UnityEngine::Quaternion rotation);
 
-  /// @brief Method CopyShape, addr 0x6b5cc64, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method CopyShape, addr 0x6b43edc, size 0xb8, virtual true, abstract: false, final false
   inline void CopyShape(::UnityEngine::ProBuilder::Shapes::Shape* shape);
 
   static inline ::UnityEngine::ProBuilder::Shapes::Stairs* New_ctor();
 
-  /// @brief Method RebuildMesh, addr 0x6b5cd1c, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method RebuildMesh, addr 0x6b43f94, size 0x4c, virtual true, abstract: false, final false
   inline ::UnityEngine::Bounds RebuildMesh(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::UnityEngine::Vector3 size, ::UnityEngine::Quaternion rotation);
 
-  /// @brief Method SetParametersToBuiltInShape, addr 0x6b5cc40, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method SetParametersToBuiltInShape, addr 0x6b43eb8, size 0x24, virtual true, abstract: false, final false
   inline void SetParametersToBuiltInShape();
 
-  /// @brief Method UpdateBounds, addr 0x6b5ecb8, size 0x13c, virtual true, abstract: false, final false
+  /// @brief Method UpdateBounds, addr 0x6b45f30, size 0x13c, virtual true, abstract: false, final false
   inline ::UnityEngine::Bounds UpdateBounds(::UnityEngine::ProBuilder::ProBuilderMesh* mesh, ::UnityEngine::Vector3 size, ::UnityEngine::Quaternion rotation, ::UnityEngine::Bounds bounds);
 
   constexpr float_t const& __cordl_internal_get_m_Circumference() const;
@@ -129,31 +129,31 @@ public:
 
   constexpr void __cordl_internal_set_m_StepsHeight(float_t value);
 
-  /// @brief Method .ctor, addr 0x6b5edf4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b4606c, size 0x28, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_circumference, addr 0x6b5cc10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_circumference, addr 0x6b43e88, size 0x8, virtual false, abstract: false, final false
   inline float_t get_circumference();
 
-  /// @brief Method get_innerRadius, addr 0x6b5cc30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_innerRadius, addr 0x6b43ea8, size 0x8, virtual false, abstract: false, final false
   inline float_t get_innerRadius();
 
-  /// @brief Method get_sides, addr 0x6b5cc20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_sides, addr 0x6b43e98, size 0x8, virtual false, abstract: false, final false
   inline bool get_sides();
 
-  /// @brief Method get_stepsCount, addr 0x6b5cc00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_stepsCount, addr 0x6b43e78, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_stepsCount();
 
-  /// @brief Method set_circumference, addr 0x6b5cc18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_circumference, addr 0x6b43e90, size 0x8, virtual false, abstract: false, final false
   inline void set_circumference(float_t value);
 
-  /// @brief Method set_innerRadius, addr 0x6b5cc38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_innerRadius, addr 0x6b43eb0, size 0x8, virtual false, abstract: false, final false
   inline void set_innerRadius(float_t value);
 
-  /// @brief Method set_sides, addr 0x6b5cc28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_sides, addr 0x6b43ea0, size 0x8, virtual false, abstract: false, final false
   inline void set_sides(bool value);
 
-  /// @brief Method set_stepsCount, addr 0x6b5cc08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_stepsCount, addr 0x6b43e80, size 0x8, virtual false, abstract: false, final false
   inline void set_stepsCount(int32_t value);
 
 protected:
@@ -171,7 +171,7 @@ public:
   Stairs(Stairs const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17414 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17412 };
 
   /// [SerializeField]
   /// @brief Field m_StepGenerationType, offset: 0x10, size: 0x4, def value: None

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRVirtualKeyboard.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__OVRGLTFScene_def.hpp"
@@ -12,7 +12,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/Events/zzzz__UnityEvent_1_def.hpp"
 #include "UnityEngine/zzzz__CustomYieldInstruction_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -336,7 +336,7 @@ public:
   static ::GlobalNamespace::OVRVirtualKeyboard_KeyboardPosition const Near;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7921 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7919 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -399,7 +399,7 @@ public:
   OVRVirtualKeyboard_ITextHandler(OVRVirtualKeyboard_ITextHandler const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7922 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7920 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -437,7 +437,7 @@ public:
   /// @brief Method Submit, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void Submit();
 
-  /// @brief Method .ctor, addr 0x6342df0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x632a05c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Method get_IsFocused, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -473,7 +473,7 @@ public:
   OVRVirtualKeyboard_AbstractTextHandler(OVRVirtualKeyboard_AbstractTextHandler const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7923 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7921 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -508,21 +508,21 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method AppendText, addr 0x634190c, size 0x194, virtual true, abstract: false, final true
+  /// @brief Method AppendText, addr 0x6328b78, size 0x194, virtual true, abstract: false, final true
   inline void AppendText(::StringW s);
 
-  /// @brief Method ApplyBackspace, addr 0x6341c44, size 0x180, virtual true, abstract: false, final true
+  /// @brief Method ApplyBackspace, addr 0x6328eb0, size 0x180, virtual true, abstract: false, final true
   inline void ApplyBackspace();
 
-  /// @brief Method Dispose, addr 0x6342df4, size 0x160, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x632a060, size 0x160, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method MoveTextEnd, addr 0x6343114, size 0xb0, virtual true, abstract: false, final true
+  /// @brief Method MoveTextEnd, addr 0x632a380, size 0xb0, virtual true, abstract: false, final true
   inline void MoveTextEnd();
 
   static inline ::GlobalNamespace::OVRVirtualKeyboard_TextHandlerScope* New_ctor(::GlobalNamespace::OVRVirtualKeyboard_ITextHandler* textHandler, ::System::Action_1<::StringW>* textChangeHandler);
 
-  /// @brief Method Submit, addr 0x634205c, size 0xb0, virtual true, abstract: false, final true
+  /// @brief Method Submit, addr 0x63292c8, size 0xb0, virtual true, abstract: false, final true
   inline void Submit();
 
   constexpr ::System::Action_1<::StringW>* const& __cordl_internal_get__textChangeHandler() const;
@@ -537,19 +537,19 @@ public:
 
   constexpr void __cordl_internal_set__textHandler(::GlobalNamespace::OVRVirtualKeyboard_ITextHandler* value);
 
-  /// @brief Method .ctor, addr 0x63417a4, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6328a10, size 0x168, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::OVRVirtualKeyboard_ITextHandler* textHandler, ::System::Action_1<::StringW>* textChangeHandler);
 
-  /// @brief Method get_IsFocused, addr 0x634306c, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method get_IsFocused, addr 0x632a2d8, size 0xa8, virtual true, abstract: false, final true
   inline bool get_IsFocused();
 
-  /// @brief Method get_OnTextChanged, addr 0x6342f54, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method get_OnTextChanged, addr 0x632a1c0, size 0x38, virtual true, abstract: false, final true
   inline ::System::Action_1<::StringW>* get_OnTextChanged();
 
-  /// @brief Method get_SubmitOnEnter, addr 0x6341fb4, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method get_SubmitOnEnter, addr 0x6329220, size 0xa8, virtual true, abstract: false, final true
   inline bool get_SubmitOnEnter();
 
-  /// @brief Method get_Text, addr 0x6342fc4, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method get_Text, addr 0x632a230, size 0xa8, virtual true, abstract: false, final true
   inline ::StringW get_Text();
 
   /// @brief Convert to "::GlobalNamespace::OVRVirtualKeyboard_ITextHandler"
@@ -558,7 +558,7 @@ public:
   /// @brief Convert to "::System::IDisposable"
   constexpr ::System::IDisposable* i___System__IDisposable() noexcept;
 
-  /// @brief Method set_OnTextChanged, addr 0x6342f8c, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method set_OnTextChanged, addr 0x632a1f8, size 0x38, virtual true, abstract: false, final true
   inline void set_OnTextChanged(::System::Action_1<::StringW>* value);
 
 protected:
@@ -576,7 +576,7 @@ public:
   OVRVirtualKeyboard_TextHandlerScope(OVRVirtualKeyboard_TextHandlerScope const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7924 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7922 };
 
   /// @brief Field _textHandler, offset: 0x10, size: 0x8, def value: None
   ::GlobalNamespace::OVRVirtualKeyboard_ITextHandler* ____textHandler;
@@ -614,10 +614,10 @@ public:
 
   constexpr void __cordl_internal_set__keyboard(::UnityW<::GlobalNamespace::OVRVirtualKeyboard> value);
 
-  /// @brief Method .ctor, addr 0x63431f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x632a460, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::OVRVirtualKeyboard* keyboard);
 
-  /// @brief Method get_keepWaiting, addr 0x63431c4, size 0x30, virtual true, abstract: false, final false
+  /// @brief Method get_keepWaiting, addr 0x632a430, size 0x30, virtual true, abstract: false, final false
   inline bool get_keepWaiting();
 
 protected:
@@ -635,7 +635,7 @@ public:
   OVRVirtualKeyboard_WaitUntilKeyboardVisible(OVRVirtualKeyboard_WaitUntilKeyboardVisible const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7925 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7923 };
 
   /// @brief Field _keyboard, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::GlobalNamespace::OVRVirtualKeyboard> ____keyboard;
@@ -665,7 +665,7 @@ public:
                                                                                           ::GlobalNamespace::OVRPose targetPose) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7926 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7924 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x40 };
@@ -721,26 +721,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x63433cc, size 0x94, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x632a638, size 0x94, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::GlobalNamespace::InteractorRootTransformOverride_OVRVirtualKeyboard__RevertInteractorOverrides_d__6* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x6343460, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x632a6cc, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x6343468, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x632a6d4, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x63434a0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x632a70c, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x63433c8, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x632a634, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -762,7 +762,7 @@ public:
   constexpr void __cordl_internal_set___4__this(::GlobalNamespace::OVRVirtualKeyboard_InteractorRootTransformOverride* value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x63433c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x632a62c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -789,7 +789,7 @@ public:
   InteractorRootTransformOverride_OVRVirtualKeyboard__RevertInteractorOverrides_d__6(InteractorRootTransformOverride_OVRVirtualKeyboard__RevertInteractorOverrides_d__6 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7927 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7925 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -833,22 +833,22 @@ public:
       get = __cordl_internal_get_revertQueue,
       put = __cordl_internal_set_revertQueue)) ::System::Collections::Generic::Queue_1<::GlobalNamespace::InteractorRootTransformOverride_OVRVirtualKeyboard_InteractorRootOverrideData>* revertQueue;
 
-  /// @brief Method ApplyOverride, addr 0x63431fc, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method ApplyOverride, addr 0x632a468, size 0xdc, virtual false, abstract: false, final false
   static inline bool ApplyOverride(::GlobalNamespace::InteractorRootTransformOverride_OVRVirtualKeyboard_InteractorRootOverrideData interactorOverride);
 
-  /// @brief Method Enqueue, addr 0x6340ef4, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method Enqueue, addr 0x6328160, size 0x150, virtual false, abstract: false, final false
   inline void Enqueue(::UnityEngine::Transform* interactorRootTransform, ::GlobalNamespace::OVRPlugin_Posef interactorRootPose);
 
-  /// @brief Method LateApply, addr 0x6340ce0, size 0x214, virtual false, abstract: false, final false
+  /// @brief Method LateApply, addr 0x6327f4c, size 0x214, virtual false, abstract: false, final false
   inline void LateApply(::UnityEngine::MonoBehaviour* coroutineRunner);
 
   static inline ::GlobalNamespace::OVRVirtualKeyboard_InteractorRootTransformOverride* New_ctor();
 
-  /// @brief Method Reset, addr 0x634332c, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x632a598, size 0x94, virtual false, abstract: false, final false
   inline void Reset();
 
   /// [IteratorStateMachine(typeof(OVRVirtualKeyboard::InteractorRootTransformOverride::<RevertInteractorOverrides>d__6))]
-  /// @brief Method RevertInteractorOverrides, addr 0x63432d8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method RevertInteractorOverrides, addr 0x632a544, size 0x54, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* RevertInteractorOverrides();
 
   constexpr ::System::Collections::Generic::Queue_1<::GlobalNamespace::InteractorRootTransformOverride_OVRVirtualKeyboard_InteractorRootOverrideData>* const& __cordl_internal_get_applyQueue() const;
@@ -863,7 +863,7 @@ public:
 
   constexpr void __cordl_internal_set_revertQueue(::System::Collections::Generic::Queue_1<::GlobalNamespace::InteractorRootTransformOverride_OVRVirtualKeyboard_InteractorRootOverrideData>* value);
 
-  /// @brief Method .ctor, addr 0x6342784, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63299f0, size 0x94, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -881,7 +881,7 @@ public:
   OVRVirtualKeyboard_InteractorRootTransformOverride(OVRVirtualKeyboard_InteractorRootTransformOverride const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7928 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7926 };
 
   /// @brief Field applyQueue, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::Queue_1<::GlobalNamespace::InteractorRootTransformOverride_OVRVirtualKeyboard_InteractorRootOverrideData>* ___applyQueue;
@@ -946,7 +946,7 @@ public:
   static ::GlobalNamespace::OVRVirtualKeyboard_InputSource const HandRight;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7929 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7927 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -983,7 +983,7 @@ public:
   OVRVirtualKeyboard_IInputSource(OVRVirtualKeyboard_IInputSource const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7930 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7928 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -1011,15 +1011,15 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Dispose, addr 0x634361c, size 0xe4, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x632a888, size 0xe4, virtual true, abstract: false, final true
   inline void Dispose();
 
   static inline ::GlobalNamespace::OVRVirtualKeyboard_BaseInputSource* New_ctor();
 
-  /// @brief Method OnUpdatedAnchors, addr 0x634359c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method OnUpdatedAnchors, addr 0x632a808, size 0x60, virtual false, abstract: false, final false
   inline void OnUpdatedAnchors(::GlobalNamespace::OVRCameraRig* obj);
 
-  /// @brief Method Update, addr 0x63435fc, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method Update, addr 0x632a868, size 0x20, virtual true, abstract: false, final true
   inline void Update();
 
   /// @brief Method UpdateInput, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -1043,7 +1043,7 @@ public:
 
   constexpr void __cordl_internal_set__rig(::UnityW<::GlobalNamespace::OVRCameraRig> value);
 
-  /// @brief Method .ctor, addr 0x63434a8, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x632a714, size 0xf4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::GlobalNamespace::OVRVirtualKeyboard_IInputSource"
@@ -1067,7 +1067,7 @@ public:
   OVRVirtualKeyboard_BaseInputSource(OVRVirtualKeyboard_BaseInputSource const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7931 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7929 };
 
   /// @brief Field _operatingWithoutOVRCameraRig, offset: 0x10, size: 0x1, def value: None
   bool ____operatingWithoutOVRCameraRig;
@@ -1121,7 +1121,7 @@ public:
                                                                                       ::GlobalNamespace::OVRInput_Controller controllerType, ::UnityEngine::Transform* rootTransform,
                                                                                       ::UnityEngine::Transform* directTransform);
 
-  /// @brief Method UpdateInput, addr 0x6343778, size 0x1c0, virtual true, abstract: false, final false
+  /// @brief Method UpdateInput, addr 0x632a9e4, size 0x1c0, virtual true, abstract: false, final false
   inline void UpdateInput();
 
   constexpr ::GlobalNamespace::OVRInput_Controller const& __cordl_internal_get__controllerType() const;
@@ -1160,11 +1160,11 @@ public:
 
   constexpr void __cordl_internal_set__rootTransform(::UnityW<::UnityEngine::Transform> value);
 
-  /// @brief Method .ctor, addr 0x6341044, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63282b0, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::OVRVirtualKeyboard* keyboard, ::GlobalNamespace::OVRVirtualKeyboard_InputSource inputSource, ::GlobalNamespace::OVRInput_Controller controllerType,
                     ::UnityEngine::Transform* rootTransform, ::UnityEngine::Transform* directTransform);
 
-  /// @brief Method get_TriggerIsPressed, addr 0x6343700, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method get_TriggerIsPressed, addr 0x632a96c, size 0x78, virtual false, abstract: false, final false
   inline bool get_TriggerIsPressed();
 
 protected:
@@ -1182,7 +1182,7 @@ public:
   OVRVirtualKeyboard_ControllerInputSource(OVRVirtualKeyboard_ControllerInputSource const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7932 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7930 };
 
   /// @brief Field _rootTransform, offset: 0x28, size: 0x8, def value: None
   ::UnityW<::UnityEngine::Transform> ____rootTransform;
@@ -1236,10 +1236,10 @@ public:
 
   static inline ::GlobalNamespace::HandInputSource_OVRVirtualKeyboard___c__DisplayClass6_0* New_ctor();
 
-  /// @brief Method <UpdateInput>b__0, addr 0x6343c50, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <UpdateInput>b__0, addr 0x632aebc, size 0x20, virtual false, abstract: false, final false
   inline bool _UpdateInput_b__0(::GlobalNamespace::OVRBone* b);
 
-  /// @brief Method <UpdateInput>b__1, addr 0x6343c70, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <UpdateInput>b__1, addr 0x632aedc, size 0x20, virtual false, abstract: false, final false
   inline bool _UpdateInput_b__1(::GlobalNamespace::OVRBone* b);
 
   constexpr ::GlobalNamespace::OVRSkeleton_BoneId const& __cordl_internal_get_indexTipJoint() const;
@@ -1254,7 +1254,7 @@ public:
 
   constexpr void __cordl_internal_set_wristRootJoint(::GlobalNamespace::OVRSkeleton_BoneId value);
 
-  /// @brief Method .ctor, addr 0x6343c4c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x632aeb8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1272,7 +1272,7 @@ public:
   HandInputSource_OVRVirtualKeyboard___c__DisplayClass6_0(HandInputSource_OVRVirtualKeyboard___c__DisplayClass6_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7933 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7931 };
 
   /// @brief Field indexTipJoint, offset: 0x10, size: 0x4, def value: None
   ::GlobalNamespace::OVRSkeleton_BoneId ___indexTipJoint;
@@ -1317,7 +1317,7 @@ public:
   static inline ::GlobalNamespace::OVRVirtualKeyboard_HandInputSource* New_ctor(::GlobalNamespace::OVRVirtualKeyboard* keyboard, ::GlobalNamespace::OVRVirtualKeyboard_InputSource inputSource,
                                                                                 ::GlobalNamespace::OVRHand* hand);
 
-  /// @brief Method UpdateInput, addr 0x6343938, size 0x314, virtual true, abstract: false, final false
+  /// @brief Method UpdateInput, addr 0x632aba4, size 0x314, virtual true, abstract: false, final false
   inline void UpdateInput();
 
   constexpr ::UnityW<::GlobalNamespace::OVRHand> const& __cordl_internal_get__hand() const;
@@ -1350,7 +1350,7 @@ public:
 
   constexpr void __cordl_internal_set__skeleton(::UnityW<::GlobalNamespace::OVRSkeleton> value);
 
-  /// @brief Method .ctor, addr 0x6341090, size 0x1d0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63282fc, size 0x1d0, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::OVRVirtualKeyboard* keyboard, ::GlobalNamespace::OVRVirtualKeyboard_InputSource inputSource, ::GlobalNamespace::OVRHand* hand);
 
 protected:
@@ -1368,7 +1368,7 @@ public:
   OVRVirtualKeyboard_HandInputSource(OVRVirtualKeyboard_HandInputSource const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7934 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7932 };
 
   /// @brief Field _hand, offset: 0x28, size: 0x8, def value: None
   ::UnityW<::GlobalNamespace::OVRHand> ____hand;
@@ -1416,7 +1416,7 @@ public:
 
   static inline ::GlobalNamespace::OVRVirtualKeyboard_KeyboardEventListener* New_ctor(::GlobalNamespace::OVRVirtualKeyboard* keyboard);
 
-  /// @brief Method OnEvent, addr 0x6343c90, size 0x21c, virtual true, abstract: false, final true
+  /// @brief Method OnEvent, addr 0x632aefc, size 0x21c, virtual true, abstract: false, final true
   inline void OnEvent(::GlobalNamespace::OVRPlugin_EventDataBuffer eventDataBuffer);
 
   constexpr ::UnityW<::GlobalNamespace::OVRVirtualKeyboard> const& __cordl_internal_get_keyboard_() const;
@@ -1425,7 +1425,7 @@ public:
 
   constexpr void __cordl_internal_set_keyboard_(::UnityW<::GlobalNamespace::OVRVirtualKeyboard> value);
 
-  /// @brief Method .ctor, addr 0x633e2c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x632552c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::OVRVirtualKeyboard* keyboard);
 
   /// @brief Convert to "::GlobalNamespace::OVRManager_EventListener"
@@ -1446,7 +1446,7 @@ public:
   OVRVirtualKeyboard_KeyboardEventListener(OVRVirtualKeyboard_KeyboardEventListener const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7935 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7933 };
 
   /// @brief Field keyboard_, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::GlobalNamespace::OVRVirtualKeyboard> ___keyboard_;
@@ -1478,7 +1478,7 @@ public:
                                                           ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::Material>>* materials) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7936 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7934 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x28 };
@@ -1523,7 +1523,7 @@ public:
   // Declarations
   static inline ::GlobalNamespace::OVRVirtualKeyboard_CommitTextUnityEvent* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6342738, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63299a4, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1541,7 +1541,7 @@ public:
   OVRVirtualKeyboard_CommitTextUnityEvent(OVRVirtualKeyboard_CommitTextUnityEvent const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7937 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7935 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -1568,13 +1568,13 @@ public:
 
   static inline ::GlobalNamespace::OVRVirtualKeyboard___c* New_ctor();
 
-  /// @brief Method <InitializeGlTFModel>b__92_2, addr 0x6343f04, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method <InitializeGlTFModel>b__92_2, addr 0x632b170, size 0x94, virtual false, abstract: false, final false
   inline bool _InitializeGlTFModel_b__92_2(::StringW p);
 
-  /// @brief Method <PopulateCollision>b__94_0, addr 0x6343f98, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method <PopulateCollision>b__94_0, addr 0x632b204, size 0x64, virtual false, abstract: false, final false
   inline bool _PopulateCollision_b__94_0(::UnityEngine::MeshFilter* mesh);
 
-  /// @brief Method .ctor, addr 0x6343f00, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x632b16c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::OVRVirtualKeyboard___c* getStaticF___9();
@@ -1604,7 +1604,7 @@ public:
   OVRVirtualKeyboard___c(OVRVirtualKeyboard___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7938 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7936 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -1645,26 +1645,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x6344000, size 0x38c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x632b26c, size 0x38c, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::GlobalNamespace::OVRVirtualKeyboard__InitializeGlTFModel_d__92* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x634438c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x632b5f8, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x6344394, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x632b600, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x63443cc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x632b638, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x6343ffc, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x632b268, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -1692,7 +1692,7 @@ public:
   constexpr void __cordl_internal_set__loadGlbCoroutine_5__2(::System::Collections::IEnumerator* value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x633fbfc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6326e68, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -1719,7 +1719,7 @@ public:
   OVRVirtualKeyboard__InitializeGlTFModel_d__92(OVRVirtualKeyboard__InitializeGlTFModel_d__92 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7939 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7937 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -1952,132 +1952,132 @@ public:
                       put = __cordl_internal_set_virtualKeyboardTextures_)) ::System::Collections::Generic::Dictionary_2<uint64_t, ::GlobalNamespace::OVRVirtualKeyboard_VirtualKeyboardTextureInfo>*
       virtualKeyboardTextures_;
 
-  /// @brief Method AnimationStateHandler, addr 0x6341478, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method AnimationStateHandler, addr 0x63286e4, size 0x17c, virtual false, abstract: false, final false
   inline void AnimationStateHandler(::by_ref<::GlobalNamespace::OVRPlugin_VirtualKeyboardModelAnimationState> state);
 
-  /// @brief Method AnimationStatesBufferProvider, addr 0x63413dc, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method AnimationStatesBufferProvider, addr 0x6328648, size 0x9c, virtual false, abstract: false, final false
   inline ::System::IntPtr AnimationStatesBufferProvider(int32_t bufferLength, int32_t count);
 
-  /// @brief Method ApplyHideFlags, addr 0x633fc04, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method ApplyHideFlags, addr 0x6326e70, size 0xd0, virtual false, abstract: false, final false
   static inline void ApplyHideFlags(::UnityEngine::Transform* t);
 
   /// [ContextMenu("Autofill Input Roots")]
-  /// @brief Method AutoPopulate, addr 0x6342184, size 0x42c, virtual false, abstract: false, final false
+  /// @brief Method AutoPopulate, addr 0x63293f0, size 0x42c, virtual false, abstract: false, final false
   inline void AutoPopulate();
 
-  /// @brief Method Awake, addr 0x633db5c, size 0x764, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x6324dc8, size 0x764, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method ChangeTextContext, addr 0x633fa68, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method ChangeTextContext, addr 0x6326cd4, size 0x114, virtual false, abstract: false, final false
   inline void ChangeTextContext(::StringW textContext);
 
-  /// @brief Method ChangeTextContextInternal, addr 0x633da8c, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method ChangeTextContextInternal, addr 0x6324cf8, size 0xd0, virtual false, abstract: false, final false
   inline void ChangeTextContextInternal(::StringW textContext);
 
-  /// @brief Method ComputeLocation, addr 0x633f060, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method ComputeLocation, addr 0x63262cc, size 0xac, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRPlugin_VirtualKeyboardLocationInfo ComputeLocation(::UnityEngine::Transform* transform);
 
-  /// @brief Method DestroyKeyboard, addr 0x633e8cc, size 0x244, virtual false, abstract: false, final false
+  /// @brief Method DestroyKeyboard, addr 0x6325b38, size 0x244, virtual false, abstract: false, final false
   inline void DestroyKeyboard();
 
-  /// @brief Method GetKeyboardSpace, addr 0x6341260, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method GetKeyboardSpace, addr 0x63284cc, size 0x17c, virtual false, abstract: false, final false
   inline uint64_t GetKeyboardSpace();
 
-  /// @brief Method HideKeyboard, addr 0x633ed8c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method HideKeyboard, addr 0x6325ff8, size 0x30, virtual false, abstract: false, final false
   inline void HideKeyboard();
 
   /// [IteratorStateMachine(typeof(OVRVirtualKeyboard::<InitializeGlTFModel>d__92))]
-  /// @brief Method InitializeGlTFModel, addr 0x633fba8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method InitializeGlTFModel, addr 0x6326e14, size 0x54, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* InitializeGlTFModel();
 
-  /// @brief Method LateUpdate, addr 0x6340cc8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method LateUpdate, addr 0x6327f34, size 0x18, virtual false, abstract: false, final false
   inline void LateUpdate();
 
-  /// @brief Method LoadRuntimeVirtualKeyboardMesh, addr 0x633fb7c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method LoadRuntimeVirtualKeyboardMesh, addr 0x6326de8, size 0x2c, virtual false, abstract: false, final false
   inline void LoadRuntimeVirtualKeyboardMesh();
 
-  /// @brief Method MaxElement, addr 0x634019c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method MaxElement, addr 0x6327408, size 0x14, virtual false, abstract: false, final false
   inline float_t MaxElement(::UnityEngine::Vector3 vec);
 
   static inline ::GlobalNamespace::OVRVirtualKeyboard* New_ctor();
 
-  /// @brief Method OnBackspace, addr 0x6341aa4, size 0x1a0, virtual false, abstract: false, final false
+  /// @brief Method OnBackspace, addr 0x6328d10, size 0x1a0, virtual false, abstract: false, final false
   inline void OnBackspace();
 
-  /// @brief Method OnCommitText, addr 0x63415f4, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method OnCommitText, addr 0x6328860, size 0x1b0, virtual false, abstract: false, final false
   inline void OnCommitText(::StringW text);
 
-  /// @brief Method OnDestroy, addr 0x633e2c8, size 0x604, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x6325534, size 0x604, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method OnDisable, addr 0x633ed1c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x6325f88, size 0x70, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x633eb10, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x6325d7c, size 0x4, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnEnter, addr 0x6341dc4, size 0x1f0, virtual false, abstract: false, final false
+  /// @brief Method OnEnter, addr 0x6329030, size 0x1f0, virtual false, abstract: false, final false
   inline void OnEnter();
 
-  /// @brief Method OnKeyboardHidden, addr 0x6342170, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method OnKeyboardHidden, addr 0x63293dc, size 0x14, virtual false, abstract: false, final false
   inline void OnKeyboardHidden();
 
-  /// @brief Method OnKeyboardShown, addr 0x634210c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method OnKeyboardShown, addr 0x6329378, size 0x18, virtual false, abstract: false, final false
   inline void OnKeyboardShown();
 
-  /// @brief Method OnTextHandlerChange, addr 0x6341aa0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnTextHandlerChange, addr 0x6328d0c, size 0x4, virtual false, abstract: false, final false
   inline void OnTextHandlerChange(::StringW textContext);
 
-  /// @brief Method PopulateCollision, addr 0x633fcd4, size 0x2b8, virtual false, abstract: false, final false
+  /// @brief Method PopulateCollision, addr 0x6326f40, size 0x2b8, virtual false, abstract: false, final false
   inline void PopulateCollision();
 
-  /// @brief Method Reset, addr 0x633edbc, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x6326028, size 0x88, virtual false, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method SendVirtualKeyboardDirectInput, addr 0x633f9a0, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method SendVirtualKeyboardDirectInput, addr 0x6326c0c, size 0xc8, virtual false, abstract: false, final false
   inline void SendVirtualKeyboardDirectInput(::UnityEngine::Vector3 position, ::GlobalNamespace::OVRVirtualKeyboard_InputSource source, bool isPressed,
                                              ::UnityEngine::Transform* interactorRootTransform);
 
-  /// @brief Method SendVirtualKeyboardInput, addr 0x633f758, size 0x248, virtual false, abstract: false, final false
+  /// @brief Method SendVirtualKeyboardInput, addr 0x63269c4, size 0x248, virtual false, abstract: false, final false
   inline void SendVirtualKeyboardInput(::GlobalNamespace::OVRPlugin_VirtualKeyboardInputSource inputSource, ::GlobalNamespace::OVRPose pose, bool isPressed,
                                        ::UnityEngine::Transform* interactorRootTransform);
 
-  /// @brief Method SendVirtualKeyboardRayInput, addr 0x633f3b8, size 0x3a0, virtual false, abstract: false, final false
+  /// @brief Method SendVirtualKeyboardRayInput, addr 0x6326624, size 0x3a0, virtual false, abstract: false, final false
   inline void SendVirtualKeyboardRayInput(::UnityEngine::Transform* inputTransform, ::GlobalNamespace::OVRVirtualKeyboard_InputSource source, bool isPressed, bool useRaycastMask);
 
-  /// @brief Method SetKeyboardVisibility, addr 0x633ff8c, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method SetKeyboardVisibility, addr 0x63271f8, size 0x124, virtual false, abstract: false, final false
   inline void SetKeyboardVisibility(bool visible);
 
-  /// @brief Method ShowKeyboard, addr 0x633eb14, size 0x208, virtual false, abstract: false, final false
+  /// @brief Method ShowKeyboard, addr 0x6325d80, size 0x208, virtual false, abstract: false, final false
   inline void ShowKeyboard();
 
-  /// @brief Method SyncKeyboardLocation, addr 0x633f10c, size 0x2ac, virtual false, abstract: false, final false
+  /// @brief Method SyncKeyboardLocation, addr 0x6326378, size 0x2ac, virtual false, abstract: false, final false
   inline void SyncKeyboardLocation();
 
-  /// @brief Method UnloadModel, addr 0x63400b0, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method UnloadModel, addr 0x632731c, size 0xec, virtual false, abstract: false, final false
   inline void UnloadModel();
 
-  /// @brief Method Update, addr 0x63401b0, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x632741c, size 0x98, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdateAnimationState, addr 0x6340734, size 0x594, virtual false, abstract: false, final false
+  /// @brief Method UpdateAnimationState, addr 0x63279a0, size 0x594, virtual false, abstract: false, final false
   inline void UpdateAnimationState();
 
-  /// @brief Method UpdateInputs, addr 0x6340248, size 0x4ec, virtual false, abstract: false, final false
+  /// @brief Method UpdateInputs, addr 0x63274b4, size 0x4ec, virtual false, abstract: false, final false
   inline void UpdateInputs();
 
-  /// @brief Method UpdateVisibleState, addr 0x6342124, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method UpdateVisibleState, addr 0x6329390, size 0x4c, virtual false, abstract: false, final false
   inline void UpdateVisibleState();
 
-  /// @brief Method UseSuggestedLocation, addr 0x633ee44, size 0x21c, virtual false, abstract: false, final false
+  /// @brief Method UseSuggestedLocation, addr 0x63260b0, size 0x21c, virtual false, abstract: false, final false
   inline void UseSuggestedLocation(::GlobalNamespace::OVRVirtualKeyboard_KeyboardPosition position);
 
   /// [CompilerGenerated]
-  /// @brief Method <InitializeGlTFModel>b__92_0, addr 0x63428a8, size 0x2dc, virtual false, abstract: false, final false
+  /// @brief Method <InitializeGlTFModel>b__92_0, addr 0x6329b14, size 0x2dc, virtual false, abstract: false, final false
   inline ::System::IO::MemoryStream* _InitializeGlTFModel_b__92_0();
 
   /// [CompilerGenerated]
-  /// @brief Method <InitializeGlTFModel>b__92_1, addr 0x6342b84, size 0x26c, virtual false, abstract: false, final false
+  /// @brief Method <InitializeGlTFModel>b__92_1, addr 0x6329df0, size 0x26c, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Texture2D> _InitializeGlTFModel_b__92_1(::StringW rawUri, ::UnityEngine::Material* mat);
 
   constexpr ::System::Action* const& __cordl_internal_get_Backspace() const;
@@ -2356,27 +2356,27 @@ public:
 
   constexpr void __cordl_internal_set_virtualKeyboardTextures_(::System::Collections::Generic::Dictionary_2<uint64_t, ::GlobalNamespace::OVRVirtualKeyboard_VirtualKeyboardTextureInfo>* value);
 
-  /// @brief Method .ctor, addr 0x63425b0, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x632981c, size 0x188, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_Backspace, addr 0x633cdf8, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_Backspace, addr 0x6324064, size 0xac, virtual false, abstract: false, final false
   inline void add_Backspace(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_CommitText, addr 0x633cc78, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_CommitText, addr 0x6323ee4, size 0xc0, virtual false, abstract: false, final false
   inline void add_CommitText(::System::Action_1<::StringW>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_Enter, addr 0x633cf50, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_Enter, addr 0x63241bc, size 0xac, virtual false, abstract: false, final false
   inline void add_Enter(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_KeyboardHidden, addr 0x633d200, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_KeyboardHidden, addr 0x632446c, size 0xac, virtual false, abstract: false, final false
   inline void add_KeyboardHidden(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_KeyboardShown, addr 0x633d0a8, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_KeyboardShown, addr 0x6324314, size 0xac, virtual false, abstract: false, final false
   inline void add_KeyboardShown(::System::Action* value);
 
   static inline ::StringW getStaticF__defaultAlphaBlendShaderName();
@@ -2386,33 +2386,33 @@ public:
   static inline ::UnityW<::GlobalNamespace::OVRVirtualKeyboard> getStaticF_singleton_();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Collider, addr 0x633d358, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Collider, addr 0x63245c4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Collider> get_Collider();
 
-  /// @brief Method get_TextCommitField, addr 0x633d368, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method get_TextCommitField, addr 0x63245d4, size 0xd0, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UI::InputField> get_TextCommitField();
 
-  /// @brief Method get_TextHandler, addr 0x633d710, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_TextHandler, addr 0x632497c, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRVirtualKeyboard_ITextHandler* get_TextHandler();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_Backspace, addr 0x633cea4, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_Backspace, addr 0x6324110, size 0xac, virtual false, abstract: false, final false
   inline void remove_Backspace(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_CommitText, addr 0x633cd38, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_CommitText, addr 0x6323fa4, size 0xc0, virtual false, abstract: false, final false
   inline void remove_CommitText(::System::Action_1<::StringW>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_Enter, addr 0x633cffc, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_Enter, addr 0x6324268, size 0xac, virtual false, abstract: false, final false
   inline void remove_Enter(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_KeyboardHidden, addr 0x633d2ac, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_KeyboardHidden, addr 0x6324518, size 0xac, virtual false, abstract: false, final false
   inline void remove_KeyboardHidden(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_KeyboardShown, addr 0x633d154, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_KeyboardShown, addr 0x63243c0, size 0xac, virtual false, abstract: false, final false
   inline void remove_KeyboardShown(::System::Action* value);
 
   static inline void setStaticF__defaultAlphaBlendShaderName(::StringW value);
@@ -2422,13 +2422,13 @@ public:
   static inline void setStaticF_singleton_(::UnityW<::GlobalNamespace::OVRVirtualKeyboard> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Collider, addr 0x633d360, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Collider, addr 0x63245cc, size 0x8, virtual false, abstract: false, final false
   inline void set_Collider(::UnityEngine::Collider* value);
 
-  /// @brief Method set_TextCommitField, addr 0x633d438, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method set_TextCommitField, addr 0x63246a4, size 0xe4, virtual false, abstract: false, final false
   inline void set_TextCommitField(::UnityEngine::UI::InputField* value);
 
-  /// @brief Method set_TextHandler, addr 0x633d718, size 0x374, virtual false, abstract: false, final false
+  /// @brief Method set_TextHandler, addr 0x6324984, size 0x374, virtual false, abstract: false, final false
   inline void set_TextHandler(::GlobalNamespace::OVRVirtualKeyboard_ITextHandler* value);
 
 protected:
@@ -2446,7 +2446,7 @@ public:
   OVRVirtualKeyboard(OVRVirtualKeyboard const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7940 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7938 };
 
   /// [CompilerGenerated]
   /// @brief Field CommitText, offset: 0x20, size: 0x8, def value: None

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Data/PrimaryKeyTypeConverter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/ComponentModel/zzzz__ReferenceConverter_def.hpp"
@@ -31,19 +31,19 @@ namespace System::Data {
 class CORDL_TYPE PrimaryKeyTypeConverter : public ::System::ComponentModel::ReferenceConverter {
 public:
   // Declarations
-  /// @brief Method CanConvertTo, addr 0x64a4510, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method CanConvertTo, addr 0x648b788, size 0x80, virtual true, abstract: false, final false
   inline bool CanConvertTo(::System::ComponentModel::ITypeDescriptorContext* context, ::System::Type* destinationType);
 
-  /// @brief Method ConvertTo, addr 0x64a4590, size 0x198, virtual true, abstract: false, final false
+  /// @brief Method ConvertTo, addr 0x648b808, size 0x198, virtual true, abstract: false, final false
   inline ::System::Object* ConvertTo(::System::ComponentModel::ITypeDescriptorContext* context, ::System::Globalization::CultureInfo* culture, ::System::Object* value,
                                      ::System::Type* destinationType);
 
-  /// @brief Method GetPropertiesSupported, addr 0x64a4508, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetPropertiesSupported, addr 0x648b780, size 0x8, virtual true, abstract: false, final false
   inline bool GetPropertiesSupported(::System::ComponentModel::ITypeDescriptorContext* context);
 
   static inline ::System::Data::PrimaryKeyTypeConverter* New_ctor();
 
-  /// @brief Method .ctor, addr 0x64a446c, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x648b6e4, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -61,7 +61,7 @@ public:
   PrimaryKeyTypeConverter(PrimaryKeyTypeConverter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14083 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14081 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

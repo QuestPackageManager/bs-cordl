@@ -25,7 +25,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator_Allocation::*)()>(
     &::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator_Allocation::get_valid)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x6e4141c;
+  constexpr static std::size_t addrs = 0x6e28694;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -60,7 +60,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::*)()>(
     &::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::get_freeElementsCount)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e45c44;
+  constexpr static std::size_t addrs = 0x6e2cebc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -74,7 +74,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::*)()>(
     &::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::get_freeBlocks)> {
   constexpr static std::size_t size = 0x64;
-  constexpr static std::size_t addrs = 0x6e45c4c;
+  constexpr static std::size_t addrs = 0x6e2cec4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -88,7 +88,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::*)()>(
     &::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::get_capacity)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e45cb0;
+  constexpr static std::size_t addrs = 0x6e2cf28;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -102,7 +102,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::*)()>(
     &::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::get_allocatedSize)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6e45cb8;
+  constexpr static std::size_t addrs = 0x6e2cf30;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -116,7 +116,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::*)(int32_t)>(
     &::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::Initialize)> {
   constexpr static std::size_t size = 0x1d4;
-  constexpr static std::size_t addrs = 0x6e40e0c;
+  constexpr static std::size_t addrs = 0x6e28084;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -130,7 +130,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::*)(int32_t, int32_t)>(
     &::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::CalculateGeometricGrowthCapacity)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x6e45cc4;
+  constexpr static std::size_t addrs = 0x6e2cf3c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator>(),
@@ -144,7 +144,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::*)(int32_t, int32_t)>(
     &::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::Grow)> {
   constexpr static std::size_t size = 0x100;
-  constexpr static std::size_t addrs = 0x6e45cec;
+  constexpr static std::size_t addrs = 0x6e2cf64;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -159,7 +159,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::*)(int32_t, int32_t, ::by_ref<int32_t>)>(
     &::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::GetExpectedGrowthToFitAllocation)> {
   constexpr static std::size_t size = 0x15c;
-  constexpr static std::size_t addrs = 0x6e45fbc;
+  constexpr static std::size_t addrs = 0x6e2d234;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -174,7 +174,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator_Allocation (::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::*)(
     int32_t, ::by_ref<int32_t>, ::by_ref<int32_t>)>(&::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::GrowAndAllocate)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x6e46118;
+  constexpr static std::size_t addrs = 0x6e2d390;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -189,7 +189,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator_Allocation (::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::*)(
     int32_t, int32_t, ::by_ref<int32_t>, ::by_ref<int32_t>)>(&::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::GrowAndAllocate)> {
   constexpr static std::size_t size = 0x1a8;
-  constexpr static std::size_t addrs = 0x6e423b8;
+  constexpr static std::size_t addrs = 0x6e29630;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -205,7 +205,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::*)()>(
     &::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::Dispose)> {
   constexpr static std::size_t size = 0xcc;
-  constexpr static std::size_t addrs = 0x6e41150;
+  constexpr static std::size_t addrs = 0x6e283c8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator>(), { "Dispose", {}, {} })));
@@ -218,7 +218,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator_Allocation (::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::*)(
     int32_t)>(&::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::Allocate)> {
   constexpr static std::size_t size = 0x404;
-  constexpr static std::size_t addrs = 0x6e41f8c;
+  constexpr static std::size_t addrs = 0x6e29204;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -232,7 +232,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::*)(int32_t)>(
     &::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::MergeBlockFrontBack)> {
   constexpr static std::size_t size = 0x1d0;
-  constexpr static std::size_t addrs = 0x6e45dec;
+  constexpr static std::size_t addrs = 0x6e2d064;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -246,7 +246,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::*)(
     ::by_ref<::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator_Allocation const>)>(&::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::FreeAllocation)> {
   constexpr static std::size_t size = 0x16c;
-  constexpr static std::size_t addrs = 0x6e4142c;
+  constexpr static std::size_t addrs = 0x6e286a4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -262,7 +262,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::ArrayW<::UnityEngine::R
     ::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::*)(::by_ref<::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator_Allocation const>, int32_t)>(
     &::UnityEngine::Rendering::UnifiedRayTracing::BlockAllocator::SplitAllocation)> {
   constexpr static std::size_t size = 0x318;
-  constexpr static std::size_t addrs = 0x6e46138;
+  constexpr static std::size_t addrs = 0x6e2d3b0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(

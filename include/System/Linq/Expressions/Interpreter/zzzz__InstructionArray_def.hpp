@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/Interpreter/InstructionArray.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/Interpreter/zzzz__Instruction_def.hpp"
 #include "System/Linq/Expressions/Interpreter/zzzz__RuntimeLabel_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(InstructionArray)
@@ -54,7 +54,7 @@ public:
   // Declarations
   using DebugView = ::System::Linq::Expressions::Interpreter::InstructionArray_DebugView;
 
-  /// @brief Method .ctor, addr 0x63f0f80, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63d81f8, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(int32_t maxStackDepth, int32_t maxContinuationDepth, ::ArrayW<::System::Linq::Expressions::Interpreter::Instruction*> instructions, ::ArrayW<::System::Object*> objects,
                     ::ArrayW<::System::Linq::Expressions::Interpreter::RuntimeLabel> labels,
                     ::System::Collections::Generic::List_1<::System::Collections::Generic::KeyValuePair_2<int32_t, ::System::Object*>>* debugCookies);
@@ -73,7 +73,7 @@ public:
                              ::System::Collections::Generic::List_1<::System::Collections::Generic::KeyValuePair_2<int32_t, ::System::Object*>>* DebugCookies) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16950 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16948 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x28 };
@@ -124,13 +124,13 @@ public:
   /// @brief Field _array, offset 0x10, size 0x28
   __declspec(property(get = __cordl_internal_get__array, put = __cordl_internal_set__array)) ::System::Linq::Expressions::Interpreter::InstructionArray _array;
 
-  /// @brief Method GetInstructionViews, addr 0x63f1038, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method GetInstructionViews, addr 0x63d82b0, size 0xa0, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Linq::Expressions::Interpreter::DebugView_InstructionList_InstructionView> GetInstructionViews(bool includeDebugCookies);
 
   static inline ::System::Linq::Expressions::Interpreter::InstructionArray_DebugView* New_ctor(::System::Linq::Expressions::Interpreter::InstructionArray array);
 
   /// [CompilerGenerated]
-  /// @brief Method <GetInstructionViews>b__4_0, addr 0x63f16d8, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method <GetInstructionViews>b__4_0, addr 0x63d8950, size 0x34, virtual false, abstract: false, final false
   inline int32_t _GetInstructionViews_b__4_0(int32_t index);
 
   constexpr ::System::Linq::Expressions::Interpreter::InstructionArray const& __cordl_internal_get__array() const;
@@ -139,7 +139,7 @@ public:
 
   constexpr void __cordl_internal_set__array(::System::Linq::Expressions::Interpreter::InstructionArray value);
 
-  /// @brief Method .ctor, addr 0x63f0f90, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63d8208, size 0xa8, virtual false, abstract: false, final false
   inline void _ctor(::System::Linq::Expressions::Interpreter::InstructionArray array);
 
 protected:
@@ -157,7 +157,7 @@ public:
   InstructionArray_DebugView(InstructionArray_DebugView const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16949 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16947 };
 
   /// @brief Field _array, offset: 0x10, size: 0x28, def value: None
   ::System::Linq::Expressions::Interpreter::InstructionArray ____array;

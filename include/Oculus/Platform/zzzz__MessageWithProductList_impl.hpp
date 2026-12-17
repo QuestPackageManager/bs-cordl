@@ -9,7 +9,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Oculus::Platform::MessageWithProductList::*)(::System::IntPtr)>(&::Oculus::Platform::MessageWithProductList::_ctor)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x622e5f8;
+  constexpr static std::size_t addrs = 0x6215864;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -23,7 +23,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::Oculus::Platform::Models::ProductList* (::Oculus::Platform::MessageWithProductList::*)()>(
     &::Oculus::Platform::MessageWithProductList::GetProductList)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x62331a0;
+  constexpr static std::size_t addrs = 0x621a40c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -37,7 +37,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::Oculus::Platform::Models::ProductList* (::Oculus::Platform::MessageWithProductList::*)(::System::IntPtr)>(
     &::Oculus::Platform::MessageWithProductList::GetDataFromMessage)> {
   constexpr static std::size_t size = 0x9c;
-  constexpr static std::size_t addrs = 0x62331e4;
+  constexpr static std::size_t addrs = 0x621a450;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

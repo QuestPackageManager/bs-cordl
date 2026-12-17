@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Main/GraphQL/Queries/FeatureFlagsEnabled.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "OculusStudios/GraphQL/Client/zzzz__GraphQLQueryOperation_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(FeatureFlagsEnabled)
 namespace System::Collections::Generic {
@@ -27,22 +27,22 @@ public:
   /// @brief [Nullable(new[] { 1, 2 })]
   __declspec(property(get = get_Features, put = set_Features)) ::System::Collections::Generic::List_1<::StringW>* Features;
 
-  /// @brief Method GetPersistedQueryID, addr 0x3534de0, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method GetPersistedQueryID, addr 0x35285e8, size 0x14, virtual true, abstract: false, final false
   inline uint64_t GetPersistedQueryID();
 
   /// [NullableContext(1)]
-  /// @brief Method GetVariableNames, addr 0x3534ba4, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method GetVariableNames, addr 0x35283ac, size 0xfc, virtual true, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::StringW>* GetVariableNames();
 
   static inline ::Main::GraphQL::Queries::FeatureFlagsEnabled* New_ctor();
 
-  /// @brief Method .ctor, addr 0x3534df4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35285fc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Features, addr 0x3534d20, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method get_Features, addr 0x3528528, size 0xc0, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::StringW>* get_Features();
 
-  /// @brief Method set_Features, addr 0x3534ca0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method set_Features, addr 0x35284a8, size 0x80, virtual false, abstract: false, final false
   inline void set_Features(/* [Nullable(new[] { 1, 2 })] */ ::System::Collections::Generic::List_1<::StringW>* value);
 
 protected:
@@ -60,7 +60,7 @@ public:
   FeatureFlagsEnabled(FeatureFlagsEnabled const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23809 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23725 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

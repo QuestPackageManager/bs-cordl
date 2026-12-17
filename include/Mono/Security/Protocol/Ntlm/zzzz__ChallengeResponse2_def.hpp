@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Mono/Security/Protocol/Ntlm/ChallengeResponse2.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ChallengeResponse2)
 namespace Mono::Security::Protocol::Ntlm {
@@ -34,32 +34,32 @@ public:
   /// @brief Field nullEncMagic, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_nullEncMagic, put = setStaticF_nullEncMagic)) ::ArrayW<uint8_t> nullEncMagic;
 
-  /// @brief Method Compute, addr 0x5ef098c, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method Compute, addr 0x5ed7bf8, size 0x1e4, virtual false, abstract: false, final false
   static inline void Compute(::Mono::Security::Protocol::Ntlm::Type2Message* type2, ::Mono::Security::Protocol::Ntlm::NtlmAuthLevel level, ::StringW username, ::StringW password, ::StringW domain,
                              ::by_ref<::ArrayW<uint8_t>> lm, ::by_ref<::ArrayW<uint8_t>> ntlm);
 
-  /// @brief Method Compute_LM, addr 0x5eef964, size 0x338, virtual false, abstract: false, final false
+  /// @brief Method Compute_LM, addr 0x5ed6bd0, size 0x338, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> Compute_LM(::StringW password, ::ArrayW<uint8_t> challenge);
 
-  /// @brief Method Compute_NTLM, addr 0x5ef021c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method Compute_NTLM, addr 0x5ed7488, size 0x70, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> Compute_NTLM(::StringW password, ::ArrayW<uint8_t> challenge);
 
-  /// @brief Method Compute_NTLM_Password, addr 0x5ef0114, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method Compute_NTLM_Password, addr 0x5ed7380, size 0x108, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> Compute_NTLM_Password(::StringW password);
 
-  /// @brief Method Compute_NTLMv2, addr 0x5ef0458, size 0x444, virtual false, abstract: false, final false
+  /// @brief Method Compute_NTLMv2, addr 0x5ed76c4, size 0x444, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> Compute_NTLMv2(::Mono::Security::Protocol::Ntlm::Type2Message* type2, ::StringW username, ::StringW password, ::StringW domain);
 
-  /// @brief Method Compute_NTLMv2_Session, addr 0x5ef028c, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method Compute_NTLMv2_Session, addr 0x5ed74f8, size 0x1cc, virtual false, abstract: false, final false
   static inline void Compute_NTLMv2_Session(::StringW password, ::ArrayW<uint8_t> challenge, ::by_ref<::ArrayW<uint8_t>> lm, ::by_ref<::ArrayW<uint8_t>> ntlm);
 
-  /// @brief Method GetResponse, addr 0x5eefe10, size 0x304, virtual false, abstract: false, final false
+  /// @brief Method GetResponse, addr 0x5ed707c, size 0x304, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> GetResponse(::ArrayW<uint8_t> challenge, ::ArrayW<uint8_t> pwd);
 
-  /// @brief Method PasswordToKey, addr 0x5eefc9c, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method PasswordToKey, addr 0x5ed6f08, size 0x174, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> PasswordToKey(::StringW password, int32_t position);
 
-  /// @brief Method PrepareDESKey, addr 0x5ef0b70, size 0x1fc, virtual false, abstract: false, final false
+  /// @brief Method PrepareDESKey, addr 0x5ed7ddc, size 0x1fc, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> PrepareDESKey(::ArrayW<uint8_t> key56bits, int32_t position);
 
   static inline ::ArrayW<uint8_t> getStaticF_magic();
@@ -85,7 +85,7 @@ public:
   ChallengeResponse2(ChallengeResponse2 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20031 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20029 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

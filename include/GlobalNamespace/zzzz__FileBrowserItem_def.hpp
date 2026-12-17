@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/FileBrowserItem.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(FileBrowserItem)
 // Forward declare root types
 namespace GlobalNamespace {
@@ -55,31 +55,31 @@ public:
 
   constexpr void __cordl_internal_set__isDirectory_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x39b9bbc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39a43d4, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW displayName, ::StringW fullPath, bool isDirectory);
 
   /// [CompilerGenerated]
-  /// @brief Method get_displayName, addr 0x39bc378, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_displayName, addr 0x39a6b90, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_displayName();
 
   /// [CompilerGenerated]
-  /// @brief Method get_fullPath, addr 0x39bc388, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_fullPath, addr 0x39a6ba0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_fullPath();
 
   /// [CompilerGenerated]
-  /// @brief Method get_isDirectory, addr 0x39bc398, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isDirectory, addr 0x39a6bb0, size 0x8, virtual false, abstract: false, final false
   inline bool get_isDirectory();
 
   /// [CompilerGenerated]
-  /// @brief Method set_displayName, addr 0x39bc380, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_displayName, addr 0x39a6b98, size 0x8, virtual false, abstract: false, final false
   inline void set_displayName(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_fullPath, addr 0x39bc390, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_fullPath, addr 0x39a6ba8, size 0x8, virtual false, abstract: false, final false
   inline void set_fullPath(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_isDirectory, addr 0x39bc3a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isDirectory, addr 0x39a6bb8, size 0x8, virtual false, abstract: false, final false
   inline void set_isDirectory(bool value);
 
 protected:
@@ -97,7 +97,7 @@ public:
   FileBrowserItem(FileBrowserItem const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14316 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14314 };
 
   /// [CompilerGenerated]
   /// @brief Field <displayName>k__BackingField, offset: 0x10, size: 0x8, def value: None

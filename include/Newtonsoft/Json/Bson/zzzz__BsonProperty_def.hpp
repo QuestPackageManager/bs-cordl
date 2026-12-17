@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Bson/BsonProperty.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -49,23 +49,23 @@ public:
 
   constexpr void __cordl_internal_set__Value_k__BackingField(::Newtonsoft::Json::Bson::BsonToken* value);
 
-  /// @brief Method .ctor, addr 0x6204dbc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61ec028, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Name, addr 0x620520c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x61ec478, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Bson::BsonString* get_Name();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Value, addr 0x620521c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x61ec488, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Bson::BsonToken* get_Value();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Name, addr 0x6205214, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Name, addr 0x61ec480, size 0x8, virtual false, abstract: false, final false
   inline void set_Name(::Newtonsoft::Json::Bson::BsonString* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Value, addr 0x6205224, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Value, addr 0x61ec490, size 0x8, virtual false, abstract: false, final false
   inline void set_Value(::Newtonsoft::Json::Bson::BsonToken* value);
 
 protected:
@@ -83,7 +83,7 @@ public:
   BsonProperty(BsonProperty const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13951 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13949 };
 
   /// [CompilerGenerated]
   /// @brief Field <Name>k__BackingField, offset: 0x10, size: 0x8, def value: None

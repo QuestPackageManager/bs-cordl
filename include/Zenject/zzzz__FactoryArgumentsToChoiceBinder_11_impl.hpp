@@ -28,7 +28,7 @@ Zenject::FactoryArgumentsToChoiceBinder_11<TParam1, TParam2, TParam3, TParam4, T
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::Zenject::FactoryArgumentsToChoiceBinder_11<TParam1, TParam2, TParam3, TParam4, TParam5, TParam6, TParam7, TParam8, TParam9, TParam10, TContract>*>(),
                           { "WithFactoryArguments", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::FactoryToChoiceBinder_11<TParam1, TParam2, TParam3, TParam4, TParam5, TParam6, TParam7, TParam8, TParam9, TParam10, TContract>*>(
       this, ___internal_method, param);
 }
@@ -43,7 +43,7 @@ Zenject::FactoryArgumentsToChoiceBinder_11<TParam1, TParam2, TParam3, TParam4, T
                    (::i2c::find_method(
                        ::i2c::class_of<::Zenject::FactoryArgumentsToChoiceBinder_11<TParam1, TParam2, TParam3, TParam4, TParam5, TParam6, TParam7, TParam8, TParam9, TParam10, TContract>*>(),
                        { "WithFactoryArguments", { ::i2c::class_of<TFactoryParam1>(), ::i2c::class_of<TFactoryParam2>() }, { ::i2c::type_of<TFactoryParam1>(), ::i2c::type_of<TFactoryParam2>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TFactoryParam1>(), ::i2c::class_of<TFactoryParam2>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TFactoryParam1>(), ::i2c::class_of<TFactoryParam2>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::FactoryToChoiceBinder_11<TParam1, TParam2, TParam3, TParam4, TParam5, TParam6, TParam7, TParam8, TParam9, TParam10, TContract>*>(
       this, ___internal_method, param1, param2);
 }
@@ -61,7 +61,7 @@ Zenject::FactoryArgumentsToChoiceBinder_11<TParam1, TParam2, TParam3, TParam4, T
                             { ::i2c::class_of<TFactoryParam1>(), ::i2c::class_of<TFactoryParam2>(), ::i2c::class_of<TFactoryParam3>() },
                             { ::i2c::type_of<TFactoryParam1>(), ::i2c::type_of<TFactoryParam2>(), ::i2c::type_of<TFactoryParam3>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TFactoryParam1>(), ::i2c::class_of<TFactoryParam2>(), ::i2c::class_of<TFactoryParam3>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TFactoryParam1>(), ::i2c::class_of<TFactoryParam2>(), ::i2c::class_of<TFactoryParam3>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::FactoryToChoiceBinder_11<TParam1, TParam2, TParam3, TParam4, TParam5, TParam6, TParam7, TParam8, TParam9, TParam10, TContract>*>(
       this, ___internal_method, param1, param2, param3);
 }
@@ -79,8 +79,8 @@ Zenject::FactoryArgumentsToChoiceBinder_11<TParam1, TParam2, TParam3, TParam4, T
                           { "WithFactoryArguments",
                             { ::i2c::class_of<TFactoryParam1>(), ::i2c::class_of<TFactoryParam2>(), ::i2c::class_of<TFactoryParam3>(), ::i2c::class_of<TFactoryParam4>() },
                             { ::i2c::type_of<TFactoryParam1>(), ::i2c::type_of<TFactoryParam2>(), ::i2c::type_of<TFactoryParam3>(), ::i2c::type_of<TFactoryParam4>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TFactoryParam1>(), ::i2c::class_of<TFactoryParam2>(),
-                                                                                                                     ::i2c::class_of<TFactoryParam3>(), ::i2c::class_of<TFactoryParam4>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TFactoryParam1>(), ::i2c::class_of<TFactoryParam2>(), ::i2c::class_of<TFactoryParam3>(), ::i2c::class_of<TFactoryParam4>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::FactoryToChoiceBinder_11<TParam1, TParam2, TParam3, TParam4, TParam5, TParam6, TParam7, TParam8, TParam9, TParam10, TContract>*>(
       this, ___internal_method, param1, param2, param3, param4);
 }
@@ -98,8 +98,8 @@ Zenject::FactoryArgumentsToChoiceBinder_11<TParam1, TParam2, TParam3, TParam4, T
             { ::i2c::class_of<TFactoryParam1>(), ::i2c::class_of<TFactoryParam2>(), ::i2c::class_of<TFactoryParam3>(), ::i2c::class_of<TFactoryParam4>(), ::i2c::class_of<TFactoryParam5>() },
             { ::i2c::type_of<TFactoryParam1>(), ::i2c::type_of<TFactoryParam2>(), ::i2c::type_of<TFactoryParam3>(), ::i2c::type_of<TFactoryParam4>(), ::i2c::type_of<TFactoryParam5>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TFactoryParam1>(), ::i2c::class_of<TFactoryParam2>(), ::i2c::class_of<TFactoryParam3>(),
-                                                                                       ::i2c::class_of<TFactoryParam4>(), ::i2c::class_of<TFactoryParam5>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TFactoryParam1>(), ::i2c::class_of<TFactoryParam2>(), ::i2c::class_of<TFactoryParam3>(),
+                                                                                      ::i2c::class_of<TFactoryParam4>(), ::i2c::class_of<TFactoryParam5>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::FactoryToChoiceBinder_11<TParam1, TParam2, TParam3, TParam4, TParam5, TParam6, TParam7, TParam8, TParam9, TParam10, TContract>*>(
       this, ___internal_method, param1, param2, param3, param4, param5);
 }
@@ -118,8 +118,8 @@ Zenject::FactoryArgumentsToChoiceBinder_11<TParam1, TParam2, TParam3, TParam4, T
                             { ::i2c::type_of<TFactoryParam1>(), ::i2c::type_of<TFactoryParam2>(), ::i2c::type_of<TFactoryParam3>(), ::i2c::type_of<TFactoryParam4>(), ::i2c::type_of<TFactoryParam5>(),
                               ::i2c::type_of<TFactoryParam6>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TFactoryParam1>(), ::i2c::class_of<TFactoryParam2>(), ::i2c::class_of<TFactoryParam3>(),
-                                                                                       ::i2c::class_of<TFactoryParam4>(), ::i2c::class_of<TFactoryParam5>(), ::i2c::class_of<TFactoryParam6>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TFactoryParam1>(), ::i2c::class_of<TFactoryParam2>(), ::i2c::class_of<TFactoryParam3>(),
+                                                                                      ::i2c::class_of<TFactoryParam4>(), ::i2c::class_of<TFactoryParam5>(), ::i2c::class_of<TFactoryParam6>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::FactoryToChoiceBinder_11<TParam1, TParam2, TParam3, TParam4, TParam5, TParam6, TParam7, TParam8, TParam9, TParam10, TContract>*>(
       this, ___internal_method, param1, param2, param3, param4, param5, param6);
 }

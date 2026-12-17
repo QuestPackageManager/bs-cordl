@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Destinations/GameplayEnvironmentOverride.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(GameplayEnvironmentOverride)
 // Forward declare root types
 namespace BeatSaber::Destinations {
@@ -57,16 +57,16 @@ public:
 
   constexpr void __cordl_internal_set_overrideLightshowColors(bool value);
 
-  /// @brief Method .ctor, addr 0x352aa44, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x351e24c, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x352aa60, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x351e268, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW environment, ::StringW colorScheme, bool overrideLightshowColors);
 
-  /// @brief Method get_overrideColorScheme, addr 0x352aa24, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_overrideColorScheme, addr 0x351e22c, size 0x20, virtual false, abstract: false, final false
   inline bool get_overrideColorScheme();
 
-  /// @brief Method get_overrideEnvironment, addr 0x352aa04, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_overrideEnvironment, addr 0x351e20c, size 0x20, virtual false, abstract: false, final false
   inline bool get_overrideEnvironment();
 
 protected:
@@ -84,7 +84,7 @@ public:
   GameplayEnvironmentOverride(GameplayEnvironmentOverride const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23921 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23837 };
 
   /// @brief Field environment, offset: 0x10, size: 0x8, def value: None
   ::StringW ___environment;

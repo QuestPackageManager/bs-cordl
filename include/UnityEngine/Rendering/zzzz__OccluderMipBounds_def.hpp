@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/OccluderMipBounds.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Vector2Int_def.hpp"
@@ -29,7 +29,7 @@ public:
   constexpr OccluderMipBounds(::UnityEngine::Vector2Int offset, ::UnityEngine::Vector2Int size) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18312 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18310 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

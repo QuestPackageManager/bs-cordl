@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/MeshOperations/ConnectFaceRebuildData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -47,7 +47,7 @@ public:
 
   constexpr void __cordl_internal_set_newVertexIndexes(::System::Collections::Generic::List_1<int32_t>* value);
 
-  /// @brief Method .ctor, addr 0x6b70f10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6b58188, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::ProBuilder::FaceRebuildData* faceRebuildData, ::System::Collections::Generic::List_1<int32_t>* newVertexIndexes);
 
 protected:
@@ -65,7 +65,7 @@ public:
   ConnectFaceRebuildData(ConnectFaceRebuildData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17426 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17424 };
 
   /// @brief Field faceRebuildData, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::ProBuilder::FaceRebuildData* ___faceRebuildData;

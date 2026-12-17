@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/RecordingToolSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__RecordingSettings_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(RecordingToolSettings)
 namespace GlobalNamespace {
 class RecordingSettings;
@@ -35,7 +35,7 @@ public:
 
   constexpr void __cordl_internal_set_recordingSettings(::ArrayW<::GlobalNamespace::RecordingSettings*> value);
 
-  /// @brief Method .ctor, addr 0x5d5162c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d38eec, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<::GlobalNamespace::RecordingSettings*> recordingSettings);
 
 protected:

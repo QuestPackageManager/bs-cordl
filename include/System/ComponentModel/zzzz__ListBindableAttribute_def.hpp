@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/ComponentModel/ListBindableAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
@@ -41,13 +41,13 @@ public:
   /// @brief Field _isDefault, offset 0x10, size 0x1
   __declspec(property(get = __cordl_internal_get__isDefault, put = __cordl_internal_set__isDefault)) bool _isDefault;
 
-  /// @brief Method Equals, addr 0x68280cc, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x680f344, size 0x98, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetHashCode, addr 0x6828164, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x680f3dc, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method IsDefaultAttribute, addr 0x682816c, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method IsDefaultAttribute, addr 0x680f3e4, size 0x88, virtual true, abstract: false, final false
   inline bool IsDefaultAttribute();
 
   static inline ::System::ComponentModel::ListBindableAttribute* New_ctor(bool listBindable);
@@ -64,7 +64,7 @@ public:
 
   constexpr void __cordl_internal_set__isDefault(bool value);
 
-  /// @brief Method .ctor, addr 0x68280bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x680f334, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(bool listBindable);
 
   static inline ::System::ComponentModel::ListBindableAttribute* getStaticF_Default();
@@ -74,7 +74,7 @@ public:
   static inline ::System::ComponentModel::ListBindableAttribute* getStaticF_Yes();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ListBindable, addr 0x68280c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ListBindable, addr 0x680f33c, size 0x8, virtual false, abstract: false, final false
   inline bool get_ListBindable();
 
   static inline void setStaticF_Default(::System::ComponentModel::ListBindableAttribute* value);
@@ -98,7 +98,7 @@ public:
   ListBindableAttribute(ListBindableAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12219 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12217 };
 
   /// @brief Field _isDefault, offset: 0x10, size: 0x1, def value: None
   bool ____isDefault;

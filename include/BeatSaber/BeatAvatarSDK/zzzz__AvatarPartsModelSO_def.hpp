@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/BeatAvatarSDK/AvatarPartsModelSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatSaber/BeatAvatarSDK/zzzz__AvatarMeshPartSO_def.hpp"
 #include "BeatSaber/BeatAvatarSDK/zzzz__AvatarSpritePartSO_def.hpp"
 #include "GlobalNamespace/zzzz__PersistentScriptableObject_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(AvatarPartsModelSO)
 namespace BeatSaber::BeatAvatarSDK {
 class AvatarMeshPartSO;
@@ -107,28 +107,28 @@ public:
 
   constexpr void __cordl_internal_set__mouths(::ArrayW<::UnityW<::BeatSaber::BeatAvatarSDK::AvatarSpritePartSO>> value);
 
-  /// @brief Method .ctor, addr 0x3525b20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3519328, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Clothes, addr 0x3525b18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Clothes, addr 0x3519320, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::BeatSaber::BeatAvatarSDK::AvatarMeshPartSO>> get_Clothes();
 
-  /// @brief Method get_Eyes, addr 0x3525af0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Eyes, addr 0x35192f8, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::BeatSaber::BeatAvatarSDK::AvatarSpritePartSO>> get_Eyes();
 
-  /// @brief Method get_FacialHair, addr 0x3525b08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FacialHair, addr 0x3519310, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::BeatSaber::BeatAvatarSDK::AvatarMeshPartSO>> get_FacialHair();
 
-  /// @brief Method get_Glasses, addr 0x3525b00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Glasses, addr 0x3519308, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::BeatSaber::BeatAvatarSDK::AvatarMeshPartSO>> get_Glasses();
 
-  /// @brief Method get_Hands, addr 0x3525b10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Hands, addr 0x3519318, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::BeatSaber::BeatAvatarSDK::AvatarMeshPartSO>> get_Hands();
 
-  /// @brief Method get_Mouths, addr 0x3525af8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Mouths, addr 0x3519300, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::BeatSaber::BeatAvatarSDK::AvatarSpritePartSO>> get_Mouths();
 
-  /// @brief Method get_headTops, addr 0x3525ae8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_headTops, addr 0x35192f0, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::BeatSaber::BeatAvatarSDK::AvatarMeshPartSO>> get_headTops();
 
 protected:
@@ -146,7 +146,7 @@ public:
   AvatarPartsModelSO(AvatarPartsModelSO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23159 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23075 };
 
   /// [SerializeField]
   /// @brief Field _headTops, offset: 0x18, size: 0x8, def value: None

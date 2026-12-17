@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/VisibleLight.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__VisibleLightFlags_def.hpp"
@@ -61,31 +61,31 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::Rendering::VisibleLight>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::Rendering::VisibleLight>*();
 
-  /// @brief Method Equals, addr 0x6fc5018, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6fac29c, size 0x94, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x6fc4c3c, size 0x3dc, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6fabec0, size 0x3dc, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::Rendering::VisibleLight other);
 
-  /// @brief Method GetHashCode, addr 0x6fc50ac, size 0x22c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6fac330, size 0x22c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method get_finalColor, addr 0x6fc4c04, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_finalColor, addr 0x6fabe88, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_finalColor();
 
-  /// @brief Method get_light, addr 0x6fc4b68, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method get_light, addr 0x6fabdec, size 0x94, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Light> get_light();
 
-  /// @brief Method get_lightType, addr 0x6fc4bfc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lightType, addr 0x6fabe80, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::LightType get_lightType();
 
-  /// @brief Method get_localToWorldMatrix, addr 0x6fc4c10, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_localToWorldMatrix, addr 0x6fabe94, size 0x1c, virtual false, abstract: false, final false
   inline ::UnityEngine::Matrix4x4 get_localToWorldMatrix();
 
-  /// @brief Method get_range, addr 0x6fc4c2c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_range, addr 0x6fabeb0, size 0x8, virtual false, abstract: false, final false
   inline float_t get_range();
 
-  /// @brief Method get_spotAngle, addr 0x6fc4c34, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_spotAngle, addr 0x6fabeb8, size 0x8, virtual false, abstract: false, final false
   inline float_t get_spotAngle();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::Rendering::VisibleLight>"
@@ -105,7 +105,7 @@ public:
                          float_t m_SpotAngle, float_t m_InnerSpotAngle, ::UnityEngine::Vector2 m_AreaSize, int32_t m_InstanceId, ::UnityEngine::Rendering::VisibleLightFlags m_Flags) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10457 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10455 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x80 };

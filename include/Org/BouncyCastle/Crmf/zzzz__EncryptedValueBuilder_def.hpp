@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crmf/EncryptedValueBuilder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(EncryptedValueBuilder)
 namespace Org::BouncyCastle::Asn1::Crmf {
@@ -48,16 +48,16 @@ public:
   /// @brief Field wrapper, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_wrapper, put = __cordl_internal_set_wrapper)) ::Org::BouncyCastle::Crypto::IKeyWrapper* wrapper;
 
-  /// @brief Method Build, addr 0x398ae5c, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method Build, addr 0x3975674, size 0x140, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Crmf::EncryptedValue* Build(::Org::BouncyCastle::X509::X509Certificate* holder);
 
-  /// @brief Method Build, addr 0x398af9c, size 0x5b0, virtual false, abstract: false, final false
+  /// @brief Method Build, addr 0x39757b4, size 0x5b0, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Crmf::EncryptedValue* Build(::Org::BouncyCastle::Asn1::Pkcs::PrivateKeyInfo* privateKeyInfo);
 
-  /// @brief Method Build, addr 0x398a618, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method Build, addr 0x3974e30, size 0x30, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Crmf::EncryptedValue* Build(::ArrayW<char16_t> revocationPassphrase);
 
-  /// @brief Method EncryptData, addr 0x398a70c, size 0x750, virtual false, abstract: false, final false
+  /// @brief Method EncryptData, addr 0x3974f24, size 0x750, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Crmf::EncryptedValue* EncryptData(::ArrayW<uint8_t> data);
 
   static inline ::Org::BouncyCastle::Crmf::EncryptedValueBuilder* New_ctor(::Org::BouncyCastle::Crypto::IKeyWrapper* wrapper, ::Org::BouncyCastle::Crypto::ICipherBuilderWithKey* encryptor);
@@ -65,7 +65,7 @@ public:
   static inline ::Org::BouncyCastle::Crmf::EncryptedValueBuilder* New_ctor(::Org::BouncyCastle::Crypto::IKeyWrapper* wrapper, ::Org::BouncyCastle::Crypto::ICipherBuilderWithKey* encryptor,
                                                                            ::Org::BouncyCastle::Crmf::IEncryptedValuePadder* padder);
 
-  /// @brief Method PadData, addr 0x398a648, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method PadData, addr 0x3974e60, size 0xc4, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> PadData(::ArrayW<uint8_t> data);
 
   constexpr ::Org::BouncyCastle::Crypto::ICipherBuilderWithKey* const& __cordl_internal_get_encryptor() const;
@@ -86,10 +86,10 @@ public:
 
   constexpr void __cordl_internal_set_wrapper(::Org::BouncyCastle::Crypto::IKeyWrapper* value);
 
-  /// @brief Method .ctor, addr 0x398a600, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3974e18, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::IKeyWrapper* wrapper, ::Org::BouncyCastle::Crypto::ICipherBuilderWithKey* encryptor);
 
-  /// @brief Method .ctor, addr 0x398a60c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3974e24, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::IKeyWrapper* wrapper, ::Org::BouncyCastle::Crypto::ICipherBuilderWithKey* encryptor, ::Org::BouncyCastle::Crmf::IEncryptedValuePadder* padder);
 
 protected:

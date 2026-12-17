@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/Utils/ConsoleLogsCache.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__LogType_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ConsoleLogsCache)
 namespace Meta::XR::ImmersiveDebugger::Utils {
 class ConsoleLogsCache___c__DisplayClass7_0;
@@ -59,7 +59,7 @@ public:
 
   static inline ::Meta::XR::ImmersiveDebugger::Utils::ConsoleLogsCache___c__DisplayClass7_0* New_ctor();
 
-  /// @brief Method <EnqueueLogEntry>b__0, addr 0x5e9abf4, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method <EnqueueLogEntry>b__0, addr 0x5e81e60, size 0x16c, virtual false, abstract: false, final false
   inline void _EnqueueLogEntry_b__0(::System::Object* _);
 
   constexpr ::StringW const& __cordl_internal_get_logString() const;
@@ -80,7 +80,7 @@ public:
 
   constexpr void __cordl_internal_set_type(::UnityEngine::LogType value);
 
-  /// @brief Method .ctor, addr 0x5e9ab60, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e81dcc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -98,7 +98,7 @@ public:
   ConsoleLogsCache___c__DisplayClass7_0(ConsoleLogsCache___c__DisplayClass7_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18922 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18920 };
 
   /// @brief Field logString, offset: 0x10, size: 0x8, def value: None
   ::StringW ___logString;
@@ -140,20 +140,20 @@ public:
   /// @brief Field _mainThreadContext, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF__mainThreadContext, put = setStaticF__mainThreadContext)) ::System::Threading::SynchronizationContext* _mainThreadContext;
 
-  /// @brief Method ConsumeStartupLogs, addr 0x5e9a8ac, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method ConsumeStartupLogs, addr 0x5e81b18, size 0x1ac, virtual false, abstract: false, final false
   static inline void ConsumeStartupLogs(::System::Action_3<::StringW, ::StringW, ::UnityEngine::LogType>* logProcessor);
 
-  /// @brief Method EnqueueLogEntry, addr 0x5e9aa58, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method EnqueueLogEntry, addr 0x5e81cc4, size 0x108, virtual false, abstract: false, final false
   static inline void EnqueueLogEntry(::StringW logString, ::StringW stackTrace, ::UnityEngine::LogType type);
 
-  /// @brief Method OnApplicationQuitting, addr 0x5e9a4f4, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method OnApplicationQuitting, addr 0x5e81760, size 0xa4, virtual false, abstract: false, final false
   static inline void OnApplicationQuitting();
 
   /// [RuntimeInitializeOnLoadMethod((UnityEngine.RuntimeInitializeLoadType)2)]
-  /// @brief Method OnLoad, addr 0x5e9a598, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method OnLoad, addr 0x5e81804, size 0x18c, virtual false, abstract: false, final false
   static inline void OnLoad();
 
-  /// @brief Method StartCachingLogs, addr 0x5e9a724, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method StartCachingLogs, addr 0x5e81990, size 0x188, virtual false, abstract: false, final false
   static inline void StartCachingLogs();
 
   static inline ::System::Action_3<::StringW, ::StringW, ::UnityEngine::LogType>* getStaticF_OnLogReceived();
@@ -183,7 +183,7 @@ public:
   ConsoleLogsCache(ConsoleLogsCache const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18923 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18921 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

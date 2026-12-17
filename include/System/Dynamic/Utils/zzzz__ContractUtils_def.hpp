@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Dynamic/Utils/ContractUtils.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ContractUtils)
 namespace System::Collections::Generic {
@@ -30,25 +30,25 @@ namespace System::Dynamic::Utils {
 class CORDL_TYPE ContractUtils : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetParamName, addr 0x642218c, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method GetParamName, addr 0x6409404, size 0xb0, virtual false, abstract: false, final false
   static inline ::StringW GetParamName(::StringW paramName, int32_t index);
 
-  /// @brief Method Requires, addr 0x6421b34, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method Requires, addr 0x6408dac, size 0x34, virtual false, abstract: false, final false
   static inline void Requires(bool precondition, ::StringW paramName);
 
   /// @brief Method RequiresArrayRange, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> static inline void RequiresArrayRange(::System::Collections::Generic::IList_1<T>* array, int32_t offset, int32_t count, ::StringW offsetName, ::StringW countName);
 
-  /// @brief Method RequiresNotNull, addr 0x641f9d8, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method RequiresNotNull, addr 0x6406c50, size 0x4c, virtual false, abstract: false, final false
   static inline void RequiresNotNull(::System::Object* value, ::StringW paramName);
 
-  /// @brief Method RequiresNotNull, addr 0x6422134, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method RequiresNotNull, addr 0x64093ac, size 0x58, virtual false, abstract: false, final false
   static inline void RequiresNotNull(::System::Object* value, ::StringW paramName, int32_t index);
 
   /// @brief Method RequiresNotNullItems, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> static inline void RequiresNotNullItems(::System::Collections::Generic::IList_1<T>* array, ::StringW arrayName);
 
-  /// @brief Method get_Unreachable, addr 0x64220b4, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_Unreachable, addr 0x640932c, size 0x80, virtual false, abstract: false, final false
   static inline ::System::Exception* get_Unreachable();
 
 protected:
@@ -66,7 +66,7 @@ public:
   ContractUtils(ContractUtils const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17238 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17236 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

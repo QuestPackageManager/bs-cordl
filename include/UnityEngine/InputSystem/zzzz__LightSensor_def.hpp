@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/LightSensor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/zzzz__Sensor_def.hpp"
@@ -33,15 +33,15 @@ public:
   /// @brief [InputControl(displayName = "Light Level", noisy = true)]
   __declspec(property(get = get_lightLevel, put = set_lightLevel)) ::UnityEngine::InputSystem::Controls::AxisControl* lightLevel;
 
-  /// @brief Method FinishSetup, addr 0x69cfddc, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method FinishSetup, addr 0x69b7054, size 0x70, virtual true, abstract: false, final false
   inline void FinishSetup();
 
-  /// @brief Method MakeCurrent, addr 0x69cfcfc, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method MakeCurrent, addr 0x69b6f74, size 0x50, virtual true, abstract: false, final false
   inline void MakeCurrent();
 
   static inline ::UnityEngine::InputSystem::LightSensor* New_ctor();
 
-  /// @brief Method OnRemoved, addr 0x69cfd4c, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method OnRemoved, addr 0x69b6fc4, size 0x90, virtual true, abstract: false, final false
   inline void OnRemoved();
 
   constexpr ::UnityEngine::InputSystem::Controls::AxisControl* const& __cordl_internal_get__lightLevel_k__BackingField() const;
@@ -50,27 +50,27 @@ public:
 
   constexpr void __cordl_internal_set__lightLevel_k__BackingField(::UnityEngine::InputSystem::Controls::AxisControl* value);
 
-  /// @brief Method .ctor, addr 0x69cfe4c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69b70c4, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::InputSystem::LightSensor* getStaticF__current_k__BackingField();
 
   /// [CompilerGenerated]
-  /// @brief Method get_current, addr 0x69cfc60, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_current, addr 0x69b6ed8, size 0x4c, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::LightSensor* get_current();
 
   /// [CompilerGenerated]
-  /// @brief Method get_lightLevel, addr 0x69cfc50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lightLevel, addr 0x69b6ec8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::AxisControl* get_lightLevel();
 
   static inline void setStaticF__current_k__BackingField(::UnityEngine::InputSystem::LightSensor* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_current, addr 0x69cfcac, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method set_current, addr 0x69b6f24, size 0x50, virtual false, abstract: false, final false
   static inline void set_current(::UnityEngine::InputSystem::LightSensor* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_lightLevel, addr 0x69cfc58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_lightLevel, addr 0x69b6ed0, size 0x8, virtual false, abstract: false, final false
   inline void set_lightLevel(::UnityEngine::InputSystem::Controls::AxisControl* value);
 
 protected:
@@ -88,7 +88,7 @@ public:
   LightSensor(LightSensor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10735 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10733 };
 
   /// [CompilerGenerated]
   /// @brief Field <lightLevel>k__BackingField, offset: 0x188, size: 0x8, def value: None

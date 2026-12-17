@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Utilities/BoxedPrimitives.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -110,19 +110,19 @@ public:
   /// @brief Field Int64_M1, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_Int64_M1, put = setStaticF_Int64_M1)) ::System::Object* Int64_M1;
 
-  /// @brief Method Get, addr 0x617241c, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x6159688, size 0xf0, virtual false, abstract: false, final false
   static inline ::System::Object* Get(::System::Decimal value);
 
-  /// @brief Method Get, addr 0x6171fd0, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x615923c, size 0x7c, virtual false, abstract: false, final false
   static inline ::System::Object* Get(bool value);
 
-  /// @brief Method Get, addr 0x617250c, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x6159778, size 0x124, virtual false, abstract: false, final false
   static inline ::System::Object* Get(double_t value);
 
-  /// @brief Method Get, addr 0x617204c, size 0x228, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x61592b8, size 0x228, virtual false, abstract: false, final false
   static inline ::System::Object* Get(int32_t value);
 
-  /// @brief Method Get, addr 0x6172274, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x61594e0, size 0x1a8, virtual false, abstract: false, final false
   static inline ::System::Object* Get(int64_t value);
 
   static inline ::System::Object* getStaticF_BooleanFalse();
@@ -248,7 +248,7 @@ public:
   BoxedPrimitives(BoxedPrimitives const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13621 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13619 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

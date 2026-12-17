@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Unity/Profiling/Memory/MemorySnapshotMetadata.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(MemorySnapshotMetadata)
 // Forward declare root types
@@ -46,19 +46,19 @@ public:
 
   constexpr void __cordl_internal_set__Description_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6eee264, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ed54dc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Data, addr 0x6eee25c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Data, addr 0x6ed54d4, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> get_Data();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Description, addr 0x6eee24c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Description, addr 0x6ed54c4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Description();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Description, addr 0x6eee254, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Description, addr 0x6ed54cc, size 0x8, virtual false, abstract: false, final false
   inline void set_Description(::StringW value);
 
 protected:
@@ -76,7 +76,7 @@ public:
   MemorySnapshotMetadata(MemorySnapshotMetadata const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9542 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9540 };
 
   /// [CompilerGenerated]
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]

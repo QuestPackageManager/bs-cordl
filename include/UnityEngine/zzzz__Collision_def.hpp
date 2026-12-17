@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Collision.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__ContactPairHeader_def.hpp"
 #include "UnityEngine/zzzz__ContactPair_def.hpp"
 #include "UnityEngine/zzzz__ContactPoint_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Collision)
 namespace System::Collections::Generic {
@@ -111,13 +111,13 @@ public:
 
   __declspec(property(get = get_transform)) ::UnityW<::UnityEngine::Transform> transform;
 
-  /// @brief Method GetContact, addr 0x701b738, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method GetContact, addr 0x70029bc, size 0x19c, virtual false, abstract: false, final false
   inline ::UnityEngine::ContactPoint GetContact(int32_t index);
 
-  /// @brief Method GetContacts, addr 0x701b944, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method GetContacts, addr 0x7002bc8, size 0x94, virtual false, abstract: false, final false
   inline int32_t GetContacts(::ArrayW<::UnityEngine::ContactPoint> contacts);
 
-  /// @brief Method GetContacts, addr 0x701b9d8, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method GetContacts, addr 0x7002c5c, size 0x168, virtual false, abstract: false, final false
   inline int32_t GetContacts(::System::Collections::Generic::List_1<::UnityEngine::ContactPoint>* contacts);
 
   static inline ::UnityEngine::Collision* New_ctor();
@@ -125,7 +125,7 @@ public:
   static inline ::UnityEngine::Collision* New_ctor(/* [IsReadOnly] */ ::by_ref<::UnityEngine::ContactPairHeader const> header, /* [IsReadOnly] */ ::by_ref<::UnityEngine::ContactPair const> pair,
                                                    bool flipped);
 
-  /// @brief Method Reuse, addr 0x701b6f4, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method Reuse, addr 0x7002978, size 0x44, virtual false, abstract: false, final false
   inline void Reuse(/* [IsReadOnly] */ ::by_ref<::UnityEngine::ContactPairHeader const> header, /* [IsReadOnly] */ ::by_ref<::UnityEngine::ContactPair const> pair);
 
   constexpr bool const& __cordl_internal_get_m_Flipped() const;
@@ -152,76 +152,76 @@ public:
 
   constexpr void __cordl_internal_set_m_Pair(::UnityEngine::ContactPair value);
 
-  /// @brief Method .ctor, addr 0x701b624, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70028a8, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x701b644, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70028c8, size 0xb0, virtual false, abstract: false, final false
   inline void _ctor(/* [IsReadOnly] */ ::by_ref<::UnityEngine::ContactPairHeader const> header, /* [IsReadOnly] */ ::by_ref<::UnityEngine::ContactPair const> pair, bool flipped);
 
-  /// @brief Method get_Flipped, addr 0x701b458, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Flipped, addr 0x70026dc, size 0x8, virtual false, abstract: false, final false
   inline bool get_Flipped();
 
-  /// @brief Method get_angularVelocity, addr 0x701b36c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_angularVelocity, addr 0x70025f0, size 0x3c, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_angularVelocity();
 
-  /// @brief Method get_articulationBody, addr 0x701b06c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method get_articulationBody, addr 0x70022f0, size 0x84, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::ArticulationBody> get_articulationBody();
 
-  /// @brief Method get_body, addr 0x701afd0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_body, addr 0x7002254, size 0x18, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Component> get_body();
 
-  /// @brief Method get_collider, addr 0x701b2a0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_collider, addr 0x7002524, size 0x18, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Collider> get_collider();
 
-  /// @brief Method get_contactCount, addr 0x701b468, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_contactCount, addr 0x70026ec, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_contactCount();
 
-  /// @brief Method get_contacts, addr 0x701b470, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method get_contacts, addr 0x70026f4, size 0x70, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::ContactPoint> get_contacts();
 
-  /// @brief Method get_gameObject, addr 0x701b42c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_gameObject, addr 0x70026b0, size 0x2c, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::GameObject> get_gameObject();
 
-  /// @brief Method get_impulse, addr 0x701ae68, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_impulse, addr 0x70020ec, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_impulse();
 
-  /// @brief Method get_linearVelocity, addr 0x701b2f4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_linearVelocity, addr 0x7002578, size 0x3c, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_linearVelocity();
 
-  /// @brief Method get_relativeVelocity, addr 0x701ae74, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_relativeVelocity, addr 0x70020f8, size 0x3c, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_relativeVelocity();
 
-  /// @brief Method get_rigidbody, addr 0x701af4c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method get_rigidbody, addr 0x70021d0, size 0x84, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Rigidbody> get_rigidbody();
 
-  /// @brief Method get_thisAngularVelocity, addr 0x701b330, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_thisAngularVelocity, addr 0x70025b4, size 0x3c, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_thisAngularVelocity();
 
-  /// @brief Method get_thisArticulationBody, addr 0x701afe8, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method get_thisArticulationBody, addr 0x700226c, size 0x84, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::ArticulationBody> get_thisArticulationBody();
 
-  /// @brief Method get_thisBody, addr 0x701af34, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_thisBody, addr 0x70021b8, size 0x18, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Component> get_thisBody();
 
-  /// @brief Method get_thisCollider, addr 0x701b1a8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_thisCollider, addr 0x700242c, size 0x18, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Collider> get_thisCollider();
 
-  /// @brief Method get_thisGameObject, addr 0x701b400, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_thisGameObject, addr 0x7002684, size 0x2c, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::GameObject> get_thisGameObject();
 
-  /// @brief Method get_thisLinearVelocity, addr 0x701b2b8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_thisLinearVelocity, addr 0x700253c, size 0x3c, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_thisLinearVelocity();
 
-  /// @brief Method get_thisRigidbody, addr 0x701aeb0, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method get_thisRigidbody, addr 0x7002134, size 0x84, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Rigidbody> get_thisRigidbody();
 
-  /// @brief Method get_thisTransform, addr 0x701b3a8, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_thisTransform, addr 0x700262c, size 0x2c, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_thisTransform();
 
-  /// @brief Method get_transform, addr 0x701b3d4, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_transform, addr 0x7002658, size 0x2c, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_transform();
 
-  /// @brief Method set_Flipped, addr 0x701b460, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Flipped, addr 0x70026e4, size 0x8, virtual false, abstract: false, final false
   inline void set_Flipped(bool value);
 
 protected:
@@ -239,7 +239,7 @@ public:
   Collision(Collision const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19064 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19062 };
 
   /// @brief Field m_Header, offset: 0x10, size: 0x48, def value: None
   ::UnityEngine::ContactPairHeader ___m_Header;

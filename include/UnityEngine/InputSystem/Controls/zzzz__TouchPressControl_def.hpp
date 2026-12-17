@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Controls/TouchPressControl.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/Controls/zzzz__ButtonControl_def.hpp"
@@ -21,18 +21,18 @@ namespace UnityEngine::InputSystem::Controls {
 class CORDL_TYPE TouchPressControl : public ::UnityEngine::InputSystem::Controls::ButtonControl {
 public:
   // Declarations
-  /// @brief Method FinishSetup, addr 0x6963cf8, size 0x100, virtual true, abstract: false, final false
+  /// @brief Method FinishSetup, addr 0x694af70, size 0x100, virtual true, abstract: false, final false
   inline void FinishSetup();
 
   static inline ::UnityEngine::InputSystem::Controls::TouchPressControl* New_ctor();
 
-  /// @brief Method ReadUnprocessedValueFromState, addr 0x6963df8, size 0x13c, virtual true, abstract: false, final false
+  /// @brief Method ReadUnprocessedValueFromState, addr 0x694b070, size 0x13c, virtual true, abstract: false, final false
   inline float_t ReadUnprocessedValueFromState(void* statePtr);
 
-  /// @brief Method WriteValueIntoState, addr 0x6964098, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method WriteValueIntoState, addr 0x694b310, size 0x38, virtual true, abstract: false, final false
   inline void WriteValueIntoState(float_t value, void* statePtr);
 
-  /// @brief Method .ctor, addr 0x69640d0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x694b348, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -50,7 +50,7 @@ public:
   TouchPressControl(TouchPressControl const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11109 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11107 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

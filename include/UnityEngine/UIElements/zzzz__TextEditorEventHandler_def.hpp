@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/TextEditorEventHandler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -37,15 +37,15 @@ public:
   /// @brief Field textElement, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_textElement, put = __cordl_internal_set_textElement)) ::UnityEngine::UIElements::TextElement* textElement;
 
-  /// @brief Method HandleEventBubbleUp, addr 0x71fbf54, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method HandleEventBubbleUp, addr 0x71e31d8, size 0x4, virtual true, abstract: false, final false
   inline void HandleEventBubbleUp(::UnityEngine::UIElements::EventBase* evt);
 
   static inline ::UnityEngine::UIElements::TextEditorEventHandler* New_ctor(::UnityEngine::UIElements::TextElement* textElement, ::UnityEngine::TextEditingUtilities* editingUtilities);
 
-  /// @brief Method RegisterCallbacksOnTarget, addr 0x71fcf7c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method RegisterCallbacksOnTarget, addr 0x71e4200, size 0x4, virtual true, abstract: false, final false
   inline void RegisterCallbacksOnTarget(::UnityEngine::UIElements::VisualElement* target);
 
-  /// @brief Method UnregisterCallbacksFromTarget, addr 0x71fcf80, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method UnregisterCallbacksFromTarget, addr 0x71e4204, size 0x4, virtual true, abstract: false, final false
   inline void UnregisterCallbacksFromTarget(::UnityEngine::UIElements::VisualElement* target);
 
   constexpr ::UnityEngine::TextEditingUtilities* const& __cordl_internal_get_editingUtilities() const;
@@ -60,7 +60,7 @@ public:
 
   constexpr void __cordl_internal_set_textElement(::UnityEngine::UIElements::TextElement* value);
 
-  /// @brief Method .ctor, addr 0x71fbbf8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71e2e7c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::TextElement* textElement, ::UnityEngine::TextEditingUtilities* editingUtilities);
 
 protected:

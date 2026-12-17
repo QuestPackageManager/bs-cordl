@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/ComponentModel/EditorAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(EditorAttribute)
 namespace System {
@@ -40,10 +40,10 @@ public:
   /// @brief Field _typeId, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__typeId, put = __cordl_internal_set__typeId)) ::StringW _typeId;
 
-  /// @brief Method Equals, addr 0x6825cc0, size 0xa0, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x680cf38, size 0xa0, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetHashCode, addr 0x6825d60, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x680cfd8, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::System::ComponentModel::EditorAttribute* New_ctor(::StringW typeName, ::StringW baseTypeName);
@@ -66,18 +66,18 @@ public:
 
   constexpr void __cordl_internal_set__typeId(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6825b98, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x680ce10, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(::StringW typeName, ::StringW baseTypeName);
 
   /// [CompilerGenerated]
-  /// @brief Method get_EditorBaseTypeName, addr 0x6825c20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_EditorBaseTypeName, addr 0x680ce98, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_EditorBaseTypeName();
 
   /// [CompilerGenerated]
-  /// @brief Method get_EditorTypeName, addr 0x6825c28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_EditorTypeName, addr 0x680cea0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_EditorTypeName();
 
-  /// @brief Method get_TypeId, addr 0x6825c30, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method get_TypeId, addr 0x680cea8, size 0x90, virtual true, abstract: false, final false
   inline ::System::Object* get_TypeId();
 
 protected:
@@ -95,7 +95,7 @@ public:
   EditorAttribute(EditorAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12202 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12200 };
 
   /// @brief Field _typeId, offset: 0x10, size: 0x8, def value: None
   ::StringW ____typeId;

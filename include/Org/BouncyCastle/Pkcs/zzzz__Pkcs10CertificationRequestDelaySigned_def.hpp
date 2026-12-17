@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Pkcs/Pkcs10CertificationRequestDelaySigned.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Pkcs/zzzz__Pkcs10CertificationRequest_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Pkcs10CertificationRequestDelaySigned)
 namespace Org::BouncyCastle::Asn1::X509 {
@@ -40,7 +40,7 @@ namespace Org::BouncyCastle::Pkcs {
 class CORDL_TYPE Pkcs10CertificationRequestDelaySigned : public ::Org::BouncyCastle::Pkcs::Pkcs10CertificationRequest {
 public:
   // Declarations
-  /// @brief Method GetDataToSign, addr 0x3860f28, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method GetDataToSign, addr 0x384b740, size 0x18, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetDataToSign();
 
   static inline ::Org::BouncyCastle::Pkcs::Pkcs10CertificationRequestDelaySigned* New_ctor();
@@ -60,29 +60,29 @@ public:
                                                                                            ::Org::BouncyCastle::Asn1::Asn1Set* attributes,
                                                                                            ::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* signingKey);
 
-  /// @brief Method SignRequest, addr 0x3860f40, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method SignRequest, addr 0x384b758, size 0x6c, virtual false, abstract: false, final false
   inline void SignRequest(::ArrayW<uint8_t> signedData);
 
-  /// @brief Method SignRequest, addr 0x3860fac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SignRequest, addr 0x384b7c4, size 0x8, virtual false, abstract: false, final false
   inline void SignRequest(::Org::BouncyCastle::Asn1::DerBitString* signedData);
 
-  /// @brief Method .ctor, addr 0x38606d8, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x384aef0, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x3860730, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x384af48, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> encoded);
 
-  /// @brief Method .ctor, addr 0x3860804, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x384b01c, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* input);
 
-  /// @brief Method .ctor, addr 0x3860798, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x384afb0, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method .ctor, addr 0x3860904, size 0x624, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x384b11c, size 0x624, virtual false, abstract: false, final false
   inline void _ctor(::StringW signatureAlgorithm, ::Org::BouncyCastle::Asn1::X509::X509Name* subject, ::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* publicKey,
                     ::Org::BouncyCastle::Asn1::Asn1Set* attributes);
 
-  /// @brief Method .ctor, addr 0x386086c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x384b084, size 0x98, virtual false, abstract: false, final false
   inline void _ctor(::StringW signatureAlgorithm, ::Org::BouncyCastle::Asn1::X509::X509Name* subject, ::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* publicKey,
                     ::Org::BouncyCastle::Asn1::Asn1Set* attributes, ::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* signingKey);
 

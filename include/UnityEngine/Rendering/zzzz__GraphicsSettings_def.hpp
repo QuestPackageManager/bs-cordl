@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/GraphicsSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__IRenderPipelineGraphicsSettings_def.hpp"
 #include "UnityEngine/Rendering/zzzz__RenderPipeline_def.hpp"
 #include "UnityEngine/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(GraphicsSettings)
 namespace System {
 struct IntPtr;
@@ -73,12 +73,12 @@ public:
 
   /// [RequiredByNativeCode]
   /// [VisibleToOtherModules]
-  /// @brief Method GetDefaultMaterial, addr 0x6fa47b4, size 0x24c, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultMaterial, addr 0x6f8ba38, size 0x24c, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Material> GetDefaultMaterial(::UnityEngine::Rendering::DefaultMaterialType type);
 
   /// [RequiredByNativeCode]
   /// [VisibleToOtherModules]
-  /// @brief Method GetDefaultShader, addr 0x6fa454c, size 0x268, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultShader, addr 0x6f8b7d0, size 0x268, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Shader> GetDefaultShader(::UnityEngine::Rendering::DefaultShaderType type);
 
   /// @brief Method GetRenderPipelineSettings, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -91,23 +91,23 @@ public:
     requires(::cordl_internals::type_constraint<T, ::UnityEngine::Rendering::RenderPipeline*>)
   static inline ::UnityW<::UnityEngine::Rendering::RenderPipelineGlobalSettings> GetSettingsForRenderPipeline();
 
-  /// @brief Method HasShaderDefine, addr 0x6fa3eb4, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method HasShaderDefine, addr 0x6f8b138, size 0xcc, virtual false, abstract: false, final false
   static inline bool HasShaderDefine(::UnityEngine::Rendering::BuiltinShaderDefine defineHash);
 
-  /// @brief Method HasShaderDefine, addr 0x6fa3e70, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method HasShaderDefine, addr 0x6f8b0f4, size 0x44, virtual false, abstract: false, final false
   static inline bool HasShaderDefine(::UnityEngine::Rendering::GraphicsTier tier, ::UnityEngine::Rendering::BuiltinShaderDefine defineHash);
 
-  /// @brief Method Internal_GetCurrentRenderPipelineGlobalSettings, addr 0x6fa3780, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method Internal_GetCurrentRenderPipelineGlobalSettings, addr 0x6f8aa04, size 0x118, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Rendering::RenderPipelineGlobalSettings> Internal_GetCurrentRenderPipelineGlobalSettings();
 
   /// [NativeName("GetSettingsForRenderPipeline")]
-  /// @brief Method Internal_GetSettingsForRenderPipeline, addr 0x6fa34a4, size 0x2a0, virtual false, abstract: false, final false
+  /// @brief Method Internal_GetSettingsForRenderPipeline, addr 0x6f8a728, size 0x2a0, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Object> Internal_GetSettingsForRenderPipeline(::StringW renderpipelineName);
 
-  /// @brief Method Internal_GetSettingsForRenderPipeline_Injected, addr 0x6fa3744, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Internal_GetSettingsForRenderPipeline_Injected, addr 0x6f8a9c8, size 0x3c, virtual false, abstract: false, final false
   static inline ::System::IntPtr Internal_GetSettingsForRenderPipeline_Injected(::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> renderpipelineName);
 
-  /// @brief Method TryGetCurrentRenderPipelineGlobalSettings, addr 0x6fa3c38, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method TryGetCurrentRenderPipelineGlobalSettings, addr 0x6f8aebc, size 0xe4, virtual false, abstract: false, final false
   static inline bool TryGetCurrentRenderPipelineGlobalSettings(::by_ref<::UnityEngine::Rendering::RenderPipelineGlobalSettings*> asset);
 
   /// @brief Method TryGetRenderPipelineSettings, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -115,56 +115,56 @@ public:
     requires(::cordl_internals::type_constraint<T, ::UnityEngine::Rendering::IRenderPipelineGraphicsSettings*> && ::cordl_internals::reference_type_constraint<T>)
   static inline bool TryGetRenderPipelineSettings(::by_ref<T> settings);
 
-  /// @brief Method ValidateSetRenderPipelineAsset, addr 0x6fa393c, size 0x2fc, virtual false, abstract: false, final false
+  /// @brief Method ValidateSetRenderPipelineAsset, addr 0x6f8abc0, size 0x2fc, virtual false, abstract: false, final false
   static inline void ValidateSetRenderPipelineAsset(::UnityEngine::Rendering::RenderPipelineAsset* newRenderPipelineAsset);
 
   static inline ::System::Lazy_1<::UnityW<::UnityEngine::Rendering::RenderPipelineGlobalSettings>>* getStaticF_s_CurrentRenderPipelineGlobalSettings();
 
-  /// @brief Method get_INTERNAL_currentRenderPipeline, addr 0x6fa3f80, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method get_INTERNAL_currentRenderPipeline, addr 0x6f8b204, size 0x13c, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::ScriptableObject> get_INTERNAL_currentRenderPipeline();
 
-  /// @brief Method get_INTERNAL_currentRenderPipeline_Injected, addr 0x6fa40bc, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_INTERNAL_currentRenderPipeline_Injected, addr 0x6f8b340, size 0x28, virtual false, abstract: false, final false
   static inline ::System::IntPtr get_INTERNAL_currentRenderPipeline_Injected();
 
-  /// @brief Method get_INTERNAL_defaultRenderPipeline, addr 0x6fa4200, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method get_INTERNAL_defaultRenderPipeline, addr 0x6f8b484, size 0x13c, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::ScriptableObject> get_INTERNAL_defaultRenderPipeline();
 
-  /// @brief Method get_INTERNAL_defaultRenderPipeline_Injected, addr 0x6fa433c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_INTERNAL_defaultRenderPipeline_Injected, addr 0x6f8b5c0, size 0x28, virtual false, abstract: false, final false
   static inline ::System::IntPtr get_INTERNAL_defaultRenderPipeline_Injected();
 
-  /// @brief Method get_currentRenderPipeline, addr 0x6fa3898, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_currentRenderPipeline, addr 0x6f8ab1c, size 0xa4, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Rendering::RenderPipelineAsset> get_currentRenderPipeline();
 
-  /// @brief Method get_currentRenderPipelineAssetType, addr 0x6fa4174, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method get_currentRenderPipelineAssetType, addr 0x6f8b3f8, size 0x8c, virtual false, abstract: false, final false
   static inline ::System::Type* get_currentRenderPipelineAssetType();
 
-  /// @brief Method get_defaultRenderPipeline, addr 0x6fa4448, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_defaultRenderPipeline, addr 0x6f8b6cc, size 0xa4, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Rendering::RenderPipelineAsset> get_defaultRenderPipeline();
 
-  /// @brief Method get_isScriptableRenderPipelineEnabled, addr 0x6fa40e4, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method get_isScriptableRenderPipelineEnabled, addr 0x6f8b368, size 0x90, virtual false, abstract: false, final false
   static inline bool get_isScriptableRenderPipelineEnabled();
 
-  /// @brief Method get_lightsUseLinearIntensity, addr 0x6fa3d94, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_lightsUseLinearIntensity, addr 0x6f8b018, size 0x28, virtual false, abstract: false, final false
   static inline bool get_lightsUseLinearIntensity();
 
   static inline void setStaticF_s_CurrentRenderPipelineGlobalSettings(::System::Lazy_1<::UnityW<::UnityEngine::Rendering::RenderPipelineGlobalSettings>>* value);
 
-  /// @brief Method set_INTERNAL_defaultRenderPipeline, addr 0x6fa4364, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method set_INTERNAL_defaultRenderPipeline, addr 0x6f8b5e8, size 0xa8, virtual false, abstract: false, final false
   static inline void set_INTERNAL_defaultRenderPipeline(::UnityEngine::ScriptableObject* value);
 
-  /// @brief Method set_INTERNAL_defaultRenderPipeline_Injected, addr 0x6fa440c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method set_INTERNAL_defaultRenderPipeline_Injected, addr 0x6f8b690, size 0x3c, virtual false, abstract: false, final false
   static inline void set_INTERNAL_defaultRenderPipeline_Injected(::System::IntPtr value);
 
-  /// @brief Method set_defaultRenderPipeline, addr 0x6fa44ec, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method set_defaultRenderPipeline, addr 0x6f8b770, size 0x60, virtual false, abstract: false, final false
   static inline void set_defaultRenderPipeline(::UnityEngine::Rendering::RenderPipelineAsset* value);
 
-  /// @brief Method set_lightsUseColorTemperature, addr 0x6fa3df8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method set_lightsUseColorTemperature, addr 0x6f8b07c, size 0x3c, virtual false, abstract: false, final false
   static inline void set_lightsUseColorTemperature(bool value);
 
-  /// @brief Method set_lightsUseLinearIntensity, addr 0x6fa3dbc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method set_lightsUseLinearIntensity, addr 0x6f8b040, size 0x3c, virtual false, abstract: false, final false
   static inline void set_lightsUseLinearIntensity(bool value);
 
-  /// @brief Method set_useScriptableRenderPipelineBatching, addr 0x6fa3e34, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method set_useScriptableRenderPipelineBatching, addr 0x6f8b0b8, size 0x3c, virtual false, abstract: false, final false
   static inline void set_useScriptableRenderPipelineBatching(bool value);
 
 protected:
@@ -182,7 +182,7 @@ public:
   GraphicsSettings(GraphicsSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10366 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10364 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

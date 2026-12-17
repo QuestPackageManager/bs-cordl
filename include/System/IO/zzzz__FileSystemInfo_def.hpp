@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/IO/FileSystemInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__FileStatus_def.hpp"
 #include "System/zzzz__MarshalByRefObject_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(FileSystemInfo)
 namespace System::IO {
@@ -76,17 +76,17 @@ public:
   constexpr operator ::System::Runtime::Serialization::ISerializable*() noexcept;
 
   /// [ComVisible(false)]
-  /// @brief Method GetObjectData, addr 0x605fd1c, size 0x134, virtual true, abstract: false, final false
+  /// @brief Method GetObjectData, addr 0x6046f88, size 0x134, virtual true, abstract: false, final false
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
   static inline ::System::IO::FileSystemInfo* New_ctor();
 
   static inline ::System::IO::FileSystemInfo* New_ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method ThrowNotFound, addr 0x605f7b0, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method ThrowNotFound, addr 0x6046a1c, size 0x84, virtual false, abstract: false, final false
   static inline void ThrowNotFound(::StringW path);
 
-  /// @brief Method ToString, addr 0x605ffd4, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6047240, size 0x20, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::StringW const& __cordl_internal_get_FullPath() const;
@@ -113,40 +113,40 @@ public:
 
   constexpr void __cordl_internal_set__name(::StringW value);
 
-  /// @brief Method .ctor, addr 0x605f4ec, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6046758, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x605fb84, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6046df0, size 0x140, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method get_Attributes, addr 0x605f558, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method get_Attributes, addr 0x60467c4, size 0xd0, virtual false, abstract: false, final false
   inline ::System::IO::FileAttributes get_Attributes();
 
-  /// @brief Method get_Exists, addr 0x605fe60, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method get_Exists, addr 0x60470cc, size 0x84, virtual true, abstract: false, final false
   inline bool get_Exists();
 
-  /// @brief Method get_ExistsCore, addr 0x605f628, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method get_ExistsCore, addr 0x6046894, size 0x9c, virtual false, abstract: false, final false
   inline bool get_ExistsCore();
 
-  /// @brief Method get_FullName, addr 0x605fe50, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_FullName, addr 0x60470bc, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_FullName();
 
-  /// @brief Method get_LastWriteTime, addr 0x605fee4, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method get_LastWriteTime, addr 0x6047150, size 0x78, virtual false, abstract: false, final false
   inline ::System::DateTime get_LastWriteTime();
 
-  /// @brief Method get_LastWriteTimeCore, addr 0x605f6c4, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method get_LastWriteTimeCore, addr 0x6046930, size 0x74, virtual false, abstract: false, final false
   inline ::System::DateTimeOffset get_LastWriteTimeCore();
 
-  /// @brief Method get_LastWriteTimeUtc, addr 0x605ff5c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method get_LastWriteTimeUtc, addr 0x60471c8, size 0x78, virtual false, abstract: false, final false
   inline ::System::DateTime get_LastWriteTimeUtc();
 
-  /// @brief Method get_LengthCore, addr 0x605f738, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method get_LengthCore, addr 0x60469a4, size 0x78, virtual false, abstract: false, final false
   inline int64_t get_LengthCore();
 
-  /// @brief Method get_Name, addr 0x605fe58, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x60470c4, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_NormalizedPath, addr 0x605fb7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_NormalizedPath, addr 0x6046de8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_NormalizedPath();
 
   /// @brief Convert to "::System::Runtime::Serialization::ISerializable"

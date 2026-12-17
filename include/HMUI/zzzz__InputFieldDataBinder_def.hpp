@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "HMUI/InputFieldDataBinder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__IObservableChange_def.hpp"
 #include "GlobalNamespace/zzzz__IValue_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(InputFieldDataBinder)
 namespace GlobalNamespace {
 class IObservableChange;
@@ -102,7 +102,7 @@ public:
   InputFieldDataBinder___c__3_1(InputFieldDataBinder___c__3_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19620 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19618 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -180,7 +180,7 @@ public:
   InputFieldDataBinder___c__DisplayClass2_0_2(InputFieldDataBinder___c__DisplayClass2_0_2 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19621 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19619 };
 
   /// @brief Field toValueConvertor, offset: 0x10, size: 0x8, def value: None
   ::System::Func_2<::StringW, T1>* ___toValueConvertor;
@@ -224,7 +224,7 @@ public:
     requires(::cordl_internals::type_constraint<T, ::GlobalNamespace::IObservableChange*> && ::cordl_internals::type_constraint<T, ::GlobalNamespace::IValue_1<::StringW>*>)
   inline void AddStringBindings(::System::Collections::Generic::List_1<::System::Tuple_2<::UnityW<::UnityEngine::UI::InputField>, T>*>* bindingData);
 
-  /// @brief Method ClearBindings, addr 0x5cc4264, size 0x2cc, virtual false, abstract: false, final false
+  /// @brief Method ClearBindings, addr 0x5cabe84, size 0x2cc, virtual false, abstract: false, final false
   inline void ClearBindings();
 
   static inline ::HMUI::InputFieldDataBinder* New_ctor();
@@ -240,7 +240,7 @@ public:
   constexpr void __cordl_internal_set__bindings(::System::Collections::Generic::List_1<::System::Tuple_4<::UnityW<::UnityEngine::UI::InputField>, ::GlobalNamespace::IObservableChange*,
                                                                                                          ::UnityEngine::Events::UnityAction_1<::StringW>*, ::System::Action*>*>* value);
 
-  /// @brief Method .ctor, addr 0x5cc41f0, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cabe10, size 0x74, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -258,7 +258,7 @@ public:
   InputFieldDataBinder(InputFieldDataBinder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19622 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19620 };
 
   /// @brief Field _bindings, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<

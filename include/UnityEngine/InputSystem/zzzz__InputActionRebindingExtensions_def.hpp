@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/InputActionRebindingExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Nullable_1_def.hpp"
@@ -13,8 +13,8 @@ CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/zzzz__InputBinding_def.hpp"
 #include "UnityEngine/InputSystem/zzzz__InputControlList_1_def.hpp"
 #include "UnityEngine/InputSystem/zzzz__InputControl_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -215,7 +215,7 @@ public:
   constexpr InputActionRebindingExtensions_Parameter(::System::Object* instance, ::System::Reflection::FieldInfo* field, int32_t bindingIndex) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10604 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10602 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -250,27 +250,27 @@ public:
   // Declarations
   __declspec(property(get = get_objectType)) ::System::Type* objectType;
 
-  /// @brief Method Find, addr 0x694465c, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method Find, addr 0x692b8d4, size 0x184, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<::UnityEngine::InputSystem::InputActionRebindingExtensions_ParameterOverride>
   Find(::UnityEngine::InputSystem::InputActionMap* actionMap, ::by_ref<::UnityEngine::InputSystem::InputBinding> binding, ::StringW parameterName, ::StringW objectRegistrationName);
 
-  /// @brief Method Find, addr 0x694902c, size 0x23c, virtual false, abstract: false, final false
+  /// @brief Method Find, addr 0x69302a4, size 0x23c, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<::UnityEngine::InputSystem::InputActionRebindingExtensions_ParameterOverride>
   Find(::ArrayW<::UnityEngine::InputSystem::InputActionRebindingExtensions_ParameterOverride> overrides, int32_t overrideCount, ::by_ref<::UnityEngine::InputSystem::InputBinding> binding,
        ::StringW parameterName, ::StringW objectRegistrationName);
 
-  /// @brief Method PickMoreSpecificOne, addr 0x6949268, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method PickMoreSpecificOne, addr 0x69304e0, size 0xec, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<::UnityEngine::InputSystem::InputActionRebindingExtensions_ParameterOverride>
   PickMoreSpecificOne(::System::Nullable_1<::UnityEngine::InputSystem::InputActionRebindingExtensions_ParameterOverride> first,
                       ::System::Nullable_1<::UnityEngine::InputSystem::InputActionRebindingExtensions_ParameterOverride> second);
 
-  /// @brief Method .ctor, addr 0x6948ff8, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6930270, size 0x34, virtual false, abstract: false, final false
   inline void _ctor(::StringW objectRegistrationName, ::StringW parameterName, ::UnityEngine::InputSystem::InputBinding bindingMask, ::UnityEngine::InputSystem::Utilities::PrimitiveValue value);
 
-  /// @brief Method .ctor, addr 0x6943730, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x692a9a8, size 0xac, virtual false, abstract: false, final false
   inline void _ctor(::StringW parameterName, ::UnityEngine::InputSystem::InputBinding bindingMask, ::UnityEngine::InputSystem::Utilities::PrimitiveValue value);
 
-  /// @brief Method get_objectType, addr 0x6948b50, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method get_objectType, addr 0x692fdc8, size 0xc0, virtual false, abstract: false, final false
   inline ::System::Type* get_objectType();
 
   // Ctor Parameters []
@@ -284,7 +284,7 @@ public:
                                                              ::UnityEngine::InputSystem::Utilities::PrimitiveValue value) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10607 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10605 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x78 };
@@ -328,18 +328,18 @@ public:
   /// @brief Convert operator to "::System::Collections::IEnumerable"
   constexpr operator ::System::Collections::IEnumerable*();
 
-  /// @brief Method GetEnumerator, addr 0x694397c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method GetEnumerator, addr 0x692abf4, size 0x60, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_ParameterEnumerator GetEnumerator();
 
-  /// @brief Method System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.InputActionRebindingExtensions.Parameter>.GetEnumerator, addr 0x6948a18, size 0x9c, virtual true, abstract: false,
+  /// @brief Method System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.InputActionRebindingExtensions.Parameter>.GetEnumerator, addr 0x692fc90, size 0x9c, virtual true, abstract: false,
   /// final true
   inline ::System::Collections::Generic::IEnumerator_1<::UnityEngine::InputSystem::InputActionRebindingExtensions_Parameter>*
   System_Collections_Generic_IEnumerable_UnityEngine_InputSystem_InputActionRebindingExtensions_Parameter__GetEnumerator();
 
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x6948ab4, size 0x9c, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x692fd2c, size 0x9c, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
-  /// @brief Method .ctor, addr 0x694394c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x692abc4, size 0x30, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::InputSystem::InputActionState* state, ::UnityEngine::InputSystem::InputActionRebindingExtensions_ParameterOverride parameter, int32_t mapIndex);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerable_1<::UnityEngine::InputSystem::InputActionRebindingExtensions_Parameter>"
@@ -360,7 +360,7 @@ public:
                                                                ::UnityEngine::InputSystem::InputActionRebindingExtensions_ParameterOverride m_Parameter, int32_t m_MapIndex) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10605 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10603 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x88 };
@@ -406,34 +406,34 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*();
 
-  /// @brief Method Dispose, addr 0x6948ff4, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x693026c, size 0x4, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method FindParameter, addr 0x6948e78, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method FindParameter, addr 0x69300f0, size 0xa4, virtual false, abstract: false, final false
   inline bool FindParameter(::System::Object* instance);
 
-  /// @brief Method MoveNext, addr 0x69439f0, size 0xbc, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x692ac68, size 0xbc, virtual true, abstract: false, final true
   inline bool MoveNext();
 
-  /// @brief Method MoveToNextBinding, addr 0x6948c80, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method MoveToNextBinding, addr 0x692fef8, size 0x188, virtual false, abstract: false, final false
   inline bool MoveToNextBinding();
 
-  /// @brief Method MoveToNextInteraction, addr 0x6948e08, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method MoveToNextInteraction, addr 0x6930080, size 0x70, virtual false, abstract: false, final false
   inline bool MoveToNextInteraction();
 
-  /// @brief Method MoveToNextProcessor, addr 0x6948f1c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method MoveToNextProcessor, addr 0x6930194, size 0x70, virtual false, abstract: false, final false
   inline bool MoveToNextProcessor();
 
-  /// @brief Method Reset, addr 0x6948c10, size 0x70, virtual true, abstract: false, final true
+  /// @brief Method Reset, addr 0x692fe88, size 0x70, virtual true, abstract: false, final true
   inline void Reset();
 
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x6948f8c, size 0x68, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x6930204, size 0x68, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
-  /// @brief Method .ctor, addr 0x69487e4, size 0x234, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x692fa5c, size 0x234, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::InputSystem::InputActionState* state, ::UnityEngine::InputSystem::InputActionRebindingExtensions_ParameterOverride parameter, int32_t mapIndex);
 
-  /// @brief Method get_Current, addr 0x69439dc, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method get_Current, addr 0x692ac54, size 0x14, virtual true, abstract: false, final true
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_Parameter get_Current();
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::UnityEngine::InputSystem::InputActionRebindingExtensions_Parameter>"
@@ -467,7 +467,7 @@ public:
                                                                ::System::Reflection::FieldInfo* m_CurrentParameter) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10606 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10604 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xa8 };
@@ -631,7 +631,7 @@ public:
   static ::UnityEngine::InputSystem::RebindingOperation_InputActionRebindingExtensions_Flags const SuppressMatchingEvents;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10608 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10606 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -660,7 +660,7 @@ public:
 
   static inline ::UnityEngine::InputSystem::RebindingOperation_InputActionRebindingExtensions___c__DisplayClass32_0* New_ctor();
 
-  /// @brief Method <WithTargetBinding>b__0, addr 0x694eec8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method <WithTargetBinding>b__0, addr 0x6936140, size 0x20, virtual false, abstract: false, final false
   inline bool _WithTargetBinding_b__0(::UnityEngine::InputSystem::InputControlScheme x);
 
   constexpr ::StringW const& __cordl_internal_get_group() const;
@@ -669,7 +669,7 @@ public:
 
   constexpr void __cordl_internal_set_group(::StringW value);
 
-  /// @brief Method .ctor, addr 0x694eec4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x693613c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -687,7 +687,7 @@ public:
   RebindingOperation_InputActionRebindingExtensions___c__DisplayClass32_0(RebindingOperation_InputActionRebindingExtensions___c__DisplayClass32_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10609 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10607 };
 
   /// @brief Field group, offset: 0x10, size: 0x8, def value: None
   ::StringW ___group;
@@ -852,119 +852,119 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method AddCandidate, addr 0x694a1d4, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method AddCandidate, addr 0x693144c, size 0x17c, virtual false, abstract: false, final false
   inline void AddCandidate(::UnityEngine::InputSystem::InputControl* control, float_t score, float_t magnitude);
 
-  /// @brief Method Cancel, addr 0x6949e80, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Cancel, addr 0x69310f8, size 0x10, virtual false, abstract: false, final false
   inline void Cancel();
 
-  /// @brief Method Complete, addr 0x6949ecc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Complete, addr 0x6931144, size 0x10, virtual false, abstract: false, final false
   inline void Complete();
 
-  /// @brief Method Dispose, addr 0x694a5b4, size 0x64, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x693182c, size 0x64, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Finalize, addr 0x694a708, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method Finalize, addr 0x6931980, size 0x44, virtual true, abstract: false, final false
   inline void Finalize();
 
-  /// @brief Method GeneratePathForControl, addr 0x694b008, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method GeneratePathForControl, addr 0x6932280, size 0x110, virtual false, abstract: false, final false
   inline ::StringW GeneratePathForControl(::UnityEngine::InputSystem::InputControl* control);
 
-  /// @brief Method HavePathMatch, addr 0x694aed0, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method HavePathMatch, addr 0x6932148, size 0x90, virtual false, abstract: false, final false
   static inline bool HavePathMatch(::UnityEngine::InputSystem::InputControl* control, ::ArrayW<::StringW> paths, int32_t pathCount);
 
-  /// @brief Method HookOnAfterUpdate, addr 0x6949c70, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method HookOnAfterUpdate, addr 0x6930ee8, size 0x104, virtual false, abstract: false, final false
   inline void HookOnAfterUpdate();
 
-  /// @brief Method HookOnEvent, addr 0x6949d74, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method HookOnEvent, addr 0x6930fec, size 0x10c, virtual false, abstract: false, final false
   inline void HookOnEvent();
 
   static inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation* New_ctor();
 
-  /// @brief Method OnAfterUpdate, addr 0x694af60, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method OnAfterUpdate, addr 0x69321d8, size 0xa8, virtual false, abstract: false, final false
   inline void OnAfterUpdate();
 
-  /// @brief Method OnApplyBinding, addr 0x6949a80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method OnApplyBinding, addr 0x6930cf8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation*
   OnApplyBinding(::System::Action_2<::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation*, ::StringW>* callback);
 
-  /// @brief Method OnCancel, addr 0x6949a60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method OnCancel, addr 0x6930cd8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation*
   OnCancel(::System::Action_1<::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation*>* callback);
 
-  /// @brief Method OnCancel, addr 0x6949e90, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method OnCancel, addr 0x6931108, size 0x3c, virtual false, abstract: false, final false
   inline void OnCancel();
 
-  /// @brief Method OnComplete, addr 0x6949a58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method OnComplete, addr 0x6930cd0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation*
   OnComplete(::System::Action_1<::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation*>* callback);
 
-  /// @brief Method OnComplete, addr 0x6949edc, size 0x2f8, virtual false, abstract: false, final false
+  /// @brief Method OnComplete, addr 0x6931154, size 0x2f8, virtual false, abstract: false, final false
   inline void OnComplete();
 
-  /// @brief Method OnComputeScore, addr 0x6949a78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method OnComputeScore, addr 0x6930cf0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation*
   OnComputeScore(::System::Func_3<::UnityEngine::InputSystem::InputControl*, ::UnityEngine::InputSystem::LowLevel::InputEventPtr, float_t>* callback);
 
-  /// @brief Method OnEvent, addr 0x694a7e8, size 0x6e8, virtual false, abstract: false, final false
+  /// @brief Method OnEvent, addr 0x6931a60, size 0x6e8, virtual false, abstract: false, final false
   inline void OnEvent(::UnityEngine::InputSystem::LowLevel::InputEventPtr eventPtr, ::UnityEngine::InputSystem::InputDevice* device);
 
-  /// @brief Method OnGeneratePath, addr 0x6949a70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method OnGeneratePath, addr 0x6930ce8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation* OnGeneratePath(::System::Func_2<::UnityEngine::InputSystem::InputControl*, ::StringW>* callback);
 
-  /// @brief Method OnMatchWaitForAnother, addr 0x694813c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method OnMatchWaitForAnother, addr 0x692f3b4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation* OnMatchWaitForAnother(float_t seconds);
 
-  /// @brief Method OnPotentialMatch, addr 0x6949a68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method OnPotentialMatch, addr 0x6930ce0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation*
   OnPotentialMatch(::System::Action_1<::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation*>* callback);
 
-  /// @brief Method RemoveCandidate, addr 0x694a48c, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method RemoveCandidate, addr 0x6931704, size 0x128, virtual false, abstract: false, final false
   inline void RemoveCandidate(::UnityEngine::InputSystem::InputControl* control);
 
-  /// @brief Method Reset, addr 0x694a74c, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x69319c4, size 0x9c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation* Reset();
 
-  /// @brief Method ResetAfterMatchCompleted, addr 0x694b118, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method ResetAfterMatchCompleted, addr 0x6932390, size 0xfc, virtual false, abstract: false, final false
   inline void ResetAfterMatchCompleted();
 
-  /// @brief Method SortCandidatesByScore, addr 0x694a350, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method SortCandidatesByScore, addr 0x69315c8, size 0x13c, virtual false, abstract: false, final false
   inline void SortCandidatesByScore();
 
-  /// @brief Method Start, addr 0x6949abc, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x6930d34, size 0x1b4, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation* Start();
 
-  /// @brief Method ThrowIfRebindInProgress, addr 0x69494e8, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method ThrowIfRebindInProgress, addr 0x6930760, size 0x58, virtual false, abstract: false, final false
   inline void ThrowIfRebindInProgress();
 
-  /// @brief Method UnhookOnAfterUpdate, addr 0x694a690, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method UnhookOnAfterUpdate, addr 0x6931908, size 0x78, virtual false, abstract: false, final false
   inline void UnhookOnAfterUpdate();
 
-  /// @brief Method UnhookOnEvent, addr 0x694a618, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method UnhookOnEvent, addr 0x6931890, size 0x78, virtual false, abstract: false, final false
   inline void UnhookOnEvent();
 
-  /// @brief Method WithAction, addr 0x6947fa8, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method WithAction, addr 0x692f220, size 0x194, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation* WithAction(::UnityEngine::InputSystem::InputAction* action);
 
-  /// @brief Method WithActionEventNotificationsBeingSuppressed, addr 0x6949a88, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method WithActionEventNotificationsBeingSuppressed, addr 0x6930d00, size 0x34, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation* WithActionEventNotificationsBeingSuppressed(bool value);
 
-  /// @brief Method WithBindingGroup, addr 0x69498b4, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method WithBindingGroup, addr 0x6930b2c, size 0x74, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation* WithBindingGroup(::StringW group);
 
-  /// @brief Method WithBindingMask, addr 0x6949894, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method WithBindingMask, addr 0x6930b0c, size 0x20, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation* WithBindingMask(::System::Nullable_1<::UnityEngine::InputSystem::InputBinding> bindingMask);
 
-  /// @brief Method WithCancelingThrough, addr 0x69482c8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method WithCancelingThrough, addr 0x692f540, size 0x28, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation* WithCancelingThrough(::StringW binding);
 
-  /// @brief Method WithCancelingThrough, addr 0x6949588, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method WithCancelingThrough, addr 0x6930800, size 0x8c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation* WithCancelingThrough(::UnityEngine::InputSystem::InputControl* control);
 
-  /// @brief Method WithControlsExcluding, addr 0x6948144, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method WithControlsExcluding, addr 0x692f3bc, size 0x124, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation* WithControlsExcluding(::StringW path);
 
-  /// @brief Method WithControlsHavingToMatchPath, addr 0x6949770, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method WithControlsHavingToMatchPath, addr 0x69309e8, size 0x124, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation* WithControlsHavingToMatchPath(::StringW path);
 
   /// @brief Method WithExpectedControlType, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -972,31 +972,31 @@ public:
     requires(::cordl_internals::type_constraint<TControl, ::UnityEngine::InputSystem::InputControl*>)
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation* WithExpectedControlType();
 
-  /// @brief Method WithExpectedControlType, addr 0x6949540, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method WithExpectedControlType, addr 0x69307b8, size 0x48, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation* WithExpectedControlType(::StringW layoutName);
 
-  /// @brief Method WithExpectedControlType, addr 0x6949614, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method WithExpectedControlType, addr 0x693088c, size 0x15c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation* WithExpectedControlType(::System::Type* type);
 
-  /// @brief Method WithMagnitudeHavingToBeGreaterThan, addr 0x694994c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method WithMagnitudeHavingToBeGreaterThan, addr 0x6930bc4, size 0xc0, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation* WithMagnitudeHavingToBeGreaterThan(float_t magnitude);
 
-  /// @brief Method WithMatchingEventsBeingSuppressed, addr 0x6948268, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method WithMatchingEventsBeingSuppressed, addr 0x692f4e0, size 0x40, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation* WithMatchingEventsBeingSuppressed(bool value);
 
-  /// @brief Method WithRebindAddingNewBinding, addr 0x6949938, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method WithRebindAddingNewBinding, addr 0x6930bb0, size 0x14, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation* WithRebindAddingNewBinding(::StringW group);
 
-  /// @brief Method WithTargetBinding, addr 0x69482f0, size 0x4f4, virtual false, abstract: false, final false
+  /// @brief Method WithTargetBinding, addr 0x692f568, size 0x4f4, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation* WithTargetBinding(int32_t bindingIndex);
 
-  /// @brief Method WithTimeout, addr 0x6949a30, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method WithTimeout, addr 0x6930ca8, size 0x28, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation* WithTimeout(float_t timeInSeconds);
 
-  /// @brief Method WithoutGeneralizingPathOfSelectedControl, addr 0x6949928, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method WithoutGeneralizingPathOfSelectedControl, addr 0x6930ba0, size 0x10, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation* WithoutGeneralizingPathOfSelectedControl();
 
-  /// @brief Method WithoutIgnoringNoisyControls, addr 0x6949a0c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method WithoutIgnoringNoisyControls, addr 0x6930c84, size 0x24, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation* WithoutIgnoringNoisyControls();
 
   constexpr ::UnityEngine::InputSystem::InputAction* const& __cordl_internal_get_m_ActionToRebind() const;
@@ -1197,43 +1197,43 @@ public:
 
   constexpr void __cordl_internal_set_m_WaitSecondsAfterMatch(float_t value);
 
-  /// @brief Method .ctor, addr 0x6947efc, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x692f174, size 0xac, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_action, addr 0x6949354, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_action, addr 0x69305cc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputAction* get_action();
 
-  /// @brief Method get_bindingMask, addr 0x694935c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_bindingMask, addr 0x69305d4, size 0x10, virtual false, abstract: false, final false
   inline ::System::Nullable_1<::UnityEngine::InputSystem::InputBinding> get_bindingMask();
 
-  /// @brief Method get_canceled, addr 0x69494cc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_canceled, addr 0x6930744, size 0xc, virtual false, abstract: false, final false
   inline bool get_canceled();
 
-  /// @brief Method get_candidates, addr 0x694936c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_candidates, addr 0x69305e4, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlList_1<::UnityEngine::InputSystem::InputControl*> get_candidates();
 
-  /// @brief Method get_completed, addr 0x69494c0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_completed, addr 0x6930738, size 0xc, virtual false, abstract: false, final false
   inline bool get_completed();
 
-  /// @brief Method get_expectedControlType, addr 0x69482a8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_expectedControlType, addr 0x692f520, size 0x20, virtual false, abstract: false, final false
   inline ::StringW get_expectedControlType();
 
-  /// @brief Method get_magnitudes, addr 0x69493d8, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_magnitudes, addr 0x6930650, size 0x60, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<float_t> get_magnitudes();
 
-  /// @brief Method get_scores, addr 0x6949378, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_scores, addr 0x69305f0, size 0x60, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<float_t> get_scores();
 
-  /// @brief Method get_selectedControl, addr 0x6949438, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method get_selectedControl, addr 0x69306b0, size 0x7c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControl* get_selectedControl();
 
-  /// @brief Method get_startTime, addr 0x69494d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_startTime, addr 0x6930750, size 0x8, virtual false, abstract: false, final false
   inline double_t get_startTime();
 
-  /// @brief Method get_started, addr 0x69494b4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_started, addr 0x693072c, size 0xc, virtual false, abstract: false, final false
   inline bool get_started();
 
-  /// @brief Method get_timeout, addr 0x69494e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_timeout, addr 0x6930758, size 0x8, virtual false, abstract: false, final false
   inline float_t get_timeout();
 
   /// @brief Convert to "::System::IDisposable"
@@ -1254,7 +1254,7 @@ public:
   InputActionRebindingExtensions_RebindingOperation(InputActionRebindingExtensions_RebindingOperation const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10610 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10608 };
 
   /// @brief Field kDefaultMagnitudeThreshold offset 0xffffffff size 0x4
   static constexpr float_t kDefaultMagnitudeThreshold{ static_cast<float_t>(0.2f) };
@@ -1440,15 +1440,15 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Acquire, addr 0x694eee8, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Acquire, addr 0x6936160, size 0x64, virtual false, abstract: false, final false
   inline void Acquire();
 
-  /// @brief Method Dispose, addr 0x694ef4c, size 0xd4, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x69361c4, size 0xd4, virtual true, abstract: false, final true
   inline void Dispose();
 
   static inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_DeferBindingResolutionWrapper* New_ctor();
 
-  /// @brief Method .ctor, addr 0x694f344, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69365bc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::System::IDisposable"
@@ -1469,7 +1469,7 @@ public:
   InputActionRebindingExtensions_DeferBindingResolutionWrapper(InputActionRebindingExtensions_DeferBindingResolutionWrapper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10611 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10609 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -1500,7 +1500,7 @@ public:
 
   static inline ::UnityEngine::InputSystem::InputActionRebindingExtensions___c__DisplayClass25_0* New_ctor();
 
-  /// @brief Method <GetBindingDisplayString>b__0, addr 0x694f34c, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method <GetBindingDisplayString>b__0, addr 0x69365c4, size 0x16c, virtual false, abstract: false, final false
   inline ::StringW _GetBindingDisplayString_b__0(::StringW fragment);
 
   constexpr ::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<::UnityEngine::InputSystem::InputBinding> const& __cordl_internal_get_bindings() const;
@@ -1527,7 +1527,7 @@ public:
 
   constexpr void __cordl_internal_set_partStrings(::ArrayW<::StringW> value);
 
-  /// @brief Method .ctor, addr 0x694f348, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69365c0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1545,7 +1545,7 @@ public:
   InputActionRebindingExtensions___c__DisplayClass25_0(InputActionRebindingExtensions___c__DisplayClass25_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10612 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10610 };
 
   /// @brief Field bindings, offset: 0x10, size: 0x10, def value: None
   ::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<::UnityEngine::InputSystem::InputBinding> ___bindings;
@@ -1600,45 +1600,45 @@ public:
                       put = setStaticF_s_DeferBindingResolutionWrapper)) ::UnityEngine::InputSystem::InputActionRebindingExtensions_DeferBindingResolutionWrapper* s_DeferBindingResolutionWrapper;
 
   /// [Extension]
-  /// @brief Method AddBindingOverrideJsonTo, addr 0x6947078, size 0x224, virtual false, abstract: false, final false
+  /// @brief Method AddBindingOverrideJsonTo, addr 0x692e2f0, size 0x224, virtual false, abstract: false, final false
   static inline void AddBindingOverrideJsonTo(::UnityEngine::InputSystem::IInputActionCollection2* actions, ::UnityEngine::InputSystem::InputBinding binding,
                                               ::System::Collections::Generic::List_1<::UnityEngine::InputSystem::InputActionMap_BindingOverrideJson>* list,
                                               ::UnityEngine::InputSystem::InputAction* action);
 
   /// [Extension]
-  /// @brief Method ApplyBindingOverride, addr 0x69457b4, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method ApplyBindingOverride, addr 0x692ca2c, size 0x128, virtual false, abstract: false, final false
   static inline int32_t ApplyBindingOverride(::UnityEngine::InputSystem::InputActionMap* actionMap, ::UnityEngine::InputSystem::InputBinding bindingOverride);
 
   /// [Extension]
-  /// @brief Method ApplyBindingOverride, addr 0x69458dc, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method ApplyBindingOverride, addr 0x692cb54, size 0xbc, virtual false, abstract: false, final false
   static inline void ApplyBindingOverride(::UnityEngine::InputSystem::InputAction* action, int32_t bindingIndex, ::UnityEngine::InputSystem::InputBinding bindingOverride);
 
   /// [Extension]
-  /// @brief Method ApplyBindingOverride, addr 0x6945af0, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method ApplyBindingOverride, addr 0x692cd68, size 0x98, virtual false, abstract: false, final false
   static inline void ApplyBindingOverride(::UnityEngine::InputSystem::InputAction* action, int32_t bindingIndex, ::StringW path);
 
   /// [Extension]
-  /// @brief Method ApplyBindingOverride, addr 0x6945688, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method ApplyBindingOverride, addr 0x692c900, size 0x12c, virtual false, abstract: false, final false
   static inline void ApplyBindingOverride(::UnityEngine::InputSystem::InputAction* action, ::UnityEngine::InputSystem::InputBinding bindingOverride);
 
   /// [Extension]
-  /// @brief Method ApplyBindingOverride, addr 0x6945608, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method ApplyBindingOverride, addr 0x692c880, size 0x80, virtual false, abstract: false, final false
   static inline void ApplyBindingOverride(::UnityEngine::InputSystem::InputAction* action, ::StringW newPath, ::StringW group, ::StringW path);
 
   /// [Extension]
-  /// @brief Method ApplyBindingOverride, addr 0x6945998, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method ApplyBindingOverride, addr 0x692cc10, size 0x158, virtual false, abstract: false, final false
   static inline void ApplyBindingOverride(::UnityEngine::InputSystem::InputActionMap* actionMap, int32_t bindingIndex, ::UnityEngine::InputSystem::InputBinding bindingOverride);
 
   /// [Extension]
-  /// @brief Method ApplyBindingOverrides, addr 0x69462c0, size 0x350, virtual false, abstract: false, final false
+  /// @brief Method ApplyBindingOverrides, addr 0x692d538, size 0x350, virtual false, abstract: false, final false
   static inline void ApplyBindingOverrides(::UnityEngine::InputSystem::InputActionMap* actionMap, ::System::Collections::Generic::IEnumerable_1<::UnityEngine::InputSystem::InputBinding>* overrides);
 
   /// [Extension]
-  /// @brief Method ApplyBindingOverridesOnMatchingControls, addr 0x6946984, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method ApplyBindingOverridesOnMatchingControls, addr 0x692dbfc, size 0x15c, virtual false, abstract: false, final false
   static inline int32_t ApplyBindingOverridesOnMatchingControls(::UnityEngine::InputSystem::InputAction* action, ::UnityEngine::InputSystem::InputControl* control);
 
   /// [Extension]
-  /// @brief Method ApplyBindingOverridesOnMatchingControls, addr 0x6946ae0, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method ApplyBindingOverridesOnMatchingControls, addr 0x692dd58, size 0x124, virtual false, abstract: false, final false
   static inline int32_t ApplyBindingOverridesOnMatchingControls(::UnityEngine::InputSystem::InputActionMap* actionMap, ::UnityEngine::InputSystem::InputControl* control);
 
   /// [Extension]
@@ -1649,11 +1649,11 @@ public:
                                             ::UnityEngine::InputSystem::InputBinding bindingMask);
 
   /// [Extension]
-  /// @brief Method ApplyParameterOverride, addr 0x6944484, size 0x1d8, virtual false, abstract: false, final false
+  /// @brief Method ApplyParameterOverride, addr 0x692b6fc, size 0x1d8, virtual false, abstract: false, final false
   static inline void ApplyParameterOverride(::UnityEngine::InputSystem::InputAction* action, ::StringW name, ::UnityEngine::InputSystem::Utilities::PrimitiveValue value, int32_t bindingIndex);
 
   /// [Extension]
-  /// @brief Method ApplyParameterOverride, addr 0x694433c, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method ApplyParameterOverride, addr 0x692b5b4, size 0x148, virtual false, abstract: false, final false
   static inline void ApplyParameterOverride(::UnityEngine::InputSystem::InputAction* action, ::StringW name, ::UnityEngine::InputSystem::Utilities::PrimitiveValue value,
                                             ::UnityEngine::InputSystem::InputBinding bindingMask);
 
@@ -1665,7 +1665,7 @@ public:
                                             ::UnityEngine::InputSystem::InputBinding bindingMask);
 
   /// [Extension]
-  /// @brief Method ApplyParameterOverride, addr 0x6943c78, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method ApplyParameterOverride, addr 0x692aef0, size 0x128, virtual false, abstract: false, final false
   static inline void ApplyParameterOverride(::UnityEngine::InputSystem::InputActionMap* actionMap, ::StringW name, ::UnityEngine::InputSystem::Utilities::PrimitiveValue value,
                                             ::UnityEngine::InputSystem::InputBinding bindingMask);
 
@@ -1677,16 +1677,16 @@ public:
                                             ::UnityEngine::InputSystem::InputBinding bindingMask);
 
   /// [Extension]
-  /// @brief Method ApplyParameterOverride, addr 0x69441c0, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method ApplyParameterOverride, addr 0x692b438, size 0x17c, virtual false, abstract: false, final false
   static inline void ApplyParameterOverride(::UnityEngine::InputSystem::InputActionAsset* asset, ::StringW name, ::UnityEngine::InputSystem::Utilities::PrimitiveValue value,
                                             ::UnityEngine::InputSystem::InputBinding bindingMask);
 
-  /// @brief Method ApplyParameterOverride, addr 0x6943da0, size 0x420, virtual false, abstract: false, final false
+  /// @brief Method ApplyParameterOverride, addr 0x692b018, size 0x420, virtual false, abstract: false, final false
   static inline void ApplyParameterOverride(::UnityEngine::InputSystem::InputActionState* state, int32_t mapIndex,
                                             ::by_ref<::ArrayW<::UnityEngine::InputSystem::InputActionRebindingExtensions_ParameterOverride>> parameterOverrides,
                                             ::by_ref<int32_t> parameterOverridesCount, ::UnityEngine::InputSystem::InputActionRebindingExtensions_ParameterOverride parameterOverride);
 
-  /// @brief Method DeferBindingResolution, addr 0x69428c0, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method DeferBindingResolution, addr 0x6929b38, size 0xa4, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_DeferBindingResolutionWrapper* DeferBindingResolution();
 
   /// @brief Method ExtractParameterOverride, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -1696,54 +1696,54 @@ public:
                            ::UnityEngine::InputSystem::Utilities::PrimitiveValue value);
 
   /// [Extension]
-  /// @brief Method GetBindingDisplayString, addr 0x69450e0, size 0x528, virtual false, abstract: false, final false
+  /// @brief Method GetBindingDisplayString, addr 0x692c358, size 0x528, virtual false, abstract: false, final false
   static inline ::StringW GetBindingDisplayString(::UnityEngine::InputSystem::InputAction* action, int32_t bindingIndex, ::by_ref<::StringW> deviceLayoutName, ::by_ref<::StringW> controlPath,
                                                   ::UnityEngine::InputSystem::InputBinding_DisplayStringOptions options);
 
   /// [Extension]
-  /// @brief Method GetBindingDisplayString, addr 0x694506c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method GetBindingDisplayString, addr 0x692c2e4, size 0x74, virtual false, abstract: false, final false
   static inline ::StringW GetBindingDisplayString(::UnityEngine::InputSystem::InputAction* action, int32_t bindingIndex, ::UnityEngine::InputSystem::InputBinding_DisplayStringOptions options);
 
   /// [Extension]
-  /// @brief Method GetBindingDisplayString, addr 0x6944e90, size 0x1dc, virtual false, abstract: false, final false
+  /// @brief Method GetBindingDisplayString, addr 0x692c108, size 0x1dc, virtual false, abstract: false, final false
   static inline ::StringW GetBindingDisplayString(::UnityEngine::InputSystem::InputAction* action, ::UnityEngine::InputSystem::InputBinding bindingMask,
                                                   ::UnityEngine::InputSystem::InputBinding_DisplayStringOptions options);
 
   /// [Extension]
-  /// @brief Method GetBindingDisplayString, addr 0x6944d28, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method GetBindingDisplayString, addr 0x692bfa0, size 0x168, virtual false, abstract: false, final false
   static inline ::StringW GetBindingDisplayString(::UnityEngine::InputSystem::InputAction* action, ::UnityEngine::InputSystem::InputBinding_DisplayStringOptions options, ::StringW group);
 
   /// [Extension]
-  /// @brief Method GetBindingForControl, addr 0x6944a84, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method GetBindingForControl, addr 0x692bcfc, size 0x148, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<::UnityEngine::InputSystem::InputBinding> GetBindingForControl(::UnityEngine::InputSystem::InputAction* action, ::UnityEngine::InputSystem::InputControl* control);
 
   /// [Extension]
-  /// @brief Method GetBindingIndex, addr 0x69447e0, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method GetBindingIndex, addr 0x692ba58, size 0x110, virtual false, abstract: false, final false
   static inline int32_t GetBindingIndex(::UnityEngine::InputSystem::InputAction* action, ::UnityEngine::InputSystem::InputBinding bindingMask);
 
   /// [Extension]
-  /// @brief Method GetBindingIndex, addr 0x6944a00, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method GetBindingIndex, addr 0x692bc78, size 0x84, virtual false, abstract: false, final false
   static inline int32_t GetBindingIndex(::UnityEngine::InputSystem::InputAction* action, ::StringW group, ::StringW path);
 
   /// [Extension]
-  /// @brief Method GetBindingIndex, addr 0x69448f0, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method GetBindingIndex, addr 0x692bb68, size 0x110, virtual false, abstract: false, final false
   static inline int32_t GetBindingIndex(::UnityEngine::InputSystem::InputActionMap* actionMap, ::UnityEngine::InputSystem::InputBinding bindingMask);
 
   /// [Extension]
-  /// @brief Method GetBindingIndexForControl, addr 0x6944bcc, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method GetBindingIndexForControl, addr 0x692be44, size 0x15c, virtual false, abstract: false, final false
   static inline int32_t GetBindingIndexForControl(::UnityEngine::InputSystem::InputAction* action, ::UnityEngine::InputSystem::InputControl* control);
 
   /// [Extension]
-  /// @brief Method GetParameterValue, addr 0x6943aac, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method GetParameterValue, addr 0x692ad24, size 0x1cc, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<::UnityEngine::InputSystem::Utilities::PrimitiveValue> GetParameterValue(::UnityEngine::InputSystem::InputAction* action, ::StringW name, int32_t bindingIndex);
 
   /// [Extension]
-  /// @brief Method GetParameterValue, addr 0x6943628, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method GetParameterValue, addr 0x692a8a0, size 0x108, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<::UnityEngine::InputSystem::Utilities::PrimitiveValue> GetParameterValue(::UnityEngine::InputSystem::InputAction* action, ::StringW name,
                                                                                                               ::UnityEngine::InputSystem::InputBinding bindingMask);
 
   /// [Extension]
-  /// @brief Method GetParameterValue, addr 0x69437dc, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method GetParameterValue, addr 0x692aa54, size 0x170, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<::UnityEngine::InputSystem::Utilities::PrimitiveValue>
   GetParameterValue(::UnityEngine::InputSystem::InputAction* action, ::UnityEngine::InputSystem::InputActionRebindingExtensions_ParameterOverride parameterOverride);
 
@@ -1755,51 +1755,51 @@ public:
                                                                ::UnityEngine::InputSystem::InputBinding bindingMask);
 
   /// [Extension]
-  /// @brief Method LoadBindingOverridesFromJson, addr 0x69479e0, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method LoadBindingOverridesFromJson, addr 0x692ec58, size 0x19c, virtual false, abstract: false, final false
   static inline void LoadBindingOverridesFromJson(::UnityEngine::InputSystem::InputAction* action, ::StringW json, bool removeExisting);
 
   /// [Extension]
-  /// @brief Method LoadBindingOverridesFromJson, addr 0x6947588, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method LoadBindingOverridesFromJson, addr 0x692e800, size 0x188, virtual false, abstract: false, final false
   static inline void LoadBindingOverridesFromJson(::UnityEngine::InputSystem::IInputActionCollection2* actions, ::StringW json, bool removeExisting);
 
   /// [Extension]
-  /// @brief Method LoadBindingOverridesFromJsonInternal, addr 0x6947710, size 0x2d0, virtual false, abstract: false, final false
+  /// @brief Method LoadBindingOverridesFromJsonInternal, addr 0x692e988, size 0x2d0, virtual false, abstract: false, final false
   static inline void LoadBindingOverridesFromJsonInternal(::UnityEngine::InputSystem::IInputActionCollection2* actions, ::StringW json);
 
   /// [Extension]
-  /// @brief Method PerformInteractiveRebinding, addr 0x6947b7c, size 0x380, virtual false, abstract: false, final false
+  /// @brief Method PerformInteractiveRebinding, addr 0x692edf4, size 0x380, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_RebindingOperation* PerformInteractiveRebinding(::UnityEngine::InputSystem::InputAction* action, int32_t bindingIndex);
 
   /// [Extension]
-  /// @brief Method RemoveAllBindingOverrides, addr 0x6946190, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method RemoveAllBindingOverrides, addr 0x692d408, size 0x130, virtual false, abstract: false, final false
   static inline void RemoveAllBindingOverrides(::UnityEngine::InputSystem::InputAction* action);
 
   /// [Extension]
-  /// @brief Method RemoveAllBindingOverrides, addr 0x6945d0c, size 0x484, virtual false, abstract: false, final false
+  /// @brief Method RemoveAllBindingOverrides, addr 0x692cf84, size 0x484, virtual false, abstract: false, final false
   static inline void RemoveAllBindingOverrides(::UnityEngine::InputSystem::IInputActionCollection2* actions);
 
   /// [Extension]
-  /// @brief Method RemoveBindingOverride, addr 0x6945b88, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method RemoveBindingOverride, addr 0x692ce00, size 0x7c, virtual false, abstract: false, final false
   static inline void RemoveBindingOverride(::UnityEngine::InputSystem::InputAction* action, int32_t bindingIndex);
 
   /// [Extension]
-  /// @brief Method RemoveBindingOverride, addr 0x6945c04, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method RemoveBindingOverride, addr 0x692ce7c, size 0x84, virtual false, abstract: false, final false
   static inline void RemoveBindingOverride(::UnityEngine::InputSystem::InputAction* action, ::UnityEngine::InputSystem::InputBinding bindingMask);
 
   /// [Extension]
-  /// @brief Method RemoveBindingOverride, addr 0x6945c88, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method RemoveBindingOverride, addr 0x692cf00, size 0x84, virtual false, abstract: false, final false
   static inline void RemoveBindingOverride(::UnityEngine::InputSystem::InputActionMap* actionMap, ::UnityEngine::InputSystem::InputBinding bindingMask);
 
   /// [Extension]
-  /// @brief Method RemoveBindingOverrides, addr 0x6946610, size 0x374, virtual false, abstract: false, final false
+  /// @brief Method RemoveBindingOverrides, addr 0x692d888, size 0x374, virtual false, abstract: false, final false
   static inline void RemoveBindingOverrides(::UnityEngine::InputSystem::InputActionMap* actionMap, ::System::Collections::Generic::IEnumerable_1<::UnityEngine::InputSystem::InputBinding>* overrides);
 
   /// [Extension]
-  /// @brief Method SaveBindingOverridesAsJson, addr 0x694729c, size 0x2ec, virtual false, abstract: false, final false
+  /// @brief Method SaveBindingOverridesAsJson, addr 0x692e514, size 0x2ec, virtual false, abstract: false, final false
   static inline ::StringW SaveBindingOverridesAsJson(::UnityEngine::InputSystem::InputAction* action);
 
   /// [Extension]
-  /// @brief Method SaveBindingOverridesAsJson, addr 0x6946c04, size 0x474, virtual false, abstract: false, final false
+  /// @brief Method SaveBindingOverridesAsJson, addr 0x692de7c, size 0x474, virtual false, abstract: false, final false
   static inline ::StringW SaveBindingOverridesAsJson(::UnityEngine::InputSystem::IInputActionCollection2* actions);
 
   static inline ::UnityEngine::InputSystem::InputActionRebindingExtensions_DeferBindingResolutionWrapper* getStaticF_s_DeferBindingResolutionWrapper();
@@ -1821,7 +1821,7 @@ public:
   InputActionRebindingExtensions(InputActionRebindingExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10613 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10611 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

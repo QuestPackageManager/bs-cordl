@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Mono/Security/Cryptography/PKCS1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PKCS1)
 namespace System::Security::Cryptography {
@@ -40,33 +40,33 @@ public:
   /// @brief Field emptySHA512, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_emptySHA512, put = setStaticF_emptySHA512)) ::ArrayW<uint8_t> emptySHA512;
 
-  /// @brief Method Compare, addr 0x5f11b24, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method Compare, addr 0x5edcebc, size 0x70, virtual false, abstract: false, final false
   static inline bool Compare(::ArrayW<uint8_t> array1, ::ArrayW<uint8_t> array2);
 
-  /// @brief Method CreateFromName, addr 0x5f1213c, size 0x43c, virtual false, abstract: false, final false
+  /// @brief Method CreateFromName, addr 0x5edda94, size 0x43c, virtual false, abstract: false, final false
   static inline ::System::Security::Cryptography::HashAlgorithm* CreateFromName(::StringW name);
 
-  /// @brief Method Encode_v15, addr 0x5f12578, size 0x308, virtual false, abstract: false, final false
+  /// @brief Method CreateFromOid, addr 0x5edda34, size 0x60, virtual false, abstract: false, final false
+  static inline ::System::Security::Cryptography::HashAlgorithm* CreateFromOid(::StringW oid);
+
+  /// @brief Method Encode_v15, addr 0x5edd2bc, size 0x31c, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> Encode_v15(::System::Security::Cryptography::HashAlgorithm* hash, ::ArrayW<uint8_t> hashValue, int32_t emLength);
 
-  /// @brief Method I2OSP, addr 0x5f11b94, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method HashNameFromOid, addr 0x5edd5d8, size 0x41c, virtual false, abstract: false, final false
+  static inline ::StringW HashNameFromOid(::StringW oid, bool throwOnError);
+
+  /// @brief Method I2OSP, addr 0x5edcf2c, size 0x90, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> I2OSP(::ArrayW<uint8_t> x, int32_t size);
 
-  /// @brief Method OS2IP, addr 0x5f11c24, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method OS2IP, addr 0x5edcfbc, size 0xd0, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> OS2IP(::ArrayW<uint8_t> x);
 
-  /// @brief Method RSAVP1, addr 0x5f11cf4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method RSAVP1, addr 0x5edd08c, size 0x18, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> RSAVP1(::System::Security::Cryptography::RSA* rsa, ::ArrayW<uint8_t> s);
 
-  /// @brief Method Verify_v15, addr 0x5f11d0c, size 0x84, virtual false, abstract: false, final false
-  static inline bool Verify_v15(::System::Security::Cryptography::RSA* rsa, ::System::Security::Cryptography::HashAlgorithm* hash, ::ArrayW<uint8_t> hashValue, ::ArrayW<uint8_t> signature);
-
-  /// @brief Method Verify_v15, addr 0x5f11d90, size 0x218, virtual false, abstract: false, final false
+  /// @brief Method Verify_v15, addr 0x5edd0a4, size 0x218, virtual false, abstract: false, final false
   static inline bool Verify_v15(::System::Security::Cryptography::RSA* rsa, ::System::Security::Cryptography::HashAlgorithm* hash, ::ArrayW<uint8_t> hashValue, ::ArrayW<uint8_t> signature,
                                 bool tryNonStandardEncoding);
-
-  /// @brief Method Verify_v15, addr 0x5f11fa8, size 0x194, virtual false, abstract: false, final false
-  static inline bool Verify_v15(::System::Security::Cryptography::RSA* rsa, ::StringW hashName, ::ArrayW<uint8_t> hashValue, ::ArrayW<uint8_t> signature);
 
   static inline ::ArrayW<uint8_t> getStaticF_emptySHA1();
 
@@ -99,7 +99,7 @@ public:
   PKCS1(PKCS1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 2281 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20059 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

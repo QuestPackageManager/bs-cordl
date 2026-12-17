@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Zenject/PrefabFactory_3.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(PrefabFactory_3)
 namespace System {
 class Object;
@@ -99,7 +99,7 @@ public:
   PrefabFactory_3(PrefabFactory_3 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15479 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15477 };
 
   /// [Inject]
   /// @brief Field _container, offset: 0x10, size: 0x8, def value: None

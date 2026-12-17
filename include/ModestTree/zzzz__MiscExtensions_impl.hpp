@@ -13,7 +13,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (*)(::StringW, ::ArrayW<::System::Object*>)>(&::ModestTree::MiscExtensions::Fmt)> {
   constexpr static std::size_t size = 0x1a4;
-  constexpr static std::size_t addrs = 0x7319f5c;
+  constexpr static std::size_t addrs = 0x73011e4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -26,7 +26,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (*)(::System::Collections::Generic::IEnumerable_1<::StringW>*, ::StringW)>(&::ModestTree::MiscExtensions::Join)> {
   constexpr static std::size_t size = 0x68;
-  constexpr static std::size_t addrs = 0x731adc8;
+  constexpr static std::size_t addrs = 0x7302050;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -44,7 +44,7 @@ template <typename T> inline int32_t ModestTree::MiscExtensions::IndexOf(::Syste
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::ModestTree::MiscExtensions*>(),
                                                            { "IndexOf", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Collections::Generic::IList_1<T>*>(), ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, list, item);
 }
 inline ::StringW ModestTree::MiscExtensions::Join(::System::Collections::Generic::IEnumerable_1<::StringW>* values, ::StringW separator) {
@@ -59,21 +59,21 @@ template <typename T> inline void ModestTree::MiscExtensions::AllocFreeAddRange(
       (::i2c::find_method(
           ::i2c::class_of<::ModestTree::MiscExtensions*>(),
           { "AllocFreeAddRange", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Collections::Generic::IList_1<T>*>(), ::i2c::type_of<::System::Collections::Generic::IList_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, list, items);
 }
 template <typename T> inline void ModestTree::MiscExtensions::RemoveWithConfirm(::System::Collections::Generic::IList_1<T>* list, T item) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::ModestTree::MiscExtensions*>(),
                                                            { "RemoveWithConfirm", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Collections::Generic::IList_1<T>*>(), ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, list, item);
 }
 template <typename T> inline void ModestTree::MiscExtensions::RemoveWithConfirm(::System::Collections::Generic::LinkedList_1<T>* list, T item) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::ModestTree::MiscExtensions*>(),
                                               { "RemoveWithConfirm", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Collections::Generic::LinkedList_1<T>*>(), ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, list, item);
 }
 template <typename TKey, typename TVal> inline void ModestTree::MiscExtensions::RemoveWithConfirm(::System::Collections::Generic::IDictionary_2<TKey, TVal>* dictionary, TKey key) {
@@ -82,14 +82,14 @@ template <typename TKey, typename TVal> inline void ModestTree::MiscExtensions::
       (::i2c::find_method(
           ::i2c::class_of<::ModestTree::MiscExtensions*>(),
           { "RemoveWithConfirm", { ::i2c::class_of<TKey>(), ::i2c::class_of<TVal>() }, { ::i2c::type_of<::System::Collections::Generic::IDictionary_2<TKey, TVal>*>(), ::i2c::type_of<TKey>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TKey>(), ::i2c::class_of<TVal>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TKey>(), ::i2c::class_of<TVal>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, dictionary, key);
 }
 template <typename T> inline void ModestTree::MiscExtensions::RemoveWithConfirm(::System::Collections::Generic::HashSet_1<T>* set, T item) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::ModestTree::MiscExtensions*>(),
                                               { "RemoveWithConfirm", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Collections::Generic::HashSet_1<T>*>(), ::i2c::type_of<T>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, set, item);
 }
 template <typename TKey, typename TVal> inline TVal ModestTree::MiscExtensions::GetValueAndRemove(::System::Collections::Generic::IDictionary_2<TKey, TVal>* dictionary, TKey key) {
@@ -98,7 +98,7 @@ template <typename TKey, typename TVal> inline TVal ModestTree::MiscExtensions::
       (::i2c::find_method(
           ::i2c::class_of<::ModestTree::MiscExtensions*>(),
           { "GetValueAndRemove", { ::i2c::class_of<TKey>(), ::i2c::class_of<TVal>() }, { ::i2c::type_of<::System::Collections::Generic::IDictionary_2<TKey, TVal>*>(), ::i2c::type_of<TKey>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TKey>(), ::i2c::class_of<TVal>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TKey>(), ::i2c::class_of<TVal>() }));
   return ::cordl_internals::RunMethodRethrow<TVal>(nullptr, ___internal_method, dictionary, key);
 }
 // Ctor Parameters []

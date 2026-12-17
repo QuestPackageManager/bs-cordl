@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Parameters/IesWithCipherParameters.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Crypto/Parameters/zzzz__IesParameters_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(IesWithCipherParameters)
 // Forward declare root types
@@ -34,10 +34,10 @@ public:
 
   constexpr void __cordl_internal_set_cipherKeySize(int32_t value);
 
-  /// @brief Method .ctor, addr 0x36c3f90, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36ae7a8, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> derivation, ::ArrayW<uint8_t> encoding, int32_t macKeySize, int32_t cipherKeySize);
 
-  /// @brief Method get_CipherKeySize, addr 0x36c3f9c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CipherKeySize, addr 0x36ae7b4, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_CipherKeySize();
 
 protected:

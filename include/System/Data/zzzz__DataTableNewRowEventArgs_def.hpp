@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Data/DataTableNewRowEventArgs.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__EventArgs_def.hpp"
@@ -33,7 +33,7 @@ public:
 
   constexpr void __cordl_internal_set__Row_k__BackingField(::System::Data::DataRow* value);
 
-  /// @brief Method .ctor, addr 0x648a3f0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6471668, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(::System::Data::DataRow* dataRow);
 
 protected:
@@ -51,7 +51,7 @@ public:
   DataTableNewRowEventArgs(DataTableNewRowEventArgs const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14040 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14038 };
 
   /// [CompilerGenerated]
   /// @brief Field <Row>k__BackingField, offset: 0x10, size: 0x8, def value: None

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "TMPro/TMP_MaterialManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -136,7 +136,7 @@ public:
 
   constexpr void __cordl_internal_set_sourceMaterialCRC(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6ddcac4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6dc3d3c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -154,7 +154,7 @@ public:
   TMP_MaterialManager_FallbackMaterial(TMP_MaterialManager_FallbackMaterial const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16214 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16212 };
 
   /// @brief Field fallbackID, offset: 0x10, size: 0x8, def value: None
   int64_t ___fallbackID;
@@ -232,7 +232,7 @@ public:
 
   constexpr void __cordl_internal_set_stencilMaterial(::UnityW<::UnityEngine::Material> value);
 
-  /// @brief Method .ctor, addr 0x6ddaf9c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6dc2214, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -250,7 +250,7 @@ public:
   TMP_MaterialManager_MaskingMaterial(TMP_MaterialManager_MaskingMaterial const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16215 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16213 };
 
   /// @brief Field baseMaterial, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::UnityEngine::Material> ___baseMaterial;
@@ -291,7 +291,7 @@ public:
 
   static inline ::TMPro::TMP_MaterialManager___c__DisplayClass11_0* New_ctor();
 
-  /// @brief Method <AddMaskingMaterial>b__0, addr 0x6ddd430, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method <AddMaskingMaterial>b__0, addr 0x6dc46a8, size 0x7c, virtual false, abstract: false, final false
   inline bool _AddMaskingMaterial_b__0(::TMPro::TMP_MaterialManager_MaskingMaterial* item);
 
   constexpr ::UnityW<::UnityEngine::Material> const& __cordl_internal_get_stencilMaterial() const;
@@ -300,7 +300,7 @@ public:
 
   constexpr void __cordl_internal_set_stencilMaterial(::UnityW<::UnityEngine::Material> value);
 
-  /// @brief Method .ctor, addr 0x6ddb670, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6dc28e8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -318,7 +318,7 @@ public:
   TMP_MaterialManager___c__DisplayClass11_0(TMP_MaterialManager___c__DisplayClass11_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16216 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16214 };
 
   /// @brief Field stencilMaterial, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::UnityEngine::Material> ___stencilMaterial;
@@ -344,7 +344,7 @@ public:
 
   static inline ::TMPro::TMP_MaterialManager___c__DisplayClass12_0* New_ctor();
 
-  /// @brief Method <RemoveStencilMaterial>b__0, addr 0x6ddd4ac, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method <RemoveStencilMaterial>b__0, addr 0x6dc4724, size 0x7c, virtual false, abstract: false, final false
   inline bool _RemoveStencilMaterial_b__0(::TMPro::TMP_MaterialManager_MaskingMaterial* item);
 
   constexpr ::UnityW<::UnityEngine::Material> const& __cordl_internal_get_stencilMaterial() const;
@@ -353,7 +353,7 @@ public:
 
   constexpr void __cordl_internal_set_stencilMaterial(::UnityW<::UnityEngine::Material> value);
 
-  /// @brief Method .ctor, addr 0x6ddb7e0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6dc2a58, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -371,7 +371,7 @@ public:
   TMP_MaterialManager___c__DisplayClass12_0(TMP_MaterialManager___c__DisplayClass12_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16217 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16215 };
 
   /// @brief Field stencilMaterial, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::UnityEngine::Material> ___stencilMaterial;
@@ -397,7 +397,7 @@ public:
 
   static inline ::TMPro::TMP_MaterialManager___c__DisplayClass13_0* New_ctor();
 
-  /// @brief Method <ReleaseBaseMaterial>b__0, addr 0x6ddd528, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method <ReleaseBaseMaterial>b__0, addr 0x6dc47a0, size 0x7c, virtual false, abstract: false, final false
   inline bool _ReleaseBaseMaterial_b__0(::TMPro::TMP_MaterialManager_MaskingMaterial* item);
 
   constexpr ::UnityW<::UnityEngine::Material> const& __cordl_internal_get_baseMaterial() const;
@@ -406,7 +406,7 @@ public:
 
   constexpr void __cordl_internal_set_baseMaterial(::UnityW<::UnityEngine::Material> value);
 
-  /// @brief Method .ctor, addr 0x6ddbcc4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6dc2f3c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -424,7 +424,7 @@ public:
   TMP_MaterialManager___c__DisplayClass13_0(TMP_MaterialManager___c__DisplayClass13_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16218 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16216 };
 
   /// @brief Field baseMaterial, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::UnityEngine::Material> ___baseMaterial;
@@ -450,7 +450,7 @@ public:
 
   static inline ::TMPro::TMP_MaterialManager___c__DisplayClass9_0* New_ctor();
 
-  /// @brief Method <GetBaseMaterial>b__0, addr 0x6ddd5a4, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method <GetBaseMaterial>b__0, addr 0x6dc481c, size 0x7c, virtual false, abstract: false, final false
   inline bool _GetBaseMaterial_b__0(::TMPro::TMP_MaterialManager_MaskingMaterial* item);
 
   constexpr ::UnityW<::UnityEngine::Material> const& __cordl_internal_get_stencilMaterial() const;
@@ -459,7 +459,7 @@ public:
 
   constexpr void __cordl_internal_set_stencilMaterial(::UnityW<::UnityEngine::Material> value);
 
-  /// @brief Method .ctor, addr 0x6ddb33c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6dc25b4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -477,7 +477,7 @@ public:
   TMP_MaterialManager___c__DisplayClass9_0(TMP_MaterialManager___c__DisplayClass9_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16219 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16217 };
 
   /// @brief Field stencilMaterial, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::UnityEngine::Material> ___stencilMaterial;
@@ -526,61 +526,61 @@ public:
   /// @brief Field m_materialList, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_m_materialList, put = setStaticF_m_materialList)) ::System::Collections::Generic::List_1<::TMPro::TMP_MaterialManager_MaskingMaterial*>* m_materialList;
 
-  /// @brief Method AddFallbackMaterialReference, addr 0x6ddceec, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method AddFallbackMaterialReference, addr 0x6dc4164, size 0x154, virtual false, abstract: false, final false
   static inline void AddFallbackMaterialReference(::UnityEngine::Material* targetMaterial);
 
-  /// @brief Method AddMaskingMaterial, addr 0x6ddb3f8, size 0x278, virtual false, abstract: false, final false
+  /// @brief Method AddMaskingMaterial, addr 0x6dc2670, size 0x278, virtual false, abstract: false, final false
   static inline void AddMaskingMaterial(::UnityEngine::Material* baseMaterial, ::UnityEngine::Material* stencilMaterial, int32_t stencilID);
 
-  /// @brief Method CleanupFallbackMaterials, addr 0x6dd9bd0, size 0x254, virtual false, abstract: false, final false
+  /// @brief Method CleanupFallbackMaterials, addr 0x6dc0e48, size 0x254, virtual false, abstract: false, final false
   static inline void CleanupFallbackMaterials();
 
-  /// @brief Method ClearMaterials, addr 0x6ddbcc8, size 0x1fc, virtual false, abstract: false, final false
+  /// @brief Method ClearMaterials, addr 0x6dc2f40, size 0x1fc, virtual false, abstract: false, final false
   static inline void ClearMaterials();
 
-  /// @brief Method CopyMaterialPresetProperties, addr 0x6ddc870, size 0x254, virtual false, abstract: false, final false
+  /// @brief Method CopyMaterialPresetProperties, addr 0x6dc3ae8, size 0x254, virtual false, abstract: false, final false
   static inline void CopyMaterialPresetProperties(::UnityEngine::Material* source, ::UnityEngine::Material* destination);
 
-  /// @brief Method FindRootSortOverrideCanvas, addr 0x6ddc1ac, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method FindRootSortOverrideCanvas, addr 0x6dc3424, size 0x1c0, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Transform> FindRootSortOverrideCanvas(::UnityEngine::Transform* start);
 
-  /// @brief Method GetBaseMaterial, addr 0x6ddb1cc, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method GetBaseMaterial, addr 0x6dc2444, size 0x170, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Material> GetBaseMaterial(::UnityEngine::Material* stencilMaterial);
 
-  /// @brief Method GetFallbackMaterial, addr 0x6ddc58c, size 0x2e4, virtual false, abstract: false, final false
+  /// @brief Method GetFallbackMaterial, addr 0x6dc3804, size 0x2e4, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Material> GetFallbackMaterial(::TMPro::TMP_FontAsset* fontAsset, ::UnityEngine::Material* sourceMaterial, int32_t atlasIndex);
 
-  /// @brief Method GetFallbackMaterial, addr 0x6ddcac8, size 0x424, virtual false, abstract: false, final false
+  /// @brief Method GetFallbackMaterial, addr 0x6dc3d40, size 0x424, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Material> GetFallbackMaterial(::UnityEngine::Material* sourceMaterial, ::UnityEngine::Material* targetMaterial);
 
-  /// @brief Method GetMaterialForRendering, addr 0x6ddc36c, size 0x220, virtual false, abstract: false, final false
+  /// @brief Method GetMaterialForRendering, addr 0x6dc35e4, size 0x220, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Material> GetMaterialForRendering(::UnityEngine::UI::MaskableGraphic* graphic, ::UnityEngine::Material* baseMaterial);
 
-  /// @brief Method GetStencilID, addr 0x6ddbec4, size 0x2e8, virtual false, abstract: false, final false
+  /// @brief Method GetStencilID, addr 0x6dc313c, size 0x2e8, virtual false, abstract: false, final false
   static inline int32_t GetStencilID(::UnityEngine::GameObject* obj);
 
-  /// @brief Method GetStencilMaterial, addr 0x6dd9e24, size 0x3b4, virtual false, abstract: false, final false
+  /// @brief Method GetStencilMaterial, addr 0x6dc109c, size 0x3b4, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Material> GetStencilMaterial(::UnityEngine::Material* baseMaterial, int32_t stencilID);
 
-  /// @brief Method OnPreRender, addr 0x6dd9b54, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method OnPreRender, addr 0x6dc0dcc, size 0x7c, virtual false, abstract: false, final false
   static inline void OnPreRender();
 
-  /// @brief Method ReleaseBaseMaterial, addr 0x6ddb7e4, size 0x4e0, virtual false, abstract: false, final false
+  /// @brief Method ReleaseBaseMaterial, addr 0x6dc2a5c, size 0x4e0, virtual false, abstract: false, final false
   static inline void ReleaseBaseMaterial(::UnityEngine::Material* baseMaterial);
 
-  /// @brief Method ReleaseFallbackMaterial, addr 0x6ddd22c, size 0x204, virtual false, abstract: false, final false
+  /// @brief Method ReleaseFallbackMaterial, addr 0x6dc44a4, size 0x204, virtual false, abstract: false, final false
   static inline void ReleaseFallbackMaterial(::UnityEngine::Material* fallbackMaterial);
 
-  /// @brief Method ReleaseStencilMaterial, addr 0x6ddafa0, size 0x22c, virtual false, abstract: false, final false
+  /// @brief Method ReleaseStencilMaterial, addr 0x6dc2218, size 0x22c, virtual false, abstract: false, final false
   static inline void ReleaseStencilMaterial(::UnityEngine::Material* stencilMaterial);
 
-  /// @brief Method RemoveFallbackMaterialReference, addr 0x6ddd040, size 0x1ec, virtual false, abstract: false, final false
+  /// @brief Method RemoveFallbackMaterialReference, addr 0x6dc42b8, size 0x1ec, virtual false, abstract: false, final false
   static inline void RemoveFallbackMaterialReference(::UnityEngine::Material* targetMaterial);
 
-  /// @brief Method RemoveStencilMaterial, addr 0x6ddb674, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method RemoveStencilMaterial, addr 0x6dc28ec, size 0x16c, virtual false, abstract: false, final false
   static inline void RemoveStencilMaterial(::UnityEngine::Material* stencilMaterial);
 
-  /// @brief Method SetStencil, addr 0x6ddb340, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method SetStencil, addr 0x6dc25b8, size 0xb8, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Material> SetStencil(::UnityEngine::Material* material, int32_t stencilID);
 
   static inline bool getStaticF_isFallbackListDirty();
@@ -618,7 +618,7 @@ public:
   TMP_MaterialManager(TMP_MaterialManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16220 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16218 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

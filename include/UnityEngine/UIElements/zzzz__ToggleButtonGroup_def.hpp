@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/ToggleButtonGroup.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__BaseField_1_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__ToggleButtonGroupState_def.hpp"
 #include "UnityEngine/UIElements/zzzz__UxmlFactory_2_def.hpp"
 #include "UnityEngine/UIElements/zzzz__VisualElement_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ToggleButtonGroup)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -76,7 +76,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::ToggleButtonGroup_UxmlFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x724b94c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7232bd0, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -118,7 +118,7 @@ public:
   __declspec(property(get = __cordl_internal_get_m_IsMultipleSelection,
                       put = __cordl_internal_set_m_IsMultipleSelection)) ::UnityEngine::UIElements::UxmlBoolAttributeDescription* m_IsMultipleSelection;
 
-  /// @brief Method Init, addr 0x724b9b4, size 0x160, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x7232c38, size 0x160, virtual true, abstract: false, final false
   inline void Init(::UnityEngine::UIElements::VisualElement* ve, ::UnityEngine::UIElements::IUxmlAttributes* bag, ::UnityEngine::UIElements::CreationContext cc);
 
   static inline ::UnityEngine::UIElements::ToggleButtonGroup_UxmlTraits* New_ctor();
@@ -135,7 +135,7 @@ public:
 
   constexpr void __cordl_internal_set_m_IsMultipleSelection(::UnityEngine::UIElements::UxmlBoolAttributeDescription* value);
 
-  /// @brief Method .ctor, addr 0x724bb14, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7232d98, size 0xe0, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -183,10 +183,10 @@ public:
 
   static inline ::UnityEngine::UIElements::ToggleButtonGroup_ButtonGroupContainer* New_ctor(::UnityEngine::UIElements::ToggleButtonGroup* group);
 
-  /// @brief Method OnChildAdded, addr 0x724bbf4, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method OnChildAdded, addr 0x7232e78, size 0x14, virtual true, abstract: false, final false
   inline void OnChildAdded(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method OnChildRemoved, addr 0x724bc08, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method OnChildRemoved, addr 0x7232e8c, size 0x14, virtual true, abstract: false, final false
   inline void OnChildRemoved(::UnityEngine::UIElements::VisualElement* ve);
 
   constexpr ::UnityEngine::UIElements::ToggleButtonGroup* const& __cordl_internal_get_m_Group() const;
@@ -195,7 +195,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Group(::UnityEngine::UIElements::ToggleButtonGroup* value);
 
-  /// @brief Method .ctor, addr 0x724a2b4, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7231538, size 0x70, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::ToggleButtonGroup* group);
 
 protected:
@@ -305,28 +305,28 @@ public:
 
   static inline ::UnityEngine::UIElements::ToggleButtonGroup* New_ctor(::StringW label, ::UnityEngine::UIElements::ToggleButtonGroupState toggleButtonGroupState);
 
-  /// @brief Method OnButtonGroupContainerElementAdded, addr 0x724a958, size 0x340, virtual false, abstract: false, final false
+  /// @brief Method OnButtonGroupContainerElementAdded, addr 0x7231bdc, size 0x340, virtual false, abstract: false, final false
   inline void OnButtonGroupContainerElementAdded(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method OnButtonGroupContainerElementRemoved, addr 0x724ae34, size 0x378, virtual false, abstract: false, final false
+  /// @brief Method OnButtonGroupContainerElementRemoved, addr 0x72320b8, size 0x378, virtual false, abstract: false, final false
   inline void OnButtonGroupContainerElementRemoved(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method OnOptionChange, addr 0x724b1ac, size 0x300, virtual false, abstract: false, final false
+  /// @brief Method OnOptionChange, addr 0x7232430, size 0x300, virtual false, abstract: false, final false
   inline void OnOptionChange(::UnityEngine::UIElements::EventBase* evt);
 
-  /// @brief Method OnViewDataReady, addr 0x724a334, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method OnViewDataReady, addr 0x72315b8, size 0x78, virtual true, abstract: false, final false
   inline void OnViewDataReady();
 
-  /// @brief Method SetValueWithoutNotify, addr 0x724a774, size 0x1e4, virtual true, abstract: false, final false
+  /// @brief Method SetValueWithoutNotify, addr 0x72319f8, size 0x1e4, virtual true, abstract: false, final false
   inline void SetValueWithoutNotify(::UnityEngine::UIElements::ToggleButtonGroupState newValue);
 
-  /// @brief Method UpdateButtonStates, addr 0x724a3ac, size 0x234, virtual false, abstract: false, final false
+  /// @brief Method UpdateButtonStates, addr 0x7231630, size 0x234, virtual false, abstract: false, final false
   inline void UpdateButtonStates(::UnityEngine::UIElements::ToggleButtonGroupState options);
 
-  /// @brief Method UpdateButtonsStyling, addr 0x724ac98, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method UpdateButtonsStyling, addr 0x7231f1c, size 0x19c, virtual false, abstract: false, final false
   inline void UpdateButtonsStyling();
 
-  /// @brief Method UpdateMixedValueContent, addr 0x724a5e0, size 0x194, virtual true, abstract: false, final false
+  /// @brief Method UpdateMixedValueContent, addr 0x7231864, size 0x194, virtual true, abstract: false, final false
   inline void UpdateMixedValueContent();
 
   constexpr bool const& __cordl_internal_get_m_AllowEmptySelection() const;
@@ -359,13 +359,13 @@ public:
 
   constexpr void __cordl_internal_set_m_IsMultipleSelection(bool value);
 
-  /// @brief Method .ctor, addr 0x7249ef4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7231178, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x7249f04, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7231188, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW label);
 
-  /// @brief Method .ctor, addr 0x724a05c, size 0x258, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72312e0, size 0x258, virtual false, abstract: false, final false
   inline void _ctor(::StringW label, ::UnityEngine::UIElements::ToggleButtonGroupState toggleButtonGroupState);
 
   static inline ::UnityEngine::UIElements::BindingId getStaticF_allowEmptySelectionProperty();
@@ -392,13 +392,13 @@ public:
 
   static inline ::StringW getStaticF_ussClassName();
 
-  /// @brief Method get_allowEmptySelection, addr 0x7249d04, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_allowEmptySelection, addr 0x7230f88, size 0x8, virtual false, abstract: false, final false
   inline bool get_allowEmptySelection();
 
-  /// @brief Method get_contentContainer, addr 0x724a324, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method get_contentContainer, addr 0x72315a8, size 0x10, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::VisualElement* get_contentContainer();
 
-  /// @brief Method get_isMultipleSelection, addr 0x724989c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isMultipleSelection, addr 0x7230b20, size 0x8, virtual false, abstract: false, final false
   inline bool get_isMultipleSelection();
 
   static inline void setStaticF_allowEmptySelectionProperty(::UnityEngine::UIElements::BindingId value);
@@ -425,10 +425,10 @@ public:
 
   static inline void setStaticF_ussClassName(::StringW value);
 
-  /// @brief Method set_allowEmptySelection, addr 0x7249d0c, size 0x1e8, virtual false, abstract: false, final false
+  /// @brief Method set_allowEmptySelection, addr 0x7230f90, size 0x1e8, virtual false, abstract: false, final false
   inline void set_allowEmptySelection(bool value);
 
-  /// @brief Method set_isMultipleSelection, addr 0x72498a4, size 0x1e8, virtual false, abstract: false, final false
+  /// @brief Method set_isMultipleSelection, addr 0x7230b28, size 0x1e8, virtual false, abstract: false, final false
   inline void set_isMultipleSelection(bool value);
 
 protected:

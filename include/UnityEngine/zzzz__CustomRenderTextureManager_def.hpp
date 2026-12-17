@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/CustomRenderTextureManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -33,11 +33,11 @@ public:
   __declspec(property(get = getStaticF_textureUnloaded, put = setStaticF_textureUnloaded)) ::System::Action_1<::UnityW<::UnityEngine::CustomRenderTexture>>* textureUnloaded;
 
   /// [RequiredByNativeCode]
-  /// @brief Method InvokeOnTextureLoaded_Internal, addr 0x6f14fe0, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method InvokeOnTextureLoaded_Internal, addr 0x6efc258, size 0x70, virtual false, abstract: false, final false
   static inline void InvokeOnTextureLoaded_Internal(::UnityEngine::CustomRenderTexture* source);
 
   /// [RequiredByNativeCode]
-  /// @brief Method InvokeOnTextureUnloaded_Internal, addr 0x6f15050, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method InvokeOnTextureUnloaded_Internal, addr 0x6efc2c8, size 0x70, virtual false, abstract: false, final false
   static inline void InvokeOnTextureUnloaded_Internal(::UnityEngine::CustomRenderTexture* source);
 
   static inline ::System::Action_1<::UnityW<::UnityEngine::CustomRenderTexture>>* getStaticF_textureLoaded();
@@ -63,7 +63,7 @@ public:
   CustomRenderTextureManager(CustomRenderTextureManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9706 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9704 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

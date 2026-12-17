@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "TMPro/TextContainer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "TMPro/zzzz__TextContainerAnchors_def.hpp"
@@ -9,7 +9,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Vector2_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
 #include "UnityEngine/zzzz__Vector4_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(TextContainer)
 namespace TMPro {
@@ -117,33 +117,33 @@ public:
 
   __declspec(property(get = get_worldCorners)) ::ArrayW<::UnityEngine::Vector3> worldCorners;
 
-  /// @brief Method Awake, addr 0x6e01ee8, size 0xc8, virtual true, abstract: false, final false
+  /// @brief Method Awake, addr 0x6de9160, size 0xc8, virtual true, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method GetAnchorPosition, addr 0x6e015f0, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method GetAnchorPosition, addr 0x6de8868, size 0xf8, virtual false, abstract: false, final false
   inline ::TMPro::TextContainerAnchors GetAnchorPosition(::UnityEngine::Vector2 pivot);
 
-  /// @brief Method GetPivot, addr 0x6e01844, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method GetPivot, addr 0x6de8abc, size 0x7c, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 GetPivot(::TMPro::TextContainerAnchors anchor);
 
   static inline ::TMPro::TextContainer* New_ctor();
 
-  /// @brief Method OnContainerChanged, addr 0x6e016e8, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method OnContainerChanged, addr 0x6de8960, size 0x11c, virtual false, abstract: false, final false
   inline void OnContainerChanged();
 
-  /// @brief Method OnDisable, addr 0x6e01fb4, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x6de922c, size 0x4, virtual true, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x6e01fb0, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x6de9228, size 0x4, virtual true, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnRectTransformDimensionsChange, addr 0x6e02154, size 0x168, virtual true, abstract: false, final false
+  /// @brief Method OnRectTransformDimensionsChange, addr 0x6de93cc, size 0x168, virtual true, abstract: false, final false
   inline void OnRectTransformDimensionsChange();
 
-  /// @brief Method SetRect, addr 0x6e01b00, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method SetRect, addr 0x6de8d78, size 0x68, virtual false, abstract: false, final false
   inline void SetRect(::UnityEngine::Vector2 size);
 
-  /// @brief Method UpdateCorners, addr 0x6e01fb8, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method UpdateCorners, addr 0x6de9230, size 0x19c, virtual false, abstract: false, final false
   inline void UpdateCorners();
 
   constexpr ::TMPro::TextContainerAnchors const& __cordl_internal_get_m_anchorPosition() const;
@@ -218,83 +218,83 @@ public:
 
   constexpr void __cordl_internal_set_m_worldCorners(::ArrayW<::UnityEngine::Vector3> value);
 
-  /// @brief Method .ctor, addr 0x6e022bc, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6de9534, size 0x78, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Vector2 getStaticF_k_defaultSize();
 
-  /// @brief Method get_anchorPosition, addr 0x6e01804, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_anchorPosition, addr 0x6de8a7c, size 0x8, virtual false, abstract: false, final false
   inline ::TMPro::TextContainerAnchors get_anchorPosition();
 
-  /// @brief Method get_corners, addr 0x6e01d38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_corners, addr 0x6de8fb0, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Vector3> get_corners();
 
-  /// @brief Method get_hasChanged, addr 0x6e01584, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_hasChanged, addr 0x6de87fc, size 0x8, virtual false, abstract: false, final false
   inline bool get_hasChanged();
 
-  /// @brief Method get_height, addr 0x6e01c40, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method get_height, addr 0x6de8eb8, size 0x58, virtual false, abstract: false, final false
   inline float_t get_height();
 
-  /// @brief Method get_isAutoFitting, addr 0x6e01d28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isAutoFitting, addr 0x6de8fa0, size 0x8, virtual false, abstract: false, final false
   inline bool get_isAutoFitting();
 
-  /// @brief Method get_isDefaultHeight, addr 0x6e01d20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isDefaultHeight, addr 0x6de8f98, size 0x8, virtual false, abstract: false, final false
   inline bool get_isDefaultHeight();
 
-  /// @brief Method get_isDefaultWidth, addr 0x6e01d18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isDefaultWidth, addr 0x6de8f90, size 0x8, virtual false, abstract: false, final false
   inline bool get_isDefaultWidth();
 
-  /// @brief Method get_margins, addr 0x6e01d48, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_margins, addr 0x6de8fc0, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector4 get_margins();
 
-  /// @brief Method get_pivot, addr 0x6e01594, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_pivot, addr 0x6de880c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_pivot();
 
-  /// @brief Method get_rect, addr 0x6e018c0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_rect, addr 0x6de8b38, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Rect get_rect();
 
-  /// @brief Method get_rectTransform, addr 0x6e01db0, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method get_rectTransform, addr 0x6de9028, size 0x9c, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::RectTransform> get_rectTransform();
 
-  /// @brief Method get_size, addr 0x6e019ec, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method get_size, addr 0x6de8c64, size 0x58, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_size();
 
-  /// @brief Method get_textMeshPro, addr 0x6e01e4c, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method get_textMeshPro, addr 0x6de90c4, size 0x9c, virtual false, abstract: false, final false
   inline ::UnityW<::TMPro::TextMeshPro> get_textMeshPro();
 
-  /// @brief Method get_width, addr 0x6e01b68, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method get_width, addr 0x6de8de0, size 0x58, virtual false, abstract: false, final false
   inline float_t get_width();
 
-  /// @brief Method get_worldCorners, addr 0x6e01d40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_worldCorners, addr 0x6de8fb8, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Vector3> get_worldCorners();
 
   static inline void setStaticF_k_defaultSize(::UnityEngine::Vector2 value);
 
-  /// @brief Method set_anchorPosition, addr 0x6e0180c, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method set_anchorPosition, addr 0x6de8a84, size 0x38, virtual false, abstract: false, final false
   inline void set_anchorPosition(::TMPro::TextContainerAnchors value);
 
-  /// @brief Method set_hasChanged, addr 0x6e0158c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_hasChanged, addr 0x6de8804, size 0x8, virtual false, abstract: false, final false
   inline void set_hasChanged(bool value);
 
-  /// @brief Method set_height, addr 0x6e01c98, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method set_height, addr 0x6de8f10, size 0x80, virtual false, abstract: false, final false
   inline void set_height(float_t value);
 
-  /// @brief Method set_isAutoFitting, addr 0x6e01d30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isAutoFitting, addr 0x6de8fa8, size 0x8, virtual false, abstract: false, final false
   inline void set_isAutoFitting(bool value);
 
-  /// @brief Method set_margins, addr 0x6e01d54, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method set_margins, addr 0x6de8fcc, size 0x5c, virtual false, abstract: false, final false
   inline void set_margins(::UnityEngine::Vector4 value);
 
-  /// @brief Method set_pivot, addr 0x6e0159c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method set_pivot, addr 0x6de8814, size 0x54, virtual false, abstract: false, final false
   inline void set_pivot(::UnityEngine::Vector2 value);
 
-  /// @brief Method set_rect, addr 0x6e018cc, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method set_rect, addr 0x6de8b44, size 0x120, virtual false, abstract: false, final false
   inline void set_rect(::UnityEngine::Rect value);
 
-  /// @brief Method set_size, addr 0x6e01a44, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method set_size, addr 0x6de8cbc, size 0xbc, virtual false, abstract: false, final false
   inline void set_size(::UnityEngine::Vector2 value);
 
-  /// @brief Method set_width, addr 0x6e01bc0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method set_width, addr 0x6de8e38, size 0x80, virtual false, abstract: false, final false
   inline void set_width(float_t value);
 
 protected:
@@ -312,7 +312,7 @@ public:
   TextContainer(TextContainer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16302 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16300 };
 
   /// @brief Field m_hasChanged, offset: 0x20, size: 0x1, def value: None
   bool ___m_hasChanged;

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/PointerUpEvent.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -43,10 +43,10 @@ public:
 
   static inline ::UnityEngine::UIElements::PointerUpEvent___c* New_ctor();
 
-  /// @brief Method <.cctor>b__0_0, addr 0x7271558, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__0_0, addr 0x72587dc, size 0x54, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::PointerUpEvent* __cctor_b__0_0();
 
-  /// @brief Method .ctor, addr 0x7271554, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72587d8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::PointerUpEvent___c* getStaticF___9();
@@ -85,27 +85,27 @@ public:
   // Declarations
   using __c = ::UnityEngine::UIElements::PointerUpEvent___c;
 
-  /// @brief Method Dispatch, addr 0x7271494, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method Dispatch, addr 0x7258718, size 0x6c, virtual true, abstract: false, final false
   inline void Dispatch(::UnityEngine::UIElements::BaseVisualElementPanel* panel);
 
-  /// @brief Method GetPooledCompatibilityMouseEvent, addr 0x72711b0, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method GetPooledCompatibilityMouseEvent, addr 0x7258434, size 0x58, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::IMouseEvent* GetPooledCompatibilityMouseEvent();
 
-  /// @brief Method Init, addr 0x7271050, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x72582d4, size 0x88, virtual true, abstract: false, final false
   inline void Init();
 
-  /// @brief Method LocalInit, addr 0x72710d8, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method LocalInit, addr 0x725835c, size 0x50, virtual false, abstract: false, final false
   inline void LocalInit();
 
   static inline ::UnityEngine::UIElements::PointerUpEvent* New_ctor();
 
-  /// @brief Method PostDispatch, addr 0x7271264, size 0x230, virtual true, abstract: false, final false
+  /// @brief Method PostDispatch, addr 0x72584e8, size 0x230, virtual true, abstract: false, final false
   inline void PostDispatch(::UnityEngine::UIElements::IPanel* panel);
 
-  /// @brief Method PreDispatch, addr 0x7271208, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method PreDispatch, addr 0x725848c, size 0x5c, virtual true, abstract: false, final false
   inline void PreDispatch(::UnityEngine::UIElements::IPanel* panel);
 
-  /// @brief Method .ctor, addr 0x7271128, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72583ac, size 0x88, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

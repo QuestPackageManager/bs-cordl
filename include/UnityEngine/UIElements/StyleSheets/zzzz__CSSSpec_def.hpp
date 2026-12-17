@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/StyleSheets/CSSSpec.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CSSSpec)
 namespace System::Text::RegularExpressions {
@@ -32,13 +32,13 @@ public:
   /// @brief Field rgx, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_rgx, put = setStaticF_rgx)) ::System::Text::RegularExpressions::Regex* rgx;
 
-  /// @brief Method GetSelectorSpecificity, addr 0x7200834, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method GetSelectorSpecificity, addr 0x71e7ab8, size 0xc8, virtual false, abstract: false, final false
   static inline int32_t GetSelectorSpecificity(::ArrayW<::UnityEngine::UIElements::StyleSelectorPart> parts);
 
-  /// @brief Method GetSelectorSpecificity, addr 0x72002e4, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method GetSelectorSpecificity, addr 0x71e7568, size 0x9c, virtual false, abstract: false, final false
   static inline int32_t GetSelectorSpecificity(::StringW selector);
 
-  /// @brief Method ParseSelector, addr 0x7200380, size 0x4b4, virtual false, abstract: false, final false
+  /// @brief Method ParseSelector, addr 0x71e7604, size 0x4b4, virtual false, abstract: false, final false
   static inline bool ParseSelector(::StringW selector, ::by_ref<::ArrayW<::UnityEngine::UIElements::StyleSelectorPart>> parts);
 
   static inline ::System::Text::RegularExpressions::Regex* getStaticF_rgx();

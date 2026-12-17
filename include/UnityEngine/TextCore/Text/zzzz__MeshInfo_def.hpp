@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/TextCore/Text/MeshInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/TextCore/LowLevel/zzzz__GlyphRenderMode_def.hpp"
 #include "UnityEngine/TextCore/Text/zzzz__TextCoreVertex_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(MeshInfo)
@@ -30,16 +30,16 @@ namespace UnityEngine::TextCore::Text {
 struct CORDL_TYPE MeshInfo {
 public:
   // Declarations
-  /// @brief Method Clear, addr 0x706dd14, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x7054f98, size 0x40, virtual false, abstract: false, final false
   inline void Clear(bool uploadChanges);
 
-  /// @brief Method ClearUnusedVertices, addr 0x706dd54, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method ClearUnusedVertices, addr 0x7054fd8, size 0x48, virtual false, abstract: false, final false
   inline void ClearUnusedVertices();
 
-  /// @brief Method ResizeMeshInfo, addr 0x706dc9c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method ResizeMeshInfo, addr 0x7054f20, size 0x78, virtual false, abstract: false, final false
   inline void ResizeMeshInfo(int32_t size, bool isIMGUI);
 
-  /// @brief Method .ctor, addr 0x706dc00, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7054e84, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor(int32_t size, bool isIMGUI);
 
   // Ctor Parameters []
@@ -54,7 +54,7 @@ public:
                      ::UnityEngine::TextCore::LowLevel::GlyphRenderMode glyphRenderMode) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17854 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17852 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x28 };

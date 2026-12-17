@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerMenuInstaller.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__MonoInstaller_def.hpp"
@@ -19,12 +19,12 @@ namespace GlobalNamespace {
 class CORDL_TYPE MultiplayerMenuInstaller : public ::Zenject::MonoInstaller {
 public:
   // Declarations
-  /// @brief Method InstallBindings, addr 0x5e57ce8, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method InstallBindings, addr 0x5e3ef54, size 0xb8, virtual true, abstract: false, final false
   inline void InstallBindings();
 
   static inline ::GlobalNamespace::MultiplayerMenuInstaller* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5e57da0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e3f00c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

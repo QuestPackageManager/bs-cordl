@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Timeline/Extrapolation.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(Extrapolation)
@@ -48,10 +48,10 @@ public:
 
   static inline ::UnityEngine::Timeline::Extrapolation___c* New_ctor();
 
-  /// @brief Method <SortClipsByStartTime>b__2_0, addr 0x6e34a64, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method <SortClipsByStartTime>b__2_0, addr 0x6e1bcdc, size 0x74, virtual false, abstract: false, final false
   inline int32_t _SortClipsByStartTime_b__2_0(::UnityEngine::Timeline::TimelineClip* clip1, ::UnityEngine::Timeline::TimelineClip* clip2);
 
-  /// @brief Method .ctor, addr 0x6e34a60, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e1bcd8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Timeline::Extrapolation___c* getStaticF___9();
@@ -77,7 +77,7 @@ public:
   Extrapolation___c(Extrapolation___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19409 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19407 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -99,10 +99,10 @@ public:
   __declspec(property(get = getStaticF_kMinExtrapolationTime, put = setStaticF_kMinExtrapolationTime)) double_t kMinExtrapolationTime;
 
   /// [Extension]
-  /// @brief Method CalculateExtrapolationTimes, addr 0x6e34488, size 0x3ac, virtual false, abstract: false, final false
+  /// @brief Method CalculateExtrapolationTimes, addr 0x6e1b700, size 0x3ac, virtual false, abstract: false, final false
   static inline void CalculateExtrapolationTimes(::UnityEngine::Timeline::TrackAsset* asset);
 
-  /// @brief Method SortClipsByStartTime, addr 0x6e34834, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method SortClipsByStartTime, addr 0x6e1baac, size 0x14c, virtual false, abstract: false, final false
   static inline ::ArrayW<::UnityEngine::Timeline::TimelineClip*> SortClipsByStartTime(::ArrayW<::UnityEngine::Timeline::TimelineClip*> clips);
 
   static inline double_t getStaticF_kMinExtrapolationTime();
@@ -124,7 +124,7 @@ public:
   Extrapolation(Extrapolation const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19410 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19408 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

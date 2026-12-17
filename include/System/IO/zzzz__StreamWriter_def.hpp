@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/IO/StreamWriter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__TextWriter_def.hpp"
@@ -10,8 +10,8 @@ CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__ConfiguredValueTaskAwaitable_def.hpp"
 #include "System/Threading/zzzz__CancellationToken_def.hpp"
 #include "System/zzzz__ReadOnlyMemory_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(StreamWriter)
@@ -100,11 +100,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x60564e4, size 0x278, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x603d750, size 0x278, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x605675c, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x603d9c8, size 0xc, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -164,11 +164,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x6056768, size 0x464, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x603d9d4, size 0x464, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x6056bcc, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x603de38, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -273,11 +273,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x6056c38, size 0x4b4, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x603dea4, size 0x4b4, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x60570ec, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x603e358, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -395,11 +395,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x6057158, size 0x5e0, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x603e3c4, size 0x5e0, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x6057738, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x603e9a4, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -517,11 +517,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x60577a4, size 0x4b4, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x603ea10, size 0x4b4, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x6057c58, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x603eec4, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -700,45 +700,45 @@ public:
   /// @brief Field _stream, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get__stream, put = __cordl_internal_set__stream)) ::System::IO::Stream* _stream;
 
-  /// @brief Method CheckAsyncTaskInProgress, addr 0x60536d4, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method CheckAsyncTaskInProgress, addr 0x603a940, size 0x70, virtual false, abstract: false, final false
   inline void CheckAsyncTaskInProgress();
 
-  /// @brief Method Close, addr 0x60540ec, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method Close, addr 0x603b358, size 0x70, virtual true, abstract: false, final false
   inline void Close();
 
-  /// @brief Method CloseStreamFromDispose, addr 0x60545a8, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method CloseStreamFromDispose, addr 0x603b814, size 0xe0, virtual false, abstract: false, final false
   inline void CloseStreamFromDispose(bool disposing);
 
-  /// @brief Method Dispose, addr 0x605415c, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x603b3c8, size 0x90, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method DisposeAsync, addr 0x6054370, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method DisposeAsync, addr 0x603b5dc, size 0x98, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::ValueTask DisposeAsync();
 
   /// [AsyncStateMachine(typeof(System.IO.StreamWriter::<DisposeAsyncCore>d__33))]
-  /// @brief Method DisposeAsyncCore, addr 0x6054408, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method DisposeAsyncCore, addr 0x603b674, size 0xd4, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::ValueTask DisposeAsyncCore();
 
-  /// @brief Method Flush, addr 0x6054698, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method Flush, addr 0x603b904, size 0x20, virtual true, abstract: false, final false
   inline void Flush();
 
-  /// @brief Method Flush, addr 0x60541ec, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method Flush, addr 0x603b458, size 0x184, virtual false, abstract: false, final false
   inline void Flush(bool flushStream, bool flushEncoder);
 
-  /// @brief Method FlushAsync, addr 0x6055e14, size 0x110, virtual true, abstract: false, final false
+  /// @brief Method FlushAsync, addr 0x603d080, size 0x110, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task* FlushAsync();
 
   /// [AsyncStateMachine(typeof(System.IO.StreamWriter::<FlushAsyncInternal>d__74))]
-  /// @brief Method FlushAsyncInternal, addr 0x6056308, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method FlushAsyncInternal, addr 0x603d574, size 0x128, virtual false, abstract: false, final false
   static inline ::System::Threading::Tasks::Task* FlushAsyncInternal(::System::IO::StreamWriter* _this, bool flushStream, bool flushEncoder, ::ArrayW<char16_t> charBuffer, int32_t charPos,
                                                                      bool haveWrittenPreamble, ::System::Text::Encoding* encoding, ::System::Text::Encoder* encoder, ::ArrayW<uint8_t> byteBuffer,
                                                                      ::System::IO::Stream* stream, ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method FlushAsyncInternal, addr 0x605612c, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method FlushAsyncInternal, addr 0x603d398, size 0x1cc, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* FlushAsyncInternal(bool flushStream, bool flushEncoder, ::ArrayW<char16_t> sCharBuffer, int32_t sCharPos,
                                                               ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method Init, addr 0x6053bd8, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x603ae44, size 0x148, virtual false, abstract: false, final false
   inline void Init(::System::IO::Stream* streamArg, ::System::Text::Encoding* encodingArg, int32_t bufferSize, bool shouldLeaveOpen);
 
   static inline ::System::IO::StreamWriter* New_ctor();
@@ -759,50 +759,50 @@ public:
 
   static inline ::System::IO::StreamWriter* New_ctor(::System::IO::Stream* stream, ::System::Text::Encoding* encoding, int32_t bufferSize, bool leaveOpen);
 
-  /// @brief Method ThrowAsyncIOInProgress, addr 0x6053744, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method ThrowAsyncIOInProgress, addr 0x603a9b0, size 0x4c, virtual false, abstract: false, final false
   static inline void ThrowAsyncIOInProgress();
 
-  /// @brief Method Write, addr 0x6054794, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x603ba00, size 0x78, virtual true, abstract: false, final false
   inline void Write(::ArrayW<char16_t> buffer);
 
-  /// @brief Method Write, addr 0x605480c, size 0x1ec, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x603ba78, size 0x1ec, virtual true, abstract: false, final false
   inline void Write(::ArrayW<char16_t> buffer, int32_t index, int32_t count);
 
-  /// @brief Method Write, addr 0x6054ca4, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x603bf10, size 0x74, virtual true, abstract: false, final false
   inline void Write(::StringW value);
 
-  /// @brief Method Write, addr 0x6054708, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x603b974, size 0x8c, virtual true, abstract: false, final false
   inline void Write(char16_t value);
 
-  /// @brief Method WriteAsync, addr 0x60557c4, size 0x2dc, virtual true, abstract: false, final false
+  /// @brief Method WriteAsync, addr 0x603ca30, size 0x2dc, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task* WriteAsync(::ArrayW<char16_t> buffer, int32_t index, int32_t count);
 
-  /// @brief Method WriteAsync, addr 0x6055270, size 0x1f4, virtual true, abstract: false, final false
+  /// @brief Method WriteAsync, addr 0x603c4dc, size 0x1f4, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task* WriteAsync(::StringW value);
 
-  /// @brief Method WriteAsync, addr 0x6054d90, size 0x180, virtual true, abstract: false, final false
+  /// @brief Method WriteAsync, addr 0x603bffc, size 0x180, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task* WriteAsync(char16_t value);
 
   /// [AsyncStateMachine(typeof(System.IO.StreamWriter::<WriteAsyncInternal>d__62))]
-  /// @brief Method WriteAsyncInternal, addr 0x6055cf4, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method WriteAsyncInternal, addr 0x603cf60, size 0x120, virtual false, abstract: false, final false
   static inline ::System::Threading::Tasks::Task* WriteAsyncInternal(::System::IO::StreamWriter* _this, ::System::ReadOnlyMemory_1<char16_t> source, ::ArrayW<char16_t> charBuffer, int32_t charPos,
                                                                      int32_t charLen, ::ArrayW<char16_t> coreNewLine, bool autoFlush, bool appendNewLine,
                                                                      ::System::Threading::CancellationToken cancellationToken);
 
   /// [AsyncStateMachine(typeof(System.IO.StreamWriter::<WriteAsyncInternal>d__59))]
-  /// @brief Method WriteAsyncInternal, addr 0x60556ac, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method WriteAsyncInternal, addr 0x603c918, size 0x118, virtual false, abstract: false, final false
   static inline ::System::Threading::Tasks::Task* WriteAsyncInternal(::System::IO::StreamWriter* _this, ::StringW value, ::ArrayW<char16_t> charBuffer, int32_t charPos, int32_t charLen,
                                                                      ::ArrayW<char16_t> coreNewLine, bool autoFlush, bool appendNewLine);
 
   /// [AsyncStateMachine(typeof(System.IO.StreamWriter::<WriteAsyncInternal>d__57))]
-  /// @brief Method WriteAsyncInternal, addr 0x605515c, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method WriteAsyncInternal, addr 0x603c3c8, size 0x114, virtual false, abstract: false, final false
   static inline ::System::Threading::Tasks::Task* WriteAsyncInternal(::System::IO::StreamWriter* _this, char16_t value, ::ArrayW<char16_t> charBuffer, int32_t charPos, int32_t charLen,
                                                                      ::ArrayW<char16_t> coreNewLine, bool autoFlush, bool appendNewLine);
 
-  /// @brief Method WriteLine, addr 0x6054d18, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method WriteLine, addr 0x603bf84, size 0x78, virtual true, abstract: false, final false
   inline void WriteLine(::StringW value);
 
-  /// @brief Method WriteSpan, addr 0x60549f8, size 0x2ac, virtual false, abstract: false, final false
+  /// @brief Method WriteSpan, addr 0x603bc64, size 0x2ac, virtual false, abstract: false, final false
   inline void WriteSpan(::System::ReadOnlySpan_1<char16_t> buffer, bool appendNewLine);
 
   constexpr ::System::Threading::Tasks::Task* const& __cordl_internal_get__asyncWriteTask() const;
@@ -871,56 +871,56 @@ public:
 
   constexpr void __cordl_internal_set__stream(::System::IO::Stream* value);
 
-  /// @brief Method .ctor, addr 0x60537e4, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x603aa50, size 0xd4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6053d20, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x603af8c, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(::StringW path);
 
-  /// @brief Method .ctor, addr 0x6053ff8, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x603b264, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor(::StringW path, bool append);
 
-  /// @brief Method .ctor, addr 0x6054074, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x603b2e0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW path, bool append, ::System::Text::Encoding* encoding);
 
-  /// @brief Method .ctor, addr 0x6053d98, size 0x260, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x603b004, size 0x260, virtual false, abstract: false, final false
   inline void _ctor(::StringW path, bool append, ::System::Text::Encoding* encoding, int32_t bufferSize);
 
-  /// @brief Method .ctor, addr 0x6053934, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x603aba0, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* stream);
 
-  /// @brief Method .ctor, addr 0x6053bc4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x603ae30, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* stream, ::System::Text::Encoding* encoding);
 
-  /// @brief Method .ctor, addr 0x6053bd0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x603ae3c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* stream, ::System::Text::Encoding* encoding, int32_t bufferSize);
 
-  /// @brief Method .ctor, addr 0x60539ac, size 0x218, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x603ac18, size 0x218, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* stream, ::System::Text::Encoding* encoding, int32_t bufferSize, bool leaveOpen);
 
   static inline ::System::IO::StreamWriter* getStaticF_Null();
 
-  /// @brief Method get_BaseStream, addr 0x60546f8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_BaseStream, addr 0x603b964, size 0x8, virtual true, abstract: false, final false
   inline ::System::IO::Stream* get_BaseStream();
 
-  /// @brief Method get_Encoding, addr 0x6054700, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Encoding, addr 0x603b96c, size 0x8, virtual true, abstract: false, final false
   inline ::System::Text::Encoding* get_Encoding();
 
-  /// @brief Method get_LeaveOpen, addr 0x6054688, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_LeaveOpen, addr 0x603b8f4, size 0x10, virtual false, abstract: false, final false
   inline bool get_LeaveOpen();
 
-  /// @brief Method get_UTF8NoBOM, addr 0x6053790, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_UTF8NoBOM, addr 0x603a9fc, size 0x54, virtual false, abstract: false, final false
   static inline ::System::Text::Encoding* get_UTF8NoBOM();
 
   static inline void setStaticF_Null(::System::IO::StreamWriter* value);
 
-  /// @brief Method set_AutoFlush, addr 0x60546b8, size 0x40, virtual true, abstract: false, final false
+  /// @brief Method set_AutoFlush, addr 0x603b924, size 0x40, virtual true, abstract: false, final false
   inline void set_AutoFlush(bool value);
 
-  /// @brief Method set_CharPos_Prop, addr 0x60562f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CharPos_Prop, addr 0x603d564, size 0x8, virtual false, abstract: false, final false
   inline void set_CharPos_Prop(int32_t value);
 
-  /// @brief Method set_HaveWrittenPreamble_Prop, addr 0x6056300, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_HaveWrittenPreamble_Prop, addr 0x603d56c, size 0x8, virtual false, abstract: false, final false
   inline void set_HaveWrittenPreamble_Prop(bool value);
 
 protected:

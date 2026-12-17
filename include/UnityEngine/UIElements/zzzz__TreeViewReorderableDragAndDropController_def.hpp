@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/TreeViewReorderableDragAndDropController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/UIElements/zzzz__BaseReorderableDragAndDropController_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(TreeViewReorderableDragAndDropController)
@@ -109,7 +109,7 @@ public:
 
   constexpr void __cordl_internal_set_lastItemId(int32_t value);
 
-  /// @brief Method .ctor, addr 0x725db4c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7244dd0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -182,36 +182,36 @@ public:
   /// @brief Field m_TreeView, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get_m_TreeView, put = __cordl_internal_set_m_TreeView)) ::UnityEngine::UIElements::BaseTreeView* m_TreeView;
 
-  /// @brief Method CanDrop, addr 0x725e420, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method CanDrop, addr 0x72456a4, size 0x8, virtual true, abstract: false, final false
   inline bool CanDrop();
 
-  /// @brief Method CompareId, addr 0x725db58, size 0x690, virtual true, abstract: false, final false
+  /// @brief Method CompareId, addr 0x7244ddc, size 0x690, virtual true, abstract: false, final false
   inline int32_t CompareId(int32_t id1, int32_t id2);
 
-  /// @brief Method DelayExpandDropItem, addr 0x725f238, size 0x20c, virtual false, abstract: false, final false
+  /// @brief Method DelayExpandDropItem, addr 0x72464bc, size 0x20c, virtual false, abstract: false, final false
   inline void DelayExpandDropItem();
 
-  /// @brief Method DragCleanup, addr 0x725ebac, size 0x140, virtual true, abstract: false, final false
+  /// @brief Method DragCleanup, addr 0x7245e30, size 0x140, virtual true, abstract: false, final false
   inline void DragCleanup();
 
-  /// @brief Method ExpandDropItem, addr 0x725f444, size 0x224, virtual false, abstract: false, final false
+  /// @brief Method ExpandDropItem, addr 0x72466c8, size 0x224, virtual false, abstract: false, final false
   inline void ExpandDropItem();
 
-  /// @brief Method HandleAutoExpand, addr 0x725f06c, size 0x1cc, virtual true, abstract: false, final false
+  /// @brief Method HandleAutoExpand, addr 0x72462f0, size 0x1cc, virtual true, abstract: false, final false
   inline void HandleAutoExpand(::UnityEngine::UIElements::ReusableCollectionItem* item, ::UnityEngine::Vector2 pointerPosition);
 
-  /// @brief Method HandleDragAndDrop, addr 0x725e328, size 0xf8, virtual true, abstract: false, final false
+  /// @brief Method HandleDragAndDrop, addr 0x72455ac, size 0xf8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::DragVisualMode HandleDragAndDrop(::UnityEngine::UIElements::IListDragAndDropArgs* args);
 
   static inline ::UnityEngine::UIElements::TreeViewReorderableDragAndDropController* New_ctor(::UnityEngine::UIElements::BaseTreeView* view);
 
-  /// @brief Method OnDrop, addr 0x725e428, size 0x784, virtual true, abstract: false, final false
+  /// @brief Method OnDrop, addr 0x72456ac, size 0x784, virtual true, abstract: false, final false
   inline void OnDrop(::UnityEngine::UIElements::IListDragAndDropArgs* args);
 
-  /// @brief Method RestoreExpanded, addr 0x725ecec, size 0x380, virtual false, abstract: false, final false
+  /// @brief Method RestoreExpanded, addr 0x7245f70, size 0x380, virtual false, abstract: false, final false
   inline void RestoreExpanded(::System::Collections::Generic::List_1<int32_t>* ids);
 
-  /// @brief Method SetupDragAndDrop, addr 0x725e1e8, size 0x140, virtual true, abstract: false, final false
+  /// @brief Method SetupDragAndDrop, addr 0x724546c, size 0x140, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::StartDragArgs SetupDragAndDrop(::System::Collections::Generic::IEnumerable_1<int32_t>* itemIds, bool skipText);
 
   constexpr ::UnityEngine::UIElements::TreeViewReorderableDragAndDropController_DropData* const& __cordl_internal_get_m_DropData() const;
@@ -238,7 +238,7 @@ public:
 
   constexpr void __cordl_internal_set_m_TreeView(::UnityEngine::UIElements::BaseTreeView* value);
 
-  /// @brief Method .ctor, addr 0x725da88, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7244d0c, size 0xc4, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::BaseTreeView* view);
 
 protected:

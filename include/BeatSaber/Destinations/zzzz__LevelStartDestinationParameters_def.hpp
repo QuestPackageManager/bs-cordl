@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Destinations/LevelStartDestinationParameters.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatSaber/Destinations/zzzz__LevelStartSource_def.hpp"
@@ -104,10 +104,10 @@ public:
 
   constexpr void __cordl_internal_set_practiceSettings(::GlobalNamespace::PracticeSettings* value);
 
-  /// @brief Method .ctor, addr 0x352aa6c, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x351e274, size 0xcc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x352ab38, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x351e340, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::BeatSaber::Destinations::LevelStartSource levelStartSource, ::GlobalNamespace::BeatmapKey beatmapKey, ::BeatSaber::Destinations::GameplayEnvironmentOverride* environmentOverride,
                     ::GlobalNamespace::GameplayModifiers* gameplayModifiers, /* [Nullable(2)] */ ::GlobalNamespace::PlayerSpecificSettings* customPlayerSpecificSettings,
                     /* [Nullable(2)] */ ::GlobalNamespace::PracticeSettings* practiceSettings);
@@ -127,7 +127,7 @@ public:
   LevelStartDestinationParameters(LevelStartDestinationParameters const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23922 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23838 };
 
   /// @brief Field levelStartSource, offset: 0x10, size: 0x4, def value: None
   ::BeatSaber::Destinations::LevelStartSource ___levelStartSource;

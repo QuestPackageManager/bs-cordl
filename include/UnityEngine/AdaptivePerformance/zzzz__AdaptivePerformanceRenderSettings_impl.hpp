@@ -7,7 +7,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<float_t (*)()>(&::UnityEngine::AdaptivePerformance::AdaptivePerformanceRenderSettings::get_MainLightShadowmapResolutionMultiplier)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x6eab004;
+  constexpr static std::size_t addrs = 0x6e9227c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -20,7 +20,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<float_t (*)()>(&::UnityEngine::AdaptivePerformance::AdaptivePerformanceRenderSettings::get_DecalsDrawDistance)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x6eab060;
+  constexpr static std::size_t addrs = 0x6e922d8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -33,7 +33,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (*)()>(&::UnityEngine::AdaptivePerformance::AdaptivePerformanceRenderSettings::get_MainLightShadowCascadesCountBias)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x6eab0bc;
+  constexpr static std::size_t addrs = 0x6e92334;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -46,7 +46,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (*)()>(&::UnityEngine::AdaptivePerformance::AdaptivePerformanceRenderSettings::get_ShadowQualityBias)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x6eab118;
+  constexpr static std::size_t addrs = 0x6e92390;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -59,7 +59,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<float_t (*)()>(&::UnityEngine::AdaptivePerformance::AdaptivePerformanceRenderSettings::get_LutBias)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x6eab174;
+  constexpr static std::size_t addrs = 0x6e923ec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -72,7 +72,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<float_t (*)()>(&::UnityEngine::AdaptivePerformance::AdaptivePerformanceRenderSettings::get_MaxShadowDistanceMultiplier)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x6eab1d0;
+  constexpr static std::size_t addrs = 0x6e92448;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -85,7 +85,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<float_t (*)()>(&::UnityEngine::AdaptivePerformance::AdaptivePerformanceRenderSettings::get_RenderScaleMultiplier)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x6eab22c;
+  constexpr static std::size_t addrs = 0x6e924a4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -98,7 +98,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (*)()>(&::UnityEngine::AdaptivePerformance::AdaptivePerformanceRenderSettings::get_AntiAliasingQualityBias)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x6eab288;
+  constexpr static std::size_t addrs = 0x6e92500;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -111,7 +111,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)()>(&::UnityEngine::AdaptivePerformance::AdaptivePerformanceRenderSettings::get_SkipDynamicBatching)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x6eab2e4;
+  constexpr static std::size_t addrs = 0x6e9255c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -124,7 +124,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)()>(&::UnityEngine::AdaptivePerformance::AdaptivePerformanceRenderSettings::get_SkipFrontToBackSorting)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x6eab340;
+  constexpr static std::size_t addrs = 0x6e925b8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -137,7 +137,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)()>(&::UnityEngine::AdaptivePerformance::AdaptivePerformanceRenderSettings::get_SkipTransparentObjects)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x6eab39c;
+  constexpr static std::size_t addrs = 0x6e92614;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

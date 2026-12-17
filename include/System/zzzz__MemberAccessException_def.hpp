@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/MemberAccessException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__SystemException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MemberAccessException)
 namespace System::Runtime::Serialization {
 class SerializationInfo;
@@ -32,13 +32,13 @@ public:
 
   static inline ::System::MemberAccessException* New_ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x609fd24, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6086f90, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x609fda8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6087014, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x609fd84, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6086ff0, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
 protected:

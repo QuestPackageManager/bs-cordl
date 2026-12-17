@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/XmlBinaryNodeWriter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/zzzz__XmlStreamNodeWriter_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -65,19 +65,19 @@ namespace System::Xml {
 struct CORDL_TYPE XmlBinaryNodeWriter_AttributeValue {
 public:
   // Declarations
-  /// @brief Method Clear, addr 0x6575e84, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x655d0fc, size 0xc, virtual false, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method WriteBase64Text, addr 0x6577280, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method WriteBase64Text, addr 0x655e4f8, size 0x1b0, virtual false, abstract: false, final false
   inline void WriteBase64Text(::ArrayW<uint8_t> trailBytes, int32_t trailByteCount, ::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method WriteText, addr 0x6577520, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method WriteText, addr 0x655e798, size 0x118, virtual false, abstract: false, final false
   inline void WriteText(::StringW s);
 
-  /// @brief Method WriteText, addr 0x65774bc, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method WriteText, addr 0x655e734, size 0x2c, virtual false, abstract: false, final false
   inline void WriteText(::System::Xml::XmlDictionaryString* s);
 
-  /// @brief Method WriteTo, addr 0x657684c, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method WriteTo, addr 0x655dac4, size 0xf0, virtual false, abstract: false, final false
   inline void WriteTo(::System::Xml::XmlBinaryNodeWriter* writer);
 
   // Ctor Parameters []
@@ -89,7 +89,7 @@ public:
   constexpr XmlBinaryNodeWriter_AttributeValue(::StringW captureText, ::System::Xml::XmlDictionaryString* captureXText, ::System::IO::MemoryStream* captureStream) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16384 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16382 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -145,195 +145,195 @@ public:
   /// @brief Field wroteAttributeValue, offset 0x42, size 0x1
   __declspec(property(get = __cordl_internal_get_wroteAttributeValue, put = __cordl_internal_set_wroteAttributeValue)) bool wroteAttributeValue;
 
-  /// @brief Method Close, addr 0x65784e8, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method Close, addr 0x655f760, size 0x3c, virtual true, abstract: false, final false
   inline void Close();
 
-  /// @brief Method FlushBuffer, addr 0x65784c8, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method FlushBuffer, addr 0x655f740, size 0x20, virtual true, abstract: false, final false
   inline void FlushBuffer();
 
-  /// @brief Method GetTextNodeBuffer, addr 0x6575f64, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method GetTextNodeBuffer, addr 0x655d1dc, size 0x64, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetTextNodeBuffer(int32_t size, ::by_ref<int32_t> offset);
 
   static inline ::System::Xml::XmlBinaryNodeWriter* New_ctor();
 
-  /// @brief Method SetOutput, addr 0x6575e5c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method SetOutput, addr 0x655d0d4, size 0x28, virtual false, abstract: false, final false
   inline void SetOutput(::System::IO::Stream* stream, ::System::Xml::IXmlDictionary* dictionary, ::System::Xml::XmlBinaryWriterSession* session, bool ownsStream);
 
-  /// @brief Method TryGetKey, addr 0x6576478, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method TryGetKey, addr 0x655d6f0, size 0x160, virtual false, abstract: false, final false
   inline bool TryGetKey(::System::Xml::XmlDictionaryString* s, ::by_ref<int32_t> key);
 
-  /// @brief Method UnsafeWriteArray, addr 0x65780f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method UnsafeWriteArray, addr 0x655f368, size 0x8, virtual false, abstract: false, final false
   inline void UnsafeWriteArray(uint8_t* array, int32_t byteCount);
 
-  /// @brief Method UnsafeWriteArray, addr 0x6578098, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method UnsafeWriteArray, addr 0x655f310, size 0x58, virtual false, abstract: false, final false
   inline void UnsafeWriteArray(::System::Xml::XmlBinaryNodeType nodeType, int32_t count, uint8_t* array, uint8_t* arrayMax);
 
-  /// @brief Method UnsafeWriteName, addr 0x6576c5c, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method UnsafeWriteName, addr 0x655ded4, size 0xf0, virtual false, abstract: false, final false
   inline void UnsafeWriteName(char16_t* chars, int32_t charCount);
 
-  /// @brief Method UnsafeWriteText, addr 0x6577638, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method UnsafeWriteText, addr 0x655e8b0, size 0x1e0, virtual false, abstract: false, final false
   inline void UnsafeWriteText(char16_t* chars, int32_t charCount);
 
-  /// @brief Method WriteArrayInfo, addr 0x6578064, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method WriteArrayInfo, addr 0x655f2dc, size 0x34, virtual false, abstract: false, final false
   inline void WriteArrayInfo(::System::Xml::XmlBinaryNodeType nodeType, int32_t count);
 
-  /// @brief Method WriteArrayNode, addr 0x6578040, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method WriteArrayNode, addr 0x655f2b8, size 0x24, virtual false, abstract: false, final false
   inline void WriteArrayNode();
 
-  /// @brief Method WriteBase64Text, addr 0x6577118, size 0x168, virtual true, abstract: false, final false
+  /// @brief Method WriteBase64Text, addr 0x655e390, size 0x168, virtual true, abstract: false, final false
   inline void WriteBase64Text(::ArrayW<uint8_t> trailBytes, int32_t trailByteCount, ::ArrayW<uint8_t> base64Buffer, int32_t base64Offset, int32_t base64Count);
 
-  /// @brief Method WriteBoolText, addr 0x6576d9c, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method WriteBoolText, addr 0x655e014, size 0x14, virtual true, abstract: false, final false
   inline void WriteBoolText(bool value);
 
-  /// @brief Method WriteCData, addr 0x6576d84, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method WriteCData, addr 0x655dffc, size 0x10, virtual true, abstract: false, final false
   inline void WriteCData(::StringW value);
 
-  /// @brief Method WriteCharEntity, addr 0x657791c, size 0xf8, virtual true, abstract: false, final false
+  /// @brief Method WriteCharEntity, addr 0x655eb94, size 0xf8, virtual true, abstract: false, final false
   inline void WriteCharEntity(int32_t ch);
 
-  /// @brief Method WriteComment, addr 0x6576d4c, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method WriteComment, addr 0x655dfc4, size 0x38, virtual true, abstract: false, final false
   inline void WriteComment(::StringW value);
 
-  /// @brief Method WriteDateTimeArray, addr 0x65780f8, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method WriteDateTimeArray, addr 0x655f370, size 0xf8, virtual false, abstract: false, final false
   inline void WriteDateTimeArray(::ArrayW<::System::DateTime> array, int32_t offset, int32_t count);
 
-  /// @brief Method WriteDateTimeText, addr 0x6577db8, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method WriteDateTimeText, addr 0x655f030, size 0x78, virtual true, abstract: false, final false
   inline void WriteDateTimeText(::System::DateTime dt);
 
-  /// @brief Method WriteDecimalText, addr 0x6577cdc, size 0xdc, virtual true, abstract: false, final false
+  /// @brief Method WriteDecimalText, addr 0x655ef54, size 0xdc, virtual true, abstract: false, final false
   inline void WriteDecimalText(::System::Decimal d);
 
-  /// @brief Method WriteDeclaration, addr 0x657627c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method WriteDeclaration, addr 0x655d4f4, size 0x4, virtual true, abstract: false, final false
   inline void WriteDeclaration();
 
-  /// @brief Method WriteDictionaryString, addr 0x65765d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method WriteDictionaryString, addr 0x655d850, size 0x8, virtual false, abstract: false, final false
   inline void WriteDictionaryString(::System::Xml::XmlDictionaryString* s, int32_t key);
 
-  /// @brief Method WriteDoubleText, addr 0x6577b40, size 0x19c, virtual true, abstract: false, final false
+  /// @brief Method WriteDoubleText, addr 0x655edb8, size 0x19c, virtual true, abstract: false, final false
   inline void WriteDoubleText(double_t d);
 
-  /// @brief Method WriteEmptyText, addr 0x6576d94, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method WriteEmptyText, addr 0x655e00c, size 0x8, virtual false, abstract: false, final false
   inline void WriteEmptyText();
 
-  /// @brief Method WriteEndAttribute, addr 0x657681c, size 0x30, virtual true, abstract: false, final false
+  /// @brief Method WriteEndAttribute, addr 0x655da94, size 0x30, virtual true, abstract: false, final false
   inline void WriteEndAttribute();
 
-  /// @brief Method WriteEndElement, addr 0x65765ec, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method WriteEndElement, addr 0x655d864, size 0x64, virtual false, abstract: false, final false
   inline void WriteEndElement();
 
-  /// @brief Method WriteEndElement, addr 0x6576650, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method WriteEndElement, addr 0x655d8c8, size 0x4, virtual true, abstract: false, final false
   inline void WriteEndElement(::StringW prefix, ::StringW localName);
 
-  /// @brief Method WriteEndListText, addr 0x6578014, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method WriteEndListText, addr 0x655f28c, size 0x2c, virtual true, abstract: false, final false
   inline void WriteEndListText();
 
-  /// @brief Method WriteEndStartElement, addr 0x65765e0, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method WriteEndStartElement, addr 0x655d858, size 0xc, virtual true, abstract: false, final false
   inline void WriteEndStartElement(bool isEmpty);
 
-  /// @brief Method WriteEscapedText, addr 0x65778fc, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method WriteEscapedText, addr 0x655eb74, size 0x10, virtual true, abstract: false, final false
   inline void WriteEscapedText(::ArrayW<char16_t> chars, int32_t offset, int32_t count);
 
-  /// @brief Method WriteEscapedText, addr 0x657790c, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method WriteEscapedText, addr 0x655eb84, size 0x10, virtual true, abstract: false, final false
   inline void WriteEscapedText(::ArrayW<uint8_t> chars, int32_t offset, int32_t count);
 
-  /// @brief Method WriteEscapedText, addr 0x65778dc, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method WriteEscapedText, addr 0x655eb54, size 0x10, virtual true, abstract: false, final false
   inline void WriteEscapedText(::StringW value);
 
-  /// @brief Method WriteEscapedText, addr 0x65778ec, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method WriteEscapedText, addr 0x655eb64, size 0x10, virtual true, abstract: false, final false
   inline void WriteEscapedText(::System::Xml::XmlDictionaryString* value);
 
-  /// @brief Method WriteFloatText, addr 0x6577a14, size 0x12c, virtual true, abstract: false, final false
+  /// @brief Method WriteFloatText, addr 0x655ec8c, size 0x12c, virtual true, abstract: false, final false
   inline void WriteFloatText(float_t f);
 
-  /// @brief Method WriteGuidArray, addr 0x65781f0, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method WriteGuidArray, addr 0x655f468, size 0xbc, virtual false, abstract: false, final false
   inline void WriteGuidArray(::ArrayW<::System::Guid> array, int32_t offset, int32_t count);
 
-  /// @brief Method WriteGuidText, addr 0x6577ee8, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method WriteGuidText, addr 0x655f160, size 0x90, virtual true, abstract: false, final false
   inline void WriteGuidText(::System::Guid guid);
 
-  /// @brief Method WriteInt32Text, addr 0x6576db0, size 0x1dc, virtual true, abstract: false, final false
+  /// @brief Method WriteInt32Text, addr 0x655e028, size 0x1dc, virtual true, abstract: false, final false
   inline void WriteInt32Text(int32_t value);
 
-  /// @brief Method WriteInt64, addr 0x6576fe0, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method WriteInt64, addr 0x655e258, size 0x138, virtual false, abstract: false, final false
   inline void WriteInt64(int64_t value);
 
-  /// @brief Method WriteInt64Text, addr 0x6576f8c, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method WriteInt64Text, addr 0x655e204, size 0x2c, virtual true, abstract: false, final false
   inline void WriteInt64Text(int64_t value);
 
-  /// @brief Method WriteListSeparator, addr 0x6578010, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method WriteListSeparator, addr 0x655f288, size 0x4, virtual true, abstract: false, final false
   inline void WriteListSeparator();
 
-  /// @brief Method WriteMultiByteInt32, addr 0x6576b98, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method WriteMultiByteInt32, addr 0x655de10, size 0xc4, virtual false, abstract: false, final false
   inline void WriteMultiByteInt32(int32_t i);
 
-  /// @brief Method WriteName, addr 0x6576330, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method WriteName, addr 0x655d5a8, size 0x28, virtual false, abstract: false, final false
   inline void WriteName(::StringW s);
 
-  /// @brief Method WriteNode, addr 0x6575e90, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method WriteNode, addr 0x655d108, size 0x20, virtual false, abstract: false, final false
   inline void WriteNode(::System::Xml::XmlBinaryNodeType nodeType);
 
-  /// @brief Method WritePrefixNode, addr 0x6576358, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method WritePrefixNode, addr 0x655d5d0, size 0x24, virtual false, abstract: false, final false
   inline void WritePrefixNode(::System::Xml::XmlBinaryNodeType nodeType, int32_t ch);
 
-  /// @brief Method WriteQualifiedName, addr 0x657839c, size 0x12c, virtual true, abstract: false, final false
+  /// @brief Method WriteQualifiedName, addr 0x655f614, size 0x12c, virtual true, abstract: false, final false
   inline void WriteQualifiedName(::StringW prefix, ::System::Xml::XmlDictionaryString* localName);
 
-  /// @brief Method WriteStartAttribute, addr 0x6576654, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method WriteStartAttribute, addr 0x655d8cc, size 0xc0, virtual true, abstract: false, final false
   inline void WriteStartAttribute(::StringW prefix, ::StringW localName);
 
-  /// @brief Method WriteStartAttribute, addr 0x6576714, size 0x108, virtual true, abstract: false, final false
+  /// @brief Method WriteStartAttribute, addr 0x655d98c, size 0x108, virtual true, abstract: false, final false
   inline void WriteStartAttribute(::StringW prefix, ::System::Xml::XmlDictionaryString* localName);
 
-  /// @brief Method WriteStartElement, addr 0x6576280, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method WriteStartElement, addr 0x655d4f8, size 0xb0, virtual true, abstract: false, final false
   inline void WriteStartElement(::StringW prefix, ::StringW localName);
 
-  /// @brief Method WriteStartElement, addr 0x657637c, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method WriteStartElement, addr 0x655d5f4, size 0xfc, virtual true, abstract: false, final false
   inline void WriteStartElement(::StringW prefix, ::System::Xml::XmlDictionaryString* localName);
 
-  /// @brief Method WriteStartListText, addr 0x6577fe4, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method WriteStartListText, addr 0x655f25c, size 0x2c, virtual true, abstract: false, final false
   inline void WriteStartListText();
 
-  /// @brief Method WriteText, addr 0x6577818, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method WriteText, addr 0x655ea90, size 0x78, virtual true, abstract: false, final false
   inline void WriteText(::ArrayW<char16_t> chars, int32_t offset, int32_t count);
 
-  /// @brief Method WriteText, addr 0x6577890, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method WriteText, addr 0x655eb08, size 0x4c, virtual true, abstract: false, final false
   inline void WriteText(::ArrayW<uint8_t> chars, int32_t charOffset, int32_t charCount);
 
-  /// @brief Method WriteText, addr 0x65774e8, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method WriteText, addr 0x655e760, size 0x38, virtual true, abstract: false, final false
   inline void WriteText(::StringW value);
 
-  /// @brief Method WriteText, addr 0x6577430, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method WriteText, addr 0x655e6a8, size 0x8c, virtual true, abstract: false, final false
   inline void WriteText(::System::Xml::XmlDictionaryString* value);
 
-  /// @brief Method WriteTextNode, addr 0x6575f1c, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method WriteTextNode, addr 0x655d194, size 0x48, virtual false, abstract: false, final false
   inline void WriteTextNode(::System::Xml::XmlBinaryNodeType nodeType);
 
-  /// @brief Method WriteTextNodeWithInt64, addr 0x6576138, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method WriteTextNodeWithInt64, addr 0x655d3b0, size 0x144, virtual false, abstract: false, final false
   inline void WriteTextNodeWithInt64(::System::Xml::XmlBinaryNodeType nodeType, int64_t value);
 
-  /// @brief Method WriteTextNodeWithLength, addr 0x6575fc8, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method WriteTextNodeWithLength, addr 0x655d240, size 0x170, virtual false, abstract: false, final false
   inline void WriteTextNodeWithLength(::System::Xml::XmlBinaryNodeType nodeType, int32_t length);
 
-  /// @brief Method WriteTimeSpanArray, addr 0x65782ac, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method WriteTimeSpanArray, addr 0x655f524, size 0xf0, virtual false, abstract: false, final false
   inline void WriteTimeSpanArray(::ArrayW<::System::TimeSpan> array, int32_t offset, int32_t count);
 
-  /// @brief Method WriteTimeSpanText, addr 0x6577f78, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method WriteTimeSpanText, addr 0x655f1f0, size 0x6c, virtual true, abstract: false, final false
   inline void WriteTimeSpanText(::System::TimeSpan value);
 
-  /// @brief Method WriteUInt64Text, addr 0x6576fb8, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method WriteUInt64Text, addr 0x655e230, size 0x28, virtual true, abstract: false, final false
   inline void WriteUInt64Text(uint64_t value);
 
-  /// @brief Method WriteUniqueIdText, addr 0x6577e30, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method WriteUniqueIdText, addr 0x655f0a8, size 0xb8, virtual true, abstract: false, final false
   inline void WriteUniqueIdText(::System::Xml::UniqueId* value);
 
-  /// @brief Method WriteXmlnsAttribute, addr 0x657693c, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method WriteXmlnsAttribute, addr 0x655dbb4, size 0x78, virtual true, abstract: false, final false
   inline void WriteXmlnsAttribute(::StringW prefix, ::StringW ns);
 
-  /// @brief Method WriteXmlnsAttribute, addr 0x65769b4, size 0xc8, virtual true, abstract: false, final false
+  /// @brief Method WriteXmlnsAttribute, addr 0x655dc2c, size 0xc8, virtual true, abstract: false, final false
   inline void WriteXmlnsAttribute(::StringW prefix, ::System::Xml::XmlDictionaryString* ns);
 
-  /// @brief Method WroteAttributeValue, addr 0x6575eb0, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method WroteAttributeValue, addr 0x655d128, size 0x6c, virtual false, abstract: false, final false
   inline void WroteAttributeValue();
 
   constexpr ::System::Xml::XmlBinaryNodeWriter_AttributeValue const& __cordl_internal_get_attributeValue() const;
@@ -378,7 +378,7 @@ public:
 
   constexpr void __cordl_internal_set_wroteAttributeValue(bool value);
 
-  /// @brief Method .ctor, addr 0x6575e00, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x655d078, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -396,7 +396,7 @@ public:
   XmlBinaryNodeWriter(XmlBinaryNodeWriter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16385 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16383 };
 
   /// @brief Field dictionary, offset: 0x30, size: 0x8, def value: None
   ::System::Xml::IXmlDictionary* ___dictionary;

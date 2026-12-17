@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/TripleDESTransform.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Mono/Security/Cryptography/zzzz__SymmetricTransform_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TripleDESTransform)
 namespace System::Security::Cryptography {
@@ -45,10 +45,10 @@ public:
   /// @brief Field E3, offset 0x68, size 0x8
   __declspec(property(get = __cordl_internal_get_E3, put = __cordl_internal_set_E3)) ::System::Security::Cryptography::DESTransform* E3;
 
-  /// @brief Method ECB, addr 0x5f65f0c, size 0x140, virtual true, abstract: false, final false
+  /// @brief Method ECB, addr 0x5f4d178, size 0x140, virtual true, abstract: false, final false
   inline void ECB(::ArrayW<uint8_t> input, ::ArrayW<uint8_t> output);
 
-  /// @brief Method GetStrongKey, addr 0x5f65e5c, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method GetStrongKey, addr 0x5f4d0c8, size 0xb0, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> GetStrongKey();
 
   static inline ::System::Security::Cryptography::TripleDESTransform* New_ctor(::System::Security::Cryptography::TripleDES* algo, bool encryption, ::ArrayW<uint8_t> key, ::ArrayW<uint8_t> iv);
@@ -89,7 +89,7 @@ public:
 
   constexpr void __cordl_internal_set_E3(::System::Security::Cryptography::DESTransform* value);
 
-  /// @brief Method .ctor, addr 0x5f65b40, size 0x31c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f4cdac, size 0x31c, virtual false, abstract: false, final false
   inline void _ctor(::System::Security::Cryptography::TripleDES* algo, bool encryption, ::ArrayW<uint8_t> key, ::ArrayW<uint8_t> iv);
 
 protected:

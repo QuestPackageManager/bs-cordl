@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/GPUResidentBatcher.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -127,22 +127,22 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method DestroyDrawInstances, addr 0x6c7fb20, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method DestroyDrawInstances, addr 0x6c66d98, size 0x18, virtual false, abstract: false, final false
   inline void DestroyDrawInstances(::Unity::Collections::NativeArray_1<::UnityEngine::Rendering::InstanceHandle> instances);
 
-  /// @brief Method DestroyMaterials, addr 0x6c7fb08, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method DestroyMaterials, addr 0x6c66d80, size 0x18, virtual false, abstract: false, final false
   inline void DestroyMaterials(::Unity::Collections::NativeArray_1<::UnityEngine::EntityId> destroyedMaterials);
 
-  /// @brief Method DestroyMeshes, addr 0x6c7fb38, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method DestroyMeshes, addr 0x6c66db0, size 0x18, virtual false, abstract: false, final false
   inline void DestroyMeshes(::Unity::Collections::NativeArray_1<::UnityEngine::EntityId> destroyedMeshes);
 
-  /// @brief Method Dispose, addr 0x6c7f9a0, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6c66c18, size 0x80, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method FreeRendererGroupInstances, addr 0x6c7fb50, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method FreeRendererGroupInstances, addr 0x6c66dc8, size 0x158, virtual false, abstract: false, final false
   inline void FreeRendererGroupInstances(::Unity::Collections::NativeArray_1<::UnityEngine::EntityId> rendererGroupIDs);
 
-  /// @brief Method InstanceOcclusionTest, addr 0x6c7fca8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method InstanceOcclusionTest, addr 0x6c66f20, size 0x3c, virtual false, abstract: false, final false
   inline void InstanceOcclusionTest(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph,
                                     /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::OcclusionCullingSettings const> settings,
                                     ::System::ReadOnlySpan_1<::UnityEngine::Rendering::SubviewOcclusionTest> subviewOcclusionTests);
@@ -151,56 +151,56 @@ public:
                                                                        ::UnityEngine::Rendering::InstanceCullingBatcherDesc instanceCullerBatcherDesc,
                                                                        ::UnityEngine::Rendering::GPUDrivenProcessor* gpuDrivenProcessor);
 
-  /// @brief Method OnBeginCameraRendering, addr 0x6c7fa90, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method OnBeginCameraRendering, addr 0x6c66d08, size 0x24, virtual false, abstract: false, final false
   inline void OnBeginCameraRendering(::UnityEngine::Camera* camera);
 
-  /// @brief Method OnBeginContextRendering, addr 0x6c7fa20, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method OnBeginContextRendering, addr 0x6c66c98, size 0x5c, virtual false, abstract: false, final false
   inline void OnBeginContextRendering();
 
-  /// @brief Method OnEndCameraRendering, addr 0x6c7fab4, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method OnEndCameraRendering, addr 0x6c66d2c, size 0x24, virtual false, abstract: false, final false
   inline void OnEndCameraRendering(::UnityEngine::Camera* camera);
 
-  /// @brief Method OnEndContextRendering, addr 0x6c7fa7c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method OnEndContextRendering, addr 0x6c66cf4, size 0x14, virtual false, abstract: false, final false
   inline void OnEndContextRendering();
 
-  /// @brief Method OnFinishedCulling, addr 0x6c80728, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method OnFinishedCulling, addr 0x6c679a0, size 0x34, virtual false, abstract: false, final false
   inline void OnFinishedCulling(::System::IntPtr customCullingResult);
 
-  /// @brief Method OnSetupAmbientProbe, addr 0x6c80324, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method OnSetupAmbientProbe, addr 0x6c6759c, size 0x1c, virtual false, abstract: false, final false
   inline void OnSetupAmbientProbe();
 
-  /// @brief Method PostCullBeginCameraRendering, addr 0x6c80310, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method PostCullBeginCameraRendering, addr 0x6c67588, size 0x14, virtual false, abstract: false, final false
   inline void PostCullBeginCameraRendering(::UnityEngine::Rendering::RenderRequestBatcherContext context);
 
-  /// @brief Method ProcessTrees, addr 0x6c7f1a4, size 0x3ac, virtual false, abstract: false, final false
+  /// @brief Method ProcessTrees, addr 0x6c6641c, size 0x3ac, virtual false, abstract: false, final false
   inline void ProcessTrees();
 
-  /// @brief Method SchedulePackedMaterialCacheUpdate, addr 0x6c802f8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method SchedulePackedMaterialCacheUpdate, addr 0x6c67570, size 0x18, virtual false, abstract: false, final false
   inline ::Unity::Jobs::JobHandle SchedulePackedMaterialCacheUpdate(::Unity::Collections::NativeArray_1<::UnityEngine::EntityId> materialIDs,
                                                                     ::Unity::Collections::NativeArray_1<::UnityEngine::Rendering::GPUDrivenPackedMaterialData> packedMaterialDatas);
 
-  /// @brief Method UpdateFrame, addr 0x6c7fad8, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method UpdateFrame, addr 0x6c66d50, size 0x30, virtual false, abstract: false, final false
   inline void UpdateFrame();
 
-  /// @brief Method UpdateInstanceOccluders, addr 0x6c801d8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method UpdateInstanceOccluders, addr 0x6c67450, size 0x3c, virtual false, abstract: false, final false
   inline void UpdateInstanceOccluders(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph,
                                       /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::OccluderParameters const> occluderParams,
                                       ::System::ReadOnlySpan_1<::UnityEngine::Rendering::OccluderSubviewUpdate> occluderSubviewUpdates);
 
-  /// @brief Method UpdateRendererBatches, addr 0x6c805e8, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method UpdateRendererBatches, addr 0x6c67860, size 0x140, virtual false, abstract: false, final false
   inline void UpdateRendererBatches(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::GPUDrivenRendererGroupData const> rendererData,
                                     ::System::Collections::Generic::IList_1<::UnityW<::UnityEngine::Mesh>>* meshes,
                                     ::System::Collections::Generic::IList_1<::UnityW<::UnityEngine::Material>>* materials);
 
-  /// @brief Method UpdateRendererInstancesAndBatches, addr 0x6c80340, size 0x2a8, virtual false, abstract: false, final false
+  /// @brief Method UpdateRendererInstancesAndBatches, addr 0x6c675b8, size 0x2a8, virtual false, abstract: false, final false
   inline void UpdateRendererInstancesAndBatches(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::GPUDrivenRendererGroupData const> rendererData,
                                                 ::System::Collections::Generic::IList_1<::UnityW<::UnityEngine::Mesh>>* meshes,
                                                 ::System::Collections::Generic::IList_1<::UnityW<::UnityEngine::Material>>* materials);
 
-  /// @brief Method UpdateRenderers, addr 0x6c80214, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method UpdateRenderers, addr 0x6c6748c, size 0xe4, virtual false, abstract: false, final false
   inline void UpdateRenderers(::Unity::Collections::NativeArray_1<::UnityEngine::EntityId> renderersID, bool materialUpdateOnly);
 
-  /// @brief Method UpdateSpeedTreeWindAndUploadWindParamsToGPU, addr 0x6c7f550, size 0x2cc, virtual false, abstract: false, final false
+  /// @brief Method UpdateSpeedTreeWindAndUploadWindParamsToGPU, addr 0x6c667c8, size 0x2cc, virtual false, abstract: false, final false
   inline void UpdateSpeedTreeWindAndUploadWindParamsToGPU(::Unity::Collections::NativeArray_1<int32_t> treeRendererIDs,
                                                           ::Unity::Collections::NativeArray_1<::UnityEngine::Rendering::InstanceHandle> treeInstances, bool history);
 
@@ -240,17 +240,17 @@ public:
 
   constexpr void __cordl_internal_set_m_UpdateRendererInstancesAndBatchesCallback(::UnityEngine::Rendering::GPUDrivenRendererDataCallback* value);
 
-  /// @brief Method .ctor, addr 0x6c7f844, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c66abc, size 0x15c, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::RenderersBatchersContext* batcherContext, ::UnityEngine::Rendering::InstanceCullingBatcherDesc instanceCullerBatcherDesc,
                     ::UnityEngine::Rendering::GPUDrivenProcessor* gpuDrivenProcessor);
 
-  /// @brief Method get_batchersContext, addr 0x6c7f81c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_batchersContext, addr 0x6c66a94, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderersBatchersContext* get_batchersContext();
 
-  /// @brief Method get_instanceCullingBatcher, addr 0x6c7f83c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_instanceCullingBatcher, addr 0x6c66ab4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::InstanceCullingBatcher* get_instanceCullingBatcher();
 
-  /// @brief Method get_occlusionCullingCommon, addr 0x6c7f824, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_occlusionCullingCommon, addr 0x6c66a9c, size 0x18, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::OcclusionCullingCommon* get_occlusionCullingCommon();
 
   /// @brief Convert to "::System::IDisposable"
@@ -271,7 +271,7 @@ public:
   GPUResidentBatcher(GPUResidentBatcher const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18167 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18165 };
 
   /// @brief Field m_ProcessedThisFrameTreeBits, offset: 0x10, size: 0x20, def value: None
   ::UnityEngine::Rendering::ParallelBitArray ___m_ProcessedThisFrameTreeBits;

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ObstacleData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapObjectData_def.hpp"
@@ -58,16 +58,16 @@ public:
 
   __declspec(property(get = get_width, put = set_width)) int32_t width;
 
-  /// @brief Method GetCopy, addr 0x34fd710, size 0xac, virtual true, abstract: false, final false
+  /// @brief Method GetCopy, addr 0x34f0f18, size 0xac, virtual true, abstract: false, final false
   inline ::GlobalNamespace::BeatmapDataItem* GetCopy();
 
-  /// @brief Method Mirror, addr 0x34fd7bc, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method Mirror, addr 0x34f0fc4, size 0x24, virtual true, abstract: false, final false
   inline void Mirror(int32_t lineCount);
 
   static inline ::GlobalNamespace::ObstacleData* New_ctor(float_t time, float_t startBeat, float_t endBeat, int32_t rotation, int32_t lineIndex, ::GlobalNamespace::NoteLineLayer lineLayer,
                                                           float_t duration, int32_t width, int32_t height);
 
-  /// @brief Method UpdateDuration, addr 0x34fd708, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method UpdateDuration, addr 0x34f0f10, size 0x8, virtual false, abstract: false, final false
   inline void UpdateDuration(float_t duration);
 
   constexpr float_t const& __cordl_internal_get__duration_k__BackingField() const;
@@ -106,55 +106,55 @@ public:
 
   constexpr void __cordl_internal_set__width_k__BackingField(int32_t value);
 
-  /// @brief Method .ctor, addr 0x34fd6b0, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x34f0eb8, size 0x58, virtual false, abstract: false, final false
   inline void _ctor(float_t time, float_t startBeat, float_t endBeat, int32_t rotation, int32_t lineIndex, ::GlobalNamespace::NoteLineLayer lineLayer, float_t duration, int32_t width, int32_t height);
 
   /// [CompilerGenerated]
-  /// @brief Method get_duration, addr 0x34fd680, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_duration, addr 0x34f0e88, size 0x8, virtual false, abstract: false, final false
   inline float_t get_duration();
 
   /// [CompilerGenerated]
-  /// @brief Method get_endBeat, addr 0x34fd650, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_endBeat, addr 0x34f0e58, size 0x8, virtual false, abstract: false, final false
   inline float_t get_endBeat();
 
   /// [CompilerGenerated]
-  /// @brief Method get_height, addr 0x34fd6a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_height, addr 0x34f0ea8, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_height();
 
   /// [CompilerGenerated]
-  /// @brief Method get_lineIndex, addr 0x34fd660, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lineIndex, addr 0x34f0e68, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_lineIndex();
 
   /// [CompilerGenerated]
-  /// @brief Method get_lineLayer, addr 0x34fd670, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lineLayer, addr 0x34f0e78, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::NoteLineLayer get_lineLayer();
 
   /// [CompilerGenerated]
-  /// @brief Method get_width, addr 0x34fd690, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_width, addr 0x34f0e98, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_width();
 
   /// [CompilerGenerated]
-  /// @brief Method set_duration, addr 0x34fd688, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_duration, addr 0x34f0e90, size 0x8, virtual false, abstract: false, final false
   inline void set_duration(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_endBeat, addr 0x34fd658, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_endBeat, addr 0x34f0e60, size 0x8, virtual false, abstract: false, final false
   inline void set_endBeat(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_height, addr 0x34fd6a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_height, addr 0x34f0eb0, size 0x8, virtual false, abstract: false, final false
   inline void set_height(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_lineIndex, addr 0x34fd668, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_lineIndex, addr 0x34f0e70, size 0x8, virtual false, abstract: false, final false
   inline void set_lineIndex(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_lineLayer, addr 0x34fd678, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_lineLayer, addr 0x34f0e80, size 0x8, virtual false, abstract: false, final false
   inline void set_lineLayer(::GlobalNamespace::NoteLineLayer value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_width, addr 0x34fd698, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_width, addr 0x34f0ea0, size 0x8, virtual false, abstract: false, final false
   inline void set_width(int32_t value);
 
 protected:
@@ -172,7 +172,7 @@ public:
   ObstacleData(ObstacleData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21985 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21901 };
 
   /// [CompilerGenerated]
   /// @brief Field <endBeat>k__BackingField, offset: 0x30, size: 0x4, def value: None

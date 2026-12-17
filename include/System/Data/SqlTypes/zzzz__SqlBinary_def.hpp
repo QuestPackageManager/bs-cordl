@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Data/SqlTypes/SqlBinary.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(SqlBinary)
@@ -73,51 +73,51 @@ public:
   /// @brief Convert operator to "::System::Xml::Serialization::IXmlSerializable"
   constexpr operator ::System::Xml::Serialization::IXmlSerializable*();
 
-  /// @brief Method CompareTo, addr 0x64ddad4, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method CompareTo, addr 0x64c4d4c, size 0x150, virtual false, abstract: false, final false
   inline int32_t CompareTo(::System::Data::SqlTypes::SqlBinary value);
 
-  /// @brief Method CompareTo, addr 0x64dd9d4, size 0x100, virtual true, abstract: false, final true
+  /// @brief Method CompareTo, addr 0x64c4c4c, size 0x100, virtual true, abstract: false, final true
   inline int32_t CompareTo(::System::Object* value);
 
-  /// @brief Method Equals, addr 0x64ddc84, size 0x128, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x64c4efc, size 0x128, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* value);
 
-  /// @brief Method GetHashCode, addr 0x64dde60, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x64c50d8, size 0xbc, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetXsdType, addr 0x64de25c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method GetXsdType, addr 0x64c54d4, size 0x90, virtual false, abstract: false, final false
   static inline ::System::Xml::XmlQualifiedName* GetXsdType(::System::Xml::Schema::XmlSchemaSet* schemaSet);
 
-  /// @brief Method HashByteArray, addr 0x64dde00, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method HashByteArray, addr 0x64c5078, size 0x60, virtual false, abstract: false, final false
   static inline int32_t HashByteArray(::ArrayW<uint8_t> rgbValue, int32_t length);
 
-  /// @brief Method PerformCompareByte, addr 0x64dd594, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method PerformCompareByte, addr 0x64c480c, size 0x120, virtual false, abstract: false, final false
   static inline ::System::Data::SqlTypes::EComparison PerformCompareByte(::ArrayW<uint8_t> x, ::ArrayW<uint8_t> y);
 
-  /// @brief Method System.Xml.Serialization.IXmlSerializable.GetSchema, addr 0x64ddf1c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Xml.Serialization.IXmlSerializable.GetSchema, addr 0x64c5194, size 0x8, virtual true, abstract: false, final true
   inline ::System::Xml::Schema::XmlSchema* System_Xml_Serialization_IXmlSerializable_GetSchema();
 
-  /// @brief Method System.Xml.Serialization.IXmlSerializable.ReadXml, addr 0x64ddf24, size 0x1c4, virtual true, abstract: false, final true
+  /// @brief Method System.Xml.Serialization.IXmlSerializable.ReadXml, addr 0x64c519c, size 0x1c4, virtual true, abstract: false, final true
   inline void System_Xml_Serialization_IXmlSerializable_ReadXml(::System::Xml::XmlReader* reader);
 
-  /// @brief Method System.Xml.Serialization.IXmlSerializable.WriteXml, addr 0x64de0e8, size 0x174, virtual true, abstract: false, final true
+  /// @brief Method System.Xml.Serialization.IXmlSerializable.WriteXml, addr 0x64c5360, size 0x174, virtual true, abstract: false, final true
   inline void System_Xml_Serialization_IXmlSerializable_WriteXml(::System::Xml::XmlWriter* writer);
 
-  /// @brief Method ToString, addr 0x64dd460, size 0x134, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x64c46d8, size 0x134, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x64dd2c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64c4540, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(bool fNull);
 
-  /// @brief Method .ctor, addr 0x64dd2d0, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64c4548, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> value);
 
   static inline ::System::Data::SqlTypes::SqlBinary getStaticF_Null();
 
-  /// @brief Method get_IsNull, addr 0x64dd358, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method get_IsNull, addr 0x64c45d0, size 0x10, virtual true, abstract: false, final true
   inline bool get_IsNull();
 
-  /// @brief Method get_Value, addr 0x64dd368, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x64c45e0, size 0xdc, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> get_Value();
 
   /// @brief Convert to "::System::Data::SqlTypes::INullable"
@@ -129,16 +129,16 @@ public:
   /// @brief Convert to "::System::Xml::Serialization::IXmlSerializable"
   constexpr ::System::Xml::Serialization::IXmlSerializable* i___System__Xml__Serialization__IXmlSerializable();
 
-  /// @brief Method op_Equality, addr 0x64dd6b4, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x64c492c, size 0x104, virtual false, abstract: false, final false
   static inline ::System::Data::SqlTypes::SqlBoolean op_Equality(::System::Data::SqlTypes::SqlBinary x, ::System::Data::SqlTypes::SqlBinary y);
 
-  /// @brief Method op_GreaterThan, addr 0x64dd8d0, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method op_GreaterThan, addr 0x64c4b48, size 0x104, virtual false, abstract: false, final false
   static inline ::System::Data::SqlTypes::SqlBoolean op_GreaterThan(::System::Data::SqlTypes::SqlBinary x, ::System::Data::SqlTypes::SqlBinary y);
 
-  /// @brief Method op_Implicit, addr 0x64dd444, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method op_Implicit, addr 0x64c46bc, size 0x1c, virtual false, abstract: false, final false
   static inline ::System::Data::SqlTypes::SqlBinary op_Implicit___System__Data__SqlTypes__SqlBinary(::ArrayW<uint8_t> x);
 
-  /// @brief Method op_LessThan, addr 0x64dd7cc, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method op_LessThan, addr 0x64c4a44, size 0x104, virtual false, abstract: false, final false
   static inline ::System::Data::SqlTypes::SqlBoolean op_LessThan(::System::Data::SqlTypes::SqlBinary x, ::System::Data::SqlTypes::SqlBinary y);
 
   static inline void setStaticF_Null(::System::Data::SqlTypes::SqlBinary value);
@@ -151,7 +151,7 @@ public:
   constexpr SqlBinary(::ArrayW<uint8_t> _value) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14132 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14130 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };

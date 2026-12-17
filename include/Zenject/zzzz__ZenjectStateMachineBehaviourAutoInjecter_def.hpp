@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Zenject/ZenjectStateMachineBehaviourAutoInjecter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(ZenjectStateMachineBehaviourAutoInjecter)
 namespace System {
 class Object;
@@ -39,12 +39,12 @@ public:
   __declspec(property(get = __cordl_internal_get__container, put = __cordl_internal_set__container)) ::Zenject::DiContainer* _container;
 
   /// [Inject]
-  /// @brief Method Construct, addr 0x737a720, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method Construct, addr 0x73619a8, size 0x68, virtual false, abstract: false, final false
   inline void Construct(::Zenject::DiContainer* container);
 
   static inline ::Zenject::ZenjectStateMachineBehaviourAutoInjecter* New_ctor();
 
-  /// @brief Method Start, addr 0x737a788, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x7361a10, size 0xf0, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::UnityW<::UnityEngine::Animator> const& __cordl_internal_get__animator() const;
@@ -60,13 +60,13 @@ public:
   constexpr void __cordl_internal_set__container(::Zenject::DiContainer* value);
 
   /// [Preserve]
-  /// @brief Method __zenCreateInjectTypeInfo, addr 0x737a974, size 0x2cc, virtual false, abstract: false, final false
+  /// @brief Method __zenCreateInjectTypeInfo, addr 0x7361bfc, size 0x2cc, virtual false, abstract: false, final false
   static inline ::Zenject::InjectTypeInfo* __zenCreateInjectTypeInfo();
 
-  /// @brief Method __zenInjectMethod0, addr 0x737a87c, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method __zenInjectMethod0, addr 0x7361b04, size 0xf8, virtual false, abstract: false, final false
   static inline void __zenInjectMethod0(::System::Object* P_0, ::ArrayW<::System::Object*> P_1);
 
-  /// @brief Method .ctor, addr 0x737a878, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7361b00, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -84,7 +84,7 @@ public:
   ZenjectStateMachineBehaviourAutoInjecter(ZenjectStateMachineBehaviourAutoInjecter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15741 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15739 };
 
   /// @brief Field _container, offset: 0x20, size: 0x8, def value: None
   ::Zenject::DiContainer* ____container;

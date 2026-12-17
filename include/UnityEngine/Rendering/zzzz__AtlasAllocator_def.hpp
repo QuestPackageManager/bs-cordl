@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/AtlasAllocator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -55,13 +55,13 @@ public:
   /// @brief Field m_RightChild, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_m_RightChild, put = __cordl_internal_set_m_RightChild)) ::UnityEngine::Rendering::AtlasAllocator_AtlasNode* m_RightChild;
 
-  /// @brief Method Allocate, addr 0x6c0adb0, size 0x1e8, virtual false, abstract: false, final false
+  /// @brief Method Allocate, addr 0x6bf2028, size 0x1e8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::AtlasAllocator_AtlasNode* Allocate(::by_ref<::UnityEngine::Rendering::ObjectPool_1<::UnityEngine::Rendering::AtlasAllocator_AtlasNode*>*> pool, int32_t width,
                                                                       int32_t height, bool powerOfTwoPadding);
 
   static inline ::UnityEngine::Rendering::AtlasAllocator_AtlasNode* New_ctor();
 
-  /// @brief Method Release, addr 0x6c0afd4, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method Release, addr 0x6bf224c, size 0xe0, virtual false, abstract: false, final false
   inline void Release(::by_ref<::UnityEngine::Rendering::ObjectPool_1<::UnityEngine::Rendering::AtlasAllocator_AtlasNode*>*> pool);
 
   constexpr ::UnityEngine::Rendering::AtlasAllocator_AtlasNode* const& __cordl_internal_get_m_BottomChild() const;
@@ -82,7 +82,7 @@ public:
 
   constexpr void __cordl_internal_set_m_RightChild(::UnityEngine::Rendering::AtlasAllocator_AtlasNode* value);
 
-  /// @brief Method .ctor, addr 0x6c0ad18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6bf1f90, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -100,7 +100,7 @@ public:
   AtlasAllocator_AtlasNode(AtlasAllocator_AtlasNode const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9133 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9131 };
 
   /// @brief Field m_RightChild, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Rendering::AtlasAllocator_AtlasNode* ___m_RightChild;
@@ -142,13 +142,13 @@ public:
 
   static inline ::UnityEngine::Rendering::AtlasAllocator___c* New_ctor();
 
-  /// @brief Method <.ctor>b__6_0, addr 0x6c0b10c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method <.ctor>b__6_0, addr 0x6bf2384, size 0x4, virtual false, abstract: false, final false
   inline void __ctor_b__6_0(::UnityEngine::Rendering::AtlasAllocator_AtlasNode* _);
 
-  /// @brief Method <.ctor>b__6_1, addr 0x6c0b110, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method <.ctor>b__6_1, addr 0x6bf2388, size 0x4, virtual false, abstract: false, final false
   inline void __ctor_b__6_1(::UnityEngine::Rendering::AtlasAllocator_AtlasNode* _);
 
-  /// @brief Method .ctor, addr 0x6c0b108, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6bf2380, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Rendering::AtlasAllocator___c* getStaticF___9();
@@ -178,7 +178,7 @@ public:
   AtlasAllocator___c(AtlasAllocator___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9134 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9132 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -213,12 +213,12 @@ public:
   /// @brief Field powerOfTwoPadding, offset 0x20, size 0x1
   __declspec(property(get = __cordl_internal_get_powerOfTwoPadding, put = __cordl_internal_set_powerOfTwoPadding)) bool powerOfTwoPadding;
 
-  /// @brief Method Allocate, addr 0x6c0ad20, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method Allocate, addr 0x6bf1f98, size 0x90, virtual false, abstract: false, final false
   inline bool Allocate(::by_ref<::UnityEngine::Vector4> result, int32_t width, int32_t height);
 
   static inline ::UnityEngine::Rendering::AtlasAllocator* New_ctor(int32_t width, int32_t height, bool potPadding);
 
-  /// @brief Method Reset, addr 0x6c0af98, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x6bf2210, size 0x3c, virtual false, abstract: false, final false
   inline void Reset();
 
   constexpr int32_t const& __cordl_internal_get_m_Height() const;
@@ -251,7 +251,7 @@ public:
 
   constexpr void __cordl_internal_set_powerOfTwoPadding(bool value);
 
-  /// @brief Method .ctor, addr 0x6c0ab1c, size 0x1fc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6bf1d94, size 0x1fc, virtual false, abstract: false, final false
   inline void _ctor(int32_t width, int32_t height, bool potPadding);
 
 protected:
@@ -269,7 +269,7 @@ public:
   AtlasAllocator(AtlasAllocator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9135 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9133 };
 
   /// @brief Field m_Root, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Rendering::AtlasAllocator_AtlasNode* ___m_Root;

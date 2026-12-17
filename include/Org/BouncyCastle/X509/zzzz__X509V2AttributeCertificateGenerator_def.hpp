@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/X509/X509V2AttributeCertificateGenerator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X509V2AttributeCertificateGenerator)
 namespace Org::BouncyCastle::Asn1::X509 {
@@ -84,51 +84,51 @@ public:
   /// @brief Field signatureAlgorithm, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get_signatureAlgorithm, put = __cordl_internal_set_signatureAlgorithm)) ::StringW signatureAlgorithm;
 
-  /// @brief Method AddAttribute, addr 0x3904af0, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method AddAttribute, addr 0x38ef308, size 0x48, virtual false, abstract: false, final false
   inline void AddAttribute(::Org::BouncyCastle::X509::X509Attribute* attribute);
 
-  /// @brief Method AddExtension, addr 0x3904c14, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method AddExtension, addr 0x38ef42c, size 0x98, virtual false, abstract: false, final false
   inline void AddExtension(::StringW oid, bool critical, ::ArrayW<uint8_t> extensionValue);
 
-  /// @brief Method AddExtension, addr 0x3904b7c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method AddExtension, addr 0x38ef394, size 0x98, virtual false, abstract: false, final false
   inline void AddExtension(::StringW oid, bool critical, ::Org::BouncyCastle::Asn1::Asn1Encodable* extensionValue);
 
   /// [Obsolete("Use Generate with an ISignatureFactory")]
-  /// @brief Method Generate, addr 0x3904cac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Generate, addr 0x38ef4c4, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::IX509AttributeCertificate* Generate(::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* privateKey);
 
   /// [Obsolete("Use Generate with an ISignatureFactory")]
-  /// @brief Method Generate, addr 0x3904cb4, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method Generate, addr 0x38ef4cc, size 0x80, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::IX509AttributeCertificate* Generate(::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* privateKey, ::Org::BouncyCastle::Security::SecureRandom* random);
 
-  /// @brief Method Generate, addr 0x3904d34, size 0x570, virtual false, abstract: false, final false
+  /// @brief Method Generate, addr 0x38ef54c, size 0x570, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::IX509AttributeCertificate* Generate(::Org::BouncyCastle::Crypto::ISignatureFactory* signatureCalculatorFactory);
 
   static inline ::Org::BouncyCastle::X509::X509V2AttributeCertificateGenerator* New_ctor();
 
-  /// @brief Method Reset, addr 0x390476c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x38eef84, size 0x6c, virtual false, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method SetHolder, addr 0x39047d8, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method SetHolder, addr 0x38eeff0, size 0x24, virtual false, abstract: false, final false
   inline void SetHolder(::Org::BouncyCastle::X509::AttributeCertificateHolder* holder);
 
-  /// @brief Method SetIssuer, addr 0x39047fc, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method SetIssuer, addr 0x38ef014, size 0x2c, virtual false, abstract: false, final false
   inline void SetIssuer(::Org::BouncyCastle::X509::AttributeCertificateIssuer* issuer);
 
-  /// @brief Method SetIssuerUniqueId, addr 0x3904b38, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method SetIssuerUniqueId, addr 0x38ef350, size 0x44, virtual false, abstract: false, final false
   inline void SetIssuerUniqueId(::ArrayW<bool> iui);
 
-  /// @brief Method SetNotAfter, addr 0x3904918, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method SetNotAfter, addr 0x38ef130, size 0x78, virtual false, abstract: false, final false
   inline void SetNotAfter(::System::DateTime date);
 
-  /// @brief Method SetNotBefore, addr 0x39048a0, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method SetNotBefore, addr 0x38ef0b8, size 0x78, virtual false, abstract: false, final false
   inline void SetNotBefore(::System::DateTime date);
 
-  /// @brief Method SetSerialNumber, addr 0x3904828, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method SetSerialNumber, addr 0x38ef040, size 0x78, virtual false, abstract: false, final false
   inline void SetSerialNumber(::Org::BouncyCastle::Math::BigInteger* serialNumber);
 
   /// [Obsolete("Not needed if Generate used with an ISignatureFactory")]
-  /// @brief Method SetSignatureAlgorithm, addr 0x3904990, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method SetSignatureAlgorithm, addr 0x38ef1a8, size 0x160, virtual false, abstract: false, final false
   inline void SetSignatureAlgorithm(::StringW signatureAlgorithm);
 
   constexpr ::Org::BouncyCastle::Asn1::X509::V2AttributeCertificateInfoGenerator* const& __cordl_internal_get_acInfoGen() const;
@@ -161,10 +161,10 @@ public:
 
   constexpr void __cordl_internal_set_signatureAlgorithm(::StringW value);
 
-  /// @brief Method .ctor, addr 0x39046e0, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38eeef8, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_SignatureAlgNames, addr 0x39052a4, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_SignatureAlgNames, addr 0x38efabc, size 0x50, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerable* get_SignatureAlgNames();
 
 protected:

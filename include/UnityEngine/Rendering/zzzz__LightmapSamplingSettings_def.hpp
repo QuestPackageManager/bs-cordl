@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/LightmapSamplingSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -42,10 +42,10 @@ public:
 
   static inline ::UnityEngine::Rendering::LightmapSamplingSettings* New_ctor();
 
-  /// @brief Method UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_isAvailableInPlayerBuild, addr 0x6c005ec, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_isAvailableInPlayerBuild, addr 0x6be7864, size 0x8, virtual true, abstract: false, final true
   inline bool UnityEngine_Rendering_IRenderPipelineGraphicsSettings_get_isAvailableInPlayerBuild();
 
-  /// @brief Method UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_version, addr 0x6c005e4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_version, addr 0x6be785c, size 0x8, virtual true, abstract: false, final true
   inline int32_t UnityEngine_Rendering_IRenderPipelineGraphicsSettings_get_version();
 
   constexpr bool const& __cordl_internal_get_m_UseBicubicLightmapSampling() const;
@@ -60,16 +60,16 @@ public:
 
   constexpr void __cordl_internal_set_m_Version(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6c0066c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6be78e4, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_useBicubicLightmapSampling, addr 0x6c005f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_useBicubicLightmapSampling, addr 0x6be786c, size 0x8, virtual false, abstract: false, final false
   inline bool get_useBicubicLightmapSampling();
 
   /// @brief Convert to "::UnityEngine::Rendering::IRenderPipelineGraphicsSettings"
   constexpr ::UnityEngine::Rendering::IRenderPipelineGraphicsSettings* i___UnityEngine__Rendering__IRenderPipelineGraphicsSettings() noexcept;
 
-  /// @brief Method set_useBicubicLightmapSampling, addr 0x6c005fc, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method set_useBicubicLightmapSampling, addr 0x6be7874, size 0x70, virtual false, abstract: false, final false
   inline void set_useBicubicLightmapSampling(bool value);
 
 protected:
@@ -87,7 +87,7 @@ public:
   LightmapSamplingSettings(LightmapSamplingSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9093 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9091 };
 
   /// [SerializeField]
   /// [HideInInspector]

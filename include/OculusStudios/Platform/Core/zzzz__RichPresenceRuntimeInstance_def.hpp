@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "OculusStudios/Platform/Core/RichPresenceRuntimeInstance.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "OculusStudios/Platform/Core/zzzz__PartyInfo_def.hpp"
 #include "OculusStudios/Platform/Core/zzzz__RichPresenceTimestamp_def.hpp"
 #include "System/zzzz__Nullable_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(RichPresenceRuntimeInstance)
 namespace OculusStudios::Platform::Core {
@@ -46,24 +46,24 @@ public:
 
   __declspec(property(get = get_timestamp)) ::System::Nullable_1<::OculusStudios::Platform::Core::RichPresenceTimestamp> timestamp;
 
-  /// @brief Method .ctor, addr 0x6386a60, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x636dccc, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::OculusStudios::Platform::Core::IRichPresenceDefinition* definition, ::StringW state, ::System::Nullable_1<::OculusStudios::Platform::Core::PartyInfo> partyInfo,
                     ::System::Nullable_1<::OculusStudios::Platform::Core::RichPresenceTimestamp> timestamp);
 
   /// [CompilerGenerated]
-  /// @brief Method get_definition, addr 0x6386a30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_definition, addr 0x636dc9c, size 0x8, virtual false, abstract: false, final false
   inline ::OculusStudios::Platform::Core::IRichPresenceDefinition* get_definition();
 
   /// [CompilerGenerated]
-  /// @brief Method get_partyInfo, addr 0x6386a40, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_partyInfo, addr 0x636dcac, size 0xc, virtual false, abstract: false, final false
   inline ::System::Nullable_1<::OculusStudios::Platform::Core::PartyInfo> get_partyInfo();
 
   /// [CompilerGenerated]
-  /// @brief Method get_state, addr 0x6386a38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_state, addr 0x636dca4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_state();
 
   /// [CompilerGenerated]
-  /// @brief Method get_timestamp, addr 0x6386a4c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_timestamp, addr 0x636dcb8, size 0x14, virtual false, abstract: false, final false
   inline ::System::Nullable_1<::OculusStudios::Platform::Core::RichPresenceTimestamp> get_timestamp();
 
   // Ctor Parameters []
@@ -79,7 +79,7 @@ public:
                                         ::System::Nullable_1<::OculusStudios::Platform::Core::RichPresenceTimestamp> _timestamp_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23306 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23222 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x48 };

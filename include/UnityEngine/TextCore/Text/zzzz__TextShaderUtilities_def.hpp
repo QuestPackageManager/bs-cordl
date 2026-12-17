@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/TextCore/Text/TextShaderUtilities.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(TextShaderUtilities)
@@ -260,7 +260,7 @@ public:
   /// @brief Field m_clamp, offset 0xffffffff, size 0x4
   __declspec(property(get = getStaticF_m_clamp, put = setStaticF_m_clamp)) float_t m_clamp;
 
-  /// @brief Method GetShaderPropertyIDs, addr 0x70a5280, size 0xca8, virtual false, abstract: false, final false
+  /// @brief Method GetShaderPropertyIDs, addr 0x708c504, size 0xca8, virtual false, abstract: false, final false
   static inline void GetShaderPropertyIDs();
 
   static inline int32_t getStaticF_ID_BevelAmount();
@@ -419,14 +419,14 @@ public:
 
   static inline float_t getStaticF_m_clamp();
 
-  /// @brief Method get_ShaderRef_MobileBitmap, addr 0x70a4e58, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method get_ShaderRef_MobileBitmap, addr 0x708c0dc, size 0xec, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Shader> get_ShaderRef_MobileBitmap();
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.UIElementsModule" })]
-  /// @brief Method get_ShaderRef_MobileSDF, addr 0x70a4da8, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method get_ShaderRef_MobileSDF, addr 0x708c02c, size 0xb0, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Shader> get_ShaderRef_MobileSDF();
 
-  /// @brief Method get_ShaderRef_Sprite, addr 0x70a4f44, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method get_ShaderRef_Sprite, addr 0x708c1c8, size 0x160, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Shader> get_ShaderRef_Sprite();
 
   static inline void setStaticF_ID_BevelAmount(int32_t value);
@@ -600,7 +600,7 @@ public:
   TextShaderUtilities(TextShaderUtilities const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17923 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17921 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Analytics/Settings/MiscSettingsTracker.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MiscSettingsTracker)
 namespace BeatSaber::Analytics::Gameplay::EventSenders {
 class ISettingsEventSender;
@@ -35,12 +35,12 @@ public:
   /// @brief Field _sender, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__sender, put = __cordl_internal_set__sender)) ::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender* _sender;
 
-  /// @brief Method DiffAndSend, addr 0x350b098, size 0x314, virtual false, abstract: false, final false
+  /// @brief Method DiffAndSend, addr 0x34fe8a0, size 0x314, virtual false, abstract: false, final false
   inline void DiffAndSend(::BeatSaber::Settings::MiscSettings s);
 
   static inline ::BeatSaber::Analytics::Settings::MiscSettingsTracker* New_ctor(::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender* sender);
 
-  /// @brief Method TakeSnapshot, addr 0x350b004, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method TakeSnapshot, addr 0x34fe80c, size 0x94, virtual false, abstract: false, final false
   inline void TakeSnapshot(::BeatSaber::Settings::MiscSettings s);
 
   constexpr bool const& __cordl_internal_get__hasSnapshot() const;
@@ -61,7 +61,7 @@ public:
 
   constexpr void __cordl_internal_set__sender(::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender* value);
 
-  /// @brief Method .ctor, addr 0x3508770, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x34fbf78, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender* sender);
 
 protected:
@@ -79,7 +79,7 @@ public:
   MiscSettingsTracker(MiscSettingsTracker const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22783 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22699 };
 
   /// @brief Field _sender, offset: 0x10, size: 0x8, def value: None
   ::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender* ____sender;

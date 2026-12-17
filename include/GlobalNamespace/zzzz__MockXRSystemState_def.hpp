@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MockXRSystemState.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(MockXRSystemState)
 namespace GlobalNamespace {
 class IXRSystemState;
@@ -38,30 +38,30 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IXRSystemState"
   constexpr operator ::GlobalNamespace::IXRSystemState*() noexcept;
 
-  /// @brief Method AddListener, addr 0x5e53968, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method AddListener, addr 0x5e3abd4, size 0x4, virtual true, abstract: false, final true
   inline void AddListener(::System::Action_1<::GlobalNamespace::XRSystemEventType>* listener, /* [ParamArray] */ ::ArrayW<::GlobalNamespace::XRSystemEventType> initialStateChecks);
 
-  /// @brief Method IsAppFocusCurrentlyLost, addr 0x5e53960, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method IsAppFocusCurrentlyLost, addr 0x5e3abcc, size 0x8, virtual true, abstract: false, final true
   inline bool IsAppFocusCurrentlyLost();
 
   static inline ::GlobalNamespace::MockXRSystemState* New_ctor();
 
-  /// @brief Method RefreshControllersReference, addr 0x5e53970, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method RefreshControllersReference, addr 0x5e3abdc, size 0x4, virtual true, abstract: false, final true
   inline void RefreshControllersReference();
 
-  /// @brief Method RemoveListener, addr 0x5e5396c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method RemoveListener, addr 0x5e3abd8, size 0x4, virtual true, abstract: false, final true
   inline void RemoveListener(::System::Action_1<::GlobalNamespace::XRSystemEventType>* listener);
 
-  /// @brief Method .ctor, addr 0x5e53974, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e3abe0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_hasHmdMounted, addr 0x5e53958, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_hasHmdMounted, addr 0x5e3abc4, size 0x8, virtual true, abstract: false, final true
   inline bool get_hasHmdMounted();
 
-  /// @brief Method get_hasInputFocus, addr 0x5e53948, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_hasInputFocus, addr 0x5e3abb4, size 0x8, virtual true, abstract: false, final true
   inline bool get_hasInputFocus();
 
-  /// @brief Method get_hasVrFocus, addr 0x5e53950, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_hasVrFocus, addr 0x5e3abbc, size 0x8, virtual true, abstract: false, final true
   inline bool get_hasVrFocus();
 
   /// @brief Convert to "::GlobalNamespace::IXRSystemState"

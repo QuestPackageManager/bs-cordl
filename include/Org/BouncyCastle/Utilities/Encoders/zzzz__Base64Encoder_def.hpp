@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Utilities/Encoders/Base64Encoder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Base64Encoder)
 namespace Org::BouncyCastle::Utilities::Encoders {
@@ -40,19 +40,19 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Utilities::Encoders::IEncoder"
   constexpr operator ::Org::BouncyCastle::Utilities::Encoders::IEncoder*() noexcept;
 
-  /// @brief Method Decode, addr 0x38dc32c, size 0x3f8, virtual true, abstract: false, final true
+  /// @brief Method Decode, addr 0x38c6b44, size 0x3f8, virtual true, abstract: false, final true
   inline int32_t Decode(::ArrayW<uint8_t> data, int32_t off, int32_t length, ::System::IO::Stream* outStream);
 
-  /// @brief Method DecodeString, addr 0x38dc9a4, size 0x478, virtual true, abstract: false, final true
+  /// @brief Method DecodeString, addr 0x38c71bc, size 0x478, virtual true, abstract: false, final true
   inline int32_t DecodeString(::StringW data, ::System::IO::Stream* outStream);
 
-  /// @brief Method Encode, addr 0x38dc1e0, size 0x12c, virtual true, abstract: false, final true
+  /// @brief Method Encode, addr 0x38c69f8, size 0x12c, virtual true, abstract: false, final true
   inline int32_t Encode(::ArrayW<uint8_t> buf, int32_t off, int32_t len, ::System::IO::Stream* outStream);
 
-  /// @brief Method Encode, addr 0x38dbe6c, size 0x374, virtual false, abstract: false, final false
+  /// @brief Method Encode, addr 0x38c6684, size 0x374, virtual false, abstract: false, final false
   inline int32_t Encode(::ArrayW<uint8_t> inBuf, int32_t inOff, int32_t inLen, ::ArrayW<uint8_t> outBuf, int32_t outOff);
 
-  /// @brief Method InitialiseDecodingTable, addr 0x38dbd18, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method InitialiseDecodingTable, addr 0x38c6530, size 0xb8, virtual false, abstract: false, final false
   inline void InitialiseDecodingTable();
 
   static inline ::Org::BouncyCastle::Utilities::Encoders::Base64Encoder* New_ctor();
@@ -75,22 +75,22 @@ public:
 
   constexpr void __cordl_internal_set_padding(uint8_t value);
 
-  /// @brief Method .ctor, addr 0x38dbdd0, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38c65e8, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method decodeLastBlock, addr 0x38dc79c, size 0x208, virtual false, abstract: false, final false
+  /// @brief Method decodeLastBlock, addr 0x38c6fb4, size 0x208, virtual false, abstract: false, final false
   inline int32_t decodeLastBlock(::System::IO::Stream* outStream, char16_t c1, char16_t c2, char16_t c3, char16_t c4);
 
   /// @brief Convert to "::Org::BouncyCastle::Utilities::Encoders::IEncoder"
   constexpr ::Org::BouncyCastle::Utilities::Encoders::IEncoder* i___Org__BouncyCastle__Utilities__Encoders__IEncoder() noexcept;
 
-  /// @brief Method ignore, addr 0x38dc30c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method ignore, addr 0x38c6b24, size 0x20, virtual false, abstract: false, final false
   inline bool ignore(char16_t c);
 
-  /// @brief Method nextI, addr 0x38dc724, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method nextI, addr 0x38c6f3c, size 0x78, virtual false, abstract: false, final false
   inline int32_t nextI(::ArrayW<uint8_t> data, int32_t i, int32_t finish);
 
-  /// @brief Method nextI, addr 0x38dce1c, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method nextI, addr 0x38c7634, size 0x70, virtual false, abstract: false, final false
   inline int32_t nextI(::StringW data, int32_t i, int32_t finish);
 
 protected:

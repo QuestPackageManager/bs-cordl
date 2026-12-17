@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LocalServerConnectionManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapLevelSelectionMask_def.hpp"
 #include "GlobalNamespace/zzzz__GameplayServerConfiguration_def.hpp"
 #include "GlobalNamespace/zzzz__IConnectionManager_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(LocalServerConnectionManager)
@@ -173,7 +173,7 @@ public:
   static ::GlobalNamespace::LocalServerConnectionManager_ConnectionState const Unconnected;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19458 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19456 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -230,7 +230,7 @@ public:
 
   constexpr void __cordl_internal_set_selectionMask(::GlobalNamespace::BeatmapLevelSelectionMask value);
 
-  /// @brief Method .ctor, addr 0x3559ce8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3544500, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::GlobalNamespace::IConnectionInitParams_1<::GlobalNamespace::LocalServerConnectionManager*>"
@@ -252,7 +252,7 @@ public:
   LocalServerConnectionManager_LocalServerConnectionManagerParamsBase(LocalServerConnectionManager_LocalServerConnectionManagerParamsBase const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19459 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19457 };
 
   /// @brief Field selectionMask, offset: 0x10, size: 0x28, def value: None
   ::GlobalNamespace::BeatmapLevelSelectionMask ___selectionMask;
@@ -311,7 +311,7 @@ public:
 
   constexpr void __cordl_internal_set_secret(::StringW value);
 
-  /// @brief Method .ctor, addr 0x3559cec, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3544504, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -329,7 +329,7 @@ public:
   LocalServerConnectionManager_LocalServerConnectionManagerConnectToServerParams(LocalServerConnectionManager_LocalServerConnectionManagerConnectToServerParams const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19460 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19458 };
 
   /// @brief Field port, offset: 0x58, size: 0x4, def value: None
   int32_t ___port;
@@ -361,7 +361,7 @@ public:
   // Declarations
   static inline ::GlobalNamespace::LocalServerConnectionManager_LocalServerConnectionManagerStartClientParams* New_ctor();
 
-  /// @brief Method .ctor, addr 0x3559cf0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3544508, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -379,7 +379,7 @@ public:
   LocalServerConnectionManager_LocalServerConnectionManagerStartClientParams(LocalServerConnectionManager_LocalServerConnectionManagerStartClientParams const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19461 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19459 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -498,46 +498,46 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method ConnectToLocalServer, addr 0x355918c, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method ConnectToLocalServer, addr 0x35439a4, size 0xdc, virtual false, abstract: false, final false
   inline void ConnectToLocalServer(::StringW secret, ::StringW code, ::GlobalNamespace::GameplayServerConfiguration configuration, ::GlobalNamespace::BeatmapLevelSelectionMask mask, int32_t port);
 
-  /// @brief Method Disconnect, addr 0x3559718, size 0x2c0, virtual true, abstract: false, final true
+  /// @brief Method Disconnect, addr 0x3543f30, size 0x2c0, virtual true, abstract: false, final true
   inline void Disconnect(::GlobalNamespace::DisconnectedReason disconnectedReason);
 
-  /// @brief Method Dispose, addr 0x3558eb4, size 0xa4, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x35436cc, size 0xa4, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method DisposeAsync, addr 0x3559c24, size 0xc4, virtual true, abstract: false, final true
+  /// @brief Method DisposeAsync, addr 0x354443c, size 0xc4, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::ValueTask DisposeAsync();
 
-  /// @brief Method GetConnection, addr 0x3559b24, size 0x100, virtual true, abstract: false, final true
+  /// @brief Method GetConnection, addr 0x354433c, size 0x100, virtual true, abstract: false, final true
   inline ::GlobalNamespace::IConnection* GetConnection(int32_t index);
 
-  /// @brief Method GetPlayerSessionInfo, addr 0x35592f4, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method GetPlayerSessionInfo, addr 0x3543b0c, size 0xbc, virtual false, abstract: false, final false
   inline ::BGNet::Core::GameLift::PlayerSessionInfo* GetPlayerSessionInfo();
 
-  /// @brief Method GetPublicServers, addr 0x35599d8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetPublicServers, addr 0x35441f0, size 0x5c, virtual false, abstract: false, final false
   inline void GetPublicServers(::System::Action_1<::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::PublicServerInfo>*>* onSuccess,
                                ::System::Action_1<::GlobalNamespace::ConnectionFailedReason>* onFailure, ::GlobalNamespace::BeatmapLevelSelectionMask selectionMask,
                                ::GlobalNamespace::GameplayServerConfiguration configuration, int32_t offset, int32_t count);
 
-  /// @brief Method HandleConnectToServerSuccess, addr 0x35593b0, size 0x368, virtual false, abstract: false, final false
+  /// @brief Method HandleConnectToServerSuccess, addr 0x3543bc8, size 0x368, virtual false, abstract: false, final false
   inline void HandleConnectToServerSuccess(::StringW playerSessionId, ::StringW hostName, int32_t port, ::StringW gameSessionId, ::StringW secret, ::StringW code,
                                            ::GlobalNamespace::BeatmapLevelSelectionMask selectionMask, ::GlobalNamespace::GameplayServerConfiguration configuration);
 
-  /// @brief Method HandleConnected, addr 0x3559a34, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method HandleConnected, addr 0x354424c, size 0x30, virtual false, abstract: false, final false
   inline void HandleConnected();
 
-  /// @brief Method HandleReceivedData, addr 0x3559b08, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method HandleReceivedData, addr 0x3544320, size 0x1c, virtual false, abstract: false, final false
   inline void HandleReceivedData(::GlobalNamespace::IConnection* connection, ::LiteNetLib::Utils::NetDataReader* reader, ::BGNet::Core::DeliveryMethod deliveryMethod);
 
-  /// @brief Method HandleServerConnectionConnected, addr 0x3559a64, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method HandleServerConnectionConnected, addr 0x354427c, size 0x80, virtual false, abstract: false, final false
   inline void HandleServerConnectionConnected(::GlobalNamespace::IConnection* connection);
 
-  /// @brief Method HandleServerConnectionDisconnected, addr 0x3559ae4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method HandleServerConnectionDisconnected, addr 0x35442fc, size 0x1c, virtual false, abstract: false, final false
   inline void HandleServerConnectionDisconnected(::GlobalNamespace::IConnection* connection, ::GlobalNamespace::DisconnectedReason reason);
 
-  /// @brief Method HandleServerConnectionFailed, addr 0x3559b00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method HandleServerConnectionFailed, addr 0x3544318, size 0x8, virtual false, abstract: false, final false
   inline void HandleServerConnectionFailed(::GlobalNamespace::ConnectionFailedReason failedReason);
 
   /// @brief Method Init, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: false, final true
@@ -545,20 +545,20 @@ public:
     requires(::cordl_internals::type_constraint<T, ::GlobalNamespace::IConnectionManager*>)
   inline bool Init(::GlobalNamespace::IConnectionInitParams_1<T>* initParams);
 
-  /// @brief Method Log, addr 0x3559268, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method Log, addr 0x3543a80, size 0x8c, virtual false, abstract: false, final false
   inline void Log(::StringW log);
 
   static inline ::GlobalNamespace::LocalServerConnectionManager* New_ctor();
 
   static inline ::GlobalNamespace::LocalServerConnectionManager* New_ctor(::GlobalNamespace::IConnectionManager* connectionManager);
 
-  /// @brief Method PollUpdate, addr 0x3558f58, size 0xa4, virtual true, abstract: false, final true
+  /// @brief Method PollUpdate, addr 0x3543770, size 0xa4, virtual true, abstract: false, final true
   inline void PollUpdate();
 
-  /// @brief Method SendToAll, addr 0x3558ffc, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method SendToAll, addr 0x3543814, size 0xc0, virtual true, abstract: false, final true
   inline void SendToAll(::LiteNetLib::Utils::NetDataWriter* writer, ::BGNet::Core::DeliveryMethod deliveryMethod);
 
-  /// @brief Method SendToAll, addr 0x35590bc, size 0xd0, virtual true, abstract: false, final true
+  /// @brief Method SendToAll, addr 0x35438d4, size 0xd0, virtual true, abstract: false, final true
   inline void SendToAll(::LiteNetLib::Utils::NetDataWriter* writer, ::BGNet::Core::DeliveryMethod deliveryMethod, ::GlobalNamespace::IConnection* excludingConnection);
 
   constexpr ::System::Threading::Tasks::Task_1<::GlobalNamespace::IAuthenticationTokenProvider*>* const& __cordl_internal_get__authenticationTokenProviderTask() const;
@@ -657,77 +657,77 @@ public:
 
   constexpr void __cordl_internal_set_onReceivedDataEvent(::System::Action_3<::GlobalNamespace::IConnection*, ::LiteNetLib::Utils::NetDataReader*, ::BGNet::Core::DeliveryMethod>* value);
 
-  /// @brief Method .ctor, addr 0x355897c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3543194, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x35589dc, size 0x4d8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35431f4, size 0x4d8, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::IConnectionManager* connectionManager);
 
   /// [CompilerGenerated]
-  /// @brief Method add_onConnectedEvent, addr 0x3557b70, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method add_onConnectedEvent, addr 0x3542388, size 0xac, virtual true, abstract: false, final true
   inline void add_onConnectedEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_onConnectionConnectedEvent, addr 0x3557fc8, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_onConnectionConnectedEvent, addr 0x35427e0, size 0xc0, virtual true, abstract: false, final true
   inline void add_onConnectionConnectedEvent(::System::Action_1<::GlobalNamespace::IConnection*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_onConnectionDisconnectedEvent, addr 0x3558148, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_onConnectionDisconnectedEvent, addr 0x3542960, size 0xc0, virtual true, abstract: false, final true
   inline void add_onConnectionDisconnectedEvent(::System::Action_2<::GlobalNamespace::IConnection*, ::GlobalNamespace::DisconnectedReason>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_onConnectionFailedEvent, addr 0x3557e48, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_onConnectionFailedEvent, addr 0x3542660, size 0xc0, virtual true, abstract: false, final true
   inline void add_onConnectionFailedEvent(::System::Action_1<::GlobalNamespace::ConnectionFailedReason>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_onDisconnectedEvent, addr 0x3557cc8, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_onDisconnectedEvent, addr 0x35424e0, size 0xc0, virtual true, abstract: false, final true
   inline void add_onDisconnectedEvent(::System::Action_1<::GlobalNamespace::DisconnectedReason>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_onInitializedEvent, addr 0x3557a18, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method add_onInitializedEvent, addr 0x3542230, size 0xac, virtual true, abstract: false, final true
   inline void add_onInitializedEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_onReceivedDataEvent, addr 0x35582c8, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_onReceivedDataEvent, addr 0x3542ae0, size 0xc0, virtual true, abstract: false, final true
   inline void add_onReceivedDataEvent(::System::Action_3<::GlobalNamespace::IConnection*, ::LiteNetLib::Utils::NetDataReader*, ::BGNet::Core::DeliveryMethod>* value);
 
-  /// @brief Method get_code, addr 0x355896c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_code, addr 0x3543184, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_code();
 
-  /// @brief Method get_compatibilityVersion, addr 0x3558670, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method get_compatibilityVersion, addr 0x3542e88, size 0xa8, virtual true, abstract: false, final true
   inline ::StringW get_compatibilityVersion();
 
-  /// @brief Method get_configuration, addr 0x3558958, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_configuration, addr 0x3543170, size 0x14, virtual false, abstract: false, final false
   inline ::GlobalNamespace::GameplayServerConfiguration get_configuration();
 
-  /// @brief Method get_connectionCount, addr 0x3558748, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method get_connectionCount, addr 0x3542f60, size 0xa8, virtual true, abstract: false, final true
   inline int32_t get_connectionCount();
 
-  /// @brief Method get_isConnected, addr 0x3558718, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method get_isConnected, addr 0x3542f30, size 0x10, virtual true, abstract: false, final true
   inline bool get_isConnected();
 
-  /// @brief Method get_isConnecting, addr 0x3558728, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method get_isConnecting, addr 0x3542f40, size 0x10, virtual true, abstract: false, final true
   inline bool get_isConnecting();
 
-  /// @brief Method get_isConnectionOwner, addr 0x35587f0, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method get_isConnectionOwner, addr 0x3543008, size 0xa8, virtual true, abstract: false, final true
   inline bool get_isConnectionOwner();
 
-  /// @brief Method get_isDisconnecting, addr 0x3558738, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method get_isDisconnecting, addr 0x3542f50, size 0x10, virtual true, abstract: false, final true
   inline bool get_isDisconnecting();
 
-  /// @brief Method get_isDisposed, addr 0x3558898, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method get_isDisposed, addr 0x35430b0, size 0xa8, virtual true, abstract: false, final true
   inline bool get_isDisposed();
 
-  /// @brief Method get_secret, addr 0x3558974, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_secret, addr 0x354318c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_secret();
 
-  /// @brief Method get_selectionMask, addr 0x3558940, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_selectionMask, addr 0x3543158, size 0x18, virtual false, abstract: false, final false
   inline ::GlobalNamespace::BeatmapLevelSelectionMask get_selectionMask();
 
-  /// @brief Method get_userId, addr 0x3558448, size 0x114, virtual true, abstract: false, final true
+  /// @brief Method get_userId, addr 0x3542c60, size 0x114, virtual true, abstract: false, final true
   inline ::StringW get_userId();
 
-  /// @brief Method get_userName, addr 0x355855c, size 0x114, virtual true, abstract: false, final true
+  /// @brief Method get_userName, addr 0x3542d74, size 0x114, virtual true, abstract: false, final true
   inline ::StringW get_userName();
 
   /// @brief Convert to "::GlobalNamespace::IConnectionManager"
@@ -743,31 +743,31 @@ public:
   constexpr ::System::IDisposable* i___System__IDisposable() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_onConnectedEvent, addr 0x3557c1c, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method remove_onConnectedEvent, addr 0x3542434, size 0xac, virtual true, abstract: false, final true
   inline void remove_onConnectedEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_onConnectionConnectedEvent, addr 0x3558088, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_onConnectionConnectedEvent, addr 0x35428a0, size 0xc0, virtual true, abstract: false, final true
   inline void remove_onConnectionConnectedEvent(::System::Action_1<::GlobalNamespace::IConnection*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_onConnectionDisconnectedEvent, addr 0x3558208, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_onConnectionDisconnectedEvent, addr 0x3542a20, size 0xc0, virtual true, abstract: false, final true
   inline void remove_onConnectionDisconnectedEvent(::System::Action_2<::GlobalNamespace::IConnection*, ::GlobalNamespace::DisconnectedReason>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_onConnectionFailedEvent, addr 0x3557f08, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_onConnectionFailedEvent, addr 0x3542720, size 0xc0, virtual true, abstract: false, final true
   inline void remove_onConnectionFailedEvent(::System::Action_1<::GlobalNamespace::ConnectionFailedReason>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_onDisconnectedEvent, addr 0x3557d88, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_onDisconnectedEvent, addr 0x35425a0, size 0xc0, virtual true, abstract: false, final true
   inline void remove_onDisconnectedEvent(::System::Action_1<::GlobalNamespace::DisconnectedReason>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_onInitializedEvent, addr 0x3557ac4, size 0xac, virtual true, abstract: false, final true
+  /// @brief Method remove_onInitializedEvent, addr 0x35422dc, size 0xac, virtual true, abstract: false, final true
   inline void remove_onInitializedEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_onReceivedDataEvent, addr 0x3558388, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_onReceivedDataEvent, addr 0x3542ba0, size 0xc0, virtual true, abstract: false, final true
   inline void remove_onReceivedDataEvent(::System::Action_3<::GlobalNamespace::IConnection*, ::LiteNetLib::Utils::NetDataReader*, ::BGNet::Core::DeliveryMethod>* value);
 
 protected:
@@ -785,7 +785,7 @@ public:
   LocalServerConnectionManager(LocalServerConnectionManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19462 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19460 };
 
   /// [CompilerGenerated]
   /// @brief Field onInitializedEvent, offset: 0x10, size: 0x8, def value: None

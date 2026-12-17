@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/X509/X509DefaultEntryConverter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/X509/zzzz__X509NameEntryConverter_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(X509DefaultEntryConverter)
 namespace Org::BouncyCastle::Asn1 {
 class Asn1Object;
@@ -26,12 +26,12 @@ namespace Org::BouncyCastle::Asn1::X509 {
 class CORDL_TYPE X509DefaultEntryConverter : public ::Org::BouncyCastle::Asn1::X509::X509NameEntryConverter {
 public:
   // Declarations
-  /// @brief Method GetConvertedValue, addr 0x391c2e4, size 0x384, virtual true, abstract: false, final false
+  /// @brief Method GetConvertedValue, addr 0x3906afc, size 0x384, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* GetConvertedValue(::Org::BouncyCastle::Asn1::DerObjectIdentifier* oid, ::StringW value);
 
   static inline ::Org::BouncyCastle::Asn1::X509::X509DefaultEntryConverter* New_ctor();
 
-  /// @brief Method .ctor, addr 0x391c668, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3906e80, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

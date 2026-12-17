@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Oculus/Platform/Models/AchievementDefinition.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Oculus/Platform/zzzz__AchievementType_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(AchievementDefinition)
 namespace System {
@@ -63,7 +63,7 @@ public:
 
   constexpr void __cordl_internal_set_Type(::Oculus::Platform::AchievementType value);
 
-  /// @brief Method .ctor, addr 0x6243ec0, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x622b12c, size 0x90, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr o);
 
 protected:
@@ -81,7 +81,7 @@ public:
   AchievementDefinition(AchievementDefinition const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18584 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18582 };
 
   /// @brief Field Type, offset: 0x10, size: 0x4, def value: None
   ::Oculus::Platform::AchievementType ___Type;

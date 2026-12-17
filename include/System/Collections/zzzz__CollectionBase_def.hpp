@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Collections/CollectionBase.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -69,78 +69,78 @@ public:
   /// @brief Convert operator to "::System::Collections::IList"
   constexpr operator ::System::Collections::IList*() noexcept;
 
-  /// @brief Method Clear, addr 0x6039f6c, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method Clear, addr 0x60211d8, size 0x4c, virtual true, abstract: false, final true
   inline void Clear();
 
-  /// @brief Method GetEnumerator, addr 0x603a97c, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method GetEnumerator, addr 0x6021be8, size 0x20, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* GetEnumerator();
 
   static inline ::System::Collections::CollectionBase* New_ctor();
 
-  /// @brief Method OnClear, addr 0x603a9a4, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnClear, addr 0x6021c10, size 0x4, virtual true, abstract: false, final false
   inline void OnClear();
 
-  /// @brief Method OnClearComplete, addr 0x603aa08, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnClearComplete, addr 0x6021c74, size 0x4, virtual true, abstract: false, final false
   inline void OnClearComplete();
 
-  /// @brief Method OnInsert, addr 0x603a9a0, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnInsert, addr 0x6021c0c, size 0x4, virtual true, abstract: false, final false
   inline void OnInsert(int32_t index, ::System::Object* value);
 
-  /// @brief Method OnInsertComplete, addr 0x603aa04, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnInsertComplete, addr 0x6021c70, size 0x4, virtual true, abstract: false, final false
   inline void OnInsertComplete(int32_t index, ::System::Object* value);
 
-  /// @brief Method OnRemove, addr 0x603a9a8, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnRemove, addr 0x6021c14, size 0x4, virtual true, abstract: false, final false
   inline void OnRemove(int32_t index, ::System::Object* value);
 
-  /// @brief Method OnRemoveComplete, addr 0x603aa0c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnRemoveComplete, addr 0x6021c78, size 0x4, virtual true, abstract: false, final false
   inline void OnRemoveComplete(int32_t index, ::System::Object* value);
 
-  /// @brief Method OnSet, addr 0x603a99c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnSet, addr 0x6021c08, size 0x4, virtual true, abstract: false, final false
   inline void OnSet(int32_t index, ::System::Object* oldValue, ::System::Object* newValue);
 
-  /// @brief Method OnSetComplete, addr 0x603aa00, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnSetComplete, addr 0x6021c6c, size 0x4, virtual true, abstract: false, final false
   inline void OnSetComplete(int32_t index, ::System::Object* oldValue, ::System::Object* newValue);
 
-  /// @brief Method OnValidate, addr 0x603a9ac, size 0x54, virtual true, abstract: false, final false
+  /// @brief Method OnValidate, addr 0x6021c18, size 0x54, virtual true, abstract: false, final false
   inline void OnValidate(::System::Object* value);
 
-  /// @brief Method RemoveAt, addr 0x6039fb8, size 0x1d0, virtual true, abstract: false, final true
+  /// @brief Method RemoveAt, addr 0x6021224, size 0x1d0, virtual true, abstract: false, final true
   inline void RemoveAt(int32_t index);
 
-  /// @brief Method System.Collections.ICollection.CopyTo, addr 0x603a208, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.ICollection.CopyTo, addr 0x6021474, size 0x20, virtual true, abstract: false, final true
   inline void System_Collections_ICollection_CopyTo(::System::Array* array, int32_t index);
 
-  /// @brief Method System.Collections.ICollection.get_IsSynchronized, addr 0x603a1c8, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.ICollection.get_IsSynchronized, addr 0x6021434, size 0x20, virtual true, abstract: false, final true
   inline bool System_Collections_ICollection_get_IsSynchronized();
 
-  /// @brief Method System.Collections.ICollection.get_SyncRoot, addr 0x603a1e8, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.ICollection.get_SyncRoot, addr 0x6021454, size 0x20, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_ICollection_get_SyncRoot();
 
-  /// @brief Method System.Collections.IList.Add, addr 0x603a4e0, size 0x13c, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IList.Add, addr 0x602174c, size 0x13c, virtual true, abstract: false, final true
   inline int32_t System_Collections_IList_Add(::System::Object* value);
 
-  /// @brief Method System.Collections.IList.Contains, addr 0x603a4c0, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IList.Contains, addr 0x602172c, size 0x20, virtual true, abstract: false, final true
   inline bool System_Collections_IList_Contains(::System::Object* value);
 
-  /// @brief Method System.Collections.IList.IndexOf, addr 0x603a7b0, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IList.IndexOf, addr 0x6021a1c, size 0x20, virtual true, abstract: false, final true
   inline int32_t System_Collections_IList_IndexOf(::System::Object* value);
 
-  /// @brief Method System.Collections.IList.Insert, addr 0x603a7d0, size 0x1ac, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IList.Insert, addr 0x6021a3c, size 0x1ac, virtual true, abstract: false, final true
   inline void System_Collections_IList_Insert(int32_t index, ::System::Object* value);
 
-  /// @brief Method System.Collections.IList.Remove, addr 0x603a61c, size 0x194, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IList.Remove, addr 0x6021888, size 0x194, virtual true, abstract: false, final true
   inline void System_Collections_IList_Remove(::System::Object* value);
 
-  /// @brief Method System.Collections.IList.get_IsFixedSize, addr 0x603a1a8, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IList.get_IsFixedSize, addr 0x6021414, size 0x20, virtual true, abstract: false, final true
   inline bool System_Collections_IList_get_IsFixedSize();
 
-  /// @brief Method System.Collections.IList.get_IsReadOnly, addr 0x603a188, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IList.get_IsReadOnly, addr 0x60213f4, size 0x20, virtual true, abstract: false, final true
   inline bool System_Collections_IList_get_IsReadOnly();
 
-  /// @brief Method System.Collections.IList.get_Item, addr 0x603a228, size 0xb8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IList.get_Item, addr 0x6021494, size 0xb8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IList_get_Item(int32_t index);
 
-  /// @brief Method System.Collections.IList.set_Item, addr 0x603a2e0, size 0x1e0, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IList.set_Item, addr 0x602154c, size 0x1e0, virtual true, abstract: false, final true
   inline void System_Collections_IList_set_Item(int32_t index, ::System::Object* value);
 
   constexpr ::System::Collections::ArrayList* const& __cordl_internal_get__list() const;
@@ -149,16 +149,16 @@ public:
 
   constexpr void __cordl_internal_set__list(::System::Collections::ArrayList* value);
 
-  /// @brief Method .ctor, addr 0x6039e48, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60210b4, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Count, addr 0x6039f4c, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method get_Count, addr 0x60211b8, size 0x20, virtual true, abstract: false, final true
   inline int32_t get_Count();
 
-  /// @brief Method get_InnerList, addr 0x6039f40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_InnerList, addr 0x60211ac, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::ArrayList* get_InnerList();
 
-  /// @brief Method get_List, addr 0x6039f48, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method get_List, addr 0x60211b4, size 0x4, virtual false, abstract: false, final false
   inline ::System::Collections::IList* get_List();
 
   /// @brief Convert to "::System::Collections::ICollection"

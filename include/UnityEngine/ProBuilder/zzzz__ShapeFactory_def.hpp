@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/ShapeFactory.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -37,10 +37,10 @@ public:
     requires(::cordl_internals::type_constraint<T, ::UnityEngine::ProBuilder::Shapes::Shape*> && ::cordl_internals::default_constructor_constraint<T>)
   static inline ::UnityW<::UnityEngine::ProBuilder::ProBuilderMesh> Instantiate(::UnityEngine::ProBuilder::PivotLocation pivotType);
 
-  /// @brief Method Instantiate, addr 0x6b3bdf0, size 0x240, virtual false, abstract: false, final false
+  /// @brief Method Instantiate, addr 0x6b23068, size 0x240, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::ProBuilder::ProBuilderMesh> Instantiate(::UnityEngine::ProBuilder::Shapes::Shape* shape);
 
-  /// @brief Method Instantiate, addr 0x6b3bb88, size 0x268, virtual false, abstract: false, final false
+  /// @brief Method Instantiate, addr 0x6b22e00, size 0x268, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::ProBuilder::ProBuilderMesh> Instantiate(::System::Type* shapeType, ::UnityEngine::ProBuilder::PivotLocation pivotType);
 
 protected:
@@ -58,7 +58,7 @@ public:
   ShapeFactory(ShapeFactory const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17369 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17367 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

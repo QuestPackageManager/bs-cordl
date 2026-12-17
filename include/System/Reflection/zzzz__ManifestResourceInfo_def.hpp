@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Reflection/ManifestResourceInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Reflection/zzzz__ResourceLocation_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ManifestResourceInfo)
 namespace System::Reflection {
 class Assembly;
@@ -65,19 +65,19 @@ public:
 
   constexpr void __cordl_internal_set__ResourceLocation_k__BackingField(::System::Reflection::ResourceLocation value);
 
-  /// @brief Method .ctor, addr 0x5fd3948, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fbabb4, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Reflection::Assembly* containingAssembly, ::StringW containingFileName, ::System::Reflection::ResourceLocation resourceLocation);
 
   /// [CompilerGenerated]
-  /// @brief Method get_FileName, addr 0x5fd395c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_FileName, addr 0x5fbabc8, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_FileName();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ReferencedAssembly, addr 0x5fd3954, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ReferencedAssembly, addr 0x5fbabc0, size 0x8, virtual true, abstract: false, final false
   inline ::System::Reflection::Assembly* get_ReferencedAssembly();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ResourceLocation, addr 0x5fd3964, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ResourceLocation, addr 0x5fbabd0, size 0x8, virtual true, abstract: false, final false
   inline ::System::Reflection::ResourceLocation get_ResourceLocation();
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/X9/ECNamedCurveTable.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ECNamedCurveTable)
 namespace Org::BouncyCastle::Asn1::X9 {
 class X9ECParameters;
@@ -29,24 +29,24 @@ namespace Org::BouncyCastle::Asn1::X9 {
 class CORDL_TYPE ECNamedCurveTable : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetByName, addr 0x3927450, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method GetByName, addr 0x3911c68, size 0x1b8, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::X9::X9ECParameters* GetByName(::StringW name);
 
-  /// @brief Method GetByOid, addr 0x3927978, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method GetByOid, addr 0x3912190, size 0x180, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::X9::X9ECParameters* GetByOid(::Org::BouncyCastle::Asn1::DerObjectIdentifier* oid);
 
-  /// @brief Method GetName, addr 0x3927608, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method GetName, addr 0x3911e20, size 0x1b8, virtual false, abstract: false, final false
   static inline ::StringW GetName(::Org::BouncyCastle::Asn1::DerObjectIdentifier* oid);
 
-  /// @brief Method GetOid, addr 0x39277c0, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method GetOid, addr 0x3911fd8, size 0x1b8, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::DerObjectIdentifier* GetOid(::StringW name);
 
   static inline ::Org::BouncyCastle::Asn1::X9::ECNamedCurveTable* New_ctor();
 
-  /// @brief Method .ctor, addr 0x3927d1c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3912534, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Names, addr 0x3927af8, size 0x224, virtual false, abstract: false, final false
+  /// @brief Method get_Names, addr 0x3912310, size 0x224, virtual false, abstract: false, final false
   static inline ::System::Collections::IEnumerable* get_Names();
 
 protected:

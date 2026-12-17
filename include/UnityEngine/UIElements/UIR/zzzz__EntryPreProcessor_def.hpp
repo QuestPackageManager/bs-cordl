@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIR/EntryPreProcessor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -114,21 +114,21 @@ public:
 
   __declspec(property(get = get_tailAllocs)) ::System::Collections::Generic::List_1<::UnityEngine::UIElements::UIR::EntryPreProcessor_AllocSize>* tailAllocs;
 
-  /// @brief Method Add, addr 0x71a6d3c, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x718dfc0, size 0x168, virtual false, abstract: false, final false
   inline void Add(int32_t vertexCount, int32_t indexCount);
 
-  /// @brief Method ClearReferences, addr 0x71a6cc4, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method ClearReferences, addr 0x718df48, size 0x78, virtual false, abstract: false, final false
   inline void ClearReferences();
 
-  /// @brief Method DoEvaluate, addr 0x71a690c, size 0x3b8, virtual false, abstract: false, final false
+  /// @brief Method DoEvaluate, addr 0x718db90, size 0x3b8, virtual false, abstract: false, final false
   inline void DoEvaluate(::UnityEngine::UIElements::UIR::Entry* entry);
 
-  /// @brief Method Flush, addr 0x71a6ea4, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method Flush, addr 0x718e128, size 0xb0, virtual false, abstract: false, final false
   inline void Flush();
 
   static inline ::UnityEngine::UIElements::UIR::EntryPreProcessor* New_ctor();
 
-  /// @brief Method PreProcess, addr 0x71a672c, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method PreProcess, addr 0x718d9b0, size 0x1e0, virtual false, abstract: false, final false
   inline void PreProcess(::UnityEngine::UIElements::UIR::Entry* root);
 
   constexpr ::System::Collections::Generic::List_1<::UnityEngine::UIElements::UIR::EntryPreProcessor_AllocSize>* const& __cordl_internal_get_m_Allocs() const;
@@ -179,19 +179,19 @@ public:
 
   constexpr void __cordl_internal_set_m_TailAllocs(::System::Collections::Generic::List_1<::UnityEngine::UIElements::UIR::EntryPreProcessor_AllocSize>* value);
 
-  /// @brief Method .ctor, addr 0x71a6f54, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x718e1d8, size 0x134, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_childrenIndex, addr 0x71a670c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_childrenIndex, addr 0x718d990, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_childrenIndex();
 
-  /// @brief Method get_flattenedEntries, addr 0x71a6724, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_flattenedEntries, addr 0x718d9a8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityEngine::UIElements::UIR::Entry*>* get_flattenedEntries();
 
-  /// @brief Method get_headAllocs, addr 0x71a6714, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_headAllocs, addr 0x718d998, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityEngine::UIElements::UIR::EntryPreProcessor_AllocSize>* get_headAllocs();
 
-  /// @brief Method get_tailAllocs, addr 0x71a671c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_tailAllocs, addr 0x718d9a0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityEngine::UIElements::UIR::EntryPreProcessor_AllocSize>* get_tailAllocs();
 
 protected:

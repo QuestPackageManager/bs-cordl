@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LineLightManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__Vector4_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(LineLightManager)
@@ -53,7 +53,7 @@ public:
 
   static inline ::GlobalNamespace::LineLightManager* New_ctor();
 
-  /// @brief Method Update, addr 0x5cbe464, size 0x3b0, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5ca6084, size 0x3b0, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::ArrayW<::UnityEngine::Vector4> const& __cordl_internal_get__colors() const;
@@ -80,7 +80,7 @@ public:
 
   constexpr void __cordl_internal_set__points(::ArrayW<::UnityEngine::Vector4> value);
 
-  /// @brief Method .ctor, addr 0x5cbe814, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca6434, size 0xb0, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline int32_t getStaticF__activeLineLightsCountID();
@@ -118,7 +118,7 @@ public:
   LineLightManager(LineLightManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19961 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19959 };
 
   /// @brief Field kMaxNumberOfLights offset 0xffffffff size 0x4
   static constexpr int32_t kMaxNumberOfLights{ static_cast<int32_t>(0x4) };

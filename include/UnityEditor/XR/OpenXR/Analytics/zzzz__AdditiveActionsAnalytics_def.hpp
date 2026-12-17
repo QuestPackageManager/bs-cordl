@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEditor/XR/OpenXR/Analytics/AdditiveActionsAnalytics.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(AdditiveActionsAnalytics)
@@ -40,7 +40,7 @@ public:
   constexpr AdditiveActionsAnalytics_Payload(::StringW additive_profile_name, ::ArrayW<::StringW> augmented_profiles, ::ArrayW<::StringW> additive_action_names) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17707 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17705 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -75,7 +75,7 @@ public:
   // Declarations
   using Payload = ::UnityEditor::XR::OpenXR::Analytics::AdditiveActionsAnalytics_Payload;
 
-  /// @brief Method Send, addr 0x6eab000, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Send, addr 0x6e92278, size 0x4, virtual false, abstract: false, final false
   static inline void Send(::StringW additiveProfileName, ::ArrayW<::StringW> augmentedProfiles, ::ArrayW<::StringW> additiveActionNames);
 
 protected:
@@ -93,7 +93,7 @@ public:
   AdditiveActionsAnalytics(AdditiveActionsAnalytics const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17708 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17706 };
 
   /// @brief Field kEventName offset 0xffffffff size 0x8
   static constexpr ::ConstString kEventName{ u"xr_additive_playmode_usage" };

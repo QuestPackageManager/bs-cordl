@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "HMUI/ToggleBinder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -54,7 +54,7 @@ public:
 
   static inline ::HMUI::ToggleBinder___c__DisplayClass7_0* New_ctor();
 
-  /// @brief Method <AddBinding>b__0, addr 0x5cc67a0, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method <AddBinding>b__0, addr 0x5cae3c0, size 0x34, virtual false, abstract: false, final false
   inline void _AddBinding_b__0(bool b);
 
   constexpr ::System::Action* const& __cordl_internal_get_action() const;
@@ -69,7 +69,7 @@ public:
 
   constexpr void __cordl_internal_set_enabled(bool value);
 
-  /// @brief Method .ctor, addr 0x5cc6204, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cade24, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -87,7 +87,7 @@ public:
   ToggleBinder___c__DisplayClass7_0(ToggleBinder___c__DisplayClass7_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19629 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19627 };
 
   /// @brief Field enabled, offset: 0x10, size: 0x1, def value: None
   bool ___enabled;
@@ -122,25 +122,25 @@ public:
   /// @brief Field _enabled, offset 0x18, size 0x1
   __declspec(property(get = __cordl_internal_get__enabled, put = __cordl_internal_set__enabled)) bool _enabled;
 
-  /// @brief Method AddBinding, addr 0x5cc5fc0, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method AddBinding, addr 0x5cadbe0, size 0xe4, virtual false, abstract: false, final false
   inline void AddBinding(::UnityEngine::UI::Toggle* toggle, ::System::Action_1<bool>* action);
 
-  /// @brief Method AddBinding, addr 0x5cc60a4, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method AddBinding, addr 0x5cadcc4, size 0x160, virtual false, abstract: false, final false
   inline void AddBinding(::UnityEngine::UI::Toggle* toggle, bool enabled, ::System::Action* action);
 
-  /// @brief Method AddBindings, addr 0x5cc5e84, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method AddBindings, addr 0x5cadaa4, size 0x13c, virtual false, abstract: false, final false
   inline void AddBindings(::System::Collections::Generic::List_1<::System::Tuple_2<::UnityW<::UnityEngine::UI::Toggle>, ::System::Action_1<bool>*>*>* bindingData);
 
-  /// @brief Method ClearBindings, addr 0x5cc6208, size 0x214, virtual false, abstract: false, final false
+  /// @brief Method ClearBindings, addr 0x5cade28, size 0x214, virtual false, abstract: false, final false
   inline void ClearBindings();
 
-  /// @brief Method Disable, addr 0x5cc641c, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method Disable, addr 0x5cae03c, size 0x1c0, virtual false, abstract: false, final false
   inline void Disable();
 
-  /// @brief Method Enable, addr 0x5cc65dc, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method Enable, addr 0x5cae1fc, size 0x1c4, virtual false, abstract: false, final false
   inline void Enable();
 
-  /// @brief Method Init, addr 0x5cc5de0, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5cada00, size 0x74, virtual false, abstract: false, final false
   inline void Init();
 
   static inline ::HMUI::ToggleBinder* New_ctor();
@@ -159,10 +159,10 @@ public:
 
   constexpr void __cordl_internal_set__enabled(bool value);
 
-  /// @brief Method .ctor, addr 0x5cc5dd4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cad9f4, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5cc5e54, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cada74, size 0x30, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::List_1<::System::Tuple_2<::UnityW<::UnityEngine::UI::Toggle>, ::System::Action_1<bool>*>*>* bindingData);
 
 protected:
@@ -180,7 +180,7 @@ public:
   ToggleBinder(ToggleBinder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19630 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19628 };
 
   /// @brief Field _bindings, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<::System::Tuple_2<::UnityW<::UnityEngine::UI::Toggle>, ::UnityEngine::Events::UnityAction_1<bool>*>*>* ____bindings;

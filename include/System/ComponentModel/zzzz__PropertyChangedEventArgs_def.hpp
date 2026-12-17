@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/ComponentModel/PropertyChangedEventArgs.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__EventArgs_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(PropertyChangedEventArgs)
 // Forward declare root types
 namespace System::ComponentModel {
@@ -31,7 +31,7 @@ public:
 
   constexpr void __cordl_internal_set__propertyName(::StringW value);
 
-  /// @brief Method .ctor, addr 0x682f6ac, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6816924, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(::StringW propertyName);
 
 protected:
@@ -49,7 +49,7 @@ public:
   PropertyChangedEventArgs(PropertyChangedEventArgs const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12253 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12251 };
 
   /// @brief Field _propertyName, offset: 0x10, size: 0x8, def value: None
   ::StringW ____propertyName;

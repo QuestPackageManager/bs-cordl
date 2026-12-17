@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Cloth.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Component_def.hpp"
@@ -52,13 +52,13 @@ public:
 
   constexpr void __cordl_internal_set__useContinuousCollision_k__BackingField(float_t value);
 
-  /// @brief Method .ctor, addr 0x6eeaf94, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ed220c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method set_externalAcceleration, addr 0x6eeaeb8, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method set_externalAcceleration, addr 0x6ed2130, size 0x98, virtual false, abstract: false, final false
   inline void set_externalAcceleration(::UnityEngine::Vector3 value);
 
-  /// @brief Method set_externalAcceleration_Injected, addr 0x6eeaf50, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_externalAcceleration_Injected, addr 0x6ed21c8, size 0x44, virtual false, abstract: false, final false
   static inline void set_externalAcceleration_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Vector3 const> value);
 
 protected:
@@ -76,7 +76,7 @@ public:
   Cloth(Cloth const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24051 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23967 };
 
   /// [CompilerGenerated]
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]

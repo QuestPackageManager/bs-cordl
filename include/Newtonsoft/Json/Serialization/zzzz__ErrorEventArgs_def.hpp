@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Serialization/ErrorEventArgs.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__EventArgs_def.hpp"
@@ -53,16 +53,16 @@ public:
 
   constexpr void __cordl_internal_set__ErrorContext_k__BackingField(::Newtonsoft::Json::Serialization::ErrorContext* value);
 
-  /// @brief Method .ctor, addr 0x6197748, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x617e9b4, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(/* [Nullable(2)] */ ::System::Object* currentObject, ::Newtonsoft::Json::Serialization::ErrorContext* errorContext);
 
   /// [NullableContext(2)]
   /// [CompilerGenerated]
-  /// @brief Method get_CurrentObject, addr 0x6197738, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CurrentObject, addr 0x617e9a4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Object* get_CurrentObject();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ErrorContext, addr 0x6197740, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ErrorContext, addr 0x617e9ac, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Serialization::ErrorContext* get_ErrorContext();
 
 protected:
@@ -80,7 +80,7 @@ public:
   ErrorEventArgs(ErrorEventArgs const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13735 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13733 };
 
   /// [Nullable(2)]
   /// [CompilerGenerated]

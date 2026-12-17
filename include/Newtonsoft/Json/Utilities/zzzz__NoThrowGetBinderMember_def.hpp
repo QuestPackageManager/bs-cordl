@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Utilities/NoThrowGetBinderMember.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Dynamic/zzzz__GetMemberBinder_def.hpp"
@@ -30,7 +30,7 @@ public:
   /// @brief Field _innerBinder, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get__innerBinder, put = __cordl_internal_set__innerBinder)) ::System::Dynamic::GetMemberBinder* _innerBinder;
 
-  /// @brief Method FallbackGetMember, addr 0x617c7e8, size 0x14c, virtual true, abstract: false, final false
+  /// @brief Method FallbackGetMember, addr 0x6163a54, size 0x14c, virtual true, abstract: false, final false
   inline ::System::Dynamic::DynamicMetaObject* FallbackGetMember(::System::Dynamic::DynamicMetaObject* target, /* [Nullable(2)] */ ::System::Dynamic::DynamicMetaObject* errorSuggestion);
 
   static inline ::Newtonsoft::Json::Utilities::NoThrowGetBinderMember* New_ctor(::System::Dynamic::GetMemberBinder* innerBinder);
@@ -41,7 +41,7 @@ public:
 
   constexpr void __cordl_internal_set__innerBinder(::System::Dynamic::GetMemberBinder* value);
 
-  /// @brief Method .ctor, addr 0x617c7b0, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6163a1c, size 0x38, virtual false, abstract: false, final false
   inline void _ctor(::System::Dynamic::GetMemberBinder* innerBinder);
 
 protected:
@@ -59,7 +59,7 @@ public:
   NoThrowGetBinderMember(NoThrowGetBinderMember const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13658 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13656 };
 
   /// @brief Field _innerBinder, offset: 0x28, size: 0x8, def value: None
   ::System::Dynamic::GetMemberBinder* ____innerBinder;

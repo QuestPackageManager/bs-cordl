@@ -12,7 +12,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::StringW, int32_t, ::by_ref<::System::Collections::Generic::List_1<::StringW>*>)>(
     &::System::Net::Http::Headers::CollectionParser::TryParse)> {
   constexpr static std::size_t size = 0xb4;
-  constexpr static std::size_t addrs = 0x653e50c;
+  constexpr static std::size_t addrs = 0x6525784;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -28,7 +28,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::System::Net::Http::Headers::Lexer*, ::by_ref<::StringW>, ::by_ref<::System::Net::Http::Headers::Token>)>(
     &::System::Net::Http::Headers::CollectionParser::TryParseStringElement)> {
   constexpr static std::size_t size = 0xd0;
-  constexpr static std::size_t addrs = 0x653e5c0;
+  constexpr static std::size_t addrs = 0x6525838;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -50,7 +50,7 @@ inline bool System::Net::Http::Headers::CollectionParser::TryParse(::StringW inp
                                                              { ::i2c::class_of<T>() },
                                                              { ::i2c::type_of<::StringW>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<::System::Net::Http::Headers::ElementTryParser_1<T>*>(),
                                                                ::i2c::type_of<::by_ref<::System::Collections::Generic::List_1<T>*>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(nullptr, ___internal_method, input, minimalCount, parser, result);
 }
 inline bool System::Net::Http::Headers::CollectionParser::TryParse(::StringW input, int32_t minimalCount, ::by_ref<::System::Collections::Generic::List_1<::StringW>*> result) {

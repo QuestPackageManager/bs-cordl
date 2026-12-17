@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "ModestTree/LinqExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -131,7 +131,7 @@ public:
   LinqExtensions___c__8_1(LinqExtensions___c__8_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14986 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14984 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -179,7 +179,7 @@ public:
   LinqExtensions___c__DisplayClass10_0_1(LinqExtensions___c__DisplayClass10_0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14987 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14985 };
 
   /// @brief Field value, offset: 0x10, size: 0x8, def value: None
   T ___value;
@@ -326,7 +326,7 @@ public:
   LinqExtensions__Yield_d__0_1(LinqExtensions__Yield_d__0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14988 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14986 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -421,7 +421,7 @@ public:
   LinqExtensions(LinqExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14989 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14987 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

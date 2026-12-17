@@ -1,14 +1,14 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/Formatters/Binary/Converter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Serialization/Formatters/Binary/zzzz__InternalPrimitiveTypeE_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "System/zzzz__TypeCode_def.hpp"
 #include "System/zzzz__Type_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Converter)
 namespace System::Reflection {
@@ -184,52 +184,52 @@ public:
   /// @brief Field valueA, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_valueA, put = setStaticF_valueA)) ::ArrayW<::StringW> valueA;
 
-  /// @brief Method CreatePrimitiveArray, addr 0x5faf87c, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method CreatePrimitiveArray, addr 0x5f96ae8, size 0x1a4, virtual false, abstract: false, final false
   static inline ::System::Array* CreatePrimitiveArray(::System::Runtime::Serialization::Formatters::Binary::InternalPrimitiveTypeE code, int32_t length);
 
-  /// @brief Method FromString, addr 0x5fb0120, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method FromString, addr 0x5f9738c, size 0xf8, virtual false, abstract: false, final false
   static inline ::System::Object* FromString(::StringW value, ::System::Runtime::Serialization::Formatters::Binary::InternalPrimitiveTypeE code);
 
-  /// @brief Method InitArrayTypeA, addr 0x5faf0fc, size 0x3c0, virtual false, abstract: false, final false
+  /// @brief Method InitArrayTypeA, addr 0x5f96368, size 0x3c0, virtual false, abstract: false, final false
   static inline void InitArrayTypeA();
 
-  /// @brief Method InitCodeA, addr 0x5faff70, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method InitCodeA, addr 0x5f971dc, size 0x1b0, virtual false, abstract: false, final false
   static inline void InitCodeA();
 
-  /// @brief Method InitTypeA, addr 0x5faf4bc, size 0x3c0, virtual false, abstract: false, final false
+  /// @brief Method InitTypeA, addr 0x5f96728, size 0x3c0, virtual false, abstract: false, final false
   static inline void InitTypeA();
 
-  /// @brief Method InitTypeCodeA, addr 0x5fafd1c, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method InitTypeCodeA, addr 0x5f96f88, size 0x198, virtual false, abstract: false, final false
   static inline void InitTypeCodeA();
 
-  /// @brief Method InitValueA, addr 0x5fafa20, size 0x2fc, virtual false, abstract: false, final false
+  /// @brief Method InitValueA, addr 0x5f96c8c, size 0x2fc, virtual false, abstract: false, final false
   static inline void InitValueA();
 
-  /// @brief Method IsPrimitiveArray, addr 0x5fab27c, size 0x2ac, virtual false, abstract: false, final false
+  /// @brief Method IsPrimitiveArray, addr 0x5f924e8, size 0x2ac, virtual false, abstract: false, final false
   static inline bool IsPrimitiveArray(::System::Type* type, ::by_ref<::System::Object*> typeInformation);
 
-  /// @brief Method IsWriteAsByteArray, addr 0x5faf0bc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method IsWriteAsByteArray, addr 0x5f96328, size 0x1c, virtual false, abstract: false, final false
   static inline bool IsWriteAsByteArray(::System::Runtime::Serialization::Formatters::Binary::InternalPrimitiveTypeE code);
 
-  /// @brief Method ToArrayType, addr 0x5fac170, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method ToArrayType, addr 0x5f933dc, size 0xbc, virtual false, abstract: false, final false
   static inline ::System::Type* ToArrayType(::System::Runtime::Serialization::Formatters::Binary::InternalPrimitiveTypeE code);
 
-  /// @brief Method ToCode, addr 0x5fab700, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method ToCode, addr 0x5f9296c, size 0x124, virtual false, abstract: false, final false
   static inline ::System::Runtime::Serialization::Formatters::Binary::InternalPrimitiveTypeE ToCode(::System::Type* type);
 
-  /// @brief Method ToComType, addr 0x5fabff8, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method ToComType, addr 0x5f93264, size 0xbc, virtual false, abstract: false, final false
   static inline ::StringW ToComType(::System::Runtime::Serialization::Formatters::Binary::InternalPrimitiveTypeE code);
 
-  /// @brief Method ToPrimitiveTypeEnum, addr 0x5faf000, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method ToPrimitiveTypeEnum, addr 0x5f9626c, size 0xbc, virtual false, abstract: false, final false
   static inline ::System::Runtime::Serialization::Formatters::Binary::InternalPrimitiveTypeE ToPrimitiveTypeEnum(::System::TypeCode typeCode);
 
-  /// @brief Method ToType, addr 0x5fac0b4, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method ToType, addr 0x5f93320, size 0xbc, virtual false, abstract: false, final false
   static inline ::System::Type* ToType(::System::Runtime::Serialization::Formatters::Binary::InternalPrimitiveTypeE code);
 
-  /// @brief Method ToTypeCode, addr 0x5fafeb4, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method ToTypeCode, addr 0x5f97120, size 0xbc, virtual false, abstract: false, final false
   static inline ::System::TypeCode ToTypeCode(::System::Runtime::Serialization::Formatters::Binary::InternalPrimitiveTypeE code);
 
-  /// @brief Method TypeLength, addr 0x5faf0d8, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method TypeLength, addr 0x5f96344, size 0x24, virtual false, abstract: false, final false
   static inline int32_t TypeLength(::System::Runtime::Serialization::Formatters::Binary::InternalPrimitiveTypeE code);
 
   static inline ::ArrayW<::System::Type*> getStaticF_arrayTypeA();

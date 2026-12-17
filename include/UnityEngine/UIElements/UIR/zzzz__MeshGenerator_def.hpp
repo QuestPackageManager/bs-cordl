@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIR/MeshGenerator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Collections/zzzz__NativeSlice_1_def.hpp"
@@ -181,7 +181,7 @@ namespace UnityEngine::UIElements::UIR {
 struct CORDL_TYPE MeshGenerator_BorderParams {
 public:
   // Declarations
-  /// @brief Method ToNativeParams, addr 0x71af71c, size 0x1ab0, virtual false, abstract: false, final false
+  /// @brief Method ToNativeParams, addr 0x71969a0, size 0x1ab0, virtual false, abstract: false, final false
   inline void ToNativeParams(::by_ref<::UnityEngine::UIElements::MeshBuilderNative_NativeBorderParams> nativeBorderParams);
 
   // Ctor Parameters []
@@ -315,46 +315,46 @@ namespace UnityEngine::UIElements::UIR {
 struct CORDL_TYPE MeshGenerator_RectangleParams {
 public:
   // Declarations
-  /// @brief Method AdjustSpriteUVsForScaleMode, addr 0x71b13f4, size 0x458, virtual false, abstract: false, final false
+  /// @brief Method AdjustSpriteUVsForScaleMode, addr 0x7198678, size 0x458, virtual false, abstract: false, final false
   static inline void AdjustSpriteUVsForScaleMode(::UnityEngine::Rect containerRect, ::UnityEngine::Rect srcRect, ::UnityEngine::Rect spriteGeomRect, ::UnityEngine::Sprite* sprite,
                                                  ::UnityEngine::ScaleMode scaleMode, ::by_ref<::UnityEngine::Rect> rectOut, ::by_ref<::UnityEngine::Rect> uvOut);
 
-  /// @brief Method AdjustUVsForScaleMode, addr 0x71b11cc, size 0x228, virtual false, abstract: false, final false
+  /// @brief Method AdjustUVsForScaleMode, addr 0x7198450, size 0x228, virtual false, abstract: false, final false
   static inline void AdjustUVsForScaleMode(::UnityEngine::Rect rect, ::UnityEngine::Rect uv, ::UnityEngine::Texture* texture, ::UnityEngine::ScaleMode scaleMode, ::by_ref<::UnityEngine::Rect> rectOut,
                                            ::by_ref<::UnityEngine::Rect> uvOut);
 
-  /// @brief Method ApplyPackingRotation, addr 0x71b1c48, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method ApplyPackingRotation, addr 0x7198ecc, size 0xf8, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rect ApplyPackingRotation(::UnityEngine::Rect uv, ::UnityEngine::SpritePackingRotation rotation);
 
-  /// @brief Method ComputeGeomRect, addr 0x71b1ae0, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method ComputeGeomRect, addr 0x7198d64, size 0xb4, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rect ComputeGeomRect(::UnityEngine::Sprite* sprite);
 
-  /// @brief Method ComputeUVRect, addr 0x71b1b94, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method ComputeUVRect, addr 0x7198e18, size 0xb4, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rect ComputeUVRect(::UnityEngine::Sprite* sprite);
 
-  /// @brief Method HasRadius, addr 0x71b289c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method HasRadius, addr 0x7199b20, size 0x74, virtual false, abstract: false, final false
   inline bool HasRadius(float_t epsilon);
 
-  /// @brief Method HasSlices, addr 0x71b2910, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method HasSlices, addr 0x7199b94, size 0x4c, virtual false, abstract: false, final false
   inline bool HasSlices(float_t epsilon);
 
-  /// @brief Method MakeSprite, addr 0x71b1e3c, size 0x9d4, virtual false, abstract: false, final false
+  /// @brief Method MakeSprite, addr 0x71990c0, size 0x9d4, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::UIR::MeshGenerator_RectangleParams MakeSprite(::UnityEngine::Rect containerRect, ::UnityEngine::Rect subRect, ::UnityEngine::Sprite* sprite,
                                                                                          ::UnityEngine::ScaleMode scaleMode, ::UnityEngine::Color playModeTintColor, bool hasRadius,
                                                                                          ::by_ref<::UnityEngine::Vector4> slices, bool useForRepeat);
 
-  /// @brief Method MakeTextured, addr 0x71b1d40, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method MakeTextured, addr 0x7198fc4, size 0xfc, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::UIR::MeshGenerator_RectangleParams MakeTextured(::UnityEngine::Rect rect, ::UnityEngine::Rect uv, ::UnityEngine::Texture* texture,
                                                                                            ::UnityEngine::ScaleMode scaleMode, ::UnityEngine::Color playModeTintColor);
 
-  /// @brief Method MakeVectorTextured, addr 0x71b2810, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method MakeVectorTextured, addr 0x7199a94, size 0x8c, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::UIR::MeshGenerator_RectangleParams MakeVectorTextured(::UnityEngine::Rect rect, ::UnityEngine::Rect uv, ::UnityEngine::UIElements::VectorImage* vectorImage,
                                                                                                  ::UnityEngine::ScaleMode scaleMode, ::UnityEngine::Color playModeTintColor);
 
-  /// @brief Method RectIntersection, addr 0x71b184c, size 0x294, virtual false, abstract: false, final false
+  /// @brief Method RectIntersection, addr 0x7198ad0, size 0x294, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rect RectIntersection(::UnityEngine::Rect a, ::UnityEngine::Rect b);
 
-  /// @brief Method ToNativeParams, addr 0x71b295c, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method ToNativeParams, addr 0x7199be0, size 0xfc, virtual false, abstract: false, final false
   inline void ToNativeParams(::by_ref<::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams> nativeRectParams);
 
   // Ctor Parameters []
@@ -626,20 +626,20 @@ public:
   /// @brief Convert operator to "::Unity::Jobs::IJobParallelFor"
   constexpr operator ::Unity::Jobs::IJobParallelFor*();
 
-  /// @brief Method DrawBorder, addr 0x71b2bc8, size 0x280, virtual false, abstract: false, final false
+  /// @brief Method DrawBorder, addr 0x7199e4c, size 0x280, virtual false, abstract: false, final false
   inline void DrawBorder(::UnityEngine::UIElements::UnsafeMeshGenerationNode node, ::by_ref<::UnityEngine::UIElements::UIR::MeshGenerator_BorderParams> borderParams);
 
-  /// @brief Method DrawRectangle, addr 0x71b35fc, size 0x874, virtual false, abstract: false, final false
+  /// @brief Method DrawRectangle, addr 0x719a880, size 0x874, virtual false, abstract: false, final false
   inline void DrawRectangle(::UnityEngine::UIElements::UnsafeMeshGenerationNode node, ::by_ref<::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams> rectParams, ::UnityEngine::Texture* tex);
 
-  /// @brief Method DrawSprite, addr 0x71b3250, size 0x3ac, virtual false, abstract: false, final false
+  /// @brief Method DrawSprite, addr 0x719a4d4, size 0x3ac, virtual false, abstract: false, final false
   inline void DrawSprite(::UnityEngine::UIElements::UnsafeMeshGenerationNode node, ::by_ref<::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams> rectParams, ::UnityEngine::Sprite* sprite);
 
-  /// @brief Method DrawVectorImage, addr 0x71b2e48, size 0x408, virtual false, abstract: false, final false
+  /// @brief Method DrawVectorImage, addr 0x719a0cc, size 0x408, virtual false, abstract: false, final false
   inline void DrawVectorImage(::UnityEngine::UIElements::UnsafeMeshGenerationNode node, ::by_ref<::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams> rectParams,
                               ::UnityEngine::UIElements::VectorImage* vi);
 
-  /// @brief Method Execute, addr 0x71b2a58, size 0x170, virtual true, abstract: false, final true
+  /// @brief Method Execute, addr 0x7199cdc, size 0x170, virtual true, abstract: false, final true
   inline void Execute(int32_t i);
 
   /// @brief Method ExtractHandle, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false

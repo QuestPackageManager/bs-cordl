@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/Cmp/CertStatus.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Encodable_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CertStatus)
 namespace Org::BouncyCastle::Asn1::Cmp {
@@ -57,7 +57,7 @@ public:
   /// @brief Field statusInfo, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_statusInfo, put = __cordl_internal_set_statusInfo)) ::Org::BouncyCastle::Asn1::Cmp::PkiStatusInfo* statusInfo;
 
-  /// @brief Method GetInstance, addr 0x35f746c, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x35e1c84, size 0x184, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Cmp::CertStatus* GetInstance(::System::Object* obj);
 
   static inline ::Org::BouncyCastle::Asn1::Cmp::CertStatus* New_ctor(::ArrayW<uint8_t> certHash, ::Org::BouncyCastle::Math::BigInteger* certReqId);
@@ -67,7 +67,7 @@ public:
 
   static inline ::Org::BouncyCastle::Asn1::Cmp::CertStatus* New_ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method ToAsn1Object, addr 0x35f8cdc, size 0x180, virtual true, abstract: false, final false
+  /// @brief Method ToAsn1Object, addr 0x35e34f4, size 0x180, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ToAsn1Object();
 
   constexpr ::Org::BouncyCastle::Asn1::Asn1OctetString* const& __cordl_internal_get_certHash() const;
@@ -88,22 +88,22 @@ public:
 
   constexpr void __cordl_internal_set_statusInfo(::Org::BouncyCastle::Asn1::Cmp::PkiStatusInfo* value);
 
-  /// @brief Method .ctor, addr 0x35f8b78, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35e3390, size 0xa0, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> certHash, ::Org::BouncyCastle::Math::BigInteger* certReqId);
 
-  /// @brief Method .ctor, addr 0x35f8c18, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35e3430, size 0xac, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> certHash, ::Org::BouncyCastle::Math::BigInteger* certReqId, ::Org::BouncyCastle::Asn1::Cmp::PkiStatusInfo* statusInfo);
 
-  /// @brief Method .ctor, addr 0x35f8adc, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35e32f4, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method get_CertHash, addr 0x35f8cc4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CertHash, addr 0x35e34dc, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1OctetString* get_CertHash();
 
-  /// @brief Method get_CertReqID, addr 0x35f8ccc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CertReqID, addr 0x35e34e4, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::DerInteger* get_CertReqID();
 
-  /// @brief Method get_StatusInfo, addr 0x35f8cd4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_StatusInfo, addr 0x35e34ec, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Cmp::PkiStatusInfo* get_StatusInfo();
 
 protected:

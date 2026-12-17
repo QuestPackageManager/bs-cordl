@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/ExtensionDataObject.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -38,13 +38,13 @@ public:
 
   constexpr void __cordl_internal_set_members(::System::Collections::Generic::IList_1<::System::Runtime::Serialization::ExtensionDataMember*>* value);
 
-  /// @brief Method .ctor, addr 0x65b376c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x659a9e4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Members, addr 0x65b3770, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Members, addr 0x659a9e8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IList_1<::System::Runtime::Serialization::ExtensionDataMember*>* get_Members();
 
-  /// @brief Method set_Members, addr 0x65b3778, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Members, addr 0x659a9f0, size 0x8, virtual false, abstract: false, final false
   inline void set_Members(::System::Collections::Generic::IList_1<::System::Runtime::Serialization::ExtensionDataMember*>* value);
 
 protected:
@@ -62,7 +62,7 @@ public:
   ExtensionDataObject(ExtensionDataObject const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16452 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16450 };
 
   /// @brief Field members, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::IList_1<::System::Runtime::Serialization::ExtensionDataMember*>* ___members;

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatmapLevelPackGroup.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(BeatmapLevelPackGroup)
 namespace GlobalNamespace {
 class BeatmapLevelPack;
@@ -40,7 +40,7 @@ public:
 
   static inline ::GlobalNamespace::BeatmapLevelPackGroup* New_ctor(::StringW groupName, ::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::BeatmapLevelPack*>* collections);
 
-  /// @brief Method UpdateBeatmapLevelPacks, addr 0x39e6274, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method UpdateBeatmapLevelPacks, addr 0x39d0a8c, size 0x8, virtual false, abstract: false, final false
   inline void UpdateBeatmapLevelPacks(::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::BeatmapLevelPack*>* beatmapLevelPacks);
 
   constexpr ::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::BeatmapLevelPack*>* const& __cordl_internal_get__beatmapLevelPacks_k__BackingField() const;
@@ -55,19 +55,19 @@ public:
 
   constexpr void __cordl_internal_set__groupName_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x39e626c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39d0a84, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW groupName, ::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::BeatmapLevelPack*>* collections);
 
   /// [CompilerGenerated]
-  /// @brief Method get_beatmapLevelPacks, addr 0x39e625c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_beatmapLevelPacks, addr 0x39d0a74, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::BeatmapLevelPack*>* get_beatmapLevelPacks();
 
   /// [CompilerGenerated]
-  /// @brief Method get_groupName, addr 0x39e6254, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_groupName, addr 0x39d0a6c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_groupName();
 
   /// [CompilerGenerated]
-  /// @brief Method set_beatmapLevelPacks, addr 0x39e6264, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_beatmapLevelPacks, addr 0x39d0a7c, size 0x8, virtual false, abstract: false, final false
   inline void set_beatmapLevelPacks(::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::BeatmapLevelPack*>* value);
 
 protected:
@@ -85,7 +85,7 @@ public:
   BeatmapLevelPackGroup(BeatmapLevelPackGroup const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14518 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14516 };
 
   /// [CompilerGenerated]
   /// @brief Field <groupName>k__BackingField, offset: 0x10, size: 0x8, def value: None

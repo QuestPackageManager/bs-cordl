@@ -57,7 +57,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Zenject::InstantiateCallbackConditionCopyNonLazyBinder::*)(::Zenject::BindInfo*)>(
     &::Zenject::InstantiateCallbackConditionCopyNonLazyBinder::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7338958;
+  constexpr static std::size_t addrs = 0x731fbe0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -72,7 +72,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<
     static_cast<::Zenject::ConditionCopyNonLazyBinder* (::Zenject::InstantiateCallbackConditionCopyNonLazyBinder::*)(::System::Action_2<::Zenject::InjectContext*, ::System::Object*>*)>(
         &::Zenject::InstantiateCallbackConditionCopyNonLazyBinder::OnInstantiated)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x7338960;
+  constexpr static std::size_t addrs = 0x731fbe8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -96,7 +96,7 @@ template <typename T> inline ::Zenject::ConditionCopyNonLazyBinder* Zenject::Ins
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Zenject::InstantiateCallbackConditionCopyNonLazyBinder*>(),
                                                            { "OnInstantiated", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Action_2<::Zenject::InjectContext*, T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::ConditionCopyNonLazyBinder*>(this, ___internal_method, callback);
 }
 inline ::Zenject::InstantiateCallbackConditionCopyNonLazyBinder* Zenject::InstantiateCallbackConditionCopyNonLazyBinder::New_ctor(::Zenject::BindInfo* bindInfo) {

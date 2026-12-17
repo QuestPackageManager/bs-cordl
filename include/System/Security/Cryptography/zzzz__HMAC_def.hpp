@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/HMAC.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/zzzz__KeyedHashAlgorithm_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(HMAC)
 namespace System::Security::Cryptography {
@@ -51,27 +51,27 @@ public:
   /// @brief Field m_outer, offset 0x58, size 0x8
   __declspec(property(get = __cordl_internal_get_m_outer, put = __cordl_internal_set_m_outer)) ::ArrayW<uint8_t> m_outer;
 
-  /// @brief Method Create, addr 0x5f50010, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x5f3727c, size 0x6c, virtual false, abstract: false, final false
   static inline ::System::Security::Cryptography::HMAC* Create();
 
-  /// @brief Method Dispose, addr 0x5f50364, size 0x168, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x5f375d0, size 0x168, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method HashCore, addr 0x5f500ec, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method HashCore, addr 0x5f37358, size 0xb8, virtual true, abstract: false, final false
   inline void HashCore(::ArrayW<uint8_t> rgb, int32_t ib, int32_t cb);
 
-  /// @brief Method HashFinal, addr 0x5f501a4, size 0x1c0, virtual true, abstract: false, final false
+  /// @brief Method HashFinal, addr 0x5f37410, size 0x1c0, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> HashFinal();
 
-  /// @brief Method Initialize, addr 0x5f500a4, size 0x48, virtual true, abstract: false, final false
+  /// @brief Method Initialize, addr 0x5f37310, size 0x48, virtual true, abstract: false, final false
   inline void Initialize();
 
-  /// @brief Method InitializeKey, addr 0x5f4fe74, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method InitializeKey, addr 0x5f370e0, size 0xcc, virtual false, abstract: false, final false
   inline void InitializeKey(::ArrayW<uint8_t> key);
 
   static inline ::System::Security::Cryptography::HMAC* New_ctor();
 
-  /// @brief Method UpdateIOPadBuffers, addr 0x5f4fd08, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method UpdateIOPadBuffers, addr 0x5f36f74, size 0x16c, virtual false, abstract: false, final false
   inline void UpdateIOPadBuffers();
 
   constexpr int32_t const& __cordl_internal_get_blockSizeValue() const;
@@ -116,19 +116,19 @@ public:
 
   constexpr void __cordl_internal_set_m_outer(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x5f50504, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f37770, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_BlockSizeValue, addr 0x5f4fcf8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BlockSizeValue, addr 0x5f36f64, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_BlockSizeValue();
 
-  /// @brief Method get_Key, addr 0x5f4ff40, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method get_Key, addr 0x5f371ac, size 0x78, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> get_Key();
 
-  /// @brief Method set_BlockSizeValue, addr 0x5f4fd00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_BlockSizeValue, addr 0x5f36f6c, size 0x8, virtual false, abstract: false, final false
   inline void set_BlockSizeValue(int32_t value);
 
-  /// @brief Method set_Key, addr 0x5f4ffb8, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method set_Key, addr 0x5f37224, size 0x58, virtual true, abstract: false, final false
   inline void set_Key(::ArrayW<uint8_t> value);
 
 protected:

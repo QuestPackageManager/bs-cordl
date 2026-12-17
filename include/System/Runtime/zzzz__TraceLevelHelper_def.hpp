@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/TraceLevelHelper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Diagnostics/zzzz__TraceEventType_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(TraceLevelHelper)
 namespace System::Diagnostics {
 struct TraceEventType;
@@ -34,10 +34,10 @@ public:
   /// @brief Field EtwLevelToTraceEventType, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_EtwLevelToTraceEventType, put = setStaticF_EtwLevelToTraceEventType)) ::ArrayW<::System::Diagnostics::TraceEventType> EtwLevelToTraceEventType;
 
-  /// @brief Method GetTraceEventType, addr 0x65ec740, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method GetTraceEventType, addr 0x65d39b8, size 0x80, virtual false, abstract: false, final false
   static inline ::System::Diagnostics::TraceEventType GetTraceEventType(::System::Runtime::TraceEventLevel level);
 
-  /// @brief Method LookupSeverity, addr 0x65ec7c0, size 0x1ec, virtual false, abstract: false, final false
+  /// @brief Method LookupSeverity, addr 0x65d3a38, size 0x1ec, virtual false, abstract: false, final false
   static inline ::StringW LookupSeverity(::System::Runtime::TraceEventLevel level, ::System::Runtime::TraceEventOpcode opcode);
 
   static inline ::ArrayW<::System::Diagnostics::TraceEventType> getStaticF_EtwLevelToTraceEventType();
@@ -59,7 +59,7 @@ public:
   TraceLevelHelper(TraceLevelHelper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22091 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22007 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "ENet/NoMemoryCallback.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
@@ -31,18 +31,18 @@ namespace ENet {
 class CORDL_TYPE NoMemoryCallback : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x5ce0aa4, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x5cc86c4, size 0x1c, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(::System::AsyncCallback* callback, ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x5ce0ac0, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x5cc86e0, size 0xc, virtual true, abstract: false, final false
   inline void EndInvoke(::System::IAsyncResult* result);
 
-  /// @brief Method Invoke, addr 0x5ce0a90, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x5cc86b0, size 0x14, virtual true, abstract: false, final false
   inline void Invoke();
 
   static inline ::ENet::NoMemoryCallback* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x5ce0a28, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cc8648, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -60,7 +60,7 @@ public:
   NoMemoryCallback(NoMemoryCallback const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22541 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22457 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

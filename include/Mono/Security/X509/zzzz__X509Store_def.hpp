@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Mono/Security/X509/X509Store.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X509Store)
 namespace Mono::Security::X509 {
@@ -53,22 +53,22 @@ public:
   /// @brief Field _storePath, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__storePath, put = __cordl_internal_set__storePath)) ::StringW _storePath;
 
-  /// @brief Method BuildCertificatesCollection, addr 0x5eed5e0, size 0x1ec, virtual false, abstract: false, final false
+  /// @brief Method BuildCertificatesCollection, addr 0x5ed484c, size 0x1ec, virtual false, abstract: false, final false
   inline ::Mono::Security::X509::X509CertificateCollection* BuildCertificatesCollection(::StringW storeName);
 
-  /// @brief Method BuildCrlsCollection, addr 0x5eed858, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method BuildCrlsCollection, addr 0x5ed4ac4, size 0x1cc, virtual false, abstract: false, final false
   inline ::System::Collections::ArrayList* BuildCrlsCollection(::StringW storeName);
 
-  /// @brief Method CheckStore, addr 0x5eedcd0, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method CheckStore, addr 0x5ed4f3c, size 0xd8, virtual false, abstract: false, final false
   inline bool CheckStore(::StringW path, bool throwException);
 
-  /// @brief Method Load, addr 0x5eeda24, size 0x1d4, virtual false, abstract: false, final false
+  /// @brief Method Load, addr 0x5ed4c90, size 0x1d4, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> Load(::StringW filename);
 
-  /// @brief Method LoadCertificate, addr 0x5eedbf8, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method LoadCertificate, addr 0x5ed4e64, size 0x6c, virtual false, abstract: false, final false
   inline ::Mono::Security::X509::X509Certificate* LoadCertificate(::StringW filename);
 
-  /// @brief Method LoadCrl, addr 0x5eedc64, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method LoadCrl, addr 0x5ed4ed0, size 0x6c, virtual false, abstract: false, final false
   inline ::Mono::Security::X509::X509Crl* LoadCrl(::StringW filename);
 
   static inline ::Mono::Security::X509::X509Store* New_ctor(::StringW path, bool crl, bool newFormat);
@@ -103,13 +103,13 @@ public:
 
   constexpr void __cordl_internal_set__storePath(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5eed5a8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ed4814, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::StringW path, bool crl, bool newFormat);
 
-  /// @brief Method get_Certificates, addr 0x5eed5b8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_Certificates, addr 0x5ed4824, size 0x28, virtual false, abstract: false, final false
   inline ::Mono::Security::X509::X509CertificateCollection* get_Certificates();
 
-  /// @brief Method get_Crls, addr 0x5eed7cc, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method get_Crls, addr 0x5ed4a38, size 0x8c, virtual false, abstract: false, final false
   inline ::System::Collections::ArrayList* get_Crls();
 
 protected:
@@ -127,7 +127,7 @@ public:
   X509Store(X509Store const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20025 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20023 };
 
   /// @brief Field _storePath, offset: 0x10, size: 0x8, def value: None
   ::StringW ____storePath;

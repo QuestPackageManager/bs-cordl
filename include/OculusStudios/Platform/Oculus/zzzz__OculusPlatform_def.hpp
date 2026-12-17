@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "OculusStudios/Platform/Oculus/OculusPlatform.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__AsyncTaskMethodBuilder_def.hpp"
 #include "System/Runtime/CompilerServices/zzzz__TaskAwaiter_1_def.hpp"
 #include "System/Runtime/CompilerServices/zzzz__TaskAwaiter_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -58,7 +58,7 @@ namespace OculusStudios::Platform::Oculus {
 class Entitlements;
 }
 namespace OculusStudios::Platform::Oculus {
-struct OculusPlatform__InitializeUserAsync_d__26;
+struct OculusPlatform__InitializeUserAsync_d__27;
 }
 namespace OculusStudios::Platform::Oculus {
 struct OculusPlatform__OculusStudios_Platform_Core_IPlatformInternal_InitializeAsync_d__19;
@@ -89,35 +89,35 @@ namespace OculusStudios::Platform::Oculus {
 class OculusPlatform;
 }
 namespace OculusStudios::Platform::Oculus {
-struct OculusPlatform__InitializeUserAsync_d__26;
+struct OculusPlatform__InitializeUserAsync_d__27;
 }
 namespace OculusStudios::Platform::Oculus {
 struct OculusPlatform__OculusStudios_Platform_Core_IPlatformInternal_InitializeAsync_d__19;
 }
 // Write type traits
 MARK_REF_T(::OculusStudios::Platform::Oculus::OculusPlatform*);
-MARK_VAL_T(::OculusStudios::Platform::Oculus::OculusPlatform__InitializeUserAsync_d__26);
+MARK_VAL_T(::OculusStudios::Platform::Oculus::OculusPlatform__InitializeUserAsync_d__27);
 MARK_VAL_T(::OculusStudios::Platform::Oculus::OculusPlatform__OculusStudios_Platform_Core_IPlatformInternal_InitializeAsync_d__19);
 DEFINE_IL2CPP_CLASS(::OculusStudios::Platform::Oculus::OculusPlatform*, "OculusStudios.Platform.Oculus", "OculusPlatform");
-DEFINE_IL2CPP_CLASS(::OculusStudios::Platform::Oculus::OculusPlatform__InitializeUserAsync_d__26, "OculusStudios.Platform.Oculus", "OculusPlatform/<InitializeUserAsync>d__26");
+DEFINE_IL2CPP_CLASS(::OculusStudios::Platform::Oculus::OculusPlatform__InitializeUserAsync_d__27, "OculusStudios.Platform.Oculus", "OculusPlatform/<InitializeUserAsync>d__27");
 DEFINE_IL2CPP_CLASS(::OculusStudios::Platform::Oculus::OculusPlatform__OculusStudios_Platform_Core_IPlatformInternal_InitializeAsync_d__19, "OculusStudios.Platform.Oculus",
                     "OculusPlatform/<OculusStudios-Platform-Core-IPlatformInternal-InitializeAsync>d__19");
 // [CompilerGenerated]
 // Dependencies System.Runtime.CompilerServices.AsyncTaskMethodBuilder, System.Runtime.CompilerServices.TaskAwaiter`1<TResult>
 namespace OculusStudios::Platform::Oculus {
 // Is value type: true
-// CS Name: OculusStudios.Platform.Oculus.OculusPlatform/<InitializeUserAsync>d__26
-struct CORDL_TYPE OculusPlatform__InitializeUserAsync_d__26 {
+// CS Name: OculusStudios.Platform.Oculus.OculusPlatform/<InitializeUserAsync>d__27
+struct CORDL_TYPE OculusPlatform__InitializeUserAsync_d__27 {
 public:
   // Declarations
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x638bb84, size 0x430, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x6372dfc, size 0x430, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x638c074, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x63732ec, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -125,19 +125,19 @@ public:
 
   // Ctor Parameters []
   // @brief default ctor
-  constexpr OculusPlatform__InitializeUserAsync_d__26();
+  constexpr OculusPlatform__InitializeUserAsync_d__27();
 
   // Ctor Parameters [CppParam { name: "__1__state", ty: "int32_t", modifiers: "", def_value: None, comment: None }, CppParam { name: "__t__builder", ty:
   // "::System::Runtime::CompilerServices::AsyncTaskMethodBuilder", modifiers: "", def_value: None, comment: None }, CppParam { name: "__4__this", ty:
   // "::OculusStudios::Platform::Oculus::OculusPlatform*", modifiers: "", def_value: None, comment: None }, CppParam { name: "initParams", ty: "::OculusStudios::Platform::Core::PlatformInitParams*",
   // modifiers: "", def_value: None, comment: None }, CppParam { name: "__u__1", ty:
   // "::System::Runtime::CompilerServices::TaskAwaiter_1<::Oculus::Platform::Message_1<::Oculus::Platform::Models::User*>*>", modifiers: "", def_value: None, comment: None }]
-  constexpr OculusPlatform__InitializeUserAsync_d__26(int32_t __1__state, ::System::Runtime::CompilerServices::AsyncTaskMethodBuilder __t__builder,
+  constexpr OculusPlatform__InitializeUserAsync_d__27(int32_t __1__state, ::System::Runtime::CompilerServices::AsyncTaskMethodBuilder __t__builder,
                                                       ::OculusStudios::Platform::Oculus::OculusPlatform* __4__this, ::OculusStudios::Platform::Core::PlatformInitParams* initParams,
                                                       ::System::Runtime::CompilerServices::TaskAwaiter_1<::Oculus::Platform::Message_1<::Oculus::Platform::Models::User*>*> __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23027 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22943 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x38 };
@@ -160,17 +160,17 @@ public:
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = true;
 };
 // Non member Declarations
-static_assert(offsetof(::OculusStudios::Platform::Oculus::OculusPlatform__InitializeUserAsync_d__26, __1__state) == 0x0, "Offset mismatch!");
+static_assert(offsetof(::OculusStudios::Platform::Oculus::OculusPlatform__InitializeUserAsync_d__27, __1__state) == 0x0, "Offset mismatch!");
 
-static_assert(offsetof(::OculusStudios::Platform::Oculus::OculusPlatform__InitializeUserAsync_d__26, __t__builder) == 0x8, "Offset mismatch!");
+static_assert(offsetof(::OculusStudios::Platform::Oculus::OculusPlatform__InitializeUserAsync_d__27, __t__builder) == 0x8, "Offset mismatch!");
 
-static_assert(offsetof(::OculusStudios::Platform::Oculus::OculusPlatform__InitializeUserAsync_d__26, __4__this) == 0x20, "Offset mismatch!");
+static_assert(offsetof(::OculusStudios::Platform::Oculus::OculusPlatform__InitializeUserAsync_d__27, __4__this) == 0x20, "Offset mismatch!");
 
-static_assert(offsetof(::OculusStudios::Platform::Oculus::OculusPlatform__InitializeUserAsync_d__26, initParams) == 0x28, "Offset mismatch!");
+static_assert(offsetof(::OculusStudios::Platform::Oculus::OculusPlatform__InitializeUserAsync_d__27, initParams) == 0x28, "Offset mismatch!");
 
-static_assert(offsetof(::OculusStudios::Platform::Oculus::OculusPlatform__InitializeUserAsync_d__26, __u__1) == 0x30, "Offset mismatch!");
+static_assert(offsetof(::OculusStudios::Platform::Oculus::OculusPlatform__InitializeUserAsync_d__27, __u__1) == 0x30, "Offset mismatch!");
 
-static_assert(sizeof(::OculusStudios::Platform::Oculus::OculusPlatform__InitializeUserAsync_d__26) == 0x38, "Size mismatch!");
+static_assert(sizeof(::OculusStudios::Platform::Oculus::OculusPlatform__InitializeUserAsync_d__27) == 0x38, "Size mismatch!");
 
 } // namespace OculusStudios::Platform::Oculus
 // [CompilerGenerated]
@@ -184,11 +184,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x638c0e0, size 0x94c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x6373358, size 0x94c, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x638ca2c, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x6373ca4, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -212,7 +212,7 @@ public:
       ::System::Runtime::CompilerServices::TaskAwaiter __u__2, ::System::Runtime::CompilerServices::TaskAwaiter_1<::Oculus::Platform::Message*> __u__3) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23028 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22944 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x48 };
@@ -265,7 +265,7 @@ namespace OculusStudios::Platform::Oculus {
 class CORDL_TYPE OculusPlatform : public ::System::Object {
 public:
   // Declarations
-  using _InitializeUserAsync_d__26 = ::OculusStudios::Platform::Oculus::OculusPlatform__InitializeUserAsync_d__26;
+  using _InitializeUserAsync_d__27 = ::OculusStudios::Platform::Oculus::OculusPlatform__InitializeUserAsync_d__27;
 
   using _OculusStudios_Platform_Core_IPlatformInternal_InitializeAsync_d__19 = ::OculusStudios::Platform::Oculus::OculusPlatform__OculusStudios_Platform_Core_IPlatformInternal_InitializeAsync_d__19;
 
@@ -311,40 +311,43 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method ClearRichPresenceStatus, addr 0x638b504, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method ClearRichPresenceStatus, addr 0x6372774, size 0x8, virtual true, abstract: false, final true
   inline void ClearRichPresenceStatus();
 
-  /// @brief Method Dispose, addr 0x638b4fc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x637276c, size 0x8, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method GetAppVersion, addr 0x638b510, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method GetAppVersion, addr 0x6372788, size 0x14, virtual true, abstract: false, final true
   inline ::StringW GetAppVersion();
 
-  /// @brief Method GetDestination, addr 0x638b7bc, size 0xe4, virtual true, abstract: false, final true
+  /// @brief Method GetDestination, addr 0x6372a34, size 0xe4, virtual true, abstract: false, final true
   inline ::System::ValueTuple_2<::OculusStudios::Platform::Core::IRichPresenceDefinition*, ::StringW> GetDestination();
 
-  /// [AsyncStateMachine(typeof(OculusStudios.Platform.Oculus.OculusPlatform::<InitializeUserAsync>d__26))]
-  /// @brief Method InitializeUserAsync, addr 0x638b8a0, size 0xc4, virtual false, abstract: false, final false
+  /// [AsyncStateMachine(typeof(OculusStudios.Platform.Oculus.OculusPlatform::<InitializeUserAsync>d__27))]
+  /// @brief Method InitializeUserAsync, addr 0x6372b18, size 0xc4, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* InitializeUserAsync(::OculusStudios::Platform::Core::PlatformInitParams* initParams);
 
   static inline ::OculusStudios::Platform::Oculus::OculusPlatform* New_ctor();
 
   /// [AsyncStateMachine(typeof(OculusStudios.Platform.Oculus.OculusPlatform::<OculusStudios-Platform-Core-IPlatformInternal-InitializeAsync>d__19))]
-  /// @brief Method OculusStudios.Platform.Core.IPlatformInternal.InitializeAsync, addr 0x638b438, size 0xc4, virtual true, abstract: false, final true
+  /// @brief Method OculusStudios.Platform.Core.IPlatformInternal.InitializeAsync, addr 0x63726a8, size 0xc4, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task* OculusStudios_Platform_Core_IPlatformInternal_InitializeAsync(::OculusStudios::Platform::Core::PlatformInitParams* initParams);
 
-  /// @brief Method OnJoinIntent, addr 0x638b964, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method OnJoinIntent, addr 0x6372bdc, size 0x154, virtual false, abstract: false, final false
   inline void OnJoinIntent(::Oculus::Platform::Message_1<::Oculus::Platform::Models::GroupPresenceJoinIntent*>* message);
 
-  /// @brief Method SetRichPresenceStatus, addr 0x638b524, size 0x298, virtual true, abstract: false, final true
+  /// @brief Method Reset, addr 0x637277c, size 0x8, virtual true, abstract: false, final true
+  inline void Reset();
+
+  /// @brief Method SetRichPresenceStatus, addr 0x637279c, size 0x298, virtual true, abstract: false, final true
   inline void SetRichPresenceStatus(::OculusStudios::Platform::Core::RichPresenceRuntimeInstance status);
 
-  /// @brief Method Tick, addr 0x638b50c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Tick, addr 0x6372784, size 0x4, virtual true, abstract: false, final true
   inline void Tick(float_t deltaTime);
 
   /// [CompilerGenerated]
-  /// @brief Method <GetDestination>b__25_0, addr 0x638bad0, size 0xb4, virtual false, abstract: false, final false
-  inline bool _GetDestination_b__25_0(::OculusStudios::Platform::Core::IRichPresenceDefinition* x);
+  /// @brief Method <GetDestination>b__26_0, addr 0x6372d48, size 0xb4, virtual false, abstract: false, final false
+  inline bool _GetDestination_b__26_0(::OculusStudios::Platform::Core::IRichPresenceDefinition* x);
 
   constexpr ::OculusStudios::Platform::Oculus::Entitlements* const& __cordl_internal_get__entitlements() const;
 
@@ -388,26 +391,26 @@ public:
 
   constexpr void __cordl_internal_set_logger(::OculusStudios::Platform::Core::IPlatformLogger* value);
 
-  /// @brief Method .ctor, addr 0x638bab8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6372d30, size 0x18, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_destinationRequestedEvent, addr 0x638b2b8, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_destinationRequestedEvent, addr 0x6372528, size 0xc0, virtual true, abstract: false, final true
   inline void add_destinationRequestedEvent(::System::Action_2<::OculusStudios::Platform::Core::IRichPresenceDefinition*, ::StringW>* value);
 
-  /// @brief Method get_displayName, addr 0x638b218, size 0x44, virtual true, abstract: false, final true
+  /// @brief Method get_displayName, addr 0x6372488, size 0x44, virtual true, abstract: false, final true
   inline ::StringW get_displayName();
 
-  /// @brief Method get_entitlements, addr 0x638b2b0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_entitlements, addr 0x6372520, size 0x8, virtual true, abstract: false, final true
   inline ::OculusStudios::Platform::Core::IPlatformEntitlements* get_entitlements();
 
-  /// @brief Method get_key, addr 0x638b25c, size 0x44, virtual true, abstract: false, final true
+  /// @brief Method get_key, addr 0x63724cc, size 0x44, virtual true, abstract: false, final true
   inline ::StringW get_key();
 
-  /// @brief Method get_user, addr 0x638b2a8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_user, addr 0x6372518, size 0x8, virtual true, abstract: false, final true
   inline ::OculusStudios::Platform::Core::IPlatformUser* get_user();
 
-  /// @brief Method get_vendor, addr 0x638b2a0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_vendor, addr 0x6372510, size 0x8, virtual true, abstract: false, final true
   inline ::OculusStudios::Platform::Core::Vendor get_vendor();
 
   /// @brief Convert to "::OculusStudios::Platform::Core::IPlatform"
@@ -420,7 +423,7 @@ public:
   constexpr ::System::IDisposable* i___System__IDisposable() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_destinationRequestedEvent, addr 0x638b378, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_destinationRequestedEvent, addr 0x63725e8, size 0xc0, virtual true, abstract: false, final true
   inline void remove_destinationRequestedEvent(::System::Action_2<::OculusStudios::Platform::Core::IRichPresenceDefinition*, ::StringW>* value);
 
 protected:
@@ -438,7 +441,7 @@ public:
   OculusPlatform(OculusPlatform const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23029 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22945 };
 
   /// [CompilerGenerated]
   /// @brief Field destinationRequestedEvent, offset: 0x10, size: 0x8, def value: None

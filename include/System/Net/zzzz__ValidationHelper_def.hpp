@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Net/ValidationHelper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ValidationHelper)
 // Forward declare root types
@@ -31,13 +31,13 @@ public:
   /// @brief Field InvalidParamChars, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_InvalidParamChars, put = setStaticF_InvalidParamChars)) ::ArrayW<char16_t> InvalidParamChars;
 
-  /// @brief Method IsBlankString, addr 0x6873760, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method IsBlankString, addr 0x685a9d8, size 0x1c, virtual false, abstract: false, final false
   static inline bool IsBlankString(::StringW stringValue);
 
-  /// @brief Method MakeStringNull, addr 0x6870e18, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method MakeStringNull, addr 0x6858090, size 0x14, virtual false, abstract: false, final false
   static inline ::StringW MakeStringNull(::StringW stringValue);
 
-  /// @brief Method ValidateTcpPort, addr 0x687377c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method ValidateTcpPort, addr 0x685a9f4, size 0xc, virtual false, abstract: false, final false
   static inline bool ValidateTcpPort(int32_t port);
 
   static inline ::ArrayW<::StringW> getStaticF_EmptyArray();
@@ -67,7 +67,7 @@ public:
   ValidationHelper(ValidationHelper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12440 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12438 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

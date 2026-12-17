@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Prng/Drbg/DrbgUtilities.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DrbgUtilities)
 namespace Org::BouncyCastle::Crypto {
@@ -33,21 +33,21 @@ public:
   /// @brief Field maxSecurityStrengths, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_maxSecurityStrengths, put = setStaticF_maxSecurityStrengths)) ::System::Collections::IDictionary* maxSecurityStrengths;
 
-  /// @brief Method GetMaxSecurityStrength, addr 0x36cac4c, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method GetMaxSecurityStrength, addr 0x36b5464, size 0x17c, virtual false, abstract: false, final false
   static inline int32_t GetMaxSecurityStrength(::Org::BouncyCastle::Crypto::IDigest* d);
 
-  /// @brief Method GetMaxSecurityStrength, addr 0x36cadc8, size 0x1d0, virtual false, abstract: false, final false
+  /// @brief Method GetMaxSecurityStrength, addr 0x36b55e0, size 0x1d0, virtual false, abstract: false, final false
   static inline int32_t GetMaxSecurityStrength(::Org::BouncyCastle::Crypto::IMac* m);
 
-  /// @brief Method HashDF, addr 0x36caf98, size 0x51c, virtual false, abstract: false, final false
+  /// @brief Method HashDF, addr 0x36b57b0, size 0x51c, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> HashDF(::Org::BouncyCastle::Crypto::IDigest* digest, ::ArrayW<uint8_t> seedMaterial, int32_t seedLength);
 
-  /// @brief Method IsTooLarge, addr 0x36ca39c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method IsTooLarge, addr 0x36b4bb4, size 0x14, virtual false, abstract: false, final false
   static inline bool IsTooLarge(::ArrayW<uint8_t> bytes, int32_t maxBytes);
 
   static inline ::Org::BouncyCastle::Crypto::Prng::Drbg::DrbgUtilities* New_ctor();
 
-  /// @brief Method .ctor, addr 0x36cb4b4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36b5ccc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Collections::IDictionary* getStaticF_maxSecurityStrengths();

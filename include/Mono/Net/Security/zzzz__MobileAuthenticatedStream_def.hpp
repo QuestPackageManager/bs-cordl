@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Mono/Net/Security/MobileAuthenticatedStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/Security/zzzz__AuthenticatedStream_def.hpp"
@@ -10,8 +10,8 @@ CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__ConfiguredTaskAwaitable_def.hpp"
 #include "System/Threading/zzzz__CancellationToken_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(MobileAuthenticatedStream)
@@ -209,7 +209,7 @@ public:
   static ::Mono::Net::Security::MobileAuthenticatedStream_Operation const Write;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11961 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11959 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -272,7 +272,7 @@ public:
   static ::Mono::Net::Security::MobileAuthenticatedStream_OperationType const Write;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11962 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11960 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -299,11 +299,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x64341dc, size 0x9b4, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x641b454, size 0x9b4, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x6434b90, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x641be08, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -325,7 +325,7 @@ public:
       ::System::Runtime::CompilerServices::ConfiguredTaskAwaitable_1_ConfiguredTaskAwaiter<::Mono::Net::Security::AsyncProtocolResult*> __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11963 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11961 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x50 };
@@ -383,11 +383,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x6434bfc, size 0x7ec, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x641be74, size 0x7ec, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x64353e8, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x641c660, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -410,7 +410,7 @@ public:
       ::System::Runtime::CompilerServices::ConfiguredTaskAwaitable_1_ConfiguredTaskAwaiter<::Mono::Net::Security::AsyncProtocolResult*> __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11964 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11962 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x50 };
@@ -472,7 +472,7 @@ public:
 
   static inline ::Mono::Net::Security::MobileAuthenticatedStream___c__DisplayClass66_0* New_ctor();
 
-  /// @brief Method <InnerRead>b__0, addr 0x643546c, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method <InnerRead>b__0, addr 0x641c6e4, size 0x48, virtual false, abstract: false, final false
   inline int32_t _InnerRead_b__0();
 
   constexpr ::Mono::Net::Security::MobileAuthenticatedStream* const& __cordl_internal_get___4__this() const;
@@ -487,7 +487,7 @@ public:
 
   constexpr void __cordl_internal_set_len(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6435468, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x641c6e0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -505,7 +505,7 @@ public:
   MobileAuthenticatedStream___c__DisplayClass66_0(MobileAuthenticatedStream___c__DisplayClass66_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11965 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11963 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::Mono::Net::Security::MobileAuthenticatedStream* _____4__this;
@@ -535,11 +535,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x64354b4, size 0x538, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x641c72c, size 0x538, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x64359ec, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x641cc64, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -560,7 +560,7 @@ public:
                                                        bool sync, ::System::Runtime::CompilerServices::ConfiguredTaskAwaitable_1_ConfiguredTaskAwaiter<int32_t> __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11966 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11964 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x48 };
@@ -617,11 +617,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x6435a6c, size 0x34c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x641cce4, size 0x34c, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x6435db8, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x641d030, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -641,7 +641,7 @@ public:
                                                         ::System::Runtime::CompilerServices::ConfiguredTaskAwaitable_ConfiguredTaskAwaiter __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11967 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11965 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x48 };
@@ -791,109 +791,109 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method AuthenticateAsClient, addr 0x6432d64, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method AuthenticateAsClient, addr 0x6419fdc, size 0x1e0, virtual false, abstract: false, final false
   inline void AuthenticateAsClient(::StringW targetHost, ::System::Security::Cryptography::X509Certificates::X509CertificateCollection* clientCertificates,
                                    ::System::Security::Authentication::SslProtocols enabledSslProtocols, bool checkCertificateRevocation);
 
-  /// @brief Method AuthenticateAsClientAsync, addr 0x64332b4, size 0x11c, virtual true, abstract: false, final true
+  /// @brief Method AuthenticateAsClientAsync, addr 0x641a52c, size 0x11c, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task* AuthenticateAsClientAsync(::StringW targetHost, ::System::Security::Cryptography::X509Certificates::X509CertificateCollection* clientCertificates,
                                                                      ::System::Security::Authentication::SslProtocols enabledSslProtocols, bool checkCertificateRevocation);
 
-  /// @brief Method AuthenticateAsServer, addr 0x643307c, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method AuthenticateAsServer, addr 0x641a2f4, size 0x1e0, virtual false, abstract: false, final false
   inline void AuthenticateAsServer(::System::Security::Cryptography::X509Certificates::X509Certificate* serverCertificate, bool clientCertificateRequired,
                                    ::System::Security::Authentication::SslProtocols enabledSslProtocols, bool checkCertificateRevocation);
 
-  /// @brief Method CheckThrow, addr 0x6432a68, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method CheckThrow, addr 0x6419ce0, size 0xbc, virtual false, abstract: false, final false
   inline void CheckThrow(bool authSuccessCheck, bool shutdownCheck);
 
   /// @brief Method CreateContext, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::Mono::Net::Security::MobileTlsContext* CreateContext(::Mono::Net::Security::MonoSslAuthenticationOptions* options);
 
-  /// @brief Method Dispose, addr 0x6433b04, size 0x1d8, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x641ad7c, size 0x1d8, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method Flush, addr 0x6433d50, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method Flush, addr 0x641afc8, size 0x20, virtual true, abstract: false, final false
   inline void Flush();
 
-  /// @brief Method GetIOException, addr 0x6432b24, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method GetIOException, addr 0x6419d9c, size 0x1a8, virtual false, abstract: false, final false
   static inline ::System::Exception* GetIOException(::System::Exception* e, ::StringW message);
 
-  /// @brief Method GetInternalError, addr 0x6432ccc, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method GetInternalError, addr 0x6419f44, size 0x4c, virtual false, abstract: false, final false
   static inline ::System::Exception* GetInternalError();
 
-  /// @brief Method GetInvalidNestedCallException, addr 0x6432d18, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method GetInvalidNestedCallException, addr 0x6419f90, size 0x4c, virtual false, abstract: false, final false
   static inline ::System::Exception* GetInvalidNestedCallException();
 
-  /// @brief Method GetSSPIException, addr 0x6430a14, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method GetSSPIException, addr 0x6417c8c, size 0x1a8, virtual false, abstract: false, final false
   static inline ::System::Exception* GetSSPIException(::System::Exception* e);
 
   /// [AsyncStateMachine(typeof(Mono.Net.Security.MobileAuthenticatedStream::<InnerRead>d__66))]
-  /// @brief Method InnerRead, addr 0x64310c4, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method InnerRead, addr 0x641833c, size 0x10c, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<int32_t>* InnerRead(bool sync, int32_t requestedSize, ::System::Threading::CancellationToken cancellationToken);
 
   /// [AsyncStateMachine(typeof(Mono.Net.Security.MobileAuthenticatedStream::<InnerWrite>d__67))]
-  /// @brief Method InnerWrite, addr 0x6430bbc, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method InnerWrite, addr 0x6417e34, size 0xd0, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* InnerWrite(bool sync, ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method InternalRead, addr 0x64337ec, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method InternalRead, addr 0x641aa64, size 0x13c, virtual false, abstract: false, final false
   inline ::System::ValueTuple_2<int32_t, bool> InternalRead(::Mono::Net::Security::AsyncProtocolRequest* asyncRequest, ::Mono::Net::Security::BufferOffsetSize* internalBuffer,
                                                             ::ArrayW<uint8_t> buffer, int32_t offset, int32_t size);
 
-  /// @brief Method InternalRead, addr 0x642d7c0, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method InternalRead, addr 0x6414a38, size 0x11c, virtual false, abstract: false, final false
   inline int32_t InternalRead(::ArrayW<uint8_t> buffer, int32_t offset, int32_t size, ::by_ref<bool> outWantMore);
 
-  /// @brief Method InternalWrite, addr 0x6433928, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method InternalWrite, addr 0x641aba0, size 0xf8, virtual false, abstract: false, final false
   inline bool InternalWrite(::Mono::Net::Security::AsyncProtocolRequest* asyncRequest, ::Mono::Net::Security::BufferOffsetSize2* internalBuffer, ::ArrayW<uint8_t> buffer, int32_t offset,
                             int32_t size);
 
-  /// @brief Method InternalWrite, addr 0x642d340, size 0x1e8, virtual false, abstract: false, final false
+  /// @brief Method InternalWrite, addr 0x64145b8, size 0x1e8, virtual false, abstract: false, final false
   inline bool InternalWrite(::ArrayW<uint8_t> buffer, int32_t offset, int32_t size);
 
   static inline ::Mono::Net::Security::MobileAuthenticatedStream* New_ctor(::System::IO::Stream* innerStream, bool leaveInnerStreamOpen, ::System::Net::Security::SslStream* owner,
                                                                            ::Mono::Security::Interface::MonoTlsSettings* settings, ::Mono::Net::Security::MobileTlsProvider* provider);
 
   /// [AsyncStateMachine(typeof(Mono.Net.Security.MobileAuthenticatedStream::<ProcessAuthentication>d__48))]
-  /// @brief Method ProcessAuthentication, addr 0x6432f9c, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method ProcessAuthentication, addr 0x641a214, size 0xe0, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* ProcessAuthentication(bool runSynchronously, ::Mono::Net::Security::MonoSslAuthenticationOptions* options,
                                                                  ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method ProcessHandshake, addr 0x643126c, size 0x3dc, virtual false, abstract: false, final false
+  /// @brief Method ProcessHandshake, addr 0x64184e4, size 0x3dc, virtual false, abstract: false, final false
   inline ::Mono::Net::Security::AsyncOperationStatus ProcessHandshake(::Mono::Net::Security::AsyncOperationStatus status, bool renegotiate);
 
-  /// @brief Method ProcessRead, addr 0x64317f8, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method ProcessRead, addr 0x6418a70, size 0x14c, virtual false, abstract: false, final false
   inline ::System::ValueTuple_2<int32_t, bool> ProcessRead(::Mono::Net::Security::BufferOffsetSize* userBuffer);
 
-  /// @brief Method ProcessWrite, addr 0x64319c0, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method ProcessWrite, addr 0x6418c38, size 0x14c, virtual false, abstract: false, final false
   inline ::System::ValueTuple_2<int32_t, bool> ProcessWrite(::Mono::Net::Security::BufferOffsetSize* userBuffer);
 
-  /// @brief Method Read, addr 0x64333d0, size 0x114, virtual true, abstract: false, final false
+  /// @brief Method Read, addr 0x641a648, size 0x114, virtual true, abstract: false, final false
   inline int32_t Read(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method ReadAsync, addr 0x64336bc, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method ReadAsync, addr 0x641a934, size 0x98, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<int32_t>* ReadAsync(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count, ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method Seek, addr 0x6433f40, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method Seek, addr 0x641b1b8, size 0x38, virtual true, abstract: false, final false
   inline int64_t Seek(int64_t offset, ::System::IO::SeekOrigin origin);
 
-  /// @brief Method SetException, addr 0x6430398, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method SetException, addr 0x6417610, size 0x4c, virtual false, abstract: false, final false
   inline ::System::Runtime::ExceptionServices::ExceptionDispatchInfo* SetException(::System::Exception* e);
 
-  /// @brief Method SetLength, addr 0x6433f78, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method SetLength, addr 0x641b1f0, size 0x20, virtual true, abstract: false, final false
   inline void SetLength(int64_t value);
 
   /// [AsyncStateMachine(typeof(Mono.Net.Security.MobileAuthenticatedStream::<StartOperation>d__57))]
-  /// @brief Method StartOperation, addr 0x64334e4, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method StartOperation, addr 0x641a75c, size 0x108, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<int32_t>* StartOperation(::Mono::Net::Security::MobileAuthenticatedStream_OperationType type, ::Mono::Net::Security::AsyncProtocolRequest* asyncRequest,
                                                                      ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method Write, addr 0x64335ec, size 0xd0, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x641a864, size 0xd0, virtual true, abstract: false, final false
   inline void Write(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method WriteAsync, addr 0x6433754, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method WriteAsync, addr 0x641a9cc, size 0x98, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task* WriteAsync(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count, ::System::Threading::CancellationToken cancellationToken);
 
   /// [CompilerGenerated]
-  /// @brief Method <InnerWrite>b__67_0, addr 0x64341a8, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method <InnerWrite>b__67_0, addr 0x641b420, size 0x34, virtual false, abstract: false, final false
   inline void _InnerWrite_b__67_0();
 
   constexpr ::Mono::Net::Security::MobileTlsProvider* const& __cordl_internal_get__Provider_k__BackingField() const;
@@ -992,7 +992,7 @@ public:
 
   constexpr void __cordl_internal_set_xobileTlsContext(::Mono::Net::Security::MobileTlsContext* value);
 
-  /// @brief Method .ctor, addr 0x642f13c, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64163b4, size 0x128, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* innerStream, bool leaveInnerStreamOpen, ::System::Net::Security::SslStream* owner, ::Mono::Security::Interface::MonoTlsSettings* settings,
                     ::Mono::Net::Security::MobileTlsProvider* provider);
 
@@ -1000,53 +1000,53 @@ public:
 
   static inline int32_t getStaticF_uniqueNameInteger();
 
-  /// @brief Method get_CanRead, addr 0x6433f98, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_CanRead, addr 0x641b210, size 0x44, virtual true, abstract: false, final false
   inline bool get_CanRead();
 
-  /// @brief Method get_CanSeek, addr 0x643405c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanSeek, addr 0x641b2d4, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanSeek();
 
-  /// @brief Method get_CanTimeout, addr 0x6433fdc, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_CanTimeout, addr 0x641b254, size 0x1c, virtual true, abstract: false, final false
   inline bool get_CanTimeout();
 
-  /// @brief Method get_CanWrite, addr 0x6433ff8, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method get_CanWrite, addr 0x641b270, size 0x64, virtual true, abstract: false, final false
   inline bool get_CanWrite();
 
-  /// @brief Method get_InternalLocalCertificate, addr 0x6433e44, size 0xfc, virtual true, abstract: false, final true
+  /// @brief Method get_InternalLocalCertificate, addr 0x641b0bc, size 0xfc, virtual true, abstract: false, final true
   inline ::System::Security::Cryptography::X509Certificates::X509Certificate* get_InternalLocalCertificate();
 
-  /// @brief Method get_IsAuthenticated, addr 0x6433a20, size 0xe4, virtual true, abstract: false, final false
+  /// @brief Method get_IsAuthenticated, addr 0x641ac98, size 0xe4, virtual true, abstract: false, final false
   inline bool get_IsAuthenticated();
 
-  /// @brief Method get_Length, addr 0x6434064, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_Length, addr 0x641b2dc, size 0x1c, virtual true, abstract: false, final false
   inline int64_t get_Length();
 
-  /// @brief Method get_LocalCertificate, addr 0x6433d70, size 0xd4, virtual true, abstract: false, final true
+  /// @brief Method get_LocalCertificate, addr 0x641afe8, size 0xd4, virtual true, abstract: false, final true
   inline ::System::Security::Cryptography::X509Certificates::X509Certificate* get_LocalCertificate();
 
-  /// @brief Method get_Position, addr 0x6434080, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_Position, addr 0x641b2f8, size 0x20, virtual true, abstract: false, final false
   inline int64_t get_Position();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Provider, addr 0x6432a50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Provider, addr 0x6419cc8, size 0x8, virtual false, abstract: false, final false
   inline ::Mono::Net::Security::MobileTlsProvider* get_Provider();
 
-  /// @brief Method get_ReadTimeout, addr 0x64340d8, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_ReadTimeout, addr 0x641b350, size 0x20, virtual true, abstract: false, final false
   inline int32_t get_ReadTimeout();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Settings, addr 0x6432a48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Settings, addr 0x6419cc0, size 0x8, virtual false, abstract: false, final false
   inline ::Mono::Security::Interface::MonoTlsSettings* get_Settings();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SslStream, addr 0x6432a40, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_SslStream, addr 0x6419cb8, size 0x8, virtual true, abstract: false, final true
   inline ::System::Net::Security::SslStream* get_SslStream();
 
   /// [CompilerGenerated]
-  /// @brief Method get_TargetHost, addr 0x6432a58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_TargetHost, addr 0x6419cd0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_TargetHost();
 
-  /// @brief Method get_WriteTimeout, addr 0x6434118, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_WriteTimeout, addr 0x641b390, size 0x20, virtual true, abstract: false, final false
   inline int32_t get_WriteTimeout();
 
   /// @brief Convert to "::System::IDisposable"
@@ -1056,17 +1056,17 @@ public:
 
   static inline void setStaticF_uniqueNameInteger(int32_t value);
 
-  /// @brief Method set_Position, addr 0x64340a0, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method set_Position, addr 0x641b318, size 0x38, virtual true, abstract: false, final false
   inline void set_Position(int64_t value);
 
-  /// @brief Method set_ReadTimeout, addr 0x64340f8, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method set_ReadTimeout, addr 0x641b370, size 0x20, virtual true, abstract: false, final false
   inline void set_ReadTimeout(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_TargetHost, addr 0x6432a60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_TargetHost, addr 0x6419cd8, size 0x8, virtual false, abstract: false, final false
   inline void set_TargetHost(::StringW value);
 
-  /// @brief Method set_WriteTimeout, addr 0x6434138, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method set_WriteTimeout, addr 0x641b3b0, size 0x20, virtual true, abstract: false, final false
   inline void set_WriteTimeout(int32_t value);
 
 protected:
@@ -1084,7 +1084,7 @@ public:
   MobileAuthenticatedStream(MobileAuthenticatedStream const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11968 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11966 };
 
   /// @brief Field xobileTlsContext, offset: 0x38, size: 0x8, def value: None
   ::Mono::Net::Security::MobileTlsContext* ___xobileTlsContext;

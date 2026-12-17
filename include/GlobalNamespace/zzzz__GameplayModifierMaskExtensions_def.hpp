@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/GameplayModifierMaskExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(GameplayModifierMaskExtensions)
 namespace GlobalNamespace {
@@ -29,27 +29,27 @@ class CORDL_TYPE GameplayModifierMaskExtensions : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method Contains, addr 0x3a35648, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x3a200c0, size 0x10, virtual false, abstract: false, final false
   static inline bool Contains(::GlobalNamespace::GameplayModifierMask mask, ::GlobalNamespace::GameplayModifierMask other);
 
   /// [Extension]
-  /// @brief Method DifferenceFrom, addr 0x3a35658, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method DifferenceFrom, addr 0x3a200d0, size 0x1c, virtual false, abstract: false, final false
   static inline int32_t DifferenceFrom(::GlobalNamespace::GameplayModifierMask mask, ::GlobalNamespace::GameplayModifierMask other);
 
   /// [Extension]
-  /// @brief Method ToGameplayModifierMask, addr 0x3a356dc, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method ToGameplayModifierMask, addr 0x3a20154, size 0xb4, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::GameplayModifierMask ToGameplayModifierMask(::GlobalNamespace::GameplayModifiers* gameplayModifiers);
 
   /// [Extension]
-  /// @brief Method ToHexString, addr 0x3a35674, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method ToHexString, addr 0x3a200ec, size 0x64, virtual false, abstract: false, final false
   static inline ::StringW ToHexString(::GlobalNamespace::GameplayModifierMask mask);
 
   /// [Extension]
-  /// @brief Method ToMask, addr 0x3a356d8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method ToMask, addr 0x3a20150, size 0x4, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::GameplayModifierMask ToMask(::GlobalNamespace::GameplayModifiers* gameplayModifiers);
 
   /// [Extension]
-  /// @brief Method ToModifiers, addr 0x3a35790, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method ToModifiers, addr 0x3a20208, size 0xec, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::GameplayModifiers* ToModifiers(::GlobalNamespace::GameplayModifierMask gameplayModifierMask);
 
 protected:
@@ -67,7 +67,7 @@ public:
   GameplayModifierMaskExtensions(GameplayModifierMaskExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22017 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21933 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

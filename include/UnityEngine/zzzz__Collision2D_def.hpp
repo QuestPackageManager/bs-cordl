@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Collision2D.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__ContactPoint2D_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Collision2D)
 // Forward declare root types
@@ -120,7 +120,7 @@ public:
   Collision2D(Collision2D const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21562 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21476 };
 
   /// @brief Field m_Collider, offset: 0x10, size: 0x4, def value: None
   int32_t ___m_Collider;

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/VertexDisplacementFloatFxGroupEffectTarget.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__FloatFxGroupEffectTarget_def.hpp"
@@ -66,24 +66,24 @@ public:
   /// @brief Field _zAnimationCurve, offset 0x40, size 0x8
   __declspec(property(get = __cordl_internal_get__zAnimationCurve, put = __cordl_internal_set__zAnimationCurve)) ::UnityEngine::AnimationCurve* _zAnimationCurve;
 
-  /// @brief Method CalculateDisplacementVector, addr 0x5df0ea4, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method CalculateDisplacementVector, addr 0x5dd8014, size 0x84, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector4 CalculateDisplacementVector(float_t value);
 
   static inline ::GlobalNamespace::VertexDisplacementFloatFxGroupEffectTarget* New_ctor();
 
-  /// @brief Method OnEnable, addr 0x5df0ddc, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5dd7f4c, size 0xc8, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnValidate, addr 0x5df0f28, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method OnValidate, addr 0x5dd8098, size 0x24, virtual false, abstract: false, final false
   inline void OnValidate();
 
-  /// @brief Method SetValue, addr 0x5df0f4c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x5dd80bc, size 0x4, virtual true, abstract: false, final false
   inline void SetValue(int32_t groupId, int32_t elementId, float_t value);
 
-  /// @brief Method SetValue, addr 0x5df0f50, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method SetValue, addr 0x5dd80c0, size 0xd0, virtual false, abstract: false, final false
   inline void SetValue(float_t value);
 
-  /// @brief Method TriggerValue, addr 0x5df1020, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method TriggerValue, addr 0x5dd8190, size 0x4, virtual true, abstract: false, final false
   inline void TriggerValue(int32_t groupId, int32_t elementId, float_t value);
 
   constexpr ::UnityEngine::Bounds const& __cordl_internal_get__bounds() const;
@@ -140,7 +140,7 @@ public:
 
   constexpr void __cordl_internal_set__zAnimationCurve(::UnityEngine::AnimationCurve* value);
 
-  /// @brief Method .ctor, addr 0x5df1024, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dd8194, size 0xd8, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline int32_t getStaticF__vertexDisplacementRangeVectorPropertyID();

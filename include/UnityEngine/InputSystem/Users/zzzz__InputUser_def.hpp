@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Users/InputUser.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Nullable_1_def.hpp"
@@ -11,8 +11,8 @@ CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/Utilities/zzzz__InlinedArray_1_def.hpp"
 #include "UnityEngine/InputSystem/zzzz__InputControlScheme_def.hpp"
 #include "UnityEngine/InputSystem/zzzz__InputDevice_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(InputUser)
@@ -155,7 +155,7 @@ namespace UnityEngine::InputSystem::Users {
 struct CORDL_TYPE InputUser_ControlSchemeChangeSyntax {
 public:
   // Declarations
-  /// @brief Method AndPairRemainingDevices, addr 0x69fb558, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method AndPairRemainingDevices, addr 0x69e27d0, size 0x6c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Users::InputUser_ControlSchemeChangeSyntax AndPairRemainingDevices();
 
   // Ctor Parameters []
@@ -166,7 +166,7 @@ public:
   constexpr InputUser_ControlSchemeChangeSyntax(int32_t m_UserIndex) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10815 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10813 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -222,7 +222,7 @@ public:
   static ::UnityEngine::InputSystem::Users::InputUser_UserFlags const UserAccountSelectionInProgress;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10816 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10814 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -264,7 +264,7 @@ public:
                                int32_t lostDeviceCount, int32_t lostDeviceStartIndex, ::UnityEngine::InputSystem::Users::InputUser_UserFlags flags) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10817 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10815 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xb8 };
@@ -340,10 +340,10 @@ public:
   /// @brief Convert operator to "::System::Collections::Generic::IComparer_1<::UnityEngine::InputSystem::InputDevice*>"
   constexpr operator ::System::Collections::Generic::IComparer_1<::UnityEngine::InputSystem::InputDevice*>*();
 
-  /// @brief Method Compare, addr 0x69fb5c4, size 0x54, virtual true, abstract: false, final true
+  /// @brief Method Compare, addr 0x69e283c, size 0x54, virtual true, abstract: false, final true
   inline int32_t Compare(::UnityEngine::InputSystem::InputDevice* x, ::UnityEngine::InputSystem::InputDevice* y);
 
-  /// @brief Method GetUserAccountHandleForDevice, addr 0x69fb618, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GetUserAccountHandleForDevice, addr 0x69e2890, size 0xc, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<::UnityEngine::InputSystem::Users::InputUserAccountHandle> GetUserAccountHandleForDevice(::UnityEngine::InputSystem::InputDevice* device);
 
   /// @brief Convert to "::System::Collections::Generic::IComparer_1<::UnityEngine::InputSystem::InputDevice*>"
@@ -357,7 +357,7 @@ public:
   constexpr InputUser_CompareDevicesByUserAccount(::UnityEngine::InputSystem::Users::InputUserAccountHandle platformUserAccountHandle) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10818 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10816 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -389,7 +389,7 @@ public:
   constexpr InputUser_OngoingAccountSelection(::UnityEngine::InputSystem::InputDevice* device, uint32_t userId) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10819 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10817 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -467,155 +467,155 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::InputSystem::Users::InputUser>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::InputSystem::Users::InputUser>*();
 
-  /// @brief Method ActivateControlScheme, addr 0x69eb844, size 0x208, virtual false, abstract: false, final false
+  /// @brief Method ActivateControlScheme, addr 0x69d2abc, size 0x208, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Users::InputUser_ControlSchemeChangeSyntax ActivateControlScheme(::UnityEngine::InputSystem::InputControlScheme scheme);
 
-  /// @brief Method ActivateControlScheme, addr 0x69eba4c, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method ActivateControlScheme, addr 0x69d2cc4, size 0xcc, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Users::InputUser_ControlSchemeChangeSyntax ActivateControlScheme(::StringW schemeName);
 
-  /// @brief Method ActivateControlSchemeInternal, addr 0x69f6b78, size 0x43c, virtual false, abstract: false, final false
+  /// @brief Method ActivateControlSchemeInternal, addr 0x69dddf0, size 0x43c, virtual false, abstract: false, final false
   inline void ActivateControlSchemeInternal(int32_t userIndex, ::UnityEngine::InputSystem::InputControlScheme scheme);
 
-  /// @brief Method AddDeviceToUser, addr 0x69f92c4, size 0x630, virtual false, abstract: false, final false
+  /// @brief Method AddDeviceToUser, addr 0x69e053c, size 0x630, virtual false, abstract: false, final false
   static inline void AddDeviceToUser(int32_t userIndex, ::UnityEngine::InputSystem::InputDevice* device, bool asLostDevice, bool dontUpdateControlScheme);
 
-  /// @brief Method AddUser, addr 0x69f9070, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method AddUser, addr 0x69e02e8, size 0xf8, virtual false, abstract: false, final false
   static inline int32_t AddUser();
 
-  /// @brief Method AssociateActionsWithUser, addr 0x69eb2dc, size 0x39c, virtual false, abstract: false, final false
+  /// @brief Method AssociateActionsWithUser, addr 0x69d2554, size 0x39c, virtual false, abstract: false, final false
   inline void AssociateActionsWithUser(::UnityEngine::InputSystem::IInputActionCollection* actions);
 
-  /// @brief Method CreateUserWithoutPairedDevices, addr 0x69eb7c4, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method CreateUserWithoutPairedDevices, addr 0x69d2a3c, size 0x80, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::Users::InputUser CreateUserWithoutPairedDevices();
 
-  /// @brief Method DisposeAndResetGlobalState, addr 0x69fb34c, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method DisposeAndResetGlobalState, addr 0x69e25c4, size 0xf4, virtual false, abstract: false, final false
   static inline void DisposeAndResetGlobalState();
 
-  /// @brief Method Equals, addr 0x69f9fa0, size 0xb0, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x69e1218, size 0xb0, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x69f9f90, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x69e1208, size 0x10, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::InputSystem::Users::InputUser other);
 
-  /// @brief Method FindControlScheme, addr 0x69e9ab0, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method FindControlScheme, addr 0x69d0d28, size 0x118, virtual false, abstract: false, final false
   inline void FindControlScheme(::StringW schemeName, ::by_ref<::UnityEngine::InputSystem::InputControlScheme> scheme);
 
-  /// @brief Method FindLostDevice, addr 0x69faaf8, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method FindLostDevice, addr 0x69e1d70, size 0xdc, virtual false, abstract: false, final false
   static inline int32_t FindLostDevice(::UnityEngine::InputSystem::InputDevice* device, int32_t startIndex);
 
-  /// @brief Method FindUserByAccount, addr 0x69f8e00, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method FindUserByAccount, addr 0x69e0078, size 0x154, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<::UnityEngine::InputSystem::Users::InputUser> FindUserByAccount(::UnityEngine::InputSystem::Users::InputUserAccountHandle platformUserAccountHandle);
 
-  /// @brief Method FindUserPairedToDevice, addr 0x69f8b94, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method FindUserPairedToDevice, addr 0x69dfe0c, size 0x114, virtual false, abstract: false, final false
   static inline ::System::Nullable_1<::UnityEngine::InputSystem::Users::InputUser> FindUserPairedToDevice(::UnityEngine::InputSystem::InputDevice* device);
 
-  /// @brief Method GetHashCode, addr 0x69fa050, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x69e12c8, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetUnpairedInputDevices, addr 0x69eb138, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method GetUnpairedInputDevices, addr 0x69d23b0, size 0x94, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::InputControlList_1<::UnityEngine::InputSystem::InputDevice*> GetUnpairedInputDevices();
 
-  /// @brief Method GetUnpairedInputDevices, addr 0x69f8978, size 0x21c, virtual false, abstract: false, final false
+  /// @brief Method GetUnpairedInputDevices, addr 0x69dfbf0, size 0x21c, virtual false, abstract: false, final false
   static inline int32_t GetUnpairedInputDevices(::by_ref<::UnityEngine::InputSystem::InputControlList_1<::UnityEngine::InputSystem::InputDevice*>> list);
 
-  /// @brief Method HookIntoActionChange, addr 0x69f6a20, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method HookIntoActionChange, addr 0x69ddc98, size 0x158, virtual false, abstract: false, final false
   static inline void HookIntoActionChange();
 
-  /// @brief Method HookIntoDeviceChange, addr 0x69f9e50, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method HookIntoDeviceChange, addr 0x69e10c8, size 0x140, virtual false, abstract: false, final false
   static inline void HookIntoDeviceChange();
 
-  /// @brief Method HookIntoEvents, addr 0x69f6558, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method HookIntoEvents, addr 0x69dd7d0, size 0x144, virtual false, abstract: false, final false
   static inline void HookIntoEvents();
 
-  /// @brief Method InitiateUserAccountSelection, addr 0x69f9174, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method InitiateUserAccountSelection, addr 0x69e03ec, size 0x150, virtual false, abstract: false, final false
   static inline bool InitiateUserAccountSelection(int32_t userIndex, ::UnityEngine::InputSystem::InputDevice* device, ::UnityEngine::InputSystem::Users::InputUserPairingOptions options);
 
-  /// @brief Method InitiateUserAccountSelectionAtPlatformLevel, addr 0x69f9d84, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method InitiateUserAccountSelectionAtPlatformLevel, addr 0x69e0ffc, size 0xcc, virtual false, abstract: false, final false
   static inline bool InitiateUserAccountSelectionAtPlatformLevel(::UnityEngine::InputSystem::InputDevice* device);
 
-  /// @brief Method Notify, addr 0x69f725c, size 0x310, virtual false, abstract: false, final false
+  /// @brief Method Notify, addr 0x69de4d4, size 0x310, virtual false, abstract: false, final false
   static inline void Notify(int32_t userIndex, ::UnityEngine::InputSystem::Users::InputUserChange change, ::UnityEngine::InputSystem::InputDevice* device);
 
-  /// @brief Method OnActionChange, addr 0x69fa3ac, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method OnActionChange, addr 0x69e1624, size 0xf0, virtual false, abstract: false, final false
   static inline void OnActionChange(::System::Object* obj, ::UnityEngine::InputSystem::InputActionChange change);
 
-  /// @brief Method OnDeviceChange, addr 0x69fa49c, size 0x65c, virtual false, abstract: false, final false
+  /// @brief Method OnDeviceChange, addr 0x69e1714, size 0x65c, virtual false, abstract: false, final false
   static inline void OnDeviceChange(::UnityEngine::InputSystem::InputDevice* device, ::UnityEngine::InputSystem::InputDeviceChange change);
 
-  /// @brief Method OnEvent, addr 0x69fabd4, size 0x564, virtual false, abstract: false, final false
+  /// @brief Method OnEvent, addr 0x69e1e4c, size 0x564, virtual false, abstract: false, final false
   static inline void OnEvent(::UnityEngine::InputSystem::LowLevel::InputEventPtr eventPtr, ::UnityEngine::InputSystem::InputDevice* device);
 
-  /// @brief Method PerformPairingWithDevice, addr 0x69eac68, size 0x278, virtual false, abstract: false, final false
+  /// @brief Method PerformPairingWithDevice, addr 0x69d1ee0, size 0x278, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::Users::InputUser PerformPairingWithDevice(::UnityEngine::InputSystem::InputDevice* device, ::UnityEngine::InputSystem::Users::InputUser user,
                                                                                       ::UnityEngine::InputSystem::Users::InputUserPairingOptions options);
 
-  /// @brief Method QueryPairedPlatformUserAccount, addr 0x69fa20c, size 0x1a0, virtual false, abstract: false, final false
+  /// @brief Method QueryPairedPlatformUserAccount, addr 0x69e1484, size 0x1a0, virtual false, abstract: false, final false
   static inline int64_t QueryPairedPlatformUserAccount(::UnityEngine::InputSystem::InputDevice* device,
                                                        ::by_ref<::System::Nullable_1<::UnityEngine::InputSystem::Users::InputUserAccountHandle>> platformAccountHandle,
                                                        ::by_ref<::StringW> platformAccountName, ::by_ref<::StringW> platformAccountId);
 
-  /// @brief Method RemoveDeviceFromUser, addr 0x69f8014, size 0x5dc, virtual false, abstract: false, final false
+  /// @brief Method RemoveDeviceFromUser, addr 0x69df28c, size 0x5dc, virtual false, abstract: false, final false
   static inline void RemoveDeviceFromUser(int32_t userIndex, ::UnityEngine::InputSystem::InputDevice* device, bool asLostDevice);
 
-  /// @brief Method RemoveLostDevicesForUser, addr 0x69f7e54, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method RemoveLostDevicesForUser, addr 0x69df0cc, size 0x1c0, virtual false, abstract: false, final false
   static inline void RemoveLostDevicesForUser(int32_t userIndex);
 
-  /// @brief Method RemoveUser, addr 0x69f85f0, size 0x388, virtual false, abstract: false, final false
+  /// @brief Method RemoveUser, addr 0x69df868, size 0x388, virtual false, abstract: false, final false
   static inline void RemoveUser(int32_t userIndex);
 
-  /// @brief Method ResetGlobals, addr 0x69fb440, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method ResetGlobals, addr 0x69e26b8, size 0x5c, virtual false, abstract: false, final false
   static inline void ResetGlobals();
 
-  /// @brief Method SaveAndResetState, addr 0x69fb138, size 0x214, virtual false, abstract: false, final false
+  /// @brief Method SaveAndResetState, addr 0x69e23b0, size 0x214, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::Utilities::ISavedState* SaveAndResetState();
 
-  /// @brief Method ToString, addr 0x69f675c, size 0x2c4, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x69dd9d4, size 0x2c4, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method TryFindControlScheme, addr 0x69f6fb4, size 0x2a8, virtual false, abstract: false, final false
+  /// @brief Method TryFindControlScheme, addr 0x69de22c, size 0x2a8, virtual false, abstract: false, final false
   inline bool TryFindControlScheme(::StringW schemeName, ::by_ref<::UnityEngine::InputSystem::InputControlScheme> scheme);
 
-  /// @brief Method TryFindUserIndex, addr 0x69f8ca8, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method TryFindUserIndex, addr 0x69dff20, size 0x158, virtual false, abstract: false, final false
   static inline int32_t TryFindUserIndex(::UnityEngine::InputSystem::InputDevice* device);
 
-  /// @brief Method TryFindUserIndex, addr 0x69f8f54, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method TryFindUserIndex, addr 0x69e01cc, size 0x11c, virtual false, abstract: false, final false
   static inline int32_t TryFindUserIndex(::UnityEngine::InputSystem::Users::InputUserAccountHandle platformHandle);
 
-  /// @brief Method TryFindUserIndex, addr 0x69f6088, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method TryFindUserIndex, addr 0x69dd300, size 0xbc, virtual false, abstract: false, final false
   static inline int32_t TryFindUserIndex(uint32_t userId);
 
-  /// @brief Method UnhookFromActionChange, addr 0x69fa110, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method UnhookFromActionChange, addr 0x69e1388, size 0xfc, virtual false, abstract: false, final false
   static inline void UnhookFromActionChange();
 
-  /// @brief Method UnhookFromDeviceChange, addr 0x69fa058, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method UnhookFromDeviceChange, addr 0x69e12d0, size 0xb8, virtual false, abstract: false, final false
   static inline void UnhookFromDeviceChange();
 
-  /// @brief Method UnhookFromDeviceStateChange, addr 0x69f669c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method UnhookFromDeviceStateChange, addr 0x69dd914, size 0xc0, virtual false, abstract: false, final false
   static inline void UnhookFromDeviceStateChange();
 
-  /// @brief Method UnpairDevice, addr 0x69ede7c, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method UnpairDevice, addr 0x69d50f4, size 0x114, virtual false, abstract: false, final false
   inline void UnpairDevice(::UnityEngine::InputSystem::InputDevice* device);
 
-  /// @brief Method UnpairDevices, addr 0x69ea9cc, size 0x29c, virtual false, abstract: false, final false
+  /// @brief Method UnpairDevices, addr 0x69d1c44, size 0x29c, virtual false, abstract: false, final false
   inline void UnpairDevices();
 
-  /// @brief Method UnpairDevicesAndRemoveUser, addr 0x69eb758, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method UnpairDevicesAndRemoveUser, addr 0x69d29d0, size 0x6c, virtual false, abstract: false, final false
   inline void UnpairDevicesAndRemoveUser();
 
-  /// @brief Method UpdateControlSchemeMatch, addr 0x69f756c, size 0x8e8, virtual false, abstract: false, final false
+  /// @brief Method UpdateControlSchemeMatch, addr 0x69de7e4, size 0x8e8, virtual false, abstract: false, final false
   static inline void UpdateControlSchemeMatch(int32_t userIndex, bool autoPairMissing);
 
-  /// @brief Method UpdatePlatformUserAccount, addr 0x69f98f4, size 0x490, virtual false, abstract: false, final false
+  /// @brief Method UpdatePlatformUserAccount, addr 0x69e0b6c, size 0x490, virtual false, abstract: false, final false
   static inline int64_t UpdatePlatformUserAccount(int32_t userIndex, ::UnityEngine::InputSystem::InputDevice* device);
 
-  /// @brief Method add_onChange, addr 0x69ec1c0, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method add_onChange, addr 0x69d3438, size 0xcc, virtual false, abstract: false, final false
   static inline void
   add_onChange(::System::Action_3<::UnityEngine::InputSystem::Users::InputUser, ::UnityEngine::InputSystem::Users::InputUserChange, ::UnityEngine::InputSystem::InputDevice*>* value);
 
-  /// @brief Method add_onPrefilterUnpairedDeviceActivity, addr 0x69ec6dc, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method add_onPrefilterUnpairedDeviceActivity, addr 0x69d3954, size 0xcc, virtual false, abstract: false, final false
   static inline void add_onPrefilterUnpairedDeviceActivity(::System::Func_3<::UnityEngine::InputSystem::InputDevice*, ::UnityEngine::InputSystem::LowLevel::InputEventPtr, bool>* value);
 
-  /// @brief Method add_onUnpairedDeviceUsed, addr 0x69ec5e0, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method add_onUnpairedDeviceUsed, addr 0x69d3858, size 0xfc, virtual false, abstract: false, final false
   static inline void add_onUnpairedDeviceUsed(::System::Action_2<::UnityEngine::InputSystem::InputControl*, ::UnityEngine::InputSystem::LowLevel::InputEventPtr>* value);
 
   static inline ::Unity::Profiling::ProfilerMarker getStaticF_k_InputCheckForUnpairMarker();
@@ -624,65 +624,65 @@ public:
 
   static inline ::UnityEngine::InputSystem::Users::InputUser_GlobalState getStaticF_s_GlobalState();
 
-  /// @brief Method get_actions, addr 0x69f63b4, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method get_actions, addr 0x69dd62c, size 0x8c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::IInputActionCollection* get_actions();
 
-  /// @brief Method get_all, addr 0x69f64e0, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method get_all, addr 0x69dd758, size 0x78, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<::UnityEngine::InputSystem::Users::InputUser> get_all();
 
-  /// @brief Method get_controlScheme, addr 0x69e7800, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method get_controlScheme, addr 0x69cea78, size 0xa0, virtual false, abstract: false, final false
   inline ::System::Nullable_1<::UnityEngine::InputSystem::InputControlScheme> get_controlScheme();
 
-  /// @brief Method get_controlSchemeMatch, addr 0x69f6440, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method get_controlSchemeMatch, addr 0x69dd6b8, size 0xa0, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlScheme_MatchResult get_controlSchemeMatch();
 
-  /// @brief Method get_hasMissingRequiredDevices, addr 0x69e86d8, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method get_hasMissingRequiredDevices, addr 0x69cf950, size 0x94, virtual false, abstract: false, final false
   inline bool get_hasMissingRequiredDevices();
 
-  /// @brief Method get_id, addr 0x69f6144, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_id, addr 0x69dd3bc, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_id();
 
-  /// @brief Method get_index, addr 0x69f5f5c, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method get_index, addr 0x69dd1d4, size 0x12c, virtual false, abstract: false, final false
   inline int32_t get_index();
 
-  /// @brief Method get_listenForUnpairedDeviceActivity, addr 0x69ec7a8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_listenForUnpairedDeviceActivity, addr 0x69d3a20, size 0x5c, virtual false, abstract: false, final false
   static inline int32_t get_listenForUnpairedDeviceActivity();
 
-  /// @brief Method get_lostDevices, addr 0x69f6308, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method get_lostDevices, addr 0x69dd580, size 0xac, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<::UnityEngine::InputSystem::InputDevice*> get_lostDevices();
 
-  /// @brief Method get_pairedDevices, addr 0x69e8590, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method get_pairedDevices, addr 0x69cf808, size 0xac, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<::UnityEngine::InputSystem::InputDevice*> get_pairedDevices();
 
-  /// @brief Method get_platformUserAccountHandle, addr 0x69f614c, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_platformUserAccountHandle, addr 0x69dd3c4, size 0xa4, virtual false, abstract: false, final false
   inline ::System::Nullable_1<::UnityEngine::InputSystem::Users::InputUserAccountHandle> get_platformUserAccountHandle();
 
-  /// @brief Method get_platformUserAccountId, addr 0x69f627c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method get_platformUserAccountId, addr 0x69dd4f4, size 0x8c, virtual false, abstract: false, final false
   inline ::StringW get_platformUserAccountId();
 
-  /// @brief Method get_platformUserAccountName, addr 0x69f61f0, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method get_platformUserAccountName, addr 0x69dd468, size 0x8c, virtual false, abstract: false, final false
   inline ::StringW get_platformUserAccountName();
 
-  /// @brief Method get_valid, addr 0x69e772c, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method get_valid, addr 0x69ce9a4, size 0xd4, virtual false, abstract: false, final false
   inline bool get_valid();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::InputSystem::Users::InputUser>"
   constexpr ::System::IEquatable_1<::UnityEngine::InputSystem::Users::InputUser>* i___System__IEquatable_1___UnityEngine__InputSystem__Users__InputUser_();
 
-  /// @brief Method op_Equality, addr 0x69ed518, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x69d4790, size 0xc, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::InputSystem::Users::InputUser left, ::UnityEngine::InputSystem::Users::InputUser right);
 
-  /// @brief Method op_Inequality, addr 0x69f9168, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x69e03e0, size 0xc, virtual false, abstract: false, final false
   static inline bool op_Inequality(::UnityEngine::InputSystem::Users::InputUser left, ::UnityEngine::InputSystem::Users::InputUser right);
 
-  /// @brief Method remove_onChange, addr 0x69ece50, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method remove_onChange, addr 0x69d40c8, size 0xcc, virtual false, abstract: false, final false
   static inline void
   remove_onChange(::System::Action_3<::UnityEngine::InputSystem::Users::InputUser, ::UnityEngine::InputSystem::Users::InputUserChange, ::UnityEngine::InputSystem::InputDevice*>* value);
 
-  /// @brief Method remove_onPrefilterUnpairedDeviceActivity, addr 0x69eca2c, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method remove_onPrefilterUnpairedDeviceActivity, addr 0x69d3ca4, size 0xcc, virtual false, abstract: false, final false
   static inline void remove_onPrefilterUnpairedDeviceActivity(::System::Func_3<::UnityEngine::InputSystem::InputDevice*, ::UnityEngine::InputSystem::LowLevel::InputEventPtr, bool>* value);
 
-  /// @brief Method remove_onUnpairedDeviceUsed, addr 0x69ec920, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method remove_onUnpairedDeviceUsed, addr 0x69d3b98, size 0x10c, virtual false, abstract: false, final false
   static inline void remove_onUnpairedDeviceUsed(::System::Action_2<::UnityEngine::InputSystem::InputControl*, ::UnityEngine::InputSystem::LowLevel::InputEventPtr>* value);
 
   static inline void setStaticF_k_InputCheckForUnpairMarker(::Unity::Profiling::ProfilerMarker value);
@@ -691,7 +691,7 @@ public:
 
   static inline void setStaticF_s_GlobalState(::UnityEngine::InputSystem::Users::InputUser_GlobalState value);
 
-  /// @brief Method set_listenForUnpairedDeviceActivity, addr 0x69ec804, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method set_listenForUnpairedDeviceActivity, addr 0x69d3a7c, size 0x11c, virtual false, abstract: false, final false
   static inline void set_listenForUnpairedDeviceActivity(int32_t value);
 
   // Ctor Parameters []
@@ -705,7 +705,7 @@ public:
   static constexpr uint32_t InvalidId{ static_cast<uint32_t>(0x0u) };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10822 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10820 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -770,7 +770,7 @@ public:
       bool onEventHooked, int32_t listenForUnpairedDeviceActivity) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10820 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10818 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x168 };
@@ -904,13 +904,13 @@ public:
 
   static inline ::UnityEngine::InputSystem::Users::InputUser___c* New_ctor();
 
-  /// @brief Method <SaveAndResetState>b__88_0, addr 0x69fb6a8, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method <SaveAndResetState>b__88_0, addr 0x69e2920, size 0x8c, virtual false, abstract: false, final false
   inline void _SaveAndResetState_b__88_0(::by_ref<::UnityEngine::InputSystem::Users::InputUser_GlobalState> state);
 
-  /// @brief Method <SaveAndResetState>b__88_1, addr 0x69fb734, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method <SaveAndResetState>b__88_1, addr 0x69e29ac, size 0x54, virtual false, abstract: false, final false
   inline void _SaveAndResetState_b__88_1();
 
-  /// @brief Method .ctor, addr 0x69fb6a4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69e291c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::InputSystem::Users::InputUser___c* getStaticF___9();
@@ -940,7 +940,7 @@ public:
   InputUser___c(InputUser___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10821 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10819 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

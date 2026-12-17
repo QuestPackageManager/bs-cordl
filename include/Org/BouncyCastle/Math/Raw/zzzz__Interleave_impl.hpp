@@ -7,7 +7,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint32_t (*)(uint32_t)>(&::Org::BouncyCastle::Math::Raw::Interleave::Expand8to16)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x37e33bc;
+  constexpr static std::size_t addrs = 0x37cdbd4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -20,7 +20,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint32_t (*)(uint32_t)>(&::Org::BouncyCastle::Math::Raw::Interleave::Expand16to32)> {
   constexpr static std::size_t size = 0x24;
-  constexpr static std::size_t addrs = 0x37e33dc;
+  constexpr static std::size_t addrs = 0x37cdbf4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -33,7 +33,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint64_t (*)(uint32_t)>(&::Org::BouncyCastle::Math::Raw::Interleave::Expand32to64)> {
   constexpr static std::size_t size = 0x58;
-  constexpr static std::size_t addrs = 0x37e3400;
+  constexpr static std::size_t addrs = 0x37cdc18;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -46,7 +46,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(uint64_t, ::ArrayW<uint64_t>, int32_t)>(&::Org::BouncyCastle::Math::Raw::Interleave::Expand64To128)> {
   constexpr static std::size_t size = 0xa8;
-  constexpr static std::size_t addrs = 0x37e3458;
+  constexpr static std::size_t addrs = 0x37cdc70;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -60,7 +60,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(uint64_t, ::ArrayW<uint64_t>, int32_t)>(&::Org::BouncyCastle::Math::Raw::Interleave::Expand64To128Rev)> {
   constexpr static std::size_t size = 0xa8;
-  constexpr static std::size_t addrs = 0x37e3500;
+  constexpr static std::size_t addrs = 0x37cdd18;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -74,7 +74,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint32_t (*)(uint32_t)>(&::Org::BouncyCastle::Math::Raw::Interleave::Shuffle)> {
   constexpr static std::size_t size = 0x48;
-  constexpr static std::size_t addrs = 0x37e35a8;
+  constexpr static std::size_t addrs = 0x37cddc0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -87,7 +87,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint64_t (*)(uint64_t)>(&::Org::BouncyCastle::Math::Raw::Interleave::Shuffle)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x37e35f0;
+  constexpr static std::size_t addrs = 0x37cde08;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -100,7 +100,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint32_t (*)(uint32_t)>(&::Org::BouncyCastle::Math::Raw::Interleave::Shuffle2)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x37e364c;
+  constexpr static std::size_t addrs = 0x37cde64;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -113,7 +113,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint32_t (*)(uint32_t)>(&::Org::BouncyCastle::Math::Raw::Interleave::Unshuffle)> {
   constexpr static std::size_t size = 0x48;
-  constexpr static std::size_t addrs = 0x37e36a0;
+  constexpr static std::size_t addrs = 0x37cdeb8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -126,7 +126,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint64_t (*)(uint64_t)>(&::Org::BouncyCastle::Math::Raw::Interleave::Unshuffle)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x37e36e8;
+  constexpr static std::size_t addrs = 0x37cdf00;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -139,7 +139,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint32_t (*)(uint32_t)>(&::Org::BouncyCastle::Math::Raw::Interleave::Unshuffle2)> {
   constexpr static std::size_t size = 0x54;
-  constexpr static std::size_t addrs = 0x37e3744;
+  constexpr static std::size_t addrs = 0x37cdf5c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -152,7 +152,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Org::BouncyCastle::Math::Raw::Interleave::*)()>(&::Org::BouncyCastle::Math::Raw::Interleave::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x37e3798;
+  constexpr static std::size_t addrs = 0x37cdfb0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Org::BouncyCastle::Math::Raw::Interleave*>(), { ".ctor", {}, {} })));

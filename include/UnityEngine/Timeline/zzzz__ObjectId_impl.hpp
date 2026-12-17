@@ -11,7 +11,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Timeline::ObjectId::*)(::UnityEngine::EntityId)>(&::UnityEngine::Timeline::ObjectId::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e2d9e8;
+  constexpr static std::size_t addrs = 0x6e14c60;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -25,7 +25,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Timeline::ObjectId (*)(::UnityEngine::EntityId)>(
     &::UnityEngine::Timeline::ObjectId::op_Implicit___UnityEngine__Timeline__ObjectId)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e2d530;
+  constexpr static std::size_t addrs = 0x6e147a8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -38,7 +38,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::EntityId (*)(::UnityEngine::Timeline::ObjectId)>(&::UnityEngine::Timeline::ObjectId::op_Implicit___UnityEngine__EntityId)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e2d9f0;
+  constexpr static std::size_t addrs = 0x6e14c68;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -51,7 +51,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (*)(::UnityEngine::Timeline::ObjectId)>(&::UnityEngine::Timeline::ObjectId::op_Implicit_int32_t)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e2d9f4;
+  constexpr static std::size_t addrs = 0x6e14c6c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -64,7 +64,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Timeline::ObjectId (*)(int32_t)>(&::UnityEngine::Timeline::ObjectId::op_Implicit___UnityEngine__Timeline__ObjectId)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6e2d9f8;
+  constexpr static std::size_t addrs = 0x6e14c70;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -77,7 +77,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::Timeline::ObjectId::*)(::System::Object*)>(&::UnityEngine::Timeline::ObjectId::Equals)> {
   constexpr static std::size_t size = 0x88;
-  constexpr static std::size_t addrs = 0x6e2d9fc;
+  constexpr static std::size_t addrs = 0x6e14c74;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -90,7 +90,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::Timeline::ObjectId::*)(::UnityEngine::Timeline::ObjectId)>(&::UnityEngine::Timeline::ObjectId::Equals)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x6e2da84;
+  constexpr static std::size_t addrs = 0x6e14cfc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -103,7 +103,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Timeline::ObjectId::*)(::UnityEngine::Timeline::ObjectId)>(&::UnityEngine::Timeline::ObjectId::CompareTo)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6e2da94;
+  constexpr static std::size_t addrs = 0x6e14d0c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -116,7 +116,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::UnityEngine::Timeline::ObjectId, ::UnityEngine::Timeline::ObjectId)>(&::UnityEngine::Timeline::ObjectId::op_Equality)> {
   constexpr static std::size_t size = 0x68;
-  constexpr static std::size_t addrs = 0x6e2daa8;
+  constexpr static std::size_t addrs = 0x6e14d20;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -130,7 +130,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::UnityEngine::Timeline::ObjectId, ::UnityEngine::Timeline::ObjectId)>(&::UnityEngine::Timeline::ObjectId::op_Inequality)> {
   constexpr static std::size_t size = 0x68;
-  constexpr static std::size_t addrs = 0x6e2db10;
+  constexpr static std::size_t addrs = 0x6e14d88;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -144,7 +144,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::UnityEngine::Timeline::ObjectId, ::UnityEngine::Timeline::ObjectId)>(&::UnityEngine::Timeline::ObjectId::op_LessThan)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6e2db78;
+  constexpr static std::size_t addrs = 0x6e14df0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -158,7 +158,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::UnityEngine::Timeline::ObjectId, ::UnityEngine::Timeline::ObjectId)>(&::UnityEngine::Timeline::ObjectId::op_GreaterThan)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6e2db84;
+  constexpr static std::size_t addrs = 0x6e14dfc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -172,7 +172,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::UnityEngine::Timeline::ObjectId, ::UnityEngine::Timeline::ObjectId)>(&::UnityEngine::Timeline::ObjectId::op_LessThanOrEqual)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6e2db90;
+  constexpr static std::size_t addrs = 0x6e14e08;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -186,7 +186,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::UnityEngine::Timeline::ObjectId, ::UnityEngine::Timeline::ObjectId)>(&::UnityEngine::Timeline::ObjectId::op_GreaterThanOrEqual)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x6e2db9c;
+  constexpr static std::size_t addrs = 0x6e14e14;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -200,7 +200,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Timeline::ObjectId::*)()>(&::UnityEngine::Timeline::ObjectId::GetHashCode)> {
   constexpr static std::size_t size = 0x68;
-  constexpr static std::size_t addrs = 0x6e2dba8;
+  constexpr static std::size_t addrs = 0x6e14e20;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

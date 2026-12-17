@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Bson/BsonBinary.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/Bson/zzzz__BsonBinaryType_def.hpp"
 #include "Newtonsoft/Json/Bson/zzzz__BsonValue_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BsonBinary)
 namespace Newtonsoft::Json::Bson {
@@ -39,15 +39,15 @@ public:
 
   constexpr void __cordl_internal_set__BinaryType_k__BackingField(::Newtonsoft::Json::Bson::BsonBinaryType value);
 
-  /// @brief Method .ctor, addr 0x6205144, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61ec3b0, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> value, ::Newtonsoft::Json::Bson::BsonBinaryType binaryType);
 
   /// [CompilerGenerated]
-  /// @brief Method get_BinaryType, addr 0x6205134, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BinaryType, addr 0x61ec3a0, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Bson::BsonBinaryType get_BinaryType();
 
   /// [CompilerGenerated]
-  /// @brief Method set_BinaryType, addr 0x620513c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_BinaryType, addr 0x61ec3a8, size 0x8, virtual false, abstract: false, final false
   inline void set_BinaryType(::Newtonsoft::Json::Bson::BsonBinaryType value);
 
 protected:
@@ -65,7 +65,7 @@ public:
   BsonBinary(BsonBinary const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13949 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13947 };
 
   /// [CompilerGenerated]
   /// @brief Field <BinaryType>k__BackingField, offset: 0x29, size: 0x1, def value: None

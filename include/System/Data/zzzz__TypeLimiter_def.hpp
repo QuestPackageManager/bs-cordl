@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Data/TypeLimiter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -76,10 +76,10 @@ public:
 
   static inline ::System::Data::Scope_TypeLimiter___c* New_ctor();
 
-  /// @brief Method <.ctor>b__3_0, addr 0x6474d9c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method <.ctor>b__3_0, addr 0x645c014, size 0x2c, virtual false, abstract: false, final false
   inline bool __ctor_b__3_0(::System::Type* type);
 
-  /// @brief Method .ctor, addr 0x6474d98, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x645c010, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Data::Scope_TypeLimiter___c* getStaticF___9();
@@ -105,7 +105,7 @@ public:
   Scope_TypeLimiter___c(Scope_TypeLimiter___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13995 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13993 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -134,13 +134,13 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Dispose, addr 0x6473fcc, size 0x120, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x645b244, size 0x120, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method IsAllowedType, addr 0x6473744, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method IsAllowedType, addr 0x645a9bc, size 0x184, virtual false, abstract: false, final false
   inline bool IsAllowedType(::System::Type* type);
 
-  /// @brief Method IsTypeUnconditionallyAllowed, addr 0x64740ec, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method IsTypeUnconditionallyAllowed, addr 0x645b364, size 0x1b4, virtual false, abstract: false, final false
   static inline bool IsTypeUnconditionallyAllowed(::System::Type* type);
 
   static inline ::System::Data::TypeLimiter_Scope* New_ctor(/* [Nullable(2)] */ ::System::Data::TypeLimiter_Scope* previousScope,
@@ -158,7 +158,7 @@ public:
 
   constexpr void __cordl_internal_set_m_previousScope(::System::Data::TypeLimiter_Scope* value);
 
-  /// @brief Method .ctor, addr 0x6473b84, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x645adfc, size 0x18c, virtual false, abstract: false, final false
   inline void _ctor(/* [Nullable(2)] */ ::System::Data::TypeLimiter_Scope* previousScope, ::System::Collections::Generic::IEnumerable_1<::System::Type*>* allowedTypes);
 
   static inline ::System::Collections::Generic::HashSet_1<::System::Type*>* getStaticF_s_allowedTypes();
@@ -183,7 +183,7 @@ public:
   TypeLimiter_Scope(TypeLimiter_Scope const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13996 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13994 };
 
   /// @brief Field m_allowedTypes, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::HashSet_1<::System::Type*>* ___m_allowedTypes;
@@ -221,13 +221,13 @@ public:
 
   static inline ::System::Data::TypeLimiter___c* New_ctor();
 
-  /// @brief Method <GetPreviouslyDeclaredDataTypes>b__10_0, addr 0x6474e20, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <GetPreviouslyDeclaredDataTypes>b__10_0, addr 0x645c098, size 0x14, virtual false, abstract: false, final false
   inline ::System::Type* _GetPreviouslyDeclaredDataTypes_b__10_0(::System::Data::DataColumn* column);
 
-  /// @brief Method <GetPreviouslyDeclaredDataTypes>b__11_0, addr 0x6474e34, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <GetPreviouslyDeclaredDataTypes>b__11_0, addr 0x645c0ac, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IEnumerable_1<::System::Type*>* _GetPreviouslyDeclaredDataTypes_b__11_0(::System::Data::DataTable* table);
 
-  /// @brief Method .ctor, addr 0x6474e1c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x645c094, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Data::TypeLimiter___c* getStaticF___9();
@@ -257,7 +257,7 @@ public:
   TypeLimiter___c(TypeLimiter___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13997 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13995 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -283,23 +283,23 @@ public:
   __declspec(property(get = getStaticF_s_activeScope, put = setStaticF_s_activeScope)) ::System::Data::TypeLimiter_Scope* s_activeScope;
 
   /// [NullableContext(2)]
-  /// @brief Method Capture, addr 0x64735f4, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method Capture, addr 0x645a86c, size 0x88, virtual false, abstract: false, final false
   static inline ::System::Data::TypeLimiter* Capture();
 
   /// [NullableContext(2)]
-  /// @brief Method EnsureTypeIsAllowed, addr 0x647367c, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method EnsureTypeIsAllowed, addr 0x645a8f4, size 0xc8, virtual false, abstract: false, final false
   static inline void EnsureTypeIsAllowed(::System::Type* type, ::System::Data::TypeLimiter* capturedLimiter);
 
-  /// @brief Method EnterRestrictedScope, addr 0x64738c8, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method EnterRestrictedScope, addr 0x645ab40, size 0x108, virtual false, abstract: false, final false
   static inline ::System::IDisposable* EnterRestrictedScope(::System::Data::DataSet* dataSet);
 
-  /// @brief Method EnterRestrictedScope, addr 0x6473d10, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method EnterRestrictedScope, addr 0x645af88, size 0x108, virtual false, abstract: false, final false
   static inline ::System::IDisposable* EnterRestrictedScope(::System::Data::DataTable* dataTable);
 
-  /// @brief Method GetPreviouslyDeclaredDataTypes, addr 0x64739d0, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method GetPreviouslyDeclaredDataTypes, addr 0x645ac48, size 0x1b4, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::IEnumerable_1<::System::Type*>* GetPreviouslyDeclaredDataTypes(::System::Data::DataSet* dataSet);
 
-  /// @brief Method GetPreviouslyDeclaredDataTypes, addr 0x6473e18, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method GetPreviouslyDeclaredDataTypes, addr 0x645b090, size 0x1b4, virtual false, abstract: false, final false
   static inline ::System::Collections::Generic::IEnumerable_1<::System::Type*>* GetPreviouslyDeclaredDataTypes(::System::Data::DataTable* dataTable);
 
   static inline ::System::Data::TypeLimiter* New_ctor(::System::Data::TypeLimiter_Scope* scope);
@@ -310,12 +310,12 @@ public:
 
   constexpr void __cordl_internal_set_m_instanceScope(::System::Data::TypeLimiter_Scope* value);
 
-  /// @brief Method .ctor, addr 0x6473560, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x645a7d8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Data::TypeLimiter_Scope* scope);
 
   static inline ::System::Data::TypeLimiter_Scope* getStaticF_s_activeScope();
 
-  /// @brief Method get_IsTypeLimitingDisabled, addr 0x6473568, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method get_IsTypeLimitingDisabled, addr 0x645a7e0, size 0x8c, virtual false, abstract: false, final false
   static inline bool get_IsTypeLimitingDisabled();
 
   static inline void setStaticF_s_activeScope(::System::Data::TypeLimiter_Scope* value);
@@ -335,7 +335,7 @@ public:
   TypeLimiter(TypeLimiter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13998 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13996 };
 
   /// @brief Field m_instanceScope, offset: 0x10, size: 0x8, def value: None
   ::System::Data::TypeLimiter_Scope* ___m_instanceScope;

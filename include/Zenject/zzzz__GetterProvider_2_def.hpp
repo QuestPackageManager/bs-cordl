@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Zenject/GetterProvider_2.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -145,7 +145,7 @@ public:
   GetterProvider_2(GetterProvider_2 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15570 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15568 };
 
   /// @brief Field _container, offset: 0x10, size: 0x8, def value: None
   ::Zenject::DiContainer* ____container;

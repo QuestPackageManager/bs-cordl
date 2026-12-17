@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/X509/Store/X509AttrCertStoreSelector.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X509AttrCertStoreSelector)
 namespace Org::BouncyCastle::Asn1::X509 {
@@ -95,41 +95,41 @@ public:
   /// @brief Convert operator to "::System::ICloneable"
   constexpr operator ::System::ICloneable*() noexcept;
 
-  /// @brief Method AddTargetGroup, addr 0x38f14d8, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method AddTargetGroup, addr 0x38dbcf0, size 0xb4, virtual false, abstract: false, final false
   inline void AddTargetGroup(::Org::BouncyCastle::Asn1::X509::GeneralName* group);
 
-  /// @brief Method AddTargetGroup, addr 0x38f158c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method AddTargetGroup, addr 0x38dbda4, size 0x2c, virtual false, abstract: false, final false
   inline void AddTargetGroup(::ArrayW<uint8_t> name);
 
-  /// @brief Method AddTargetName, addr 0x38f0fb4, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method AddTargetName, addr 0x38db7cc, size 0x2c, virtual false, abstract: false, final false
   inline void AddTargetName(::ArrayW<uint8_t> name);
 
-  /// @brief Method AddTargetName, addr 0x38f0f00, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method AddTargetName, addr 0x38db718, size 0xb4, virtual false, abstract: false, final false
   inline void AddTargetName(::Org::BouncyCastle::Asn1::X509::GeneralName* name);
 
-  /// @brief Method Clone, addr 0x38f0e44, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method Clone, addr 0x38db65c, size 0x5c, virtual true, abstract: false, final true
   inline ::System::Object* Clone();
 
-  /// @brief Method ExtractGeneralNames, addr 0x38f0ff8, size 0x47c, virtual false, abstract: false, final false
+  /// @brief Method ExtractGeneralNames, addr 0x38db810, size 0x47c, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Utilities::Collections::ISet* ExtractGeneralNames(::System::Collections::IEnumerable* names);
 
-  /// @brief Method GetTargetGroups, addr 0x38f15d0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method GetTargetGroups, addr 0x38dbde8, size 0x64, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerable* GetTargetGroups();
 
-  /// @brief Method GetTargetNames, addr 0x38f1474, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method GetTargetNames, addr 0x38dbc8c, size 0x64, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerable* GetTargetNames();
 
-  /// @brief Method Match, addr 0x38f0628, size 0x81c, virtual true, abstract: false, final true
+  /// @brief Method Match, addr 0x38dae40, size 0x81c, virtual true, abstract: false, final true
   inline bool Match(::System::Object* obj);
 
   static inline ::Org::BouncyCastle::X509::Store::X509AttrCertStoreSelector* New_ctor();
 
   static inline ::Org::BouncyCastle::X509::Store::X509AttrCertStoreSelector* New_ctor(::Org::BouncyCastle::X509::Store::X509AttrCertStoreSelector* o);
 
-  /// @brief Method SetTargetGroups, addr 0x38f15b8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method SetTargetGroups, addr 0x38dbdd0, size 0x18, virtual false, abstract: false, final false
   inline void SetTargetGroups(::System::Collections::IEnumerable* names);
 
-  /// @brief Method SetTargetNames, addr 0x38f0fe0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method SetTargetNames, addr 0x38db7f8, size 0x18, virtual false, abstract: false, final false
   inline void SetTargetNames(::System::Collections::IEnumerable* names);
 
   constexpr ::Org::BouncyCastle::X509::IX509AttributeCertificate* const& __cordl_internal_get_attributeCert() const;
@@ -174,28 +174,28 @@ public:
 
   constexpr void __cordl_internal_set_targetNames(::Org::BouncyCastle::Utilities::Collections::ISet* value);
 
-  /// @brief Method .ctor, addr 0x38f04d4, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38dacec, size 0x74, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x38f0548, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38dad60, size 0xe0, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::X509::Store::X509AttrCertStoreSelector* o);
 
-  /// @brief Method get_AttribueCertificateValid, addr 0x38f0eb0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AttribueCertificateValid, addr 0x38db6c8, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Utilities::Date::DateTimeObject* get_AttribueCertificateValid();
 
-  /// @brief Method get_AttributeCert, addr 0x38f0ea0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AttributeCert, addr 0x38db6b8, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::IX509AttributeCertificate* get_AttributeCert();
 
-  /// @brief Method get_AttributeCertificateValid, addr 0x38f0ec0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AttributeCertificateValid, addr 0x38db6d8, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Utilities::Date::DateTimeObject* get_AttributeCertificateValid();
 
-  /// @brief Method get_Holder, addr 0x38f0ed0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Holder, addr 0x38db6e8, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::AttributeCertificateHolder* get_Holder();
 
-  /// @brief Method get_Issuer, addr 0x38f0ee0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Issuer, addr 0x38db6f8, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::X509::AttributeCertificateIssuer* get_Issuer();
 
-  /// @brief Method get_SerialNumber, addr 0x38f0ef0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SerialNumber, addr 0x38db708, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* get_SerialNumber();
 
   /// @brief Convert to "::Org::BouncyCastle::X509::Store::IX509Selector"
@@ -204,22 +204,22 @@ public:
   /// @brief Convert to "::System::ICloneable"
   constexpr ::System::ICloneable* i___System__ICloneable() noexcept;
 
-  /// @brief Method set_AttribueCertificateValid, addr 0x38f0eb8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_AttribueCertificateValid, addr 0x38db6d0, size 0x8, virtual false, abstract: false, final false
   inline void set_AttribueCertificateValid(::Org::BouncyCastle::Utilities::Date::DateTimeObject* value);
 
-  /// @brief Method set_AttributeCert, addr 0x38f0ea8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_AttributeCert, addr 0x38db6c0, size 0x8, virtual false, abstract: false, final false
   inline void set_AttributeCert(::Org::BouncyCastle::X509::IX509AttributeCertificate* value);
 
-  /// @brief Method set_AttributeCertificateValid, addr 0x38f0ec8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_AttributeCertificateValid, addr 0x38db6e0, size 0x8, virtual false, abstract: false, final false
   inline void set_AttributeCertificateValid(::Org::BouncyCastle::Utilities::Date::DateTimeObject* value);
 
-  /// @brief Method set_Holder, addr 0x38f0ed8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Holder, addr 0x38db6f0, size 0x8, virtual false, abstract: false, final false
   inline void set_Holder(::Org::BouncyCastle::X509::AttributeCertificateHolder* value);
 
-  /// @brief Method set_Issuer, addr 0x38f0ee8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Issuer, addr 0x38db700, size 0x8, virtual false, abstract: false, final false
   inline void set_Issuer(::Org::BouncyCastle::X509::AttributeCertificateIssuer* value);
 
-  /// @brief Method set_SerialNumber, addr 0x38f0ef8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_SerialNumber, addr 0x38db710, size 0x8, virtual false, abstract: false, final false
   inline void set_SerialNumber(::Org::BouncyCastle::Math::BigInteger* value);
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/Formatters/Binary/BinaryFormatter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Serialization/Formatters/zzzz__FormatterAssemblyStyle_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "System/Runtime/Serialization/Formatters/zzzz__TypeFilterLevel_def.hpp"
 #include "System/Runtime/Serialization/zzzz__StreamingContext_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(BinaryFormatter)
 namespace System::Collections::Generic {
 template <typename TKey, typename TValue> class Dictionary_2;
@@ -91,16 +91,16 @@ public:
       get = getStaticF_typeNameCache,
       put = setStaticF_typeNameCache)) ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Runtime::Serialization::Formatters::Binary::TypeInformation*>* typeNameCache;
 
-  /// @brief Method Deserialize, addr 0x5fb09a0, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method Deserialize, addr 0x5f97c0c, size 0xc, virtual true, abstract: false, final true
   inline ::System::Object* Deserialize(::System::IO::Stream* serializationStream);
 
-  /// @brief Method Deserialize, addr 0x5fb09ac, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method Deserialize, addr 0x5f97c18, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* Deserialize(::System::IO::Stream* serializationStream, ::System::Runtime::Remoting::Messaging::HeaderHandler* handler);
 
-  /// @brief Method Deserialize, addr 0x5fb09b4, size 0x22c, virtual false, abstract: false, final false
+  /// @brief Method Deserialize, addr 0x5f97c20, size 0x22c, virtual false, abstract: false, final false
   inline ::System::Object* Deserialize(::System::IO::Stream* serializationStream, ::System::Runtime::Remoting::Messaging::HeaderHandler* handler, bool fCheck);
 
-  /// @brief Method GetTypeInformation, addr 0x5fb0e74, size 0x264, virtual false, abstract: false, final false
+  /// @brief Method GetTypeInformation, addr 0x5f980e0, size 0x264, virtual false, abstract: false, final false
   static inline ::System::Runtime::Serialization::Formatters::Binary::TypeInformation* GetTypeInformation(::System::Type* type);
 
   static inline ::System::Runtime::Serialization::Formatters::Binary::BinaryFormatter* New_ctor();
@@ -108,13 +108,13 @@ public:
   static inline ::System::Runtime::Serialization::Formatters::Binary::BinaryFormatter* New_ctor(::System::Runtime::Serialization::ISurrogateSelector* selector,
                                                                                                 ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method Serialize, addr 0x5fb0be0, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method Serialize, addr 0x5f97e4c, size 0xc, virtual true, abstract: false, final true
   inline void Serialize(::System::IO::Stream* serializationStream, ::System::Object* graph);
 
-  /// @brief Method Serialize, addr 0x5fb0bec, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method Serialize, addr 0x5f97e58, size 0x8, virtual true, abstract: false, final true
   inline void Serialize(::System::IO::Stream* serializationStream, ::System::Object* graph, ::ArrayW<::System::Runtime::Remoting::Messaging::Header*> headers);
 
-  /// @brief Method Serialize, addr 0x5fb0bf4, size 0x1d8, virtual false, abstract: false, final false
+  /// @brief Method Serialize, addr 0x5f97e60, size 0x1d8, virtual false, abstract: false, final false
   inline void Serialize(::System::IO::Stream* serializationStream, ::System::Object* graph, ::ArrayW<::System::Runtime::Remoting::Messaging::Header*> headers, bool fCheck);
 
   constexpr ::System::Runtime::Serialization::Formatters::FormatterAssemblyStyle const& __cordl_internal_get_m_assemblyFormat() const;
@@ -159,23 +159,23 @@ public:
 
   constexpr void __cordl_internal_set_m_typeFormat(::System::Runtime::Serialization::Formatters::FormatterTypeStyle value);
 
-  /// @brief Method .ctor, addr 0x5fb095c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f97bc8, size 0x28, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5fb0984, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f97bf0, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::ISurrogateSelector* selector, ::System::Runtime::Serialization::StreamingContext context);
 
   static inline ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Runtime::Serialization::Formatters::Binary::TypeInformation*>* getStaticF_typeNameCache();
 
   static inline void setStaticF_typeNameCache(::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Runtime::Serialization::Formatters::Binary::TypeInformation*>* value);
 
-  /// @brief Method set_AssemblyFormat, addr 0x5fb0944, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_AssemblyFormat, addr 0x5f97bb0, size 0x8, virtual false, abstract: false, final false
   inline void set_AssemblyFormat(::System::Runtime::Serialization::Formatters::FormatterAssemblyStyle value);
 
-  /// @brief Method set_Binder, addr 0x5fb0954, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method set_Binder, addr 0x5f97bc0, size 0x8, virtual true, abstract: false, final true
   inline void set_Binder(::System::Runtime::Serialization::SerializationBinder* value);
 
-  /// @brief Method set_SurrogateSelector, addr 0x5fb094c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method set_SurrogateSelector, addr 0x5f97bb8, size 0x8, virtual true, abstract: false, final true
   inline void set_SurrogateSelector(::System::Runtime::Serialization::ISurrogateSelector* value);
 
 protected:

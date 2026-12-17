@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/XR/XRController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/zzzz__TrackedDevice_def.hpp"
@@ -20,18 +20,18 @@ namespace UnityEngine::InputSystem::XR {
 class CORDL_TYPE XRController : public ::UnityEngine::InputSystem::TrackedDevice {
 public:
   // Declarations
-  /// @brief Method FinishSetup, addr 0x69f11c0, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method FinishSetup, addr 0x69d8438, size 0xfc, virtual true, abstract: false, final false
   inline void FinishSetup();
 
   static inline ::UnityEngine::InputSystem::XR::XRController* New_ctor();
 
-  /// @brief Method .ctor, addr 0x69f1308, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69d8580, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_leftHand, addr 0x69f1068, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method get_leftHand, addr 0x69d82e0, size 0xac, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::XR::XRController* get_leftHand();
 
-  /// @brief Method get_rightHand, addr 0x69f1114, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method get_rightHand, addr 0x69d838c, size 0xac, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::XR::XRController* get_rightHand();
 
 protected:
@@ -49,7 +49,7 @@ public:
   XRController(XRController const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10782 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10780 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

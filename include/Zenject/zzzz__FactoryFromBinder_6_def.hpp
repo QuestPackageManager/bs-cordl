@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Zenject/FactoryFromBinder_6.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Zenject/zzzz__FactoryFromBinderBase_def.hpp"
 #include "Zenject/zzzz__IFactory_6_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(FactoryFromBinder_6)
 namespace System {
 template <typename T> class Action_1;
@@ -122,7 +122,7 @@ public:
   FactoryFromBinder_6___c__2_1(FactoryFromBinder_6___c__2_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15149 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15147 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -177,7 +177,7 @@ public:
   FactoryFromBinder_6___c__DisplayClass1_0(FactoryFromBinder_6___c__DisplayClass1_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15150 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15148 };
 
   /// @brief Field method, offset: 0x10, size: 0x8, def value: None
   ::System::Func_7<::Zenject::DiContainer*, TParam1, TParam2, TParam3, TParam4, TParam5, TContract>* ___method;
@@ -235,7 +235,7 @@ public:
   FactoryFromBinder_6(FactoryFromBinder_6 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15151 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15149 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

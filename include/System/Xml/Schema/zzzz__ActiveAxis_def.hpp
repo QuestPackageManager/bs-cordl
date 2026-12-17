@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/ActiveAxis.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ActiveAxis)
 namespace System::Collections {
@@ -41,18 +41,18 @@ public:
   /// @brief Field _isActive, offset 0x14, size 0x1
   __declspec(property(get = __cordl_internal_get__isActive, put = __cordl_internal_set__isActive)) bool _isActive;
 
-  /// @brief Method EndElement, addr 0x677c914, size 0x114, virtual true, abstract: false, final false
+  /// @brief Method EndElement, addr 0x6763b8c, size 0x114, virtual true, abstract: false, final false
   inline bool EndElement(::StringW localname, ::StringW URN);
 
-  /// @brief Method MoveToAttribute, addr 0x677ca28, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method MoveToAttribute, addr 0x6763ca0, size 0x110, virtual false, abstract: false, final false
   inline bool MoveToAttribute(::StringW localname, ::StringW URN);
 
-  /// @brief Method MoveToStartElement, addr 0x677c7d0, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method MoveToStartElement, addr 0x6763a48, size 0x144, virtual false, abstract: false, final false
   inline bool MoveToStartElement(::StringW localname, ::StringW URN);
 
   static inline ::System::Xml::Schema::ActiveAxis* New_ctor(::System::Xml::Schema::Asttree* axisTree);
 
-  /// @brief Method Reactivate, addr 0x677c618, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Reactivate, addr 0x6763890, size 0x14, virtual false, abstract: false, final false
   inline void Reactivate();
 
   constexpr ::System::Collections::ArrayList* const& __cordl_internal_get__axisStack() const;
@@ -79,10 +79,10 @@ public:
 
   constexpr void __cordl_internal_set__isActive(bool value);
 
-  /// @brief Method .ctor, addr 0x677c62c, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67638a4, size 0x1a4, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Schema::Asttree* axisTree);
 
-  /// @brief Method get_CurrentDepth, addr 0x677c610, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CurrentDepth, addr 0x6763888, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_CurrentDepth();
 
 protected:
@@ -100,7 +100,7 @@ public:
   ActiveAxis(ActiveAxis const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11539 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11537 };
 
   /// @brief Field _currentDepth, offset: 0x10, size: 0x4, def value: None
   int32_t ____currentDepth;

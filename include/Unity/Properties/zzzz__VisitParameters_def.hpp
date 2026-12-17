@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Properties/VisitParameters.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Properties/zzzz__VisitExceptionKind_def.hpp"
@@ -27,7 +27,7 @@ public:
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_IgnoreExceptions, addr 0x7047bb4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IgnoreExceptions, addr 0x702ee38, size 0x8, virtual false, abstract: false, final false
   inline ::Unity::Properties::VisitExceptionKind get_IgnoreExceptions();
 
   // Ctor Parameters []
@@ -38,7 +38,7 @@ public:
   constexpr VisitParameters(::Unity::Properties::VisitExceptionKind _IgnoreExceptions_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20749 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20747 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };

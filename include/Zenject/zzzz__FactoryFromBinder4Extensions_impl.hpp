@@ -317,8 +317,8 @@ inline ::Zenject::ArgConditionCopyNonLazyBinder* Zenject::FactoryFromBinder4Exte
                                          { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>(), ::i2c::class_of<TContract>() },
                                          { ::i2c::type_of<::Zenject::FactoryFromBinder_5<TParam1, TParam2, TParam3, TParam4, TContract>*>(),
                                            ::i2c::type_of<::System::Action_1<::Zenject::ConcreteBinderGeneric_1<::Zenject::IFactory_5<TParam1, TParam2, TParam3, TParam4, TContract>*>*>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(),
-                                                                                                                     ::i2c::class_of<TParam4>(), ::i2c::class_of<TContract>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>(), ::i2c::class_of<TContract>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::ArgConditionCopyNonLazyBinder*>(nullptr, ___internal_method, fromBinder, factoryBindGenerator);
 }
 template <typename TParam1, typename TParam2, typename TParam3, typename TParam4, typename TContract>
@@ -330,8 +330,8 @@ Zenject::FactoryFromBinder4Extensions::FromPoolableMemoryPool(::Zenject::Factory
                                               { "FromPoolableMemoryPool",
                                                 { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>(), ::i2c::class_of<TContract>() },
                                                 { ::i2c::type_of<::Zenject::FactoryFromBinder_5<TParam1, TParam2, TParam3, TParam4, TContract>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(),
-                                                                                                                     ::i2c::class_of<TParam4>(), ::i2c::class_of<TContract>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>(), ::i2c::class_of<TContract>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::ArgConditionCopyNonLazyBinder*>(nullptr, ___internal_method, fromBinder);
 }
 template <typename TParam1, typename TParam2, typename TParam3, typename TParam4, typename TContract>
@@ -345,8 +345,8 @@ Zenject::FactoryFromBinder4Extensions::FromPoolableMemoryPool(::Zenject::Factory
                                                 { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>(), ::i2c::class_of<TContract>() },
                                                 { ::i2c::type_of<::Zenject::FactoryFromBinder_5<TParam1, TParam2, TParam3, TParam4, TContract>*>(),
                                                   ::i2c::type_of<::System::Action_1<::Zenject::MemoryPoolInitialSizeMaxSizeBinder_1<TContract>*>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(),
-                                                                                                                     ::i2c::class_of<TParam4>(), ::i2c::class_of<TContract>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>(), ::i2c::class_of<TContract>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::ArgConditionCopyNonLazyBinder*>(nullptr, ___internal_method, fromBinder, poolBindGenerator);
 }
 template <typename TParam1, typename TParam2, typename TParam3, typename TParam4, typename TContract>
@@ -359,8 +359,8 @@ Zenject::FactoryFromBinder4Extensions::FromMonoPoolableMemoryPool(::Zenject::Fac
                                               { "FromMonoPoolableMemoryPool",
                                                 { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>(), ::i2c::class_of<TContract>() },
                                                 { ::i2c::type_of<::Zenject::FactoryFromBinder_5<TParam1, TParam2, TParam3, TParam4, TContract>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(),
-                                                                                                                     ::i2c::class_of<TParam4>(), ::i2c::class_of<TContract>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>(), ::i2c::class_of<TContract>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::ArgConditionCopyNonLazyBinder*>(nullptr, ___internal_method, fromBinder);
 }
 template <typename TParam1, typename TParam2, typename TParam3, typename TParam4, typename TContract>
@@ -375,8 +375,8 @@ Zenject::FactoryFromBinder4Extensions::FromMonoPoolableMemoryPool(::Zenject::Fac
                                                 { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>(), ::i2c::class_of<TContract>() },
                                                 { ::i2c::type_of<::Zenject::FactoryFromBinder_5<TParam1, TParam2, TParam3, TParam4, TContract>*>(),
                                                   ::i2c::type_of<::System::Action_1<::Zenject::MemoryPoolInitialSizeMaxSizeBinder_1<TContract>*>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(),
-                                                                                                                     ::i2c::class_of<TParam4>(), ::i2c::class_of<TContract>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>(), ::i2c::class_of<TContract>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::ArgConditionCopyNonLazyBinder*>(nullptr, ___internal_method, fromBinder, poolBindGenerator);
 }
 template <typename TParam1, typename TParam2, typename TParam3, typename TParam4, typename TContract, typename TMemoryPool>
@@ -391,8 +391,8 @@ Zenject::FactoryFromBinder4Extensions::FromPoolableMemoryPool(::Zenject::Factory
                                                                                            ::i2c::class_of<TParam4>(), ::i2c::class_of<TContract>(), ::i2c::class_of<TMemoryPool>() },
                                                                                          { ::i2c::type_of<::Zenject::FactoryFromBinder_5<TParam1, TParam2, TParam3, TParam4, TContract>*>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>(),
-                                                                                       ::i2c::class_of<TContract>(), ::i2c::class_of<TMemoryPool>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>(),
+                                                                                      ::i2c::class_of<TContract>(), ::i2c::class_of<TMemoryPool>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::ArgConditionCopyNonLazyBinder*>(nullptr, ___internal_method, fromBinder);
 }
 template <typename TParam1, typename TParam2, typename TParam3, typename TParam4, typename TContract, typename TMemoryPool>
@@ -409,8 +409,8 @@ Zenject::FactoryFromBinder4Extensions::FromPoolableMemoryPool(::Zenject::Factory
                                                                                          { ::i2c::type_of<::Zenject::FactoryFromBinder_5<TParam1, TParam2, TParam3, TParam4, TContract>*>(),
                                                                                            ::i2c::type_of<::System::Action_1<::Zenject::MemoryPoolInitialSizeMaxSizeBinder_1<TContract>*>*>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>(),
-                                                                                       ::i2c::class_of<TContract>(), ::i2c::class_of<TMemoryPool>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>(),
+                                                                                      ::i2c::class_of<TContract>(), ::i2c::class_of<TMemoryPool>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::ArgConditionCopyNonLazyBinder*>(nullptr, ___internal_method, fromBinder, poolBindGenerator);
 }
 // Ctor Parameters []

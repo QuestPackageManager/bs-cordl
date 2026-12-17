@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Processors/StickDeadzoneProcessor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/zzzz__InputProcessor_1_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(StickDeadzoneProcessor)
 namespace UnityEngine::InputSystem {
@@ -38,15 +38,15 @@ public:
 
   __declspec(property(get = get_minOrDefault)) float_t minOrDefault;
 
-  /// @brief Method GetDeadZoneAdjustedValue, addr 0x6a29284, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method GetDeadZoneAdjustedValue, addr 0x6a104fc, size 0x70, virtual false, abstract: false, final false
   inline float_t GetDeadZoneAdjustedValue(float_t value);
 
   static inline ::UnityEngine::InputSystem::Processors::StickDeadzoneProcessor* New_ctor();
 
-  /// @brief Method Process, addr 0x6a291ac, size 0xd8, virtual true, abstract: false, final false
+  /// @brief Method Process, addr 0x6a10424, size 0xd8, virtual true, abstract: false, final false
   inline ::UnityEngine::Vector2 Process(::UnityEngine::Vector2 value, ::UnityEngine::InputSystem::InputControl* control);
 
-  /// @brief Method ToString, addr 0x6a292f4, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6a1056c, size 0xbc, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr float_t const& __cordl_internal_get_max() const;
@@ -61,13 +61,13 @@ public:
 
   constexpr void __cordl_internal_set_min(float_t value);
 
-  /// @brief Method .ctor, addr 0x6a293b0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a10628, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_maxOrDefault, addr 0x6a29138, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method get_maxOrDefault, addr 0x6a103b0, size 0x74, virtual false, abstract: false, final false
   inline float_t get_maxOrDefault();
 
-  /// @brief Method get_minOrDefault, addr 0x6a290c4, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method get_minOrDefault, addr 0x6a1033c, size 0x74, virtual false, abstract: false, final false
   inline float_t get_minOrDefault();
 
 protected:
@@ -85,7 +85,7 @@ public:
   StickDeadzoneProcessor(StickDeadzoneProcessor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11059 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11057 };
 
   /// @brief Field min, offset: 0x10, size: 0x4, def value: None
   float_t ___min;

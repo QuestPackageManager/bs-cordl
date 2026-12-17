@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIRRepaintUpdater.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Profiling/zzzz__ProfilerMarker_def.hpp"
 #include "UnityEngine/UIElements/zzzz__BaseVisualTreeUpdater_def.hpp"
 #include "UnityEngine/UIElements/zzzz__TextureSlotCount_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(UIRRepaintUpdater)
 namespace System::Collections::Generic {
@@ -97,58 +97,58 @@ public:
   /// @brief Convert operator to "::UnityEngine::UIElements::IPanelRenderer"
   constexpr operator ::UnityEngine::UIElements::IPanelRenderer*() noexcept;
 
-  /// @brief Method AttachToPanel, addr 0x72b4c24, size 0x2e4, virtual false, abstract: false, final false
+  /// @brief Method AttachToPanel, addr 0x729bea8, size 0x2e4, virtual false, abstract: false, final false
   inline void AttachToPanel();
 
-  /// @brief Method CreateRenderChain, addr 0x72b45c8, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method CreateRenderChain, addr 0x729b84c, size 0x64, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::RenderTreeManager* CreateRenderChain();
 
-  /// @brief Method DestroyRenderChain, addr 0x72b4238, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method DestroyRenderChain, addr 0x729b4bc, size 0x50, virtual false, abstract: false, final false
   inline void DestroyRenderChain();
 
-  /// @brief Method DetachFromPanel, addr 0x72b496c, size 0x2b8, virtual false, abstract: false, final false
+  /// @brief Method DetachFromPanel, addr 0x729bbf0, size 0x2b8, virtual false, abstract: false, final false
   inline void DetachFromPanel();
 
-  /// @brief Method Dispose, addr 0x72b4fdc, size 0x30, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x729c260, size 0x30, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method InitRenderChain, addr 0x72b4488, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method InitRenderChain, addr 0x729b70c, size 0xb4, virtual false, abstract: false, final false
   inline void InitRenderChain();
 
   static inline ::UnityEngine::UIElements::UIRRepaintUpdater* New_ctor();
 
-  /// @brief Method OnGraphicsResourcesRecreate, addr 0x72b4740, size 0x214, virtual false, abstract: false, final false
+  /// @brief Method OnGraphicsResourcesRecreate, addr 0x729b9c4, size 0x214, virtual false, abstract: false, final false
   static inline void OnGraphicsResourcesRecreate(bool recreate);
 
-  /// @brief Method OnPanelAtlasChanged, addr 0x72b4f8c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnPanelAtlasChanged, addr 0x729c210, size 0x4, virtual false, abstract: false, final false
   inline void OnPanelAtlasChanged();
 
-  /// @brief Method OnPanelChanged, addr 0x72b4954, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method OnPanelChanged, addr 0x729bbd8, size 0x18, virtual false, abstract: false, final false
   inline void OnPanelChanged(::UnityEngine::UIElements::BaseVisualElementPanel* obj);
 
-  /// @brief Method OnPanelDrawsInCamerasChanged, addr 0x72b4f90, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnPanelDrawsInCamerasChanged, addr 0x729c214, size 0x4, virtual false, abstract: false, final false
   inline void OnPanelDrawsInCamerasChanged();
 
-  /// @brief Method OnPanelHierarchyChanged, addr 0x72b4f94, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method OnPanelHierarchyChanged, addr 0x729c218, size 0x38, virtual false, abstract: false, final false
   inline void OnPanelHierarchyChanged(::UnityEngine::UIElements::VisualElement* ve, ::UnityEngine::UIElements::HierarchyChangeType changeType,
                                       ::System::Collections::Generic::IReadOnlyList_1<::UnityEngine::UIElements::VisualElement*>* additionalContext);
 
-  /// @brief Method OnPanelIsFlatChanged, addr 0x72b4f88, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnPanelIsFlatChanged, addr 0x729c20c, size 0x4, virtual false, abstract: false, final false
   inline void OnPanelIsFlatChanged();
 
-  /// @brief Method OnVersionChanged, addr 0x72b42c8, size 0x15c, virtual true, abstract: false, final false
+  /// @brief Method OnVersionChanged, addr 0x729b54c, size 0x15c, virtual true, abstract: false, final false
   inline void OnVersionChanged(::UnityEngine::UIElements::VisualElement* ve, ::UnityEngine::UIElements::VersionChangeType versionChangeType);
 
-  /// @brief Method Render, addr 0x72b453c, size 0x8c, virtual true, abstract: false, final true
+  /// @brief Method Render, addr 0x729b7c0, size 0x8c, virtual true, abstract: false, final true
   inline void Render();
 
-  /// @brief Method Reset, addr 0x72b4f08, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Reset, addr 0x729c18c, size 0x4, virtual true, abstract: false, final true
   inline void Reset();
 
-  /// @brief Method ResetAllElementsDataRecursive, addr 0x72b4f0c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method ResetAllElementsDataRecursive, addr 0x729c190, size 0x7c, virtual false, abstract: false, final false
   inline void ResetAllElementsDataRecursive(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method Update, addr 0x72b4424, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method Update, addr 0x729b6a8, size 0x64, virtual true, abstract: false, final false
   inline void Update();
 
   constexpr bool const& __cordl_internal_get__breakBatches_k__BackingField() const;
@@ -199,7 +199,7 @@ public:
 
   constexpr void __cordl_internal_set_renderTreeManager(::UnityEngine::UIElements::UIR::RenderTreeManager* value);
 
-  /// @brief Method .ctor, addr 0x72b412c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x729b3b0, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::StringW getStaticF_s_Description();
@@ -207,27 +207,27 @@ public:
   static inline ::Unity::Profiling::ProfilerMarker getStaticF_s_ProfilerMarker();
 
   /// [CompilerGenerated]
-  /// @brief Method get_breakBatches, addr 0x72b42c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_breakBatches, addr 0x729b544, size 0x8, virtual false, abstract: false, final false
   inline bool get_breakBatches();
 
   /// [CompilerGenerated]
-  /// @brief Method get_disposed, addr 0x72b4fcc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_disposed, addr 0x729c250, size 0x8, virtual false, abstract: false, final false
   inline bool get_disposed();
 
   /// [CompilerGenerated]
-  /// @brief Method get_drawStats, addr 0x72b42b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_drawStats, addr 0x729b53c, size 0x8, virtual false, abstract: false, final false
   inline bool get_drawStats();
 
-  /// @brief Method get_forceGammaRendering, addr 0x72b4214, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_forceGammaRendering, addr 0x729b498, size 0x8, virtual true, abstract: false, final true
   inline bool get_forceGammaRendering();
 
-  /// @brief Method get_profilerMarker, addr 0x72b41b8, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method get_profilerMarker, addr 0x729b43c, size 0x5c, virtual true, abstract: false, final false
   inline ::Unity::Profiling::ProfilerMarker get_profilerMarker();
 
-  /// @brief Method get_textureSlotCount, addr 0x72b42a8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_textureSlotCount, addr 0x729b52c, size 0x8, virtual true, abstract: false, final true
   inline ::UnityEngine::UIElements::TextureSlotCount get_textureSlotCount();
 
-  /// @brief Method get_vertexBudget, addr 0x72b4288, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_vertexBudget, addr 0x729b50c, size 0x8, virtual true, abstract: false, final true
   inline uint32_t get_vertexBudget();
 
   /// @brief Convert to "::UnityEngine::UIElements::IPanelRenderer"
@@ -238,16 +238,16 @@ public:
   static inline void setStaticF_s_ProfilerMarker(::Unity::Profiling::ProfilerMarker value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_disposed, addr 0x72b4fd4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_disposed, addr 0x729c258, size 0x8, virtual false, abstract: false, final false
   inline void set_disposed(bool value);
 
-  /// @brief Method set_forceGammaRendering, addr 0x72b421c, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method set_forceGammaRendering, addr 0x729b4a0, size 0x1c, virtual true, abstract: false, final true
   inline void set_forceGammaRendering(bool value);
 
-  /// @brief Method set_textureSlotCount, addr 0x72b42b0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method set_textureSlotCount, addr 0x729b534, size 0x8, virtual true, abstract: false, final true
   inline void set_textureSlotCount(::UnityEngine::UIElements::TextureSlotCount value);
 
-  /// @brief Method set_vertexBudget, addr 0x72b4290, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method set_vertexBudget, addr 0x729b514, size 0x18, virtual true, abstract: false, final true
   inline void set_vertexBudget(uint32_t value);
 
 protected:

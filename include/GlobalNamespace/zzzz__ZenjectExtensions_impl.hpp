@@ -46,7 +46,7 @@ inline T GlobalNamespace::ZenjectExtensions::InstantiatePrefabForComponentAt(::Z
                                                              { ::i2c::class_of<T>() },
                                                              { ::i2c::type_of<::Zenject::DiContainer*>(), ::i2c::type_of<::UnityEngine::Object*>(), ::i2c::type_of<::UnityEngine::Vector3>(),
                                                                ::i2c::type_of<::UnityEngine::Quaternion>(), ::i2c::type_of<::UnityEngine::Transform*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(nullptr, ___internal_method, container, prefab, position, rotation, parent);
 }
 // Ctor Parameters []

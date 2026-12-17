@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/TextCore/Text/TextHandleTemporaryCache.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -42,28 +42,28 @@ public:
   /// @brief Field syncRoot, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_syncRoot, put = __cordl_internal_set_syncRoot)) ::System::Object* syncRoot;
 
-  /// @brief Method AddTextInfoToCache, addr 0x70a241c, size 0x3b0, virtual false, abstract: false, final false
+  /// @brief Method AddTextInfoToCache, addr 0x70896a0, size 0x3b0, virtual false, abstract: false, final false
   inline void AddTextInfoToCache(::UnityEngine::TextCore::Text::TextHandle* textHandle, int32_t hashCode);
 
-  /// @brief Method ClearTemporaryCache, addr 0x70a22ac, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method ClearTemporaryCache, addr 0x7089530, size 0x134, virtual false, abstract: false, final false
   inline void ClearTemporaryCache();
 
   static inline ::UnityEngine::TextCore::Text::TextHandleTemporaryCache* New_ctor();
 
-  /// @brief Method RecycleTextInfoFromCache, addr 0x70a28f0, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method RecycleTextInfoFromCache, addr 0x7089b74, size 0x18c, virtual false, abstract: false, final false
   inline void RecycleTextInfoFromCache(::UnityEngine::TextCore::Text::TextHandle* textHandle);
 
-  /// @brief Method RefreshCaching, addr 0x70a27cc, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method RefreshCaching, addr 0x7089a50, size 0x124, virtual false, abstract: false, final false
   inline void RefreshCaching(::UnityEngine::TextCore::Text::TextHandle* textHandle);
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.UIElementsModule" })]
-  /// @brief Method RemoveFromCache, addr 0x70a2a7c, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method RemoveFromCache, addr 0x7089d00, size 0x17c, virtual false, abstract: false, final false
   inline void RemoveFromCache(::UnityEngine::TextCore::Text::TextHandle* handle);
 
-  /// @brief Method ResetEntryState, addr 0x70a23e0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method ResetEntryState, addr 0x7089664, size 0x3c, virtual false, abstract: false, final false
   inline void ResetEntryState(::UnityEngine::TextCore::Text::TextHandle* handle);
 
-  /// @brief Method UpdateCurrentFrame, addr 0x70a2bf8, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method UpdateCurrentFrame, addr 0x7089e7c, size 0x40, virtual false, abstract: false, final false
   inline void UpdateCurrentFrame();
 
   constexpr int32_t const& __cordl_internal_get_currentFrame() const;
@@ -84,7 +84,7 @@ public:
 
   constexpr void __cordl_internal_set_syncRoot(::System::Object* value);
 
-  /// @brief Method .ctor, addr 0x70a2c38, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7089ebc, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -102,7 +102,7 @@ public:
   TextHandleTemporaryCache(TextHandleTemporaryCache const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17912 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17910 };
 
   /// @brief Field s_MinFramesInCache offset 0xffffffff size 0x4
   static constexpr int32_t s_MinFramesInCache{ static_cast<int32_t>(0x2) };

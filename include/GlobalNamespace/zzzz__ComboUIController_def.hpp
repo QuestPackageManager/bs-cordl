@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ComboUIController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -45,27 +45,27 @@ public:
   /// @brief Field _fullComboLost, offset 0x3c, size 0x1
   __declspec(property(get = __cordl_internal_get__fullComboLost, put = __cordl_internal_set__fullComboLost)) bool _fullComboLost;
 
-  /// @brief Method HandleComboBreakingEventHappened, addr 0x5e024cc, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method HandleComboBreakingEventHappened, addr 0x5de963c, size 0x30, virtual false, abstract: false, final false
   inline void HandleComboBreakingEventHappened();
 
-  /// @brief Method HandleComboDidChange, addr 0x5e02488, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method HandleComboDidChange, addr 0x5de95f8, size 0x44, virtual false, abstract: false, final false
   inline void HandleComboDidChange(int32_t combo);
 
   static inline ::GlobalNamespace::ComboUIController* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5e02284, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5de93f4, size 0x4, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5e02280, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5de93f0, size 0x4, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method RegisterForEvents, addr 0x5e01f70, size 0x310, virtual false, abstract: false, final false
+  /// @brief Method RegisterForEvents, addr 0x5de90e0, size 0x310, virtual false, abstract: false, final false
   inline void RegisterForEvents();
 
-  /// @brief Method Start, addr 0x5e01ee0, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5de9050, size 0x90, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method UnregisterFromEvents, addr 0x5e02288, size 0x200, virtual false, abstract: false, final false
+  /// @brief Method UnregisterFromEvents, addr 0x5de93f8, size 0x200, virtual false, abstract: false, final false
   inline void UnregisterFromEvents();
 
   constexpr ::UnityW<::UnityEngine::Animator> const& __cordl_internal_get__animator() const;
@@ -98,7 +98,7 @@ public:
 
   constexpr void __cordl_internal_set__fullComboLost(bool value);
 
-  /// @brief Method .ctor, addr 0x5e024fc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5de966c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

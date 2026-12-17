@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/BoxcastCommand.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__PhysicsScene_def.hpp"
@@ -66,99 +66,99 @@ public:
 
   __declspec(property(get = get_physicsScene, put = set_physicsScene)) ::UnityEngine::PhysicsScene physicsScene;
 
-  /// @brief Method ScheduleBatch, addr 0x7040dd4, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method ScheduleBatch, addr 0x7028058, size 0x24, virtual false, abstract: false, final false
   static inline ::Unity::Jobs::JobHandle ScheduleBatch(::Unity::Collections::NativeArray_1<::UnityEngine::BoxcastCommand> commands,
                                                        ::Unity::Collections::NativeArray_1<::UnityEngine::RaycastHit> results, int32_t minCommandsPerJob, ::Unity::Jobs::JobHandle dependsOn);
 
-  /// @brief Method ScheduleBatch, addr 0x7040b8c, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method ScheduleBatch, addr 0x7027e10, size 0x1ac, virtual false, abstract: false, final false
   static inline ::Unity::Jobs::JobHandle ScheduleBatch(::Unity::Collections::NativeArray_1<::UnityEngine::BoxcastCommand> commands,
                                                        ::Unity::Collections::NativeArray_1<::UnityEngine::RaycastHit> results, int32_t minCommandsPerJob, int32_t maxHits,
                                                        ::Unity::Jobs::JobHandle dependsOn);
 
   /// [FreeFunction("ScheduleBoxcastCommandBatch", ThrowsException = true)]
-  /// @brief Method ScheduleBoxcastBatch, addr 0x7040d38, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method ScheduleBoxcastBatch, addr 0x7027fbc, size 0x9c, virtual false, abstract: false, final false
   static inline ::Unity::Jobs::JobHandle ScheduleBoxcastBatch(::by_ref<::Unity::Jobs::LowLevel::Unsafe::JobsUtility_JobScheduleParameters> parameters, void* commands, int32_t commandLen, void* result,
                                                               int32_t resultLen, int32_t minCommandsPerJob, int32_t maxHits);
 
-  /// @brief Method ScheduleBoxcastBatch_Injected, addr 0x7040df8, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method ScheduleBoxcastBatch_Injected, addr 0x702807c, size 0x8c, virtual false, abstract: false, final false
   static inline void ScheduleBoxcastBatch_Injected(::by_ref<::Unity::Jobs::LowLevel::Unsafe::JobsUtility_JobScheduleParameters> parameters, void* commands, int32_t commandLen, void* result,
                                                    int32_t resultLen, int32_t minCommandsPerJob, int32_t maxHits, ::by_ref<::Unity::Jobs::JobHandle> ret);
 
   /// [Obsolete("This struct signature is no longer supported. Use struct with a QueryParameters instead", false)]
-  /// @brief Method .ctor, addr 0x7040e84, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7028108, size 0x100, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Vector3 center, ::UnityEngine::Vector3 halfExtents, ::UnityEngine::Quaternion orientation, ::UnityEngine::Vector3 direction, float_t distance, int32_t layerMask);
 
-  /// @brief Method .ctor, addr 0x70409dc, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7027c60, size 0xf8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Vector3 center, ::UnityEngine::Vector3 halfExtents, ::UnityEngine::Quaternion orientation, ::UnityEngine::Vector3 direction,
                     ::UnityEngine::QueryParameters queryParameters, float_t distance);
 
   /// [Obsolete("This struct signature is no longer supported. Use struct with a QueryParameters instead", false)]
-  /// @brief Method .ctor, addr 0x7040f8c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7028210, size 0x44, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::PhysicsScene physicsScene, ::UnityEngine::Vector3 center, ::UnityEngine::Vector3 halfExtents, ::UnityEngine::Quaternion orientation,
                     ::UnityEngine::Vector3 direction, float_t distance, int32_t layerMask);
 
-  /// @brief Method .ctor, addr 0x7040ad4, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7027d58, size 0x38, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::PhysicsScene physicsScene, ::UnityEngine::Vector3 center, ::UnityEngine::Vector3 halfExtents, ::UnityEngine::Quaternion orientation,
                     ::UnityEngine::Vector3 direction, ::UnityEngine::QueryParameters queryParameters, float_t distance);
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_center, addr 0x7040b0c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_center, addr 0x7027d90, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_center();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_direction, addr 0x7040b54, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_direction, addr 0x7027dd8, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_direction();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_distance, addr 0x7040b6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_distance, addr 0x7027df0, size 0x8, virtual false, abstract: false, final false
   inline float_t get_distance();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_halfExtents, addr 0x7040b24, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_halfExtents, addr 0x7027da8, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_halfExtents();
 
-  /// @brief Method get_layerMask, addr 0x7040fd0, size 0x474, virtual false, abstract: false, final false
+  /// @brief Method get_layerMask, addr 0x7028254, size 0x474, virtual false, abstract: false, final false
   inline int32_t get_layerMask();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_orientation, addr 0x7040b3c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_orientation, addr 0x7027dc0, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Quaternion get_orientation();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_physicsScene, addr 0x7040b7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_physicsScene, addr 0x7027e00, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::PhysicsScene get_physicsScene();
 
   /// [CompilerGenerated]
-  /// @brief Method set_center, addr 0x7040b18, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_center, addr 0x7027d9c, size 0xc, virtual false, abstract: false, final false
   inline void set_center(::UnityEngine::Vector3 value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_direction, addr 0x7040b60, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_direction, addr 0x7027de4, size 0xc, virtual false, abstract: false, final false
   inline void set_direction(::UnityEngine::Vector3 value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_distance, addr 0x7040b74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_distance, addr 0x7027df8, size 0x8, virtual false, abstract: false, final false
   inline void set_distance(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_halfExtents, addr 0x7040b30, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_halfExtents, addr 0x7027db4, size 0xc, virtual false, abstract: false, final false
   inline void set_halfExtents(::UnityEngine::Vector3 value);
 
-  /// @brief Method set_layerMask, addr 0x7040f84, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_layerMask, addr 0x7028208, size 0x8, virtual false, abstract: false, final false
   inline void set_layerMask(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_orientation, addr 0x7040b48, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_orientation, addr 0x7027dcc, size 0xc, virtual false, abstract: false, final false
   inline void set_orientation(::UnityEngine::Quaternion value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_physicsScene, addr 0x7040b84, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_physicsScene, addr 0x7027e08, size 0x8, virtual false, abstract: false, final false
   inline void set_physicsScene(::UnityEngine::PhysicsScene value);
 
   // Ctor Parameters []
@@ -175,7 +175,7 @@ public:
                            ::UnityEngine::QueryParameters queryParameters) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19137 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19135 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x50 };

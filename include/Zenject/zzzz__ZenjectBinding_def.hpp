@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Zenject/ZenjectBinding.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Component_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ZenjectBinding)
@@ -81,7 +81,7 @@ public:
   static ::Zenject::ZenjectBinding_BindTypes const Self;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15532 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15530 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -138,7 +138,7 @@ public:
 
   static inline ::Zenject::ZenjectBinding* New_ctor();
 
-  /// @brief Method Start, addr 0x73518d8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x7338b60, size 0x4, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::Zenject::ZenjectBinding_BindTypes const& __cordl_internal_get__bindType() const;
@@ -178,31 +178,31 @@ public:
   constexpr void __cordl_internal_set__useSceneContext(bool value);
 
   /// [Preserve]
-  /// @brief Method __zenCreateInjectTypeInfo, addr 0x73518f4, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method __zenCreateInjectTypeInfo, addr 0x7338b7c, size 0x148, virtual false, abstract: false, final false
   static inline ::Zenject::InjectTypeInfo* __zenCreateInjectTypeInfo();
 
-  /// @brief Method .ctor, addr 0x73518dc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7338b64, size 0x18, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_BindType, addr 0x73518d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BindType, addr 0x7338b58, size 0x8, virtual false, abstract: false, final false
   inline ::Zenject::ZenjectBinding_BindTypes get_BindType();
 
-  /// @brief Method get_Components, addr 0x73518c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Components, addr 0x7338b48, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::UnityEngine::Component>> get_Components();
 
-  /// @brief Method get_Context, addr 0x73518b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Context, addr 0x7338b38, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::Zenject::Context> get_Context();
 
-  /// @brief Method get_Identifier, addr 0x73518c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Identifier, addr 0x7338b50, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Identifier();
 
-  /// @brief Method get_IfNotBound, addr 0x73518a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IfNotBound, addr 0x7338b30, size 0x8, virtual false, abstract: false, final false
   inline bool get_IfNotBound();
 
-  /// @brief Method get_UseSceneContext, addr 0x73518a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_UseSceneContext, addr 0x7338b28, size 0x8, virtual false, abstract: false, final false
   inline bool get_UseSceneContext();
 
-  /// @brief Method set_Context, addr 0x73518b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Context, addr 0x7338b40, size 0x8, virtual false, abstract: false, final false
   inline void set_Context(::Zenject::Context* value);
 
 protected:
@@ -220,7 +220,7 @@ public:
   ZenjectBinding(ZenjectBinding const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15533 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15531 };
 
   /// [SerializeField]
   /// [Tooltip("The component to add to the Zenject container")]

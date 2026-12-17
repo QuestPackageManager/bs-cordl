@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/ProbeVolumesOptions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__VolumeComponent_def.hpp"
@@ -138,7 +138,7 @@ public:
 
   constexpr void __cordl_internal_set_worldOffset(::UnityEngine::Rendering::Vector3Parameter* value);
 
-  /// @brief Method .ctor, addr 0x6bf2278, size 0x27c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6bd94f0, size 0x27c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -156,7 +156,7 @@ public:
   ProbeVolumesOptions(ProbeVolumesOptions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9036 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9034 };
 
   /// [Tooltip("The overridden normal bias to be applied to the world position when sampling the Adaptive Probe Volumes data structure. Unit is meters.")]
   /// @brief Field normalBias, offset: 0x38, size: 0x8, def value: None

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CommandBufferGrabPass.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__CommandBufferGOCore_def.hpp"
 #include "UnityEngine/Rendering/zzzz__CameraEvent_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(CommandBufferGrabPass)
 namespace GlobalNamespace {
 class CommandBufferOwners;
@@ -47,13 +47,13 @@ public:
   /// @brief Field _textureName, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get__textureName, put = __cordl_internal_set__textureName)) ::StringW _textureName;
 
-  /// @brief Method CamerasDict, addr 0x6399d20, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method CamerasDict, addr 0x6380f98, size 0x5c, virtual true, abstract: false, final false
   inline ::System::Collections::Generic::Dictionary_2<::UnityW<::UnityEngine::Camera>, ::GlobalNamespace::CommandBufferOwners*>* CamerasDict();
 
-  /// @brief Method CommandBufferCameraEvent, addr 0x6399d7c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method CommandBufferCameraEvent, addr 0x6380ff4, size 0x8, virtual true, abstract: false, final false
   inline ::UnityEngine::Rendering::CameraEvent CommandBufferCameraEvent();
 
-  /// @brief Method CreateCommandBuffer, addr 0x6399ac0, size 0x260, virtual true, abstract: false, final false
+  /// @brief Method CreateCommandBuffer, addr 0x6380d38, size 0x260, virtual true, abstract: false, final false
   inline ::UnityEngine::Rendering::CommandBuffer* CreateCommandBuffer(::UnityEngine::Camera* camera);
 
   static inline ::GlobalNamespace::CommandBufferGrabPass* New_ctor();
@@ -70,7 +70,7 @@ public:
 
   constexpr void __cordl_internal_set__textureName(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6399d84, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6380ffc, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Collections::Generic::Dictionary_2<::UnityW<::UnityEngine::Camera>, ::GlobalNamespace::CommandBufferOwners*>* getStaticF__cameras();
@@ -92,7 +92,7 @@ public:
   CommandBufferGrabPass(CommandBufferGrabPass const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21170 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21168 };
 
   /// [SerializeField]
   /// @brief Field _textureName, offset: 0x30, size: 0x8, def value: None

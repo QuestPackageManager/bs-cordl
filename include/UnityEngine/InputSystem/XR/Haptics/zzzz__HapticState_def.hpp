@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/XR/Haptics/HapticState.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -24,25 +24,25 @@ public:
 
   __declspec(property(get = get_samplesQueued, put = set_samplesQueued)) uint32_t samplesQueued;
 
-  /// @brief Method .ctor, addr 0x69f5cc8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69dcf40, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(uint32_t samplesQueued, uint32_t samplesAvailable);
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_samplesAvailable, addr 0x69f5ce0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_samplesAvailable, addr 0x69dcf58, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_samplesAvailable();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_samplesQueued, addr 0x69f5cd0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_samplesQueued, addr 0x69dcf48, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_samplesQueued();
 
   /// [CompilerGenerated]
-  /// @brief Method set_samplesAvailable, addr 0x69f5ce8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_samplesAvailable, addr 0x69dcf60, size 0x8, virtual false, abstract: false, final false
   inline void set_samplesAvailable(uint32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_samplesQueued, addr 0x69f5cd8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_samplesQueued, addr 0x69dcf50, size 0x8, virtual false, abstract: false, final false
   inline void set_samplesQueued(uint32_t value);
 
   // Ctor Parameters []
@@ -54,7 +54,7 @@ public:
   constexpr HapticState(uint32_t _samplesQueued_k__BackingField, uint32_t _samplesAvailable_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10801 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10799 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };

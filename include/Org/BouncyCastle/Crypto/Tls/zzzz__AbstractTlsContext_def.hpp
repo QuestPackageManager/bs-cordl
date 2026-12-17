@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Tls/AbstractTlsContext.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(AbstractTlsContext)
 namespace Org::BouncyCastle::Crypto::Prng {
@@ -86,22 +86,22 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::Tls::TlsContext"
   constexpr operator ::Org::BouncyCastle::Crypto::Tls::TlsContext*() noexcept;
 
-  /// @brief Method ExportKeyingMaterial, addr 0x36e616c, size 0x2c0, virtual true, abstract: false, final false
+  /// @brief Method ExportKeyingMaterial, addr 0x36d0984, size 0x2c0, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> ExportKeyingMaterial(::StringW asciiLabel, ::ArrayW<uint8_t> context_value, int32_t length);
 
   static inline ::Org::BouncyCastle::Crypto::Tls::AbstractTlsContext* New_ctor(::Org::BouncyCastle::Security::SecureRandom* secureRandom,
                                                                                ::Org::BouncyCastle::Crypto::Tls::SecurityParameters* securityParameters);
 
-  /// @brief Method NextCounterValue, addr 0x36e5d80, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method NextCounterValue, addr 0x36d0598, size 0x68, virtual false, abstract: false, final false
   static inline int64_t NextCounterValue();
 
-  /// @brief Method SetClientVersion, addr 0x36e6134, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method SetClientVersion, addr 0x36d094c, size 0x8, virtual true, abstract: false, final false
   inline void SetClientVersion(::Org::BouncyCastle::Crypto::Tls::ProtocolVersion* clientVersion);
 
-  /// @brief Method SetResumableSession, addr 0x36e6154, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method SetResumableSession, addr 0x36d096c, size 0x8, virtual true, abstract: false, final false
   inline void SetResumableSession(::Org::BouncyCastle::Crypto::Tls::TlsSession* session);
 
-  /// @brief Method SetServerVersion, addr 0x36e6144, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method SetServerVersion, addr 0x36d095c, size 0x8, virtual true, abstract: false, final false
   inline void SetServerVersion(::Org::BouncyCastle::Crypto::Tls::ProtocolVersion* serverVersion);
 
   constexpr ::Org::BouncyCastle::Crypto::Tls::ProtocolVersion* const& __cordl_internal_get_mClientVersion() const;
@@ -146,33 +146,33 @@ public:
 
   constexpr void __cordl_internal_set_mUserObject(::System::Object* value);
 
-  /// @brief Method .ctor, addr 0x36e5de8, size 0x32c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36d0600, size 0x32c, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Security::SecureRandom* secureRandom, ::Org::BouncyCastle::Crypto::Tls::SecurityParameters* securityParameters);
 
   static inline int64_t getStaticF_counter();
 
-  /// @brief Method get_ClientVersion, addr 0x36e612c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ClientVersion, addr 0x36d0944, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Tls::ProtocolVersion* get_ClientVersion();
 
   /// @brief Method get_IsServer, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline bool get_IsServer();
 
-  /// @brief Method get_NonceRandomGenerator, addr 0x36e6114, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_NonceRandomGenerator, addr 0x36d092c, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Prng::IRandomGenerator* get_NonceRandomGenerator();
 
-  /// @brief Method get_ResumableSession, addr 0x36e614c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ResumableSession, addr 0x36d0964, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Tls::TlsSession* get_ResumableSession();
 
-  /// @brief Method get_SecureRandom, addr 0x36e611c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_SecureRandom, addr 0x36d0934, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Security::SecureRandom* get_SecureRandom();
 
-  /// @brief Method get_SecurityParameters, addr 0x36e6124, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_SecurityParameters, addr 0x36d093c, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Tls::SecurityParameters* get_SecurityParameters();
 
-  /// @brief Method get_ServerVersion, addr 0x36e613c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ServerVersion, addr 0x36d0954, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::Tls::ProtocolVersion* get_ServerVersion();
 
-  /// @brief Method get_UserObject, addr 0x36e615c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_UserObject, addr 0x36d0974, size 0x8, virtual true, abstract: false, final false
   inline ::System::Object* get_UserObject();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::Tls::TlsContext"
@@ -180,7 +180,7 @@ public:
 
   static inline void setStaticF_counter(int64_t value);
 
-  /// @brief Method set_UserObject, addr 0x36e6164, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_UserObject, addr 0x36d097c, size 0x8, virtual true, abstract: false, final false
   inline void set_UserObject(::System::Object* value);
 
 protected:

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/Interpreter/HybridReferenceDictionary_2.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/Generic/zzzz__KeyValuePair_2_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(HybridReferenceDictionary_2)
 namespace System::Collections::Generic {
@@ -154,7 +154,7 @@ public:
   HybridReferenceDictionary_2__GetEnumeratorWorker_d__7(HybridReferenceDictionary_2__GetEnumeratorWorker_d__7 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17183 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17181 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -246,7 +246,7 @@ public:
   HybridReferenceDictionary_2(HybridReferenceDictionary_2 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17184 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17182 };
 
   /// @brief Field _keysAndValues, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<::System::Collections::Generic::KeyValuePair_2<TKey, TValue>> ____keysAndValues;

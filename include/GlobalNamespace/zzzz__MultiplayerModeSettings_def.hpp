@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerModeSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapDifficultyMask_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(MultiplayerModeSettings)
 // Forward declare root types
@@ -61,7 +61,7 @@ public:
 
   constexpr void __cordl_internal_set_quickPlaySongPackMaskSerializedName(::StringW value);
 
-  /// @brief Method .ctor, addr 0x39f2610, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39dce28, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -79,7 +79,7 @@ public:
   MultiplayerModeSettings(MultiplayerModeSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14578 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14576 };
 
   /// @brief Field createServerPlayersCount, offset: 0x10, size: 0x4, def value: None
   int32_t ___createServerPlayersCount;

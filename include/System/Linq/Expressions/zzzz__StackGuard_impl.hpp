@@ -40,7 +40,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Linq::Expressions::StackGuard::*)()>(&::System::Linq::Expressions::StackGuard::TryEnterOnCurrentStack)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x63e26cc;
+  constexpr static std::size_t addrs = 0x63c9944;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Expressions::StackGuard*>(), { "TryEnterOnCurrentStack", {}, {} })));
@@ -52,7 +52,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Linq::Expressions::StackGuard::*)()>(&::System::Linq::Expressions::StackGuard::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x63e26d4;
+  constexpr static std::size_t addrs = 0x63c994c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Linq::Expressions::StackGuard*>(), { ".ctor", {}, {} })));
@@ -80,7 +80,7 @@ template <typename T1, typename T2> inline void System::Linq::Expressions::Stack
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::System::Linq::Expressions::StackGuard*>(),
                           { "RunOnEmptyStack", { ::i2c::class_of<T1>(), ::i2c::class_of<T2>() }, { ::i2c::type_of<::System::Action_2<T1, T2>*>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, action, arg1, arg2);
 }
 template <typename R> inline R System::Linq::Expressions::StackGuard::RunOnEmptyStackCore(::System::Func_2<::System::Object*, R>* action, ::System::Object* state) {
@@ -88,7 +88,7 @@ template <typename R> inline R System::Linq::Expressions::StackGuard::RunOnEmpty
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::System::Linq::Expressions::StackGuard*>(),
                                        { "RunOnEmptyStackCore", { ::i2c::class_of<R>() }, { ::i2c::type_of<::System::Func_2<::System::Object*, R>*>(), ::i2c::type_of<::System::Object*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<R>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<R>() }));
   return ::cordl_internals::RunMethodRethrow<R>(this, ___internal_method, action, state);
 }
 inline void System::Linq::Expressions::StackGuard::_ctor() {

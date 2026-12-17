@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/Hierarchy/SceneRegistry.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Meta/XR/ImmersiveDebugger/Hierarchy/zzzz__ItemWithChildren_3_def.hpp"
 #include "UnityEngine/SceneManagement/zzzz__Scene_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SceneRegistry)
 namespace Meta::XR::ImmersiveDebugger::Hierarchy {
 class Item;
@@ -42,30 +42,30 @@ public:
 
   __declspec(property(get = get_Valid)) bool Valid;
 
-  /// @brief Method BuildHandle, addr 0x5ebefe0, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method BuildHandle, addr 0x5ea624c, size 0xc, virtual true, abstract: false, final false
   inline ::Meta::XR::ImmersiveDebugger::Utils::InstanceHandle BuildHandle();
 
-  /// @brief Method CompareChildren, addr 0x5ebefec, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method CompareChildren, addr 0x5ea6258, size 0xc, virtual true, abstract: false, final false
   inline bool CompareChildren(::UnityEngine::SceneManagement::Scene lhs, ::UnityEngine::SceneManagement::Scene rhs);
 
-  /// @brief Method FetchExpectedChildren, addr 0x5ebf010, size 0x128, virtual true, abstract: false, final false
+  /// @brief Method FetchExpectedChildren, addr 0x5ea627c, size 0x128, virtual true, abstract: false, final false
   inline ::ArrayW<::UnityEngine::SceneManagement::Scene> FetchExpectedChildren();
 
   static inline ::Meta::XR::ImmersiveDebugger::Hierarchy::SceneRegistry* New_ctor();
 
-  /// @brief Method Register, addr 0x5ebeffc, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Register, addr 0x5ea6268, size 0x4, virtual true, abstract: false, final false
   inline void Register(::Meta::XR::ImmersiveDebugger::Hierarchy::Item* parent);
 
-  /// @brief Method Unregister, addr 0x5ebeff8, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Unregister, addr 0x5ea6264, size 0x4, virtual true, abstract: false, final false
   inline void Unregister();
 
-  /// @brief Method .ctor, addr 0x5ebf138, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ea63a4, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Label, addr 0x5ebf000, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Label, addr 0x5ea626c, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Label();
 
-  /// @brief Method get_Valid, addr 0x5ebf008, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Valid, addr 0x5ea6274, size 0x8, virtual true, abstract: false, final false
   inline bool get_Valid();
 
 protected:
@@ -83,7 +83,7 @@ public:
   SceneRegistry(SceneRegistry const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19047 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19045 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

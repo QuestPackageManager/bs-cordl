@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/TemplateContainer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__BindableElement_def.hpp"
 #include "UnityEngine/UIElements/zzzz__BindingId_def.hpp"
 #include "UnityEngine/UIElements/zzzz__UxmlFactory_2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(TemplateContainer)
 namespace UnityEngine::UIElements {
 struct CreationContext;
@@ -61,13 +61,13 @@ public:
 
   static inline ::UnityEngine::UIElements::TemplateContainer_UxmlFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x7159e90, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7141114, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_uxmlName, addr 0x7159dd4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_uxmlName, addr 0x7141058, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_uxmlName();
 
-  /// @brief Method get_uxmlQualifiedName, addr 0x7159e18, size 0x78, virtual true, abstract: false, final false
+  /// @brief Method get_uxmlQualifiedName, addr 0x714109c, size 0x78, virtual true, abstract: false, final false
   inline ::StringW get_uxmlQualifiedName();
 
 protected:
@@ -104,7 +104,7 @@ public:
   /// @brief Field m_Template, offset 0x90, size 0x8
   __declspec(property(get = __cordl_internal_get_m_Template, put = __cordl_internal_set_m_Template)) ::UnityEngine::UIElements::UxmlStringAttributeDescription* m_Template;
 
-  /// @brief Method Init, addr 0x7159ef8, size 0x498, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x714117c, size 0x498, virtual true, abstract: false, final false
   inline void Init(::UnityEngine::UIElements::VisualElement* ve, ::UnityEngine::UIElements::IUxmlAttributes* bag, ::UnityEngine::UIElements::CreationContext cc);
 
   static inline ::UnityEngine::UIElements::TemplateContainer_UxmlTraits* New_ctor();
@@ -115,7 +115,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Template(::UnityEngine::UIElements::UxmlStringAttributeDescription* value);
 
-  /// @brief Method .ctor, addr 0x715a390, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7141614, size 0x94, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -189,7 +189,7 @@ public:
   static inline ::UnityEngine::UIElements::TemplateContainer* New_ctor(::StringW templateId, ::UnityEngine::UIElements::VisualTreeAsset* templateSource);
 
   /// [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule" })]
-  /// @brief Method SetContentContainer, addr 0x7159c40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetContentContainer, addr 0x7140ec4, size 0x8, virtual false, abstract: false, final false
   inline void SetContentContainer(::UnityEngine::UIElements::VisualElement* content);
 
   constexpr ::StringW const& __cordl_internal_get__templateId_k__BackingField() const;
@@ -210,27 +210,27 @@ public:
 
   constexpr void __cordl_internal_set_m_TemplateSource(::UnityW<::UnityEngine::UIElements::VisualTreeAsset> value);
 
-  /// @brief Method .ctor, addr 0x7159bb0, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7140e34, size 0x24, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x7159bd4, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7140e58, size 0x30, virtual false, abstract: false, final false
   inline void _ctor(::StringW templateId);
 
-  /// @brief Method .ctor, addr 0x7159c04, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7140e88, size 0x34, virtual false, abstract: false, final false
   inline void _ctor(::StringW templateId, ::UnityEngine::UIElements::VisualTreeAsset* templateSource);
 
   static inline ::UnityEngine::UIElements::BindingId getStaticF_templateIdProperty();
 
   static inline ::UnityEngine::UIElements::BindingId getStaticF_templateSourceProperty();
 
-  /// @brief Method get_contentContainer, addr 0x7159c38, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_contentContainer, addr 0x7140ebc, size 0x8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::VisualElement* get_contentContainer();
 
   /// [CompilerGenerated]
-  /// @brief Method get_templateId, addr 0x7159b90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_templateId, addr 0x7140e14, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_templateId();
 
-  /// @brief Method get_templateSource, addr 0x7159ba0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_templateSource, addr 0x7140e24, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UIElements::VisualTreeAsset> get_templateSource();
 
   static inline void setStaticF_templateIdProperty(::UnityEngine::UIElements::BindingId value);
@@ -238,10 +238,10 @@ public:
   static inline void setStaticF_templateSourceProperty(::UnityEngine::UIElements::BindingId value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_templateId, addr 0x7159b98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_templateId, addr 0x7140e1c, size 0x8, virtual false, abstract: false, final false
   inline void set_templateId(::StringW value);
 
-  /// @brief Method set_templateSource, addr 0x7159ba8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_templateSource, addr 0x7140e2c, size 0x8, virtual false, abstract: false, final false
   inline void set_templateSource(::UnityEngine::UIElements::VisualTreeAsset* value);
 
 protected:

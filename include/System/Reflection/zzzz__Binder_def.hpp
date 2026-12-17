@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Reflection/Binder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Binder)
 namespace System::Globalization {
 class CultureInfo;
@@ -70,7 +70,7 @@ public:
   inline ::System::Reflection::PropertyInfo* SelectProperty(::System::Reflection::BindingFlags bindingAttr, ::ArrayW<::System::Reflection::PropertyInfo*> match, ::System::Type* returnType,
                                                             ::ArrayW<::System::Type*> indexes, ::ArrayW<::System::Reflection::ParameterModifier> modifiers);
 
-  /// @brief Method .ctor, addr 0x5fd2478, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fb96e4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

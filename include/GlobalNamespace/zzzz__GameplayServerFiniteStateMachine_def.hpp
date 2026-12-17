@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/GameplayServerFiniteStateMachine.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapLevelSelectionMask_def.hpp"
 #include "GlobalNamespace/zzzz__GameplayServerConfiguration_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(GameplayServerFiniteStateMachine)
 namespace BGNet::Core {
@@ -56,7 +56,7 @@ namespace GlobalNamespace {
 struct CORDL_TYPE GameplayServerFiniteStateMachine_InitParams {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x355df58, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3548770, size 0x30, virtual false, abstract: false, final false
   inline void _ctor(::BGNet::Core::ITaskUtility* taskUtility, ::GlobalNamespace::IBeatSaberMultiplayerSessionManager* multiplayerSessionManager, ::StringW creatorId,
                     ::GlobalNamespace::BeatmapLevelSelectionMask selectionMask, ::GlobalNamespace::GameplayServerConfiguration configuration,
                     ::GlobalNamespace::IServerBeatmapProvider* beatmapProvider);
@@ -75,7 +75,7 @@ public:
                                                         ::GlobalNamespace::IServerBeatmapProvider* beatmapProvider) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19487 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19485 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x60 };
@@ -239,71 +239,71 @@ public:
 
   constexpr void __cordl_internal_set_state(::GlobalNamespace::GameState* value);
 
-  /// @brief Method .ctor, addr 0x355cc30, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3547448, size 0x110, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::GameplayServerFiniteStateMachine_InitParams initParams);
 
   /// [CompilerGenerated]
-  /// @brief Method get_beatmapProvider, addr 0x355cc00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_beatmapProvider, addr 0x3547418, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::IServerBeatmapProvider* get_beatmapProvider();
 
   /// [CompilerGenerated]
-  /// @brief Method get_configuration, addr 0x355cbd8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_configuration, addr 0x35473f0, size 0x14, virtual false, abstract: false, final false
   inline ::GlobalNamespace::GameplayServerConfiguration get_configuration();
 
   /// [CompilerGenerated]
-  /// @brief Method get_gameplayRpcManager, addr 0x355cc20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_gameplayRpcManager, addr 0x3547438, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::GameplayRpcManager* get_gameplayRpcManager();
 
   /// [CompilerGenerated]
-  /// @brief Method get_menuRpcManager, addr 0x355cc10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_menuRpcManager, addr 0x3547428, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::MenuRpcManager* get_menuRpcManager();
 
   /// [CompilerGenerated]
-  /// @brief Method get_multiplayerSessionManager, addr 0x355cb88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_multiplayerSessionManager, addr 0x35473a0, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::IBeatSaberMultiplayerSessionManager* get_multiplayerSessionManager();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ownerUserId, addr 0x355cb98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ownerUserId, addr 0x35473b0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_ownerUserId();
 
   /// [CompilerGenerated]
-  /// @brief Method get_selectionMask, addr 0x355cba8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_selectionMask, addr 0x35473c0, size 0x18, virtual false, abstract: false, final false
   inline ::GlobalNamespace::BeatmapLevelSelectionMask get_selectionMask();
 
   /// [CompilerGenerated]
-  /// @brief Method get_taskUtility, addr 0x355cb78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_taskUtility, addr 0x3547390, size 0x8, virtual false, abstract: false, final false
   inline ::BGNet::Core::ITaskUtility* get_taskUtility();
 
   /// [CompilerGenerated]
-  /// @brief Method set_beatmapProvider, addr 0x355cc08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_beatmapProvider, addr 0x3547420, size 0x8, virtual false, abstract: false, final false
   inline void set_beatmapProvider(::GlobalNamespace::IServerBeatmapProvider* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_configuration, addr 0x355cbec, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method set_configuration, addr 0x3547404, size 0x14, virtual false, abstract: false, final false
   inline void set_configuration(::GlobalNamespace::GameplayServerConfiguration value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_gameplayRpcManager, addr 0x355cc28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_gameplayRpcManager, addr 0x3547440, size 0x8, virtual false, abstract: false, final false
   inline void set_gameplayRpcManager(::GlobalNamespace::GameplayRpcManager* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_menuRpcManager, addr 0x355cc18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_menuRpcManager, addr 0x3547430, size 0x8, virtual false, abstract: false, final false
   inline void set_menuRpcManager(::GlobalNamespace::MenuRpcManager* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_multiplayerSessionManager, addr 0x355cb90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_multiplayerSessionManager, addr 0x35473a8, size 0x8, virtual false, abstract: false, final false
   inline void set_multiplayerSessionManager(::GlobalNamespace::IBeatSaberMultiplayerSessionManager* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ownerUserId, addr 0x355cba0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ownerUserId, addr 0x35473b8, size 0x8, virtual false, abstract: false, final false
   inline void set_ownerUserId(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_selectionMask, addr 0x355cbc0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_selectionMask, addr 0x35473d8, size 0x18, virtual false, abstract: false, final false
   inline void set_selectionMask(::GlobalNamespace::BeatmapLevelSelectionMask value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_taskUtility, addr 0x355cb80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_taskUtility, addr 0x3547398, size 0x8, virtual false, abstract: false, final false
   inline void set_taskUtility(::BGNet::Core::ITaskUtility* value);
 
 protected:
@@ -321,7 +321,7 @@ public:
   GameplayServerFiniteStateMachine(GameplayServerFiniteStateMachine const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19488 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19486 };
 
   /// [CompilerGenerated]
   /// @brief Field <taskUtility>k__BackingField, offset: 0x10, size: 0x8, def value: None

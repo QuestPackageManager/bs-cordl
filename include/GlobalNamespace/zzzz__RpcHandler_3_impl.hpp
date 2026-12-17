@@ -527,7 +527,7 @@ template <typename T>
 inline void GlobalNamespace::RpcHandler_3<TMessageType, TType, TConnectedPlayer>::EnqueueRpc() {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::RpcHandler_3<TMessageType, TType, TConnectedPlayer>*>(), { "EnqueueRpc", { ::i2c::class_of<T>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method);
 }
 template <typename TMessageType, typename TType, typename TConnectedPlayer>
@@ -536,7 +536,7 @@ template <typename T, typename T0>
 inline void GlobalNamespace::RpcHandler_3<TMessageType, TType, TConnectedPlayer>::EnqueueRpc(T0 value0) {
   static auto* ___internal_method_base = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::RpcHandler_3<TMessageType, TType, TConnectedPlayer>*>(),
                                                                                               { "EnqueueRpc", { ::i2c::class_of<T>(), ::i2c::class_of<T0>() }, { ::i2c::type_of<T0>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<T0>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<T0>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, value0);
 }
 template <typename TMessageType, typename TType, typename TConnectedPlayer>
@@ -546,7 +546,7 @@ inline void GlobalNamespace::RpcHandler_3<TMessageType, TType, TConnectedPlayer>
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::RpcHandler_3<TMessageType, TType, TConnectedPlayer>*>(),
                                                            { "EnqueueRpc", { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>() }, { ::i2c::type_of<T0>(), ::i2c::type_of<T1>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, value0, value1);
 }
 template <typename TMessageType, typename TType, typename TConnectedPlayer>
@@ -558,7 +558,7 @@ inline void GlobalNamespace::RpcHandler_3<TMessageType, TType, TConnectedPlayer>
                                                                                                 { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>() },
                                                                                                 { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, value0, value1, value2);
 }
 template <typename TMessageType, typename TType, typename TConnectedPlayer>
@@ -570,8 +570,8 @@ inline void GlobalNamespace::RpcHandler_3<TMessageType, TType, TConnectedPlayer>
                                                            { "EnqueueRpc",
                                                              { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() },
                                                              { ::i2c::type_of<T0>(), ::i2c::type_of<T1>(), ::i2c::type_of<T2>(), ::i2c::type_of<T3>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, value0, value1, value2, value3);
 }
 template <typename TMessageType, typename TType, typename TConnectedPlayer>
@@ -581,7 +581,7 @@ inline void GlobalNamespace::RpcHandler_3<TMessageType, TType, TConnectedPlayer>
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::RpcHandler_3<TMessageType, TType, TConnectedPlayer>*>(),
                                                            { "RegisterCallback", { ::i2c::class_of<T>() }, { ::i2c::type_of<TType>(), ::i2c::type_of<::System::Action_1<::StringW>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, type, callback);
 }
 template <typename TMessageType, typename TType, typename TConnectedPlayer>
@@ -592,7 +592,7 @@ inline void GlobalNamespace::RpcHandler_3<TMessageType, TType, TConnectedPlayer>
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::GlobalNamespace::RpcHandler_3<TMessageType, TType, TConnectedPlayer>*>(),
                                        { "RegisterCallback", { ::i2c::class_of<T>(), ::i2c::class_of<T0>() }, { ::i2c::type_of<TType>(), ::i2c::type_of<::System::Action_2<::StringW, T0>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<T0>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<T0>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, type, callback);
 }
 template <typename TMessageType, typename TType, typename TConnectedPlayer>
@@ -603,7 +603,7 @@ inline void GlobalNamespace::RpcHandler_3<TMessageType, TType, TConnectedPlayer>
                                                                                               { "RegisterCallback",
                                                                                                 { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>() },
                                                                                                 { ::i2c::type_of<TType>(), ::i2c::type_of<::System::Action_3<::StringW, T0, T1>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, type, callback);
 }
 template <typename TMessageType, typename TType, typename TConnectedPlayer>
@@ -615,7 +615,7 @@ inline void GlobalNamespace::RpcHandler_3<TMessageType, TType, TConnectedPlayer>
                                                                                                 { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>() },
                                                                                                 { ::i2c::type_of<TType>(), ::i2c::type_of<::System::Action_4<::StringW, T0, T1, T2>*>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, type, callback);
 }
 template <typename TMessageType, typename TType, typename TConnectedPlayer>
@@ -627,8 +627,8 @@ inline void GlobalNamespace::RpcHandler_3<TMessageType, TType, TConnectedPlayer>
                                                            { "RegisterCallback",
                                                              { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() },
                                                              { ::i2c::type_of<TType>(), ::i2c::type_of<::System::Action_5<::StringW, T0, T1, T2, T3>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, type, callback);
 }
 template <typename TMessageType, typename TType, typename TConnectedPlayer>
@@ -638,7 +638,7 @@ inline void GlobalNamespace::RpcHandler_3<TMessageType, TType, TConnectedPlayer>
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::RpcHandler_3<TMessageType, TType, TConnectedPlayer>*>(),
                                               { "RegisterCallbackWithTime", { ::i2c::class_of<T>() }, { ::i2c::type_of<TType>(), ::i2c::type_of<::System::Action_2<::StringW, int64_t>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, type, callback);
 }
 template <typename TMessageType, typename TType, typename TConnectedPlayer>
@@ -650,7 +650,7 @@ inline void GlobalNamespace::RpcHandler_3<TMessageType, TType, TConnectedPlayer>
                    (::i2c::find_method(
                        ::i2c::class_of<::GlobalNamespace::RpcHandler_3<TMessageType, TType, TConnectedPlayer>*>(),
                        { "RegisterCallbackWithTime", { ::i2c::class_of<T>(), ::i2c::class_of<T0>() }, { ::i2c::type_of<TType>(), ::i2c::type_of<::System::Action_3<::StringW, int64_t, T0>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<T0>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<T0>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, type, callback);
 }
 template <typename TMessageType, typename TType, typename TConnectedPlayer>
@@ -661,7 +661,7 @@ inline void GlobalNamespace::RpcHandler_3<TMessageType, TType, TConnectedPlayer>
                                                                                               { "RegisterCallbackWithTime",
                                                                                                 { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>() },
                                                                                                 { ::i2c::type_of<TType>(), ::i2c::type_of<::System::Action_4<::StringW, int64_t, T0, T1>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, type, callback);
 }
 template <typename TMessageType, typename TType, typename TConnectedPlayer>
@@ -673,7 +673,7 @@ inline void GlobalNamespace::RpcHandler_3<TMessageType, TType, TConnectedPlayer>
                                                                                                 { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>() },
                                                                                                 { ::i2c::type_of<TType>(), ::i2c::type_of<::System::Action_5<::StringW, int64_t, T0, T1, T2>*>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, type, callback);
 }
 template <typename TMessageType, typename TType, typename TConnectedPlayer>
@@ -685,8 +685,8 @@ inline void GlobalNamespace::RpcHandler_3<TMessageType, TType, TConnectedPlayer>
                                                            { "RegisterCallbackWithTime",
                                                              { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() },
                                                              { ::i2c::type_of<TType>(), ::i2c::type_of<::System::Action_6<::StringW, int64_t, T0, T1, T2, T3>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>(), ::i2c::class_of<T0>(), ::i2c::class_of<T1>(), ::i2c::class_of<T2>(), ::i2c::class_of<T3>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, type, callback);
 }
 template <typename TMessageType, typename TType, typename TConnectedPlayer>
@@ -697,7 +697,7 @@ inline void GlobalNamespace::RpcHandler_3<TMessageType, TType, TConnectedPlayer>
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::GlobalNamespace::RpcHandler_3<TMessageType, TType, TConnectedPlayer>*>(),
                                        { "RegisterCallback", { ::i2c::class_of<T>() }, { ::i2c::type_of<TType>(), ::i2c::type_of<::System::Action_2<::GlobalNamespace::IConnectedPlayer*, T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, type, callback);
 }
 template <typename TMessageType, typename TType, typename TConnectedPlayer>

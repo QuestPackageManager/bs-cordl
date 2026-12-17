@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/GridElementController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(GridElementController)
 namespace GlobalNamespace {
@@ -66,18 +66,18 @@ public:
                       put = __cordl_internal_set__materialPropertyBlockController)) ::UnityW<::GlobalNamespace::MaterialPropertyBlockController>
       _materialPropertyBlockController;
 
-  /// @brief Method Awake, addr 0x63a8604, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x638f87c, size 0x4, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method ConvertPositionToObjectSpace, addr 0x63a8780, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method ConvertPositionToObjectSpace, addr 0x638f9f8, size 0x48, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 ConvertPositionToObjectSpace(::UnityEngine::Vector3 worldSpacePivotPosition);
 
-  /// @brief Method Initialize, addr 0x63a8608, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x638f880, size 0x178, virtual false, abstract: false, final false
   inline void Initialize();
 
   static inline ::GlobalNamespace::GridElementController* New_ctor();
 
-  /// @brief Method SetGridMaterial, addr 0x63a87c8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method SetGridMaterial, addr 0x638fa40, size 0x28, virtual false, abstract: false, final false
   inline void SetGridMaterial(::UnityEngine::Material* material);
 
   constexpr int32_t const& __cordl_internal_get__gridElementIndexPropertyId() const;
@@ -134,7 +134,7 @@ public:
 
   constexpr void __cordl_internal_set__materialPropertyBlockController(::UnityW<::GlobalNamespace::MaterialPropertyBlockController> value);
 
-  /// @brief Method .ctor, addr 0x63a87f0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x638fa68, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -152,7 +152,7 @@ public:
   GridElementController(GridElementController const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21250 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21248 };
 
   /// [SerializeField]
   /// @brief Field _gridPivotAnchor, offset: 0x20, size: 0x8, def value: None

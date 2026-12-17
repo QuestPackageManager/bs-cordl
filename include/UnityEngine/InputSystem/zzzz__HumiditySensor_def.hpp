@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/HumiditySensor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/zzzz__Sensor_def.hpp"
@@ -33,15 +33,15 @@ public:
   /// @brief [InputControl(displayName = "Relative Humidity", noisy = true)]
   __declspec(property(get = get_relativeHumidity, put = set_relativeHumidity)) ::UnityEngine::InputSystem::Controls::AxisControl* relativeHumidity;
 
-  /// @brief Method FinishSetup, addr 0x69d0430, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method FinishSetup, addr 0x69b76a8, size 0x70, virtual true, abstract: false, final false
   inline void FinishSetup();
 
-  /// @brief Method MakeCurrent, addr 0x69d0350, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method MakeCurrent, addr 0x69b75c8, size 0x50, virtual true, abstract: false, final false
   inline void MakeCurrent();
 
   static inline ::UnityEngine::InputSystem::HumiditySensor* New_ctor();
 
-  /// @brief Method OnRemoved, addr 0x69d03a0, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method OnRemoved, addr 0x69b7618, size 0x90, virtual true, abstract: false, final false
   inline void OnRemoved();
 
   constexpr ::UnityEngine::InputSystem::Controls::AxisControl* const& __cordl_internal_get__relativeHumidity_k__BackingField() const;
@@ -50,27 +50,27 @@ public:
 
   constexpr void __cordl_internal_set__relativeHumidity_k__BackingField(::UnityEngine::InputSystem::Controls::AxisControl* value);
 
-  /// @brief Method .ctor, addr 0x69d04a0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69b7718, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::InputSystem::HumiditySensor* getStaticF__current_k__BackingField();
 
   /// [CompilerGenerated]
-  /// @brief Method get_current, addr 0x69d02b4, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_current, addr 0x69b752c, size 0x4c, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::HumiditySensor* get_current();
 
   /// [CompilerGenerated]
-  /// @brief Method get_relativeHumidity, addr 0x69d02a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_relativeHumidity, addr 0x69b751c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::AxisControl* get_relativeHumidity();
 
   static inline void setStaticF__current_k__BackingField(::UnityEngine::InputSystem::HumiditySensor* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_current, addr 0x69d0300, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method set_current, addr 0x69b7578, size 0x50, virtual false, abstract: false, final false
   static inline void set_current(::UnityEngine::InputSystem::HumiditySensor* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_relativeHumidity, addr 0x69d02ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_relativeHumidity, addr 0x69b7524, size 0x8, virtual false, abstract: false, final false
   inline void set_relativeHumidity(::UnityEngine::InputSystem::Controls::AxisControl* value);
 
 protected:
@@ -88,7 +88,7 @@ public:
   HumiditySensor(HumiditySensor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10738 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10736 };
 
   /// [CompilerGenerated]
   /// @brief Field <relativeHumidity>k__BackingField, offset: 0x188, size: 0x8, def value: None

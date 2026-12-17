@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/MinAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__PropertyAttribute_def.hpp"
@@ -32,7 +32,7 @@ public:
 
   constexpr void __cordl_internal_set_min(float_t value);
 
-  /// @brief Method .ctor, addr 0x6f6ffbc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f57234, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(float_t min);
 
 protected:
@@ -50,7 +50,7 @@ public:
   MinAttribute(MinAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9875 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9873 };
 
   /// @brief Field min, offset: 0x18, size: 0x4, def value: None
   float_t ___min;

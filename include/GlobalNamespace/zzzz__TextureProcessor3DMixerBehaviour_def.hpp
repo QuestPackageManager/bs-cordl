@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/TextureProcessor3DMixerBehaviour.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Playables/zzzz__PlayableBehaviour_def.hpp"
@@ -36,7 +36,7 @@ public:
 
   static inline ::GlobalNamespace::TextureProcessor3DMixerBehaviour* New_ctor();
 
-  /// @brief Method ProcessFrame, addr 0x5d5d96c, size 0xa54, virtual true, abstract: false, final false
+  /// @brief Method ProcessFrame, addr 0x5d4522c, size 0xa54, virtual true, abstract: false, final false
   inline void ProcessFrame(::UnityEngine::Playables::Playable playable, ::UnityEngine::Playables::FrameData info, ::System::Object* playerData);
 
   constexpr ::UnityW<::GlobalNamespace::TextureProcessor3D> const& __cordl_internal_get__trackBinding() const;
@@ -45,7 +45,7 @@ public:
 
   constexpr void __cordl_internal_set__trackBinding(::UnityW<::GlobalNamespace::TextureProcessor3D> value);
 
-  /// @brief Method .ctor, addr 0x5d5e3c0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d45c80, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

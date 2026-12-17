@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatmapCharacteristicsDropdown.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapCharacteristic_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BeatmapCharacteristicsDropdown)
 namespace GlobalNamespace {
@@ -62,10 +62,10 @@ public:
 
   static inline ::GlobalNamespace::BeatmapCharacteristicsDropdown___c* New_ctor();
 
-  /// @brief Method <OnEnable>b__7_0, addr 0x5d94254, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method <OnEnable>b__7_0, addr 0x5d7b890, size 0x5c, virtual false, abstract: false, final false
   inline ::StringW _OnEnable_b__7_0(::GlobalNamespace::BeatmapCharacteristic x);
 
-  /// @brief Method .ctor, addr 0x5d94250, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d7b88c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::BeatmapCharacteristicsDropdown___c* getStaticF___9();
@@ -91,7 +91,7 @@ public:
   BeatmapCharacteristicsDropdown___c(BeatmapCharacteristicsDropdown___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7012 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7010 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -127,27 +127,27 @@ public:
   __declspec(property(get = __cordl_internal_get_didSelectCellWithIdxEvent,
                       put = __cordl_internal_set_didSelectCellWithIdxEvent)) ::System::Action_1<::GlobalNamespace::BeatmapCharacteristic>* didSelectCellWithIdxEvent;
 
-  /// @brief Method GetSelectedBeatmapCharacteristic, addr 0x5d93eb8, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method GetSelectedBeatmapCharacteristic, addr 0x5d7b4f4, size 0x60, virtual false, abstract: false, final false
   inline ::GlobalNamespace::BeatmapCharacteristic GetSelectedBeatmapCharacteristic();
 
-  /// @brief Method HandleSimpleTextDropdownDidSelectCellWithIdx, addr 0x5d940c8, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method HandleSimpleTextDropdownDidSelectCellWithIdx, addr 0x5d7b704, size 0x90, virtual false, abstract: false, final false
   inline void HandleSimpleTextDropdownDidSelectCellWithIdx(::HMUI::DropdownWithTableView* dropdownWithTableView, int32_t idx);
 
   static inline ::GlobalNamespace::BeatmapCharacteristicsDropdown* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5d93dd0, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5d7b40c, size 0xdc, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5d93bc0, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5d7b1fc, size 0x210, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method SelectCellWithBeatmapCharacteristic, addr 0x5d93f18, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method SelectCellWithBeatmapCharacteristic, addr 0x5d7b554, size 0x98, virtual false, abstract: false, final false
   inline void SelectCellWithBeatmapCharacteristic(::GlobalNamespace::BeatmapCharacteristic beatmapCharacteristic);
 
-  /// @brief Method SelectCellWithBeatmapCharacteristic, addr 0x5d93fb0, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method SelectCellWithBeatmapCharacteristic, addr 0x5d7b5ec, size 0x118, virtual false, abstract: false, final false
   inline void SelectCellWithBeatmapCharacteristic(::StringW serializedName);
 
-  /// @brief Method SetNotAllowedCharacteristics, addr 0x5d93eac, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method SetNotAllowedCharacteristics, addr 0x5d7b4e8, size 0xc, virtual false, abstract: false, final false
   inline void SetNotAllowedCharacteristics(/* [IsReadOnly] */ ::by_ref<::ArrayW<::GlobalNamespace::BeatmapCharacteristic> const> notAllowedCharacteristics);
 
   constexpr ::GlobalNamespace::BeatmapCharacteristicCollection* const& __cordl_internal_get__beatmapCharacteristicCollection() const;
@@ -180,15 +180,15 @@ public:
 
   constexpr void __cordl_internal_set_didSelectCellWithIdxEvent(::System::Action_1<::GlobalNamespace::BeatmapCharacteristic>* value);
 
-  /// @brief Method .ctor, addr 0x5d94158, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d7b794, size 0xa4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didSelectCellWithIdxEvent, addr 0x5d93a40, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didSelectCellWithIdxEvent, addr 0x5d7b07c, size 0xc0, virtual false, abstract: false, final false
   inline void add_didSelectCellWithIdxEvent(::System::Action_1<::GlobalNamespace::BeatmapCharacteristic>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didSelectCellWithIdxEvent, addr 0x5d93b00, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didSelectCellWithIdxEvent, addr 0x5d7b13c, size 0xc0, virtual false, abstract: false, final false
   inline void remove_didSelectCellWithIdxEvent(::System::Action_1<::GlobalNamespace::BeatmapCharacteristic>* value);
 
 protected:
@@ -206,7 +206,7 @@ public:
   BeatmapCharacteristicsDropdown(BeatmapCharacteristicsDropdown const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7013 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7011 };
 
   /// [SerializeField]
   /// @brief Field _simpleTextDropdown, offset: 0x20, size: 0x8, def value: None

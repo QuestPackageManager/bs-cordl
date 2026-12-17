@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/Manager/Tweak_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Meta/XR/ImmersiveDebugger/Manager/zzzz__Tweak_def.hpp"
@@ -97,7 +97,7 @@ public:
   Tweak_1___c__DisplayClass10_0(Tweak_1___c__DisplayClass10_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19017 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19015 };
 
   /// @brief Field memberInfo, offset: 0x10, size: 0x8, def value: None
   ::System::Reflection::MemberInfo* ___memberInfo;
@@ -206,7 +206,7 @@ public:
   Tweak_1(Tweak_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19018 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19016 };
 
   /// @brief Field _getter, offset: 0x40, size: 0x8, def value: None
   ::System::Func_1<T>* ____getter;

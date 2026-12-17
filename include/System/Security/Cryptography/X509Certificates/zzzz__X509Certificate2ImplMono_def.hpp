@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/X509Certificates/X509Certificate2ImplMono.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/X509Certificates/zzzz__X509Certificate2ImplUnix_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X509Certificate2ImplMono)
 namespace Microsoft::Win32::SafeHandles {
@@ -74,22 +74,22 @@ public:
   /// @brief Field signedData, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_signedData, put = setStaticF_signedData)) ::ArrayW<uint8_t> signedData;
 
-  /// @brief Method Clone, addr 0x680ebd0, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method Clone, addr 0x67f5e48, size 0x68, virtual true, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509CertificateImpl* Clone();
 
-  /// @brief Method GetDSAPrivateKey, addr 0x680f2f0, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method GetDSAPrivateKey, addr 0x67f6568, size 0x90, virtual true, abstract: false, final false
   inline ::System::Security::Cryptography::DSA* GetDSAPrivateKey();
 
-  /// @brief Method GetRSAPrivateKey, addr 0x680f260, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method GetRSAPrivateKey, addr 0x67f64d8, size 0x90, virtual true, abstract: false, final false
   inline ::System::Security::Cryptography::RSA* GetRSAPrivateKey();
 
-  /// @brief Method GetRawCertData, addr 0x680ec54, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method GetRawCertData, addr 0x67f5ecc, size 0x38, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> GetRawCertData();
 
-  /// @brief Method ImportPkcs12, addr 0x680eb78, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method ImportPkcs12, addr 0x67f5df0, size 0x58, virtual false, abstract: false, final false
   inline ::Mono::Security::X509::X509Certificate* ImportPkcs12(::ArrayW<uint8_t> rawData, ::Microsoft::Win32::SafeHandles::SafePasswordHandle* password);
 
-  /// @brief Method ImportPkcs12, addr 0x680f380, size 0x738, virtual false, abstract: false, final false
+  /// @brief Method ImportPkcs12, addr 0x67f65f8, size 0x738, virtual false, abstract: false, final false
   inline ::Mono::Security::X509::X509Certificate* ImportPkcs12(::ArrayW<uint8_t> rawData, ::StringW password);
 
   static inline ::System::Security::Cryptography::X509Certificates::X509Certificate2ImplMono* New_ctor(::Mono::Security::X509::X509Certificate* cert);
@@ -100,7 +100,7 @@ public:
                                                                                                        ::System::Security::Cryptography::X509Certificates::X509KeyStorageFlags keyStorageFlags);
 
   /// [MonoTODO("by default this depends on the incomplete X509Chain")]
-  /// @brief Method Verify, addr 0x680fc00, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method Verify, addr 0x67f6e78, size 0x8c, virtual true, abstract: false, final false
   inline bool Verify(::System::Security::Cryptography::X509Certificates::X509Certificate2* thisCertificate);
 
   constexpr ::Mono::Security::X509::X509Certificate* const& __cordl_internal_get__cert() const;
@@ -115,42 +115,42 @@ public:
 
   constexpr void __cordl_internal_set_intermediateCerts(::System::Security::Cryptography::X509Certificates::X509CertificateImplCollection* value);
 
-  /// @brief Method .ctor, addr 0x680e99c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67f5c14, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Mono::Security::X509::X509Certificate* cert);
 
-  /// @brief Method .ctor, addr 0x680e9a8, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67f5c20, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor(::System::Security::Cryptography::X509Certificates::X509Certificate2ImplMono* other);
 
-  /// @brief Method .ctor, addr 0x680ea30, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67f5ca8, size 0x148, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> rawData, ::Microsoft::Win32::SafeHandles::SafePasswordHandle* password, ::System::Security::Cryptography::X509Certificates::X509KeyStorageFlags keyStorageFlags);
 
   static inline ::StringW getStaticF_empty_error();
 
   static inline ::ArrayW<uint8_t> getStaticF_signedData();
 
-  /// @brief Method get_Cert, addr 0x680ec38, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_Cert, addr 0x67f5eb0, size 0x1c, virtual false, abstract: false, final false
   inline ::Mono::Security::X509::X509Certificate* get_Cert();
 
-  /// @brief Method get_HasPrivateKey, addr 0x680ec8c, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method get_HasPrivateKey, addr 0x67f5f04, size 0x24, virtual true, abstract: false, final false
   inline bool get_HasPrivateKey();
 
-  /// @brief Method get_IntermediateCertificates, addr 0x680fd30, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IntermediateCertificates, addr 0x67f6fa8, size 0x8, virtual true, abstract: false, final false
   inline ::System::Security::Cryptography::X509Certificates::X509CertificateImplCollection* get_IntermediateCertificates();
 
-  /// @brief Method get_IsValid, addr 0x680e98c, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method get_IsValid, addr 0x67f5c04, size 0x10, virtual true, abstract: false, final false
   inline bool get_IsValid();
 
-  /// @brief Method get_MonoCertificate, addr 0x680fd38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MonoCertificate, addr 0x67f6fb0, size 0x8, virtual false, abstract: false, final false
   inline ::Mono::Security::X509::X509Certificate* get_MonoCertificate();
 
-  /// @brief Method get_PrivateKey, addr 0x680ecb0, size 0x418, virtual true, abstract: false, final false
+  /// @brief Method get_PrivateKey, addr 0x67f5f28, size 0x418, virtual true, abstract: false, final false
   inline ::System::Security::Cryptography::AsymmetricAlgorithm* get_PrivateKey();
 
   static inline void setStaticF_empty_error(::StringW value);
 
   static inline void setStaticF_signedData(::ArrayW<uint8_t> value);
 
-  /// @brief Method set_PrivateKey, addr 0x680f0c8, size 0x198, virtual true, abstract: false, final false
+  /// @brief Method set_PrivateKey, addr 0x67f6340, size 0x198, virtual true, abstract: false, final false
   inline void set_PrivateKey(::System::Security::Cryptography::AsymmetricAlgorithm* value);
 
 protected:
@@ -168,7 +168,7 @@ public:
   X509Certificate2ImplMono(X509Certificate2ImplMono const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12136 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12134 };
 
   /// @brief Field intermediateCerts, offset: 0xb0, size: 0x8, def value: None
   ::System::Security::Cryptography::X509Certificates::X509CertificateImplCollection* ___intermediateCerts;

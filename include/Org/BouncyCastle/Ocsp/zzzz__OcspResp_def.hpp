@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Ocsp/OcspResp.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(OcspResp)
 namespace Org::BouncyCastle::Asn1::Ocsp {
@@ -38,16 +38,16 @@ public:
   /// @brief Field resp, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_resp, put = __cordl_internal_set_resp)) ::Org::BouncyCastle::Asn1::Ocsp::OcspResponse* resp;
 
-  /// @brief Method Equals, addr 0x38281b0, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x38129c8, size 0xb8, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetEncoded, addr 0x3828198, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method GetEncoded, addr 0x38129b0, size 0x18, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetEncoded();
 
-  /// @brief Method GetHashCode, addr 0x3828268, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x3812a80, size 0x18, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetResponseObject, addr 0x3827fc8, size 0x1d0, virtual false, abstract: false, final false
+  /// @brief Method GetResponseObject, addr 0x38127e0, size 0x1d0, virtual false, abstract: false, final false
   inline ::System::Object* GetResponseObject();
 
   static inline ::Org::BouncyCastle::Ocsp::OcspResp* New_ctor(::Org::BouncyCastle::Asn1::Asn1InputStream* aIn);
@@ -64,19 +64,19 @@ public:
 
   constexpr void __cordl_internal_set_resp(::Org::BouncyCastle::Asn1::Ocsp::OcspResponse* value);
 
-  /// @brief Method .ctor, addr 0x3827e00, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3812618, size 0x128, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1InputStream* aIn);
 
-  /// @brief Method .ctor, addr 0x3827f28, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3812740, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* inStr);
 
-  /// @brief Method .ctor, addr 0x3827d90, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38125a8, size 0x70, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> resp);
 
-  /// @brief Method .ctor, addr 0x3827d88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38125a0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Ocsp::OcspResponse* resp);
 
-  /// @brief Method get_Status, addr 0x3827fa4, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_Status, addr 0x38127bc, size 0x24, virtual false, abstract: false, final false
   inline int32_t get_Status();
 
 protected:

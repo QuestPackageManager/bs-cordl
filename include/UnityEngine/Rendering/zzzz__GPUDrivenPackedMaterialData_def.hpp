@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/GPUDrivenPackedMaterialData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -29,22 +29,22 @@ public:
 
   __declspec(property(get = get_supportsCrossFade)) bool supportsCrossFade;
 
-  /// @brief Method Equals, addr 0x6fc8310, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Equals, addr 0x6faf594, size 0x14, virtual false, abstract: false, final false
   inline bool Equals(::UnityEngine::Rendering::GPUDrivenPackedMaterialData other);
 
-  /// @brief Method .ctor, addr 0x6fc8308, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6faf58c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_hasTessellation, addr 0x6fc82f0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_hasTessellation, addr 0x6faf574, size 0xc, virtual false, abstract: false, final false
   inline bool get_hasTessellation();
 
-  /// @brief Method get_isMotionVectorsPassEnabled, addr 0x6fc82e4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_isMotionVectorsPassEnabled, addr 0x6faf568, size 0xc, virtual false, abstract: false, final false
   inline bool get_isMotionVectorsPassEnabled();
 
-  /// @brief Method get_isTransparent, addr 0x6fc82d8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_isTransparent, addr 0x6faf55c, size 0xc, virtual false, abstract: false, final false
   inline bool get_isTransparent();
 
-  /// @brief Method get_supportsCrossFade, addr 0x6fc82fc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_supportsCrossFade, addr 0x6faf580, size 0xc, virtual false, abstract: false, final false
   inline bool get_supportsCrossFade();
 
   // Ctor Parameters []
@@ -55,7 +55,7 @@ public:
   constexpr GPUDrivenPackedMaterialData(uint32_t data) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10501 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10499 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };

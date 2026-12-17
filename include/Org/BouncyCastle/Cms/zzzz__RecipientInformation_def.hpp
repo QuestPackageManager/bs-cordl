@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Cms/RecipientInformation.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RecipientInformation)
 namespace Org::BouncyCastle::Asn1::X509 {
@@ -63,19 +63,19 @@ public:
   /// @brief Field secureReadable, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_secureReadable, put = __cordl_internal_set_secureReadable)) ::Org::BouncyCastle::Cms::CmsSecureReadable* secureReadable;
 
-  /// @brief Method GetContent, addr 0x397d5d4, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method GetContent, addr 0x3967dec, size 0x100, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetContent(::Org::BouncyCastle::Crypto::ICipherParameters* key);
 
-  /// @brief Method GetContentAlgorithmName, addr 0x397d26c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method GetContentAlgorithmName, addr 0x3967a84, size 0xc0, virtual false, abstract: false, final false
   inline ::StringW GetContentAlgorithmName();
 
-  /// @brief Method GetContentFromSessionKey, addr 0x397d3a0, size 0x234, virtual false, abstract: false, final false
+  /// @brief Method GetContentFromSessionKey, addr 0x3967bb8, size 0x234, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Cms::CmsTypedStream* GetContentFromSessionKey(::Org::BouncyCastle::Crypto::Parameters::KeyParameter* sKey);
 
   /// @brief Method GetContentStream, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::Org::BouncyCastle::Cms::CmsTypedStream* GetContentStream(::Org::BouncyCastle::Crypto::ICipherParameters* key);
 
-  /// @brief Method GetMac, addr 0x397d6d4, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method GetMac, addr 0x3967eec, size 0x178, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetMac();
 
   static inline ::Org::BouncyCastle::Cms::RecipientInformation* New_ctor(::Org::BouncyCastle::Asn1::X509::AlgorithmIdentifier* keyEncAlg, ::Org::BouncyCastle::Cms::CmsSecureReadable* secureReadable);
@@ -104,19 +104,19 @@ public:
 
   constexpr void __cordl_internal_set_secureReadable(::Org::BouncyCastle::Cms::CmsSecureReadable* value);
 
-  /// @brief Method .ctor, addr 0x397d1f4, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3967a0c, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::X509::AlgorithmIdentifier* keyEncAlg, ::Org::BouncyCastle::Cms::CmsSecureReadable* secureReadable);
 
-  /// @brief Method get_KeyEncryptionAlgOid, addr 0x397d33c, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method get_KeyEncryptionAlgOid, addr 0x3967b54, size 0x2c, virtual false, abstract: false, final false
   inline ::StringW get_KeyEncryptionAlgOid();
 
-  /// @brief Method get_KeyEncryptionAlgParams, addr 0x397d368, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method get_KeyEncryptionAlgParams, addr 0x3967b80, size 0x38, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* get_KeyEncryptionAlgParams();
 
-  /// @brief Method get_KeyEncryptionAlgorithmID, addr 0x397d334, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_KeyEncryptionAlgorithmID, addr 0x3967b4c, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::AlgorithmIdentifier* get_KeyEncryptionAlgorithmID();
 
-  /// @brief Method get_RecipientID, addr 0x397d32c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RecipientID, addr 0x3967b44, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Cms::RecipientID* get_RecipientID();
 
 protected:

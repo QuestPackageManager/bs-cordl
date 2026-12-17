@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/ProtocolViolationException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__InvalidOperationException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ProtocolViolationException)
 namespace System::Runtime::Serialization {
 class ISerializable;
@@ -32,7 +32,7 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*() noexcept;
 
-  /// @brief Method GetObjectData, addr 0x687406c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetObjectData, addr 0x685b2e4, size 0x8, virtual true, abstract: false, final false
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* serializationInfo, ::System::Runtime::Serialization::StreamingContext streamingContext);
 
   static inline ::System::Net::ProtocolViolationException* New_ctor();
@@ -42,17 +42,17 @@ public:
   static inline ::System::Net::ProtocolViolationException* New_ctor(::System::Runtime::Serialization::SerializationInfo* serializationInfo,
                                                                     ::System::Runtime::Serialization::StreamingContext streamingContext);
 
-  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x6874064, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x685b2dc, size 0x8, virtual true, abstract: false, final true
   inline void System_Runtime_Serialization_ISerializable_GetObjectData(::System::Runtime::Serialization::SerializationInfo* serializationInfo,
                                                                        ::System::Runtime::Serialization::StreamingContext streamingContext);
 
-  /// @brief Method .ctor, addr 0x6874054, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x685b2cc, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x686cd5c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6853fd4, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x687405c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x685b2d4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* serializationInfo, ::System::Runtime::Serialization::StreamingContext streamingContext);
 
   /// @brief Convert to "::System::Runtime::Serialization::ISerializable"
@@ -73,7 +73,7 @@ public:
   ProtocolViolationException(ProtocolViolationException const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12447 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12445 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

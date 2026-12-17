@@ -1,14 +1,14 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/GameScenesManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/ResourceManagement/AsyncOperations/zzzz__AsyncOperationHandle_1_def.hpp"
 #include "UnityEngine/ResourceManagement/ResourceProviders/zzzz__SceneInstance_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -316,7 +316,7 @@ public:
   static ::GlobalNamespace::GameScenesManager_SceneTransitionType const Replace;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22299 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22215 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -349,7 +349,7 @@ public:
 
   static inline ::GlobalNamespace::GameScenesManager_ScenesStackData* New_ctor(::System::Collections::Generic::IEnumerable_1<::StringW>* sceneNames);
 
-  /// @brief Method SetDiContainer, addr 0x35b41cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetDiContainer, addr 0x359e9e4, size 0x8, virtual false, abstract: false, final false
   inline void SetDiContainer(::Zenject::DiContainer* container);
 
   constexpr ::Zenject::DiContainer* const& __cordl_internal_get__container_k__BackingField() const;
@@ -364,15 +364,15 @@ public:
 
   constexpr void __cordl_internal_set_sceneNames(::System::Collections::Generic::List_1<::StringW>* value);
 
-  /// @brief Method .ctor, addr 0x35afe04, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x359a61c, size 0x60, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::IEnumerable_1<::StringW>* sceneNames);
 
   /// [CompilerGenerated]
-  /// @brief Method get_container, addr 0x35b41bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_container, addr 0x359e9d4, size 0x8, virtual false, abstract: false, final false
   inline ::Zenject::DiContainer* get_container();
 
   /// [CompilerGenerated]
-  /// @brief Method set_container, addr 0x35b41c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_container, addr 0x359e9dc, size 0x8, virtual false, abstract: false, final false
   inline void set_container(::Zenject::DiContainer* value);
 
 protected:
@@ -390,7 +390,7 @@ public:
   GameScenesManager_ScenesStackData(GameScenesManager_ScenesStackData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22300 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22216 };
 
   /// @brief Field sceneNames, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<::StringW>* ___sceneNames;
@@ -456,7 +456,7 @@ public:
   static ::GlobalNamespace::GameScenesManager_ScenePresentType const LoadAndDoNotActivate;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22301 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22217 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -515,7 +515,7 @@ public:
   static ::GlobalNamespace::GameScenesManager_SceneDismissType const Unload;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22302 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22218 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -548,10 +548,10 @@ public:
 
   static inline ::GlobalNamespace::GameScenesManager___c* New_ctor();
 
-  /// @brief Method <PreloadScene>b__41_0, addr 0x35b422c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method <PreloadScene>b__41_0, addr 0x359ea44, size 0x4, virtual false, abstract: false, final false
   inline void _PreloadScene_b__41_0(::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle_1<::UnityEngine::ResourceManagement::ResourceProviders::SceneInstance> handle);
 
-  /// @brief Method .ctor, addr 0x35b4228, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x359ea40, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::GameScenesManager___c* getStaticF___9();
@@ -579,7 +579,7 @@ public:
   GameScenesManager___c(GameScenesManager___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22303 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22219 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -600,7 +600,7 @@ public:
 
   static inline ::GlobalNamespace::GameScenesManager___c__DisplayClass46_0* New_ctor();
 
-  /// @brief Method <PushScenesAsync>b__0, addr 0x35b4230, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method <PushScenesAsync>b__0, addr 0x359ea48, size 0x64, virtual false, abstract: false, final false
   inline void _PushScenesAsync_b__0(::Zenject::DiContainer* container);
 
   constexpr ::System::Threading::Tasks::TaskCompletionSource_1<::Zenject::DiContainer*>* const& __cordl_internal_get_tcs() const;
@@ -609,7 +609,7 @@ public:
 
   constexpr void __cordl_internal_set_tcs(::System::Threading::Tasks::TaskCompletionSource_1<::Zenject::DiContainer*>* value);
 
-  /// @brief Method .ctor, addr 0x35b02f4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x359ab0c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -627,7 +627,7 @@ public:
   GameScenesManager___c__DisplayClass46_0(GameScenesManager___c__DisplayClass46_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22304 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22220 };
 
   /// @brief Field tcs, offset: 0x10, size: 0x8, def value: None
   ::System::Threading::Tasks::TaskCompletionSource_1<::Zenject::DiContainer*>* ___tcs;
@@ -663,10 +663,10 @@ public:
 
   static inline ::GlobalNamespace::GameScenesManager___c__DisplayClass47_0* New_ctor();
 
-  /// @brief Method <PushScenes>b__0, addr 0x35b4294, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method <PushScenes>b__0, addr 0x359eaac, size 0x6c, virtual false, abstract: false, final false
   inline void _PushScenes_b__0(::Zenject::DiContainer* container);
 
-  /// @brief Method <PushScenes>b__1, addr 0x35b4448, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method <PushScenes>b__1, addr 0x359ec60, size 0x7c, virtual false, abstract: false, final false
   inline void _PushScenes_b__1(::Zenject::DiContainer* container);
 
   constexpr ::UnityW<::GlobalNamespace::GameScenesManager> const& __cordl_internal_get___4__this() const;
@@ -693,7 +693,7 @@ public:
 
   constexpr void __cordl_internal_set_scenesTransitionSetupData(::GlobalNamespace::ScenesTransitionSetupData* value);
 
-  /// @brief Method .ctor, addr 0x35b06fc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x359af14, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -711,7 +711,7 @@ public:
   GameScenesManager___c__DisplayClass47_0(GameScenesManager___c__DisplayClass47_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22305 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22221 };
 
   /// @brief Field scenesStackData, offset: 0x10, size: 0x8, def value: None
   ::GlobalNamespace::GameScenesManager_ScenesStackData* ___scenesStackData;
@@ -755,7 +755,7 @@ public:
 
   static inline ::GlobalNamespace::GameScenesManager___c__DisplayClass48_0* New_ctor();
 
-  /// @brief Method <PopScenes>b__0, addr 0x35b44c4, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method <PopScenes>b__0, addr 0x359ecdc, size 0xbc, virtual false, abstract: false, final false
   inline void _PopScenes_b__0(::Zenject::DiContainer* container);
 
   constexpr ::UnityW<::GlobalNamespace::GameScenesManager> const& __cordl_internal_get___4__this() const;
@@ -770,7 +770,7 @@ public:
 
   constexpr void __cordl_internal_set_finishCallback(::System::Action_1<::Zenject::DiContainer*>* value);
 
-  /// @brief Method .ctor, addr 0x35b0ad0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x359b2e8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -788,7 +788,7 @@ public:
   GameScenesManager___c__DisplayClass48_0(GameScenesManager___c__DisplayClass48_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22306 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22222 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::GlobalNamespace::GameScenesManager> _____4__this;
@@ -819,7 +819,7 @@ public:
 
   static inline ::GlobalNamespace::GameScenesManager___c__DisplayClass49_0* New_ctor();
 
-  /// @brief Method <ReplaceScenesAsync>b__0, addr 0x35b4580, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method <ReplaceScenesAsync>b__0, addr 0x359ed98, size 0x64, virtual false, abstract: false, final false
   inline void _ReplaceScenesAsync_b__0(::Zenject::DiContainer* container);
 
   constexpr ::System::Threading::Tasks::TaskCompletionSource_1<::Zenject::DiContainer*>* const& __cordl_internal_get_tcs() const;
@@ -828,7 +828,7 @@ public:
 
   constexpr void __cordl_internal_set_tcs(::System::Threading::Tasks::TaskCompletionSource_1<::Zenject::DiContainer*>* value);
 
-  /// @brief Method .ctor, addr 0x35b0c28, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x359b440, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -846,7 +846,7 @@ public:
   GameScenesManager___c__DisplayClass49_0(GameScenesManager___c__DisplayClass49_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22307 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22223 };
 
   /// @brief Field tcs, offset: 0x10, size: 0x8, def value: None
   ::System::Threading::Tasks::TaskCompletionSource_1<::Zenject::DiContainer*>* ___tcs;
@@ -892,16 +892,16 @@ public:
 
   static inline ::GlobalNamespace::GameScenesManager___c__DisplayClass50_0* New_ctor();
 
-  /// @brief Method <ReplaceScenes>b__1, addr 0x35b46cc, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method <ReplaceScenes>b__1, addr 0x359eee4, size 0x34, virtual false, abstract: false, final false
   inline void _ReplaceScenes_b__1(::Zenject::DiContainer* emptySceneContainer);
 
-  /// @brief Method <ReplaceScenes>b__2, addr 0x35b45e4, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method <ReplaceScenes>b__2, addr 0x359edfc, size 0x6c, virtual false, abstract: false, final false
   inline void _ReplaceScenes_b__2(::Zenject::DiContainer* container);
 
-  /// @brief Method <ReplaceScenes>b__3, addr 0x35b4650, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method <ReplaceScenes>b__3, addr 0x359ee68, size 0x7c, virtual false, abstract: false, final false
   inline void _ReplaceScenes_b__3(::Zenject::DiContainer* container);
 
-  /// @brief Method <ReplaceScenes>g__PresentNewScenesCoroutine|0, addr 0x35b10d8, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method <ReplaceScenes>g__PresentNewScenesCoroutine|0, addr 0x359b8f0, size 0x124, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* _ReplaceScenes_g__PresentNewScenesCoroutine_0(::System::Collections::Generic::IReadOnlyList_1<::StringW>* scenesToDismiss, float_t presentMinDuration,
                                                                                            ::System::Action* presentAfterMinDurationCallback);
 
@@ -947,7 +947,7 @@ public:
 
   constexpr void __cordl_internal_set_shouldReclaimMemory(bool value);
 
-  /// @brief Method .ctor, addr 0x35b10d4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x359b8ec, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -965,7 +965,7 @@ public:
   GameScenesManager___c__DisplayClass50_0(GameScenesManager___c__DisplayClass50_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22308 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22224 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::GlobalNamespace::GameScenesManager> _____4__this;
@@ -1044,13 +1044,13 @@ public:
 
   static inline ::GlobalNamespace::GameScenesManager___c__DisplayClass51_0* New_ctor();
 
-  /// @brief Method <ClearAndOpenScenes>b__0, addr 0x35b4700, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method <ClearAndOpenScenes>b__0, addr 0x359ef18, size 0x130, virtual false, abstract: false, final false
   inline void _ClearAndOpenScenes_b__0(::Zenject::DiContainer* emptySceneContainer);
 
-  /// @brief Method <ClearAndOpenScenes>b__1, addr 0x35b4830, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method <ClearAndOpenScenes>b__1, addr 0x359f048, size 0x6c, virtual false, abstract: false, final false
   inline void _ClearAndOpenScenes_b__1(::Zenject::DiContainer* container);
 
-  /// @brief Method <ClearAndOpenScenes>b__2, addr 0x35b489c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method <ClearAndOpenScenes>b__2, addr 0x359f0b4, size 0x7c, virtual false, abstract: false, final false
   inline void _ClearAndOpenScenes_b__2(::Zenject::DiContainer* container);
 
   constexpr ::UnityW<::GlobalNamespace::GameScenesManager> const& __cordl_internal_get___4__this() const;
@@ -1101,7 +1101,7 @@ public:
 
   constexpr void __cordl_internal_set_scenesTransitionSetupData(::GlobalNamespace::ScenesTransitionSetupData* value);
 
-  /// @brief Method .ctor, addr 0x35b1b54, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x359c36c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1119,7 +1119,7 @@ public:
   GameScenesManager___c__DisplayClass51_0(GameScenesManager___c__DisplayClass51_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22309 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22225 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::GlobalNamespace::GameScenesManager> _____4__this;
@@ -1190,10 +1190,10 @@ public:
 
   static inline ::GlobalNamespace::GameScenesManager___c__DisplayClass52_0* New_ctor();
 
-  /// @brief Method <AppendScenes>b__0, addr 0x35b4918, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method <AppendScenes>b__0, addr 0x359f130, size 0x6c, virtual false, abstract: false, final false
   inline void _AppendScenes_b__0(::Zenject::DiContainer* container);
 
-  /// @brief Method <AppendScenes>b__1, addr 0x35b4984, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method <AppendScenes>b__1, addr 0x359f19c, size 0x7c, virtual false, abstract: false, final false
   inline void _AppendScenes_b__1(::Zenject::DiContainer* container);
 
   constexpr ::UnityW<::GlobalNamespace::GameScenesManager> const& __cordl_internal_get___4__this() const;
@@ -1220,7 +1220,7 @@ public:
 
   constexpr void __cordl_internal_set_scenesTransitionSetupData(::GlobalNamespace::ScenesTransitionSetupData* value);
 
-  /// @brief Method .ctor, addr 0x35b1ff4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x359c80c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1238,7 +1238,7 @@ public:
   GameScenesManager___c__DisplayClass52_0(GameScenesManager___c__DisplayClass52_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22310 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22226 };
 
   /// @brief Field scenesStackData, offset: 0x10, size: 0x8, def value: None
   ::GlobalNamespace::GameScenesManager_ScenesStackData* ___scenesStackData;
@@ -1285,10 +1285,10 @@ public:
 
   static inline ::GlobalNamespace::GameScenesManager___c__DisplayClass53_0* New_ctor();
 
-  /// @brief Method <RemoveScenes>b__0, addr 0x35b4a00, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method <RemoveScenes>b__0, addr 0x359f218, size 0xbc, virtual false, abstract: false, final false
   inline void _RemoveScenes_b__0(::Zenject::DiContainer* container);
 
-  /// @brief Method <RemoveScenes>b__1, addr 0x35b4abc, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method <RemoveScenes>b__1, addr 0x359f2d4, size 0x68, virtual false, abstract: false, final false
   inline bool _RemoveScenes_b__1(::StringW scene);
 
   constexpr ::UnityW<::GlobalNamespace::GameScenesManager> const& __cordl_internal_get___4__this() const;
@@ -1309,7 +1309,7 @@ public:
 
   constexpr void __cordl_internal_set_sceneNamesToRemove(::ArrayW<::StringW> value);
 
-  /// @brief Method .ctor, addr 0x35b248c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x359cca4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1327,7 +1327,7 @@ public:
   GameScenesManager___c__DisplayClass53_0(GameScenesManager___c__DisplayClass53_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22311 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22227 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::GlobalNamespace::GameScenesManager> _____4__this;
@@ -1370,7 +1370,7 @@ public:
 
   static inline ::GlobalNamespace::GameScenesManager___c__DisplayClass54_0* New_ctor();
 
-  /// @brief Method <ActivateScenes>b__0, addr 0x35b4b24, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method <ActivateScenes>b__0, addr 0x359f33c, size 0x74, virtual false, abstract: false, final false
   inline void _ActivateScenes_b__0(::Zenject::DiContainer* container);
 
   constexpr ::UnityW<::GlobalNamespace::GameScenesManager> const& __cordl_internal_get___4__this() const;
@@ -1391,7 +1391,7 @@ public:
 
   constexpr void __cordl_internal_set_scenesTransitionSetupData(::GlobalNamespace::ScenesTransitionSetupData* value);
 
-  /// @brief Method .ctor, addr 0x35b26f0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x359cf08, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1409,7 +1409,7 @@ public:
   GameScenesManager___c__DisplayClass54_0(GameScenesManager___c__DisplayClass54_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22312 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22228 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::GlobalNamespace::GameScenesManager> _____4__this;
@@ -1452,7 +1452,7 @@ public:
 
   static inline ::GlobalNamespace::GameScenesManager___c__DisplayClass55_0* New_ctor();
 
-  /// @brief Method <DeactivateScenes>b__0, addr 0x35b4b98, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method <DeactivateScenes>b__0, addr 0x359f3b0, size 0x74, virtual false, abstract: false, final false
   inline void _DeactivateScenes_b__0(::Zenject::DiContainer* container);
 
   constexpr ::UnityW<::GlobalNamespace::GameScenesManager> const& __cordl_internal_get___4__this() const;
@@ -1473,7 +1473,7 @@ public:
 
   constexpr void __cordl_internal_set_scenesTransitionSetupData(::GlobalNamespace::ScenesTransitionSetupData* value);
 
-  /// @brief Method .ctor, addr 0x35b2954, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x359d16c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1491,7 +1491,7 @@ public:
   GameScenesManager___c__DisplayClass55_0(GameScenesManager___c__DisplayClass55_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22313 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22229 };
 
   /// @brief Field <>4__this, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::GlobalNamespace::GameScenesManager> _____4__this;
@@ -1527,7 +1527,7 @@ public:
 
   static inline ::GlobalNamespace::GameScenesManager___c__DisplayClass63_0* New_ctor();
 
-  /// @brief Method <WaitUntilTaskCompleted>b__0, addr 0x35b4c10, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method <WaitUntilTaskCompleted>b__0, addr 0x359f428, size 0x18, virtual false, abstract: false, final false
   inline bool _WaitUntilTaskCompleted_b__0();
 
   constexpr ::System::Threading::Tasks::Task* const& __cordl_internal_get_task() const;
@@ -1536,7 +1536,7 @@ public:
 
   constexpr void __cordl_internal_set_task(::System::Threading::Tasks::Task* value);
 
-  /// @brief Method .ctor, addr 0x35b4c0c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x359f424, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1554,7 +1554,7 @@ public:
   GameScenesManager___c__DisplayClass63_0(GameScenesManager___c__DisplayClass63_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22314 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22230 };
 
   /// @brief Field task, offset: 0x10, size: 0x8, def value: None
   ::System::Threading::Tasks::Task* ___task;
@@ -1600,26 +1600,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x35b4c2c, size 0x134, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x359f444, size 0x134, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::GlobalNamespace::GameScenesManager__LoadOneScene_d__58* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x35b4d60, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x359f578, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x35b4d68, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x359f580, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x35b4da0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x359f5b8, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x35b4c28, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x359f440, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -1647,7 +1647,7 @@ public:
   constexpr void __cordl_internal_set_sceneName(::StringW value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x35b2958, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x359d170, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -1674,7 +1674,7 @@ public:
   GameScenesManager__LoadOneScene_d__58(GameScenesManager__LoadOneScene_d__58 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22315 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22231 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -1788,26 +1788,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x35b4de8, size 0x1a2c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x359f600, size 0x1a2c, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::GlobalNamespace::GameScenesManager__ScenesTransitionCoroutine_d__60* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x35b697c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x35a1194, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x35b6984, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x35a119c, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x35b69bc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x35a11d4, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x35b4da8, size 0x40, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x359f5c0, size 0x40, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -1933,14 +1933,14 @@ public:
 
   constexpr void __cordl_internal_set_shouldReclaimMemory(bool value);
 
-  /// @brief Method <>m__Finally1, addr 0x35b6814, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method <>m__Finally1, addr 0x35a102c, size 0xb4, virtual false, abstract: false, final false
   inline void __m__Finally1();
 
-  /// @brief Method <>m__Finally2, addr 0x35b68c8, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method <>m__Finally2, addr 0x35a10e0, size 0xb4, virtual false, abstract: false, final false
   inline void __m__Finally2();
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x35b2968, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x359d180, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -1967,7 +1967,7 @@ public:
   GameScenesManager__ScenesTransitionCoroutine_d__60(GameScenesManager__ScenesTransitionCoroutine_d__60 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22316 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22232 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -2108,26 +2108,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x35b69c8, size 0x12c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x35a11e0, size 0x12c, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::GlobalNamespace::GameScenesManager__UnloadOneScene_d__59* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x35b6af4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x35a130c, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x35b6afc, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x35a1314, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x35b6b34, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x35a134c, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x35b69c4, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x35a11dc, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -2155,7 +2155,7 @@ public:
   constexpr void __cordl_internal_set_sceneName(::StringW value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x35b2960, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x359d178, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -2182,7 +2182,7 @@ public:
   GameScenesManager__UnloadOneScene_d__59(GameScenesManager__UnloadOneScene_d__59 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22317 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22233 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -2243,26 +2243,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x35b6b40, size 0x278, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x35a1358, size 0x278, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::GlobalNamespace::GameScenesManager__WaitUntilTaskCompleted_d__63* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x35b6db8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x35a15d0, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x35b6dc0, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x35a15d8, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x35b6df8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x35a1610, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x35b6b3c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x35a1354, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -2290,7 +2290,7 @@ public:
   constexpr void __cordl_internal_set_task(::System::Threading::Tasks::Task* value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x35b2cd4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x359d4ec, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -2317,7 +2317,7 @@ public:
   GameScenesManager__WaitUntilTaskCompleted_d__63(GameScenesManager__WaitUntilTaskCompleted_d__63 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22318 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22234 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -2449,127 +2449,127 @@ public:
 
   __declspec(property(get = get_waitUntilSceneTransitionFinish)) ::UnityEngine::WaitUntil* waitUntilSceneTransitionFinish;
 
-  /// @brief Method ActivatePresentedSceneRootObjects, addr 0x35b2cdc, size 0x48c, virtual false, abstract: false, final false
+  /// @brief Method ActivatePresentedSceneRootObjects, addr 0x359d4f4, size 0x48c, virtual false, abstract: false, final false
   static inline void ActivatePresentedSceneRootObjects(::System::Collections::Generic::IEnumerable_1<::StringW>* scenesToPresent);
 
-  /// @brief Method ActivateScenes, addr 0x35b2490, size 0x260, virtual false, abstract: false, final false
+  /// @brief Method ActivateScenes, addr 0x359cca8, size 0x260, virtual false, abstract: false, final false
   inline void ActivateScenes(::GlobalNamespace::ScenesTransitionSetupData* scenesTransitionSetupData, float_t minDuration, ::System::Action* afterMinDurationCallback,
                              ::System::Action_1<::Zenject::DiContainer*>* finishCallback);
 
-  /// @brief Method AppendScenes, addr 0x35b1b58, size 0x49c, virtual false, abstract: false, final false
+  /// @brief Method AppendScenes, addr 0x359c370, size 0x49c, virtual false, abstract: false, final false
   inline void AppendScenes(::GlobalNamespace::ScenesTransitionSetupData* scenesTransitionSetupData, bool activateScenes, float_t minDuration, ::System::Action* afterMinDurationCallback,
                            ::System::Action_1<::Zenject::DiContainer*>* finishCallback);
 
-  /// @brief Method AreAllScenesInStack, addr 0x35b342c, size 0x2bc, virtual false, abstract: false, final false
+  /// @brief Method AreAllScenesInStack, addr 0x359dc44, size 0x2bc, virtual false, abstract: false, final false
   inline bool AreAllScenesInStack(::System::Collections::Generic::IEnumerable_1<::StringW>* sceneNames);
 
-  /// @brief Method BackupToListAndDisableCurrentEventSystem, addr 0x35b2b20, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method BackupToListAndDisableCurrentEventSystem, addr 0x359d338, size 0x160, virtual false, abstract: false, final false
   inline void BackupToListAndDisableCurrentEventSystem(::by_ref<::System::Collections::Generic::List_1<::UnityW<::UnityEngine::EventSystems::EventSystem>>*> list);
 
-  /// @brief Method ClearAndOpenScenes, addr 0x35b11fc, size 0x958, virtual false, abstract: false, final false
+  /// @brief Method ClearAndOpenScenes, addr 0x359ba14, size 0x958, virtual false, abstract: false, final false
   inline void ClearAndOpenScenes(::GlobalNamespace::ScenesTransitionSetupData* scenesTransitionSetupData, float_t minDuration, ::System::Action* afterMinDurationCallback,
                                  ::System::Action_1<::Zenject::DiContainer*>* finishCallback, bool unloadAllScenes);
 
-  /// @brief Method DeactivateScenes, addr 0x35b26f4, size 0x260, virtual false, abstract: false, final false
+  /// @brief Method DeactivateScenes, addr 0x359cf0c, size 0x260, virtual false, abstract: false, final false
   inline void DeactivateScenes(::GlobalNamespace::ScenesTransitionSetupData* scenesTransitionSetupData, float_t minDuration, ::System::Action* afterMinDurationCallback,
                                ::System::Action_1<::Zenject::DiContainer*>* finishCallback);
 
-  /// @brief Method GetCurrentlyLoadedSceneNames, addr 0x35af4b4, size 0x24c, virtual false, abstract: false, final false
+  /// @brief Method GetCurrentlyLoadedSceneNames, addr 0x3599ccc, size 0x24c, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::StringW>* GetCurrentlyLoadedSceneNames();
 
-  /// @brief Method IsAnySceneInStack, addr 0x35b3168, size 0x2c4, virtual false, abstract: false, final false
+  /// @brief Method IsAnySceneInStack, addr 0x359d980, size 0x2c4, virtual false, abstract: false, final false
   inline bool IsAnySceneInStack(::System::Collections::Generic::IEnumerable_1<::StringW>* sceneNames);
 
-  /// @brief Method IsSceneActiveOrLoading, addr 0x35b01ac, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method IsSceneActiveOrLoading, addr 0x359a9c4, size 0x4, virtual false, abstract: false, final false
   inline bool IsSceneActiveOrLoading(::StringW sceneName);
 
-  /// @brief Method IsSceneInStack, addr 0x35afc2c, size 0x1d8, virtual false, abstract: false, final false
+  /// @brief Method IsSceneInStack, addr 0x359a444, size 0x1d8, virtual false, abstract: false, final false
   inline bool IsSceneInStack(::StringW searchSceneName);
 
-  /// @brief Method IsSceneOnTop, addr 0x35af338, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method IsSceneOnTop, addr 0x3599b50, size 0xc8, virtual false, abstract: false, final false
   inline bool IsSceneOnTop(::StringW sceneName);
 
   /// [IteratorStateMachine(typeof(GameScenesManager::<LoadOneScene>d__58))]
-  /// @brief Method LoadOneScene, addr 0x35afe64, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method LoadOneScene, addr 0x359a67c, size 0x60, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* LoadOneScene(::StringW sceneName);
 
-  /// @brief Method LoadSingleScene, addr 0x35af9ac, size 0x280, virtual false, abstract: false, final false
+  /// @brief Method LoadSingleScene, addr 0x359a1c4, size 0x280, virtual false, abstract: false, final false
   inline void LoadSingleScene(::StringW sceneName);
 
   /// [Conditional("GamesScenesManagerLogging")]
-  /// @brief Method Log, addr 0x35b3fe0, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method Log, addr 0x359e7f8, size 0x5c, virtual false, abstract: false, final false
   static inline void Log(::StringW message);
 
-  /// @brief Method MarkSceneAsPersistent, addr 0x35ae3a4, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method MarkSceneAsPersistent, addr 0x3598bbc, size 0x70, virtual false, abstract: false, final false
   inline void MarkSceneAsPersistent(::StringW sceneName);
 
-  /// @brief Method MoveGameObjectsFromContainerToSceneRoot, addr 0x35b3c50, size 0x390, virtual false, abstract: false, final false
+  /// @brief Method MoveGameObjectsFromContainerToSceneRoot, addr 0x359e468, size 0x390, virtual false, abstract: false, final false
   inline void MoveGameObjectsFromContainerToSceneRoot(::StringW sceneName);
 
   static inline ::GlobalNamespace::GameScenesManager* New_ctor();
 
-  /// @brief Method PopScenes, addr 0x35b07d4, size 0x2fc, virtual false, abstract: false, final false
+  /// @brief Method PopScenes, addr 0x359afec, size 0x2fc, virtual false, abstract: false, final false
   inline void PopScenes(float_t minDuration, ::System::Action* afterMinDurationCallback, ::System::Action_1<::Zenject::DiContainer*>* finishCallback);
 
-  /// @brief Method PreloadScene, addr 0x35af700, size 0x214, virtual false, abstract: false, final false
+  /// @brief Method PreloadScene, addr 0x3599f18, size 0x214, virtual false, abstract: false, final false
   inline void PreloadScene(::StringW sceneName);
 
-  /// @brief Method PushScenes, addr 0x35b02f8, size 0x404, virtual false, abstract: false, final false
+  /// @brief Method PushScenes, addr 0x359ab10, size 0x404, virtual false, abstract: false, final false
   inline void PushScenes(::GlobalNamespace::ScenesTransitionSetupData* scenesTransitionSetupData, float_t minDuration, ::System::Action* afterMinDurationCallback,
                          ::System::Action_1<::Zenject::DiContainer*>* finishCallback);
 
-  /// @brief Method PushScenesAsync, addr 0x35b01b0, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method PushScenesAsync, addr 0x359a9c8, size 0x144, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<::Zenject::DiContainer*>* PushScenesAsync(::GlobalNamespace::ScenesTransitionSetupData* scenesTransitionSetupData, float_t minDuration,
                                                                                       ::System::Action* afterMinDurationCallback);
 
-  /// @brief Method RegisterExternallyLoadedScene, addr 0x35af914, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method RegisterExternallyLoadedScene, addr 0x359a12c, size 0x98, virtual false, abstract: false, final false
   inline void
   RegisterExternallyLoadedScene(::StringW sceneName,
                                 ::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle_1<::UnityEngine::ResourceManagement::ResourceProviders::SceneInstance> asyncOperationHandle);
 
-  /// @brief Method RemoveSceneFromStack, addr 0x35b000c, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method RemoveSceneFromStack, addr 0x359a824, size 0x140, virtual false, abstract: false, final false
   inline void RemoveSceneFromStack(::StringW sceneName);
 
-  /// @brief Method RemoveScenes, addr 0x35b1ff8, size 0x494, virtual false, abstract: false, final false
+  /// @brief Method RemoveScenes, addr 0x359c810, size 0x494, virtual false, abstract: false, final false
   inline void RemoveScenes(::GlobalNamespace::ScenesTransitionSetupData* scenesTransitionSetupData, float_t minDuration, ::System::Action* afterMinDurationCallback,
                            ::System::Action_1<::Zenject::DiContainer*>* finishCallback);
 
-  /// @brief Method ReparentRootGameObjectsToDisabledGameObject, addr 0x35b39d8, size 0x278, virtual false, abstract: false, final false
+  /// @brief Method ReparentRootGameObjectsToDisabledGameObject, addr 0x359e1f0, size 0x278, virtual false, abstract: false, final false
   inline void ReparentRootGameObjectsToDisabledGameObject(::StringW sceneName);
 
-  /// @brief Method ReplaceScenes, addr 0x35b0c2c, size 0x4a8, virtual false, abstract: false, final false
+  /// @brief Method ReplaceScenes, addr 0x359b444, size 0x4a8, virtual false, abstract: false, final false
   inline void ReplaceScenes(::GlobalNamespace::ScenesTransitionSetupData* scenesTransitionSetupData, bool shouldReclaimMemory,
                             ::ArrayW<::System::Collections::IEnumerator*> beforeNewScenesActivateRoutines, float_t minDuration, ::System::Action* afterMinDurationCallback,
                             ::System::Action_1<::Zenject::DiContainer*>* finishCallback);
 
-  /// @brief Method ReplaceScenesAsync, addr 0x35b0ad4, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method ReplaceScenesAsync, addr 0x359b2ec, size 0x154, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<::Zenject::DiContainer*>* ReplaceScenesAsync(::GlobalNamespace::ScenesTransitionSetupData* scenesTransitionSetupData, bool shouldReclaimMemory,
                                                                                          ::ArrayW<::System::Collections::IEnumerator*> beforeNewScenesActivateRoutines, float_t minDuration,
                                                                                          ::System::Action* afterMinDurationCallback);
 
   /// [IteratorStateMachine(typeof(GameScenesManager::<ScenesTransitionCoroutine>d__60))]
-  /// @brief Method ScenesTransitionCoroutine, addr 0x35b0700, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method ScenesTransitionCoroutine, addr 0x359af18, size 0xd4, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator*
   ScenesTransitionCoroutine(::GlobalNamespace::ScenesTransitionSetupData* newScenesTransitionSetupData, ::System::Collections::Generic::IReadOnlyList_1<::StringW>* scenesToPresent,
                             ::GlobalNamespace::GameScenesManager_ScenePresentType presentType, ::System::Collections::Generic::IReadOnlyList_1<::StringW>* scenesToDismiss,
                             ::GlobalNamespace::GameScenesManager_SceneDismissType dismissType, float_t minDuration, bool canTriggerGarbageCollector, ::System::Action* afterMinDurationCallback,
                             ::System::Action_1<::Zenject::DiContainer*>* extraBindingsCallback, ::System::Action_1<::Zenject::DiContainer*>* finishCallback, bool shouldReclaimMemory);
 
-  /// @brief Method SetActiveRootObjectsInScenes, addr 0x35b36e8, size 0x2f0, virtual false, abstract: false, final false
+  /// @brief Method SetActiveRootObjectsInScenes, addr 0x359df00, size 0x2f0, virtual false, abstract: false, final false
   inline void SetActiveRootObjectsInScenes(::System::Collections::Generic::IEnumerable_1<::StringW>* sceneNames, bool value);
 
-  /// @brief Method ShouldUnloadUnusedAssets, addr 0x35b2970, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method ShouldUnloadUnusedAssets, addr 0x359d188, size 0x1b0, virtual false, abstract: false, final false
   static inline bool ShouldUnloadUnusedAssets(::System::Collections::Generic::IReadOnlyList_1<::StringW>* scenesToDismiss);
 
   /// [IteratorStateMachine(typeof(GameScenesManager::<UnloadOneScene>d__59))]
-  /// @brief Method UnloadOneScene, addr 0x35b014c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method UnloadOneScene, addr 0x359a964, size 0x60, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* UnloadOneScene(::StringW sceneName);
 
-  /// @brief Method UnloadSingleScene, addr 0x35afec4, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method UnloadSingleScene, addr 0x359a6dc, size 0x148, virtual false, abstract: false, final false
   inline void UnloadSingleScene(::StringW sceneName);
 
   /// [IteratorStateMachine(typeof(GameScenesManager::<WaitUntilTaskCompleted>d__63))]
-  /// @brief Method WaitUntilTaskCompleted, addr 0x35b2c80, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method WaitUntilTaskCompleted, addr 0x359d498, size 0x54, virtual false, abstract: false, final false
   static inline ::System::Collections::IEnumerator* WaitUntilTaskCompleted(::System::Threading::Tasks::Task* task);
 
   constexpr ::GlobalNamespace::GameScenesManager_SceneTransitionType const& __cordl_internal_get__currentSceneTransitionType() const;
@@ -2653,69 +2653,69 @@ public:
 
   constexpr void __cordl_internal_set_transitionDidStartEvent(::System::Action_2<::GlobalNamespace::GameScenesManager_SceneTransitionType, float_t>* value);
 
-  /// @brief Method .ctor, addr 0x35b403c, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x359e854, size 0x170, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method <get_waitUntilSceneTransitionFinish>b__28_0, addr 0x35b41ac, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method <get_waitUntilSceneTransitionFinish>b__28_0, addr 0x359e9c4, size 0x10, virtual false, abstract: false, final false
   inline bool _get_waitUntilSceneTransitionFinish_b__28_0();
 
   /// [CompilerGenerated]
-  /// @brief Method add_beforeDismissingScenesEvent, addr 0x35ae414, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_beforeDismissingScenesEvent, addr 0x3598c2c, size 0xc0, virtual false, abstract: false, final false
   inline void add_beforeDismissingScenesEvent(::System::Action_1<::System::Collections::Generic::IReadOnlyList_1<::StringW>*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_installEarlyBindingsEvent, addr 0x35af15c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_installEarlyBindingsEvent, addr 0x3599974, size 0xc0, virtual false, abstract: false, final false
   inline void add_installEarlyBindingsEvent(::System::Action_2<::GlobalNamespace::ScenesTransitionSetupData*, ::Zenject::DiContainer*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_scenesWillBeDismissedAfterLoadEvent, addr 0x35aee5c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_scenesWillBeDismissedAfterLoadEvent, addr 0x3599674, size 0xc0, virtual false, abstract: false, final false
   inline void add_scenesWillBeDismissedAfterLoadEvent(::System::Action_1<::System::Collections::Generic::IReadOnlyList_1<::StringW>*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_transitionDidFinishEvent, addr 0x35aefdc, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_transitionDidFinishEvent, addr 0x35997f4, size 0xc0, virtual false, abstract: false, final false
   inline void add_transitionDidFinishEvent(::System::Action_3<::GlobalNamespace::GameScenesManager_SceneTransitionType, ::GlobalNamespace::ScenesTransitionSetupData*, ::Zenject::DiContainer*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_transitionDidStartEvent, addr 0x35aecdc, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_transitionDidStartEvent, addr 0x35994f4, size 0xc0, virtual false, abstract: false, final false
   inline void add_transitionDidStartEvent(::System::Action_2<::GlobalNamespace::GameScenesManager_SceneTransitionType, float_t>* value);
 
-  /// @brief Method get_currentSceneTransitionType, addr 0x35af400, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_currentSceneTransitionType, addr 0x3599c18, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::GameScenesManager_SceneTransitionType get_currentSceneTransitionType();
 
-  /// @brief Method get_currentScenesContainer, addr 0x35af2dc, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_currentScenesContainer, addr 0x3599af4, size 0x5c, virtual false, abstract: false, final false
   inline ::Zenject::DiContainer* get_currentScenesContainer();
 
-  /// @brief Method get_isInTransition, addr 0x35adab0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_isInTransition, addr 0x35982c8, size 0x10, virtual false, abstract: false, final false
   inline bool get_isInTransition();
 
-  /// @brief Method get_sceneNameToSceneOperationHandlesDictionary, addr 0x35af4ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_sceneNameToSceneOperationHandlesDictionary, addr 0x3599cc4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::Dictionary_2<::StringW,
                                                       ::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle_1<::UnityEngine::ResourceManagement::ResourceProviders::SceneInstance>>*
   get_sceneNameToSceneOperationHandlesDictionary();
 
-  /// @brief Method get_waitUntilSceneTransitionFinish, addr 0x35af408, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_waitUntilSceneTransitionFinish, addr 0x3599c20, size 0xa4, virtual false, abstract: false, final false
   inline ::UnityEngine::WaitUntil* get_waitUntilSceneTransitionFinish();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_beforeDismissingScenesEvent, addr 0x35ad8b4, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_beforeDismissingScenesEvent, addr 0x35980cc, size 0xc0, virtual false, abstract: false, final false
   inline void remove_beforeDismissingScenesEvent(::System::Action_1<::System::Collections::Generic::IReadOnlyList_1<::StringW>*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_installEarlyBindingsEvent, addr 0x35af21c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_installEarlyBindingsEvent, addr 0x3599a34, size 0xc0, virtual false, abstract: false, final false
   inline void remove_installEarlyBindingsEvent(::System::Action_2<::GlobalNamespace::ScenesTransitionSetupData*, ::Zenject::DiContainer*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_scenesWillBeDismissedAfterLoadEvent, addr 0x35aef1c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_scenesWillBeDismissedAfterLoadEvent, addr 0x3599734, size 0xc0, virtual false, abstract: false, final false
   inline void remove_scenesWillBeDismissedAfterLoadEvent(::System::Action_1<::System::Collections::Generic::IReadOnlyList_1<::StringW>*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_transitionDidFinishEvent, addr 0x35af09c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_transitionDidFinishEvent, addr 0x35998b4, size 0xc0, virtual false, abstract: false, final false
   inline void
   remove_transitionDidFinishEvent(::System::Action_3<::GlobalNamespace::GameScenesManager_SceneTransitionType, ::GlobalNamespace::ScenesTransitionSetupData*, ::Zenject::DiContainer*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_transitionDidStartEvent, addr 0x35aed9c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_transitionDidStartEvent, addr 0x35995b4, size 0xc0, virtual false, abstract: false, final false
   inline void remove_transitionDidStartEvent(::System::Action_2<::GlobalNamespace::GameScenesManager_SceneTransitionType, float_t>* value);
 
 protected:
@@ -2733,7 +2733,7 @@ public:
   GameScenesManager(GameScenesManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22319 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22235 };
 
   /// @brief Field kEmptyTransitionSceneName offset 0xffffffff size 0x8
   static constexpr ::ConstString kEmptyTransitionSceneName{ u"EmptyTransition" };

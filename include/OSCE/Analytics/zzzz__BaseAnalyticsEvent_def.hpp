@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "OSCE/Analytics/BaseAnalyticsEvent.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BaseAnalyticsEvent)
 namespace GlobalNamespace {
@@ -51,27 +51,27 @@ public:
   /// @brief Convert operator to "::OSCE::Networking::IPureCSharpPoolElement"
   constexpr operator ::OSCE::Networking::IPureCSharpPoolElement*() noexcept;
 
-  /// @brief Method ApplyBasicFields, addr 0x6391e40, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method ApplyBasicFields, addr 0x63790b8, size 0x2c, virtual true, abstract: false, final false
   inline void ApplyBasicFields(::OSCE::Analytics::AnalyticsManager* manager);
 
-  /// @brief Method ApplyTime, addr 0x6391dc0, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method ApplyTime, addr 0x6379038, size 0x80, virtual true, abstract: false, final false
   inline void ApplyTime(::OSCE::Analytics::AnalyticsManager* manager, int32_t timestamp);
 
-  /// @brief Method ConvertToLoggerEvent, addr 0x6391d54, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method ConvertToLoggerEvent, addr 0x6378fcc, size 0x6c, virtual true, abstract: false, final false
   inline ::OSCE::Analytics::LoggerAnalyticsEvent ConvertToLoggerEvent();
 
-  /// @brief Method EventRequiresAnalyticsID, addr 0x6391c74, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method EventRequiresAnalyticsID, addr 0x6378eec, size 0x20, virtual true, abstract: false, final false
   inline bool EventRequiresAnalyticsID();
 
-  /// @brief Method GetIDType, addr 0x6391c6c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetIDType, addr 0x6378ee4, size 0x8, virtual true, abstract: false, final false
   inline ::GlobalNamespace::IDType GetIDType();
 
   static inline ::OSCE::Analytics::BaseAnalyticsEvent* New_ctor();
 
-  /// @brief Method ReturnEventToPool, addr 0x6391ce4, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method ReturnEventToPool, addr 0x6378f5c, size 0x70, virtual true, abstract: false, final false
   inline void ReturnEventToPool();
 
-  /// @brief Method ReturnedToPool, addr 0x6391c94, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method ReturnedToPool, addr 0x6378f0c, size 0x50, virtual true, abstract: false, final false
   inline void ReturnedToPool();
 
   constexpr bool const& __cordl_internal_get__CreatedByPool_k__BackingField() const;
@@ -92,26 +92,26 @@ public:
 
   constexpr void __cordl_internal_set_client_time(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6391e6c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63790e4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_CreatedByPool, addr 0x6391c5c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_CreatedByPool, addr 0x6378ed4, size 0x8, virtual true, abstract: false, final true
   inline bool get_CreatedByPool();
 
   /// [CompilerGenerated]
-  /// @brief Method get_logger, addr 0x6391c4c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_logger, addr 0x6378ec4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_logger();
 
   /// @brief Convert to "::OSCE::Networking::IPureCSharpPoolElement"
   constexpr ::OSCE::Networking::IPureCSharpPoolElement* i___OSCE__Networking__IPureCSharpPoolElement() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_CreatedByPool, addr 0x6391c64, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method set_CreatedByPool, addr 0x6378edc, size 0x8, virtual true, abstract: false, final true
   inline void set_CreatedByPool(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_logger, addr 0x6391c54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_logger, addr 0x6378ecc, size 0x8, virtual false, abstract: false, final false
   inline void set_logger(::StringW value);
 
 protected:
@@ -129,7 +129,7 @@ public:
   BaseAnalyticsEvent(BaseAnalyticsEvent const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22744 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22660 };
 
   /// @brief Field client_time, offset: 0x10, size: 0x4, def value: None
   int32_t ___client_time;

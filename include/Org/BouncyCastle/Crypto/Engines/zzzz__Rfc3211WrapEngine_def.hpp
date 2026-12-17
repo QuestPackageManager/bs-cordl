@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Engines/Rfc3211WrapEngine.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Rfc3211WrapEngine)
 namespace Org::BouncyCastle::Crypto::Modes {
@@ -57,15 +57,15 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::IWrapper"
   constexpr operator ::Org::BouncyCastle::Crypto::IWrapper*() noexcept;
 
-  /// @brief Method Init, addr 0x366cd28, size 0x180, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x3657540, size 0x180, virtual true, abstract: false, final false
   inline void Init(bool forWrapping, ::Org::BouncyCastle::Crypto::ICipherParameters* param);
 
   static inline ::Org::BouncyCastle::Crypto::Engines::Rfc3211WrapEngine* New_ctor(::Org::BouncyCastle::Crypto::IBlockCipher* engine);
 
-  /// @brief Method Unwrap, addr 0x366d1f8, size 0x3dc, virtual true, abstract: false, final false
+  /// @brief Method Unwrap, addr 0x3657a10, size 0x3dc, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> Unwrap(::ArrayW<uint8_t> inBytes, int32_t inOff, int32_t inLen);
 
-  /// @brief Method Wrap, addr 0x366cf78, size 0x280, virtual true, abstract: false, final false
+  /// @brief Method Wrap, addr 0x3657790, size 0x280, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> Wrap(::ArrayW<uint8_t> inBytes, int32_t inOff, int32_t inLen);
 
   constexpr ::Org::BouncyCastle::Crypto::Modes::CbcBlockCipher* const& __cordl_internal_get_engine() const;
@@ -92,10 +92,10 @@ public:
 
   constexpr void __cordl_internal_set_rand(::Org::BouncyCastle::Security::SecureRandom* value);
 
-  /// @brief Method .ctor, addr 0x366ccbc, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36574d4, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::IBlockCipher* engine);
 
-  /// @brief Method get_AlgorithmName, addr 0x366cea8, size 0xd0, virtual true, abstract: false, final false
+  /// @brief Method get_AlgorithmName, addr 0x36576c0, size 0xd0, virtual true, abstract: false, final false
   inline ::StringW get_AlgorithmName();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::IWrapper"

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Mono/Globalization/Unicode/NormalizationTableUtil.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -38,10 +38,10 @@ public:
   /// @brief Field Prop, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_Prop, put = setStaticF_Prop)) ::Mono::Globalization::Unicode::CodePointIndexer* Prop;
 
-  /// @brief Method MapIdx, addr 0x5f078a4, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method MapIdx, addr 0x5eeeb10, size 0x6c, virtual false, abstract: false, final false
   static inline int32_t MapIdx(int32_t cp);
 
-  /// @brief Method PropIdx, addr 0x5f07838, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method PropIdx, addr 0x5eeeaa4, size 0x6c, virtual false, abstract: false, final false
   static inline int32_t PropIdx(int32_t cp);
 
   static inline ::Mono::Globalization::Unicode::CodePointIndexer* getStaticF_Combining();

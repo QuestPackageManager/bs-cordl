@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Mono/Security/Protocol/Ntlm/Type3Message.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Mono/Security/Protocol/Ntlm/zzzz__MessageBase_def.hpp"
 #include "Mono/Security/Protocol/Ntlm/zzzz__NtlmAuthLevel_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Type3Message)
 namespace Mono::Security::Protocol::Ntlm {
@@ -59,19 +59,19 @@ public:
   /// @brief Field _username, offset 0x38, size 0x8
   __declspec(property(get = __cordl_internal_get__username, put = __cordl_internal_set__username)) ::StringW _username;
 
-  /// @brief Method Decode, addr 0x5ef1e5c, size 0x224, virtual true, abstract: false, final false
+  /// @brief Method Decode, addr 0x5ed90c8, size 0x224, virtual true, abstract: false, final false
   inline void Decode(::ArrayW<uint8_t> message);
 
-  /// @brief Method DecodeString, addr 0x5ef2080, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method DecodeString, addr 0x5ed92ec, size 0x58, virtual false, abstract: false, final false
   inline ::StringW DecodeString(::ArrayW<uint8_t> buffer, int32_t offset, int32_t len);
 
-  /// @brief Method EncodeString, addr 0x5ef20d8, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method EncodeString, addr 0x5ed9344, size 0xa0, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> EncodeString(::StringW text);
 
-  /// @brief Method Finalize, addr 0x5ef1d34, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method Finalize, addr 0x5ed8fa0, size 0x94, virtual true, abstract: false, final false
   inline void Finalize();
 
-  /// @brief Method GetBytes, addr 0x5ef2178, size 0x610, virtual true, abstract: false, final false
+  /// @brief Method GetBytes, addr 0x5ed93e4, size 0x610, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> GetBytes();
 
   static inline ::Mono::Security::Protocol::Ntlm::Type3Message* New_ctor(::Mono::Security::Protocol::Ntlm::Type2Message* type2);
@@ -130,16 +130,16 @@ public:
 
   constexpr void __cordl_internal_set__username(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5ef1b4c, size 0x1e8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ed8db8, size 0x1e8, virtual false, abstract: false, final false
   inline void _ctor(::Mono::Security::Protocol::Ntlm::Type2Message* type2);
 
-  /// @brief Method set_Domain, addr 0x5ef1dc8, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method set_Domain, addr 0x5ed9034, size 0x84, virtual false, abstract: false, final false
   inline void set_Domain(::StringW value);
 
-  /// @brief Method set_Password, addr 0x5ef1e4c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Password, addr 0x5ed90b8, size 0x8, virtual false, abstract: false, final false
   inline void set_Password(::StringW value);
 
-  /// @brief Method set_Username, addr 0x5ef1e54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Username, addr 0x5ed90c0, size 0x8, virtual false, abstract: false, final false
   inline void set_Username(::StringW value);
 
 protected:
@@ -157,7 +157,7 @@ public:
   Type3Message(Type3Message const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20038 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20036 };
 
   /// @brief Field _level, offset: 0x18, size: 0x4, def value: None
   ::Mono::Security::Protocol::Ntlm::NtlmAuthLevel ____level;

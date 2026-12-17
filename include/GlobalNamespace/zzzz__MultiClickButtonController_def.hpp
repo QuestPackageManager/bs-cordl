@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiClickButtonController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -44,15 +44,15 @@ public:
   /// @brief Field wasTriggeredEvent, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get_wasTriggeredEvent, put = __cordl_internal_set_wasTriggeredEvent)) ::System::Action* wasTriggeredEvent;
 
-  /// @brief Method HandleButtonClicked, addr 0x5e5cbc0, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method HandleButtonClicked, addr 0x5e43e2c, size 0x38, virtual false, abstract: false, final false
   inline void HandleButtonClicked();
 
   static inline ::GlobalNamespace::MultiClickButtonController* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5e5cba8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5e43e14, size 0x18, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5e5cb08, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5e43d74, size 0xa0, virtual false, abstract: false, final false
   inline void OnEnable();
 
   constexpr ::UnityW<::UnityEngine::UI::Button> const& __cordl_internal_get__button() const;
@@ -85,15 +85,15 @@ public:
 
   constexpr void __cordl_internal_set_wasTriggeredEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5e5cbf8, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e43e64, size 0x64, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_wasTriggeredEvent, addr 0x5e5c9b0, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_wasTriggeredEvent, addr 0x5e43c1c, size 0xac, virtual false, abstract: false, final false
   inline void add_wasTriggeredEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_wasTriggeredEvent, addr 0x5e5ca5c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_wasTriggeredEvent, addr 0x5e43cc8, size 0xac, virtual false, abstract: false, final false
   inline void remove_wasTriggeredEvent(::System::Action* value);
 
 protected:

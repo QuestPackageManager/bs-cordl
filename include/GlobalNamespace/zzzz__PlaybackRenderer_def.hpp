@@ -1,14 +1,14 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PlaybackRenderer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
 #include "UnityEngine/zzzz__LayerMask_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -160,7 +160,7 @@ public:
 
   __declspec(property(get = get_type)) ::GlobalNamespace::PlaybackScreenshot_PlaybackRenderer_Type type;
 
-  /// @brief Method CreateTexture, addr 0x5d3c1d0, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method CreateTexture, addr 0x5d23a90, size 0xc8, virtual false, abstract: false, final false
   inline void CreateTexture(int32_t width, int32_t height);
 
   static inline ::GlobalNamespace::PlaybackRenderer_PlaybackScreenshot* New_ctor(::StringW name, ::UnityEngine::LayerMask layerMask, ::GlobalNamespace::PlaybackScreenshot_PlaybackRenderer_Type type,
@@ -202,28 +202,28 @@ public:
 
   constexpr void __cordl_internal_set__type(::GlobalNamespace::PlaybackScreenshot_PlaybackRenderer_Type value);
 
-  /// @brief Method .ctor, addr 0x5d3cb88, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d24448, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::StringW name, ::UnityEngine::LayerMask layerMask, ::GlobalNamespace::PlaybackScreenshot_PlaybackRenderer_Type type, ::UnityEngine::Color backgroundColor);
 
-  /// @brief Method get_backgroundColor, addr 0x5d3cb7c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_backgroundColor, addr 0x5d2443c, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_backgroundColor();
 
-  /// @brief Method get_layerMask, addr 0x5d3cb5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_layerMask, addr 0x5d2441c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::LayerMask get_layerMask();
 
-  /// @brief Method get_name, addr 0x5d3cb4c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_name, addr 0x5d2440c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_name();
 
-  /// @brief Method get_path, addr 0x5d3cb6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_path, addr 0x5d2442c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_path();
 
-  /// @brief Method get_texture, addr 0x5d3cb54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_texture, addr 0x5d24414, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::RenderTexture> get_texture();
 
-  /// @brief Method get_type, addr 0x5d3cb64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_type, addr 0x5d24424, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::PlaybackScreenshot_PlaybackRenderer_Type get_type();
 
-  /// @brief Method set_path, addr 0x5d3cb74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_path, addr 0x5d24434, size 0x8, virtual false, abstract: false, final false
   inline void set_path(::StringW value);
 
 protected:
@@ -322,33 +322,33 @@ public:
   /// @brief Field texturesReadyEvent, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_texturesReadyEvent, put = __cordl_internal_set_texturesReadyEvent)) ::System::Action* texturesReadyEvent;
 
-  /// @brief Method CreateClipQuad, addr 0x5d3bedc, size 0x28c, virtual false, abstract: false, final false
+  /// @brief Method CreateClipQuad, addr 0x5d2379c, size 0x28c, virtual false, abstract: false, final false
   inline void CreateClipQuad();
 
-  /// @brief Method CreateTextures, addr 0x5d3c168, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method CreateTextures, addr 0x5d23a28, size 0x68, virtual false, abstract: false, final false
   inline void CreateTextures(int32_t width, int32_t height);
 
-  /// @brief Method GetDistanceToHMD, addr 0x5d3c298, size 0x30c, virtual false, abstract: false, final false
+  /// @brief Method GetDistanceToHMD, addr 0x5d23b58, size 0x30c, virtual false, abstract: false, final false
   inline float_t GetDistanceToHMD();
 
-  /// @brief Method InitCamera, addr 0x5d3bdf4, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method InitCamera, addr 0x5d236b4, size 0xe8, virtual false, abstract: false, final false
   inline void InitCamera(::UnityEngine::Camera* camera, ::GlobalNamespace::PosesRecordingData_ExternalCameraCalibration* cameraCalibration);
 
-  /// @brief Method LateUpdate, addr 0x5d3ca98, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method LateUpdate, addr 0x5d24358, size 0xb0, virtual false, abstract: false, final false
   inline void LateUpdate();
 
   static inline ::GlobalNamespace::PlaybackRenderer* New_ctor();
 
-  /// @brief Method OrientClipQuad, addr 0x5d3c5a4, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method OrientClipQuad, addr 0x5d23e64, size 0x13c, virtual false, abstract: false, final false
   inline void OrientClipQuad();
 
-  /// @brief Method RenderBackground, addr 0x5d3c908, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method RenderBackground, addr 0x5d241c8, size 0x190, virtual false, abstract: false, final false
   inline void RenderBackground(::GlobalNamespace::PlaybackRenderer_PlaybackScreenshot* screenshot);
 
-  /// @brief Method RenderForeground, addr 0x5d3c6e0, size 0x228, virtual false, abstract: false, final false
+  /// @brief Method RenderForeground, addr 0x5d23fa0, size 0x228, virtual false, abstract: false, final false
   inline void RenderForeground(::GlobalNamespace::PlaybackRenderer_PlaybackScreenshot* screenshot);
 
-  /// @brief Method Setup, addr 0x5d3b30c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method Setup, addr 0x5d22bcc, size 0x88, virtual false, abstract: false, final false
   inline void Setup(::UnityEngine::Camera* hmdCamera, ::UnityEngine::Camera* camera, ::GlobalNamespace::PosesRecordingData_ExternalCameraCalibration* cameraCalibration, int32_t textureWidth,
                     int32_t textureHeight, ::ArrayW<::GlobalNamespace::PlaybackRenderer_PlaybackScreenshot*> screenshots);
 
@@ -406,18 +406,18 @@ public:
 
   constexpr void __cordl_internal_set_texturesReadyEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5d3cb48, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d24408, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_texturesReadyEvent, addr 0x5d3bc94, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_texturesReadyEvent, addr 0x5d23554, size 0xac, virtual false, abstract: false, final false
   inline void add_texturesReadyEvent(::System::Action* value);
 
-  /// @brief Method get_screenshots, addr 0x5d3bdec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_screenshots, addr 0x5d236ac, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::GlobalNamespace::PlaybackRenderer_PlaybackScreenshot*> get_screenshots();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_texturesReadyEvent, addr 0x5d3bd40, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_texturesReadyEvent, addr 0x5d23600, size 0xac, virtual false, abstract: false, final false
   inline void remove_texturesReadyEvent(::System::Action* value);
 
 protected:

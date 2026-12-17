@@ -9,7 +9,7 @@ template <typename T1, typename T2> inline void System::TupleExtensions::Deconst
       (::i2c::find_method(
           ::i2c::class_of<::System::TupleExtensions*>(),
           { "Deconstruct", { ::i2c::class_of<T1>(), ::i2c::class_of<T2>() }, { ::i2c::type_of<::System::Tuple_2<T1, T2>*>(), ::i2c::type_of<::by_ref<T1>>(), ::i2c::type_of<::by_ref<T2>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T1>(), ::i2c::class_of<T2>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, value, item1, item2);
 }
 // Ctor Parameters []

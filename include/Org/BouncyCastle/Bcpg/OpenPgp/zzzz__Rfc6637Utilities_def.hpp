@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Bcpg/OpenPgp/Rfc6637Utilities.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Rfc6637Utilities)
 namespace Org::BouncyCastle::Asn1 {
@@ -40,27 +40,27 @@ public:
   /// @brief Field ANONYMOUS_SENDER, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_ANONYMOUS_SENDER, put = setStaticF_ANONYMOUS_SENDER)) ::ArrayW<uint8_t> ANONYMOUS_SENDER;
 
-  /// @brief Method CreateKey, addr 0x383f8dc, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method CreateKey, addr 0x382a0f4, size 0x10c, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> CreateKey(::Org::BouncyCastle::Bcpg::PublicKeyPacket* pubKeyData, ::Org::BouncyCastle::Math::EC::ECPoint* s);
 
-  /// @brief Method CreateUserKeyingMaterial, addr 0x3854ec4, size 0x26c, virtual false, abstract: false, final false
+  /// @brief Method CreateUserKeyingMaterial, addr 0x383f6dc, size 0x26c, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> CreateUserKeyingMaterial(::Org::BouncyCastle::Bcpg::PublicKeyPacket* pubKeyData);
 
-  /// @brief Method GetAgreementAlgorithm, addr 0x3854b74, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method GetAgreementAlgorithm, addr 0x383f38c, size 0x184, virtual false, abstract: false, final false
   static inline ::StringW GetAgreementAlgorithm(::Org::BouncyCastle::Bcpg::PublicKeyPacket* pubKeyData);
 
-  /// @brief Method GetKeyEncryptionOID, addr 0x3854cf8, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method GetKeyEncryptionOID, addr 0x383f510, size 0x13c, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::DerObjectIdentifier* GetKeyEncryptionOID(::Org::BouncyCastle::Bcpg::SymmetricKeyAlgorithmTag algID);
 
-  /// @brief Method GetKeyLength, addr 0x3854e34, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method GetKeyLength, addr 0x383f64c, size 0x90, virtual false, abstract: false, final false
   static inline int32_t GetKeyLength(::Org::BouncyCastle::Bcpg::SymmetricKeyAlgorithmTag algID);
 
-  /// @brief Method Kdf, addr 0x3855130, size 0x388, virtual false, abstract: false, final false
+  /// @brief Method Kdf, addr 0x383f948, size 0x388, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> Kdf(::Org::BouncyCastle::Bcpg::HashAlgorithmTag digestAlg, ::Org::BouncyCastle::Math::EC::ECPoint* s, int32_t keyLen, ::ArrayW<uint8_t> parameters);
 
   static inline ::Org::BouncyCastle::Bcpg::OpenPgp::Rfc6637Utilities* New_ctor();
 
-  /// @brief Method .ctor, addr 0x3854b70, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x383f388, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<uint8_t> getStaticF_ANONYMOUS_SENDER();

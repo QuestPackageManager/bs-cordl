@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/QuickPlaySetupData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(QuickPlaySetupData)
 namespace GlobalNamespace {
@@ -77,7 +77,7 @@ public:
 
   constexpr void __cordl_internal_set_packName(::StringW value);
 
-  /// @brief Method .ctor, addr 0x39e6fe8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39d1800, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -95,7 +95,7 @@ public:
   QuickPlaySongPacksOverride_QuickPlaySetupData_LocalizedCustomPackName(QuickPlaySongPacksOverride_QuickPlaySetupData_LocalizedCustomPackName const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14531 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14529 };
 
   /// @brief Field language, offset: 0x10, size: 0x8, def value: None
   ::StringW ___language;
@@ -160,7 +160,7 @@ public:
 
   constexpr void __cordl_internal_set_serializedName(::StringW value);
 
-  /// @brief Method .ctor, addr 0x39e6fec, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39d1804, size 0x74, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -178,7 +178,7 @@ public:
   QuickPlaySongPacksOverride_QuickPlaySetupData_LocalizedCustomPack(QuickPlaySongPacksOverride_QuickPlaySetupData_LocalizedCustomPack const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14532 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14530 };
 
   /// @brief Field serializedName, offset: 0x10, size: 0x8, def value: None
   ::StringW ___serializedName;
@@ -233,7 +233,7 @@ public:
 
   constexpr void __cordl_internal_set_packId(::StringW value);
 
-  /// @brief Method .ctor, addr 0x39e7060, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39d1878, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -251,7 +251,7 @@ public:
   QuickPlaySongPacksOverride_QuickPlaySetupData_PredefinedPack(QuickPlaySongPacksOverride_QuickPlaySetupData_PredefinedPack const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14533 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14531 };
 
   /// @brief Field order, offset: 0x10, size: 0x4, def value: None
   int32_t ___order;
@@ -306,7 +306,7 @@ public:
 
   constexpr void __cordl_internal_set_predefinedPackIds(::System::Collections::Generic::List_1<::GlobalNamespace::QuickPlaySongPacksOverride_QuickPlaySetupData_PredefinedPack*>* value);
 
-  /// @brief Method .ctor, addr 0x39e6f2c, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39d1744, size 0xbc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -324,7 +324,7 @@ public:
   QuickPlaySetupData_QuickPlaySongPacksOverride(QuickPlaySetupData_QuickPlaySongPacksOverride const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14534 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14532 };
 
   /// @brief Field predefinedPackIds, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<::GlobalNamespace::QuickPlaySongPacksOverride_QuickPlaySetupData_PredefinedPack*>* ___predefinedPackIds;
@@ -366,10 +366,10 @@ public:
 
   constexpr void __cordl_internal_set_quickPlayAvailablePacksOverride(::GlobalNamespace::QuickPlaySetupData_QuickPlaySongPacksOverride* value);
 
-  /// @brief Method .ctor, addr 0x39e6f28, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39d1740, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_hasOverride, addr 0x39e6e90, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method get_hasOverride, addr 0x39d16a8, size 0x98, virtual false, abstract: false, final false
   inline bool get_hasOverride();
 
 protected:
@@ -387,7 +387,7 @@ public:
   QuickPlaySetupData(QuickPlaySetupData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14535 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14533 };
 
   /// @brief Field quickPlayAvailablePacksOverride, offset: 0x10, size: 0x8, def value: None
   ::GlobalNamespace::QuickPlaySetupData_QuickPlaySongPacksOverride* ___quickPlayAvailablePacksOverride;

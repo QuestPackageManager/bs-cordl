@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/BeatAvatarSDK/HeadBodyOffsetSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__PersistentScriptableObject_def.hpp"
@@ -48,13 +48,13 @@ public:
 
   constexpr void __cordl_internal_set__verticalOffset(float_t value);
 
-  /// @brief Method .ctor, addr 0x3527acc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x351b2d4, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_headNeckOffset, addr 0x3527ab8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_headNeckOffset, addr 0x351b2c0, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_headNeckOffset();
 
-  /// @brief Method get_verticalOffset, addr 0x3527ac4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_verticalOffset, addr 0x351b2cc, size 0x8, virtual false, abstract: false, final false
   inline float_t get_verticalOffset();
 
 protected:
@@ -72,7 +72,7 @@ public:
   HeadBodyOffsetSO(HeadBodyOffsetSO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23169 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23085 };
 
   /// [SerializeField]
   /// @brief Field _headNeckOffset, offset: 0x18, size: 0xc, def value: None

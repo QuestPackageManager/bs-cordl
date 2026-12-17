@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIR/MeshGenerationCallback.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
@@ -25,12 +25,12 @@ namespace UnityEngine::UIElements::UIR {
 class CORDL_TYPE MeshGenerationCallback : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method Invoke, addr 0x71ab72c, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x71929b0, size 0x14, virtual true, abstract: false, final false
   inline void Invoke(Il2CppObject* meshGenerationContext, ::System::Object* userData);
 
   static inline ::UnityEngine::UIElements::UIR::MeshGenerationCallback* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x71ab5e4, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7192868, size 0x148, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:

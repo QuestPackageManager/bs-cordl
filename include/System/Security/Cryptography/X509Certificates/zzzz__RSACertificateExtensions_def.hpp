@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/X509Certificates/RSACertificateExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -27,7 +27,7 @@ class CORDL_TYPE RSACertificateExtensions : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method GetRSAPublicKey, addr 0x63b615c, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method GetRSAPublicKey, addr 0x639d3d4, size 0xe4, virtual false, abstract: false, final false
   static inline ::System::Security::Cryptography::RSA* GetRSAPublicKey(::System::Security::Cryptography::X509Certificates::X509Certificate2* certificate);
 
 protected:
@@ -45,7 +45,7 @@ public:
   RSACertificateExtensions(RSACertificateExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16620 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16618 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

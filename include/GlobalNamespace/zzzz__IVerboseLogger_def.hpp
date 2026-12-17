@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/IVerboseLogger.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(IVerboseLogger)
 // Forward declare root types
 namespace GlobalNamespace {
@@ -29,7 +29,7 @@ public:
   IVerboseLogger(IVerboseLogger const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22172 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22088 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

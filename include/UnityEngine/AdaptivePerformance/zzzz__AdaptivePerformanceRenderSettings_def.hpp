@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/AdaptivePerformance/AdaptivePerformanceRenderSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -78,43 +78,43 @@ public:
   static inline float_t getStaticF_s_ShadowResolutionMultiplier();
 
   /// [CompilerGenerated]
-  /// @brief Method get_AntiAliasingQualityBias, addr 0x6eab288, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_AntiAliasingQualityBias, addr 0x6e92500, size 0x5c, virtual false, abstract: false, final false
   static inline int32_t get_AntiAliasingQualityBias();
 
-  /// @brief Method get_DecalsDrawDistance, addr 0x6eab060, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_DecalsDrawDistance, addr 0x6e922d8, size 0x5c, virtual false, abstract: false, final false
   static inline float_t get_DecalsDrawDistance();
 
   /// [CompilerGenerated]
-  /// @brief Method get_LutBias, addr 0x6eab174, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_LutBias, addr 0x6e923ec, size 0x5c, virtual false, abstract: false, final false
   static inline float_t get_LutBias();
 
   /// [CompilerGenerated]
-  /// @brief Method get_MainLightShadowCascadesCountBias, addr 0x6eab0bc, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_MainLightShadowCascadesCountBias, addr 0x6e92334, size 0x5c, virtual false, abstract: false, final false
   static inline int32_t get_MainLightShadowCascadesCountBias();
 
-  /// @brief Method get_MainLightShadowmapResolutionMultiplier, addr 0x6eab004, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_MainLightShadowmapResolutionMultiplier, addr 0x6e9227c, size 0x5c, virtual false, abstract: false, final false
   static inline float_t get_MainLightShadowmapResolutionMultiplier();
 
-  /// @brief Method get_MaxShadowDistanceMultiplier, addr 0x6eab1d0, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_MaxShadowDistanceMultiplier, addr 0x6e92448, size 0x5c, virtual false, abstract: false, final false
   static inline float_t get_MaxShadowDistanceMultiplier();
 
-  /// @brief Method get_RenderScaleMultiplier, addr 0x6eab22c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_RenderScaleMultiplier, addr 0x6e924a4, size 0x5c, virtual false, abstract: false, final false
   static inline float_t get_RenderScaleMultiplier();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ShadowQualityBias, addr 0x6eab118, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_ShadowQualityBias, addr 0x6e92390, size 0x5c, virtual false, abstract: false, final false
   static inline int32_t get_ShadowQualityBias();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SkipDynamicBatching, addr 0x6eab2e4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_SkipDynamicBatching, addr 0x6e9255c, size 0x5c, virtual false, abstract: false, final false
   static inline bool get_SkipDynamicBatching();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SkipFrontToBackSorting, addr 0x6eab340, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_SkipFrontToBackSorting, addr 0x6e925b8, size 0x5c, virtual false, abstract: false, final false
   static inline bool get_SkipFrontToBackSorting();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SkipTransparentObjects, addr 0x6eab39c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_SkipTransparentObjects, addr 0x6e92614, size 0x5c, virtual false, abstract: false, final false
   static inline bool get_SkipTransparentObjects();
 
   static inline void setStaticF__AntiAliasingQualityBias_k__BackingField(int32_t value);
@@ -154,7 +154,7 @@ public:
   AdaptivePerformanceRenderSettings(AdaptivePerformanceRenderSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24011 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23927 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

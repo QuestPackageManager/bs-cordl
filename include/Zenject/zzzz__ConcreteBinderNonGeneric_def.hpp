@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Zenject/ConcreteBinderNonGeneric.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__FromBinderNonGeneric_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(ConcreteBinderNonGeneric)
 namespace System::Collections::Generic {
 template <typename T> class IEnumerable_1;
@@ -53,23 +53,23 @@ public:
   /// @brief Method To, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename TConcrete> inline ::Zenject::FromBinderNonGeneric* To();
 
-  /// @brief Method To, addr 0x7326688, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method To, addr 0x730d910, size 0x4, virtual false, abstract: false, final false
   inline ::Zenject::FromBinderNonGeneric* To(/* [ParamArray] */ ::ArrayW<::System::Type*> concreteTypes);
 
-  /// @brief Method To, addr 0x732668c, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method To, addr 0x730d914, size 0x134, virtual false, abstract: false, final false
   inline ::Zenject::FromBinderNonGeneric* To(::System::Collections::Generic::IEnumerable_1<::System::Type*>* concreteTypes);
 
-  /// @brief Method To, addr 0x73267c0, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method To, addr 0x730da48, size 0x158, virtual false, abstract: false, final false
   inline ::Zenject::FromBinderNonGeneric* To(::System::Action_1<::Zenject::ConventionSelectTypesBinder*>* generator);
 
-  /// @brief Method ToSelf, addr 0x7326550, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method ToSelf, addr 0x730d7d8, size 0x120, virtual false, abstract: false, final false
   inline ::Zenject::FromBinderNonGeneric* ToSelf();
 
   /// [CompilerGenerated]
-  /// @brief Method <ToSelf>b__1_0, addr 0x7326b9c, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method <ToSelf>b__1_0, addr 0x730de24, size 0xa4, virtual false, abstract: false, final false
   inline ::Zenject::IProvider* _ToSelf_b__1_0(::Zenject::DiContainer* container, ::System::Type* type);
 
-  /// @brief Method .ctor, addr 0x7326544, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x730d7cc, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::Zenject::DiContainer* bindContainer, ::Zenject::BindInfo* bindInfo, ::Zenject::BindStatement* bindStatement);
 
 protected:
@@ -87,7 +87,7 @@ public:
   ConcreteBinderNonGeneric(ConcreteBinderNonGeneric const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15058 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15056 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

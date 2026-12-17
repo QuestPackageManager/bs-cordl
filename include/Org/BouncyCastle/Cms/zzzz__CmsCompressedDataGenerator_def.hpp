@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Cms/CmsCompressedDataGenerator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(CmsCompressedDataGenerator)
 namespace Org::BouncyCastle::Cms {
 class CmsCompressedData;
@@ -26,12 +26,12 @@ namespace Org::BouncyCastle::Cms {
 class CORDL_TYPE CmsCompressedDataGenerator : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method Generate, addr 0x3959188, size 0x3b4, virtual false, abstract: false, final false
+  /// @brief Method Generate, addr 0x39439a0, size 0x3b4, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Cms::CmsCompressedData* Generate(::Org::BouncyCastle::Cms::CmsProcessable* content, ::StringW compressionOid);
 
   static inline ::Org::BouncyCastle::Cms::CmsCompressedDataGenerator* New_ctor();
 
-  /// @brief Method .ctor, addr 0x3959184, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x394399c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

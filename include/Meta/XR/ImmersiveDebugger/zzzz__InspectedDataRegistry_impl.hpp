@@ -15,7 +15,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::System::Type*, ::Meta::XR::ImmersiveDebugger::InspectedMember*)>(&::Meta::XR::ImmersiveDebugger::InspectedDataRegistry::Add)> {
   constexpr static std::size_t size = 0x1c0;
-  constexpr static std::size_t addrs = 0x5e95750;
+  constexpr static std::size_t addrs = 0x5e7c9bc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -29,7 +29,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::Meta::XR::ImmersiveDebugger::InspectedDataRegistry::Reset)> {
   constexpr static std::size_t size = 0x88;
-  constexpr static std::size_t addrs = 0x5e9598c;
+  constexpr static std::size_t addrs = 0x5e7cbf8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Meta::XR::ImmersiveDebugger::InspectedDataRegistry*>(), { "Reset", {}, {} })));
@@ -66,7 +66,7 @@ Meta::XR::ImmersiveDebugger::InspectedDataRegistry::GetMembersForType(::System::
       (::i2c::find_method(
           ::i2c::class_of<::Meta::XR::ImmersiveDebugger::InspectedDataRegistry*>(),
           { "GetMembersForType", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Type*>(), ::i2c::type_of<::System::Func_3<T, ::Meta::XR::ImmersiveDebugger::DebugMember*, bool>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::List_1<::System::ValueTuple_2<T, ::Meta::XR::ImmersiveDebugger::DebugMember*>>*>(nullptr, ___internal_method, type,
                                                                                                                                                               filterCallback);
 }

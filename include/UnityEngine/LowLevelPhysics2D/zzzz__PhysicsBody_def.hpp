@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/LowLevelPhysics2D/PhysicsBody.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/LowLevelPhysics2D/zzzz__PhysicsTransform_def.hpp"
 #include "UnityEngine/zzzz__Quaternion_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -112,7 +112,7 @@ public:
   static ::UnityEngine::LowLevelPhysics2D::PhysicsBody_BodyType const Static;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21585 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21499 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -184,7 +184,7 @@ public:
   static ::UnityEngine::LowLevelPhysics2D::PhysicsBody_BodyConstraints const Rotation;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21586 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21500 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -247,7 +247,7 @@ public:
   static ::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteMode const Off;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21587 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21501 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -288,25 +288,25 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::LowLevelPhysics2D::PhysicsBody>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::LowLevelPhysics2D::PhysicsBody>*();
 
-  /// @brief Method Equals, addr 0x70131f0, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6ffa474, size 0x68, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x7013258, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6ffa4dc, size 0x38, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::LowLevelPhysics2D::PhysicsBody other);
 
-  /// @brief Method GetHashCode, addr 0x7013290, size 0x88, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6ffa514, size 0x88, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method ToString, addr 0x7012f20, size 0x244, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6ffa1a4, size 0x244, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method get_callbackTarget, addr 0x7013318, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_callbackTarget, addr 0x6ffa59c, size 0x44, virtual false, abstract: false, final false
   inline ::System::Object* get_callbackTarget();
 
-  /// @brief Method get_isValid, addr 0x7013164, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method get_isValid, addr 0x6ffa3e8, size 0x48, virtual false, abstract: false, final false
   inline bool get_isValid();
 
-  /// @brief Method get_type, addr 0x70131ac, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_type, addr 0x6ffa430, size 0x44, virtual false, abstract: false, final false
   inline ::UnityEngine::LowLevelPhysics2D::PhysicsBody_BodyType get_type();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::LowLevelPhysics2D::PhysicsBody>"
@@ -321,7 +321,7 @@ public:
   constexpr PhysicsBody(int32_t m_Index1, uint16_t m_World0, uint16_t m_Generation) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21589 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21503 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };
@@ -370,37 +370,37 @@ public:
   __declspec(property(get = get_transformWriteMode)) ::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteMode transformWriteMode;
 
   /// [IsReadOnly]
-  /// @brief Method get_angularVelocity, addr 0x7013380, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_angularVelocity, addr 0x6ffa604, size 0x8, virtual false, abstract: false, final false
   inline float_t get_angularVelocity();
 
   /// [IsReadOnly]
-  /// @brief Method get_body, addr 0x701335c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_body, addr 0x6ffa5e0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::LowLevelPhysics2D::PhysicsBody get_body();
 
   /// [IsReadOnly]
-  /// @brief Method get_linearVelocity, addr 0x7013378, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_linearVelocity, addr 0x6ffa5fc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_linearVelocity();
 
   /// [IsReadOnly]
-  /// @brief Method get_physicsTransform, addr 0x701336c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_physicsTransform, addr 0x6ffa5f0, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::LowLevelPhysics2D::PhysicsTransform get_physicsTransform();
 
   /// [IsReadOnly]
-  /// @brief Method get_positionFrom, addr 0x7013388, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_positionFrom, addr 0x6ffa60c, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_positionFrom();
 
   /// [IsReadOnly]
-  /// @brief Method get_rotationFrom, addr 0x70133a0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_rotationFrom, addr 0x6ffa624, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Quaternion get_rotationFrom();
 
   /// [IsReadOnly]
-  /// @brief Method get_transformWriteMode, addr 0x7013364, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_transformWriteMode, addr 0x6ffa5e8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::LowLevelPhysics2D::PhysicsBody_TransformWriteMode get_transformWriteMode();
 
-  /// @brief Method set_positionFrom, addr 0x7013394, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_positionFrom, addr 0x6ffa618, size 0xc, virtual false, abstract: false, final false
   inline void set_positionFrom(::UnityEngine::Vector3 value);
 
-  /// @brief Method set_rotationFrom, addr 0x70133ac, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_rotationFrom, addr 0x6ffa630, size 0xc, virtual false, abstract: false, final false
   inline void set_rotationFrom(::UnityEngine::Quaternion value);
 
   // Ctor Parameters []
@@ -417,7 +417,7 @@ public:
                                             ::UnityEngine::Vector3 m_PositionFrom, ::UnityEngine::Quaternion m_RotationFrom) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21588 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21502 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x44 };

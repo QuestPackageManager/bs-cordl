@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ContextMenu.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ContextMenu)
 // Forward declare root types
@@ -56,13 +56,13 @@ public:
 
   constexpr void __cordl_internal_set_validate(bool value);
 
-  /// @brief Method .ctor, addr 0x6f72ec4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f5a13c, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::StringW itemName);
 
-  /// @brief Method .ctor, addr 0x6f72edc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f5a154, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::StringW itemName, bool isValidateFunction);
 
-  /// @brief Method .ctor, addr 0x6f72ef4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f5a16c, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::StringW itemName, bool isValidateFunction, int32_t priority);
 
 protected:
@@ -80,7 +80,7 @@ public:
   ContextMenu(ContextMenu const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9899 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9897 };
 
   /// @brief Field menuItem, offset: 0x10, size: 0x8, def value: None
   ::StringW ___menuItem;

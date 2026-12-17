@@ -13,7 +13,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::Ratio (::UnityEngine::UIElements::StyleRatio::*)()>(&::UnityEngine::UIElements::StyleRatio::get_value)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x7147978;
+  constexpr static std::size_t addrs = 0x712ebfc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::StyleRatio>(), { "get_value", {}, {} })));
@@ -25,7 +25,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::StyleRatio::*)(::UnityEngine::UIElements::Ratio)>(&::UnityEngine::UIElements::StyleRatio::set_value)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x7147994;
+  constexpr static std::size_t addrs = 0x712ec18;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -38,7 +38,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleKeyword (::UnityEngine::UIElements::StyleRatio::*)()>(&::UnityEngine::UIElements::StyleRatio::get_keyword)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x71479a0;
+  constexpr static std::size_t addrs = 0x712ec24;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::StyleRatio>(), { "get_keyword", {}, {} })));
@@ -50,7 +50,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::StyleRatio::*)(::UnityEngine::UIElements::StyleKeyword)>(&::UnityEngine::UIElements::StyleRatio::set_keyword)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x71479a8;
+  constexpr static std::size_t addrs = 0x712ec2c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -63,7 +63,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::StyleRatio::*)(::UnityEngine::UIElements::Ratio)>(&::UnityEngine::UIElements::StyleRatio::_ctor)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x7143378;
+  constexpr static std::size_t addrs = 0x712a5fc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -76,7 +76,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::StyleRatio::*)(::UnityEngine::UIElements::StyleKeyword)>(&::UnityEngine::UIElements::StyleRatio::_ctor)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x71479c0;
+  constexpr static std::size_t addrs = 0x712ec44;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -90,7 +90,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::StyleRatio::*)(::UnityEngine::UIElements::Ratio, ::UnityEngine::UIElements::StyleKeyword)>(
     &::UnityEngine::UIElements::StyleRatio::_ctor)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x71479b4;
+  constexpr static std::size_t addrs = 0x712ec38;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -104,7 +104,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleRatio (*)()>(&::UnityEngine::UIElements::StyleRatio::Auto)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x71479cc;
+  constexpr static std::size_t addrs = 0x712ec50;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::StyleRatio>(), { "Auto", {}, {} })));
@@ -116,7 +116,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::UIElements::StyleRatio::*)()>(&::UnityEngine::UIElements::StyleRatio::IsAuto)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x71479d8;
+  constexpr static std::size_t addrs = 0x712ec5c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::StyleRatio>(), { "IsAuto", {}, {} })));
@@ -128,7 +128,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleRatio (*)(float_t)>(&::UnityEngine::UIElements::StyleRatio::op_Implicit___UnityEngine__UIElements__StyleRatio)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x71479e8;
+  constexpr static std::size_t addrs = 0x712ec6c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -142,7 +142,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleRatio (*)(::UnityEngine::UIElements::Ratio)>(
     &::UnityEngine::UIElements::StyleRatio::op_Implicit___UnityEngine__UIElements__StyleRatio)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x71479f0;
+  constexpr static std::size_t addrs = 0x712ec74;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -156,7 +156,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::Ratio (*)(::UnityEngine::UIElements::StyleRatio)>(
     &::UnityEngine::UIElements::StyleRatio::op_Implicit___UnityEngine__UIElements__Ratio)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x71479f8;
+  constexpr static std::size_t addrs = 0x712ec7c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -170,7 +170,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::UIElements::StyleRatio (*)(::UnityEngine::UIElements::StyleKeyword)>(
     &::UnityEngine::UIElements::StyleRatio::op_Implicit___UnityEngine__UIElements__StyleRatio)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x7143384;
+  constexpr static std::size_t addrs = 0x712a608;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -183,7 +183,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::UnityEngine::UIElements::StyleRatio, ::UnityEngine::UIElements::StyleRatio)>(&::UnityEngine::UIElements::StyleRatio::op_Equality)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x7147a14;
+  constexpr static std::size_t addrs = 0x712ec98;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -197,7 +197,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::UIElements::StyleRatio::*)(::UnityEngine::UIElements::StyleRatio)>(&::UnityEngine::UIElements::StyleRatio::Equals)> {
   constexpr static std::size_t size = 0x50;
-  constexpr static std::size_t addrs = 0x7147a60;
+  constexpr static std::size_t addrs = 0x712ece4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -210,7 +210,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::UIElements::StyleRatio::*)(::System::Object*)>(&::UnityEngine::UIElements::StyleRatio::Equals)> {
   constexpr static std::size_t size = 0xb4;
-  constexpr static std::size_t addrs = 0x7147ab0;
+  constexpr static std::size_t addrs = 0x712ed34;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -223,7 +223,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::UIElements::StyleRatio::*)()>(&::UnityEngine::UIElements::StyleRatio::GetHashCode)> {
   constexpr static std::size_t size = 0x24;
-  constexpr static std::size_t addrs = 0x7147b64;
+  constexpr static std::size_t addrs = 0x712ede8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -236,7 +236,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::UIElements::StyleRatio::*)()>(&::UnityEngine::UIElements::StyleRatio::ToString)> {
   constexpr static std::size_t size = 0xb8;
-  constexpr static std::size_t addrs = 0x7147b88;
+  constexpr static std::size_t addrs = 0x712ee0c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

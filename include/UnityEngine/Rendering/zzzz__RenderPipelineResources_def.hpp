@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RenderPipelineResources.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__ScriptableObject_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(RenderPipelineResources)
 // Forward declare root types
 namespace UnityEngine::Rendering {
@@ -26,13 +26,13 @@ public:
 
   static inline ::UnityEngine::Rendering::RenderPipelineResources* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6bfb808, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6be2a80, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_packagePath, addr 0x6bfb7f4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_packagePath, addr 0x6be2a6c, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_packagePath();
 
-  /// @brief Method get_packagePath_Internal, addr 0x6bfb7fc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_packagePath_Internal, addr 0x6be2a74, size 0xc, virtual false, abstract: false, final false
   inline ::StringW get_packagePath_Internal();
 
 protected:
@@ -50,7 +50,7 @@ public:
   RenderPipelineResources(RenderPipelineResources const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9070 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9068 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

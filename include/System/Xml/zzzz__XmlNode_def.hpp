@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/XmlNode.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XmlNode)
 namespace System::Collections {
 class IEnumerable;
@@ -140,99 +140,99 @@ public:
   /// @brief Convert operator to "::System::ICloneable"
   constexpr operator ::System::ICloneable*() noexcept;
 
-  /// @brief Method AfterEvent, addr 0x672d5b8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method AfterEvent, addr 0x6714830, size 0x44, virtual true, abstract: false, final false
   inline void AfterEvent(::System::Xml::XmlNodeChangedEventArgs* args);
 
-  /// @brief Method AncestorNode, addr 0x672c838, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method AncestorNode, addr 0x6713ab0, size 0x6c, virtual false, abstract: false, final false
   inline bool AncestorNode(::System::Xml::XmlNode* node);
 
-  /// @brief Method AppendChild, addr 0x671cfbc, size 0x498, virtual true, abstract: false, final false
+  /// @brief Method AppendChild, addr 0x6704234, size 0x498, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNode* AppendChild(::System::Xml::XmlNode* newChild);
 
-  /// @brief Method AppendChildForLoad, addr 0x672c8d0, size 0x194, virtual true, abstract: false, final false
+  /// @brief Method AppendChildForLoad, addr 0x6713b48, size 0x194, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNode* AppendChildForLoad(::System::Xml::XmlNode* newChild, ::System::Xml::XmlDocument* doc);
 
-  /// @brief Method AppendChildText, addr 0x672cd00, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method AppendChildText, addr 0x6713f78, size 0x104, virtual false, abstract: false, final false
   inline void AppendChildText(::System::Text::StringBuilder* builder);
 
-  /// @brief Method BeforeEvent, addr 0x672d574, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method BeforeEvent, addr 0x67147ec, size 0x44, virtual true, abstract: false, final false
   inline void BeforeEvent(::System::Xml::XmlNodeChangedEventArgs* args);
 
-  /// @brief Method CanInsertAfter, addr 0x672ca74, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method CanInsertAfter, addr 0x6713cec, size 0x8, virtual true, abstract: false, final false
   inline bool CanInsertAfter(::System::Xml::XmlNode* newChild, ::System::Xml::XmlNode* refChild);
 
-  /// @brief Method CanInsertBefore, addr 0x672ca6c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method CanInsertBefore, addr 0x6713ce4, size 0x8, virtual true, abstract: false, final false
   inline bool CanInsertBefore(::System::Xml::XmlNode* newChild, ::System::Xml::XmlNode* refChild);
 
   /// @brief Method CloneNode, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::System::Xml::XmlNode* CloneNode(bool deep);
 
-  /// @brief Method CopyChildren, addr 0x672caa0, size 0x9c, virtual true, abstract: false, final false
+  /// @brief Method CopyChildren, addr 0x6713d18, size 0x9c, virtual true, abstract: false, final false
   inline void CopyChildren(::System::Xml::XmlDocument* doc, ::System::Xml::XmlNode* container, bool deep);
 
-  /// @brief Method CreateNavigator, addr 0x672c478, size 0xa0, virtual true, abstract: false, final false
+  /// @brief Method CreateNavigator, addr 0x67136f0, size 0xa0, virtual true, abstract: false, final false
   inline ::System::Xml::XPath::XPathNavigator* CreateNavigator();
 
-  /// @brief Method FindChild, addr 0x672d3f4, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method FindChild, addr 0x671466c, size 0x64, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNode* FindChild(::System::Xml::XmlNodeType type);
 
-  /// @brief Method GetEnumerator, addr 0x67244e4, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method GetEnumerator, addr 0x670b75c, size 0x80, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* GetEnumerator();
 
-  /// @brief Method GetEventArgs, addr 0x672d458, size 0x11c, virtual true, abstract: false, final false
+  /// @brief Method GetEventArgs, addr 0x67146d0, size 0x11c, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNodeChangedEventArgs* GetEventArgs(::System::Xml::XmlNode* node, ::System::Xml::XmlNode* oldParent, ::System::Xml::XmlNode* newParent, ::StringW oldValue,
                                                               ::StringW newValue, ::System::Xml::XmlNodeChangedAction action);
 
-  /// @brief Method GetPrefixOfNamespace, addr 0x672d080, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method GetPrefixOfNamespace, addr 0x67142f8, size 0x24, virtual true, abstract: false, final false
   inline ::StringW GetPrefixOfNamespace(::StringW namespaceURI);
 
-  /// @brief Method GetPrefixOfNamespaceStrict, addr 0x672d0a4, size 0x348, virtual false, abstract: false, final false
+  /// @brief Method GetPrefixOfNamespaceStrict, addr 0x671431c, size 0x348, virtual false, abstract: false, final false
   inline ::StringW GetPrefixOfNamespaceStrict(::StringW namespaceURI);
 
-  /// @brief Method HasReadOnlyParent, addr 0x672cb8c, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method HasReadOnlyParent, addr 0x6713e04, size 0xe0, virtual false, abstract: false, final false
   static inline bool HasReadOnlyParent(::System::Xml::XmlNode* n);
 
-  /// @brief Method InsertAfter, addr 0x671c518, size 0x548, virtual true, abstract: false, final false
+  /// @brief Method InsertAfter, addr 0x6703790, size 0x548, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNode* InsertAfter(::System::Xml::XmlNode* newChild, ::System::Xml::XmlNode* refChild);
 
-  /// @brief Method InsertBefore, addr 0x671bf28, size 0x568, virtual true, abstract: false, final false
+  /// @brief Method InsertBefore, addr 0x67031a0, size 0x568, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNode* InsertBefore(::System::Xml::XmlNode* newChild, ::System::Xml::XmlNode* refChild);
 
-  /// @brief Method IsValidChildType, addr 0x672ca64, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method IsValidChildType, addr 0x6713cdc, size 0x8, virtual true, abstract: false, final false
   inline bool IsValidChildType(::System::Xml::XmlNodeType type);
 
-  /// @brief Method NestTextNodes, addr 0x671be64, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method NestTextNodes, addr 0x67030dc, size 0x14, virtual false, abstract: false, final false
   static inline void NestTextNodes(::System::Xml::XmlNode* prevNode, ::System::Xml::XmlNode* nextNode);
 
   static inline ::System::Xml::XmlNode* New_ctor();
 
   static inline ::System::Xml::XmlNode* New_ctor(::System::Xml::XmlDocument* doc);
 
-  /// @brief Method PrependChild, addr 0x671cf04, size 0x48, virtual true, abstract: false, final false
+  /// @brief Method PrependChild, addr 0x670417c, size 0x48, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNode* PrependChild(::System::Xml::XmlNode* newChild);
 
-  /// @brief Method RemoveAll, addr 0x6726a14, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method RemoveAll, addr 0x670dc8c, size 0x68, virtual true, abstract: false, final false
   inline void RemoveAll();
 
-  /// @brief Method RemoveChild, addr 0x671cac8, size 0x388, virtual true, abstract: false, final false
+  /// @brief Method RemoveChild, addr 0x6703d40, size 0x388, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNode* RemoveChild(::System::Xml::XmlNode* oldChild);
 
-  /// @brief Method SetParent, addr 0x67270ac, size 0x30, virtual true, abstract: false, final false
+  /// @brief Method SetParent, addr 0x670e324, size 0x30, virtual true, abstract: false, final false
   inline void SetParent(::System::Xml::XmlNode* node);
 
-  /// @brief Method SetParentForLoad, addr 0x672d3ec, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method SetParentForLoad, addr 0x6714664, size 0x8, virtual true, abstract: false, final false
   inline void SetParentForLoad(::System::Xml::XmlNode* node);
 
-  /// @brief Method SplitName, addr 0x6721e90, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method SplitName, addr 0x6709108, size 0xb0, virtual false, abstract: false, final false
   static inline void SplitName(::StringW name, ::by_ref<::StringW> prefix, ::by_ref<::StringW> localName);
 
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x672cc80, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x6713ef8, size 0x80, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
-  /// @brief Method System.ICloneable.Clone, addr 0x672cc6c, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method System.ICloneable.Clone, addr 0x6713ee4, size 0x14, virtual true, abstract: false, final true
   inline ::System::Object* System_ICloneable_Clone();
 
-  /// @brief Method UnnestTextNodes, addr 0x672c8a4, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method UnnestTextNodes, addr 0x6713b1c, size 0x2c, virtual false, abstract: false, final false
   static inline void UnnestTextNodes(::System::Xml::XmlNode* prevNode, ::System::Xml::XmlNode* nextNode);
 
   /// @brief Method WriteContentTo, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -247,46 +247,46 @@ public:
 
   constexpr void __cordl_internal_set_parentNode(::System::Xml::XmlNode* value);
 
-  /// @brief Method .ctor, addr 0x6720dcc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6708044, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x671b0dc, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6702354, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::XmlDocument* doc);
 
-  /// @brief Method get_Attributes, addr 0x672c72c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Attributes, addr 0x67139a4, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::XmlAttributeCollection* get_Attributes();
 
-  /// @brief Method get_BaseURI, addr 0x672ceb0, size 0x120, virtual true, abstract: false, final false
+  /// @brief Method get_BaseURI, addr 0x6714128, size 0x120, virtual true, abstract: false, final false
   inline ::StringW get_BaseURI();
 
-  /// @brief Method get_ChildNodes, addr 0x672c6cc, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method get_ChildNodes, addr 0x6713944, size 0x50, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNodeList* get_ChildNodes();
 
-  /// @brief Method get_Document, addr 0x672cfd0, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method get_Document, addr 0x6714248, size 0xb0, virtual false, abstract: false, final false
   inline ::System::Xml::XmlDocument* get_Document();
 
-  /// @brief Method get_FirstChild, addr 0x672c7f0, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method get_FirstChild, addr 0x6713a68, size 0x24, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNode* get_FirstChild();
 
-  /// @brief Method get_HasChildNodes, addr 0x672ca7c, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method get_HasChildNodes, addr 0x6713cf4, size 0x24, virtual true, abstract: false, final false
   inline bool get_HasChildNodes();
 
-  /// @brief Method get_InnerText, addr 0x671b850, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method get_InnerText, addr 0x6702ac8, size 0xfc, virtual true, abstract: false, final false
   inline ::StringW get_InnerText();
 
-  /// @brief Method get_IsContainer, addr 0x672c824, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsContainer, addr 0x6713a9c, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsContainer();
 
-  /// @brief Method get_IsReadOnly, addr 0x672cb68, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x6713de0, size 0x24, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
-  /// @brief Method get_IsText, addr 0x672d888, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsText, addr 0x6714b00, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsText();
 
-  /// @brief Method get_LastChild, addr 0x672c814, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method get_LastChild, addr 0x6713a8c, size 0x10, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNode* get_LastChild();
 
-  /// @brief Method get_LastNode, addr 0x672c82c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_LastNode, addr 0x6713aa4, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::XmlLinkedNode* get_LastNode();
 
   /// @brief Method get_LocalName, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -295,46 +295,46 @@ public:
   /// @brief Method get_Name, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_NamespaceURI, addr 0x672cb3c, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method get_NamespaceURI, addr 0x6713db4, size 0x14, virtual true, abstract: false, final false
   inline ::StringW get_NamespaceURI();
 
-  /// @brief Method get_NextSibling, addr 0x672c724, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_NextSibling, addr 0x671399c, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNode* get_NextSibling();
 
   /// @brief Method get_NodeType, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::System::Xml::XmlNodeType get_NodeType();
 
-  /// @brief Method get_OwnerDocument, addr 0x672c734, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method get_OwnerDocument, addr 0x67139ac, size 0xbc, virtual true, abstract: false, final false
   inline ::System::Xml::XmlDocument* get_OwnerDocument();
 
-  /// @brief Method get_ParentNode, addr 0x672c5e4, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method get_ParentNode, addr 0x671385c, size 0xe8, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNode* get_ParentNode();
 
-  /// @brief Method get_Prefix, addr 0x672cb50, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method get_Prefix, addr 0x6713dc8, size 0x14, virtual true, abstract: false, final false
   inline ::StringW get_Prefix();
 
-  /// @brief Method get_PreviousSibling, addr 0x672c71c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_PreviousSibling, addr 0x6713994, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNode* get_PreviousSibling();
 
-  /// @brief Method get_PreviousText, addr 0x672d890, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_PreviousText, addr 0x6714b08, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNode* get_PreviousText();
 
-  /// @brief Method get_SchemaInfo, addr 0x672ce54, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method get_SchemaInfo, addr 0x67140cc, size 0x5c, virtual true, abstract: false, final false
   inline ::System::Xml::Schema::IXmlSchemaInfo* get_SchemaInfo();
 
-  /// @brief Method get_Value, addr 0x672c518, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Value, addr 0x6713790, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Value();
 
-  /// @brief Method get_XPLocalName, addr 0x672d874, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method get_XPLocalName, addr 0x6714aec, size 0x14, virtual true, abstract: false, final false
   inline ::StringW get_XPLocalName();
 
-  /// @brief Method get_XPNodeType, addr 0x672d86c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_XPNodeType, addr 0x6714ae4, size 0x8, virtual true, abstract: false, final false
   inline ::System::Xml::XPath::XPathNodeType get_XPNodeType();
 
-  /// @brief Method get_XmlLang, addr 0x672d780, size 0xec, virtual true, abstract: false, final false
+  /// @brief Method get_XmlLang, addr 0x67149f8, size 0xec, virtual true, abstract: false, final false
   inline ::StringW get_XmlLang();
 
-  /// @brief Method get_XmlSpace, addr 0x672d5fc, size 0x184, virtual true, abstract: false, final false
+  /// @brief Method get_XmlSpace, addr 0x6714874, size 0x184, virtual true, abstract: false, final false
   inline ::System::Xml::XmlSpace get_XmlSpace();
 
   /// @brief Convert to "::System::Collections::IEnumerable"
@@ -343,19 +343,19 @@ public:
   /// @brief Convert to "::System::ICloneable"
   constexpr ::System::ICloneable* i___System__ICloneable() noexcept;
 
-  /// @brief Method set_InnerText, addr 0x671b94c, size 0xd0, virtual true, abstract: false, final false
+  /// @brief Method set_InnerText, addr 0x6702bc4, size 0xd0, virtual true, abstract: false, final false
   inline void set_InnerText(::StringW value);
 
-  /// @brief Method set_InnerXml, addr 0x672ce04, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method set_InnerXml, addr 0x671407c, size 0x50, virtual true, abstract: false, final false
   inline void set_InnerXml(::StringW value);
 
-  /// @brief Method set_LastNode, addr 0x672c834, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method set_LastNode, addr 0x6713aac, size 0x4, virtual true, abstract: false, final false
   inline void set_LastNode(::System::Xml::XmlLinkedNode* value);
 
-  /// @brief Method set_Prefix, addr 0x672cb64, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method set_Prefix, addr 0x6713ddc, size 0x4, virtual true, abstract: false, final false
   inline void set_Prefix(::StringW value);
 
-  /// @brief Method set_Value, addr 0x672c520, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method set_Value, addr 0x6713798, size 0xc4, virtual true, abstract: false, final false
   inline void set_Value(::StringW value);
 
 protected:
@@ -373,7 +373,7 @@ public:
   XmlNode(XmlNode const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11372 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11370 };
 
   /// @brief Field parentNode, offset: 0x10, size: 0x8, def value: None
   ::System::Xml::XmlNode* ___parentNode;

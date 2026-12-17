@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Vector2Field.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -8,8 +8,8 @@ CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__BaseField_1_def.hpp"
 #include "UnityEngine/UIElements/zzzz__UxmlFactory_2_def.hpp"
 #include "UnityEngine/zzzz__Vector2_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(Vector2Field)
 namespace System {
@@ -80,7 +80,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::Vector2Field_UxmlFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x71ec8ac, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d3b30, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -120,7 +120,7 @@ public:
   /// @brief Field m_YValue, offset 0xa0, size 0x8
   __declspec(property(get = __cordl_internal_get_m_YValue, put = __cordl_internal_set_m_YValue)) ::UnityEngine::UIElements::UxmlFloatAttributeDescription* m_YValue;
 
-  /// @brief Method Init, addr 0x71ec914, size 0x170, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x71d3b98, size 0x170, virtual true, abstract: false, final false
   inline void Init(::UnityEngine::UIElements::VisualElement* ve, ::UnityEngine::UIElements::IUxmlAttributes* bag, ::UnityEngine::UIElements::CreationContext cc);
 
   static inline ::UnityEngine::UIElements::Vector2Field_UxmlTraits* New_ctor();
@@ -137,7 +137,7 @@ public:
 
   constexpr void __cordl_internal_set_m_YValue(::UnityEngine::UIElements::UxmlFloatAttributeDescription* value);
 
-  /// @brief Method .ctor, addr 0x71eca84, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d3d08, size 0xe0, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -202,19 +202,19 @@ public:
 
   static inline ::UnityEngine::UIElements::Vector2Field___c* New_ctor();
 
-  /// @brief Method <DescribeFields>b__0_0, addr 0x71ecbbc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method <DescribeFields>b__0_0, addr 0x71d3e40, size 0x4, virtual false, abstract: false, final false
   inline float_t _DescribeFields_b__0_0(::UnityEngine::Vector2 r);
 
-  /// @brief Method <DescribeFields>b__0_1, addr 0x71ecbc0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <DescribeFields>b__0_1, addr 0x71d3e44, size 0x8, virtual false, abstract: false, final false
   inline void _DescribeFields_b__0_1(::by_ref<::UnityEngine::Vector2> r, float_t v);
 
-  /// @brief Method <DescribeFields>b__0_2, addr 0x71ecbc8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <DescribeFields>b__0_2, addr 0x71d3e4c, size 0x8, virtual false, abstract: false, final false
   inline float_t _DescribeFields_b__0_2(::UnityEngine::Vector2 r);
 
-  /// @brief Method <DescribeFields>b__0_3, addr 0x71ecbd0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <DescribeFields>b__0_3, addr 0x71d3e54, size 0x8, virtual false, abstract: false, final false
   inline void _DescribeFields_b__0_3(::by_ref<::UnityEngine::Vector2> r, float_t v);
 
-  /// @brief Method .ctor, addr 0x71ecbb8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d3e3c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::Vector2Field___c* getStaticF___9();
@@ -285,17 +285,17 @@ public:
   /// @brief Field ussClassName, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_ussClassName, put = setStaticF_ussClassName)) ::StringW ussClassName;
 
-  /// @brief Method DescribeFields, addr 0x71ec34c, size 0x350, virtual true, abstract: false, final false
+  /// @brief Method DescribeFields, addr 0x71d35d0, size 0x350, virtual true, abstract: false, final false
   inline ::ArrayW<::UnityEngine::UIElements::BaseCompositeField_3_FieldDescription<::UnityEngine::Vector2, ::UnityEngine::UIElements::FloatField*, float_t>> DescribeFields();
 
   static inline ::UnityEngine::UIElements::Vector2Field* New_ctor();
 
   static inline ::UnityEngine::UIElements::Vector2Field* New_ctor(::StringW label);
 
-  /// @brief Method .ctor, addr 0x71ec69c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d3920, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x71ec6a4, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71d3928, size 0x12c, virtual false, abstract: false, final false
   inline void _ctor(::StringW label);
 
   static inline ::StringW getStaticF_inputUssClassName();

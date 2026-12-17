@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/SpatialTracking/PoseDataSource.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -40,13 +40,13 @@ public:
   /// @brief Field nodeStates, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_nodeStates, put = setStaticF_nodeStates)) ::System::Collections::Generic::List_1<::UnityEngine::XR::XRNodeState>* nodeStates;
 
-  /// @brief Method GetDataFromSource, addr 0x7053d38, size 0x2c4, virtual false, abstract: false, final false
+  /// @brief Method GetDataFromSource, addr 0x703afbc, size 0x2c4, virtual false, abstract: false, final false
   static inline ::UnityEngine::SpatialTracking::PoseDataFlags GetDataFromSource(::UnityEngine::SpatialTracking::TrackedPoseDriver_TrackedPose poseSource, ::by_ref<::UnityEngine::Pose> resultPose);
 
-  /// @brief Method GetNodePoseData, addr 0x7053abc, size 0x208, virtual false, abstract: false, final false
+  /// @brief Method GetNodePoseData, addr 0x703ad40, size 0x208, virtual false, abstract: false, final false
   static inline ::UnityEngine::SpatialTracking::PoseDataFlags GetNodePoseData(::UnityEngine::XR::XRNode node, ::by_ref<::UnityEngine::Pose> resultPose);
 
-  /// @brief Method TryGetDataFromSource, addr 0x7053cc4, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method TryGetDataFromSource, addr 0x703af48, size 0x74, virtual false, abstract: false, final false
   static inline bool TryGetDataFromSource(::UnityEngine::SpatialTracking::TrackedPoseDriver_TrackedPose poseSource, ::by_ref<::UnityEngine::Pose> resultPose);
 
   static inline ::System::Collections::Generic::List_1<::UnityEngine::XR::XRNodeState>* getStaticF_nodeStates();
@@ -68,7 +68,7 @@ public:
   PoseDataSource(PoseDataSource const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24196 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24112 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

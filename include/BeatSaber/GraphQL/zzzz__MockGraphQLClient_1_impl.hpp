@@ -139,7 +139,7 @@ inline ::System::Threading::Tasks::Task_1<TDomainModel>* BeatSaber::GraphQL::Moc
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::BeatSaber::GraphQL::MockGraphQLClient_1<T>*>(),
                                                            { "Query", { ::i2c::class_of<TDomainModel>() }, { ::i2c::type_of<::OculusStudios::GraphQL::ClientInterface::IQueryRequest*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDomainModel>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDomainModel>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<TDomainModel>*>(this, ___internal_method, request);
 }
 template <typename T>
@@ -151,7 +151,7 @@ inline ::System::Threading::Tasks::Task_1<TViewModel>* BeatSaber::GraphQL::MockG
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::BeatSaber::GraphQL::MockGraphQLClient_1<T>*>(),
                           { "Query", { ::i2c::class_of<TDomainModel>(), ::i2c::class_of<TViewModel>() }, { ::i2c::type_of<::OculusStudios::GraphQL::ClientInterface::IQueryRequest*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDomainModel>(), ::i2c::class_of<TViewModel>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDomainModel>(), ::i2c::class_of<TViewModel>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<TViewModel>*>(this, ___internal_method, request);
 }
 template <typename T>
@@ -161,7 +161,7 @@ inline ::System::Threading::Tasks::Task_1<TDomainModel>* BeatSaber::GraphQL::Moc
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::BeatSaber::GraphQL::MockGraphQLClient_1<T>*>(),
                                                            { "Mutate", { ::i2c::class_of<TDomainModel>() }, { ::i2c::type_of<::OculusStudios::GraphQL::ClientInterface::IMutationRequest*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDomainModel>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDomainModel>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<TDomainModel>*>(this, ___internal_method, request);
 }
 template <typename T>
@@ -173,7 +173,7 @@ inline ::System::Threading::Tasks::Task_1<TViewModel>* BeatSaber::GraphQL::MockG
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::BeatSaber::GraphQL::MockGraphQLClient_1<T>*>(),
                           { "Mutate", { ::i2c::class_of<TDomainModel>(), ::i2c::class_of<TViewModel>() }, { ::i2c::type_of<::OculusStudios::GraphQL::ClientInterface::IMutationRequest*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDomainModel>(), ::i2c::class_of<TViewModel>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TDomainModel>(), ::i2c::class_of<TViewModel>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<TViewModel>*>(this, ___internal_method, request);
 }
 template <typename T> inline void BeatSaber::GraphQL::MockGraphQLClient_1<T>::_ctor() {

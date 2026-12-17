@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/Proxies/RemotingProxy.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Remoting/Proxies/zzzz__RealProxy_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(RemotingProxy)
 namespace System::Reflection {
 class MethodInfo;
@@ -71,19 +71,19 @@ public:
   /// @brief Convert operator to "::System::Runtime::Remoting::IRemotingTypeInfo"
   constexpr operator ::System::Runtime::Remoting::IRemotingTypeInfo*() noexcept;
 
-  /// @brief Method ActivateRemoteObject, addr 0x5f87000, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method ActivateRemoteObject, addr 0x5f6e26c, size 0xe4, virtual false, abstract: false, final false
   inline ::System::Runtime::Remoting::Messaging::IMessage* ActivateRemoteObject(::System::Runtime::Remoting::Messaging::IMethodMessage* request);
 
-  /// @brief Method AttachIdentity, addr 0x5f88c64, size 0x23c, virtual false, abstract: false, final false
+  /// @brief Method AttachIdentity, addr 0x5f6fed0, size 0x23c, virtual false, abstract: false, final false
   inline void AttachIdentity(::System::Runtime::Remoting::Identity* identity);
 
-  /// @brief Method CanCastTo, addr 0x5f895ac, size 0x20c, virtual true, abstract: false, final true
+  /// @brief Method CanCastTo, addr 0x5f70818, size 0x20c, virtual true, abstract: false, final true
   inline bool CanCastTo(::System::Type* fromType, ::System::Object* o);
 
-  /// @brief Method Finalize, addr 0x5f897b8, size 0xdc, virtual true, abstract: false, final false
+  /// @brief Method Finalize, addr 0x5f70a24, size 0xdc, virtual true, abstract: false, final false
   inline void Finalize();
 
-  /// @brief Method Invoke, addr 0x5f883ec, size 0x5fc, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x5f6f658, size 0x5fc, virtual true, abstract: false, final false
   inline ::System::Runtime::Remoting::Messaging::IMessage* Invoke(::System::Runtime::Remoting::Messaging::IMessage* request);
 
   static inline ::System::Runtime::Remoting::Proxies::RemotingProxy* New_ctor(::System::Type* type, ::StringW activationUrl, ::ArrayW<::System::Object*> activationAttributes);
@@ -108,17 +108,17 @@ public:
 
   constexpr void __cordl_internal_set__sink(::System::Runtime::Remoting::Messaging::IMessageSink* value);
 
-  /// @brief Method .ctor, addr 0x5f80a18, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f67c84, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* type, ::StringW activationUrl, ::ArrayW<::System::Object*> activationAttributes);
 
-  /// @brief Method .ctor, addr 0x5f814d0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f6873c, size 0x54, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* type, ::System::Runtime::Remoting::ClientIdentity* identity);
 
   static inline ::System::Reflection::MethodInfo* getStaticF__cache_GetHashCodeMethod();
 
   static inline ::System::Reflection::MethodInfo* getStaticF__cache_GetTypeMethod();
 
-  /// @brief Method get_TypeName, addr 0x5f8946c, size 0x140, virtual true, abstract: false, final true
+  /// @brief Method get_TypeName, addr 0x5f706d8, size 0x140, virtual true, abstract: false, final true
   inline ::StringW get_TypeName();
 
   /// @brief Convert to "::System::Runtime::Remoting::IRemotingTypeInfo"

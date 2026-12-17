@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RenderGraphModule/TextureResource.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/RenderGraphModule/zzzz__RenderGraphResource_2_def.hpp"
 #include "UnityEngine/Rendering/RenderGraphModule/zzzz__TextureDesc_def.hpp"
 #include "UnityEngine/Rendering/RenderGraphModule/zzzz__TextureUVOriginSelection_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TextureResource)
 namespace UnityEngine::Rendering::RenderGraphModule {
@@ -38,27 +38,27 @@ public:
   /// @brief Field textureUVOrigin, offset 0xc0, size 0x4
   __declspec(property(get = __cordl_internal_get_textureUVOrigin, put = __cordl_internal_set_textureUVOrigin)) ::UnityEngine::Rendering::RenderGraphModule::TextureUVOriginSelection textureUVOrigin;
 
-  /// @brief Method CreateGraphicsResource, addr 0x6c52590, size 0x38c, virtual true, abstract: false, final false
+  /// @brief Method CreateGraphicsResource, addr 0x6c39808, size 0x38c, virtual true, abstract: false, final false
   inline void CreateGraphicsResource();
 
-  /// @brief Method GetDescHashCode, addr 0x6c52588, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetDescHashCode, addr 0x6c39800, size 0x8, virtual true, abstract: false, final false
   inline int32_t GetDescHashCode();
 
-  /// @brief Method GetName, addr 0x6c52514, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method GetName, addr 0x6c3978c, size 0x74, virtual true, abstract: false, final false
   inline ::StringW GetName();
 
-  /// @brief Method LogCreation, addr 0x6c52994, size 0x138, virtual true, abstract: false, final false
+  /// @brief Method LogCreation, addr 0x6c39c0c, size 0x138, virtual true, abstract: false, final false
   inline void LogCreation(::UnityEngine::Rendering::RenderGraphModule::RenderGraphLogger* logger);
 
-  /// @brief Method LogRelease, addr 0x6c52acc, size 0xe8, virtual true, abstract: false, final false
+  /// @brief Method LogRelease, addr 0x6c39d44, size 0xe8, virtual true, abstract: false, final false
   inline void LogRelease(::UnityEngine::Rendering::RenderGraphModule::RenderGraphLogger* logger);
 
   static inline ::UnityEngine::Rendering::RenderGraphModule::TextureResource* New_ctor();
 
-  /// @brief Method ReleaseGraphicsResource, addr 0x6c52940, size 0x54, virtual true, abstract: false, final false
+  /// @brief Method ReleaseGraphicsResource, addr 0x6c39bb8, size 0x54, virtual true, abstract: false, final false
   inline void ReleaseGraphicsResource();
 
-  /// @brief Method UpdateGraphicsResource, addr 0x6c5291c, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method UpdateGraphicsResource, addr 0x6c39b94, size 0x24, virtual true, abstract: false, final false
   inline void UpdateGraphicsResource();
 
   constexpr ::UnityEngine::Rendering::RenderGraphModule::TextureUVOriginSelection const& __cordl_internal_get_textureUVOrigin() const;
@@ -67,7 +67,7 @@ public:
 
   constexpr void __cordl_internal_set_textureUVOrigin(::UnityEngine::Rendering::RenderGraphModule::TextureUVOriginSelection value);
 
-  /// @brief Method .ctor, addr 0x6c52bb4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c39e2c, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline int32_t getStaticF_m_TextureCreationIndex();
@@ -89,7 +89,7 @@ public:
   TextureResource(TextureResource const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9385 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9383 };
 
   /// @brief Field textureUVOrigin, offset: 0xc0, size: 0x4, def value: None
   ::UnityEngine::Rendering::RenderGraphModule::TextureUVOriginSelection ___textureUVOrigin;

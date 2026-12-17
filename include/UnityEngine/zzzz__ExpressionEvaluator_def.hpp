@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ExpressionEvaluator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -91,18 +91,18 @@ public:
   /// @brief Field rpnTokens, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_rpnTokens, put = __cordl_internal_set_rpnTokens)) ::ArrayW<::StringW> rpnTokens;
 
-  /// @brief Method Equals, addr 0x6f0e96c, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6ef5be4, size 0xb8, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
   /// @brief Method Evaluate, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> inline bool Evaluate(::by_ref<T> value, int32_t index, int32_t count);
 
-  /// @brief Method GetHashCode, addr 0x6f0ea24, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6ef5c9c, size 0x1c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::UnityEngine::ExpressionEvaluator_Expression* New_ctor(::StringW expression);
 
-  /// @brief Method ToString, addr 0x6f0ea40, size 0x684, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6ef5cb8, size 0x684, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr bool const& __cordl_internal_get_hasVariables() const;
@@ -117,7 +117,7 @@ public:
 
   constexpr void __cordl_internal_set_rpnTokens(::ArrayW<::StringW> value);
 
-  /// @brief Method .ctor, addr 0x6f0e8f0, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ef5b68, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor(::StringW expression);
 
 protected:
@@ -135,7 +135,7 @@ public:
   ExpressionEvaluator_Expression(ExpressionEvaluator_Expression const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9684 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9682 };
 
   /// @brief Field rpnTokens, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<::StringW> ___rpnTokens;
@@ -160,19 +160,19 @@ namespace UnityEngine {
 struct CORDL_TYPE ExpressionEvaluator_PcgRandom {
 public:
   // Declarations
-  /// @brief Method GetUInt, addr 0x6f0f10c, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method GetUInt, addr 0x6ef6384, size 0x38, virtual false, abstract: false, final false
   inline uint32_t GetUInt();
 
-  /// @brief Method RotateRight, addr 0x6f0f15c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method RotateRight, addr 0x6ef63d4, size 0x8, virtual false, abstract: false, final false
   static inline uint32_t RotateRight(uint32_t v, int32_t rot);
 
-  /// @brief Method Step, addr 0x6f0f0ec, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method Step, addr 0x6ef6364, size 0x20, virtual false, abstract: false, final false
   inline void Step();
 
-  /// @brief Method XshRr, addr 0x6f0f144, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method XshRr, addr 0x6ef63bc, size 0x18, virtual false, abstract: false, final false
   static inline uint32_t XshRr(uint64_t s);
 
-  /// @brief Method .ctor, addr 0x6f0f0c4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ef633c, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(uint64_t state, uint64_t sequence);
 
   // Ctor Parameters []
@@ -184,7 +184,7 @@ public:
   constexpr ExpressionEvaluator_PcgRandom(uint64_t increment, uint64_t state) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9685 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9683 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -300,7 +300,7 @@ public:
   static ::UnityEngine::ExpressionEvaluator_Op const Tan;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9686 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9684 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -355,7 +355,7 @@ public:
   static ::UnityEngine::ExpressionEvaluator_Associativity const Right;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9687 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9685 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -417,7 +417,7 @@ public:
 
   constexpr void __cordl_internal_set_precedence(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6f0f164, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ef63dc, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::ExpressionEvaluator_Op op, int32_t precedence, int32_t inputs, ::UnityEngine::ExpressionEvaluator_Associativity associativity);
 
 protected:
@@ -435,7 +435,7 @@ public:
   ExpressionEvaluator_Operator(ExpressionEvaluator_Operator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9688 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9686 };
 
   /// @brief Field op, offset: 0x10, size: 0x4, def value: None
   ::UnityEngine::ExpressionEvaluator_Op ___op;
@@ -479,10 +479,10 @@ public:
 
   static inline ::UnityEngine::ExpressionEvaluator___c* New_ctor();
 
-  /// @brief Method <ExpressionToTokens>b__14_0, addr 0x6f0f1c8, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method <ExpressionToTokens>b__14_0, addr 0x6ef6440, size 0x8c, virtual false, abstract: false, final false
   inline bool _ExpressionToTokens_b__14_0(::StringW f);
 
-  /// @brief Method .ctor, addr 0x6f0f1c4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ef643c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::ExpressionEvaluator___c* getStaticF___9();
@@ -508,7 +508,7 @@ public:
   ExpressionEvaluator___c(ExpressionEvaluator___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9689 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9687 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -545,43 +545,43 @@ public:
   /// @brief Method Evaluate, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> static inline bool Evaluate(::StringW expression, ::by_ref<T> value, ::by_ref<::UnityEngine::ExpressionEvaluator_Expression*> delayed);
 
-  /// @brief Method EvaluateDouble, addr 0x6f0cb28, size 0x530, virtual false, abstract: false, final false
+  /// @brief Method EvaluateDouble, addr 0x6ef3da0, size 0x530, virtual false, abstract: false, final false
   static inline bool EvaluateDouble(::ArrayW<::StringW> tokens, ::by_ref<double_t> value, int32_t index, int32_t count);
 
-  /// @brief Method EvaluateOp, addr 0x6f0d23c, size 0x338, virtual false, abstract: false, final false
+  /// @brief Method EvaluateOp, addr 0x6ef44b4, size 0x338, virtual false, abstract: false, final false
   static inline double_t EvaluateOp(::ArrayW<double_t> values, ::UnityEngine::ExpressionEvaluator_Op op, int32_t index, int32_t count);
 
   /// @brief Method EvaluateTokens, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> static inline bool EvaluateTokens(::ArrayW<::StringW> tokens, ::by_ref<T> value, int32_t index, int32_t count);
 
-  /// @brief Method ExpressionToTokens, addr 0x6f0db68, size 0x44c, virtual false, abstract: false, final false
+  /// @brief Method ExpressionToTokens, addr 0x6ef4de0, size 0x44c, virtual false, abstract: false, final false
   static inline ::ArrayW<::StringW> ExpressionToTokens(::StringW expression, ::by_ref<bool> hasVariables);
 
-  /// @brief Method FixUnaryOperators, addr 0x6f0e17c, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method FixUnaryOperators, addr 0x6ef53f4, size 0x16c, virtual false, abstract: false, final false
   static inline ::ArrayW<::StringW> FixUnaryOperators(::ArrayW<::StringW> tokens);
 
-  /// @brief Method InfixToRPN, addr 0x6f0d5c0, size 0x434, virtual false, abstract: false, final false
+  /// @brief Method InfixToRPN, addr 0x6ef4838, size 0x434, virtual false, abstract: false, final false
   static inline ::ArrayW<::StringW> InfixToRPN(::ArrayW<::StringW> tokens);
 
-  /// @brief Method IsCommand, addr 0x6f0d1a0, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method IsCommand, addr 0x6ef4418, size 0x9c, virtual false, abstract: false, final false
   static inline bool IsCommand(::StringW token);
 
-  /// @brief Method IsDelayedFunction, addr 0x6f0d9f4, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method IsDelayedFunction, addr 0x6ef4c6c, size 0x70, virtual false, abstract: false, final false
   static inline bool IsDelayedFunction(::StringW token);
 
-  /// @brief Method IsOperator, addr 0x6f0d058, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method IsOperator, addr 0x6ef42d0, size 0xa0, virtual false, abstract: false, final false
   static inline bool IsOperator(::StringW token);
 
-  /// @brief Method IsVariable, addr 0x6f0d574, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method IsVariable, addr 0x6ef47ec, size 0x4c, virtual false, abstract: false, final false
   static inline bool IsVariable(::StringW token);
 
-  /// @brief Method NeedToPop, addr 0x6f0da64, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method NeedToPop, addr 0x6ef4cdc, size 0x104, virtual false, abstract: false, final false
   static inline bool NeedToPop(::System::Collections::Generic::Stack_1<::StringW>* operatorStack, ::UnityEngine::ExpressionEvaluator_Operator* newOperator);
 
-  /// @brief Method PreFormatExpression, addr 0x6f0dfb4, size 0x1c8, virtual false, abstract: false, final false
+  /// @brief Method PreFormatExpression, addr 0x6ef522c, size 0x1c8, virtual false, abstract: false, final false
   static inline ::StringW PreFormatExpression(::StringW expression);
 
-  /// @brief Method TokenToOperator, addr 0x6f0d0f8, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method TokenToOperator, addr 0x6ef4370, size 0xa8, virtual false, abstract: false, final false
   static inline ::UnityEngine::ExpressionEvaluator_Operator* TokenToOperator(::StringW token);
 
   /// @brief Method TryParse, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -610,7 +610,7 @@ public:
   ExpressionEvaluator(ExpressionEvaluator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9690 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9688 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

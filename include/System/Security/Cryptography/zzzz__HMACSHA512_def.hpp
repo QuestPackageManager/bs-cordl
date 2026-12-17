@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/HMACSHA512.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/zzzz__HMAC_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(HMACSHA512)
 // Forward declare root types
@@ -37,13 +37,13 @@ public:
 
   constexpr void __cordl_internal_set_m_useLegacyBlockSize(bool value);
 
-  /// @brief Method .ctor, addr 0x5f50a38, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f37ca4, size 0x24, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5f50a5c, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f37cc8, size 0xd0, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> key);
 
-  /// @brief Method get_BlockSize, addr 0x5f50b2c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_BlockSize, addr 0x5f37d98, size 0x18, virtual false, abstract: false, final false
   inline int32_t get_BlockSize();
 
 protected:

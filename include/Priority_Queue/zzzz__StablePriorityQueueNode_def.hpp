@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Priority_Queue/StablePriorityQueueNode.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Priority_Queue/zzzz__FastPriorityQueueNode_def.hpp"
@@ -33,15 +33,15 @@ public:
 
   constexpr void __cordl_internal_set__InsertionIndex_k__BackingField(int64_t value);
 
-  /// @brief Method .ctor, addr 0x35bde18, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35a8630, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_InsertionIndex, addr 0x35bde08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_InsertionIndex, addr 0x35a8620, size 0x8, virtual false, abstract: false, final false
   inline int64_t get_InsertionIndex();
 
   /// [CompilerGenerated]
-  /// @brief Method set_InsertionIndex, addr 0x35bde10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_InsertionIndex, addr 0x35a8628, size 0x8, virtual false, abstract: false, final false
   inline void set_InsertionIndex(int64_t value);
 
 protected:
@@ -59,7 +59,7 @@ public:
   StablePriorityQueueNode(StablePriorityQueueNode const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21314 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21312 };
 
   /// [CompilerGenerated]
   /// @brief Field <InsertionIndex>k__BackingField, offset: 0x18, size: 0x8, def value: None

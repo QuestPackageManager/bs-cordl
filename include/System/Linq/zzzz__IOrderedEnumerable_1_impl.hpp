@@ -11,7 +11,7 @@ inline ::System::Linq::IOrderedEnumerable_1<TElement>*
 System::Linq::IOrderedEnumerable_1<TElement>::CreateOrderedEnumerable(::System::Func_2<TElement, TKey>* keySelector, ::System::Collections::Generic::IComparer_1<TKey>* comparer, bool descending) {
   auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::System::Linq::IOrderedEnumerable_1<TElement>*>(), 0 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TKey>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TKey>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Linq::IOrderedEnumerable_1<TElement>*>(this, ___internal_method, keySelector, comparer, descending);
 }
 /// @brief Convert operator to "::System::Collections::Generic::IEnumerable_1<TElement>"

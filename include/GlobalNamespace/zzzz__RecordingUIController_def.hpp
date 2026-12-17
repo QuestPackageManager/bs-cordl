@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/RecordingUIController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -43,7 +43,7 @@ public:
 
   constexpr void __cordl_internal_set_recordingEnabled(bool value);
 
-  /// @brief Method .ctor, addr 0x5e0406c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5deb1dc, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(bool recordingEnabled);
 
 protected:
@@ -96,12 +96,12 @@ public:
   __declspec(property(get = __cordl_internal_get__updateTimeSpan, put = __cordl_internal_set__updateTimeSpan)) float_t _updateTimeSpan;
 
   /// [Inject]
-  /// @brief Method Init, addr 0x5e03f20, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5deb090, size 0xa4, virtual false, abstract: false, final false
   inline void Init();
 
   static inline ::GlobalNamespace::RecordingUIController* New_ctor();
 
-  /// @brief Method Update, addr 0x5e03fc4, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5deb134, size 0x9c, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::UnityW<::UnityEngine::GameObject> const& __cordl_internal_get__circle() const;
@@ -128,7 +128,7 @@ public:
 
   constexpr void __cordl_internal_set__updateTimeSpan(float_t value);
 
-  /// @brief Method .ctor, addr 0x5e04060, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5deb1d0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

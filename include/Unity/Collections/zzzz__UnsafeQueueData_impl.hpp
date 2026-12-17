@@ -10,7 +10,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::Unity::Collections::UnsafeQueueBlockHeader* (::Unity::Collections::UnsafeQueueData::*)(int32_t)>(
     &::Unity::Collections::UnsafeQueueData::GetCurrentWriteBlockTLS)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x69304f4;
+  constexpr static std::size_t addrs = 0x691776c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -24,7 +24,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Unity::Collections::UnsafeQueueData::*)(int32_t, ::Unity::Collections::UnsafeQueueBlockHeader*)>(
     &::Unity::Collections::UnsafeQueueData::SetCurrentWriteBlockTLS)> {
   constexpr static std::size_t size = 0x10;
-  constexpr static std::size_t addrs = 0x6930504;
+  constexpr static std::size_t addrs = 0x691777c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -39,7 +39,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::Unity::Collections::UnsafeQueueData*, ::Unity::Collections::AllocatorManager_AllocatorHandle)>(
     &::Unity::Collections::UnsafeQueueData::DeallocateQueue)> {
   constexpr static std::size_t size = 0x9c;
-  constexpr static std::size_t addrs = 0x6930514;
+  constexpr static std::size_t addrs = 0x691778c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -70,7 +70,7 @@ inline ::Unity::Collections::UnsafeQueueBlockHeader* Unity::Collections::UnsafeQ
                           { "AllocateWriteBlockMT",
                             { ::i2c::class_of<T>() },
                             { ::i2c::type_of<::Unity::Collections::UnsafeQueueData*>(), ::i2c::type_of<::Unity::Collections::AllocatorManager_AllocatorHandle>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::Unity::Collections::UnsafeQueueBlockHeader*>(nullptr, ___internal_method, data, allocator, threadIndex);
 }
 template <typename T>
@@ -81,7 +81,7 @@ inline void Unity::Collections::UnsafeQueueData::AllocateQueue(::Unity::Collecti
                                               { "AllocateQueue",
                                                 { ::i2c::class_of<T>() },
                                                 { ::i2c::type_of<::Unity::Collections::AllocatorManager_AllocatorHandle>(), ::i2c::type_of<::by_ref<::Unity::Collections::UnsafeQueueData*>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, allocator, outBuf);
 }
 inline void Unity::Collections::UnsafeQueueData::DeallocateQueue(::Unity::Collections::UnsafeQueueData* data, ::Unity::Collections::AllocatorManager_AllocatorHandle allocator) {

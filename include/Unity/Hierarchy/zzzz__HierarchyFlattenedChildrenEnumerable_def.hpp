@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Hierarchy/HierarchyFlattenedChildrenEnumerable.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Hierarchy/zzzz__HierarchyFlattenedNode_def.hpp"
@@ -41,10 +41,10 @@ public:
   // Declarations
   using Enumerator = ::Unity::Hierarchy::HierarchyFlattenedChildrenEnumerable_Enumerator;
 
-  /// @brief Method GetEnumerator, addr 0x6fd1810, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetEnumerator, addr 0x6fb8a94, size 0x3c, virtual false, abstract: false, final false
   inline ::Unity::Hierarchy::HierarchyFlattenedChildrenEnumerable_Enumerator GetEnumerator();
 
-  /// @brief Method .ctor, addr 0x6fd149c, size 0x240, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fb8720, size 0x240, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Hierarchy::HierarchyFlattened* hierarchyFlattened, /* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyNode const> node);
 
   // Ctor Parameters []
@@ -56,7 +56,7 @@ public:
   constexpr HierarchyFlattenedChildrenEnumerable(::Unity::Hierarchy::HierarchyFlattened* m_HierarchyFlattened, ::Unity::Hierarchy::HierarchyFlattenedNode m_ParentNode, int32_t m_ParentIndex) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22678 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22594 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };
@@ -92,16 +92,16 @@ public:
   /// @brief [IsReadOnly]
   __declspec(property(get = get_Current)) ::Unity::Hierarchy::HierarchyFlattenedNode Current;
 
-  /// @brief Method MoveNext, addr 0x6fd19a0, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method MoveNext, addr 0x6fb8c24, size 0x144, virtual false, abstract: false, final false
   inline bool MoveNext();
 
-  /// @brief Method ThrowIfVersionChanged, addr 0x6fd1ae4, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method ThrowIfVersionChanged, addr 0x6fb8d68, size 0x70, virtual false, abstract: false, final false
   inline void ThrowIfVersionChanged();
 
-  /// @brief Method .ctor, addr 0x6fd184c, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fb8ad0, size 0x40, virtual false, abstract: false, final false
   inline void _ctor(::Unity::Hierarchy::HierarchyFlattenedChildrenEnumerable enumerable);
 
-  /// @brief Method get_Current, addr 0x6fd188c, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method get_Current, addr 0x6fb8b10, size 0x114, virtual false, abstract: false, final false
   inline ::by_ref<::Unity::Hierarchy::HierarchyFlattenedNode> get_Current();
 
   // Ctor Parameters []
@@ -115,7 +115,7 @@ public:
                                                             int32_t m_Current) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22677 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22593 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x40 };

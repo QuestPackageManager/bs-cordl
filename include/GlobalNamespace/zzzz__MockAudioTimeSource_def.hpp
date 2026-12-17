@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MockAudioTimeSource.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -52,7 +52,7 @@ public:
 
   static inline ::GlobalNamespace::MockAudioTimeSource* New_ctor();
 
-  /// @brief Method Update, addr 0x5d072e0, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5ceef00, size 0x6c, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr float_t const& __cordl_internal_get__lastFrameDeltaSongTime_k__BackingField() const;
@@ -67,41 +67,41 @@ public:
 
   constexpr void __cordl_internal_set__songTime_k__BackingField(float_t value);
 
-  /// @brief Method .ctor, addr 0x5d0734c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ceef6c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_isReady, addr 0x5d072d0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_isReady, addr 0x5ceeef0, size 0x8, virtual true, abstract: false, final true
   inline bool get_isReady();
 
   /// [CompilerGenerated]
-  /// @brief Method get_lastFrameDeltaSongTime, addr 0x5d072a0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_lastFrameDeltaSongTime, addr 0x5ceeec0, size 0x8, virtual true, abstract: false, final true
   inline float_t get_lastFrameDeltaSongTime();
 
-  /// @brief Method get_songEndTime, addr 0x5d072b0, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method get_songEndTime, addr 0x5ceeed0, size 0xc, virtual true, abstract: false, final true
   inline float_t get_songEndTime();
 
-  /// @brief Method get_songLength, addr 0x5d072bc, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method get_songLength, addr 0x5ceeedc, size 0xc, virtual true, abstract: false, final true
   inline float_t get_songLength();
 
   /// [CompilerGenerated]
-  /// @brief Method get_songTime, addr 0x5d07290, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_songTime, addr 0x5ceeeb0, size 0x8, virtual true, abstract: false, final true
   inline float_t get_songTime();
 
-  /// @brief Method get_state, addr 0x5d072d8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_state, addr 0x5ceeef8, size 0x8, virtual true, abstract: false, final true
   inline ::GlobalNamespace::IAudioTimeSource_State get_state();
 
-  /// @brief Method get_timeScale, addr 0x5d072c8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_timeScale, addr 0x5ceeee8, size 0x8, virtual true, abstract: false, final true
   inline float_t get_timeScale();
 
   /// @brief Convert to "::GlobalNamespace::IAudioTimeSource"
   constexpr ::GlobalNamespace::IAudioTimeSource* i___GlobalNamespace__IAudioTimeSource() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_lastFrameDeltaSongTime, addr 0x5d072a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_lastFrameDeltaSongTime, addr 0x5ceeec8, size 0x8, virtual false, abstract: false, final false
   inline void set_lastFrameDeltaSongTime(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_songTime, addr 0x5d07298, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_songTime, addr 0x5ceeeb8, size 0x8, virtual false, abstract: false, final false
   inline void set_songTime(float_t value);
 
 protected:

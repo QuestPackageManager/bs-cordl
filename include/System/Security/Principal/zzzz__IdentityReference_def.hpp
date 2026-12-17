@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Principal/IdentityReference.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(IdentityReference)
 namespace System {
@@ -44,13 +44,13 @@ public:
   /// @brief Method Translate, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::System::Security::Principal::IdentityReference* Translate(::System::Type* targetType);
 
-  /// @brief Method .ctor, addr 0x5f68244, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f4f4b0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Method get_Value, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::StringW get_Value();
 
-  /// @brief Method op_Equality, addr 0x5f68248, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x5f4f4b4, size 0x64, virtual false, abstract: false, final false
   static inline bool op_Equality(::System::Security::Principal::IdentityReference* left, ::System::Security::Principal::IdentityReference* right);
 
 protected:

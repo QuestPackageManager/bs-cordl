@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerEnvironmentResizeController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__TubeBloomPrePassLight_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__Transform_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -163,19 +163,19 @@ public:
 
   constexpr void __cordl_internal_set__resizeType(::GlobalNamespace::MultiplayerEnvironmentResizeController_ResizeType value);
 
-  /// @brief Method .ctor, addr 0x5e307b8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e17928, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_lights, addr 0x5e307a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lights, addr 0x5e17918, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::GlobalNamespace::TubeBloomPrePassLight>> get_lights();
 
-  /// @brief Method get_offset, addr 0x5e307a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_offset, addr 0x5e17910, size 0x8, virtual false, abstract: false, final false
   inline float_t get_offset();
 
-  /// @brief Method get_otherTransforms, addr 0x5e307b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_otherTransforms, addr 0x5e17920, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::UnityEngine::Transform>> get_otherTransforms();
 
-  /// @brief Method get_resizeType, addr 0x5e30798, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_resizeType, addr 0x5e17908, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::MultiplayerEnvironmentResizeController_ResizeType get_resizeType();
 
 protected:
@@ -266,24 +266,24 @@ public:
   /// @brief Field resizingDidFinishEvent, offset 0x40, size 0x8
   __declspec(property(get = __cordl_internal_get_resizingDidFinishEvent, put = __cordl_internal_set_resizingDidFinishEvent)) ::System::Action* resizingDidFinishEvent;
 
-  /// @brief Method HandleEdgeDistanceFromCenterWasCalculated, addr 0x5e303ac, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method HandleEdgeDistanceFromCenterWasCalculated, addr 0x5e1751c, size 0x18, virtual false, abstract: false, final false
   inline void HandleEdgeDistanceFromCenterWasCalculated(float_t edgeDistanceFromCenter);
 
-  /// @brief Method HandleSpawnCenterDistanceWasFound, addr 0x5e303c4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method HandleSpawnCenterDistanceWasFound, addr 0x5e17534, size 0x18, virtual false, abstract: false, final false
   inline void HandleSpawnCenterDistanceWasFound(float_t distance);
 
   static inline ::GlobalNamespace::MultiplayerEnvironmentResizeController* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e303dc, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5e1754c, size 0x1c0, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Resize, addr 0x5e305b4, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method Resize, addr 0x5e17724, size 0x1e0, virtual false, abstract: false, final false
   inline void Resize();
 
-  /// @brief Method Start, addr 0x5e30208, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e17378, size 0x1a4, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method TryResize, addr 0x5e3059c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method TryResize, addr 0x5e1770c, size 0x18, virtual false, abstract: false, final false
   inline void TryResize();
 
   constexpr ::UnityW<::GlobalNamespace::BeatmapObjectSpawnCenter> const& __cordl_internal_get__beatmapObjectSpawnCenter() const;
@@ -334,18 +334,18 @@ public:
 
   constexpr void __cordl_internal_set_resizingDidFinishEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5e30794, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e17904, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_resizingDidFinishEvent, addr 0x5e300b0, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_resizingDidFinishEvent, addr 0x5e17220, size 0xac, virtual false, abstract: false, final false
   inline void add_resizingDidFinishEvent(::System::Action* value);
 
-  /// @brief Method get_isResizingFinished, addr 0x5e300a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isResizingFinished, addr 0x5e17218, size 0x8, virtual false, abstract: false, final false
   inline bool get_isResizingFinished();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_resizingDidFinishEvent, addr 0x5e3015c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_resizingDidFinishEvent, addr 0x5e172cc, size 0xac, virtual false, abstract: false, final false
   inline void remove_resizingDidFinishEvent(::System::Action* value);
 
 protected:

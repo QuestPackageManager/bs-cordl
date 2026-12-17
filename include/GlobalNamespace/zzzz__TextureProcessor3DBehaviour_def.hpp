@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/TextureProcessor3DBehaviour.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Playables/zzzz__PlayableBehaviour_def.hpp"
@@ -208,10 +208,10 @@ public:
 
   static inline ::GlobalNamespace::TextureProcessor3DBehaviour* New_ctor();
 
-  /// @brief Method OnPlayableDestroy, addr 0x5d5d1c8, size 0x7a0, virtual true, abstract: false, final false
+  /// @brief Method OnPlayableDestroy, addr 0x5d44a88, size 0x7a0, virtual true, abstract: false, final false
   inline void OnPlayableDestroy(::UnityEngine::Playables::Playable playable);
 
-  /// @brief Method ProcessFrame, addr 0x5d5cdc4, size 0x404, virtual true, abstract: false, final false
+  /// @brief Method ProcessFrame, addr 0x5d44684, size 0x404, virtual true, abstract: false, final false
   inline void ProcessFrame(::UnityEngine::Playables::Playable playable, ::UnityEngine::Playables::FrameData info, ::System::Object* playerData);
 
   constexpr bool const& __cordl_internal_get__initialized() const;
@@ -562,7 +562,7 @@ public:
 
   constexpr void __cordl_internal_set_speedD(float_t value);
 
-  /// @brief Method .ctor, addr 0x5d5d968, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d45228, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/JsonObjectAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Newtonsoft/Json/zzzz__JsonContainerAttribute_def.hpp"
@@ -9,7 +9,7 @@ CORDL_MODULE_INIT
 #include "Newtonsoft/Json/zzzz__NullValueHandling_def.hpp"
 #include "Newtonsoft/Json/zzzz__Required_def.hpp"
 #include "System/zzzz__Nullable_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(JsonObjectAttribute)
 namespace Newtonsoft::Json {
 struct MemberSerialization;
@@ -92,38 +92,38 @@ public:
 
   constexpr void __cordl_internal_set__missingMemberHandling(::System::Nullable_1<::Newtonsoft::Json::MissingMemberHandling> value);
 
-  /// @brief Method .ctor, addr 0x612df60, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61151cc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [NullableContext(1)]
-  /// @brief Method .ctor, addr 0x612df6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61151d8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW id);
 
-  /// @brief Method .ctor, addr 0x612df64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61151d0, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Newtonsoft::Json::MemberSerialization memberSerialization);
 
-  /// @brief Method get_ItemNullValueHandling, addr 0x612de28, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_ItemNullValueHandling, addr 0x6115094, size 0x44, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::NullValueHandling get_ItemNullValueHandling();
 
-  /// @brief Method get_ItemRequired, addr 0x612dec4, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_ItemRequired, addr 0x6115130, size 0x44, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::Required get_ItemRequired();
 
-  /// @brief Method get_MemberSerialization, addr 0x612dd7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MemberSerialization, addr 0x6114fe8, size 0x8, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::MemberSerialization get_MemberSerialization();
 
-  /// @brief Method get_MissingMemberHandling, addr 0x612dd8c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_MissingMemberHandling, addr 0x6114ff8, size 0x44, virtual false, abstract: false, final false
   inline ::Newtonsoft::Json::MissingMemberHandling get_MissingMemberHandling();
 
-  /// @brief Method set_ItemNullValueHandling, addr 0x612de6c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method set_ItemNullValueHandling, addr 0x61150d8, size 0x58, virtual false, abstract: false, final false
   inline void set_ItemNullValueHandling(::Newtonsoft::Json::NullValueHandling value);
 
-  /// @brief Method set_ItemRequired, addr 0x612df08, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method set_ItemRequired, addr 0x6115174, size 0x58, virtual false, abstract: false, final false
   inline void set_ItemRequired(::Newtonsoft::Json::Required value);
 
-  /// @brief Method set_MemberSerialization, addr 0x612dd84, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_MemberSerialization, addr 0x6114ff0, size 0x8, virtual false, abstract: false, final false
   inline void set_MemberSerialization(::Newtonsoft::Json::MemberSerialization value);
 
-  /// @brief Method set_MissingMemberHandling, addr 0x612ddd0, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method set_MissingMemberHandling, addr 0x611503c, size 0x58, virtual false, abstract: false, final false
   inline void set_MissingMemberHandling(::Newtonsoft::Json::MissingMemberHandling value);
 
 protected:
@@ -141,7 +141,7 @@ public:
   JsonObjectAttribute(JsonObjectAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13504 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13502 };
 
   /// @brief Field _memberSerialization, offset: 0x68, size: 0x4, def value: None
   ::Newtonsoft::Json::MemberSerialization ____memberSerialization;

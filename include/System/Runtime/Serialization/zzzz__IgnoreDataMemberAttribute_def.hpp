@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/IgnoreDataMemberAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
@@ -35,7 +35,7 @@ public:
   IgnoreDataMemberAttribute(IgnoreDataMemberAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16472 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16470 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

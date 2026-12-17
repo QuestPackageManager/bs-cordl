@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Resources/RuntimeResourceSet.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Resources/zzzz__ResourceSet_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RuntimeResourceSet)
 namespace System::Collections::Generic {
@@ -62,39 +62,39 @@ public:
   /// @brief Convert operator to "::System::Collections::IEnumerable"
   constexpr operator ::System::Collections::IEnumerable*() noexcept;
 
-  /// @brief Method Dispose, addr 0x5fc8270, size 0x138, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x5faf4dc, size 0x138, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method GetEnumerator, addr 0x5fc84a4, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method GetEnumerator, addr 0x5faf710, size 0x4, virtual true, abstract: false, final false
   inline ::System::Collections::IDictionaryEnumerator* GetEnumerator();
 
-  /// @brief Method GetEnumeratorHelper, addr 0x5fc84a8, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method GetEnumeratorHelper, addr 0x5faf714, size 0x100, virtual false, abstract: false, final false
   inline ::System::Collections::IDictionaryEnumerator* GetEnumeratorHelper();
 
-  /// @brief Method GetObject, addr 0x5fc8efc, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method GetObject, addr 0x5fb0168, size 0xc, virtual true, abstract: false, final false
   inline ::System::Object* GetObject(::StringW key);
 
-  /// @brief Method GetObject, addr 0x5fc8f08, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetObject, addr 0x5fb0174, size 0x8, virtual true, abstract: false, final false
   inline ::System::Object* GetObject(::StringW key, bool ignoreCase);
 
-  /// @brief Method GetObject, addr 0x5fc85e0, size 0x8ec, virtual false, abstract: false, final false
+  /// @brief Method GetObject, addr 0x5faf84c, size 0x8ec, virtual false, abstract: false, final false
   inline ::System::Object* GetObject(::StringW key, bool ignoreCase, bool isString);
 
-  /// @brief Method GetString, addr 0x5fc85ac, size 0x34, virtual true, abstract: false, final false
+  /// @brief Method GetString, addr 0x5faf818, size 0x34, virtual true, abstract: false, final false
   inline ::StringW GetString(::StringW key);
 
-  /// @brief Method GetString, addr 0x5fc8ecc, size 0x30, virtual true, abstract: false, final false
+  /// @brief Method GetString, addr 0x5fb0138, size 0x30, virtual true, abstract: false, final false
   inline ::StringW GetString(::StringW key, bool ignoreCase);
 
   static inline ::System::Resources::RuntimeResourceSet* New_ctor(::StringW fileName);
 
   static inline ::System::Resources::RuntimeResourceSet* New_ctor(::System::IO::Stream* stream);
 
-  /// @brief Method ResolveResourceLocator, addr 0x5fc9704, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method ResolveResourceLocator, addr 0x5fb0970, size 0x190, virtual false, abstract: false, final false
   inline ::System::Object* ResolveResourceLocator(::System::Resources::ResourceLocator resLocation, ::StringW key,
                                                   ::System::Collections::Generic::Dictionary_2<::StringW, ::System::Resources::ResourceLocator>* copyOfCache, bool keyInWrongCase);
 
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x5fc85a8, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x5faf814, size 0x4, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
   constexpr ::System::Collections::Generic::Dictionary_2<::StringW, ::System::Resources::ResourceLocator>* const& __cordl_internal_get__caseInsensitiveTable() const;
@@ -121,10 +121,10 @@ public:
 
   constexpr void __cordl_internal_set__resCache(::System::Collections::Generic::Dictionary_2<::StringW, ::System::Resources::ResourceLocator>* value);
 
-  /// @brief Method .ctor, addr 0x5fc7f14, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5faf180, size 0x164, virtual false, abstract: false, final false
   inline void _ctor(::StringW fileName);
 
-  /// @brief Method .ctor, addr 0x5fc815c, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5faf3c8, size 0x114, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* stream);
 
   /// @brief Convert to "::System::Collections::IEnumerable"

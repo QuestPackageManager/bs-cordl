@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Signers/ECNRSigner.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ECNRSigner)
 namespace Org::BouncyCastle::Crypto::Parameters {
@@ -59,15 +59,15 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::IDsaExt"
   constexpr operator ::Org::BouncyCastle::Crypto::IDsaExt*() noexcept;
 
-  /// @brief Method GenerateSignature, addr 0x36d53cc, size 0x3d8, virtual true, abstract: false, final false
+  /// @brief Method GenerateSignature, addr 0x36bfbe4, size 0x3d8, virtual true, abstract: false, final false
   inline ::ArrayW<::Org::BouncyCastle::Math::BigInteger*> GenerateSignature(::ArrayW<uint8_t> message);
 
-  /// @brief Method Init, addr 0x36d51ac, size 0x1fc, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x36bf9c4, size 0x1fc, virtual true, abstract: false, final false
   inline void Init(bool forSigning, ::Org::BouncyCastle::Crypto::ICipherParameters* parameters);
 
   static inline ::Org::BouncyCastle::Crypto::Signers::ECNRSigner* New_ctor();
 
-  /// @brief Method VerifySignature, addr 0x36d57a4, size 0x2d4, virtual true, abstract: false, final false
+  /// @brief Method VerifySignature, addr 0x36bffbc, size 0x2d4, virtual true, abstract: false, final false
   inline bool VerifySignature(::ArrayW<uint8_t> message, ::Org::BouncyCastle::Math::BigInteger* r, ::Org::BouncyCastle::Math::BigInteger* s);
 
   constexpr bool const& __cordl_internal_get_forSigning() const;
@@ -88,13 +88,13 @@ public:
 
   constexpr void __cordl_internal_set_random(::Org::BouncyCastle::Security::SecureRandom* value);
 
-  /// @brief Method .ctor, addr 0x36d5a78, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36c0290, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_AlgorithmName, addr 0x36d5168, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_AlgorithmName, addr 0x36bf980, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_AlgorithmName();
 
-  /// @brief Method get_Order, addr 0x36d53a8, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method get_Order, addr 0x36bfbc0, size 0x24, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::BigInteger* get_Order();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::IDsa"

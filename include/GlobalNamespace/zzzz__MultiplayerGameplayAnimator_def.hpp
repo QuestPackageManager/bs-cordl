@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerGameplayAnimator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__LightsAnimator_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(MultiplayerGameplayAnimator)
 namespace GlobalNamespace {
@@ -75,18 +75,18 @@ public:
   /// @brief Method AnimateNewLeaderSelected, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void AnimateNewLeaderSelected(bool isLeading);
 
-  /// @brief Method HandleNewLeaderWasSelected, addr 0x5e30d2c, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method HandleNewLeaderWasSelected, addr 0x5e17e9c, size 0xf4, virtual false, abstract: false, final false
   inline void HandleNewLeaderWasSelected(::StringW userId);
 
-  /// @brief Method HandleStateChanged, addr 0x5e30b1c, size 0x150, virtual true, abstract: false, final false
+  /// @brief Method HandleStateChanged, addr 0x5e17c8c, size 0x150, virtual true, abstract: false, final false
   inline void HandleStateChanged(::GlobalNamespace::MultiplayerController_State state);
 
   static inline ::GlobalNamespace::MultiplayerGameplayAnimator* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e3088c, size 0x1d0, virtual true, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5e179fc, size 0x1d0, virtual true, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Start, addr 0x5e307bc, size 0xd0, virtual true, abstract: false, final false
+  /// @brief Method Start, addr 0x5e1792c, size 0xd0, virtual true, abstract: false, final false
   inline void Start();
 
   constexpr ::UnityW<::GlobalNamespace::ColorSO> const& __cordl_internal_get__activeLightsColor() const;
@@ -149,7 +149,7 @@ public:
 
   constexpr void __cordl_internal_set_tweeningManager(::UnityW<::Tweening::TimeTweeningManager> value);
 
-  /// @brief Method .ctor, addr 0x5e30e20, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e17f90, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

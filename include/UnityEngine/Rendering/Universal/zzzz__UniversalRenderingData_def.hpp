@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/UniversalRenderingData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/Universal/zzzz__RenderingMode_def.hpp"
@@ -70,7 +70,7 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::UniversalRenderingData* New_ctor();
 
-  /// @brief Method Reset, addr 0x6cf42e8, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x6cdb560, size 0x2c, virtual true, abstract: false, final false
   inline void Reset();
 
   constexpr ::UnityEngine::LayerMask const& __cordl_internal_get__opaqueLayerMask_k__BackingField() const;
@@ -121,47 +121,47 @@ public:
 
   constexpr void __cordl_internal_set_supportsDynamicBatching(bool value);
 
-  /// @brief Method .ctor, addr 0x6cf4314, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cdb58c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_opaqueLayerMask, addr 0x6cf42b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_opaqueLayerMask, addr 0x6cdb530, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::LayerMask get_opaqueLayerMask();
 
   /// [CompilerGenerated]
-  /// @brief Method get_prepassLayerMask, addr 0x6cf42a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_prepassLayerMask, addr 0x6cdb520, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::LayerMask get_prepassLayerMask();
 
   /// [CompilerGenerated]
-  /// @brief Method get_renderingMode, addr 0x6cf4298, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_renderingMode, addr 0x6cdb510, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::RenderingMode get_renderingMode();
 
   /// [CompilerGenerated]
-  /// @brief Method get_stencilLodCrossFadeEnabled, addr 0x6cf42d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_stencilLodCrossFadeEnabled, addr 0x6cdb550, size 0x8, virtual false, abstract: false, final false
   inline bool get_stencilLodCrossFadeEnabled();
 
   /// [CompilerGenerated]
-  /// @brief Method get_transparentLayerMask, addr 0x6cf42c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_transparentLayerMask, addr 0x6cdb540, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::LayerMask get_transparentLayerMask();
 
   /// [CompilerGenerated]
-  /// @brief Method set_opaqueLayerMask, addr 0x6cf42c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_opaqueLayerMask, addr 0x6cdb538, size 0x8, virtual false, abstract: false, final false
   inline void set_opaqueLayerMask(::UnityEngine::LayerMask value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_prepassLayerMask, addr 0x6cf42b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_prepassLayerMask, addr 0x6cdb528, size 0x8, virtual false, abstract: false, final false
   inline void set_prepassLayerMask(::UnityEngine::LayerMask value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_renderingMode, addr 0x6cf42a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_renderingMode, addr 0x6cdb518, size 0x8, virtual false, abstract: false, final false
   inline void set_renderingMode(::UnityEngine::Rendering::Universal::RenderingMode value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_stencilLodCrossFadeEnabled, addr 0x6cf42e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_stencilLodCrossFadeEnabled, addr 0x6cdb558, size 0x8, virtual false, abstract: false, final false
   inline void set_stencilLodCrossFadeEnabled(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_transparentLayerMask, addr 0x6cf42d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_transparentLayerMask, addr 0x6cdb548, size 0x8, virtual false, abstract: false, final false
   inline void set_transparentLayerMask(::UnityEngine::LayerMask value);
 
 protected:
@@ -179,7 +179,7 @@ public:
   UniversalRenderingData(UniversalRenderingData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13001 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12999 };
 
   /// @brief Field cullResults, offset: 0x10, size: 0x10, def value: None
   ::UnityEngine::Rendering::CullingResults ___cullResults;

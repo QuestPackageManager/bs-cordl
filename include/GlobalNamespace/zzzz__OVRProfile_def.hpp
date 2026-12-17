@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRProfile.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -72,7 +72,7 @@ public:
   static ::GlobalNamespace::OVRProfile_State const READY;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7774 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7772 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -120,31 +120,31 @@ public:
 
   static inline ::GlobalNamespace::OVRProfile* New_ctor();
 
-  /// @brief Method .ctor, addr 0x63164b4, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x62fd720, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_eyeDepth, addr 0x631643c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_eyeDepth, addr 0x62fd6a8, size 0x54, virtual false, abstract: false, final false
   inline float_t get_eyeDepth();
 
-  /// @brief Method get_eyeHeight, addr 0x63163e8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_eyeHeight, addr 0x62fd654, size 0x54, virtual false, abstract: false, final false
   inline float_t get_eyeHeight();
 
-  /// @brief Method get_id, addr 0x6316224, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_id, addr 0x62fd490, size 0x44, virtual false, abstract: false, final false
   inline ::StringW get_id();
 
-  /// @brief Method get_ipd, addr 0x63162f0, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method get_ipd, addr 0x62fd55c, size 0xf8, virtual false, abstract: false, final false
   inline float_t get_ipd();
 
-  /// @brief Method get_locale, addr 0x63162ac, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_locale, addr 0x62fd518, size 0x44, virtual false, abstract: false, final false
   inline ::StringW get_locale();
 
-  /// @brief Method get_neckHeight, addr 0x6316490, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_neckHeight, addr 0x62fd6fc, size 0x1c, virtual false, abstract: false, final false
   inline float_t get_neckHeight();
 
-  /// @brief Method get_state, addr 0x63164ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_state, addr 0x62fd718, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRProfile_State get_state();
 
-  /// @brief Method get_userName, addr 0x6316268, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_userName, addr 0x62fd4d4, size 0x44, virtual false, abstract: false, final false
   inline ::StringW get_userName();
 
 protected:
@@ -162,7 +162,7 @@ public:
   OVRProfile(OVRProfile const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7775 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7773 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PerformanceConfigurationStats.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IConvertible_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__BatteryStatus_def.hpp"
 #include "UnityEngine/zzzz__NetworkReachability_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -59,10 +59,10 @@ struct CORDL_TYPE PerformanceConfigurationStats_BoolStats {
 public:
   // Declarations
   /// [IsReadOnly]
-  /// @brief Method CreateLogValue, addr 0x5d461dc, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method CreateLogValue, addr 0x5d2da9c, size 0xb0, virtual false, abstract: false, final false
   inline ::StringW CreateLogValue();
 
-  /// @brief Method Update, addr 0x5d461c0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5d2da80, size 0x1c, virtual false, abstract: false, final false
   inline void Update(bool value);
 
   // Ctor Parameters []
@@ -105,10 +105,10 @@ public:
   __declspec(property(get = getStaticF_kInitial, put = setStaticF_kInitial)) ::GlobalNamespace::PerformanceConfigurationStats_IntStats kInitial;
 
   /// [IsReadOnly]
-  /// @brief Method CreateLogValue, addr 0x5d4628c, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method CreateLogValue, addr 0x5d2db4c, size 0xdc, virtual false, abstract: false, final false
   inline ::StringW CreateLogValue();
 
-  /// @brief Method Update, addr 0x5d46004, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5d2d8c4, size 0x7c, virtual false, abstract: false, final false
   inline void Update(int32_t value);
 
   static inline ::GlobalNamespace::PerformanceConfigurationStats_IntStats getStaticF_kInitial();
@@ -155,10 +155,10 @@ public:
   __declspec(property(get = getStaticF_kInitial, put = setStaticF_kInitial)) ::GlobalNamespace::PerformanceConfigurationStats_FloatStats kInitial;
 
   /// [IsReadOnly]
-  /// @brief Method CreateLogValue, addr 0x5d463b8, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method CreateLogValue, addr 0x5d2dc78, size 0xdc, virtual false, abstract: false, final false
   inline ::StringW CreateLogValue();
 
-  /// @brief Method Update, addr 0x5d46080, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5d2d940, size 0x98, virtual false, abstract: false, final false
   inline void Update(float_t value);
 
   static inline ::GlobalNamespace::PerformanceConfigurationStats_FloatStats getStaticF_kInitial();
@@ -282,7 +282,7 @@ public:
 
   static inline ::GlobalNamespace::PerformanceConfigurationStats* New_ctor();
 
-  /// @brief Method Update, addr 0x5d45e60, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5d2d720, size 0x1a4, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::GlobalNamespace::PerformanceConfigurationStats_FloatStats const& __cordl_internal_get_batteryLevel() const;
@@ -327,7 +327,7 @@ public:
 
   constexpr void __cordl_internal_set_processorFrequency(::GlobalNamespace::PerformanceConfigurationStats_IntStats value);
 
-  /// @brief Method .ctor, addr 0x5d46118, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d2d9d8, size 0xa8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

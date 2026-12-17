@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/OnTilePostProcessResource.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -52,7 +52,7 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::OnTilePostProcessResource* New_ctor();
 
-  /// @brief Method UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_isAvailableInPlayerBuild, addr 0x6d26a80, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_isAvailableInPlayerBuild, addr 0x6d0dcf8, size 0x8, virtual true, abstract: false, final true
   inline bool UnityEngine_Rendering_IRenderPipelineGraphicsSettings_get_isAvailableInPlayerBuild();
 
   constexpr ::UnityW<::UnityEngine::Shader> const& __cordl_internal_get_m_UberPostShader() const;
@@ -67,13 +67,13 @@ public:
 
   constexpr void __cordl_internal_set_m_Version(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6d26b00, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d0dd78, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_uberPostShader, addr 0x6d26a88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_uberPostShader, addr 0x6d0dd00, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Shader> get_uberPostShader();
 
-  /// @brief Method get_version, addr 0x6d26a78, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_version, addr 0x6d0dcf0, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_version();
 
   /// @brief Convert to "::UnityEngine::Rendering::IRenderPipelineGraphicsSettings"
@@ -82,7 +82,7 @@ public:
   /// @brief Convert to "::UnityEngine::Rendering::IRenderPipelineResources"
   constexpr ::UnityEngine::Rendering::IRenderPipelineResources* i___UnityEngine__Rendering__IRenderPipelineResources() noexcept;
 
-  /// @brief Method set_uberPostShader, addr 0x6d26a90, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method set_uberPostShader, addr 0x6d0dd08, size 0x70, virtual false, abstract: false, final false
   inline void set_uberPostShader(::UnityEngine::Shader* value);
 
 protected:
@@ -100,7 +100,7 @@ public:
   OnTilePostProcessResource(OnTilePostProcessResource const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13167 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13165 };
 
   /// [SerializeField]
   /// [HideInInspector]

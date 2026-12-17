@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Engines/RsaEngine.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RsaEngine)
 namespace Org::BouncyCastle::Crypto {
@@ -39,20 +39,20 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::IAsymmetricBlockCipher"
   constexpr operator ::Org::BouncyCastle::Crypto::IAsymmetricBlockCipher*() noexcept;
 
-  /// @brief Method GetInputBlockSize, addr 0x3670bc8, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetInputBlockSize, addr 0x365b3e0, size 0xa8, virtual true, abstract: false, final false
   inline int32_t GetInputBlockSize();
 
-  /// @brief Method GetOutputBlockSize, addr 0x3670c70, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method GetOutputBlockSize, addr 0x365b488, size 0xa8, virtual true, abstract: false, final false
   inline int32_t GetOutputBlockSize();
 
-  /// @brief Method Init, addr 0x3670b0c, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x365b324, size 0xbc, virtual true, abstract: false, final false
   inline void Init(bool forEncryption, ::Org::BouncyCastle::Crypto::ICipherParameters* parameters);
 
   static inline ::Org::BouncyCastle::Crypto::Engines::RsaEngine* New_ctor();
 
   static inline ::Org::BouncyCastle::Crypto::Engines::RsaEngine* New_ctor(::Org::BouncyCastle::Crypto::IRsa* rsa);
 
-  /// @brief Method ProcessBlock, addr 0x3670d18, size 0x1a8, virtual true, abstract: false, final false
+  /// @brief Method ProcessBlock, addr 0x365b530, size 0x1a8, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> ProcessBlock(::ArrayW<uint8_t> inBuf, int32_t inOff, int32_t inLen);
 
   constexpr ::Org::BouncyCastle::Crypto::IRsa* const& __cordl_internal_get_core() const;
@@ -61,13 +61,13 @@ public:
 
   constexpr void __cordl_internal_set_core(::Org::BouncyCastle::Crypto::IRsa* value);
 
-  /// @brief Method .ctor, addr 0x3670a70, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x365b288, size 0x50, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x3670ac0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x365b2d8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::IRsa* rsa);
 
-  /// @brief Method get_AlgorithmName, addr 0x3670ac8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_AlgorithmName, addr 0x365b2e0, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_AlgorithmName();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::IAsymmetricBlockCipher"

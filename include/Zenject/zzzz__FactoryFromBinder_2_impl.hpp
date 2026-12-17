@@ -131,7 +131,7 @@ template <typename TSubFactory>
 inline ::Zenject::ConditionCopyNonLazyBinder* Zenject::FactoryFromBinder_2<TParam1, TContract>::FromFactory() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Zenject::FactoryFromBinder_2<TParam1, TContract>*>(), { "FromFactory", { ::i2c::class_of<TSubFactory>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSubFactory>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TSubFactory>() }));
   return ::cordl_internals::RunMethodRethrow<::Zenject::ConditionCopyNonLazyBinder*>(this, ___internal_method);
 }
 template <typename TParam1, typename TContract> inline ::Zenject::FactorySubContainerBinder_2<TParam1, TContract>* Zenject::FactoryFromBinder_2<TParam1, TContract>::FromSubContainerResolve() {

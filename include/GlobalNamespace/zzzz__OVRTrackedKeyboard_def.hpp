@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRTrackedKeyboard.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__OVRKeyboard_def.hpp"
@@ -12,8 +12,8 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__Quaternion_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -225,7 +225,7 @@ public:
   static ::GlobalNamespace::OVRTrackedKeyboard_TrackedKeyboardState const Valid;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7903 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7901 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -280,7 +280,7 @@ public:
   static ::GlobalNamespace::OVRTrackedKeyboard_KeyboardPresentation const PreferOpaque;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7904 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7902 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -303,7 +303,7 @@ namespace GlobalNamespace {
 struct CORDL_TYPE OVRTrackedKeyboard_TrackedKeyboardVisibilityChangedEvent {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x63387d4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x631fa40, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::StringW keyboardModel, ::GlobalNamespace::OVRTrackedKeyboard_TrackedKeyboardState state, bool timeout);
 
   // Ctor Parameters []
@@ -316,7 +316,7 @@ public:
   constexpr OVRTrackedKeyboard_TrackedKeyboardVisibilityChangedEvent(::StringW ActiveKeyboardName, ::GlobalNamespace::OVRTrackedKeyboard_TrackedKeyboardState State, bool TrackingTimeout) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7905 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7903 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -349,7 +349,7 @@ namespace GlobalNamespace {
 struct CORDL_TYPE OVRTrackedKeyboard_TrackedKeyboardSetActiveEvent {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x63389f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x631fc60, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(bool isEnabled);
 
   // Ctor Parameters []
@@ -360,7 +360,7 @@ public:
   constexpr OVRTrackedKeyboard_TrackedKeyboardSetActiveEvent(bool IsEnabled) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7906 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7904 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x1 };
@@ -395,13 +395,13 @@ public:
 
   static inline ::GlobalNamespace::OVRTrackedKeyboard___c* New_ctor();
 
-  /// @brief Method <.ctor>b__110_0, addr 0x6338a54, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method <.ctor>b__110_0, addr 0x631fcc0, size 0x4, virtual false, abstract: false, final false
   inline void __ctor_b__110_0(::GlobalNamespace::OVRTrackedKeyboard_TrackedKeyboardSetActiveEvent _p0_);
 
-  /// @brief Method <.ctor>b__110_1, addr 0x6338a58, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method <.ctor>b__110_1, addr 0x631fcc4, size 0x4, virtual false, abstract: false, final false
   inline void __ctor_b__110_1(::GlobalNamespace::OVRTrackedKeyboard_TrackedKeyboardVisibilityChangedEvent _p0_);
 
-  /// @brief Method .ctor, addr 0x6338a50, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x631fcbc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::OVRTrackedKeyboard___c* getStaticF___9();
@@ -431,7 +431,7 @@ public:
   OVRTrackedKeyboard___c(OVRTrackedKeyboard___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7907 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7905 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -469,26 +469,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x6338a60, size 0x184, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x631fccc, size 0x184, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::GlobalNamespace::OVRTrackedKeyboard__InitializeHandPresenceData_d__86* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x6338be4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x631fe50, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x6338bec, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x631fe58, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x6338c24, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x631fe90, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x6338a5c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x631fcc8, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -510,7 +510,7 @@ public:
   constexpr void __cordl_internal_set___4__this(::UnityW<::GlobalNamespace::OVRTrackedKeyboard> value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x633706c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x631e2d8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -537,7 +537,7 @@ public:
   OVRTrackedKeyboard__InitializeHandPresenceData_d__86(OVRTrackedKeyboard__InitializeHandPresenceData_d__86 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7908 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7906 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -590,26 +590,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x6338c30, size 0x110, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x631fe9c, size 0x110, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::GlobalNamespace::OVRTrackedKeyboard__Start_d__85* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x6338d40, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x631ffac, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x6338d48, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x631ffb4, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x6338d80, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x631ffec, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x6338c2c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x631fe98, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -631,7 +631,7 @@ public:
   constexpr void __cordl_internal_set___4__this(::UnityW<::GlobalNamespace::OVRTrackedKeyboard> value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x6337010, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x631e27c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -658,7 +658,7 @@ public:
   OVRTrackedKeyboard__Start_d__85(OVRTrackedKeyboard__Start_d__85 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7909 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7907 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -711,26 +711,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x6338d8c, size 0x2e0, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x631fff8, size 0x2e0, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::GlobalNamespace::OVRTrackedKeyboard__StartKeyboardTrackingCoroutine_d__93* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x633906c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x63202d8, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x6339074, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x63202e0, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x63390ac, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x6320318, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x6338d88, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x631fff4, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -752,7 +752,7 @@ public:
   constexpr void __cordl_internal_set___4__this(::UnityW<::GlobalNamespace::OVRTrackedKeyboard> value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x633781c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x631ea88, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -779,7 +779,7 @@ public:
   OVRTrackedKeyboard__StartKeyboardTrackingCoroutine_d__93(OVRTrackedKeyboard__StartKeyboardTrackingCoroutine_d__93 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7910 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7908 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -832,26 +832,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x63390b8, size 0x98c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x6320324, size 0x98c, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::GlobalNamespace::OVRTrackedKeyboard__UpdateKeyboardPose_d__95* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x6339a44, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x6320cb0, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x6339a4c, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x6320cb8, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x6339a84, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x6320cf0, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x63390b4, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x6320320, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -873,7 +873,7 @@ public:
   constexpr void __cordl_internal_set___4__this(::UnityW<::GlobalNamespace::OVRTrackedKeyboard> value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x6337bd4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x631ee40, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -900,7 +900,7 @@ public:
   OVRTrackedKeyboard__UpdateKeyboardPose_d__95(OVRTrackedKeyboard__UpdateKeyboardPose_d__95 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7911 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7909 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -956,26 +956,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x6339a90, size 0x490, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x6320cfc, size 0x490, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::GlobalNamespace::OVRTrackedKeyboard__UpdateTrackingStateCoroutine_d__92* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x6339f20, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x632118c, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x6339f28, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x6321194, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x6339f60, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x63211cc, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x6339a8c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x6320cf8, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -1003,7 +1003,7 @@ public:
   constexpr void __cordl_internal_set__keyboardInfo_5__2(::GlobalNamespace::OVRKeyboard_TrackedKeyboardInfo value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x63377c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x631ea2c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -1030,7 +1030,7 @@ public:
   OVRTrackedKeyboard__UpdateTrackingStateCoroutine_d__92(OVRTrackedKeyboard__UpdateTrackingStateCoroutine_d__92 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7912 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7910 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -1267,80 +1267,80 @@ public:
   /// @brief Field updateKeyboardRoutine_, offset 0x130, size 0x8
   __declspec(property(get = __cordl_internal_get_updateKeyboardRoutine_, put = __cordl_internal_set_updateKeyboardRoutine_)) ::UnityEngine::Coroutine* updateKeyboardRoutine_;
 
-  /// @brief Method DispatchVisibilityEvent, addr 0x6338698, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method DispatchVisibilityEvent, addr 0x631f904, size 0x34, virtual false, abstract: false, final false
   inline void DispatchVisibilityEvent(bool timeOut);
 
-  /// @brief Method Dispose, addr 0x63386cc, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x631f938, size 0x108, virtual false, abstract: false, final false
   inline void Dispose();
 
-  /// @brief Method GetDistanceToKeyboard, addr 0x633710c, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method GetDistanceToKeyboard, addr 0x631e378, size 0x1f8, virtual false, abstract: false, final false
   inline float_t GetDistanceToKeyboard(::UnityEngine::Vector3 point);
 
-  /// @brief Method GetKeyboardVisibility, addr 0x6336da8, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method GetKeyboardVisibility, addr 0x631e014, size 0x4c, virtual false, abstract: false, final false
   inline bool GetKeyboardVisibility();
 
   /// [IteratorStateMachine(typeof(OVRTrackedKeyboard::<InitializeHandPresenceData>d__86))]
-  /// @brief Method InitializeHandPresenceData, addr 0x6337018, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method InitializeHandPresenceData, addr 0x631e284, size 0x54, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* InitializeHandPresenceData();
 
-  /// @brief Method InitializeKeyboardInfo, addr 0x6337b28, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method InitializeKeyboardInfo, addr 0x631ed94, size 0x58, virtual false, abstract: false, final false
   inline void InitializeKeyboardInfo();
 
-  /// @brief Method KeyboardTrackerIsRunning, addr 0x6337758, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method KeyboardTrackerIsRunning, addr 0x631e9c4, size 0x14, virtual false, abstract: false, final false
   inline bool KeyboardTrackerIsRunning();
 
-  /// @brief Method LaunchLocalKeyboardSelectionDialog, addr 0x6337304, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method LaunchLocalKeyboardSelectionDialog, addr 0x631e570, size 0x44, virtual false, abstract: false, final false
   inline void LaunchLocalKeyboardSelectionDialog();
 
-  /// @brief Method LaunchOverlayIntent, addr 0x6337348, size 0x3cc, virtual false, abstract: false, final false
+  /// @brief Method LaunchOverlayIntent, addr 0x631e5b4, size 0x3cc, virtual false, abstract: false, final false
   inline void LaunchOverlayIntent(::StringW dataUri);
 
-  /// @brief Method LaunchRemoteKeyboardSelectionDialog, addr 0x6337714, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method LaunchRemoteKeyboardSelectionDialog, addr 0x631e980, size 0x44, virtual false, abstract: false, final false
   inline void LaunchRemoteKeyboardSelectionDialog();
 
-  /// @brief Method LoadKeyboardMesh, addr 0x6337c44, size 0x52c, virtual false, abstract: false, final false
+  /// @brief Method LoadKeyboardMesh, addr 0x631eeb0, size 0x52c, virtual false, abstract: false, final false
   inline void LoadKeyboardMesh();
 
-  /// @brief Method LoadRuntimeKeyboardMesh, addr 0x6338170, size 0x2cc, virtual false, abstract: false, final false
+  /// @brief Method LoadRuntimeKeyboardMesh, addr 0x631f3dc, size 0x2cc, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::GameObject> LoadRuntimeKeyboardMesh();
 
   static inline ::GlobalNamespace::OVRTrackedKeyboard* New_ctor();
 
-  /// @brief Method RegisterPassthroughMeshToSDK, addr 0x6337074, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method RegisterPassthroughMeshToSDK, addr 0x631e2e0, size 0x98, virtual false, abstract: false, final false
   inline void RegisterPassthroughMeshToSDK();
 
-  /// @brief Method SetKeyboardState, addr 0x6337a18, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method SetKeyboardState, addr 0x631ec84, size 0x110, virtual false, abstract: false, final false
   inline void SetKeyboardState(::GlobalNamespace::OVRTrackedKeyboard_TrackedKeyboardState state);
 
   /// [IteratorStateMachine(typeof(OVRTrackedKeyboard::<Start>d__85))]
-  /// @brief Method Start, addr 0x6336fbc, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x631e228, size 0x54, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* Start();
 
   /// [IteratorStateMachine(typeof(OVRTrackedKeyboard::<StartKeyboardTrackingCoroutine>d__93))]
-  /// @brief Method StartKeyboardTrackingCoroutine, addr 0x63377c8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method StartKeyboardTrackingCoroutine, addr 0x631ea34, size 0x54, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* StartKeyboardTrackingCoroutine();
 
-  /// @brief Method StopKeyboardTrackingInternal, addr 0x6337824, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method StopKeyboardTrackingInternal, addr 0x631ea90, size 0x1f4, virtual false, abstract: false, final false
   inline void StopKeyboardTrackingInternal();
 
   /// [IteratorStateMachine(typeof(OVRTrackedKeyboard::<UpdateKeyboardPose>d__95))]
-  /// @brief Method UpdateKeyboardPose, addr 0x6337b80, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method UpdateKeyboardPose, addr 0x631edec, size 0x54, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* UpdateKeyboardPose();
 
-  /// @brief Method UpdateKeyboardVisibility, addr 0x633857c, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method UpdateKeyboardVisibility, addr 0x631f7e8, size 0x11c, virtual false, abstract: false, final false
   inline void UpdateKeyboardVisibility();
 
-  /// @brief Method UpdatePresentation, addr 0x6336df4, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method UpdatePresentation, addr 0x631e060, size 0x154, virtual false, abstract: false, final false
   inline void UpdatePresentation(bool isVisible);
 
-  /// @brief Method UpdateSkippedPoseTimer, addr 0x6337bdc, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method UpdateSkippedPoseTimer, addr 0x631ee48, size 0x68, virtual false, abstract: false, final false
   inline void UpdateSkippedPoseTimer();
 
-  /// @brief Method UpdateTextureQuality, addr 0x633843c, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method UpdateTextureQuality, addr 0x631f6a8, size 0x140, virtual false, abstract: false, final false
   inline void UpdateTextureQuality();
 
   /// [IteratorStateMachine(typeof(OVRTrackedKeyboard::<UpdateTrackingStateCoroutine>d__92))]
-  /// @brief Method UpdateTrackingStateCoroutine, addr 0x633776c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method UpdateTrackingStateCoroutine, addr 0x631e9d8, size 0x54, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* UpdateTrackingStateCoroutine();
 
   constexpr ::UnityW<::UnityEngine::Transform> const& __cordl_internal_get_ActiveKeyboardTransform() const;
@@ -1589,7 +1589,7 @@ public:
 
   constexpr void __cordl_internal_set_updateKeyboardRoutine_(::UnityEngine::Coroutine* value);
 
-  /// @brief Method .ctor, addr 0x63387e4, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x631fa50, size 0x194, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline float_t getStaticF_boundingBoxAboveKeyboardY_();
@@ -1607,40 +1607,40 @@ public:
   static inline float_t getStaticF_underlayScaleMultZ_();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ActiveKeyboardInfo, addr 0x6336cf8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_ActiveKeyboardInfo, addr 0x631df64, size 0x18, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRKeyboard_TrackedKeyboardInfo get_ActiveKeyboardInfo();
 
-  /// @brief Method get_ConnectionRequired, addr 0x6336f58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ConnectionRequired, addr 0x631e1c4, size 0x8, virtual false, abstract: false, final false
   inline bool get_ConnectionRequired();
 
   /// [CompilerGenerated]
-  /// @brief Method get_CurrentKeyboardAngleFromUp, addr 0x6336cd8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CurrentKeyboardAngleFromUp, addr 0x631df44, size 0x8, virtual false, abstract: false, final false
   inline float_t get_CurrentKeyboardAngleFromUp();
 
-  /// @brief Method get_KeyboardQueryFlags, addr 0x6336fa0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_KeyboardQueryFlags, addr 0x631e20c, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRPlugin_TrackedKeyboardQueryFlags get_KeyboardQueryFlags();
 
-  /// @brief Method get_PassthroughOverlay, addr 0x6336fb0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_PassthroughOverlay, addr 0x631e21c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::OVROverlay> get_PassthroughOverlay();
 
-  /// @brief Method get_Presentation, addr 0x6336d50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Presentation, addr 0x631dfbc, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRTrackedKeyboard_KeyboardPresentation get_Presentation();
 
-  /// @brief Method get_RemoteKeyboard, addr 0x6336f78, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_RemoteKeyboard, addr 0x631e1e4, size 0x10, virtual false, abstract: false, final false
   inline bool get_RemoteKeyboard();
 
-  /// @brief Method get_ShowUntracked, addr 0x6336f68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ShowUntracked, addr 0x631e1d4, size 0x8, virtual false, abstract: false, final false
   inline bool get_ShowUntracked();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SystemKeyboardInfo, addr 0x6336d28, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_SystemKeyboardInfo, addr 0x631df94, size 0x14, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRKeyboard_TrackedKeyboardInfo get_SystemKeyboardInfo();
 
-  /// @brief Method get_TrackingEnabled, addr 0x6336f48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_TrackingEnabled, addr 0x631e1b4, size 0x8, virtual false, abstract: false, final false
   inline bool get_TrackingEnabled();
 
   /// [CompilerGenerated]
-  /// @brief Method get_TrackingState, addr 0x6336ce8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_TrackingState, addr 0x631df54, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRTrackedKeyboard_TrackedKeyboardState get_TrackingState();
 
   static inline void setStaticF_boundingBoxAboveKeyboardY_(float_t value);
@@ -1658,40 +1658,40 @@ public:
   static inline void setStaticF_underlayScaleMultZ_(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_ActiveKeyboardInfo, addr 0x6336d10, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_ActiveKeyboardInfo, addr 0x631df7c, size 0x18, virtual false, abstract: false, final false
   inline void set_ActiveKeyboardInfo(::GlobalNamespace::OVRKeyboard_TrackedKeyboardInfo value);
 
-  /// @brief Method set_ConnectionRequired, addr 0x6336f60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ConnectionRequired, addr 0x631e1cc, size 0x8, virtual false, abstract: false, final false
   inline void set_ConnectionRequired(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_CurrentKeyboardAngleFromUp, addr 0x6336ce0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CurrentKeyboardAngleFromUp, addr 0x631df4c, size 0x8, virtual false, abstract: false, final false
   inline void set_CurrentKeyboardAngleFromUp(float_t value);
 
-  /// @brief Method set_KeyboardQueryFlags, addr 0x6336fa8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_KeyboardQueryFlags, addr 0x631e214, size 0x8, virtual false, abstract: false, final false
   inline void set_KeyboardQueryFlags(::GlobalNamespace::OVRPlugin_TrackedKeyboardQueryFlags value);
 
-  /// @brief Method set_PassthroughOverlay, addr 0x6336fb8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method set_PassthroughOverlay, addr 0x631e224, size 0x4, virtual false, abstract: false, final false
   inline void set_PassthroughOverlay(::GlobalNamespace::OVROverlay* value);
 
-  /// @brief Method set_Presentation, addr 0x6336d58, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method set_Presentation, addr 0x631dfc4, size 0x50, virtual false, abstract: false, final false
   inline void set_Presentation(::GlobalNamespace::OVRTrackedKeyboard_KeyboardPresentation value);
 
-  /// @brief Method set_RemoteKeyboard, addr 0x6336f88, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_RemoteKeyboard, addr 0x631e1f4, size 0x18, virtual false, abstract: false, final false
   inline void set_RemoteKeyboard(bool value);
 
-  /// @brief Method set_ShowUntracked, addr 0x6336f70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ShowUntracked, addr 0x631e1dc, size 0x8, virtual false, abstract: false, final false
   inline void set_ShowUntracked(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_SystemKeyboardInfo, addr 0x6336d3c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method set_SystemKeyboardInfo, addr 0x631dfa8, size 0x14, virtual false, abstract: false, final false
   inline void set_SystemKeyboardInfo(::GlobalNamespace::OVRKeyboard_TrackedKeyboardInfo value);
 
-  /// @brief Method set_TrackingEnabled, addr 0x6336f50, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_TrackingEnabled, addr 0x631e1bc, size 0x8, virtual false, abstract: false, final false
   inline void set_TrackingEnabled(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_TrackingState, addr 0x6336cf0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_TrackingState, addr 0x631df5c, size 0x8, virtual false, abstract: false, final false
   inline void set_TrackingState(::GlobalNamespace::OVRTrackedKeyboard_TrackedKeyboardState value);
 
 protected:
@@ -1715,7 +1715,7 @@ public:
   static constexpr float_t STALE_TIMEOUT{ static_cast<float_t>(10.0f) };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7913 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7911 };
 
   /// [CompilerGenerated]
   /// @brief Field <CurrentKeyboardAngleFromUp>k__BackingField, offset: 0x20, size: 0x4, def value: None

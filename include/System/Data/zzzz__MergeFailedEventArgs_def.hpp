@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Data/MergeFailedEventArgs.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__EventArgs_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MergeFailedEventArgs)
 namespace System::Data {
 class DataTable;
@@ -45,11 +45,11 @@ public:
 
   constexpr void __cordl_internal_set__Table_k__BackingField(::System::Data::DataTable* value);
 
-  /// @brief Method .ctor, addr 0x64a1598, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6488810, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::System::Data::DataTable* table, ::StringW conflict);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Conflict, addr 0x64a1600, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Conflict, addr 0x6488878, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Conflict();
 
 protected:
@@ -67,7 +67,7 @@ public:
   MergeFailedEventArgs(MergeFailedEventArgs const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14079 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14077 };
 
   /// [CompilerGenerated]
   /// @brief Field <Table>k__BackingField, offset: 0x10, size: 0x8, def value: None

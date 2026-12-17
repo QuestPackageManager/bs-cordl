@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/DerNull.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Null_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DerNull)
 namespace Org::BouncyCastle::Asn1 {
@@ -33,13 +33,13 @@ public:
   /// @brief Field zeroBytes, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_zeroBytes, put = __cordl_internal_set_zeroBytes)) ::ArrayW<uint8_t> zeroBytes;
 
-  /// @brief Method Asn1Equals, addr 0x39396d4, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method Asn1Equals, addr 0x3923eec, size 0x7c, virtual true, abstract: false, final false
   inline bool Asn1Equals(::Org::BouncyCastle::Asn1::Asn1Object* asn1Object);
 
-  /// @brief Method Asn1GetHashCode, addr 0x3939750, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method Asn1GetHashCode, addr 0x3923f68, size 0x8, virtual true, abstract: false, final false
   inline int32_t Asn1GetHashCode();
 
-  /// @brief Method Encode, addr 0x39396b8, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method Encode, addr 0x3923ed0, size 0x1c, virtual true, abstract: false, final false
   inline void Encode(::Org::BouncyCastle::Asn1::DerOutputStream* derOut);
 
   /// @brief [Obsolete("Use static Instance object")]
@@ -54,10 +54,10 @@ public:
   constexpr void __cordl_internal_set_zeroBytes(::ArrayW<uint8_t> value);
 
   /// [Obsolete("Use static Instance object")]
-  /// @brief Method .ctor, addr 0x3939610, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3923e28, size 0x54, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x3939664, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3923e7c, size 0x54, virtual false, abstract: false, final false
   inline void _ctor(int32_t dummy);
 
   static inline ::Org::BouncyCastle::Asn1::DerNull* getStaticF_Instance();

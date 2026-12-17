@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MissionObjectiveStyleSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__ScriptableObject_def.hpp"
@@ -54,7 +54,7 @@ public:
 
   constexpr void __cordl_internal_set_titleTextStyle(::UnityW<::GlobalNamespace::TextStyleSO> value);
 
-  /// @brief Method .ctor, addr 0x35763c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3560bdc, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -72,7 +72,7 @@ public:
   MissionObjectiveStyleSO(MissionObjectiveStyleSO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24444 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24360 };
 
   /// @brief Field titleTextStyle, offset: 0x18, size: 0x8, def value: None
   ::UnityW<::GlobalNamespace::TextStyleSO> ___titleTextStyle;

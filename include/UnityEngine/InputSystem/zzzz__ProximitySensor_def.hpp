@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/ProximitySensor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/zzzz__Sensor_def.hpp"
@@ -33,15 +33,15 @@ public:
   /// @brief [InputControl(displayName = "Distance", noisy = true)]
   __declspec(property(get = get_distance, put = set_distance)) ::UnityEngine::InputSystem::Controls::AxisControl* distance;
 
-  /// @brief Method FinishSetup, addr 0x69d0214, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method FinishSetup, addr 0x69b748c, size 0x70, virtual true, abstract: false, final false
   inline void FinishSetup();
 
-  /// @brief Method MakeCurrent, addr 0x69d0134, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method MakeCurrent, addr 0x69b73ac, size 0x50, virtual true, abstract: false, final false
   inline void MakeCurrent();
 
   static inline ::UnityEngine::InputSystem::ProximitySensor* New_ctor();
 
-  /// @brief Method OnRemoved, addr 0x69d0184, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method OnRemoved, addr 0x69b73fc, size 0x90, virtual true, abstract: false, final false
   inline void OnRemoved();
 
   constexpr ::UnityEngine::InputSystem::Controls::AxisControl* const& __cordl_internal_get__distance_k__BackingField() const;
@@ -50,27 +50,27 @@ public:
 
   constexpr void __cordl_internal_set__distance_k__BackingField(::UnityEngine::InputSystem::Controls::AxisControl* value);
 
-  /// @brief Method .ctor, addr 0x69d0284, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69b74fc, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::InputSystem::ProximitySensor* getStaticF__current_k__BackingField();
 
   /// [CompilerGenerated]
-  /// @brief Method get_current, addr 0x69d0098, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_current, addr 0x69b7310, size 0x4c, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::ProximitySensor* get_current();
 
   /// [CompilerGenerated]
-  /// @brief Method get_distance, addr 0x69d0088, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_distance, addr 0x69b7300, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Controls::AxisControl* get_distance();
 
   static inline void setStaticF__current_k__BackingField(::UnityEngine::InputSystem::ProximitySensor* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_current, addr 0x69d00e4, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method set_current, addr 0x69b735c, size 0x50, virtual false, abstract: false, final false
   static inline void set_current(::UnityEngine::InputSystem::ProximitySensor* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_distance, addr 0x69d0090, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_distance, addr 0x69b7308, size 0x8, virtual false, abstract: false, final false
   inline void set_distance(::UnityEngine::InputSystem::Controls::AxisControl* value);
 
 protected:
@@ -88,7 +88,7 @@ public:
   ProximitySensor(ProximitySensor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10737 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10735 };
 
   /// [CompilerGenerated]
   /// @brief Field <distance>k__BackingField, offset: 0x188, size: 0x8, def value: None

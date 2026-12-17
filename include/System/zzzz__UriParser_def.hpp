@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/UriParser.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "System/zzzz__UriSyntaxFlags_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(UriParser)
@@ -84,7 +84,7 @@ public:
   static ::System::UriParser_UriQuirksVersion const V3;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12017 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12015 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -197,62 +197,62 @@ public:
   /// @brief Field s_QuirksVersion, offset 0xffffffff, size 0x4
   __declspec(property(get = getStaticF_s_QuirksVersion, put = setStaticF_s_QuirksVersion)) ::System::UriParser_UriQuirksVersion s_QuirksVersion;
 
-  /// @brief Method FindOrFetchAsUnknownV1Syntax, addr 0x67de23c, size 0x304, virtual false, abstract: false, final false
+  /// @brief Method FindOrFetchAsUnknownV1Syntax, addr 0x67c54b4, size 0x304, virtual false, abstract: false, final false
   static inline ::System::UriParser* FindOrFetchAsUnknownV1Syntax(::StringW lwrCaseScheme);
 
-  /// @brief Method GetComponents, addr 0x67dd64c, size 0x1f0, virtual true, abstract: false, final false
+  /// @brief Method GetComponents, addr 0x67c48c4, size 0x1f0, virtual true, abstract: false, final false
   inline ::StringW GetComponents(::System::Uri* uri, ::System::UriComponents components, ::System::UriFormat format);
 
-  /// @brief Method GetSyntax, addr 0x67d9e98, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method GetSyntax, addr 0x67c1110, size 0xd8, virtual false, abstract: false, final false
   static inline ::System::UriParser* GetSyntax(::StringW lwrCaseScheme);
 
-  /// @brief Method InFact, addr 0x67d9f70, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method InFact, addr 0x67c11e8, size 0x34, virtual false, abstract: false, final false
   inline bool InFact(::System::UriSyntaxFlags flags);
 
-  /// @brief Method InitializeAndValidate, addr 0x67dd43c, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method InitializeAndValidate, addr 0x67c46b4, size 0x28, virtual true, abstract: false, final false
   inline void InitializeAndValidate(::System::Uri* uri, ::by_ref<::System::UriFormatException*> parsingError);
 
-  /// @brief Method InternalGetComponents, addr 0x67de5b4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method InternalGetComponents, addr 0x67c582c, size 0xc, virtual false, abstract: false, final false
   inline ::StringW InternalGetComponents(::System::Uri* thisUri, ::System::UriComponents uriComponents, ::System::UriFormat uriFormat);
 
-  /// @brief Method InternalIsBaseOf, addr 0x67de5a8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method InternalIsBaseOf, addr 0x67c5820, size 0xc, virtual false, abstract: false, final false
   inline bool InternalIsBaseOf(::System::Uri* thisBaseUri, ::System::Uri* uriLink);
 
-  /// @brief Method InternalIsWellFormedOriginalString, addr 0x67de5c0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method InternalIsWellFormedOriginalString, addr 0x67c5838, size 0xc, virtual false, abstract: false, final false
   inline bool InternalIsWellFormedOriginalString(::System::Uri* thisUri);
 
-  /// @brief Method InternalOnNewUri, addr 0x67de54c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method InternalOnNewUri, addr 0x67c57c4, size 0x44, virtual false, abstract: false, final false
   inline ::System::UriParser* InternalOnNewUri();
 
-  /// @brief Method InternalResolve, addr 0x67de59c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method InternalResolve, addr 0x67c5814, size 0xc, virtual false, abstract: false, final false
   inline ::StringW InternalResolve(::System::Uri* thisBaseUri, ::System::Uri* uriLink, ::by_ref<::System::UriFormatException*> parsingError);
 
-  /// @brief Method InternalValidate, addr 0x67de590, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method InternalValidate, addr 0x67c5808, size 0xc, virtual false, abstract: false, final false
   inline void InternalValidate(::System::Uri* thisUri, ::by_ref<::System::UriFormatException*> parsingError);
 
-  /// @brief Method IsAllSet, addr 0x67de208, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method IsAllSet, addr 0x67c5480, size 0x34, virtual false, abstract: false, final false
   inline bool IsAllSet(::System::UriSyntaxFlags flags);
 
-  /// @brief Method IsBaseOf, addr 0x67dd630, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method IsBaseOf, addr 0x67c48a8, size 0x1c, virtual true, abstract: false, final false
   inline bool IsBaseOf(::System::Uri* baseUri, ::System::Uri* relativeUri);
 
-  /// @brief Method IsFullMatch, addr 0x67de1d0, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method IsFullMatch, addr 0x67c5448, size 0x38, virtual false, abstract: false, final false
   inline bool IsFullMatch(::System::UriSyntaxFlags flags, ::System::UriSyntaxFlags expected);
 
-  /// @brief Method IsWellFormedOriginalString, addr 0x67dd83c, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method IsWellFormedOriginalString, addr 0x67c4ab4, size 0x18, virtual true, abstract: false, final false
   inline bool IsWellFormedOriginalString(::System::Uri* uri);
 
   static inline ::System::UriParser* New_ctor();
 
   static inline ::System::UriParser* New_ctor(::System::UriSyntaxFlags flags);
 
-  /// @brief Method NotAny, addr 0x67d9fa4, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method NotAny, addr 0x67c121c, size 0x34, virtual false, abstract: false, final false
   inline bool NotAny(::System::UriSyntaxFlags flags);
 
-  /// @brief Method OnNewUri, addr 0x67dd438, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnNewUri, addr 0x67c46b0, size 0x4, virtual true, abstract: false, final false
   inline ::System::UriParser* OnNewUri();
 
-  /// @brief Method Resolve, addr 0x67dd464, size 0x1cc, virtual true, abstract: false, final false
+  /// @brief Method Resolve, addr 0x67c46dc, size 0x1cc, virtual true, abstract: false, final false
   inline ::StringW Resolve(::System::Uri* baseUri, ::System::Uri* relativeUri, ::by_ref<::System::UriFormatException*> parsingError);
 
   constexpr ::System::UriSyntaxFlags const& __cordl_internal_get_m_Flags() const;
@@ -285,10 +285,10 @@ public:
 
   constexpr void __cordl_internal_set_m_UpdatableFlagsUsed(bool value);
 
-  /// @brief Method .ctor, addr 0x67dd3fc, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67c4674, size 0x20, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x67dd41c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67c4694, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(::System::UriSyntaxFlags flags);
 
   static inline ::System::UriSyntaxFlags getStaticF_FileSyntaxFlags();
@@ -333,19 +333,19 @@ public:
 
   static inline ::System::UriParser_UriQuirksVersion getStaticF_s_QuirksVersion();
 
-  /// @brief Method get_DefaultPort, addr 0x67dd3f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DefaultPort, addr 0x67c466c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_DefaultPort();
 
-  /// @brief Method get_Flags, addr 0x67de1c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Flags, addr 0x67c5440, size 0x8, virtual false, abstract: false, final false
   inline ::System::UriSyntaxFlags get_Flags();
 
-  /// @brief Method get_IsSimple, addr 0x67de540, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_IsSimple, addr 0x67c57b8, size 0xc, virtual false, abstract: false, final false
   inline bool get_IsSimple();
 
-  /// @brief Method get_SchemeName, addr 0x67dd3ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SchemeName, addr 0x67c4664, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_SchemeName();
 
-  /// @brief Method get_ShouldUseLegacyV2Quirks, addr 0x67dd244, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_ShouldUseLegacyV2Quirks, addr 0x67c44bc, size 0x64, virtual false, abstract: false, final false
   static inline bool get_ShouldUseLegacyV2Quirks();
 
   static inline void setStaticF_FileSyntaxFlags(::System::UriSyntaxFlags value);
@@ -444,7 +444,7 @@ public:
   static ::System::UriSyntaxFlags const VsmacrosSyntaxFlags;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12019 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12017 };
 
   /// @brief Field c_InitialTableSize offset 0xffffffff size 0x4
   static constexpr int32_t c_InitialTableSize{ static_cast<int32_t>(0x19) };

@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "System/Collections/Generic/ArrayBuilder_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(ArrayBuilder_1)
@@ -42,7 +42,7 @@ public:
   constexpr ArrayBuilder_1(::ArrayW<T> _array, int32_t _count) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17245 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17243 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MenuPlayerController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -68,19 +68,19 @@ public:
 
   constexpr void __cordl_internal_set__rightController(::UnityW<::GlobalNamespace::VRController> value);
 
-  /// @brief Method .ctor, addr 0x5e69418, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e50684, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_headPos, addr 0x5e693e8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_headPos, addr 0x5e50654, size 0x18, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_headPos();
 
-  /// @brief Method get_headRot, addr 0x5e69400, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_headRot, addr 0x5e5066c, size 0x18, virtual false, abstract: false, final false
   inline ::UnityEngine::Quaternion get_headRot();
 
-  /// @brief Method get_leftController, addr 0x5e693d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_leftController, addr 0x5e50644, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::VRController> get_leftController();
 
-  /// @brief Method get_rightController, addr 0x5e693e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rightController, addr 0x5e5064c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::VRController> get_rightController();
 
 protected:

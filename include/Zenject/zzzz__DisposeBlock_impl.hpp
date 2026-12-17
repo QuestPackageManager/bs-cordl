@@ -33,7 +33,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::Zenject::DisposeBlock::NoDomainReloadInit)> {
   constexpr static std::size_t size = 0x140;
-  constexpr static std::size_t addrs = 0x7376d0c;
+  constexpr static std::size_t addrs = 0x735df94;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Zenject::DisposeBlock*>(), { "NoDomainReloadInit", {}, {} })));
@@ -45,7 +45,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::Zenject::DisposeBlock*)>(&::Zenject::DisposeBlock::OnSpawned)> {
   constexpr static std::size_t size = 0x2c;
-  constexpr static std::size_t addrs = 0x7376e4c;
+  constexpr static std::size_t addrs = 0x735e0d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -58,7 +58,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::Zenject::DisposeBlock*)>(&::Zenject::DisposeBlock::OnDespawned)> {
   constexpr static std::size_t size = 0x3b8;
-  constexpr static std::size_t addrs = 0x7376e78;
+  constexpr static std::size_t addrs = 0x735e100;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -71,7 +71,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Zenject::DisposeBlock::*)()>(&::Zenject::DisposeBlock::LazyInitializeDisposableList)> {
   constexpr static std::size_t size = 0x110;
-  constexpr static std::size_t addrs = 0x7377230;
+  constexpr static std::size_t addrs = 0x735e4b8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Zenject::DisposeBlock*>(), { "LazyInitializeDisposableList", {}, {} })));
@@ -83,7 +83,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Zenject::DisposeBlock::*)(::System::IDisposable*)>(&::Zenject::DisposeBlock::Add)> {
   constexpr static std::size_t size = 0xf8;
-  constexpr static std::size_t addrs = 0x7377340;
+  constexpr static std::size_t addrs = 0x735e5c8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Zenject::DisposeBlock*>(), { "Add", {}, { ::i2c::type_of<::System::IDisposable*>() } })));
@@ -95,7 +95,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Zenject::DisposeBlock::*)(::System::IDisposable*)>(&::Zenject::DisposeBlock::Remove)> {
   constexpr static std::size_t size = 0x68;
-  constexpr static std::size_t addrs = 0x7377438;
+  constexpr static std::size_t addrs = 0x735e6c0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -108,7 +108,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::Zenject::DisposeBlock* (*)()>(&::Zenject::DisposeBlock::Spawn)> {
   constexpr static std::size_t size = 0x80;
-  constexpr static std::size_t addrs = 0x73774a0;
+  constexpr static std::size_t addrs = 0x735e728;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Zenject::DisposeBlock*>(), { "Spawn", {}, {} })));
@@ -120,7 +120,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Zenject::DisposeBlock::*)()>(&::Zenject::DisposeBlock::Dispose)> {
   constexpr static std::size_t size = 0x88;
-  constexpr static std::size_t addrs = 0x7377520;
+  constexpr static std::size_t addrs = 0x735e7a8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Zenject::DisposeBlock*>(), { "Dispose", {}, {} })));
@@ -132,7 +132,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Zenject::DisposeBlock::*)()>(&::Zenject::DisposeBlock::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x73775a8;
+  constexpr static std::size_t addrs = 0x735e830;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Zenject::DisposeBlock*>(), { ".ctor", {}, {} })));
@@ -194,7 +194,7 @@ inline void Zenject::DisposeBlock::AddRange(::System::Collections::Generic::ILis
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::Zenject::DisposeBlock*>(), { "AddRange", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Collections::Generic::IList_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, disposables);
 }
 inline void Zenject::DisposeBlock::Add(::System::IDisposable* disposable) {
@@ -209,13 +209,13 @@ template <typename T> inline void Zenject::DisposeBlock::StoreSpawnedObject(T ob
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Zenject::DisposeBlock*>(),
                                                            { "StoreSpawnedObject", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>(), ::i2c::type_of<::Zenject::IDespawnableMemoryPool_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, obj, pool);
 }
 template <typename T> inline T Zenject::DisposeBlock::Spawn(::Zenject::IMemoryPool_1<T>* pool) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Zenject::DisposeBlock*>(), { "Spawn", { ::i2c::class_of<T>() }, { ::i2c::type_of<::Zenject::IMemoryPool_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(this, ___internal_method, pool);
 }
 template <typename TValue, typename TParam1> inline TValue Zenject::DisposeBlock::Spawn(::Zenject::IMemoryPool_2<TParam1, TValue>* pool, TParam1 p1) {
@@ -223,7 +223,7 @@ template <typename TValue, typename TParam1> inline TValue Zenject::DisposeBlock
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::Zenject::DisposeBlock*>(),
                           { "Spawn", { ::i2c::class_of<TValue>(), ::i2c::class_of<TParam1>() }, { ::i2c::type_of<::Zenject::IMemoryPool_2<TParam1, TValue>*>(), ::i2c::type_of<TParam1>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>(), ::i2c::class_of<TParam1>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>(), ::i2c::class_of<TParam1>() }));
   return ::cordl_internals::RunMethodRethrow<TValue>(this, ___internal_method, pool, p1);
 }
 template <typename TValue, typename TParam1, typename TParam2> inline TValue Zenject::DisposeBlock::Spawn(::Zenject::IMemoryPool_3<TParam1, TParam2, TValue>* pool, TParam1 p1, TParam2 p2) {
@@ -233,7 +233,7 @@ template <typename TValue, typename TParam1, typename TParam2> inline TValue Zen
                                                              { ::i2c::class_of<TValue>(), ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>() },
                                                              { ::i2c::type_of<::Zenject::IMemoryPool_3<TParam1, TParam2, TValue>*>(), ::i2c::type_of<TParam1>(), ::i2c::type_of<TParam2>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>(), ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>(), ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>() }));
   return ::cordl_internals::RunMethodRethrow<TValue>(this, ___internal_method, pool, p1, p2);
 }
 template <typename TValue, typename TParam1, typename TParam2, typename TParam3>
@@ -244,8 +244,8 @@ inline TValue Zenject::DisposeBlock::Spawn(::Zenject::IMemoryPool_4<TParam1, TPa
                           { "Spawn",
                             { ::i2c::class_of<TValue>(), ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>() },
                             { ::i2c::type_of<::Zenject::IMemoryPool_4<TParam1, TParam2, TParam3, TValue>*>(), ::i2c::type_of<TParam1>(), ::i2c::type_of<TParam2>(), ::i2c::type_of<TParam3>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>(), ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>() })));
+  static auto* ___internal_method =
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>(), ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>() }));
   return ::cordl_internals::RunMethodRethrow<TValue>(this, ___internal_method, pool, p1, p2, p3);
 }
 template <typename TValue, typename TParam1, typename TParam2, typename TParam3, typename TParam4>
@@ -256,8 +256,8 @@ inline TValue Zenject::DisposeBlock::Spawn(::Zenject::IMemoryPool_5<TParam1, TPa
                                                 { ::i2c::class_of<TValue>(), ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>() },
                                                 { ::i2c::type_of<::Zenject::IMemoryPool_5<TParam1, TParam2, TParam3, TParam4, TValue>*>(), ::i2c::type_of<TParam1>(), ::i2c::type_of<TParam2>(),
                                                   ::i2c::type_of<TParam3>(), ::i2c::type_of<TParam4>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>(), ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(),
-                                                                                                                     ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>(), ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>() }));
   return ::cordl_internals::RunMethodRethrow<TValue>(this, ___internal_method, pool, p1, p2, p3, p4);
 }
 template <typename TValue, typename TParam1, typename TParam2, typename TParam3, typename TParam4, typename TParam5>
@@ -270,8 +270,8 @@ inline TValue Zenject::DisposeBlock::Spawn(::Zenject::IMemoryPool_6<TParam1, TPa
                             { ::i2c::type_of<::Zenject::IMemoryPool_6<TParam1, TParam2, TParam3, TParam4, TParam5, TValue>*>(), ::i2c::type_of<TParam1>(), ::i2c::type_of<TParam2>(),
                               ::i2c::type_of<TParam3>(), ::i2c::type_of<TParam4>(), ::i2c::type_of<TParam5>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>(), ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(),
-                                                                                       ::i2c::class_of<TParam4>(), ::i2c::class_of<TParam5>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>(), ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(),
+                                                                                      ::i2c::class_of<TParam4>(), ::i2c::class_of<TParam5>() }));
   return ::cordl_internals::RunMethodRethrow<TValue>(this, ___internal_method, pool, p1, p2, p3, p4, p5);
 }
 template <typename TValue, typename TParam1, typename TParam2, typename TParam3, typename TParam4, typename TParam5, typename TParam6>
@@ -285,8 +285,8 @@ inline TValue Zenject::DisposeBlock::Spawn(::Zenject::IMemoryPool_7<TParam1, TPa
                                                 { ::i2c::type_of<::Zenject::IMemoryPool_7<TParam1, TParam2, TParam3, TParam4, TParam5, TParam6, TValue>*>(), ::i2c::type_of<TParam1>(),
                                                   ::i2c::type_of<TParam2>(), ::i2c::type_of<TParam3>(), ::i2c::type_of<TParam4>(), ::i2c::type_of<TParam5>(), ::i2c::type_of<TParam6>() } })));
   static auto* ___internal_method =
-      THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>(), ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(),
-                                                                                       ::i2c::class_of<TParam4>(), ::i2c::class_of<TParam5>(), ::i2c::class_of<TParam6>() })));
+      ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>(), ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(),
+                                                                                      ::i2c::class_of<TParam4>(), ::i2c::class_of<TParam5>(), ::i2c::class_of<TParam6>() }));
   return ::cordl_internals::RunMethodRethrow<TValue>(this, ___internal_method, pool, p1, p2, p3, p4, p5, p6);
 }
 template <typename TValue, typename TParam1, typename TParam2, typename TParam3, typename TParam4, typename TParam5, typename TParam6, typename TParam7>
@@ -300,21 +300,21 @@ inline TValue Zenject::DisposeBlock::Spawn(::Zenject::IMemoryPool_8<TParam1, TPa
                               ::i2c::class_of<TParam6>(), ::i2c::class_of<TParam7>() },
                             { ::i2c::type_of<::Zenject::IMemoryPool_8<TParam1, TParam2, TParam3, TParam4, TParam5, TParam6, TParam7, TValue>*>(), ::i2c::type_of<TParam1>(), ::i2c::type_of<TParam2>(),
                               ::i2c::type_of<TParam3>(), ::i2c::type_of<TParam4>(), ::i2c::type_of<TParam5>(), ::i2c::type_of<TParam6>(), ::i2c::type_of<TParam7>() } })));
-  static auto* ___internal_method = THROW_UNLESS(
-      ::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>(), ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(),
-                                                                          ::i2c::class_of<TParam4>(), ::i2c::class_of<TParam5>(), ::i2c::class_of<TParam6>(), ::i2c::class_of<TParam7>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(
+      ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>(), ::i2c::class_of<TParam1>(), ::i2c::class_of<TParam2>(), ::i2c::class_of<TParam3>(), ::i2c::class_of<TParam4>(),
+                                                     ::i2c::class_of<TParam5>(), ::i2c::class_of<TParam6>(), ::i2c::class_of<TParam7>() }));
   return ::cordl_internals::RunMethodRethrow<TValue>(this, ___internal_method, pool, p1, p2, p3, p4, p5, p6, p7);
 }
 template <typename T> inline ::System::Collections::Generic::List_1<T>* Zenject::DisposeBlock::SpawnList(::System::Collections::Generic::IEnumerable_1<T>* elements) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::Zenject::DisposeBlock*>(), { "SpawnList", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::List_1<T>*>(this, ___internal_method, elements);
 }
 template <typename T> inline ::System::Collections::Generic::List_1<T>* Zenject::DisposeBlock::SpawnList() {
   static auto* ___internal_method_base = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Zenject::DisposeBlock*>(), { "SpawnList", { ::i2c::class_of<T>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::List_1<T>*>(this, ___internal_method);
 }
 inline ::Zenject::DisposeBlock* Zenject::DisposeBlock::Spawn() {

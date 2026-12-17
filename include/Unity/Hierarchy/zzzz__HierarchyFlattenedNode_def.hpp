@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Unity/Hierarchy/HierarchyFlattenedNode.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Hierarchy/zzzz__HierarchyNodeType_def.hpp"
 #include "Unity/Hierarchy/zzzz__HierarchyNode_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(HierarchyFlattenedNode)
@@ -47,46 +47,46 @@ public:
   constexpr operator ::System::IEquatable_1<::Unity::Hierarchy::HierarchyFlattenedNode>*();
 
   /// [ExcludeFromDocs]
-  /// @brief Method Equals, addr 0x6fd6388, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6fbd60c, size 0x7c, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
   /// [ExcludeFromDocs]
-  /// @brief Method Equals, addr 0x6fd6210, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6fbd494, size 0x14, virtual true, abstract: false, final true
   inline bool Equals(::Unity::Hierarchy::HierarchyFlattenedNode other);
 
   /// [ExcludeFromDocs]
-  /// @brief Method GetHashCode, addr 0x6fd6404, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6fbd688, size 0x18, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetNodeByRef, addr 0x6fd6498, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetNodeByRef, addr 0x6fbd71c, size 0x4, virtual false, abstract: false, final false
   static inline ::by_ref<::Unity::Hierarchy::HierarchyNode> GetNodeByRef(/* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyFlattenedNode const> hierarchyFlattenedNode);
 
   /// [ExcludeFromDocs]
-  /// @brief Method ToString, addr 0x6fd6224, size 0x164, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6fbd4a8, size 0x164, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x6fd6118, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6fbd39c, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Unity::Hierarchy::HierarchyFlattenedNode getStaticF_s_Null();
 
-  /// @brief Method get_Depth, addr 0x6fd6110, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Depth, addr 0x6fbd394, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Depth();
 
-  /// @brief Method get_NextSiblingOffset, addr 0x6fd6108, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_NextSiblingOffset, addr 0x6fbd38c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_NextSiblingOffset();
 
-  /// @brief Method get_Node, addr 0x6fd6100, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Node, addr 0x6fbd384, size 0x8, virtual false, abstract: false, final false
   inline ::Unity::Hierarchy::HierarchyNode get_Node();
 
-  /// @brief Method get_Null, addr 0x6fd60b8, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method get_Null, addr 0x6fbd33c, size 0x48, virtual false, abstract: false, final false
   static inline ::by_ref<::Unity::Hierarchy::HierarchyFlattenedNode> get_Null();
 
   /// @brief Convert to "::System::IEquatable_1<::Unity::Hierarchy::HierarchyFlattenedNode>"
   constexpr ::System::IEquatable_1<::Unity::Hierarchy::HierarchyFlattenedNode>* i___System__IEquatable_1___Unity__Hierarchy__HierarchyFlattenedNode_();
 
   /// [ExcludeFromDocs]
-  /// @brief Method op_Equality, addr 0x6fd61fc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6fbd480, size 0x14, virtual false, abstract: false, final false
   static inline bool op_Equality(/* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyFlattenedNode const> lhs, /* [IsReadOnly] */ ::by_ref<::Unity::Hierarchy::HierarchyFlattenedNode const> rhs);
 
   static inline void setStaticF_s_Null(::Unity::Hierarchy::HierarchyFlattenedNode value);
@@ -104,7 +104,7 @@ public:
                                    int32_t m_ChildIndex, int32_t m_ChildrenCount, int32_t m_Depth) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22703 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22619 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x24 };

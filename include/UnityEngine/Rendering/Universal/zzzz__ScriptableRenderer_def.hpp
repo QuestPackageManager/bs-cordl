@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/ScriptableRenderer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -17,8 +17,8 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Plane_def.hpp"
 #include "UnityEngine/zzzz__Vector2Int_def.hpp"
 #include "UnityEngine/zzzz__Vector4_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -356,7 +356,7 @@ public:
   ScriptableRenderer_Profiling(ScriptableRenderer_Profiling const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12944 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12942 };
 
   /// @brief Field k_Name offset 0xffffffff size 0x8
   static constexpr ::ConstString k_Name{ u"ScriptableRenderer" };
@@ -399,23 +399,23 @@ public:
 
   constexpr void __cordl_internal_set__msaa_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x6cdaf28, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cc21a0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_cameraStacking, addr 0x6cdf0c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_cameraStacking, addr 0x6cc6338, size 0x8, virtual false, abstract: false, final false
   inline bool get_cameraStacking();
 
   /// [CompilerGenerated]
-  /// @brief Method get_msaa, addr 0x6cdf0d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_msaa, addr 0x6cc6348, size 0x8, virtual false, abstract: false, final false
   inline bool get_msaa();
 
   /// [CompilerGenerated]
-  /// @brief Method set_cameraStacking, addr 0x6cdf0c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_cameraStacking, addr 0x6cc6340, size 0x8, virtual false, abstract: false, final false
   inline void set_cameraStacking(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_msaa, addr 0x6cdf0d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_msaa, addr 0x6cc6350, size 0x8, virtual false, abstract: false, final false
   inline void set_msaa(bool value);
 
 protected:
@@ -433,7 +433,7 @@ public:
   ScriptableRenderer_RenderingFeatures(ScriptableRenderer_RenderingFeatures const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12945 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12943 };
 
   /// [CompilerGenerated]
   /// @brief Field <cameraStacking>k__BackingField, offset: 0x10, size: 0x1, def value: None
@@ -503,7 +503,7 @@ public:
   ScriptableRenderer_RenderPassBlock(ScriptableRenderer_RenderPassBlock const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12946 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12944 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -556,7 +556,7 @@ public:
 
   constexpr void __cordl_internal_set_xrPass(::UnityEngine::Experimental::Rendering::XRPass* value);
 
-  /// @brief Method .ctor, addr 0x6cdf134, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cc63ac, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -574,7 +574,7 @@ public:
   ScriptableRenderer_VFXProcessCameraPassData(ScriptableRenderer_VFXProcessCameraPassData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12947 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12945 };
 
   /// @brief Field renderingData, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Rendering::Universal::UniversalRenderingData* ___renderingData;
@@ -638,7 +638,7 @@ public:
 
   constexpr void __cordl_internal_set_gizmoRenderList(::UnityEngine::Rendering::RenderGraphModule::RendererListHandle value);
 
-  /// @brief Method .ctor, addr 0x6cdf138, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cc63b0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -656,7 +656,7 @@ public:
   ScriptableRenderer_DrawGizmosPassData(ScriptableRenderer_DrawGizmosPassData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12948 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12946 };
 
   /// @brief Field gizmoRenderList, offset: 0x10, size: 0xc, def value: None
   ::UnityEngine::Rendering::RenderGraphModule::RendererListHandle ___gizmoRenderList;
@@ -697,7 +697,7 @@ public:
 
   constexpr void __cordl_internal_set_wireOverlayList(::UnityEngine::Rendering::RenderGraphModule::RendererListHandle value);
 
-  /// @brief Method .ctor, addr 0x6cdf13c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cc63b4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -715,7 +715,7 @@ public:
   ScriptableRenderer_DrawWireOverlayPassData(ScriptableRenderer_DrawWireOverlayPassData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12949 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12947 };
 
   /// @brief Field wireOverlayList, offset: 0x10, size: 0xc, def value: None
   ::UnityEngine::Rendering::RenderGraphModule::RendererListHandle ___wireOverlayList;
@@ -746,7 +746,7 @@ public:
 
   constexpr void __cordl_internal_set_cameraData(::UnityEngine::Rendering::Universal::UniversalCameraData* value);
 
-  /// @brief Method .ctor, addr 0x6cdf140, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cc63b8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -764,7 +764,7 @@ public:
   ScriptableRenderer_BeginXRPassData(ScriptableRenderer_BeginXRPassData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12950 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12948 };
 
   /// @brief Field cameraData, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Rendering::Universal::UniversalCameraData* ___cameraData;
@@ -795,7 +795,7 @@ public:
 
   constexpr void __cordl_internal_set_cameraData(::UnityEngine::Rendering::Universal::UniversalCameraData* value);
 
-  /// @brief Method .ctor, addr 0x6cdf144, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cc63bc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -813,7 +813,7 @@ public:
   ScriptableRenderer_EndXRPassData(ScriptableRenderer_EndXRPassData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12951 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12949 };
 
   /// @brief Field cameraData, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Rendering::Universal::UniversalCameraData* ___cameraData;
@@ -835,7 +835,7 @@ public:
   // Declarations
   static inline ::UnityEngine::Rendering::Universal::ScriptableRenderer_DummyData* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6cdf148, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cc63c0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -853,7 +853,7 @@ public:
   ScriptableRenderer_DummyData(ScriptableRenderer_DummyData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12952 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12950 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -906,7 +906,7 @@ public:
 
   constexpr void __cordl_internal_set_target(::UnityEngine::Rendering::RenderGraphModule::TextureHandle value);
 
-  /// @brief Method .ctor, addr 0x6cdf14c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cc63c4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -924,7 +924,7 @@ public:
   ScriptableRenderer_PassData(ScriptableRenderer_PassData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12953 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12951 };
 
   /// @brief Field renderer, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Rendering::Universal::ScriptableRenderer* ___renderer;
@@ -964,19 +964,19 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*();
 
-  /// @brief Method Dispose, addr 0x6cdf4f4, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6cc676c, size 0x4, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method GetEnumerator, addr 0x6cdf4c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetEnumerator, addr 0x6cc6740, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::RenderBlocks_ScriptableRenderer_BlockRange GetEnumerator();
 
-  /// @brief Method MoveNext, addr 0x6cdf4d0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method MoveNext, addr 0x6cc6748, size 0x1c, virtual false, abstract: false, final false
   inline bool MoveNext();
 
-  /// @brief Method .ctor, addr 0x6cdf4ac, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cc6724, size 0x1c, virtual false, abstract: false, final false
   inline void _ctor(int32_t begin, int32_t end);
 
-  /// @brief Method get_Current, addr 0x6cdf4ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Current, addr 0x6cc6764, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Current();
 
   /// @brief Convert to "::System::IDisposable"
@@ -991,7 +991,7 @@ public:
   constexpr RenderBlocks_ScriptableRenderer_BlockRange(int32_t m_Current, int32_t m_End) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12954 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12952 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };
@@ -1024,19 +1024,19 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*();
 
-  /// @brief Method Dispose, addr 0x6cdf41c, size 0x58, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6cc6694, size 0x58, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method FillBlockRanges, addr 0x6cdf304, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method FillBlockRanges, addr 0x6cc657c, size 0x118, virtual false, abstract: false, final false
   inline void FillBlockRanges(::System::Collections::Generic::List_1<::UnityEngine::Rendering::Universal::ScriptableRenderPass*>* activeRenderPassQueue);
 
-  /// @brief Method GetLength, addr 0x6cdf474, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GetLength, addr 0x6cc66ec, size 0xc, virtual false, abstract: false, final false
   inline int32_t GetLength(int32_t index);
 
-  /// @brief Method GetRange, addr 0x6cdf480, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method GetRange, addr 0x6cc66f8, size 0x2c, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::RenderBlocks_ScriptableRenderer_BlockRange GetRange(int32_t index);
 
-  /// @brief Method .ctor, addr 0x6cdf150, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cc63c8, size 0x1b4, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::List_1<::UnityEngine::Rendering::Universal::ScriptableRenderPass*>* activeRenderPassQueue);
 
   /// @brief Convert to "::System::IDisposable"
@@ -1053,7 +1053,7 @@ public:
                                             ::Unity::Collections::NativeArray_1<int32_t> m_BlockRanges, ::Unity::Collections::NativeArray_1<int32_t> m_BlockRangeLengths) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12955 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12953 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };
@@ -1122,28 +1122,28 @@ public:
 
   static inline ::UnityEngine::Rendering::Universal::ScriptableRenderer___c* New_ctor();
 
-  /// @brief Method <BeginRenderGraphXRRendering>b__107_0, addr 0x6cdf934, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method <BeginRenderGraphXRRendering>b__107_0, addr 0x6cc6bac, size 0x1a4, virtual false, abstract: false, final false
   inline void _BeginRenderGraphXRRendering_b__107_0(::UnityEngine::Rendering::Universal::ScriptableRenderer_BeginXRPassData* data,
                                                     ::UnityEngine::Rendering::RenderGraphModule::RasterGraphContext context);
 
-  /// @brief Method <EndRenderGraphXRRendering>b__109_0, addr 0x6cdfad8, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method <EndRenderGraphXRRendering>b__109_0, addr 0x6cc6d50, size 0x198, virtual false, abstract: false, final false
   inline void _EndRenderGraphXRRendering_b__109_0(::UnityEngine::Rendering::Universal::ScriptableRenderer_EndXRPassData* data, ::UnityEngine::Rendering::RenderGraphModule::RasterGraphContext context);
 
-  /// @brief Method <InitRenderGraphFrame>b__98_0, addr 0x6cdf550, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method <InitRenderGraphFrame>b__98_0, addr 0x6cc67c8, size 0xf4, virtual false, abstract: false, final false
   inline void _InitRenderGraphFrame_b__98_0(::UnityEngine::Rendering::Universal::ScriptableRenderer_PassData* data, ::UnityEngine::Rendering::RenderGraphModule::UnsafeGraphContext* rgContext);
 
-  /// @brief Method <ProcessVFXCameraCommand>b__100_0, addr 0x6cdf644, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method <ProcessVFXCameraCommand>b__100_0, addr 0x6cc68bc, size 0xfc, virtual false, abstract: false, final false
   inline void _ProcessVFXCameraCommand_b__100_0(::UnityEngine::Rendering::Universal::ScriptableRenderer_VFXProcessCameraPassData* data,
                                                 ::UnityEngine::Rendering::RenderGraphModule::UnsafeGraphContext* context);
 
-  /// @brief Method <SetEditorTarget>b__111_0, addr 0x6cdfc70, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method <SetEditorTarget>b__111_0, addr 0x6cc6ee8, size 0xac, virtual false, abstract: false, final false
   inline void _SetEditorTarget_b__111_0(::UnityEngine::Rendering::Universal::ScriptableRenderer_DummyData* data, ::UnityEngine::Rendering::RenderGraphModule::UnsafeGraphContext* context);
 
-  /// @brief Method <SetupRenderGraphCameraProperties>b__101_0, addr 0x6cdf740, size 0x1f4, virtual false, abstract: false, final false
+  /// @brief Method <SetupRenderGraphCameraProperties>b__101_0, addr 0x6cc69b8, size 0x1f4, virtual false, abstract: false, final false
   inline void _SetupRenderGraphCameraProperties_b__101_0(::UnityEngine::Rendering::Universal::ScriptableRenderer_PassData* data,
                                                          ::UnityEngine::Rendering::RenderGraphModule::RasterGraphContext context);
 
-  /// @brief Method .ctor, addr 0x6cdf54c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cc67c4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Rendering::Universal::ScriptableRenderer___c* getStaticF___9();
@@ -1207,7 +1207,7 @@ public:
   ScriptableRenderer___c(ScriptableRenderer___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12956 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12954 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -1396,186 +1396,186 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method AddRenderPasses, addr 0x6cdd834, size 0x24c, virtual false, abstract: false, final false
+  /// @brief Method AddRenderPasses, addr 0x6cc4aac, size 0x24c, virtual false, abstract: false, final false
   inline void AddRenderPasses(::by_ref<::UnityEngine::Rendering::Universal::RenderingData> renderingData);
 
-  /// @brief Method AdjustAndGetScreenMSAASamples, addr 0x6cde4a0, size 0x244, virtual false, abstract: false, final false
+  /// @brief Method AdjustAndGetScreenMSAASamples, addr 0x6cc5718, size 0x244, virtual false, abstract: false, final false
   inline int32_t AdjustAndGetScreenMSAASamples(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph, bool useIntermediateColorTarget);
 
-  /// @brief Method BeginRenderGraphXRRendering, addr 0x6cdc070, size 0x484, virtual false, abstract: false, final false
+  /// @brief Method BeginRenderGraphXRRendering, addr 0x6cc32e8, size 0x484, virtual false, abstract: false, final false
   inline void BeginRenderGraphXRRendering(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph);
 
-  /// @brief Method CalculateBillboardProperties, addr 0x6cd9f64, size 0x410, virtual false, abstract: false, final false
+  /// @brief Method CalculateBillboardProperties, addr 0x6cc11dc, size 0x410, virtual false, abstract: false, final false
   static inline void CalculateBillboardProperties(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Matrix4x4 const> worldToCameraMatrix, ::by_ref<::UnityEngine::Vector3> billboardTangent,
                                                   ::by_ref<::UnityEngine::Vector3> billboardNormal, ::by_ref<float_t> cameraXZAngle);
 
-  /// @brief Method CalculateSplitEventRange, addr 0x6cdd328, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method CalculateSplitEventRange, addr 0x6cc45a0, size 0x108, virtual false, abstract: false, final false
   inline void CalculateSplitEventRange(::UnityEngine::Rendering::Universal::RenderPassEvent startInjectionPoint, ::UnityEngine::Rendering::Universal::RenderPassEvent targetEvent,
                                        ::by_ref<::UnityEngine::Rendering::Universal::RenderPassEvent> startEvent, ::by_ref<::UnityEngine::Rendering::Universal::RenderPassEvent> splitEvent,
                                        ::by_ref<::UnityEngine::Rendering::Universal::RenderPassEvent> endEvent);
 
-  /// @brief Method Clear, addr 0x6cdaf34, size 0x2c4, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x6cc21ac, size 0x2c4, virtual false, abstract: false, final false
   inline void Clear(::UnityEngine::Rendering::Universal::CameraRenderType cameraType);
 
-  /// @brief Method ClearRenderingState, addr 0x6cdda80, size 0xa10, virtual false, abstract: false, final false
+  /// @brief Method ClearRenderingState, addr 0x6cc4cf8, size 0xa10, virtual false, abstract: false, final false
   static inline void ClearRenderingState(::UnityEngine::Rendering::IBaseCommandBuffer* cmd);
 
   /// [Obsolete("This rendering path is for Compatibility Mode only which has been deprecated and hidden behind URP_COMPATIBILITY_MODE define. This will do nothing.")]
-  /// @brief Method ConfigureCameraTarget, addr 0x6cd909c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method ConfigureCameraTarget, addr 0x6cc0314, size 0x4, virtual false, abstract: false, final false
   inline void ConfigureCameraTarget(::UnityEngine::Rendering::RTHandle* colorTarget, ::UnityEngine::Rendering::RTHandle* depthTarget);
 
-  /// @brief Method Dispose, addr 0x6cdb1f8, size 0x210, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6cc2470, size 0x210, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x6cdb408, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x6cc2680, size 0x14, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method DrawRenderGraphGizmos, addr 0x6cdc068, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method DrawRenderGraphGizmos, addr 0x6cc32e0, size 0x4, virtual false, abstract: false, final false
   inline void DrawRenderGraphGizmos(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph, ::UnityEngine::Rendering::ContextContainer* frameData,
                                     ::UnityEngine::Rendering::RenderGraphModule::TextureHandle color, ::UnityEngine::Rendering::RenderGraphModule::TextureHandle depth,
                                     ::UnityEngine::Rendering::GizmoSubset gizmoSubset);
 
-  /// @brief Method DrawRenderGraphWireOverlay, addr 0x6cdc06c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method DrawRenderGraphWireOverlay, addr 0x6cc32e4, size 0x4, virtual false, abstract: false, final false
   inline void DrawRenderGraphWireOverlay(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph, ::UnityEngine::Rendering::ContextContainer* frameData,
                                          ::UnityEngine::Rendering::RenderGraphModule::TextureHandle color);
 
-  /// @brief Method EnableSwapBufferMSAA, addr 0x6cde49c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method EnableSwapBufferMSAA, addr 0x6cc5714, size 0x4, virtual true, abstract: false, final false
   inline void EnableSwapBufferMSAA(bool enable);
 
-  /// @brief Method EndRenderGraphXRRendering, addr 0x6cdc4f4, size 0x470, virtual false, abstract: false, final false
+  /// @brief Method EndRenderGraphXRRendering, addr 0x6cc376c, size 0x470, virtual false, abstract: false, final false
   inline void EndRenderGraphXRRendering(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph);
 
-  /// @brief Method EnqueuePass, addr 0x6cdd4b4, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method EnqueuePass, addr 0x6cc472c, size 0xb4, virtual false, abstract: false, final false
   inline void EnqueuePass(::UnityEngine::Rendering::Universal::ScriptableRenderPass* pass);
 
   /// [Obsolete("This rendering path is for Compatibility Mode only which has been deprecated and hidden behind URP_COMPATIBILITY_MODE define. This will do nothing.")]
-  /// @brief Method Execute, addr 0x6cd90a8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Execute, addr 0x6cc0320, size 0x4, virtual false, abstract: false, final false
   inline void Execute(::UnityEngine::Rendering::ScriptableRenderContext context, ::by_ref<::UnityEngine::Rendering::Universal::RenderingData> renderingData);
 
-  /// @brief Method FinishRenderGraphRendering, addr 0x6cdcfbc, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method FinishRenderGraphRendering, addr 0x6cc4234, size 0x90, virtual false, abstract: false, final false
   inline void FinishRenderGraphRendering(::UnityEngine::Rendering::CommandBuffer* cmd);
 
-  /// @brief Method FinishRendering, addr 0x6cdb424, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method FinishRendering, addr 0x6cc269c, size 0x4, virtual true, abstract: false, final false
   inline void FinishRendering(::UnityEngine::Rendering::CommandBuffer* cmd);
 
-  /// @brief Method GetCameraClearFlag, addr 0x6cdd5d4, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method GetCameraClearFlag, addr 0x6cc484c, size 0x190, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::ClearFlag GetCameraClearFlag(::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData);
 
-  /// @brief Method GetCameraClearFlag, addr 0x6cdd568, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method GetCameraClearFlag, addr 0x6cc47e0, size 0x6c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::ClearFlag GetCameraClearFlag(::by_ref<::UnityEngine::Rendering::Universal::CameraData> cameraData);
 
-  /// @brief Method InitRenderGraphFrame, addr 0x6cdb434, size 0x390, virtual false, abstract: false, final false
+  /// @brief Method InitRenderGraphFrame, addr 0x6cc26ac, size 0x390, virtual false, abstract: false, final false
   inline void InitRenderGraphFrame(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph);
 
-  /// @brief Method InternalFinishRenderingCommon, addr 0x6cdd04c, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method InternalFinishRenderingCommon, addr 0x6cc42c4, size 0x18c, virtual false, abstract: false, final false
   inline void InternalFinishRenderingCommon(::UnityEngine::Rendering::CommandBuffer* cmd, bool resolveFinalTarget);
 
-  /// @brief Method IsSceneFilteringEnabled, addr 0x6cde490, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method IsSceneFilteringEnabled, addr 0x6cc5708, size 0x8, virtual false, abstract: false, final false
   inline bool IsSceneFilteringEnabled(::UnityEngine::Camera* camera);
 
   static inline ::UnityEngine::Rendering::Universal::ScriptableRenderer* New_ctor(::UnityEngine::Rendering::Universal::ScriptableRendererData* data);
 
-  /// @brief Method OnBeginRenderGraphFrame, addr 0x6cdb428, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnBeginRenderGraphFrame, addr 0x6cc26a0, size 0x4, virtual true, abstract: false, final false
   inline void OnBeginRenderGraphFrame();
 
-  /// @brief Method OnEndRenderGraphFrame, addr 0x6cdb430, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnEndRenderGraphFrame, addr 0x6cc26a8, size 0x4, virtual true, abstract: false, final false
   inline void OnEndRenderGraphFrame();
 
-  /// @brief Method OnFinishRenderGraphRendering, addr 0x6cdd1d8, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnFinishRenderGraphRendering, addr 0x6cc4450, size 0x4, virtual true, abstract: false, final false
   inline void OnFinishRenderGraphRendering(::UnityEngine::Rendering::CommandBuffer* cmd);
 
-  /// @brief Method OnPreCullRenderPasses, addr 0x6cdd764, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method OnPreCullRenderPasses, addr 0x6cc49dc, size 0xd0, virtual false, abstract: false, final false
   inline void OnPreCullRenderPasses(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::Universal::CameraData const> cameraData);
 
-  /// @brief Method OnRecordRenderGraph, addr 0x6cdb42c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnRecordRenderGraph, addr 0x6cc26a4, size 0x4, virtual true, abstract: false, final false
   inline void OnRecordRenderGraph(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph, ::UnityEngine::Rendering::ScriptableRenderContext context);
 
-  /// @brief Method ProcessVFXCameraCommand, addr 0x6cdb7c4, size 0x4a0, virtual false, abstract: false, final false
+  /// @brief Method ProcessVFXCameraCommand, addr 0x6cc2a3c, size 0x4a0, virtual false, abstract: false, final false
   inline void ProcessVFXCameraCommand(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph);
 
-  /// @brief Method RecordCustomRenderGraphPasses, addr 0x6cdd478, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method RecordCustomRenderGraphPasses, addr 0x6cc46f0, size 0x3c, virtual false, abstract: false, final false
   inline void RecordCustomRenderGraphPasses(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph, ::UnityEngine::Rendering::Universal::RenderPassEvent injectionPoint);
 
-  /// @brief Method RecordCustomRenderGraphPasses, addr 0x6cdd430, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method RecordCustomRenderGraphPasses, addr 0x6cc46a8, size 0x48, virtual false, abstract: false, final false
   inline void RecordCustomRenderGraphPasses(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph, ::UnityEngine::Rendering::Universal::RenderPassEvent startInjectionPoint,
                                             ::UnityEngine::Rendering::Universal::RenderPassEvent endInjectionPoint);
 
-  /// @brief Method RecordCustomRenderGraphPassesInEventRange, addr 0x6cdd1dc, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method RecordCustomRenderGraphPassesInEventRange, addr 0x6cc4454, size 0x14c, virtual false, abstract: false, final false
   inline void RecordCustomRenderGraphPassesInEventRange(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph, ::UnityEngine::Rendering::Universal::RenderPassEvent eventStart,
                                                         ::UnityEngine::Rendering::Universal::RenderPassEvent eventEnd);
 
-  /// @brief Method RecordRenderGraph, addr 0x6cdccf0, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method RecordRenderGraph, addr 0x6cc3f68, size 0x19c, virtual false, abstract: false, final false
   inline void RecordRenderGraph(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph, ::UnityEngine::Rendering::ScriptableRenderContext context);
 
-  /// @brief Method ReleaseRenderTargets, addr 0x6cdb41c, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method ReleaseRenderTargets, addr 0x6cc2694, size 0x4, virtual true, abstract: false, final false
   inline void ReleaseRenderTargets();
 
   /// [Obsolete("This rendering path is for Compatibility Mode only which has been deprecated and hidden behind URP_COMPATIBILITY_MODE define. This will do nothing.")]
-  /// @brief Method SetCameraMatrices, addr 0x6cd9080, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method SetCameraMatrices, addr 0x6cc02f8, size 0x4, virtual false, abstract: false, final false
   static inline void SetCameraMatrices(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData, bool setInverseMatrices);
 
   /// [Obsolete("This rendering path is for Compatibility Mode only which has been deprecated and hidden behind URP_COMPATIBILITY_MODE define. This will do nothing.")]
-  /// @brief Method SetCameraMatrices, addr 0x6cd907c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method SetCameraMatrices, addr 0x6cc02f4, size 0x4, virtual false, abstract: false, final false
   static inline void SetCameraMatrices(::UnityEngine::Rendering::CommandBuffer* cmd, ::by_ref<::UnityEngine::Rendering::Universal::CameraData> cameraData, bool setInverseMatrices);
 
-  /// @brief Method SetCameraMatrices, addr 0x6cd9100, size 0x4a0, virtual false, abstract: false, final false
+  /// @brief Method SetCameraMatrices, addr 0x6cc0378, size 0x4a0, virtual false, abstract: false, final false
   static inline void SetCameraMatrices(::UnityEngine::Rendering::RasterCommandBuffer* cmd, ::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData, bool setInverseMatrices,
                                        bool isTargetFlipped);
 
-  /// @brief Method SetEditorTarget, addr 0x6cdc964, size 0x38c, virtual false, abstract: false, final false
+  /// @brief Method SetEditorTarget, addr 0x6cc3bdc, size 0x38c, virtual false, abstract: false, final false
   inline void SetEditorTarget(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph);
 
-  /// @brief Method SetPerCameraBillboardProperties, addr 0x6cd9d94, size 0x1d0, virtual false, abstract: false, final false
+  /// @brief Method SetPerCameraBillboardProperties, addr 0x6cc100c, size 0x1d0, virtual false, abstract: false, final false
   inline void SetPerCameraBillboardProperties(::UnityEngine::Rendering::RasterCommandBuffer* cmd, ::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData);
 
-  /// @brief Method SetPerCameraClippingPlaneProperties, addr 0x6cda374, size 0x22c, virtual false, abstract: false, final false
+  /// @brief Method SetPerCameraClippingPlaneProperties, addr 0x6cc15ec, size 0x22c, virtual false, abstract: false, final false
   inline void SetPerCameraClippingPlaneProperties(::UnityEngine::Rendering::RasterCommandBuffer* cmd,
                                                   /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::Universal::UniversalCameraData* const> cameraData, bool isTargetFlipped);
 
-  /// @brief Method SetPerCameraShaderVariables, addr 0x6cd95a0, size 0x7f4, virtual false, abstract: false, final false
+  /// @brief Method SetPerCameraShaderVariables, addr 0x6cc0818, size 0x7f4, virtual false, abstract: false, final false
   inline void SetPerCameraShaderVariables(::UnityEngine::Rendering::RasterCommandBuffer* cmd, ::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData,
                                           ::UnityEngine::Vector2Int cameraTargetSizeCopy, bool isTargetFlipped);
 
-  /// @brief Method SetShaderTimeValues, addr 0x6cda5a0, size 0x4a0, virtual false, abstract: false, final false
+  /// @brief Method SetShaderTimeValues, addr 0x6cc1818, size 0x4a0, virtual false, abstract: false, final false
   static inline void SetShaderTimeValues(::UnityEngine::Rendering::IBaseCommandBuffer* cmd, float_t time, float_t deltaTime, float_t smoothDeltaTime);
 
   /// [Obsolete("This rendering path is for Compatibility Mode only which has been deprecated and hidden behind URP_COMPATIBILITY_MODE define. This will do nothing.")]
-  /// @brief Method Setup, addr 0x6cd90a0, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Setup, addr 0x6cc0318, size 0x4, virtual true, abstract: false, final false
   inline void Setup(::UnityEngine::Rendering::ScriptableRenderContext context, ::by_ref<::UnityEngine::Rendering::Universal::RenderingData> renderingData);
 
-  /// @brief Method SetupCullingParameters, addr 0x6cdb420, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method SetupCullingParameters, addr 0x6cc2698, size 0x4, virtual true, abstract: false, final false
   inline void SetupCullingParameters(::by_ref<::UnityEngine::Rendering::ScriptableCullingParameters> cullingParameters, ::by_ref<::UnityEngine::Rendering::Universal::CameraData> cameraData);
 
   /// [Obsolete("This rendering path is for Compatibility Mode only which has been deprecated and hidden behind URP_COMPATIBILITY_MODE define. This will do nothing.")]
-  /// @brief Method SetupLights, addr 0x6cd90a4, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method SetupLights, addr 0x6cc031c, size 0x4, virtual true, abstract: false, final false
   inline void SetupLights(::UnityEngine::Rendering::ScriptableRenderContext context, ::by_ref<::UnityEngine::Rendering::Universal::RenderingData> renderingData);
 
-  /// @brief Method SetupRenderGraphCameraProperties, addr 0x6cdbc64, size 0x404, virtual false, abstract: false, final false
+  /// @brief Method SetupRenderGraphCameraProperties, addr 0x6cc2edc, size 0x404, virtual false, abstract: false, final false
   inline void SetupRenderGraphCameraProperties(::UnityEngine::Rendering::RenderGraphModule::RenderGraph* renderGraph, ::UnityEngine::Rendering::RenderGraphModule::TextureHandle target);
 
   /// [Obsolete("This rendering path is for Compatibility Mode only which has been deprecated and hidden behind URP_COMPATIBILITY_MODE define. This will do nothing.")]
-  /// @brief Method SetupRenderPasses, addr 0x6cd90ac, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method SetupRenderPasses, addr 0x6cc0324, size 0x4, virtual false, abstract: false, final false
   inline void SetupRenderPasses(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::Universal::RenderingData const> renderingData);
 
-  /// @brief Method SortStable, addr 0x6cdce8c, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method SortStable, addr 0x6cc4104, size 0x130, virtual false, abstract: false, final false
   static inline void SortStable(::System::Collections::Generic::List_1<::UnityEngine::Rendering::Universal::ScriptableRenderPass*>* list);
 
-  /// @brief Method SupportedCameraStackingTypes, addr 0x6cd90b0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method SupportedCameraStackingTypes, addr 0x6cc0328, size 0x8, virtual true, abstract: false, final false
   inline int32_t SupportedCameraStackingTypes();
 
-  /// @brief Method SupportsCameraNormals, addr 0x6cd90f0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method SupportsCameraNormals, addr 0x6cc0368, size 0x8, virtual true, abstract: false, final false
   inline bool SupportsCameraNormals();
 
-  /// @brief Method SupportsCameraOpaque, addr 0x6cd90e8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method SupportsCameraOpaque, addr 0x6cc0360, size 0x8, virtual true, abstract: false, final false
   inline bool SupportsCameraOpaque();
 
-  /// @brief Method SupportsCameraStackingType, addr 0x6cd90b8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method SupportsCameraStackingType, addr 0x6cc0330, size 0x28, virtual false, abstract: false, final false
   inline bool SupportsCameraStackingType(::UnityEngine::Rendering::Universal::CameraRenderType cameraRenderType);
 
-  /// @brief Method SupportsMotionVectors, addr 0x6cd90e0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method SupportsMotionVectors, addr 0x6cc0358, size 0x8, virtual true, abstract: false, final false
   inline bool SupportsMotionVectors();
 
-  /// @brief Method SwapColorBuffer, addr 0x6cde498, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method SwapColorBuffer, addr 0x6cc5710, size 0x4, virtual true, abstract: false, final false
   inline void SwapColorBuffer(::UnityEngine::Rendering::CommandBuffer* cmd);
 
   constexpr ::UnityEngine::Rendering::Universal::DebugHandler* const& __cordl_internal_get__DebugHandler_k__BackingField() const;
@@ -1692,7 +1692,7 @@ public:
 
   constexpr void __cordl_internal_set_useRenderPassEnabled(bool value);
 
-  /// @brief Method .ctor, addr 0x6cdaaf4, size 0x434, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cc1d6c, size 0x434, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::Universal::ScriptableRendererData* data);
 
   static inline ::UnityEngine::Rendering::Universal::ScriptableRenderer* getStaticF_current();
@@ -1720,58 +1720,58 @@ public:
   static inline ::ArrayW<::UnityEngine::Vector4> getStaticF_s_VectorPlanes();
 
   /// [CompilerGenerated]
-  /// @brief Method get_DebugHandler, addr 0x6cd90f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DebugHandler, addr 0x6cc0370, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::DebugHandler* get_DebugHandler();
 
-  /// @brief Method get_activeRenderPassQueue, addr 0x6cdaa94, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_activeRenderPassQueue, addr 0x6cc1d0c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityEngine::Rendering::Universal::ScriptableRenderPass*>* get_activeRenderPassQueue();
 
-  /// @brief Method get_cameraColorTarget, addr 0x6cdaa40, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_cameraColorTarget, addr 0x6cc1cb8, size 0x4c, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderTargetIdentifier get_cameraColorTarget();
 
-  /// @brief Method get_cameraColorTargetHandle, addr 0x6cd9084, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_cameraColorTargetHandle, addr 0x6cc02fc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RTHandle* get_cameraColorTargetHandle();
 
-  /// @brief Method get_cameraDepth, addr 0x6cd9044, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_cameraDepth, addr 0x6cc02bc, size 0x28, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RenderTargetIdentifier get_cameraDepth();
 
-  /// @brief Method get_cameraDepthTargetHandle, addr 0x6cd9090, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_cameraDepthTargetHandle, addr 0x6cc0308, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::RTHandle* get_cameraDepthTargetHandle();
 
-  /// @brief Method get_frameData, addr 0x6cdaabc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_frameData, addr 0x6cc1d34, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::ContextContainer* get_frameData();
 
   /// [CompilerGenerated]
-  /// @brief Method get_profilingExecute, addr 0x6cd906c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_profilingExecute, addr 0x6cc02e4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::ProfilingSampler* get_profilingExecute();
 
-  /// @brief Method get_rendererFeatures, addr 0x6cdaa8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rendererFeatures, addr 0x6cc1d04, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::Rendering::Universal::ScriptableRendererFeature>>* get_rendererFeatures();
 
   /// [CompilerGenerated]
-  /// @brief Method get_stripAdditionalLightOffVariants, addr 0x6cdaae4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_stripAdditionalLightOffVariants, addr 0x6cc1d5c, size 0x8, virtual false, abstract: false, final false
   inline bool get_stripAdditionalLightOffVariants();
 
   /// [CompilerGenerated]
-  /// @brief Method get_stripShadowsOffVariants, addr 0x6cdaad4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_stripShadowsOffVariants, addr 0x6cc1d4c, size 0x8, virtual false, abstract: false, final false
   inline bool get_stripShadowsOffVariants();
 
   /// [CompilerGenerated]
-  /// @brief Method get_supportedRenderingFeatures, addr 0x6cdaa9c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_supportedRenderingFeatures, addr 0x6cc1d14, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Rendering::Universal::ScriptableRenderer_RenderingFeatures* get_supportedRenderingFeatures();
 
-  /// @brief Method get_supportsGPUOcclusion, addr 0x6cde6ec, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_supportsGPUOcclusion, addr 0x6cc5964, size 0x8, virtual true, abstract: false, final false
   inline bool get_supportsGPUOcclusion();
 
-  /// @brief Method get_supportsNativeRenderPassRendergraphCompiler, addr 0x6cde6e4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_supportsNativeRenderPassRendergraphCompiler, addr 0x6cc595c, size 0x8, virtual true, abstract: false, final false
   inline bool get_supportsNativeRenderPassRendergraphCompiler();
 
   /// [CompilerGenerated]
-  /// @brief Method get_unsupportedGraphicsDeviceTypes, addr 0x6cdaaac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_unsupportedGraphicsDeviceTypes, addr 0x6cc1d24, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Rendering::GraphicsDeviceType> get_unsupportedGraphicsDeviceTypes();
 
   /// [CompilerGenerated]
-  /// @brief Method get_useDepthPriming, addr 0x6cdaac4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_useDepthPriming, addr 0x6cc1d3c, size 0x8, virtual false, abstract: false, final false
   inline bool get_useDepthPriming();
 
   /// @brief Convert to "::System::IDisposable"
@@ -1801,34 +1801,34 @@ public:
 
   static inline void setStaticF_s_VectorPlanes(::ArrayW<::UnityEngine::Vector4> value);
 
-  /// @brief Method set_cameraColorTargetHandle, addr 0x6cd908c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method set_cameraColorTargetHandle, addr 0x6cc0304, size 0x4, virtual false, abstract: false, final false
   inline void set_cameraColorTargetHandle(::UnityEngine::Rendering::RTHandle* value);
 
-  /// @brief Method set_cameraDepthTargetHandle, addr 0x6cd9098, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method set_cameraDepthTargetHandle, addr 0x6cc0310, size 0x4, virtual false, abstract: false, final false
   inline void set_cameraDepthTargetHandle(::UnityEngine::Rendering::RTHandle* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_profilingExecute, addr 0x6cd9074, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_profilingExecute, addr 0x6cc02ec, size 0x8, virtual false, abstract: false, final false
   inline void set_profilingExecute(::UnityEngine::Rendering::ProfilingSampler* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_stripAdditionalLightOffVariants, addr 0x6cdaaec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_stripAdditionalLightOffVariants, addr 0x6cc1d64, size 0x8, virtual false, abstract: false, final false
   inline void set_stripAdditionalLightOffVariants(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_stripShadowsOffVariants, addr 0x6cdaadc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_stripShadowsOffVariants, addr 0x6cc1d54, size 0x8, virtual false, abstract: false, final false
   inline void set_stripShadowsOffVariants(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_supportedRenderingFeatures, addr 0x6cdaaa4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_supportedRenderingFeatures, addr 0x6cc1d1c, size 0x8, virtual false, abstract: false, final false
   inline void set_supportedRenderingFeatures(::UnityEngine::Rendering::Universal::ScriptableRenderer_RenderingFeatures* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_unsupportedGraphicsDeviceTypes, addr 0x6cdaab4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_unsupportedGraphicsDeviceTypes, addr 0x6cc1d2c, size 0x8, virtual false, abstract: false, final false
   inline void set_unsupportedGraphicsDeviceTypes(::ArrayW<::UnityEngine::Rendering::GraphicsDeviceType> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_useDepthPriming, addr 0x6cdaacc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_useDepthPriming, addr 0x6cc1d44, size 0x8, virtual false, abstract: false, final false
   inline void set_useDepthPriming(bool value);
 
 protected:
@@ -1846,7 +1846,7 @@ public:
   ScriptableRenderer(ScriptableRenderer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12957 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12955 };
 
   /// @brief Field k_RenderPassBlockCount offset 0xffffffff size 0x4
   static constexpr int32_t k_RenderPassBlockCount{ static_cast<int32_t>(0x4) };

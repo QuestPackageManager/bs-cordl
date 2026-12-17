@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SaberTypeExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SaberTypeExtensions)
 namespace GlobalNamespace {
 struct ColorType;
@@ -30,27 +30,27 @@ namespace GlobalNamespace {
 class CORDL_TYPE SaberTypeExtensions : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method MainSaber, addr 0x3a3a52c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method MainSaber, addr 0x3a24fa4, size 0xc, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::SaberType MainSaber(bool leftHanded);
 
   /// [Extension]
-  /// @brief Method MatchesColorType, addr 0x3a379f0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method MatchesColorType, addr 0x3a22468, size 0x20, virtual false, abstract: false, final false
   static inline bool MatchesColorType(::GlobalNamespace::SaberType saberType, ::GlobalNamespace::ColorType colorType);
 
   /// [Extension]
-  /// @brief Method Node, addr 0x3a3a51c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Node, addr 0x3a24f94, size 0x10, virtual false, abstract: false, final false
   static inline ::UnityEngine::XR::XRNode Node(::GlobalNamespace::SaberType saberType);
 
   /// [Extension]
-  /// @brief Method ToColorType, addr 0x3a3a630, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method ToColorType, addr 0x3a250a8, size 0x80, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::ColorType ToColorType(::GlobalNamespace::SaberType saberType);
 
   /// [Extension]
-  /// @brief Method ToHandString, addr 0x3a3a538, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method ToHandString, addr 0x3a24fb0, size 0x78, virtual false, abstract: false, final false
   static inline ::StringW ToHandString(::GlobalNamespace::SaberType saberType);
 
   /// [Extension]
-  /// @brief Method ToSaberType, addr 0x3a3a5b0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method ToSaberType, addr 0x3a25028, size 0x80, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::SaberType ToSaberType(::GlobalNamespace::ColorType colorType);
 
 protected:
@@ -68,7 +68,7 @@ public:
   SaberTypeExtensions(SaberTypeExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22058 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21974 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

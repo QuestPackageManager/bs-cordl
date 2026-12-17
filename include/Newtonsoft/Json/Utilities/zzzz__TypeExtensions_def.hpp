@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/Utilities/TypeExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(TypeExtensions)
 namespace System::Reflection {
 class Assembly;
@@ -42,75 +42,75 @@ class CORDL_TYPE TypeExtensions : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method Assembly, addr 0x618b254, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method Assembly, addr 0x61724c0, size 0x1c, virtual false, abstract: false, final false
   static inline ::System::Reflection::Assembly* Assembly(::System::Type* type);
 
   /// [Extension]
-  /// @brief Method AssignableToTypeName, addr 0x618b4a4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method AssignableToTypeName, addr 0x6172710, size 0x18, virtual false, abstract: false, final false
   static inline bool AssignableToTypeName(::System::Type* type, ::StringW fullTypeName, bool searchInterfaces);
 
   /// [Extension]
-  /// @brief Method AssignableToTypeName, addr 0x618b378, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method AssignableToTypeName, addr 0x61725e4, size 0x12c, virtual false, abstract: false, final false
   static inline bool AssignableToTypeName(::System::Type* type, ::StringW fullTypeName, bool searchInterfaces, /* [Nullable(2)] [NotNullWhen(true)] */ ::by_ref<::System::Type*> match);
 
   /// [Extension]
-  /// @brief Method BaseType, addr 0x618b238, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method BaseType, addr 0x61724a4, size 0x1c, virtual false, abstract: false, final false
   static inline ::System::Type* BaseType(::System::Type* type);
 
   /// [Extension]
-  /// @brief Method ContainsGenericParameters, addr 0x618b1d0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method ContainsGenericParameters, addr 0x617243c, size 0x1c, virtual false, abstract: false, final false
   static inline bool ContainsGenericParameters(::System::Type* type);
 
   /// [Extension]
-  /// @brief Method ImplementInterface, addr 0x618b4bc, size 0x38c, virtual false, abstract: false, final false
+  /// @brief Method ImplementInterface, addr 0x6172728, size 0x38c, virtual false, abstract: false, final false
   static inline bool ImplementInterface(::System::Type* type, ::System::Type* interfaceType);
 
   /// [Extension]
-  /// @brief Method IsAbstract, addr 0x618b304, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method IsAbstract, addr 0x6172570, size 0x28, virtual false, abstract: false, final false
   static inline bool IsAbstract(::System::Type* type);
 
   /// [Extension]
-  /// @brief Method IsClass, addr 0x618b28c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method IsClass, addr 0x61724f8, size 0x50, virtual false, abstract: false, final false
   static inline bool IsClass(::System::Type* type);
 
   /// [Extension]
-  /// @brief Method IsEnum, addr 0x618b270, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method IsEnum, addr 0x61724dc, size 0x1c, virtual false, abstract: false, final false
   static inline bool IsEnum(::System::Type* type);
 
   /// [Extension]
-  /// @brief Method IsGenericType, addr 0x618b200, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method IsGenericType, addr 0x617246c, size 0x1c, virtual false, abstract: false, final false
   static inline bool IsGenericType(::System::Type* type);
 
   /// [Extension]
-  /// @brief Method IsGenericTypeDefinition, addr 0x618b21c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method IsGenericTypeDefinition, addr 0x6172488, size 0x1c, virtual false, abstract: false, final false
   static inline bool IsGenericTypeDefinition(::System::Type* type);
 
   /// [Extension]
-  /// @brief Method IsInterface, addr 0x618b1ec, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method IsInterface, addr 0x6172458, size 0x14, virtual false, abstract: false, final false
   static inline bool IsInterface(::System::Type* type);
 
   /// [Extension]
-  /// @brief Method IsPrimitive, addr 0x618b35c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method IsPrimitive, addr 0x61725c8, size 0x1c, virtual false, abstract: false, final false
   static inline bool IsPrimitive(::System::Type* type);
 
   /// [Extension]
-  /// @brief Method IsSealed, addr 0x618b2dc, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method IsSealed, addr 0x6172548, size 0x28, virtual false, abstract: false, final false
   static inline bool IsSealed(::System::Type* type);
 
   /// [Extension]
-  /// @brief Method IsValueType, addr 0x618b340, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method IsValueType, addr 0x61725ac, size 0x1c, virtual false, abstract: false, final false
   static inline bool IsValueType(::System::Type* type);
 
   /// [Extension]
-  /// @brief Method IsVisible, addr 0x618b32c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method IsVisible, addr 0x6172598, size 0x14, virtual false, abstract: false, final false
   static inline bool IsVisible(::System::Type* type);
 
   /// [Extension]
-  /// @brief Method MemberType, addr 0x618b1b8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method MemberType, addr 0x6172424, size 0x18, virtual false, abstract: false, final false
   static inline ::System::Reflection::MemberTypes MemberType(::System::Reflection::MemberInfo* memberInfo);
 
   /// [Extension]
-  /// @brief Method Method, addr 0x618b1a0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Method, addr 0x617240c, size 0x18, virtual false, abstract: false, final false
   static inline ::System::Reflection::MethodInfo* Method(::System::Delegate* d);
 
 protected:
@@ -128,7 +128,7 @@ public:
   TypeExtensions(TypeExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13713 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13711 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

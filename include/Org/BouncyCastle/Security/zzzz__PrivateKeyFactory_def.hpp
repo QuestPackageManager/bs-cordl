@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Security/PrivateKeyFactory.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PrivateKeyFactory)
 namespace Org::BouncyCastle::Asn1::Pkcs {
@@ -40,41 +40,41 @@ namespace Org::BouncyCastle::Security {
 class CORDL_TYPE PrivateKeyFactory : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method CreateKey, addr 0x38bf4dc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method CreateKey, addr 0x38a9cf4, size 0x1c, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* CreateKey(::System::IO::Stream* inStr);
 
-  /// @brief Method CreateKey, addr 0x38be0f4, size 0x13e8, virtual false, abstract: false, final false
+  /// @brief Method CreateKey, addr 0x38a890c, size 0x13e8, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* CreateKey(::Org::BouncyCastle::Asn1::Pkcs::PrivateKeyInfo* keyInfo);
 
-  /// @brief Method CreateKey, addr 0x38be0d8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method CreateKey, addr 0x38a88f0, size 0x1c, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* CreateKey(::ArrayW<uint8_t> privateKeyInfoData);
 
-  /// @brief Method DecryptKey, addr 0x38bf5c8, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method DecryptKey, addr 0x38a9de0, size 0x2c, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* DecryptKey(::ArrayW<char16_t> passPhrase, ::Org::BouncyCastle::Asn1::Asn1Object* asn1Object);
 
-  /// @brief Method DecryptKey, addr 0x38bf58c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method DecryptKey, addr 0x38a9da4, size 0x18, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* DecryptKey(::ArrayW<char16_t> passPhrase, ::Org::BouncyCastle::Asn1::Pkcs::EncryptedPrivateKeyInfo* encInfo);
 
-  /// @brief Method DecryptKey, addr 0x38bf5a4, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method DecryptKey, addr 0x38a9dbc, size 0x24, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* DecryptKey(::ArrayW<char16_t> passPhrase, ::ArrayW<uint8_t> encryptedPrivateKeyInfoData);
 
-  /// @brief Method DecryptKey, addr 0x38bf5f4, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method DecryptKey, addr 0x38a9e0c, size 0x24, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* DecryptKey(::ArrayW<char16_t> passPhrase, ::System::IO::Stream* encryptedPrivateKeyInfoStream);
 
-  /// @brief Method EncryptKey, addr 0x38bf618, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method EncryptKey, addr 0x38a9e30, size 0x20, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> EncryptKey(::Org::BouncyCastle::Asn1::DerObjectIdentifier* algorithm, ::ArrayW<char16_t> passPhrase, ::ArrayW<uint8_t> salt, int32_t iterationCount,
                                              ::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* key);
 
-  /// @brief Method EncryptKey, addr 0x38bf638, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method EncryptKey, addr 0x38a9e50, size 0x5c, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> EncryptKey(::StringW algorithm, ::ArrayW<char16_t> passPhrase, ::ArrayW<uint8_t> salt, int32_t iterationCount,
                                              ::Org::BouncyCastle::Crypto::AsymmetricKeyParameter* key);
 
-  /// @brief Method GetRawKey, addr 0x38bf4f8, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method GetRawKey, addr 0x38a9d10, size 0x94, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> GetRawKey(::Org::BouncyCastle::Asn1::Pkcs::PrivateKeyInfo* keyInfo, int32_t expectedSize);
 
   static inline ::Org::BouncyCastle::Security::PrivateKeyFactory* New_ctor();
 
-  /// @brief Method .ctor, addr 0x38be0d4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38a88ec, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

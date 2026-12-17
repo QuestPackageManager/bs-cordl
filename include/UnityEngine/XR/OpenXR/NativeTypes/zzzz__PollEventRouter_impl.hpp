@@ -15,7 +15,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (*)()>(&::UnityEngine::XR::OpenXR::NativeTypes::PollEventRouter::get_numSubscribersToEventReceived)> {
   constexpr static std::size_t size = 0xa8;
-  constexpr static std::size_t addrs = 0x6e7aabc;
+  constexpr static std::size_t addrs = 0x6e61d34;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -28,7 +28,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::UnityEngine::XR::OpenXR::NativeTypes::PollEventRouter::RegisterNativeCallback)> {
   constexpr static std::size_t size = 0x144;
-  constexpr static std::size_t addrs = 0x6e7ab64;
+  constexpr static std::size_t addrs = 0x6e61ddc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -41,7 +41,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::UnityEngine::XR::OpenXR::NativeTypes::PollEventRouter::UnregisterNativeCallback)> {
   constexpr static std::size_t size = 0x138;
-  constexpr static std::size_t addrs = 0x6e7ad24;
+  constexpr static std::size_t addrs = 0x6e61f9c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -54,7 +54,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::XR::OpenXR::OpenXRLoaderBase*)>(&::UnityEngine::XR::OpenXR::NativeTypes::PollEventRouter::ClearAllState)> {
   constexpr static std::size_t size = 0x19c;
-  constexpr static std::size_t addrs = 0x6e7aec0;
+  constexpr static std::size_t addrs = 0x6e62138;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::NativeTypes::PollEventRouter*>(),
@@ -68,7 +68,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::UnityEngine::XR::OpenXR::NativeTypes::XrEventDataBaseHeader*)>(
     &::UnityEngine::XR::OpenXR::NativeTypes::PollEventRouter::OnXrPollEvent)> {
   constexpr static std::size_t size = 0x254;
-  constexpr static std::size_t addrs = 0x6e7a868;
+  constexpr static std::size_t addrs = 0x6e61ae0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -83,7 +83,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::UnityEngine::XR::OpenXR::NativeTypes::XrPollEventCallback*)>(
     &::UnityEngine::XR::OpenXR::NativeTypes::PollEventRouter::TrySubscribeToAllEvents)> {
   constexpr static std::size_t size = 0xd4;
-  constexpr static std::size_t addrs = 0x6e7b05c;
+  constexpr static std::size_t addrs = 0x6e622d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -98,7 +98,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType, ::UnityEngine::XR::OpenXR::NativeTypes::XrPollEventCallback*)>(
     &::UnityEngine::XR::OpenXR::NativeTypes::PollEventRouter::TrySubscribeToEventType)> {
   constexpr static std::size_t size = 0x1bc;
-  constexpr static std::size_t addrs = 0x6e7b130;
+  constexpr static std::size_t addrs = 0x6e623a8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -116,7 +116,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::UnityEngine::XR::OpenXR::NativeTypes::XrPollEventCallback*)>(
     &::UnityEngine::XR::OpenXR::NativeTypes::PollEventRouter::TryUnsubscribeFromAllEvents)> {
   constexpr static std::size_t size = 0xc4;
-  constexpr static std::size_t addrs = 0x6e7b2ec;
+  constexpr static std::size_t addrs = 0x6e62564;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -131,7 +131,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::UnityEngine::XR::OpenXR::NativeTypes::XrStructureType, ::UnityEngine::XR::OpenXR::NativeTypes::XrPollEventCallback*)>(
     &::UnityEngine::XR::OpenXR::NativeTypes::PollEventRouter::TryUnsubscribeFromEventType)> {
   constexpr static std::size_t size = 0x170;
-  constexpr static std::size_t addrs = 0x6e7b3b0;
+  constexpr static std::size_t addrs = 0x6e62628;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -148,7 +148,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::System::IntPtr)>(&::UnityEngine::XR::OpenXR::NativeTypes::PollEventRouter::Internal_RegisterPollEventCallback)> {
   constexpr static std::size_t size = 0x7c;
-  constexpr static std::size_t addrs = 0x6e7aca8;
+  constexpr static std::size_t addrs = 0x6e61f20;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::XR::OpenXR::NativeTypes::PollEventRouter*>(),
@@ -161,7 +161,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)()>(&::UnityEngine::XR::OpenXR::NativeTypes::PollEventRouter::Internal_UnregisterPollEventCallback)> {
   constexpr static std::size_t size = 0x64;
-  constexpr static std::size_t addrs = 0x6e7ae5c;
+  constexpr static std::size_t addrs = 0x6e620d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

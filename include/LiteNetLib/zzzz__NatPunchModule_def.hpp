@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "LiteNetLib/NatPunchModule.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "LiteNetLib/zzzz__NatAddressType_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(NatPunchModule)
@@ -96,7 +96,7 @@ public:
   constexpr NatPunchModule_RequestEventData(::System::Net::IPEndPoint* LocalEndPoint, ::System::Net::IPEndPoint* RemoteEndPoint, ::StringW Token) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20597 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20595 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -138,7 +138,7 @@ public:
   constexpr NatPunchModule_SuccessEventData(::System::Net::IPEndPoint* TargetEndPoint, ::LiteNetLib::NatAddressType Type, ::StringW Token) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20598 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20596 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -195,23 +195,23 @@ public:
 
   constexpr void __cordl_internal_set__Token_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5cec0d0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cd3cf0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Internal, addr 0x5cec770, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Internal, addr 0x5cd4390, size 0x8, virtual false, abstract: false, final false
   inline ::System::Net::IPEndPoint* get_Internal();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Token, addr 0x5cec780, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Token, addr 0x5cd43a0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Token();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Internal, addr 0x5cec778, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Internal, addr 0x5cd4398, size 0x8, virtual false, abstract: false, final false
   inline void set_Internal(::System::Net::IPEndPoint* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Token, addr 0x5cec788, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Token, addr 0x5cd43a8, size 0x8, virtual false, abstract: false, final false
   inline void set_Token(::StringW value);
 
 protected:
@@ -229,7 +229,7 @@ public:
   NatPunchModule_NatIntroduceRequestPacket(NatPunchModule_NatIntroduceRequestPacket const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20599 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20597 };
 
   /// [CompilerGenerated]
   /// @brief Field <Internal>k__BackingField, offset: 0x10, size: 0x8, def value: None
@@ -291,31 +291,31 @@ public:
 
   constexpr void __cordl_internal_set__Token_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5ceb8ec, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cd350c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_External, addr 0x5cec7a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_External, addr 0x5cd43c0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Net::IPEndPoint* get_External();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Internal, addr 0x5cec790, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Internal, addr 0x5cd43b0, size 0x8, virtual false, abstract: false, final false
   inline ::System::Net::IPEndPoint* get_Internal();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Token, addr 0x5cec7b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Token, addr 0x5cd43d0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Token();
 
   /// [CompilerGenerated]
-  /// @brief Method set_External, addr 0x5cec7a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_External, addr 0x5cd43c8, size 0x8, virtual false, abstract: false, final false
   inline void set_External(::System::Net::IPEndPoint* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Internal, addr 0x5cec798, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Internal, addr 0x5cd43b8, size 0x8, virtual false, abstract: false, final false
   inline void set_Internal(::System::Net::IPEndPoint* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Token, addr 0x5cec7b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Token, addr 0x5cd43d8, size 0x8, virtual false, abstract: false, final false
   inline void set_Token(::StringW value);
 
 protected:
@@ -333,7 +333,7 @@ public:
   NatPunchModule_NatIntroduceResponsePacket(NatPunchModule_NatIntroduceResponsePacket const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20600 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20598 };
 
   /// [CompilerGenerated]
   /// @brief Field <Internal>k__BackingField, offset: 0x10, size: 0x8, def value: None
@@ -390,23 +390,23 @@ public:
 
   constexpr void __cordl_internal_set__Token_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5cec348, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cd3f68, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_IsExternal, addr 0x5cec7d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsExternal, addr 0x5cd43f0, size 0x8, virtual false, abstract: false, final false
   inline bool get_IsExternal();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Token, addr 0x5cec7c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Token, addr 0x5cd43e0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Token();
 
   /// [CompilerGenerated]
-  /// @brief Method set_IsExternal, addr 0x5cec7d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_IsExternal, addr 0x5cd43f8, size 0x8, virtual false, abstract: false, final false
   inline void set_IsExternal(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Token, addr 0x5cec7c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Token, addr 0x5cd43e8, size 0x8, virtual false, abstract: false, final false
   inline void set_Token(::StringW value);
 
 protected:
@@ -424,7 +424,7 @@ public:
   NatPunchModule_NatPunchPacket(NatPunchModule_NatPunchPacket const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20601 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20599 };
 
   /// [CompilerGenerated]
   /// @brief Field <Token>k__BackingField, offset: 0x10, size: 0x8, def value: None
@@ -484,28 +484,28 @@ public:
   __declspec(property(get = __cordl_internal_get__successEvents,
                       put = __cordl_internal_set__successEvents)) ::System::Collections::Generic::Queue_1<::LiteNetLib::NatPunchModule_SuccessEventData>* _successEvents;
 
-  /// @brief Method Init, addr 0x5ceb818, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5cd3438, size 0x8, virtual false, abstract: false, final false
   inline void Init(::LiteNetLib::INatPunchListener* listener);
 
-  /// @brief Method NatIntroduce, addr 0x5ceb820, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method NatIntroduce, addr 0x5cd3440, size 0xcc, virtual false, abstract: false, final false
   inline void NatIntroduce(::System::Net::IPEndPoint* hostInternal, ::System::Net::IPEndPoint* hostExternal, ::System::Net::IPEndPoint* clientInternal, ::System::Net::IPEndPoint* clientExternal,
                            ::StringW additionalInfo);
 
   static inline ::LiteNetLib::NatPunchModule* New_ctor(::LiteNetLib::NetSocket* socket);
 
-  /// @brief Method OnNatIntroductionRequest, addr 0x5cec0d4, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method OnNatIntroductionRequest, addr 0x5cd3cf4, size 0x120, virtual false, abstract: false, final false
   inline void OnNatIntroductionRequest(::LiteNetLib::NatPunchModule_NatIntroduceRequestPacket* req, ::System::Net::IPEndPoint* senderEndPoint);
 
-  /// @brief Method OnNatIntroductionResponse, addr 0x5cec1f4, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method OnNatIntroductionResponse, addr 0x5cd3e14, size 0x154, virtual false, abstract: false, final false
   inline void OnNatIntroductionResponse(::LiteNetLib::NatPunchModule_NatIntroduceResponsePacket* req);
 
-  /// @brief Method OnNatPunch, addr 0x5cec648, size 0x128, virtual false, abstract: false, final false
+  /// @brief Method OnNatPunch, addr 0x5cd4268, size 0x128, virtual false, abstract: false, final false
   inline void OnNatPunch(::LiteNetLib::NatPunchModule_NatPunchPacket* req, ::System::Net::IPEndPoint* senderEndPoint);
 
-  /// @brief Method PollEvents, addr 0x5ceb8f0, size 0x374, virtual false, abstract: false, final false
+  /// @brief Method PollEvents, addr 0x5cd3510, size 0x374, virtual false, abstract: false, final false
   inline void PollEvents();
 
-  /// @brief Method ProcessMessage, addr 0x5ceb700, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method ProcessMessage, addr 0x5cd3320, size 0x108, virtual false, abstract: false, final false
   inline void ProcessMessage(::System::Net::IPEndPoint* senderEndPoint, ::LiteNetLib::NetPacket* packet);
 
   /// @brief Method Send, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -513,10 +513,10 @@ public:
     requires(::cordl_internals::reference_type_constraint<T> && ::cordl_internals::default_constructor_constraint<T>)
   inline void Send(T packet, ::System::Net::IPEndPoint* target);
 
-  /// @brief Method SendNatIntroduceRequest, addr 0x5cebc64, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method SendNatIntroduceRequest, addr 0x5cd3884, size 0x88, virtual false, abstract: false, final false
   inline void SendNatIntroduceRequest(::StringW host, int32_t port, ::StringW additionalInfo);
 
-  /// @brief Method SendNatIntroduceRequest, addr 0x5cebd94, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method SendNatIntroduceRequest, addr 0x5cd39b4, size 0x120, virtual false, abstract: false, final false
   inline void SendNatIntroduceRequest(::System::Net::IPEndPoint* masterServerEndPoint, ::StringW additionalInfo);
 
   constexpr ::LiteNetLib::Utils::NetDataReader* const& __cordl_internal_get__cacheReader() const;
@@ -561,7 +561,7 @@ public:
 
   constexpr void __cordl_internal_set__successEvents(::System::Collections::Generic::Queue_1<::LiteNetLib::NatPunchModule_SuccessEventData>* value);
 
-  /// @brief Method .ctor, addr 0x5ceb424, size 0x2cc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cd3044, size 0x2cc, virtual false, abstract: false, final false
   inline void _ctor(::LiteNetLib::NetSocket* socket);
 
 protected:
@@ -582,7 +582,7 @@ public:
   static constexpr int32_t MaxTokenLength{ static_cast<int32_t>(0x100) };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20602 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20600 };
 
   /// @brief Field _socket, offset: 0x10, size: 0x8, def value: None
   ::LiteNetLib::NetSocket* ____socket;

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RadeonRays/HlbvhBuilder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -50,10 +50,10 @@ namespace UnityEngine::Rendering::RadeonRays {
 struct CORDL_TYPE HlbvhBuilder_ScratchBufferLayout {
 public:
   // Declarations
-  /// @brief Method Create, addr 0x6e39798, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x6e20a10, size 0x74, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::RadeonRays::HlbvhBuilder_ScratchBufferLayout Create(uint32_t triangleCount);
 
-  /// @brief Method Reserve, addr 0x6e3a288, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Reserve, addr 0x6e21500, size 0x14, virtual false, abstract: false, final false
   inline uint32_t Reserve(uint32_t size);
 
   // Ctor Parameters []
@@ -69,7 +69,7 @@ public:
                                              uint32_t LeafParents, uint32_t InternalNodeRange, uint32_t TotalSize) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20484 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20482 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x24 };
@@ -152,23 +152,23 @@ public:
   /// @brief Field shaderBuildHlbvh, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_shaderBuildHlbvh, put = __cordl_internal_set_shaderBuildHlbvh)) ::UnityW<::UnityEngine::ComputeShader> shaderBuildHlbvh;
 
-  /// @brief Method BindKernelArguments, addr 0x6e39cf8, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method BindKernelArguments, addr 0x6e20f70, size 0x1cc, virtual false, abstract: false, final false
   inline void BindKernelArguments(::UnityEngine::Rendering::CommandBuffer* cmd, int32_t kernel, ::UnityEngine::GraphicsBuffer* vertices, ::UnityEngine::GraphicsBuffer* indices,
                                   ::UnityEngine::GraphicsBuffer* scratch, ::UnityEngine::Rendering::RadeonRays::HlbvhBuilder_ScratchBufferLayout scratchLayout,
                                   ::UnityEngine::Rendering::RadeonRays::BottomLevelLevelAccelStruct result, bool setSortedCodes);
 
-  /// @brief Method Execute, addr 0x6e39814, size 0x4e4, virtual false, abstract: false, final false
+  /// @brief Method Execute, addr 0x6e20a8c, size 0x4e4, virtual false, abstract: false, final false
   inline void Execute(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::GraphicsBuffer* vertices, int32_t verticesOffset, uint32_t vertexStride, ::UnityEngine::GraphicsBuffer* indices,
                       int32_t indicesOffset, int32_t baseIndex, ::UnityEngine::Rendering::RadeonRays::IndexFormat indexFormat, uint32_t triangleCount, ::UnityEngine::GraphicsBuffer* scratch,
                       /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::RadeonRays::BottomLevelLevelAccelStruct const> result);
 
-  /// @brief Method GetBvhNodeCount, addr 0x6e38fb8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetBvhNodeCount, addr 0x6e20230, size 0x8, virtual false, abstract: false, final false
   static inline uint32_t GetBvhNodeCount(uint32_t leafCount);
 
-  /// @brief Method GetResultDataSizeInDwords, addr 0x6e3980c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetResultDataSizeInDwords, addr 0x6e20a84, size 0x8, virtual false, abstract: false, final false
   inline uint32_t GetResultDataSizeInDwords(uint32_t triangleCount);
 
-  /// @brief Method GetScratchDataSizeInDwords, addr 0x6e39774, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method GetScratchDataSizeInDwords, addr 0x6e209ec, size 0x24, virtual false, abstract: false, final false
   inline uint32_t GetScratchDataSizeInDwords(uint32_t triangleCount);
 
   static inline ::UnityEngine::Rendering::RadeonRays::HlbvhBuilder* New_ctor(::UnityEngine::Rendering::RadeonRays::RadeonRaysShaders* shaders);
@@ -209,7 +209,7 @@ public:
 
   constexpr void __cordl_internal_set_shaderBuildHlbvh(::UnityW<::UnityEngine::ComputeShader> value);
 
-  /// @brief Method .ctor, addr 0x6e39550, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e207c8, size 0x144, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::RadeonRays::RadeonRaysShaders* shaders);
 
 protected:
@@ -227,7 +227,7 @@ public:
   HlbvhBuilder(HlbvhBuilder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20485 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20483 };
 
   /// @brief Field kGroupSize offset 0xffffffff size 0x4
   static constexpr uint32_t kGroupSize{ static_cast<uint32_t>(0x100u) };

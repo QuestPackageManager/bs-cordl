@@ -38,14 +38,14 @@ template <typename T> inline void BGLib::JsonExtension::JsonFileHandler::WriteIn
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::BGLib::JsonExtension::JsonFileHandler*>(),
                                                            { "WriteIndentedWithDefault", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>(), ::i2c::type_of<::StringW>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, content, filePath, indentation);
 }
 template <typename T> inline void BGLib::JsonExtension::JsonFileHandler::WriteCompactWithoutDefault(T content, ::StringW filePath) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::BGLib::JsonExtension::JsonFileHandler*>(),
                                                            { "WriteCompactWithoutDefault", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>(), ::i2c::type_of<::StringW>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, content, filePath);
 }
 template <typename T>
@@ -57,7 +57,7 @@ inline void BGLib::JsonExtension::JsonFileHandler::WriteToFile(T content, ::Stri
                                                              { ::i2c::class_of<T>() },
                                                              { ::i2c::type_of<T>(), ::i2c::type_of<::StringW>(), ::i2c::type_of<::Newtonsoft::Json::JsonSerializerSettings*>(),
                                                                ::i2c::type_of<::System::Action_1<::Newtonsoft::Json::JsonTextWriter*>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, content, filePath, settings, beforeSerialize);
 }
 template <typename T>
@@ -69,20 +69,20 @@ inline void BGLib::JsonExtension::JsonFileHandler::WriteToText(::System::IO::Tex
                                                              { ::i2c::class_of<T>() },
                                                              { ::i2c::type_of<::System::IO::TextWriter*>(), ::i2c::type_of<T>(), ::i2c::type_of<::Newtonsoft::Json::JsonSerializerSettings*>(),
                                                                ::i2c::type_of<::System::Action_1<::Newtonsoft::Json::JsonTextWriter*>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, writer, content, settings, beforeSerialize);
 }
 template <typename T> inline T BGLib::JsonExtension::JsonFileHandler::ReadFromFile(::StringW filePath) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::BGLib::JsonExtension::JsonFileHandler*>(), { "ReadFromFile", { ::i2c::class_of<T>() }, { ::i2c::type_of<::StringW>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(nullptr, ___internal_method, filePath);
 }
 template <typename T> inline T BGLib::JsonExtension::JsonFileHandler::ReadFromFile(::StringW filePath, ::Newtonsoft::Json::JsonSerializerSettings* settings) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::BGLib::JsonExtension::JsonFileHandler*>(),
                                               { "ReadFromFile", { ::i2c::class_of<T>() }, { ::i2c::type_of<::StringW>(), ::i2c::type_of<::Newtonsoft::Json::JsonSerializerSettings*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(nullptr, ___internal_method, filePath, settings);
 }
 template <typename T> inline T BGLib::JsonExtension::JsonFileHandler::ReadFromText(::System::IO::TextReader* textReader, ::Newtonsoft::Json::JsonSerializerSettings* settings) {
@@ -90,7 +90,7 @@ template <typename T> inline T BGLib::JsonExtension::JsonFileHandler::ReadFromTe
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::BGLib::JsonExtension::JsonFileHandler*>(),
                                        { "ReadFromText", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::IO::TextReader*>(), ::i2c::type_of<::Newtonsoft::Json::JsonSerializerSettings*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(nullptr, ___internal_method, textReader, settings);
 }
 // Ctor Parameters []

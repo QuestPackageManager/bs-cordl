@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ImageWithHintItemsList.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__UIItemsList_1_def.hpp"
@@ -24,7 +24,7 @@ public:
   // Declarations
   static inline ::GlobalNamespace::ImageWithHintItemsList* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5e5b18c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e423f8, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

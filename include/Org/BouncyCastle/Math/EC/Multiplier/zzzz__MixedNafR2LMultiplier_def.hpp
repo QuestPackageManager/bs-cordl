@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Math/EC/Multiplier/MixedNafR2LMultiplier.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Math/EC/Multiplier/zzzz__AbstractECMultiplier_def.hpp"
@@ -36,10 +36,10 @@ public:
   /// @brief Field doublingCoord, offset 0x14, size 0x4
   __declspec(property(get = __cordl_internal_get_doublingCoord, put = __cordl_internal_set_doublingCoord)) int32_t doublingCoord;
 
-  /// @brief Method ConfigureCurve, addr 0x37be7f0, size 0x120, virtual true, abstract: false, final false
+  /// @brief Method ConfigureCurve, addr 0x37a9008, size 0x120, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECCurve* ConfigureCurve(::Org::BouncyCastle::Math::EC::ECCurve* c, int32_t coord);
 
-  /// @brief Method MultiplyPositive, addr 0x37be38c, size 0x1ec, virtual true, abstract: false, final false
+  /// @brief Method MultiplyPositive, addr 0x37a8ba4, size 0x1ec, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Math::EC::ECPoint* MultiplyPositive(::Org::BouncyCastle::Math::EC::ECPoint* p, ::Org::BouncyCastle::Math::BigInteger* k);
 
   static inline ::Org::BouncyCastle::Math::EC::Multiplier::MixedNafR2LMultiplier* New_ctor();
@@ -58,10 +58,10 @@ public:
 
   constexpr void __cordl_internal_set_doublingCoord(int32_t value);
 
-  /// @brief Method .ctor, addr 0x37be374, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37a8b8c, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x37be384, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37a8b9c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t additionCoord, int32_t doublingCoord);
 
 protected:

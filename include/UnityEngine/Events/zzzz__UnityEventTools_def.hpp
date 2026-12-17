@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Events/UnityEventTools.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(UnityEventTools)
 // Forward declare root types
 namespace UnityEngine::Events {
@@ -20,7 +20,7 @@ namespace UnityEngine::Events {
 class CORDL_TYPE UnityEventTools : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method TidyAssemblyTypeName, addr 0x6f959f0, size 0x22c, virtual false, abstract: false, final false
+  /// @brief Method TidyAssemblyTypeName, addr 0x6f7cc74, size 0x22c, virtual false, abstract: false, final false
   static inline ::StringW TidyAssemblyTypeName(::StringW assemblyTypeName);
 
 protected:
@@ -38,7 +38,7 @@ public:
   UnityEventTools(UnityEventTools const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10037 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10035 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

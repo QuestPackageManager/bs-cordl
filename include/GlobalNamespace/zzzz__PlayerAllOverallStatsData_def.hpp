@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PlayerAllOverallStatsData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -106,7 +106,7 @@ public:
                                                                                               int32_t playedLevelsCount, int32_t clearedLevelsCount, int32_t failedLevelsCount, int32_t fullComboCount,
                                                                                               float_t timePlayed, int32_t handDistanceTravelled, int64_t totalCutScore);
 
-  /// @brief Method UpdateWithLevelCompletionResults, addr 0x39fe3f0, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method UpdateWithLevelCompletionResults, addr 0x39e8c08, size 0x118, virtual false, abstract: false, final false
   inline void UpdateWithLevelCompletionResults(::GlobalNamespace::LevelCompletionResults* levelCompletionResults);
 
   constexpr int32_t const& __cordl_internal_get__badCutsCount_k__BackingField() const;
@@ -175,103 +175,103 @@ public:
 
   constexpr void __cordl_internal_set__totalScore_k__BackingField(int64_t value);
 
-  /// @brief Method .ctor, addr 0x39fe378, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39e8b90, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x39fe6b8, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39e8ed0, size 0x34, virtual false, abstract: false, final false
   inline void _ctor(int32_t goodCutsCount, int32_t badCutsCount, int32_t missedCutsCount, int64_t totalScore, int32_t playedLevelsCount, int32_t clearedLevelsCount, int32_t failedLevelsCount,
                     int32_t fullComboCount, float_t timePlayed, int32_t handDistanceTravelled, int64_t totalCutScore);
 
   /// [CompilerGenerated]
-  /// @brief Method get_badCutsCount, addr 0x39fe618, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_badCutsCount, addr 0x39e8e30, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_badCutsCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_clearedLevelsCount, addr 0x39fe658, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_clearedLevelsCount, addr 0x39e8e70, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_clearedLevelsCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_failedLevelsCount, addr 0x39fe668, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_failedLevelsCount, addr 0x39e8e80, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_failedLevelsCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_fullComboCount, addr 0x39fe678, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_fullComboCount, addr 0x39e8e90, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_fullComboCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_goodCutsCount, addr 0x39fe608, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_goodCutsCount, addr 0x39e8e20, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_goodCutsCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_handDistanceTravelled, addr 0x39fe698, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_handDistanceTravelled, addr 0x39e8eb0, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_handDistanceTravelled();
 
   /// [CompilerGenerated]
-  /// @brief Method get_missedCutsCount, addr 0x39fe628, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_missedCutsCount, addr 0x39e8e40, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_missedCutsCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_playedLevelsCount, addr 0x39fe648, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_playedLevelsCount, addr 0x39e8e60, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_playedLevelsCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_timePlayed, addr 0x39fe688, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_timePlayed, addr 0x39e8ea0, size 0x8, virtual false, abstract: false, final false
   inline float_t get_timePlayed();
 
   /// [CompilerGenerated]
-  /// @brief Method get_totalCutScore, addr 0x39fe6a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_totalCutScore, addr 0x39e8ec0, size 0x8, virtual false, abstract: false, final false
   inline int64_t get_totalCutScore();
 
   /// [CompilerGenerated]
-  /// @brief Method get_totalScore, addr 0x39fe638, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_totalScore, addr 0x39e8e50, size 0x8, virtual false, abstract: false, final false
   inline int64_t get_totalScore();
 
-  /// @brief Method op_Addition, addr 0x39fdd6c, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method op_Addition, addr 0x39e8584, size 0xec, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData* op_Addition(::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData* a,
                                                                                                  ::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData* b);
 
   /// [CompilerGenerated]
-  /// @brief Method set_badCutsCount, addr 0x39fe620, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_badCutsCount, addr 0x39e8e38, size 0x8, virtual false, abstract: false, final false
   inline void set_badCutsCount(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_clearedLevelsCount, addr 0x39fe660, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_clearedLevelsCount, addr 0x39e8e78, size 0x8, virtual false, abstract: false, final false
   inline void set_clearedLevelsCount(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_failedLevelsCount, addr 0x39fe670, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_failedLevelsCount, addr 0x39e8e88, size 0x8, virtual false, abstract: false, final false
   inline void set_failedLevelsCount(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_fullComboCount, addr 0x39fe680, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_fullComboCount, addr 0x39e8e98, size 0x8, virtual false, abstract: false, final false
   inline void set_fullComboCount(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_goodCutsCount, addr 0x39fe610, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_goodCutsCount, addr 0x39e8e28, size 0x8, virtual false, abstract: false, final false
   inline void set_goodCutsCount(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_handDistanceTravelled, addr 0x39fe6a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_handDistanceTravelled, addr 0x39e8eb8, size 0x8, virtual false, abstract: false, final false
   inline void set_handDistanceTravelled(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_missedCutsCount, addr 0x39fe630, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_missedCutsCount, addr 0x39e8e48, size 0x8, virtual false, abstract: false, final false
   inline void set_missedCutsCount(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_playedLevelsCount, addr 0x39fe650, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_playedLevelsCount, addr 0x39e8e68, size 0x8, virtual false, abstract: false, final false
   inline void set_playedLevelsCount(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_timePlayed, addr 0x39fe690, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_timePlayed, addr 0x39e8ea8, size 0x8, virtual false, abstract: false, final false
   inline void set_timePlayed(float_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_totalCutScore, addr 0x39fe6b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_totalCutScore, addr 0x39e8ec8, size 0x8, virtual false, abstract: false, final false
   inline void set_totalCutScore(int64_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_totalScore, addr 0x39fe640, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_totalScore, addr 0x39e8e58, size 0x8, virtual false, abstract: false, final false
   inline void set_totalScore(int64_t value);
 
 protected:
@@ -289,7 +289,7 @@ public:
   PlayerAllOverallStatsData_PlayerOverallStatsData(PlayerAllOverallStatsData_PlayerOverallStatsData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14642 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14640 };
 
   /// [CompilerGenerated]
   /// @brief Field <goodCutsCount>k__BackingField, offset: 0x10, size: 0x4, def value: None
@@ -424,16 +424,16 @@ public:
                                                                        ::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData* partyFreePlayOverallStatsData,
                                                                        ::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData* onlinePlayOverallStatsData);
 
-  /// @brief Method UpdateCampaignOverallStatsData, addr 0x39fe570, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method UpdateCampaignOverallStatsData, addr 0x39e8d88, size 0x6c, virtual false, abstract: false, final false
   inline void UpdateCampaignOverallStatsData(::GlobalNamespace::MissionCompletionResults* missionCompletionResults, ::GlobalNamespace::IMissionNode* missionNode);
 
-  /// @brief Method UpdateOnlinePlayOverallStatsData, addr 0x39fe5dc, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method UpdateOnlinePlayOverallStatsData, addr 0x39e8df4, size 0x2c, virtual false, abstract: false, final false
   inline void UpdateOnlinePlayOverallStatsData(::GlobalNamespace::LevelCompletionResults* levelCompletionResults);
 
-  /// @brief Method UpdatePartyFreePlayOverallStatsData, addr 0x39fe508, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method UpdatePartyFreePlayOverallStatsData, addr 0x39e8d20, size 0x68, virtual false, abstract: false, final false
   inline void UpdatePartyFreePlayOverallStatsData(::GlobalNamespace::LevelCompletionResults* levelCompletionResults, ::GlobalNamespace::BeatmapDifficulty beatmapDifficulty);
 
-  /// @brief Method UpdateSoloFreePlayOverallStatsData, addr 0x39fe388, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method UpdateSoloFreePlayOverallStatsData, addr 0x39e8ba0, size 0x68, virtual false, abstract: false, final false
   inline void UpdateSoloFreePlayOverallStatsData(::GlobalNamespace::LevelCompletionResults* levelCompletionResults, ::GlobalNamespace::BeatmapDifficulty beatmapDifficulty);
 
   constexpr ::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData* const& __cordl_internal_get__campaignOverallStatsData_k__BackingField() const;
@@ -478,56 +478,56 @@ public:
 
   constexpr void __cordl_internal_set_didUpdateSoloFreePlayOverallStatsDataEvent(::System::Action_2<::GlobalNamespace::LevelCompletionResults*, ::GlobalNamespace::BeatmapDifficulty>* value);
 
-  /// @brief Method .ctor, addr 0x39fe2f8, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39e8b10, size 0x80, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x39fe37c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39e8b94, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData* campaignOverallStatsData,
                     ::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData* soloFreePlayOverallStatsData,
                     ::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData* partyFreePlayOverallStatsData,
                     ::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData* onlinePlayOverallStatsData);
 
   /// [CompilerGenerated]
-  /// @brief Method add_didUpdateCampaignOverallStatsDataEvent, addr 0x39fe178, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didUpdateCampaignOverallStatsDataEvent, addr 0x39e8990, size 0xc0, virtual false, abstract: false, final false
   inline void add_didUpdateCampaignOverallStatsDataEvent(::System::Action_2<::GlobalNamespace::MissionCompletionResults*, ::GlobalNamespace::IMissionNode*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_didUpdatePartyFreePlayOverallStatsDataEvent, addr 0x39fdff8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didUpdatePartyFreePlayOverallStatsDataEvent, addr 0x39e8810, size 0xc0, virtual false, abstract: false, final false
   inline void add_didUpdatePartyFreePlayOverallStatsDataEvent(::System::Action_2<::GlobalNamespace::LevelCompletionResults*, ::GlobalNamespace::BeatmapDifficulty>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_didUpdateSoloFreePlayOverallStatsDataEvent, addr 0x39fde78, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didUpdateSoloFreePlayOverallStatsDataEvent, addr 0x39e8690, size 0xc0, virtual false, abstract: false, final false
   inline void add_didUpdateSoloFreePlayOverallStatsDataEvent(::System::Action_2<::GlobalNamespace::LevelCompletionResults*, ::GlobalNamespace::BeatmapDifficulty>* value);
 
-  /// @brief Method get_allOverallStatsData, addr 0x39fdd44, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_allOverallStatsData, addr 0x39e855c, size 0x28, virtual false, abstract: false, final false
   inline ::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData* get_allOverallStatsData();
 
   /// [CompilerGenerated]
-  /// @brief Method get_campaignOverallStatsData, addr 0x39fde58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_campaignOverallStatsData, addr 0x39e8670, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData* get_campaignOverallStatsData();
 
   /// [CompilerGenerated]
-  /// @brief Method get_onlinePlayOverallStatsData, addr 0x39fde70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_onlinePlayOverallStatsData, addr 0x39e8688, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData* get_onlinePlayOverallStatsData();
 
   /// [CompilerGenerated]
-  /// @brief Method get_partyFreePlayOverallStatsData, addr 0x39fde68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_partyFreePlayOverallStatsData, addr 0x39e8680, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData* get_partyFreePlayOverallStatsData();
 
   /// [CompilerGenerated]
-  /// @brief Method get_soloFreePlayOverallStatsData, addr 0x39fde60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_soloFreePlayOverallStatsData, addr 0x39e8678, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::PlayerAllOverallStatsData_PlayerOverallStatsData* get_soloFreePlayOverallStatsData();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didUpdateCampaignOverallStatsDataEvent, addr 0x39fe238, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didUpdateCampaignOverallStatsDataEvent, addr 0x39e8a50, size 0xc0, virtual false, abstract: false, final false
   inline void remove_didUpdateCampaignOverallStatsDataEvent(::System::Action_2<::GlobalNamespace::MissionCompletionResults*, ::GlobalNamespace::IMissionNode*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didUpdatePartyFreePlayOverallStatsDataEvent, addr 0x39fe0b8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didUpdatePartyFreePlayOverallStatsDataEvent, addr 0x39e88d0, size 0xc0, virtual false, abstract: false, final false
   inline void remove_didUpdatePartyFreePlayOverallStatsDataEvent(::System::Action_2<::GlobalNamespace::LevelCompletionResults*, ::GlobalNamespace::BeatmapDifficulty>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didUpdateSoloFreePlayOverallStatsDataEvent, addr 0x39fdf38, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didUpdateSoloFreePlayOverallStatsDataEvent, addr 0x39e8750, size 0xc0, virtual false, abstract: false, final false
   inline void remove_didUpdateSoloFreePlayOverallStatsDataEvent(::System::Action_2<::GlobalNamespace::LevelCompletionResults*, ::GlobalNamespace::BeatmapDifficulty>* value);
 
 protected:
@@ -545,7 +545,7 @@ public:
   PlayerAllOverallStatsData(PlayerAllOverallStatsData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14643 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14641 };
 
   /// [CompilerGenerated]
   /// @brief Field <campaignOverallStatsData>k__BackingField, offset: 0x10, size: 0x8, def value: None

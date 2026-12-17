@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/DisconnectedPlayer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DisconnectedPlayer)
 namespace GlobalNamespace {
@@ -65,7 +65,7 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IConnectedPlayer"
   constexpr operator ::GlobalNamespace::IConnectedPlayer*() noexcept;
 
-  /// @brief Method HasState, addr 0x35dfa98, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method HasState, addr 0x35ca2b0, size 0x8, virtual true, abstract: false, final true
   inline bool HasState(::StringW state);
 
   static inline ::GlobalNamespace::DisconnectedPlayer* New_ctor(::StringW userId, ::StringW userName, int32_t sortIndex);
@@ -88,60 +88,60 @@ public:
 
   constexpr void __cordl_internal_set__userName_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x35dfaa0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35ca2b8, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW userId, ::StringW userName, int32_t sortIndex);
 
-  /// @brief Method get_compatibilityVersion, addr 0x35dfa3c, size 0x44, virtual true, abstract: false, final true
+  /// @brief Method get_compatibilityVersion, addr 0x35ca254, size 0x44, virtual true, abstract: false, final true
   inline ::StringW get_compatibilityVersion();
 
-  /// @brief Method get_currentLatency, addr 0x35dfa24, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_currentLatency, addr 0x35ca23c, size 0x8, virtual true, abstract: false, final true
   inline int64_t get_currentLatency();
 
-  /// @brief Method get_disconnectedReason, addr 0x35dfa34, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_disconnectedReason, addr 0x35ca24c, size 0x8, virtual true, abstract: false, final true
   inline ::GlobalNamespace::DisconnectedReason get_disconnectedReason();
 
-  /// @brief Method get_hasValidLatency, addr 0x35dfa1c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_hasValidLatency, addr 0x35ca234, size 0x8, virtual true, abstract: false, final true
   inline bool get_hasValidLatency();
 
-  /// @brief Method get_isConnected, addr 0x35dfa2c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_isConnected, addr 0x35ca244, size 0x8, virtual true, abstract: false, final true
   inline bool get_isConnected();
 
-  /// @brief Method get_isConnectionOwner, addr 0x35dfa80, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_isConnectionOwner, addr 0x35ca298, size 0x8, virtual true, abstract: false, final true
   inline bool get_isConnectionOwner();
 
-  /// @brief Method get_isFailed, addr 0x35df9ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isFailed, addr 0x35ca204, size 0x8, virtual false, abstract: false, final false
   inline bool get_isFailed();
 
-  /// @brief Method get_isKicked, addr 0x35dfa90, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_isKicked, addr 0x35ca2a8, size 0x8, virtual true, abstract: false, final true
   inline bool get_isKicked();
 
-  /// @brief Method get_isMe, addr 0x35df9f4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_isMe, addr 0x35ca20c, size 0x8, virtual true, abstract: false, final true
   inline bool get_isMe();
 
-  /// @brief Method get_offsetSyncTime, addr 0x35df9e4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_offsetSyncTime, addr 0x35ca1fc, size 0x8, virtual true, abstract: false, final true
   inline int64_t get_offsetSyncTime();
 
   /// [CompilerGenerated]
-  /// @brief Method get_sortIndex, addr 0x35dfa88, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_sortIndex, addr 0x35ca2a0, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_sortIndex();
 
   /// [CompilerGenerated]
-  /// @brief Method get_userId, addr 0x35df9fc, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_userId, addr 0x35ca214, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_userId();
 
   /// [CompilerGenerated]
-  /// @brief Method get_userName, addr 0x35dfa0c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_userName, addr 0x35ca224, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_userName();
 
   /// @brief Convert to "::GlobalNamespace::IConnectedPlayer"
   constexpr ::GlobalNamespace::IConnectedPlayer* i___GlobalNamespace__IConnectedPlayer() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_userId, addr 0x35dfa04, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_userId, addr 0x35ca21c, size 0x8, virtual false, abstract: false, final false
   inline void set_userId(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_userName, addr 0x35dfa14, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_userName, addr 0x35ca22c, size 0x8, virtual false, abstract: false, final false
   inline void set_userName(::StringW value);
 
 protected:
@@ -159,7 +159,7 @@ public:
   DisconnectedPlayer(DisconnectedPlayer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18721 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18719 };
 
   /// [CompilerGenerated]
   /// @brief Field <userId>k__BackingField, offset: 0x10, size: 0x8, def value: None

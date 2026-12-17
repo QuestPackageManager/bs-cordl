@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/UserInterface/Generic/Image.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Meta/XR/ImmersiveDebugger/UserInterface/Generic/zzzz__Icon_def.hpp"
@@ -36,13 +36,13 @@ public:
 
   static inline ::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Image* New_ctor();
 
-  /// @brief Method Setup, addr 0x5eb0cd8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Setup, addr 0x5e97f44, size 0x54, virtual false, abstract: false, final false
   inline void Setup(::Meta::XR::ImmersiveDebugger::Manager::WatchTexture* watchTexture);
 
-  /// @brief Method Update, addr 0x5eb0d4c, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5e97fb8, size 0xe8, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdateSize, addr 0x5eb0c40, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method UpdateSize, addr 0x5e97eac, size 0x98, virtual false, abstract: false, final false
   inline void UpdateSize();
 
   constexpr float_t const& __cordl_internal_get__defaultHeight() const;
@@ -57,13 +57,13 @@ public:
 
   constexpr void __cordl_internal_set__watchTexture(::Meta::XR::ImmersiveDebugger::Manager::WatchTexture* value);
 
-  /// @brief Method .ctor, addr 0x5eb0e40, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e980ac, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Texture, addr 0x5eb0b98, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method get_Texture, addr 0x5e97e04, size 0x4, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Texture2D> get_Texture();
 
-  /// @brief Method set_Texture, addr 0x5eb0b9c, size 0xa4, virtual true, abstract: false, final false
+  /// @brief Method set_Texture, addr 0x5e97e08, size 0xa4, virtual true, abstract: false, final false
   inline void set_Texture(::UnityEngine::Texture2D* value);
 
 protected:
@@ -81,7 +81,7 @@ public:
   Image(Image const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18975 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18973 };
 
   /// @brief Field _watchTexture, offset: 0x78, size: 0x8, def value: None
   ::Meta::XR::ImmersiveDebugger::Manager::WatchTexture* ____watchTexture;

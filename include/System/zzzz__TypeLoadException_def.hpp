@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/TypeLoadException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__SystemException_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TypeLoadException)
 namespace System::Runtime::Serialization {
@@ -48,7 +48,7 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*() noexcept;
 
-  /// @brief Method GetObjectData, addr 0x60e1354, size 0x1bc, virtual true, abstract: false, final false
+  /// @brief Method GetObjectData, addr 0x60c85c0, size 0x1bc, virtual true, abstract: false, final false
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
   static inline ::System::TypeLoadException* New_ctor();
@@ -61,7 +61,7 @@ public:
 
   static inline ::System::TypeLoadException* New_ctor(::StringW message);
 
-  /// @brief Method SetMessageField, addr 0x60e1024, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method SetMessageField, addr 0x60c8290, size 0x134, virtual false, abstract: false, final false
   inline void SetMessageField();
 
   constexpr ::StringW const& __cordl_internal_get_AssemblyName() const;
@@ -88,22 +88,22 @@ public:
 
   constexpr void __cordl_internal_set_ResourceId(int32_t value);
 
-  /// @brief Method .ctor, addr 0x60e0f88, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60c81f4, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x60e1158, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60c83c4, size 0x48, virtual false, abstract: false, final false
   inline void _ctor(::StringW className, ::StringW assemblyName);
 
-  /// @brief Method .ctor, addr 0x60e11a0, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60c840c, size 0x58, virtual false, abstract: false, final false
   inline void _ctor(::StringW className, ::StringW assemblyName, ::StringW messageArg, int32_t resourceId);
 
-  /// @brief Method .ctor, addr 0x60e11f8, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60c8464, size 0x15c, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x60e0fe8, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60c8254, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method get_Message, addr 0x60e100c, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method get_Message, addr 0x60c8278, size 0x18, virtual true, abstract: false, final false
   inline ::StringW get_Message();
 
   /// @brief Convert to "::System::Runtime::Serialization::ISerializable"

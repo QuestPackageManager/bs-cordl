@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/ShaderGlobalKeywords.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -267,7 +267,7 @@ public:
   /// @brief Field _SURFACE_TYPE_TRANSPARENT, offset 0xffffffff, size 0x4
   __declspec(property(get = getStaticF__SURFACE_TYPE_TRANSPARENT, put = setStaticF__SURFACE_TYPE_TRANSPARENT)) ::UnityEngine::Rendering::GlobalKeyword _SURFACE_TYPE_TRANSPARENT;
 
-  /// @brief Method InitializeShaderGlobalKeywords, addr 0x6d4cd00, size 0x1608, virtual false, abstract: false, final false
+  /// @brief Method InitializeShaderGlobalKeywords, addr 0x6d33f78, size 0x1608, virtual false, abstract: false, final false
   static inline void InitializeShaderGlobalKeywords();
 
   static inline ::UnityEngine::Rendering::GlobalKeyword getStaticF_AdditionalLightShadows();
@@ -613,7 +613,7 @@ public:
   ShaderGlobalKeywords(ShaderGlobalKeywords const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13274 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13272 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/BackgroundPosition.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Properties/zzzz__ContainerPropertyBag_1_def.hpp"
 #include "Unity/Properties/zzzz__Property_2_def.hpp"
 #include "UnityEngine/UIElements/zzzz__BackgroundPositionKeyword_def.hpp"
 #include "UnityEngine/UIElements/zzzz__Length_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(BackgroundPosition)
@@ -66,34 +66,34 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::UIElements::BackgroundPosition>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::UIElements::BackgroundPosition>*();
 
-  /// @brief Method Equals, addr 0x70c2ae4, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x70a9d68, size 0xb8, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x70c2b9c, size 0x48, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x70a9e20, size 0x48, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::UIElements::BackgroundPosition other);
 
-  /// @brief Method GetHashCode, addr 0x70c2be4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x70a9e68, size 0x44, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method Initial, addr 0x70c2acc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method Initial, addr 0x70a9d50, size 0xc, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::BackgroundPosition Initial();
 
-  /// @brief Method ToString, addr 0x70c2cb8, size 0xe0, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x70a9f3c, size 0xe0, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x70c2ab4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70a9d38, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::BackgroundPositionKeyword keyword);
 
-  /// @brief Method .ctor, addr 0x70c2ac0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70a9d44, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::BackgroundPositionKeyword keyword, ::UnityEngine::UIElements::Length offset);
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::UIElements::BackgroundPosition>"
   constexpr ::System::IEquatable_1<::UnityEngine::UIElements::BackgroundPosition>* i___System__IEquatable_1___UnityEngine__UIElements__BackgroundPosition_();
 
-  /// @brief Method op_Equality, addr 0x70c2c28, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x70a9eac, size 0x48, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::UIElements::BackgroundPosition style1, ::UnityEngine::UIElements::BackgroundPosition style2);
 
-  /// @brief Method op_Inequality, addr 0x70c2c70, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x70a9ef4, size 0x48, virtual false, abstract: false, final false
   static inline bool op_Inequality(::UnityEngine::UIElements::BackgroundPosition style1, ::UnityEngine::UIElements::BackgroundPosition style2);
 
   // Ctor Parameters []
@@ -144,12 +144,12 @@ public:
   /// @brief Field <Name>k__BackingField, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get__Name_k__BackingField, put = __cordl_internal_set__Name_k__BackingField)) ::StringW _Name_k__BackingField;
 
-  /// @brief Method GetValue, addr 0x70c2f88, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70aa20c, size 0x8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::BackgroundPositionKeyword GetValue(::by_ref<::UnityEngine::UIElements::BackgroundPosition> container);
 
   static inline ::UnityEngine::UIElements::PropertyBag_BackgroundPosition_KeywordProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x70c2f90, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70aa214, size 0x8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::BackgroundPosition> container, ::UnityEngine::UIElements::BackgroundPositionKeyword value);
 
   constexpr bool const& __cordl_internal_get__IsReadOnly_k__BackingField() const;
@@ -164,15 +164,15 @@ public:
 
   constexpr void __cordl_internal_set__Name_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x70c2eb0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70aa134, size 0x64, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_IsReadOnly, addr 0x70c2f80, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70aa204, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Name, addr 0x70c2f78, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70aa1fc, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
 protected:
@@ -229,12 +229,12 @@ public:
   /// @brief Field <Name>k__BackingField, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get__Name_k__BackingField, put = __cordl_internal_set__Name_k__BackingField)) ::StringW _Name_k__BackingField;
 
-  /// @brief Method GetValue, addr 0x70c2fa8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x70aa22c, size 0x8, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::Length GetValue(::by_ref<::UnityEngine::UIElements::BackgroundPosition> container);
 
   static inline ::UnityEngine::UIElements::PropertyBag_BackgroundPosition_OffsetProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x70c2fb0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x70aa234, size 0x8, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::BackgroundPosition> container, ::UnityEngine::UIElements::Length value);
 
   constexpr bool const& __cordl_internal_get__IsReadOnly_k__BackingField() const;
@@ -249,15 +249,15 @@ public:
 
   constexpr void __cordl_internal_set__Name_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x70c2f14, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70aa198, size 0x64, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_IsReadOnly, addr 0x70c2fa0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x70aa224, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Name, addr 0x70c2f98, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x70aa21c, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
 protected:
@@ -310,7 +310,7 @@ public:
 
   static inline ::UnityEngine::UIElements::BackgroundPosition_PropertyBag* New_ctor();
 
-  /// @brief Method .ctor, addr 0x70c2d98, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70aa01c, size 0x118, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

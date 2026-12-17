@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "IgnoranceCore/IgnoranceServer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(IgnoranceServer)
@@ -70,7 +70,7 @@ public:
                                             ::StringW Address, bool UseSsl, ::StringW CertificatePath, ::StringW Certificate, ::StringW PrivateKeyPath, ::StringW PrivateKey) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22558 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22474 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x50 };
@@ -242,16 +242,16 @@ public:
 
   static inline ::IgnoranceCore::IgnoranceServer* New_ctor();
 
-  /// @brief Method SetupRingBuffersIfNull, addr 0x5ce6fb4, size 0x258, virtual false, abstract: false, final false
+  /// @brief Method SetupRingBuffersIfNull, addr 0x5ccebd4, size 0x258, virtual false, abstract: false, final false
   inline void SetupRingBuffersIfNull();
 
-  /// @brief Method Start, addr 0x5ce6bc4, size 0x3f0, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5cce7e4, size 0x3f0, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Stop, addr 0x5ce720c, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method Stop, addr 0x5ccee2c, size 0xa4, virtual false, abstract: false, final false
   inline void Stop();
 
-  /// @brief Method ThreadWorker, addr 0x5ce72b0, size 0x149c, virtual false, abstract: false, final false
+  /// @brief Method ThreadWorker, addr 0x5cceed0, size 0x149c, virtual false, abstract: false, final false
   inline void ThreadWorker(::System::Object* parameters);
 
   constexpr ::StringW const& __cordl_internal_get_BindAddress() const;
@@ -404,10 +404,10 @@ public:
 
   constexpr void __cordl_internal_set_WorkerThread(::System::Threading::Thread* value);
 
-  /// @brief Method .ctor, addr 0x5ce874c, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cd036c, size 0xb0, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsAlive, addr 0x5ce6bb0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_IsAlive, addr 0x5cce7d0, size 0x14, virtual false, abstract: false, final false
   inline bool get_IsAlive();
 
 protected:
@@ -425,7 +425,7 @@ public:
   IgnoranceServer(IgnoranceServer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22559 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22475 };
 
   /// @brief Field BindAddress, offset: 0x10, size: 0x8, def value: None
   ::StringW ___BindAddress;

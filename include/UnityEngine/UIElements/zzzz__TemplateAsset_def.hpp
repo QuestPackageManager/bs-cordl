@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/TemplateAsset.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__VisualElementAsset_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(TemplateAsset)
@@ -51,7 +51,7 @@ namespace UnityEngine::UIElements {
 struct CORDL_TYPE TemplateAsset_AttributeOverride {
 public:
   // Declarations
-  /// @brief Method NamesPathMatchesElementNamesPath, addr 0x7181e80, size 0x328, virtual false, abstract: false, final false
+  /// @brief Method NamesPathMatchesElementNamesPath, addr 0x7169104, size 0x328, virtual false, abstract: false, final false
   inline bool NamesPathMatchesElementNamesPath(::System::Collections::Generic::IList_1<::StringW>* elementNamesPath);
 
   // Ctor Parameters []
@@ -193,14 +193,14 @@ public:
 
   static inline ::StringW getStaticF_UxmlInstanceTypeName();
 
-  /// @brief Method get_attributeOverrides, addr 0x7181e08, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_attributeOverrides, addr 0x716908c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityEngine::UIElements::TemplateAsset_AttributeOverride>* get_attributeOverrides();
 
   /// [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule" })]
-  /// @brief Method get_slotUsages, addr 0x7181e10, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_slotUsages, addr 0x7169094, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityEngine::UIElements::VisualTreeAsset_SlotUsageEntry>* get_slotUsages();
 
-  /// @brief Method get_templateAlias, addr 0x7181e00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_templateAlias, addr 0x7169084, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_templateAlias();
 
   static inline void setStaticF_UxmlInstanceTypeName(::StringW value);

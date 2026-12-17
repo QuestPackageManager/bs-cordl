@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/LowLevel/InputDeviceExecuteCommandDelegate.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
@@ -35,18 +35,18 @@ namespace UnityEngine::InputSystem::LowLevel {
 class CORDL_TYPE InputDeviceExecuteCommandDelegate : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x6a176d8, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x69fe950, size 0x90, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(::by_ref<::UnityEngine::InputSystem::LowLevel::InputDeviceCommand> command, ::System::AsyncCallback* callback, ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x6a17768, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x69fe9e0, size 0x24, virtual true, abstract: false, final false
   inline int64_t EndInvoke(::by_ref<::UnityEngine::InputSystem::LowLevel::InputDeviceCommand> command, ::System::IAsyncResult* result);
 
-  /// @brief Method Invoke, addr 0x6a176c4, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x69fe93c, size 0x14, virtual true, abstract: false, final false
   inline int64_t Invoke(::by_ref<::UnityEngine::InputSystem::LowLevel::InputDeviceCommand> command);
 
   static inline ::UnityEngine::InputSystem::LowLevel::InputDeviceExecuteCommandDelegate* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x6a17648, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69fe8c0, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -64,7 +64,7 @@ public:
   InputDeviceExecuteCommandDelegate(InputDeviceExecuteCommandDelegate const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10936 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10934 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/GameplayModifiers.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -103,7 +103,7 @@ public:
   static ::GlobalNamespace::GameplayModifiers_EnabledObstacleType const NoObstacles;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22018 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21934 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -158,7 +158,7 @@ public:
   static ::GlobalNamespace::GameplayModifiers_EnergyType const Battery;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22019 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21935 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -221,7 +221,7 @@ public:
   static ::GlobalNamespace::GameplayModifiers_SongSpeed const SuperFast;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22020 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21936 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -343,13 +343,13 @@ public:
   /// @brief Convert operator to "::LiteNetLib::Utils::INetImmutableSerializable_1<::GlobalNamespace::GameplayModifiers*>"
   constexpr operator ::LiteNetLib::Utils::INetImmutableSerializable_1<::GlobalNamespace::GameplayModifiers*>*() noexcept;
 
-  /// @brief Method AreBeatmapTransformValuesEqual, addr 0x3a35ffc, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method AreBeatmapTransformValuesEqual, addr 0x3a20a74, size 0x58, virtual false, abstract: false, final false
   inline bool AreBeatmapTransformValuesEqual(::GlobalNamespace::GameplayModifiers* other);
 
-  /// @brief Method AreValuesEqual, addr 0x3a360c0, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method AreValuesEqual, addr 0x3a20b38, size 0x108, virtual false, abstract: false, final false
   inline bool AreValuesEqual(::GlobalNamespace::GameplayModifiers* other);
 
-  /// @brief Method CopyWith, addr 0x3a359c4, size 0x334, virtual false, abstract: false, final false
+  /// @brief Method CopyWith, addr 0x3a2043c, size 0x334, virtual false, abstract: false, final false
   inline ::GlobalNamespace::GameplayModifiers* CopyWith(::System::Nullable_1<::GlobalNamespace::GameplayModifiers_EnergyType> energyType, ::System::Nullable_1<bool> noFailOn0Energy,
                                                         ::System::Nullable_1<bool> instaFail, ::System::Nullable_1<bool> failOnSaberClash,
                                                         ::System::Nullable_1<::GlobalNamespace::GameplayModifiers_EnabledObstacleType> enabledObstacleType, ::System::Nullable_1<bool> noBombs,
@@ -358,19 +358,19 @@ public:
                                                         ::System::Nullable_1<bool> ghostNotes, ::System::Nullable_1<bool> proMode, ::System::Nullable_1<bool> zenMode,
                                                         ::System::Nullable_1<bool> smallCubes);
 
-  /// @brief Method CreateFromSerializedData, addr 0x3a35ea8, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method CreateFromSerializedData, addr 0x3a20920, size 0xf8, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::GameplayModifiers* CreateFromSerializedData(::LiteNetLib::Utils::NetDataReader* reader);
 
-  /// @brief Method FromGameplayModifierMask, addr 0x3a35fa0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method FromGameplayModifierMask, addr 0x3a20a18, size 0x4, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::GameplayModifiers* FromGameplayModifierMask(::GlobalNamespace::GameplayModifierMask mask);
 
-  /// @brief Method GetBeatmapTransformHashCode, addr 0x3a36054, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method GetBeatmapTransformHashCode, addr 0x3a20acc, size 0x6c, virtual false, abstract: false, final false
   inline int32_t GetBeatmapTransformHashCode();
 
-  /// @brief Method IsWithoutModifiers, addr 0x3a35cf8, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method IsWithoutModifiers, addr 0x3a20770, size 0x88, virtual false, abstract: false, final false
   inline bool IsWithoutModifiers();
 
-  /// @brief Method LiteNetLib.Utils.INetImmutableSerializable<GameplayModifiers>.CreateFromSerializedData, addr 0x3a35e50, size 0x58, virtual true, abstract: false, final true
+  /// @brief Method LiteNetLib.Utils.INetImmutableSerializable<GameplayModifiers>.CreateFromSerializedData, addr 0x3a208c8, size 0x58, virtual true, abstract: false, final true
   inline ::GlobalNamespace::GameplayModifiers* LiteNetLib_Utils_INetImmutableSerializable_GameplayModifiers__CreateFromSerializedData(::LiteNetLib::Utils::NetDataReader* reader);
 
   static inline ::GlobalNamespace::GameplayModifiers* New_ctor();
@@ -380,7 +380,7 @@ public:
                                                                bool disappearingArrows, ::GlobalNamespace::GameplayModifiers_SongSpeed songSpeed, bool noArrows, bool ghostNotes, bool proMode,
                                                                bool zenMode, bool smallCubes);
 
-  /// @brief Method Serialize, addr 0x3a35d80, size 0xd0, virtual true, abstract: false, final true
+  /// @brief Method Serialize, addr 0x3a207f8, size 0xd0, virtual true, abstract: false, final true
   inline void Serialize(::LiteNetLib::Utils::NetDataWriter* writer);
 
   constexpr bool const& __cordl_internal_get__disappearingArrows() const;
@@ -473,71 +473,71 @@ public:
 
   constexpr void __cordl_internal_set__zenMode(bool value);
 
-  /// @brief Method .ctor, addr 0x3a359ac, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a20424, size 0x18, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x3a3587c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a202f4, size 0x60, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::GameplayModifiers_EnergyType energyType, bool noFailOn0Energy, bool instaFail, bool failOnSaberClash,
                     ::GlobalNamespace::GameplayModifiers_EnabledObstacleType enabledObstacleType, bool noBombs, bool fastNotes, bool strictAngles, bool disappearingArrows,
                     ::GlobalNamespace::GameplayModifiers_SongSpeed songSpeed, bool noArrows, bool ghostNotes, bool proMode, bool zenMode, bool smallCubes);
 
   static inline ::GlobalNamespace::GameplayModifiers* getStaticF_noModifiers();
 
-  /// @brief Method get_BeatmapTransformValues, addr 0x3a35fa4, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method get_BeatmapTransformValues, addr 0x3a20a1c, size 0x58, virtual false, abstract: false, final false
   inline ::System::ValueTuple_4<bool, ::GlobalNamespace::GameplayModifiers_EnabledObstacleType, bool, bool> get_BeatmapTransformValues();
 
-  /// @brief Method get_cutAngleTolerance, addr 0x3a35974, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_cutAngleTolerance, addr 0x3a203ec, size 0x20, virtual false, abstract: false, final false
   inline float_t get_cutAngleTolerance();
 
-  /// @brief Method get_disappearingArrows, addr 0x3a35914, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_disappearingArrows, addr 0x3a2038c, size 0x8, virtual false, abstract: false, final false
   inline bool get_disappearingArrows();
 
-  /// @brief Method get_enabledObstacleType, addr 0x3a358fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_enabledObstacleType, addr 0x3a20374, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::GameplayModifiers_EnabledObstacleType get_enabledObstacleType();
 
-  /// @brief Method get_energyType, addr 0x3a358dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_energyType, addr 0x3a20354, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::GameplayModifiers_EnergyType get_energyType();
 
-  /// @brief Method get_failOnSaberClash, addr 0x3a358f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_failOnSaberClash, addr 0x3a2036c, size 0x8, virtual false, abstract: false, final false
   inline bool get_failOnSaberClash();
 
-  /// @brief Method get_fastNotes, addr 0x3a35904, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_fastNotes, addr 0x3a2037c, size 0x8, virtual false, abstract: false, final false
   inline bool get_fastNotes();
 
-  /// @brief Method get_ghostNotes, addr 0x3a3591c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ghostNotes, addr 0x3a20394, size 0x8, virtual false, abstract: false, final false
   inline bool get_ghostNotes();
 
-  /// @brief Method get_instaFail, addr 0x3a358ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_instaFail, addr 0x3a20364, size 0x8, virtual false, abstract: false, final false
   inline bool get_instaFail();
 
-  /// @brief Method get_noArrows, addr 0x3a35934, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_noArrows, addr 0x3a203ac, size 0x8, virtual false, abstract: false, final false
   inline bool get_noArrows();
 
-  /// @brief Method get_noBombs, addr 0x3a35924, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_noBombs, addr 0x3a2039c, size 0x8, virtual false, abstract: false, final false
   inline bool get_noBombs();
 
-  /// @brief Method get_noFailOn0Energy, addr 0x3a358e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_noFailOn0Energy, addr 0x3a2035c, size 0x8, virtual false, abstract: false, final false
   inline bool get_noFailOn0Energy();
 
-  /// @brief Method get_notesUniformScale, addr 0x3a35994, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_notesUniformScale, addr 0x3a2040c, size 0x18, virtual false, abstract: false, final false
   inline float_t get_notesUniformScale();
 
-  /// @brief Method get_proMode, addr 0x3a3593c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_proMode, addr 0x3a203b4, size 0x8, virtual false, abstract: false, final false
   inline bool get_proMode();
 
-  /// @brief Method get_smallCubes, addr 0x3a3594c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_smallCubes, addr 0x3a203c4, size 0x8, virtual false, abstract: false, final false
   inline bool get_smallCubes();
 
-  /// @brief Method get_songSpeed, addr 0x3a3592c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_songSpeed, addr 0x3a203a4, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::GameplayModifiers_SongSpeed get_songSpeed();
 
-  /// @brief Method get_songSpeedMul, addr 0x3a35954, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_songSpeedMul, addr 0x3a203cc, size 0x20, virtual false, abstract: false, final false
   inline float_t get_songSpeedMul();
 
-  /// @brief Method get_strictAngles, addr 0x3a3590c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_strictAngles, addr 0x3a20384, size 0x8, virtual false, abstract: false, final false
   inline bool get_strictAngles();
 
-  /// @brief Method get_zenMode, addr 0x3a35944, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_zenMode, addr 0x3a203bc, size 0x8, virtual false, abstract: false, final false
   inline bool get_zenMode();
 
   /// @brief Convert to "::LiteNetLib::Utils::INetImmutableSerializable"
@@ -564,7 +564,7 @@ public:
   GameplayModifiers(GameplayModifiers const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22021 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21937 };
 
   /// [SerializeField]
   /// @brief Field _energyType, offset: 0x10, size: 0x4, def value: None

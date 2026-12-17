@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Tls/DtlsTransport.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DtlsTransport)
 namespace Org::BouncyCastle::Crypto::Tls {
@@ -39,21 +39,21 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::Tls::TlsCloseable"
   constexpr operator ::Org::BouncyCastle::Crypto::Tls::TlsCloseable*() noexcept;
 
-  /// @brief Method Close, addr 0x371b3d4, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method Close, addr 0x3705bec, size 0x20, virtual true, abstract: false, final false
   inline void Close();
 
-  /// @brief Method GetReceiveLimit, addr 0x371ac9c, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method GetReceiveLimit, addr 0x37054b4, size 0x20, virtual true, abstract: false, final false
   inline int32_t GetReceiveLimit();
 
-  /// @brief Method GetSendLimit, addr 0x371acbc, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method GetSendLimit, addr 0x37054d4, size 0x20, virtual true, abstract: false, final false
   inline int32_t GetSendLimit();
 
   static inline ::Org::BouncyCastle::Crypto::Tls::DtlsTransport* New_ctor(::Org::BouncyCastle::Crypto::Tls::DtlsRecordLayer* recordLayer);
 
-  /// @brief Method Receive, addr 0x371acdc, size 0x3a4, virtual true, abstract: false, final false
+  /// @brief Method Receive, addr 0x37054f4, size 0x3a4, virtual true, abstract: false, final false
   inline int32_t Receive(::ArrayW<uint8_t> buf, int32_t off, int32_t len, int32_t waitMillis);
 
-  /// @brief Method Send, addr 0x371b080, size 0x354, virtual true, abstract: false, final false
+  /// @brief Method Send, addr 0x3705898, size 0x354, virtual true, abstract: false, final false
   inline void Send(::ArrayW<uint8_t> buf, int32_t off, int32_t len);
 
   constexpr ::Org::BouncyCastle::Crypto::Tls::DtlsRecordLayer* const& __cordl_internal_get_mRecordLayer() const;
@@ -62,7 +62,7 @@ public:
 
   constexpr void __cordl_internal_set_mRecordLayer(::Org::BouncyCastle::Crypto::Tls::DtlsRecordLayer* value);
 
-  /// @brief Method .ctor, addr 0x371ac94, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x37054ac, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Crypto::Tls::DtlsRecordLayer* recordLayer);
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::Tls::DatagramTransport"

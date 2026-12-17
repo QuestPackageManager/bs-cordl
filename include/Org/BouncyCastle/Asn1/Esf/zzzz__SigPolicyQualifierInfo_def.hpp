@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/Esf/SigPolicyQualifierInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Encodable_def.hpp"
@@ -44,7 +44,7 @@ public:
   /// @brief Field sigQualifier, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_sigQualifier, put = __cordl_internal_set_sigQualifier)) ::Org::BouncyCastle::Asn1::Asn1Object* sigQualifier;
 
-  /// @brief Method GetInstance, addr 0x3628a78, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x3613290, size 0x184, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::Esf::SigPolicyQualifierInfo* GetInstance(::System::Object* obj);
 
   static inline ::Org::BouncyCastle::Asn1::Esf::SigPolicyQualifierInfo* New_ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
@@ -52,7 +52,7 @@ public:
   static inline ::Org::BouncyCastle::Asn1::Esf::SigPolicyQualifierInfo* New_ctor(::Org::BouncyCastle::Asn1::DerObjectIdentifier* sigPolicyQualifierId,
                                                                                  ::Org::BouncyCastle::Asn1::Asn1Encodable* sigQualifier);
 
-  /// @brief Method ToAsn1Object, addr 0x3629f50, size 0xf0, virtual true, abstract: false, final false
+  /// @brief Method ToAsn1Object, addr 0x3614768, size 0xf0, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ToAsn1Object();
 
   constexpr ::Org::BouncyCastle::Asn1::DerObjectIdentifier* const& __cordl_internal_get_sigPolicyQualifierId() const;
@@ -67,16 +67,16 @@ public:
 
   constexpr void __cordl_internal_set_sigQualifier(::Org::BouncyCastle::Asn1::Asn1Object* value);
 
-  /// @brief Method .ctor, addr 0x3629d14, size 0x1fc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x361452c, size 0x1fc, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method .ctor, addr 0x3629f10, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3614728, size 0x30, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::DerObjectIdentifier* sigPolicyQualifierId, ::Org::BouncyCastle::Asn1::Asn1Encodable* sigQualifier);
 
-  /// @brief Method get_SigPolicyQualifierId, addr 0x3629f40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SigPolicyQualifierId, addr 0x3614758, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::DerObjectIdentifier* get_SigPolicyQualifierId();
 
-  /// @brief Method get_SigQualifier, addr 0x3629f48, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SigQualifier, addr 0x3614760, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* get_SigQualifier();
 
 protected:

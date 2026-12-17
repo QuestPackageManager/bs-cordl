@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/AttributeUsageAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__AttributeTargets_def.hpp"
@@ -60,23 +60,23 @@ public:
 
   constexpr void __cordl_internal_set__inherited(bool value);
 
-  /// @brief Method .ctor, addr 0x6004004, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5feb270, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::System::AttributeTargets validOn);
 
   static inline ::System::AttributeUsageAttribute* getStaticF_Default();
 
-  /// @brief Method get_AllowMultiple, addr 0x6004014, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AllowMultiple, addr 0x5feb280, size 0x8, virtual false, abstract: false, final false
   inline bool get_AllowMultiple();
 
-  /// @brief Method get_Inherited, addr 0x6004024, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Inherited, addr 0x5feb290, size 0x8, virtual false, abstract: false, final false
   inline bool get_Inherited();
 
   static inline void setStaticF_Default(::System::AttributeUsageAttribute* value);
 
-  /// @brief Method set_AllowMultiple, addr 0x600401c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_AllowMultiple, addr 0x5feb288, size 0x8, virtual false, abstract: false, final false
   inline void set_AllowMultiple(bool value);
 
-  /// @brief Method set_Inherited, addr 0x600402c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Inherited, addr 0x5feb298, size 0x8, virtual false, abstract: false, final false
   inline void set_Inherited(bool value);
 
 protected:

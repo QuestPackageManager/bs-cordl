@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Bindings/NativePropertyAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Bindings/zzzz__NativeMethodAttribute_def.hpp"
 #include "UnityEngine/Bindings/zzzz__TargetType_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(NativePropertyAttribute)
 namespace UnityEngine::Bindings {
 struct TargetType;
@@ -43,17 +43,17 @@ public:
 
   constexpr void __cordl_internal_set__TargetType_k__BackingField(::UnityEngine::Bindings::TargetType value);
 
-  /// @brief Method .ctor, addr 0x7052e5c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x703a0e0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x7052e60, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x703a0e4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::StringW name);
 
-  /// @brief Method .ctor, addr 0x7052e64, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x703a0e8, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor(::StringW name, bool isFree, ::UnityEngine::Bindings::TargetType targetType);
 
   /// [CompilerGenerated]
-  /// @brief Method set_TargetType, addr 0x7052e54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_TargetType, addr 0x703a0d8, size 0x8, virtual false, abstract: false, final false
   inline void set_TargetType(::UnityEngine::Bindings::TargetType value);
 
 protected:
@@ -71,7 +71,7 @@ public:
   NativePropertyAttribute(NativePropertyAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23668 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23584 };
 
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]
   /// [CompilerGenerated]

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BoolCvar.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__Cvar_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(BoolCvar)
 // Forward declare root types
 namespace GlobalNamespace {
@@ -22,12 +22,12 @@ class CORDL_TYPE BoolCvar : public ::GlobalNamespace::Cvar_1<bool> {
 public:
   // Declarations
   /// [RuntimeInitializeOnLoadMethod((UnityEngine.RuntimeInitializeLoadType)4)]
-  /// @brief Method Init, addr 0x35d7cec, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x35c2504, size 0x6c, virtual false, abstract: false, final false
   static inline void Init();
 
   static inline ::GlobalNamespace::BoolCvar* New_ctor(::StringW name, bool initialValue);
 
-  /// @brief Method .ctor, addr 0x35d7d58, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35c2570, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor(::StringW name, bool initialValue);
 
 protected:
@@ -45,7 +45,7 @@ public:
   BoolCvar(BoolCvar const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21408 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21406 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

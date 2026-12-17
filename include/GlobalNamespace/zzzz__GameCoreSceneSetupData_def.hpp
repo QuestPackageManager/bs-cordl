@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/GameCoreSceneSetupData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__SceneSetupData_def.hpp"
@@ -21,7 +21,7 @@ public:
   // Declarations
   static inline ::GlobalNamespace::GameCoreSceneSetupData* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5d60d04, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d485c4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

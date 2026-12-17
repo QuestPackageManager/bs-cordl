@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlSchemaObjectTable.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -130,7 +130,7 @@ public:
   static ::System::Xml::Schema::XmlSchemaObjectTable_EnumeratorType const Values;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11771 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11769 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -153,7 +153,7 @@ namespace System::Xml::Schema {
 struct CORDL_TYPE XmlSchemaObjectTable_XmlSchemaObjectEntry {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x66976e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x667e960, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::XmlQualifiedName* name, ::System::Xml::Schema::XmlSchemaObject* value);
 
   // Ctor Parameters []
@@ -165,7 +165,7 @@ public:
   constexpr XmlSchemaObjectTable_XmlSchemaObjectEntry(::System::Xml::XmlQualifiedName* qname, ::System::Xml::Schema::XmlSchemaObject* xso) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11772 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11770 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -212,10 +212,10 @@ public:
   /// @brief Convert operator to "::System::Collections::IEnumerable"
   constexpr operator ::System::Collections::IEnumerable*() noexcept;
 
-  /// @brief Method CopyTo, addr 0x6697f30, size 0x120, virtual true, abstract: false, final true
+  /// @brief Method CopyTo, addr 0x667f1a8, size 0x120, virtual true, abstract: false, final true
   inline void CopyTo(::System::Array* array, int32_t arrayIndex);
 
-  /// @brief Method GetEnumerator, addr 0x6698050, size 0x68, virtual true, abstract: false, final true
+  /// @brief Method GetEnumerator, addr 0x667f2c8, size 0x68, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* GetEnumerator();
 
   static inline ::System::Xml::Schema::XmlSchemaObjectTable_ValuesCollection*
@@ -233,16 +233,16 @@ public:
 
   constexpr void __cordl_internal_set_size(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6697d28, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x667efa0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::List_1<::System::Xml::Schema::XmlSchemaObjectTable_XmlSchemaObjectEntry>* entries, int32_t size);
 
-  /// @brief Method get_Count, addr 0x6697dd8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_Count, addr 0x667f050, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_Count();
 
-  /// @brief Method get_IsSynchronized, addr 0x6697e88, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method get_IsSynchronized, addr 0x667f100, size 0xa8, virtual true, abstract: false, final true
   inline bool get_IsSynchronized();
 
-  /// @brief Method get_SyncRoot, addr 0x6697de0, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method get_SyncRoot, addr 0x667f058, size 0xa8, virtual true, abstract: false, final true
   inline ::System::Object* get_SyncRoot();
 
   /// @brief Convert to "::System::Collections::ICollection"
@@ -266,7 +266,7 @@ public:
   XmlSchemaObjectTable_ValuesCollection(XmlSchemaObjectTable_ValuesCollection const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11773 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11771 };
 
   /// @brief Field entries, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<::System::Xml::Schema::XmlSchemaObjectTable_XmlSchemaObjectEntry>* ___entries;
@@ -315,13 +315,13 @@ public:
   /// @brief Convert operator to "::System::Collections::IEnumerator"
   constexpr operator ::System::Collections::IEnumerator*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x6698264, size 0xa4, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x667f4dc, size 0xa4, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   static inline ::System::Xml::Schema::XmlSchemaObjectTable_XSOEnumerator* New_ctor(::System::Collections::Generic::List_1<::System::Xml::Schema::XmlSchemaObjectTable_XmlSchemaObjectEntry>* entries,
                                                                                     int32_t size, ::System::Xml::Schema::XmlSchemaObjectTable_EnumeratorType enumType);
 
-  /// @brief Method Reset, addr 0x6698308, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method Reset, addr 0x667f580, size 0x10, virtual true, abstract: false, final true
   inline void Reset();
 
   constexpr int32_t const& __cordl_internal_get_currentIndex() const;
@@ -360,11 +360,11 @@ public:
 
   constexpr void __cordl_internal_set_size(int32_t value);
 
-  /// @brief Method .ctor, addr 0x66980b8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x667f330, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::List_1<::System::Xml::Schema::XmlSchemaObjectTable_XmlSchemaObjectEntry>* entries, int32_t size,
                     ::System::Xml::Schema::XmlSchemaObjectTable_EnumeratorType enumType);
 
-  /// @brief Method get_Current, addr 0x66980cc, size 0x198, virtual true, abstract: false, final true
+  /// @brief Method get_Current, addr 0x667f344, size 0x198, virtual true, abstract: false, final true
   inline ::System::Object* get_Current();
 
   /// @brief Convert to "::System::Collections::IEnumerator"
@@ -385,7 +385,7 @@ public:
   XmlSchemaObjectTable_XSOEnumerator(XmlSchemaObjectTable_XSOEnumerator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11774 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11772 };
 
   /// @brief Field entries, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<::System::Xml::Schema::XmlSchemaObjectTable_XmlSchemaObjectEntry>* ___entries;
@@ -446,17 +446,17 @@ public:
   New_ctor(::System::Collections::Generic::List_1<::System::Xml::Schema::XmlSchemaObjectTable_XmlSchemaObjectEntry>* entries, int32_t size,
            ::System::Xml::Schema::XmlSchemaObjectTable_EnumeratorType enumType);
 
-  /// @brief Method .ctor, addr 0x6697dc4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x667f03c, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::List_1<::System::Xml::Schema::XmlSchemaObjectTable_XmlSchemaObjectEntry>* entries, int32_t size,
                     ::System::Xml::Schema::XmlSchemaObjectTable_EnumeratorType enumType);
 
-  /// @brief Method get_Entry, addr 0x6698318, size 0x124, virtual true, abstract: false, final true
+  /// @brief Method get_Entry, addr 0x667f590, size 0x124, virtual true, abstract: false, final true
   inline ::System::Collections::DictionaryEntry get_Entry();
 
-  /// @brief Method get_Key, addr 0x669843c, size 0x120, virtual true, abstract: false, final true
+  /// @brief Method get_Key, addr 0x667f6b4, size 0x120, virtual true, abstract: false, final true
   inline ::System::Object* get_Key();
 
-  /// @brief Method get_Value, addr 0x669855c, size 0x120, virtual true, abstract: false, final true
+  /// @brief Method get_Value, addr 0x667f7d4, size 0x120, virtual true, abstract: false, final true
   inline ::System::Object* get_Value();
 
   /// @brief Convert to "::System::Collections::IDictionaryEnumerator"
@@ -480,7 +480,7 @@ public:
   XmlSchemaObjectTable_XSODictionaryEnumerator(XmlSchemaObjectTable_XSODictionaryEnumerator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11775 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11773 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -520,30 +520,30 @@ public:
   __declspec(property(get = __cordl_internal_get_table,
                       put = __cordl_internal_set_table)) ::System::Collections::Generic::Dictionary_2<::System::Xml::XmlQualifiedName*, ::System::Xml::Schema::XmlSchemaObject*>* table;
 
-  /// @brief Method Add, addr 0x66975ec, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x667e864, size 0xfc, virtual false, abstract: false, final false
   inline void Add(::System::Xml::XmlQualifiedName* name, ::System::Xml::Schema::XmlSchemaObject* value);
 
-  /// @brief Method Clear, addr 0x66979cc, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method Clear, addr 0x667ec44, size 0xa0, virtual false, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method Contains, addr 0x6697bac, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Contains, addr 0x667ee24, size 0x7c, virtual false, abstract: false, final false
   inline bool Contains(::System::Xml::XmlQualifiedName* name);
 
-  /// @brief Method FindIndexByValue, addr 0x6697810, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method FindIndexByValue, addr 0x667ea88, size 0xa8, virtual false, abstract: false, final false
   inline int32_t FindIndexByValue(::System::Xml::Schema::XmlSchemaObject* xso);
 
-  /// @brief Method GetEnumerator, addr 0x6697d34, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method GetEnumerator, addr 0x667efac, size 0x90, virtual false, abstract: false, final false
   inline ::System::Collections::IDictionaryEnumerator* GetEnumerator();
 
-  /// @brief Method Insert, addr 0x66976f0, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method Insert, addr 0x667e968, size 0x120, virtual false, abstract: false, final false
   inline void Insert(::System::Xml::XmlQualifiedName* name, ::System::Xml::Schema::XmlSchemaObject* value);
 
   static inline ::System::Xml::Schema::XmlSchemaObjectTable* New_ctor();
 
-  /// @brief Method Remove, addr 0x6697a6c, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method Remove, addr 0x667ece4, size 0xe8, virtual false, abstract: false, final false
   inline void Remove(::System::Xml::XmlQualifiedName* name);
 
-  /// @brief Method Replace, addr 0x66978b8, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method Replace, addr 0x667eb30, size 0x114, virtual false, abstract: false, final false
   inline void Replace(::System::Xml::XmlQualifiedName* name, ::System::Xml::Schema::XmlSchemaObject* value);
 
   constexpr ::System::Collections::Generic::List_1<::System::Xml::Schema::XmlSchemaObjectTable_XmlSchemaObjectEntry>* const& __cordl_internal_get_entries() const;
@@ -558,16 +558,16 @@ public:
 
   constexpr void __cordl_internal_set_table(::System::Collections::Generic::Dictionary_2<::System::Xml::XmlQualifiedName*, ::System::Xml::Schema::XmlSchemaObject*>* value);
 
-  /// @brief Method .ctor, addr 0x669750c, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x667e784, size 0xe0, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Count, addr 0x6697b54, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method get_Count, addr 0x667edcc, size 0x58, virtual false, abstract: false, final false
   inline int32_t get_Count();
 
-  /// @brief Method get_Item, addr 0x6697c28, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x667eea0, size 0x7c, virtual false, abstract: false, final false
   inline ::System::Xml::Schema::XmlSchemaObject* get_Item(::System::Xml::XmlQualifiedName* name);
 
-  /// @brief Method get_Values, addr 0x6697ca4, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method get_Values, addr 0x667ef1c, size 0x84, virtual false, abstract: false, final false
   inline ::System::Collections::ICollection* get_Values();
 
 protected:
@@ -585,7 +585,7 @@ public:
   XmlSchemaObjectTable(XmlSchemaObjectTable const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11776 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11774 };
 
   /// @brief Field table, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::Dictionary_2<::System::Xml::XmlQualifiedName*, ::System::Xml::Schema::XmlSchemaObject*>* ___table;

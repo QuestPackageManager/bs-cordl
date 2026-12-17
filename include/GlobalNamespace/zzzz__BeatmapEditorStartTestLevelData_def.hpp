@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatmapEditorStartTestLevelData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__VRControllersRecorder_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -144,10 +144,10 @@ public:
   // Declarations
   __declspec(property(get = get_playmodeOptions)) ::GlobalNamespace::PlaymodeOptions playmodeOptions;
 
-  /// @brief Method CreatePlaybackSettings, addr 0x5d6222c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method CreatePlaybackSettings, addr 0x5d49aec, size 0x8c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::RecordingPlaybackSettings* CreatePlaybackSettings();
 
-  /// @brief Method get_playmodeOptions, addr 0x5d6220c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_playmodeOptions, addr 0x5d49acc, size 0x20, virtual false, abstract: false, final false
   inline ::GlobalNamespace::PlaymodeOptions get_playmodeOptions();
 
   // Ctor Parameters []

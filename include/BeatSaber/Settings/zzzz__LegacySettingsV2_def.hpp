@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Settings/LegacySettingsV2.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Unity/Mathematics/zzzz__float3_def.hpp"
 #include "Unity/Mathematics/zzzz__int2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -253,7 +253,7 @@ public:
 
   constexpr void __cordl_internal_set_smoothCameraSettings(::BeatSaber::Settings::LegacySettingsV2_SmoothCameraSettings* value);
 
-  /// @brief Method .ctor, addr 0x3575fe4, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35607fc, size 0x1c4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -271,7 +271,7 @@ public:
   LegacySettingsV2_MainSettings(LegacySettingsV2_MainSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22961 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22877 };
 
   /// @brief Field audioSettings, offset: 0x10, size: 0x8, def value: None
   ::BeatSaber::Settings::LegacySettingsV2_AudioSettings* ___audioSettings;
@@ -379,7 +379,7 @@ public:
 
   constexpr void __cordl_internal_set_volume(float_t value);
 
-  /// @brief Method .ctor, addr 0x3576220, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3560a38, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -397,7 +397,7 @@ public:
   LegacySettingsV2_AudioSettings(LegacySettingsV2_AudioSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22962 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22878 };
 
   /// @brief Field volume, offset: 0x10, size: 0x4, def value: None
   float_t ___volume;
@@ -497,7 +497,7 @@ public:
 
   constexpr void __cordl_internal_set_thirdPersonPosition(::Unity::Mathematics::float3 value);
 
-  /// @brief Method .ctor, addr 0x3576230, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3560a48, size 0x84, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -515,7 +515,7 @@ public:
   LegacySettingsV2_SmoothCameraSettings(LegacySettingsV2_SmoothCameraSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22963 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22879 };
 
   /// @brief Field enabled, offset: 0x10, size: 0x1, def value: None
   bool ___enabled;
@@ -585,7 +585,7 @@ public:
 
   constexpr void __cordl_internal_set_rotationOffset(::Unity::Mathematics::float3 value);
 
-  /// @brief Method .ctor, addr 0x35762b4, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3560acc, size 0x70, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -603,7 +603,7 @@ public:
   LegacySettingsV2_ControllerSettings(LegacySettingsV2_ControllerSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22964 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22880 };
 
   /// @brief Field positionOffset, offset: 0x10, size: 0xc, def value: None
   ::Unity::Mathematics::float3 ___positionOffset;
@@ -648,7 +648,7 @@ public:
 
   constexpr void __cordl_internal_set_useCustomServerEnvironment(bool value);
 
-  /// @brief Method .ctor, addr 0x3576324, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3560b3c, size 0x18, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -666,7 +666,7 @@ public:
   LegacySettingsV2_CustomServerSettings(LegacySettingsV2_CustomServerSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22965 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22881 };
 
   /// @brief Field useCustomServerEnvironment, offset: 0x10, size: 0x1, def value: None
   bool ___useCustomServerEnvironment;
@@ -721,7 +721,7 @@ public:
 
   constexpr void __cordl_internal_set_enableMemoryTracker(bool value);
 
-  /// @brief Method .ctor, addr 0x357633c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3560b54, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -739,7 +739,7 @@ public:
   LegacySettingsV2_DebugSettings(LegacySettingsV2_DebugSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22966 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22882 };
 
   /// @brief Field enableFpsCounter, offset: 0x10, size: 0x1, def value: None
   bool ___enableFpsCounter;
@@ -801,7 +801,7 @@ public:
   static ::BeatSaber::Settings::LegacySettingsV2_WindowMode const Windowed;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22968 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22884 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -864,7 +864,7 @@ public:
 
   constexpr void __cordl_internal_set_windowResolution(::Unity::Mathematics::int2 value);
 
-  /// @brief Method .ctor, addr 0x35761a8, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35609c0, size 0x78, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -882,7 +882,7 @@ public:
   LegacySettingsV2_GraphicSettings(LegacySettingsV2_GraphicSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22967 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22883 };
 
   /// @brief Field performancePresetKey, offset: 0x10, size: 0x8, def value: None
   ::StringW ___performancePresetKey;
@@ -949,7 +949,7 @@ public:
   static ::BeatSaber::Settings::LegacySettingsV2_BloomPrepassTextureEffectPreset const HDWithoutToneMapping;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22969 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22885 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1016,7 +1016,7 @@ public:
   static ::BeatSaber::Settings::LegacySettingsV2_FoveatedRenderingLevel const Off;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22970 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22886 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1075,7 +1075,7 @@ public:
   static ::BeatSaber::Settings::LegacySettingsV2_MainEffectPreset const PyramidForBaking;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22971 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22887 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1138,7 +1138,7 @@ public:
   static ::BeatSaber::Settings::LegacySettingsV2_MirrorQualityPreset const RenderedLQ;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22972 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22888 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1201,7 +1201,7 @@ public:
   static ::BeatSaber::Settings::LegacySettingsV2_ObstaclesQuality const TexturedObstacle;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22973 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22889 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1268,7 +1268,7 @@ public:
   static ::BeatSaber::Settings::LegacySettingsV2_ProcessorPerformanceLevel const Unknown;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22974 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22890 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -1457,7 +1457,7 @@ public:
 
   constexpr void __cordl_internal_set_vrResolutionScale(float_t value);
 
-  /// @brief Method .ctor, addr 0x3576340, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3560b58, size 0x84, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1475,7 +1475,7 @@ public:
   LegacySettingsV2_PerformancePreset(LegacySettingsV2_PerformancePreset const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22975 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22891 };
 
   /// [Nullable(1)]
   /// @brief Field presetNameLocalizationTag, offset: 0x10, size: 0x8, def value: None
@@ -1617,7 +1617,7 @@ public:
   /// @brief Field mainSettings, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_mainSettings, put = __cordl_internal_set_mainSettings)) ::BeatSaber::Settings::LegacySettingsV2_MainSettings* mainSettings;
 
-  /// @brief Method ApplyTo, addr 0x3575c24, size 0x33c, virtual false, abstract: false, final false
+  /// @brief Method ApplyTo, addr 0x356043c, size 0x33c, virtual false, abstract: false, final false
   inline void ApplyTo(::by_ref<::BeatSaber::Settings::Settings> settings);
 
   static inline ::BeatSaber::Settings::LegacySettingsV2* New_ctor();
@@ -1634,7 +1634,7 @@ public:
 
   constexpr void __cordl_internal_set_mainSettings(::BeatSaber::Settings::LegacySettingsV2_MainSettings* value);
 
-  /// @brief Method .ctor, addr 0x3575f60, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3560778, size 0x84, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -1652,7 +1652,7 @@ public:
   LegacySettingsV2(LegacySettingsV2 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22976 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22892 };
 
   /// [Nullable(1)]
   /// @brief Field mainSettings, offset: 0x10, size: 0x8, def value: None

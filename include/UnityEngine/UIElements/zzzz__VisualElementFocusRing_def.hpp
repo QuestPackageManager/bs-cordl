@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/VisualElementFocusRing.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -157,7 +157,7 @@ public:
 
   constexpr void __cordl_internal_set_m_ScopeNavigationOrder(::System::Collections::Generic::List_1<::UnityEngine::UIElements::VisualElementFocusRing_FocusRingRecord*>* value);
 
-  /// @brief Method .ctor, addr 0x7194c7c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x717bf00, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -232,46 +232,46 @@ public:
   /// @brief Convert operator to "::UnityEngine::UIElements::IFocusRing"
   constexpr operator ::UnityEngine::UIElements::IFocusRing*() noexcept;
 
-  /// @brief Method BuildRingForScopeRecursive, addr 0x7194758, size 0x2bc, virtual false, abstract: false, final false
+  /// @brief Method BuildRingForScopeRecursive, addr 0x717b9dc, size 0x2bc, virtual false, abstract: false, final false
   inline void BuildRingForScopeRecursive(::UnityEngine::UIElements::VisualElement* ve, ::by_ref<int32_t> scopeIndex,
                                          ::System::Collections::Generic::List_1<::UnityEngine::UIElements::VisualElementFocusRing_FocusRingRecord*>* scopeList);
 
-  /// @brief Method DoUpdate, addr 0x7194664, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method DoUpdate, addr 0x717b8e8, size 0xf4, virtual false, abstract: false, final false
   inline void DoUpdate();
 
-  /// @brief Method FocusRingAutoIndexSort, addr 0x71942a8, size 0x2c8, virtual false, abstract: false, final false
+  /// @brief Method FocusRingAutoIndexSort, addr 0x717b52c, size 0x2c8, virtual false, abstract: false, final false
   inline int32_t FocusRingAutoIndexSort(::UnityEngine::UIElements::VisualElementFocusRing_FocusRingRecord* a, ::UnityEngine::UIElements::VisualElementFocusRing_FocusRingRecord* b);
 
-  /// @brief Method FocusRingSort, addr 0x7194570, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method FocusRingSort, addr 0x717b7f4, size 0xf4, virtual false, abstract: false, final false
   inline int32_t FocusRingSort(::UnityEngine::UIElements::VisualElementFocusRing_FocusRingRecord* a, ::UnityEngine::UIElements::VisualElementFocusRing_FocusRingRecord* b);
 
-  /// @brief Method GetFocusChangeDirection, addr 0x7194d34, size 0x378, virtual true, abstract: false, final true
+  /// @brief Method GetFocusChangeDirection, addr 0x717bfb8, size 0x378, virtual true, abstract: false, final true
   inline ::UnityEngine::UIElements::FocusChangeDirection* GetFocusChangeDirection(::UnityEngine::UIElements::Focusable* currentFocusable, ::UnityEngine::UIElements::EventBase* e);
 
-  /// @brief Method GetFocusableInternalIndex, addr 0x7194c80, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method GetFocusableInternalIndex, addr 0x717bf04, size 0xb4, virtual false, abstract: false, final false
   inline int32_t GetFocusableInternalIndex(::UnityEngine::UIElements::Focusable* f);
 
-  /// @brief Method GetNextElementDepthFirst, addr 0x71956e0, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method GetNextElementDepthFirst, addr 0x717c964, size 0x58, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::VisualElement* GetNextElementDepthFirst(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method GetNextFocusable, addr 0x71950ac, size 0x180, virtual true, abstract: false, final true
+  /// @brief Method GetNextFocusable, addr 0x717c330, size 0x180, virtual true, abstract: false, final true
   inline ::UnityEngine::UIElements::Focusable* GetNextFocusable(::UnityEngine::UIElements::Focusable* currentFocusable, ::UnityEngine::UIElements::FocusChangeDirection* direction);
 
-  /// @brief Method GetNextFocusableInSequence, addr 0x719522c, size 0x3b4, virtual false, abstract: false, final false
+  /// @brief Method GetNextFocusableInSequence, addr 0x717c4b0, size 0x3b4, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::Focusable* GetNextFocusableInSequence(::UnityEngine::UIElements::Focusable* currentFocusable, ::UnityEngine::UIElements::FocusChangeDirection* direction);
 
-  /// @brief Method GetNextFocusableInTree, addr 0x71955e0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method GetNextFocusableInTree, addr 0x717c864, size 0x80, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::VisualElement* GetNextFocusableInTree(::UnityEngine::UIElements::VisualElement* currentFocusable);
 
-  /// @brief Method GetPreviousElementDepthFirst, addr 0x7195738, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method GetPreviousElementDepthFirst, addr 0x717c9bc, size 0x98, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::VisualElement* GetPreviousElementDepthFirst(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method GetPreviousFocusableInTree, addr 0x7195660, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method GetPreviousFocusableInTree, addr 0x717c8e4, size 0x80, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::VisualElement* GetPreviousFocusableInTree(::UnityEngine::UIElements::VisualElement* currentFocusable);
 
   static inline ::UnityEngine::UIElements::VisualElementFocusRing* New_ctor(::UnityEngine::UIElements::VisualElement* root, ::UnityEngine::UIElements::VisualElementFocusRing_DefaultFocusOrder dfo);
 
-  /// @brief Method SortAndFlattenScopeLists, addr 0x7194a14, size 0x268, virtual false, abstract: false, final false
+  /// @brief Method SortAndFlattenScopeLists, addr 0x717bc98, size 0x268, virtual false, abstract: false, final false
   inline void SortAndFlattenScopeLists(::System::Collections::Generic::List_1<::UnityEngine::UIElements::VisualElementFocusRing_FocusRingRecord*>* rootScopeList);
 
   constexpr ::UnityEngine::UIElements::VisualElementFocusRing_DefaultFocusOrder const& __cordl_internal_get__defaultFocusOrder_k__BackingField() const;
@@ -292,21 +292,21 @@ public:
 
   constexpr void __cordl_internal_set_root(::UnityEngine::UIElements::VisualElement* value);
 
-  /// @brief Method .ctor, addr 0x71941ec, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x717b470, size 0x8c, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::VisualElement* root, ::UnityEngine::UIElements::VisualElementFocusRing_DefaultFocusOrder dfo);
 
   /// [CompilerGenerated]
-  /// @brief Method get_defaultFocusOrder, addr 0x7194298, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_defaultFocusOrder, addr 0x717b51c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::VisualElementFocusRing_DefaultFocusOrder get_defaultFocusOrder();
 
-  /// @brief Method get_focusController, addr 0x7194278, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_focusController, addr 0x717b4fc, size 0x20, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::FocusController* get_focusController();
 
   /// @brief Convert to "::UnityEngine::UIElements::IFocusRing"
   constexpr ::UnityEngine::UIElements::IFocusRing* i___UnityEngine__UIElements__IFocusRing() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_defaultFocusOrder, addr 0x71942a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_defaultFocusOrder, addr 0x717b524, size 0x8, virtual false, abstract: false, final false
   inline void set_defaultFocusOrder(::UnityEngine::UIElements::VisualElementFocusRing_DefaultFocusOrder value);
 
 protected:

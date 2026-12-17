@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Internal_SubsystemDescriptors.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -23,7 +23,7 @@ class CORDL_TYPE Internal_SubsystemDescriptors : public ::System::Object {
 public:
   // Declarations
   /// [RequiredByNativeCode]
-  /// @brief Method Internal_AddDescriptor, addr 0x70550a4, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method Internal_AddDescriptor, addr 0x703c328, size 0x58, virtual false, abstract: false, final false
   static inline void Internal_AddDescriptor(::UnityEngine::SubsystemDescriptor* descriptor);
 
 protected:
@@ -41,7 +41,7 @@ public:
   Internal_SubsystemDescriptors(Internal_SubsystemDescriptors const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23410 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23326 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

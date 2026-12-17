@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ArrayExtension.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -26,7 +26,7 @@ public:
   // Declarations
   /// [NullableContext(1)]
   /// [Extension]
-  /// @brief Method IsValidIndex, addr 0x35ba530, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method IsValidIndex, addr 0x35a4d48, size 0x2c, virtual false, abstract: false, final false
   static inline bool IsValidIndex(::System::Array* array, int32_t index);
 
 protected:
@@ -44,7 +44,7 @@ public:
   ArrayExtension(ArrayExtension const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21268 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21266 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

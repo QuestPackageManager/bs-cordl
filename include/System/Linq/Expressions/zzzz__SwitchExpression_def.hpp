@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/SwitchExpression.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/zzzz__Expression_def.hpp"
@@ -80,19 +80,19 @@ public:
   constexpr void __cordl_internal_set__SwitchValue_k__BackingField(::System::Linq::Expressions::Expression* value);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Cases, addr 0x63e26f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Cases, addr 0x63c9968, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::ObjectModel::ReadOnlyCollection_1<::System::Linq::Expressions::SwitchCase*>* get_Cases();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Comparison, addr 0x63e2700, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Comparison, addr 0x63c9978, size 0x8, virtual false, abstract: false, final false
   inline ::System::Reflection::MethodInfo* get_Comparison();
 
   /// [CompilerGenerated]
-  /// @brief Method get_DefaultBody, addr 0x63e26f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_DefaultBody, addr 0x63c9970, size 0x8, virtual false, abstract: false, final false
   inline ::System::Linq::Expressions::Expression* get_DefaultBody();
 
   /// [CompilerGenerated]
-  /// @brief Method get_SwitchValue, addr 0x63e26e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SwitchValue, addr 0x63c9960, size 0x8, virtual false, abstract: false, final false
   inline ::System::Linq::Expressions::Expression* get_SwitchValue();
 
 protected:
@@ -110,7 +110,7 @@ public:
   SwitchExpression(SwitchExpression const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16791 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16789 };
 
   /// [CompilerGenerated]
   /// @brief Field <SwitchValue>k__BackingField, offset: 0x10, size: 0x8, def value: None

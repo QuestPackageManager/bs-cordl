@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/NfaContentValidator.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Schema/zzzz__BitSet_def.hpp"
 #include "System/Xml/Schema/zzzz__ContentValidator_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(NfaContentValidator)
 namespace System::Collections {
@@ -64,23 +64,23 @@ public:
   /// @brief Field symbols, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_symbols, put = __cordl_internal_set_symbols)) ::System::Xml::Schema::SymbolsDictionary* symbols;
 
-  /// @brief Method CompleteValidation, addr 0x661f348, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method CompleteValidation, addr 0x66065c0, size 0x44, virtual true, abstract: false, final false
   inline bool CompleteValidation(::System::Xml::Schema::ValidationState* context);
 
-  /// @brief Method ExpectedElements, addr 0x661f38c, size 0x1ec, virtual true, abstract: false, final false
+  /// @brief Method ExpectedElements, addr 0x6606604, size 0x1ec, virtual true, abstract: false, final false
   inline ::System::Collections::ArrayList* ExpectedElements(::System::Xml::Schema::ValidationState* context, bool isRequiredOnly);
 
-  /// @brief Method ExpectedParticles, addr 0x661f578, size 0x188, virtual true, abstract: false, final false
+  /// @brief Method ExpectedParticles, addr 0x66067f0, size 0x188, virtual true, abstract: false, final false
   inline ::System::Collections::ArrayList* ExpectedParticles(::System::Xml::Schema::ValidationState* context, bool isRequiredOnly, ::System::Xml::Schema::XmlSchemaSet* schemaSet);
 
-  /// @brief Method InitValidation, addr 0x661f0dc, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method InitValidation, addr 0x6606354, size 0xc0, virtual true, abstract: false, final false
   inline void InitValidation(::System::Xml::Schema::ValidationState* context);
 
   static inline ::System::Xml::Schema::NfaContentValidator* New_ctor(::System::Xml::Schema::BitSet* firstpos, ::ArrayW<::System::Xml::Schema::BitSet*> followpos,
                                                                      ::System::Xml::Schema::SymbolsDictionary* symbols, ::System::Xml::Schema::Positions* positions, int32_t endMarkerPos,
                                                                      ::System::Xml::Schema::XmlSchemaContentType contentType, bool isOpen, bool isEmptiable);
 
-  /// @brief Method ValidateElement, addr 0x661f19c, size 0x1ac, virtual true, abstract: false, final false
+  /// @brief Method ValidateElement, addr 0x6606414, size 0x1ac, virtual true, abstract: false, final false
   inline ::System::Object* ValidateElement(::System::Xml::XmlQualifiedName* name, ::System::Xml::Schema::ValidationState* context, ::by_ref<int32_t> errorCode);
 
   constexpr int32_t const& __cordl_internal_get_endMarkerPos() const;
@@ -113,7 +113,7 @@ public:
 
   constexpr void __cordl_internal_set_symbols(::System::Xml::Schema::SymbolsDictionary* value);
 
-  /// @brief Method .ctor, addr 0x661f028, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x66062a0, size 0xb4, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::Schema::BitSet* firstpos, ::ArrayW<::System::Xml::Schema::BitSet*> followpos, ::System::Xml::Schema::SymbolsDictionary* symbols,
                     ::System::Xml::Schema::Positions* positions, int32_t endMarkerPos, ::System::Xml::Schema::XmlSchemaContentType contentType, bool isOpen, bool isEmptiable);
 
@@ -132,7 +132,7 @@ public:
   NfaContentValidator(NfaContentValidator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11575 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11573 };
 
   /// @brief Field firstpos, offset: 0x18, size: 0x8, def value: None
   ::System::Xml::Schema::BitSet* ___firstpos;

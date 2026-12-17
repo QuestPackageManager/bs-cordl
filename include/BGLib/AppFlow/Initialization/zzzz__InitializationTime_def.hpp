@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "BGLib/AppFlow/Initialization/InitializationTime.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "System/zzzz__TimeSpan_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(InitializationTime)
 namespace BGLib::AppFlow::Initialization {
@@ -54,13 +54,13 @@ public:
 
   static inline ::BGLib::AppFlow::Initialization::InitializationTime___c* New_ctor();
 
-  /// @brief Method <ToString>b__18_0, addr 0x35b9f0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method <ToString>b__18_0, addr 0x35a4724, size 0x8, virtual false, abstract: false, final false
   inline ::StringW _ToString_b__18_0(/* [TupleElementNames(new[] { "header", "duration" })] */ ::System::ValueTuple_2<::StringW, ::System::Nullable_1<::System::TimeSpan>> tuple);
 
-  /// @brief Method <ToString>b__18_1, addr 0x35b9f14, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method <ToString>b__18_1, addr 0x35a472c, size 0x198, virtual false, abstract: false, final false
   inline ::StringW _ToString_b__18_1(/* [TupleElementNames(new[] { "header", "duration" })] */ ::System::ValueTuple_2<::StringW, ::System::Nullable_1<::System::TimeSpan>> tuple);
 
-  /// @brief Method .ctor, addr 0x35b9f08, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35a4720, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::BGLib::AppFlow::Initialization::InitializationTime___c* getStaticF___9();
@@ -90,7 +90,7 @@ public:
   InitializationTime___c(InitializationTime___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22347 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22263 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -134,39 +134,39 @@ public:
   /// @brief Field asyncLoadersDuration, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_asyncLoadersDuration, put = __cordl_internal_set_asyncLoadersDuration)) ::System::TimeSpan asyncLoadersDuration;
 
-  /// @brief Method GetElapsedTime, addr 0x35b9d84, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method GetElapsedTime, addr 0x35a459c, size 0xa0, virtual false, abstract: false, final false
   static inline ::System::TimeSpan GetElapsedTime(int64_t startingTimestamp, int64_t endingTimestamp);
 
-  /// @brief Method InitializeWithEditorTimestamp, addr 0x35b90f4, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method InitializeWithEditorTimestamp, addr 0x35a390c, size 0xc4, virtual false, abstract: false, final false
   static inline void InitializeWithEditorTimestamp();
 
   /// [Conditional("LOG_EACH_EVENT")]
-  /// @brief Method LogEventName, addr 0x35b9e24, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method LogEventName, addr 0x35a463c, size 0x4, virtual false, abstract: false, final false
   static inline void LogEventName(::StringW eventName);
 
   /// [Conditional("BG_VERBOSE_LOGGING")]
-  /// @brief Method LogVerbose, addr 0x35b9e28, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method LogVerbose, addr 0x35a4640, size 0x8c, virtual false, abstract: false, final false
   static inline void LogVerbose(::StringW log);
 
   static inline ::BGLib::AppFlow::Initialization::InitializationTime* New_ctor();
 
-  /// @brief Method ReportGameInitializationStarted, addr 0x35ae94c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method ReportGameInitializationStarted, addr 0x3599164, size 0x5c, virtual false, abstract: false, final false
   inline void ReportGameInitializationStarted();
 
-  /// @brief Method ReportInitializationEnded, addr 0x35aebbc, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method ReportInitializationEnded, addr 0x35993d4, size 0x5c, virtual false, abstract: false, final false
   inline void ReportInitializationEnded();
 
-  /// @brief Method ReportPreloadEnded, addr 0x35aea54, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method ReportPreloadEnded, addr 0x359926c, size 0x5c, virtual false, abstract: false, final false
   inline void ReportPreloadEnded();
 
-  /// @brief Method ReportSceneContextEnded, addr 0x35aeb60, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method ReportSceneContextEnded, addr 0x3599378, size 0x5c, virtual false, abstract: false, final false
   inline void ReportSceneContextEnded();
 
   /// [RuntimeInitializeOnLoadMethod((UnityEngine.RuntimeInitializeLoadType)3)]
-  /// @brief Method RunBeforeInitialization, addr 0x35b9230, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method RunBeforeInitialization, addr 0x35a3a48, size 0x134, virtual false, abstract: false, final false
   static inline void RunBeforeInitialization();
 
-  /// @brief Method ToString, addr 0x35b9364, size 0xa20, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x35a3b7c, size 0xa20, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr int64_t const& __cordl_internal_get__endInitializationTimeStamp() const;
@@ -217,19 +217,19 @@ public:
 
   constexpr void __cordl_internal_set_asyncLoadersDuration(::System::TimeSpan value);
 
-  /// @brief Method .ctor, addr 0x35b91b8, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35a39d0, size 0x78, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::BGLib::AppFlow::Initialization::InitializationTime* getStaticF__Current_k__BackingField();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Current, addr 0x35b9058, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_Current, addr 0x35a3870, size 0x4c, virtual false, abstract: false, final false
   static inline ::BGLib::AppFlow::Initialization::InitializationTime* get_Current();
 
   static inline void setStaticF__Current_k__BackingField(::BGLib::AppFlow::Initialization::InitializationTime* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Current, addr 0x35b90a4, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method set_Current, addr 0x35a38bc, size 0x50, virtual false, abstract: false, final false
   static inline void set_Current(::BGLib::AppFlow::Initialization::InitializationTime* value);
 
 protected:
@@ -247,7 +247,7 @@ public:
   InitializationTime(InitializationTime const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22348 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22264 };
 
   /// @brief Field asyncLoadersDuration, offset: 0x10, size: 0x8, def value: None
   ::System::TimeSpan ___asyncLoadersDuration;

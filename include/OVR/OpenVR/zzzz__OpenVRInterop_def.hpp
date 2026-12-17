@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "OVR/OpenVR/OpenVRInterop.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(OpenVRInterop)
 namespace OVR::OpenVR {
@@ -30,36 +30,36 @@ namespace OVR::OpenVR {
 class CORDL_TYPE OpenVRInterop : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetGenericInterface, addr 0x629e944, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method GetGenericInterface, addr 0x6285bb0, size 0xa0, virtual false, abstract: false, final false
   static inline ::System::IntPtr GetGenericInterface(::StringW pchInterfaceVersion, ::by_ref<::OVR::OpenVR::EVRInitError> peError);
 
-  /// @brief Method GetInitToken, addr 0x629ea80, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method GetInitToken, addr 0x6285cec, size 0x64, virtual false, abstract: false, final false
   static inline uint32_t GetInitToken();
 
-  /// @brief Method GetStringForHmdError, addr 0x629e8c8, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method GetStringForHmdError, addr 0x6285b34, size 0x7c, virtual false, abstract: false, final false
   static inline ::System::IntPtr GetStringForHmdError(::OVR::OpenVR::EVRInitError error);
 
-  /// @brief Method InitInternal, addr 0x629e654, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method InitInternal, addr 0x62858c0, size 0x84, virtual false, abstract: false, final false
   static inline uint32_t InitInternal(::by_ref<::OVR::OpenVR::EVRInitError> peError, ::OVR::OpenVR::EVRApplicationType eApplicationType);
 
-  /// @brief Method InitInternal2, addr 0x629e6d8, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method InitInternal2, addr 0x6285944, size 0xb4, virtual false, abstract: false, final false
   static inline uint32_t InitInternal2(::by_ref<::OVR::OpenVR::EVRInitError> peError, ::OVR::OpenVR::EVRApplicationType eApplicationType, ::StringW pStartupInfo);
 
-  /// @brief Method IsHmdPresent, addr 0x629e7f0, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method IsHmdPresent, addr 0x6285a5c, size 0x6c, virtual false, abstract: false, final false
   static inline bool IsHmdPresent();
 
-  /// @brief Method IsInterfaceVersionValid, addr 0x629e9e4, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method IsInterfaceVersionValid, addr 0x6285c50, size 0x9c, virtual false, abstract: false, final false
   static inline bool IsInterfaceVersionValid(::StringW pchInterfaceVersion);
 
-  /// @brief Method IsRuntimeInstalled, addr 0x629e85c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method IsRuntimeInstalled, addr 0x6285ac8, size 0x6c, virtual false, abstract: false, final false
   static inline bool IsRuntimeInstalled();
 
   static inline ::OVR::OpenVR::OpenVRInterop* New_ctor();
 
-  /// @brief Method ShutdownInternal, addr 0x629e78c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method ShutdownInternal, addr 0x62859f8, size 0x64, virtual false, abstract: false, final false
   static inline void ShutdownInternal();
 
-  /// @brief Method .ctor, addr 0x629eae4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6285d50, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -77,7 +77,7 @@ public:
   OpenVRInterop(OpenVRInterop const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8523 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8521 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

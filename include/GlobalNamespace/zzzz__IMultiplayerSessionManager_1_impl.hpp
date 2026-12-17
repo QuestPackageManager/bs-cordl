@@ -200,7 +200,7 @@ template <typename T>
 inline void GlobalNamespace::IMultiplayerSessionManager_1<TConnectedPlayer>::Send(T message) {
   auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::GlobalNamespace::IMultiplayerSessionManager_1<TConnectedPlayer>*>(), 35 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, message);
 }
 template <typename TConnectedPlayer>
@@ -209,7 +209,7 @@ template <typename T>
 inline void GlobalNamespace::IMultiplayerSessionManager_1<TConnectedPlayer>::SendToPlayer(T message, ::GlobalNamespace::IConnectedPlayer* player) {
   auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::GlobalNamespace::IMultiplayerSessionManager_1<TConnectedPlayer>*>(), 36 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, message, player);
 }
 template <typename TConnectedPlayer>
@@ -218,7 +218,7 @@ template <typename T>
 inline void GlobalNamespace::IMultiplayerSessionManager_1<TConnectedPlayer>::SendUnreliable(T message) {
   auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::GlobalNamespace::IMultiplayerSessionManager_1<TConnectedPlayer>*>(), 37 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, message);
 }
 template <typename TConnectedPlayer>
@@ -227,7 +227,7 @@ template <typename T>
 inline void GlobalNamespace::IMultiplayerSessionManager_1<TConnectedPlayer>::SendUnreliableEncryptedToPlayer(T message, ::GlobalNamespace::IConnectedPlayer* player) {
   auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::GlobalNamespace::IMultiplayerSessionManager_1<TConnectedPlayer>*>(), 38 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, message, player);
 }
 template <typename TConnectedPlayer>
@@ -236,7 +236,7 @@ template <typename T>
 inline void GlobalNamespace::IMultiplayerSessionManager_1<TConnectedPlayer>::SendUnreliableOnlyToFirstDegreeConnections(T message) {
   auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::GlobalNamespace::IMultiplayerSessionManager_1<TConnectedPlayer>*>(), 39 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, message);
 }
 template <typename TConnectedPlayer>
@@ -246,7 +246,7 @@ inline void GlobalNamespace::IMultiplayerSessionManager_1<TConnectedPlayer>::Sen
                                                                                                               ::GlobalNamespace::IConnectedPlayer* toPlayer) {
   auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(reinterpret_cast<Il2CppObject*>(this)->klass, { ::i2c::class_of<::GlobalNamespace::IMultiplayerSessionManager_1<TConnectedPlayer>*>(), 40 })));
-  auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, ::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
+  auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, message, fromPlayer, toPlayer);
 }
 template <typename TConnectedPlayer> inline void GlobalNamespace::IMultiplayerSessionManager_1<TConnectedPlayer>::SetLocalPlayerState(::StringW state, bool hasState) {

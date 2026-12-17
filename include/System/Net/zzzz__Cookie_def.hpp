@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "System/Net/Cookie.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/zzzz__CookieVariant_def.hpp"
 #include "System/zzzz__DateTime_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Cookie)
 namespace System::Collections {
@@ -159,30 +159,30 @@ public:
   /// @brief Field staticComparer, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_staticComparer, put = setStaticF_staticComparer)) ::System::Net::Comparer* staticComparer;
 
-  /// @brief Method DomainCharsTest, addr 0x687f9c0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method DomainCharsTest, addr 0x6866c38, size 0x80, virtual false, abstract: false, final false
   static inline bool DomainCharsTest(::StringW name);
 
-  /// @brief Method Equals, addr 0x688006c, size 0xdc, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x68672e4, size 0xdc, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* comparand);
 
-  /// @brief Method GetComparer, addr 0x6880010, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetComparer, addr 0x6867288, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::Collections::IComparer* GetComparer();
 
-  /// @brief Method GetHashCode, addr 0x6880148, size 0x16c, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x68673c0, size 0x16c, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method InternalSetName, addr 0x687ee2c, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method InternalSetName, addr 0x68660a4, size 0xfc, virtual false, abstract: false, final false
   inline bool InternalSetName(::StringW value);
 
-  /// @brief Method IsDomainEqualToHost, addr 0x687efec, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method IsDomainEqualToHost, addr 0x6866264, size 0x58, virtual false, abstract: false, final false
   static inline bool IsDomainEqualToHost(::StringW domain, ::StringW host);
 
   static inline ::System::Net::Cookie* New_ctor();
 
-  /// @brief Method ToString, addr 0x68802b4, size 0x234, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x686752c, size 0x234, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method VerifySetDefaults, addr 0x687f044, size 0x97c, virtual false, abstract: false, final false
+  /// @brief Method VerifySetDefaults, addr 0x68662bc, size 0x97c, virtual false, abstract: false, final false
   inline bool VerifySetDefaults(::System::Net::CookieVariant variant, ::System::Uri* uri, bool isLocalDomain, ::StringW localDomain, bool set_default, bool isThrow);
 
   constexpr bool const& __cordl_internal_get_IsQuotedDomain() const;
@@ -311,7 +311,7 @@ public:
 
   constexpr void __cordl_internal_set_m_version(int32_t value);
 
-  /// @brief Method .ctor, addr 0x687e9cc, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6865c44, size 0xcc, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<char16_t> getStaticF_PortSplitDelimiters();
@@ -322,55 +322,55 @@ public:
 
   static inline ::System::Net::Comparer* getStaticF_staticComparer();
 
-  /// @brief Method get_Comment, addr 0x687ea98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Comment, addr 0x6865d10, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Comment();
 
-  /// @brief Method get_Domain, addr 0x687ead4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Domain, addr 0x6865d4c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Domain();
 
-  /// @brief Method get_DomainKey, addr 0x687fe7c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_DomainKey, addr 0x68670f4, size 0x1c, virtual false, abstract: false, final false
   inline ::StringW get_DomainKey();
 
-  /// @brief Method get_Expired, addr 0x687ebf4, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method get_Expired, addr 0x6865e6c, size 0xb8, virtual false, abstract: false, final false
   inline bool get_Expired();
 
-  /// @brief Method get_Name, addr 0x687ecb4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Name, addr 0x6865f2c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_Path, addr 0x687ef28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Path, addr 0x68661a0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Path();
 
-  /// @brief Method get_Plain, addr 0x687ebe4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_Plain, addr 0x6865e5c, size 0x10, virtual false, abstract: false, final false
   inline bool get_Plain();
 
-  /// @brief Method get_Port, addr 0x687fa40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Port, addr 0x6866cb8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Port();
 
-  /// @brief Method get_PortList, addr 0x687fd68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_PortList, addr 0x6866fe0, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<int32_t> get_PortList();
 
-  /// @brief Method get_Secure, addr 0x687fe34, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Secure, addr 0x68670ac, size 0x8, virtual false, abstract: false, final false
   inline bool get_Secure();
 
-  /// @brief Method get_Value, addr 0x687fe44, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x68670bc, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Value();
 
-  /// @brief Method get_Variant, addr 0x687fe74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Variant, addr 0x68670ec, size 0x8, virtual false, abstract: false, final false
   inline ::System::Net::CookieVariant get_Variant();
 
-  /// @brief Method get_Version, addr 0x687fe98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Version, addr 0x6867110, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Version();
 
-  /// @brief Method get__Domain, addr 0x687eb18, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method get__Domain, addr 0x6865d90, size 0xcc, virtual false, abstract: false, final false
   inline ::StringW get__Domain();
 
-  /// @brief Method get__Path, addr 0x687ef5c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method get__Path, addr 0x68661d4, size 0x90, virtual false, abstract: false, final false
   inline ::StringW get__Path();
 
-  /// @brief Method get__Port, addr 0x687fd70, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method get__Port, addr 0x6866fe8, size 0xc4, virtual false, abstract: false, final false
   inline ::StringW get__Port();
 
-  /// @brief Method get__Version, addr 0x687ff10, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method get__Version, addr 0x6867188, size 0x100, virtual false, abstract: false, final false
   inline ::StringW get__Version();
 
   static inline void setStaticF_PortSplitDelimiters(::ArrayW<char16_t> value);
@@ -381,40 +381,40 @@ public:
 
   static inline void setStaticF_staticComparer(::System::Net::Comparer* value);
 
-  /// @brief Method set_Comment, addr 0x687eaa0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_Comment, addr 0x6865d18, size 0x1c, virtual false, abstract: false, final false
   inline void set_Comment(::StringW value);
 
-  /// @brief Method set_CommentUri, addr 0x687eabc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CommentUri, addr 0x6865d34, size 0x8, virtual false, abstract: false, final false
   inline void set_CommentUri(::System::Uri* value);
 
-  /// @brief Method set_Discard, addr 0x687eacc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Discard, addr 0x6865d44, size 0x8, virtual false, abstract: false, final false
   inline void set_Discard(bool value);
 
-  /// @brief Method set_Domain, addr 0x687eadc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method set_Domain, addr 0x6865d54, size 0x3c, virtual false, abstract: false, final false
   inline void set_Domain(::StringW value);
 
-  /// @brief Method set_Expires, addr 0x687ecac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Expires, addr 0x6865f24, size 0x8, virtual false, abstract: false, final false
   inline void set_Expires(::System::DateTime value);
 
-  /// @brief Method set_HttpOnly, addr 0x687eac4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_HttpOnly, addr 0x6865d3c, size 0x8, virtual false, abstract: false, final false
   inline void set_HttpOnly(bool value);
 
-  /// @brief Method set_Name, addr 0x687ecbc, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method set_Name, addr 0x6865f34, size 0x170, virtual false, abstract: false, final false
   inline void set_Name(::StringW value);
 
-  /// @brief Method set_Path, addr 0x687ef30, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method set_Path, addr 0x68661a8, size 0x2c, virtual false, abstract: false, final false
   inline void set_Path(::StringW value);
 
-  /// @brief Method set_Port, addr 0x687fa48, size 0x320, virtual false, abstract: false, final false
+  /// @brief Method set_Port, addr 0x6866cc0, size 0x320, virtual false, abstract: false, final false
   inline void set_Port(::StringW value);
 
-  /// @brief Method set_Secure, addr 0x687fe3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Secure, addr 0x68670b4, size 0x8, virtual false, abstract: false, final false
   inline void set_Secure(bool value);
 
-  /// @brief Method set_Value, addr 0x687fe4c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method set_Value, addr 0x68670c4, size 0x28, virtual false, abstract: false, final false
   inline void set_Value(::StringW value);
 
-  /// @brief Method set_Version, addr 0x687fea0, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method set_Version, addr 0x6867118, size 0x70, virtual false, abstract: false, final false
   inline void set_Version(int32_t value);
 
 protected:
@@ -432,7 +432,7 @@ public:
   Cookie(Cookie const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12485 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12483 };
 
   /// @brief Field m_comment, offset: 0x10, size: 0x8, def value: None
   ::StringW ___m_comment;

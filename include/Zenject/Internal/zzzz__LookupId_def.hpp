@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Zenject/Internal/LookupId.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -34,7 +34,7 @@ public:
   /// @brief Field Provider, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_Provider, put = __cordl_internal_set_Provider)) ::Zenject::IProvider* Provider;
 
-  /// @brief Method GetHashCode, addr 0x737ad04, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x7361f8c, size 0x50, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::Zenject::Internal::LookupId* New_ctor();
@@ -53,10 +53,10 @@ public:
 
   constexpr void __cordl_internal_set_Provider(::Zenject::IProvider* value);
 
-  /// @brief Method .ctor, addr 0x737ac6c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7361ef4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x737ac70, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7361ef8, size 0x94, virtual false, abstract: false, final false
   inline void _ctor(::Zenject::IProvider* provider, ::Zenject::BindingId bindingId);
 
 protected:
@@ -74,7 +74,7 @@ public:
   LookupId(LookupId const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15744 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15742 };
 
   /// @brief Field Provider, offset: 0x10, size: 0x8, def value: None
   ::Zenject::IProvider* ___Provider;

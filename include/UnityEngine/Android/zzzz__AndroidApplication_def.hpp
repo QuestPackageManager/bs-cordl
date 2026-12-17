@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Android/AndroidApplication.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -65,31 +65,31 @@ public:
   __declspec(property(get = getStaticF_onInsetsChanged, put = setStaticF_onInsetsChanged)) ::System::Action_1<::UnityEngine::Android::AndroidInsets*>* onInsetsChanged;
 
   /// [RequiredByNativeCode(GenerateProxy = true)]
-  /// @brief Method AcquireMainThreadSynchronizationContext, addr 0x6ebf44c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method AcquireMainThreadSynchronizationContext, addr 0x6ea66c4, size 0xac, virtual false, abstract: false, final false
   static inline void AcquireMainThreadSynchronizationContext();
 
   /// [RequiredByNativeCode(GenerateProxy = true)]
-  /// @brief Method DispatchConfigurationChanged, addr 0x6ebf6fc, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method DispatchConfigurationChanged, addr 0x6ea6974, size 0x74, virtual false, abstract: false, final false
   static inline void DispatchConfigurationChanged(bool notifySubscribers);
 
   /// [RequiredByNativeCode(GenerateProxy = true)]
-  /// @brief Method DispatchInsetsChanged, addr 0x6ebf80c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method DispatchInsetsChanged, addr 0x6ea6a84, size 0x6c, virtual false, abstract: false, final false
   static inline void DispatchInsetsChanged();
 
   /// [RequiredByNativeCode(GenerateProxy = true)]
-  /// @brief Method GetCurrentConfiguration, addr 0x6ebf6b0, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method GetCurrentConfiguration, addr 0x6ea6928, size 0x4c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Android::AndroidConfiguration* GetCurrentConfiguration();
 
   /// [RequiredByNativeCode(GenerateProxy = true)]
-  /// @brief Method GetCurrentInsets, addr 0x6ebf7c0, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method GetCurrentInsets, addr 0x6ea6a38, size 0x4c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Android::AndroidInsets* GetCurrentInsets();
 
   /// [RequiredByNativeCode(GenerateProxy = true)]
-  /// @brief Method SetCurrentConfiguration, addr 0x6ebf660, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method SetCurrentConfiguration, addr 0x6ea68d8, size 0x50, virtual false, abstract: false, final false
   static inline void SetCurrentConfiguration(::UnityEngine::Android::AndroidConfiguration* config);
 
   /// [RequiredByNativeCode(GenerateProxy = true)]
-  /// @brief Method SetCurrentInsets, addr 0x6ebf770, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method SetCurrentInsets, addr 0x6ea69e8, size 0x50, virtual false, abstract: false, final false
   static inline void SetCurrentInsets(::UnityEngine::Android::AndroidInsets* insets);
 
   static inline ::UnityEngine::AndroidJavaObjectUnityOwned* getStaticF_m_Activity();
@@ -107,21 +107,21 @@ public:
   static inline ::System::Action_1<::UnityEngine::Android::AndroidInsets*>* getStaticF_onInsetsChanged();
 
   /// [ThreadSafe]
-  /// @brief Method get_CurrentActivityRaw, addr 0x6ebf424, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_CurrentActivityRaw, addr 0x6ea669c, size 0x28, virtual false, abstract: false, final false
   static inline ::System::IntPtr get_CurrentActivityRaw();
 
   /// [ThreadSafe]
-  /// @brief Method get_CurrentContextRaw, addr 0x6ebf3fc, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_CurrentContextRaw, addr 0x6ea6674, size 0x28, virtual false, abstract: false, final false
   static inline ::System::IntPtr get_CurrentContextRaw();
 
   /// [ThreadSafe]
-  /// @brief Method get_UnityPlayerRaw, addr 0x6eac0c4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_UnityPlayerRaw, addr 0x6e9333c, size 0x28, virtual false, abstract: false, final false
   static inline ::System::IntPtr get_UnityPlayerRaw();
 
-  /// @brief Method get_currentActivity, addr 0x6ebf5ac, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method get_currentActivity, addr 0x6ea6824, size 0xb4, virtual false, abstract: false, final false
   static inline ::UnityEngine::AndroidJavaObject* get_currentActivity();
 
-  /// @brief Method get_currentContext, addr 0x6ebf4f8, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method get_currentContext, addr 0x6ea6770, size 0xb4, virtual false, abstract: false, final false
   static inline ::UnityEngine::AndroidJavaObject* get_currentContext();
 
   static inline void setStaticF_m_Activity(::UnityEngine::AndroidJavaObjectUnityOwned* value);
@@ -153,7 +153,7 @@ public:
   AndroidApplication(AndroidApplication const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20714 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20712 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

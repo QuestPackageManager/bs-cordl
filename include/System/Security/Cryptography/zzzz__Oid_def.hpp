@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/Oid.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/zzzz__OidGroup_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(Oid)
 namespace System::Security::Cryptography {
 struct OidGroup;
@@ -37,7 +37,7 @@ public:
   /// @brief Field _value, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__value, put = __cordl_internal_set__value)) ::StringW _value;
 
-  /// @brief Method FromOidValue, addr 0x68076fc, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method FromOidValue, addr 0x67ee974, size 0x124, virtual false, abstract: false, final false
   static inline ::System::Security::Cryptography::Oid* FromOidValue(::StringW oidValue, ::System::Security::Cryptography::OidGroup group);
 
   static inline ::System::Security::Cryptography::Oid* New_ctor();
@@ -68,28 +68,28 @@ public:
 
   constexpr void __cordl_internal_set__value(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6807608, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67ee880, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x680760c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67ee884, size 0x84, virtual false, abstract: false, final false
   inline void _ctor(::StringW oid);
 
-  /// @brief Method .ctor, addr 0x6807698, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67ee910, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(::System::Security::Cryptography::Oid* oid);
 
-  /// @brief Method .ctor, addr 0x6807690, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67ee908, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW value, ::StringW friendlyName);
 
-  /// @brief Method .ctor, addr 0x6807820, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67eea98, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::StringW value, ::StringW friendlyName, ::System::Security::Cryptography::OidGroup group);
 
-  /// @brief Method get_FriendlyName, addr 0x680783c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method get_FriendlyName, addr 0x67eeab4, size 0x88, virtual false, abstract: false, final false
   inline ::StringW get_FriendlyName();
 
-  /// @brief Method get_Value, addr 0x680782c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x67eeaa4, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Value();
 
-  /// @brief Method set_Value, addr 0x6807834, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Value, addr 0x67eeaac, size 0x8, virtual false, abstract: false, final false
   inline void set_Value(::StringW value);
 
 protected:
@@ -107,7 +107,7 @@ public:
   Oid(Oid const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12111 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12109 };
 
   /// @brief Field _value, offset: 0x10, size: 0x8, def value: None
   ::StringW ____value;

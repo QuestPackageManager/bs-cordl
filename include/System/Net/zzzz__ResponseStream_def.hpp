@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/ResponseStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__Stream_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ResponseStream)
 namespace System::IO {
@@ -70,45 +70,45 @@ public:
   /// @brief Field trailer_sent, offset 0x32, size 0x1
   __declspec(property(get = __cordl_internal_get_trailer_sent, put = __cordl_internal_set_trailer_sent)) bool trailer_sent;
 
-  /// @brief Method BeginRead, addr 0x67a1e64, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method BeginRead, addr 0x67890dc, size 0x38, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginRead(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count, ::System::AsyncCallback* cback, ::System::Object* state);
 
-  /// @brief Method BeginWrite, addr 0x67a19b8, size 0x23c, virtual true, abstract: false, final false
+  /// @brief Method BeginWrite, addr 0x6788c30, size 0x23c, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginWrite(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count, ::System::AsyncCallback* cback, ::System::Object* state);
 
-  /// @brief Method Close, addr 0x67a111c, size 0x278, virtual true, abstract: false, final false
+  /// @brief Method Close, addr 0x6788394, size 0x278, virtual true, abstract: false, final false
   inline void Close();
 
-  /// @brief Method EndRead, addr 0x67a1e9c, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method EndRead, addr 0x6789114, size 0x38, virtual true, abstract: false, final false
   inline int32_t EndRead(::System::IAsyncResult* ares);
 
-  /// @brief Method EndWrite, addr 0x67a1bf4, size 0x238, virtual true, abstract: false, final false
+  /// @brief Method EndWrite, addr 0x6788e6c, size 0x238, virtual true, abstract: false, final false
   inline void EndWrite(::System::IAsyncResult* ares);
 
-  /// @brief Method Flush, addr 0x67a16b4, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Flush, addr 0x678892c, size 0x4, virtual true, abstract: false, final false
   inline void Flush();
 
-  /// @brief Method GetChunkSizeBytes, addr 0x67a14e8, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method GetChunkSizeBytes, addr 0x6788760, size 0x114, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> GetChunkSizeBytes(int32_t size, bool final);
 
-  /// @brief Method GetHeaders, addr 0x67a1394, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method GetHeaders, addr 0x678860c, size 0x154, virtual false, abstract: false, final false
   inline ::System::IO::MemoryStream* GetHeaders(bool closing);
 
-  /// @brief Method InternalWrite, addr 0x67a15fc, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method InternalWrite, addr 0x6788874, size 0xb8, virtual false, abstract: false, final false
   inline void InternalWrite(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
   static inline ::System::Net::ResponseStream* New_ctor(::System::IO::Stream* stream, ::System::Net::HttpListenerResponse* response, bool ignore_errors);
 
-  /// @brief Method Read, addr 0x67a1e2c, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method Read, addr 0x67890a4, size 0x38, virtual true, abstract: false, final false
   inline int32_t Read(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method Seek, addr 0x67a1ed4, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method Seek, addr 0x678914c, size 0x38, virtual true, abstract: false, final false
   inline int64_t Seek(int64_t offset, ::System::IO::SeekOrigin origin);
 
-  /// @brief Method SetLength, addr 0x67a1f0c, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method SetLength, addr 0x6789184, size 0x38, virtual true, abstract: false, final false
   inline void SetLength(int64_t value);
 
-  /// @brief Method Write, addr 0x67a16b8, size 0x300, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x6788930, size 0x300, virtual true, abstract: false, final false
   inline void Write(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
   constexpr bool const& __cordl_internal_get_disposed() const;
@@ -141,29 +141,29 @@ public:
 
   constexpr void __cordl_internal_set_trailer_sent(bool value);
 
-  /// @brief Method .ctor, addr 0x67a0fdc, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6788254, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* stream, ::System::Net::HttpListenerResponse* response, bool ignore_errors);
 
   static inline ::ArrayW<uint8_t> getStaticF_crlf();
 
-  /// @brief Method get_CanRead, addr 0x67a105c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanRead, addr 0x67882d4, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanRead();
 
-  /// @brief Method get_CanSeek, addr 0x67a1064, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanSeek, addr 0x67882dc, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanSeek();
 
-  /// @brief Method get_CanWrite, addr 0x67a106c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_CanWrite, addr 0x67882e4, size 0x8, virtual true, abstract: false, final false
   inline bool get_CanWrite();
 
-  /// @brief Method get_Length, addr 0x67a1074, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method get_Length, addr 0x67882ec, size 0x38, virtual true, abstract: false, final false
   inline int64_t get_Length();
 
-  /// @brief Method get_Position, addr 0x67a10ac, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method get_Position, addr 0x6788324, size 0x38, virtual true, abstract: false, final false
   inline int64_t get_Position();
 
   static inline void setStaticF_crlf(::ArrayW<uint8_t> value);
 
-  /// @brief Method set_Position, addr 0x67a10e4, size 0x38, virtual true, abstract: false, final false
+  /// @brief Method set_Position, addr 0x678835c, size 0x38, virtual true, abstract: false, final false
   inline void set_Position(int64_t value);
 
 protected:
@@ -181,7 +181,7 @@ public:
   ResponseStream(ResponseStream const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12564 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12562 };
 
   /// @brief Field response, offset: 0x28, size: 0x8, def value: None
   ::System::Net::HttpListenerResponse* ___response;

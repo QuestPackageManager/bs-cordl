@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "OculusStudios/Platform/Core/RichPresenceDefinitionSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__ScriptableObject_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(RichPresenceDefinitionSO)
 namespace OculusStudios::Platform::Core {
 class IRichPresenceDefinition;
@@ -78,19 +78,19 @@ public:
 
   constexpr void __cordl_internal_set__imageIdSmall(::StringW value);
 
-  /// @brief Method .ctor, addr 0x63869e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x636dc4c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_activity, addr 0x63869c8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_activity, addr 0x636dc34, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_activity();
 
-  /// @brief Method get_id, addr 0x63869c0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_id, addr 0x636dc2c, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_id();
 
-  /// @brief Method get_imageIdLarge, addr 0x63869d8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_imageIdLarge, addr 0x636dc44, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_imageIdLarge();
 
-  /// @brief Method get_imageIdSmall, addr 0x63869d0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_imageIdSmall, addr 0x636dc3c, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_imageIdSmall();
 
   /// @brief Convert to "::OculusStudios::Platform::Core::IRichPresenceDefinition"
@@ -111,7 +111,7 @@ public:
   RichPresenceDefinitionSO(RichPresenceDefinitionSO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23302 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23218 };
 
   /// [SerializeField]
   /// @brief Field _id, offset: 0x18, size: 0x8, def value: None

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Timeline/BlendUtility.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BlendUtility)
 namespace System {
@@ -44,10 +44,10 @@ public:
 
   static inline ::UnityEngine::Timeline::BlendUtility___c* New_ctor();
 
-  /// @brief Method <ComputeBlendsFromOverlaps>b__1_0, addr 0x6e34368, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method <ComputeBlendsFromOverlaps>b__1_0, addr 0x6e1b5e0, size 0x120, virtual false, abstract: false, final false
   inline int32_t _ComputeBlendsFromOverlaps_b__1_0(::UnityEngine::Timeline::TimelineClip* c1, ::UnityEngine::Timeline::TimelineClip* c2);
 
-  /// @brief Method .ctor, addr 0x6e34364, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e1b5dc, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::Timeline::BlendUtility___c* getStaticF___9();
@@ -73,7 +73,7 @@ public:
   BlendUtility___c(BlendUtility___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19407 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19405 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -90,13 +90,13 @@ public:
   // Declarations
   using __c = ::UnityEngine::Timeline::BlendUtility___c;
 
-  /// @brief Method ComputeBlendsFromOverlaps, addr 0x6e33fb8, size 0x20c, virtual false, abstract: false, final false
+  /// @brief Method ComputeBlendsFromOverlaps, addr 0x6e1b230, size 0x20c, virtual false, abstract: false, final false
   static inline void ComputeBlendsFromOverlaps(::ArrayW<::UnityEngine::Timeline::TimelineClip*> clips);
 
-  /// @brief Method Overlaps, addr 0x6e33eb8, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method Overlaps, addr 0x6e1b130, size 0x100, virtual false, abstract: false, final false
   static inline bool Overlaps(::UnityEngine::Timeline::TimelineClip* blendOut, ::UnityEngine::Timeline::TimelineClip* blendIn);
 
-  /// @brief Method UpdateClipIntersection, addr 0x6e341c4, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method UpdateClipIntersection, addr 0x6e1b43c, size 0x14c, virtual false, abstract: false, final false
   static inline void UpdateClipIntersection(::UnityEngine::Timeline::TimelineClip* blendOutClip, ::UnityEngine::Timeline::TimelineClip* blendInClip);
 
 protected:
@@ -114,7 +114,7 @@ public:
   BlendUtility(BlendUtility const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19408 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19406 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/Interpreter/OrInstruction_OrBoolean.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/Interpreter/zzzz__OrInstruction_def.hpp"
@@ -25,10 +25,10 @@ public:
   // Declarations
   static inline ::GlobalNamespace::OrInstruction_OrBoolean* New_ctor();
 
-  /// @brief Method Run, addr 0x6415244, size 0x138, virtual true, abstract: false, final false
+  /// @brief Method Run, addr 0x63fc4bc, size 0x138, virtual true, abstract: false, final false
   inline int32_t Run(::System::Linq::Expressions::Interpreter::InterpretedFrame* frame);
 
-  /// @brief Method .ctor, addr 0x6414cd0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63fbf48, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -46,7 +46,7 @@ public:
   OrInstruction_OrBoolean(OrInstruction_OrBoolean const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17126 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17124 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

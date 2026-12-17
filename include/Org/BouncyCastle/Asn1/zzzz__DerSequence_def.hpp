@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/DerSequence.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Sequence_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(DerSequence)
 namespace Org::BouncyCastle::Asn1 {
 class Asn1EncodableVector;
@@ -32,10 +32,10 @@ public:
   /// @brief Field Empty, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_Empty, put = setStaticF_Empty)) ::Org::BouncyCastle::Asn1::DerSequence* Empty;
 
-  /// @brief Method Encode, addr 0x393af14, size 0x390, virtual true, abstract: false, final false
+  /// @brief Method Encode, addr 0x392572c, size 0x390, virtual true, abstract: false, final false
   inline void Encode(::Org::BouncyCastle::Asn1::DerOutputStream* derOut);
 
-  /// @brief Method FromVector, addr 0x3933614, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method FromVector, addr 0x391de2c, size 0x90, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::DerSequence* FromVector(::Org::BouncyCastle::Asn1::Asn1EncodableVector* elementVector);
 
   static inline ::Org::BouncyCastle::Asn1::DerSequence* New_ctor();
@@ -46,16 +46,16 @@ public:
 
   static inline ::Org::BouncyCastle::Asn1::DerSequence* New_ctor(/* [ParamArray] */ ::ArrayW<::Org::BouncyCastle::Asn1::Asn1Encodable*> elements);
 
-  /// @brief Method .ctor, addr 0x393af10, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3925728, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x3935ba0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39203b8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1Encodable* element);
 
-  /// @brief Method .ctor, addr 0x392881c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3913034, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1EncodableVector* elementVector);
 
-  /// @brief Method .ctor, addr 0x39280f0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3912908, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(/* [ParamArray] */ ::ArrayW<::Org::BouncyCastle::Asn1::Asn1Encodable*> elements);
 
   static inline ::Org::BouncyCastle::Asn1::DerSequence* getStaticF_Empty();

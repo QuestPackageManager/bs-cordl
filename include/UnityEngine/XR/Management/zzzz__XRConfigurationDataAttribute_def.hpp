@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/Management/XRConfigurationDataAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XRConfigurationDataAttribute)
 // Forward declare root types
 namespace UnityEngine::XR::Management {
@@ -47,26 +47,26 @@ public:
 
   constexpr void __cordl_internal_set__displayName_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6e64cf0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e4bf68, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6e64cf4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e4bf6c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::StringW displayName, ::StringW buildSettingsKey);
 
   /// [CompilerGenerated]
-  /// @brief Method get_buildSettingsKey, addr 0x6e64ce0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_buildSettingsKey, addr 0x6e4bf58, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_buildSettingsKey();
 
   /// [CompilerGenerated]
-  /// @brief Method get_displayName, addr 0x6e64cd0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_displayName, addr 0x6e4bf48, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_displayName();
 
   /// [CompilerGenerated]
-  /// @brief Method set_buildSettingsKey, addr 0x6e64ce8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_buildSettingsKey, addr 0x6e4bf60, size 0x8, virtual false, abstract: false, final false
   inline void set_buildSettingsKey(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_displayName, addr 0x6e64cd8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_displayName, addr 0x6e4bf50, size 0x8, virtual false, abstract: false, final false
   inline void set_displayName(::StringW value);
 
 protected:
@@ -84,7 +84,7 @@ public:
   XRConfigurationDataAttribute(XRConfigurationDataAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23897 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23813 };
 
   /// [CompilerGenerated]
   /// @brief Field <displayName>k__BackingField, offset: 0x10, size: 0x8, def value: None

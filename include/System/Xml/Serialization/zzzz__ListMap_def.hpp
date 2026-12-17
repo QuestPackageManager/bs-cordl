@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Serialization/ListMap.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/Serialization/zzzz__ObjectMap_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ListMap)
 namespace System::Xml::Serialization {
@@ -40,22 +40,22 @@ public:
   /// @brief Field _itemInfo, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__itemInfo, put = __cordl_internal_set__itemInfo)) ::System::Xml::Serialization::XmlTypeMapElementInfoList* _itemInfo;
 
-  /// @brief Method Equals, addr 0x677b360, size 0x15c, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x67625d8, size 0x15c, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* other);
 
-  /// @brief Method FindElement, addr 0x677ada8, size 0x2f0, virtual false, abstract: false, final false
+  /// @brief Method FindElement, addr 0x6762020, size 0x2f0, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::XmlTypeMapElementInfo* FindElement(::StringW elementName, ::StringW ns);
 
-  /// @brief Method FindElement, addr 0x6774e2c, size 0x7c4, virtual false, abstract: false, final false
+  /// @brief Method FindElement, addr 0x675c0a4, size 0x7c4, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::XmlTypeMapElementInfo* FindElement(::System::Object* ob, int32_t index, ::System::Object* memberValue);
 
-  /// @brief Method FindTextElement, addr 0x677b098, size 0x2c8, virtual false, abstract: false, final false
+  /// @brief Method FindTextElement, addr 0x6762310, size 0x2c8, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::XmlTypeMapElementInfo* FindTextElement();
 
-  /// @brief Method GetArrayType, addr 0x6774c04, size 0x228, virtual false, abstract: false, final false
+  /// @brief Method GetArrayType, addr 0x675be7c, size 0x228, virtual false, abstract: false, final false
   inline void GetArrayType(int32_t itemCount, ::by_ref<::StringW> localName, ::by_ref<::StringW> ns);
 
-  /// @brief Method GetHashCode, addr 0x677b4bc, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6762734, size 0x14, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::System::Xml::Serialization::ListMap* New_ctor();
@@ -72,16 +72,16 @@ public:
 
   constexpr void __cordl_internal_set__itemInfo(::System::Xml::Serialization::XmlTypeMapElementInfoList* value);
 
-  /// @brief Method .ctor, addr 0x677b4d0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6762748, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_ItemInfo, addr 0x677ad98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ItemInfo, addr 0x6762010, size 0x8, virtual false, abstract: false, final false
   inline ::System::Xml::Serialization::XmlTypeMapElementInfoList* get_ItemInfo();
 
-  /// @brief Method set_ChoiceMember, addr 0x677ad90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ChoiceMember, addr 0x6762008, size 0x8, virtual false, abstract: false, final false
   inline void set_ChoiceMember(::StringW value);
 
-  /// @brief Method set_ItemInfo, addr 0x677ada0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ItemInfo, addr 0x6762018, size 0x8, virtual false, abstract: false, final false
   inline void set_ItemInfo(::System::Xml::Serialization::XmlTypeMapElementInfoList* value);
 
 protected:
@@ -99,7 +99,7 @@ public:
   ListMap(ListMap const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11532 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11530 };
 
   /// @brief Field _itemInfo, offset: 0x10, size: 0x8, def value: None
   ::System::Xml::Serialization::XmlTypeMapElementInfoList* ____itemInfo;

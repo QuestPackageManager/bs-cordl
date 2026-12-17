@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/StyleSheets/Syntax/StyleSyntaxTokenizer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(StyleSyntaxTokenizer)
 namespace System::Collections::Generic {
@@ -36,27 +36,27 @@ public:
   __declspec(property(get = __cordl_internal_get_m_Tokens,
                       put = __cordl_internal_set_m_Tokens)) ::System::Collections::Generic::List_1<::UnityEngine::UIElements::StyleSheets::Syntax::StyleSyntaxToken>* m_Tokens;
 
-  /// @brief Method GlobCharacter, addr 0x720dad0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GlobCharacter, addr 0x71f4d54, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t GlobCharacter(::StringW s, int32_t index, char16_t c);
 
-  /// @brief Method IsNextCharacter, addr 0x720db0c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method IsNextCharacter, addr 0x71f4d90, size 0x4c, virtual false, abstract: false, final false
   static inline bool IsNextCharacter(::StringW s, int32_t index, char16_t c);
 
-  /// @brief Method IsNextLetterOrDash, addr 0x720dbc0, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method IsNextLetterOrDash, addr 0x71f4e44, size 0x9c, virtual false, abstract: false, final false
   static inline bool IsNextLetterOrDash(::StringW s, int32_t index);
 
-  /// @brief Method IsNextNumber, addr 0x720db58, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method IsNextNumber, addr 0x71f4ddc, size 0x68, virtual false, abstract: false, final false
   static inline bool IsNextNumber(::StringW s, int32_t index);
 
-  /// @brief Method MoveNext, addr 0x720cecc, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method MoveNext, addr 0x71f4150, size 0x10c, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleSheets::Syntax::StyleSyntaxToken MoveNext();
 
   static inline ::UnityEngine::UIElements::StyleSheets::Syntax::StyleSyntaxTokenizer* New_ctor();
 
-  /// @brief Method PeekNext, addr 0x720d0e0, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method PeekNext, addr 0x71f4364, size 0xd0, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleSheets::Syntax::StyleSyntaxToken PeekNext();
 
-  /// @brief Method Tokenize, addr 0x720b1e0, size 0xdac, virtual false, abstract: false, final false
+  /// @brief Method Tokenize, addr 0x71f2464, size 0xdac, virtual false, abstract: false, final false
   inline void Tokenize(::StringW syntax);
 
   constexpr int32_t const& __cordl_internal_get_m_CurrentTokenIndex() const;
@@ -71,10 +71,10 @@ public:
 
   constexpr void __cordl_internal_set_m_Tokens(::System::Collections::Generic::List_1<::UnityEngine::UIElements::StyleSheets::Syntax::StyleSyntaxToken>* value);
 
-  /// @brief Method .ctor, addr 0x720b164, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71f23e8, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_current, addr 0x720c204, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method get_current, addr 0x71f3488, size 0xcc, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleSheets::Syntax::StyleSyntaxToken get_current();
 
 protected:

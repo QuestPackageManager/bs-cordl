@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PingUtility.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__AsyncTaskMethodBuilder_1_def.hpp"
@@ -8,8 +8,8 @@ CORDL_MODULE_INIT
 #include "System/Runtime/CompilerServices/zzzz__TaskAwaiter_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Ping_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(PingUtility)
@@ -67,10 +67,10 @@ public:
 
   static inline ::GlobalNamespace::PingUtility___c* New_ctor();
 
-  /// @brief Method <PingAsync>b__0_0, addr 0x35eee98, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method <PingAsync>b__0_0, addr 0x35d96b0, size 0x84, virtual false, abstract: false, final false
   inline ::UnityEngine::Ping* _PingAsync_b__0_0(::System::Net::IPAddress* ip);
 
-  /// @brief Method .ctor, addr 0x35eee94, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35d96ac, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::PingUtility___c* getStaticF___9();
@@ -96,7 +96,7 @@ public:
   PingUtility___c(PingUtility___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18827 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18825 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -115,11 +115,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x35eef1c, size 0x600, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x35d9734, size 0x600, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x35ef51c, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x35d9d34, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -141,7 +141,7 @@ public:
                                         ::System::Runtime::CompilerServices::TaskAwaiter __u__2) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18828 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18826 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x58 };
@@ -209,7 +209,7 @@ public:
   using __c = ::GlobalNamespace::PingUtility___c;
 
   /// [AsyncStateMachine(typeof(PingUtility::<PingAsync>d__0))]
-  /// @brief Method PingAsync, addr 0x35eed5c, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method PingAsync, addr 0x35d9574, size 0xe4, virtual false, abstract: false, final false
   static inline ::System::Threading::Tasks::Task_1<int64_t>* PingAsync(::StringW url);
 
 protected:
@@ -227,7 +227,7 @@ public:
   PingUtility(PingUtility const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18829 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18827 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

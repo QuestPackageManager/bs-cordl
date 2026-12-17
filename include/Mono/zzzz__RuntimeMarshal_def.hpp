@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Mono/RuntimeMarshal.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RuntimeMarshal)
 namespace Mono {
@@ -31,22 +31,22 @@ namespace Mono {
 class CORDL_TYPE RuntimeMarshal : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method AsciHexDigitValue, addr 0x5f02ac8, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method AsciHexDigitValue, addr 0x5ee9d34, size 0x2c, virtual false, abstract: false, final false
   static inline int32_t AsciHexDigitValue(int32_t c);
 
-  /// @brief Method DecodeBlobArray, addr 0x5f02a0c, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method DecodeBlobArray, addr 0x5ee9c78, size 0xbc, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> DecodeBlobArray(::System::IntPtr ptr);
 
-  /// @brief Method DecodeBlobSize, addr 0x5f029b0, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method DecodeBlobSize, addr 0x5ee9c1c, size 0x5c, virtual false, abstract: false, final false
   static inline int32_t DecodeBlobSize(::System::IntPtr in_ptr, ::by_ref<::System::IntPtr> out_ptr);
 
-  /// @brief Method FreeAssemblyName, addr 0x5f02af4, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method FreeAssemblyName, addr 0x5ee9d60, size 0x50, virtual false, abstract: false, final false
   static inline void FreeAssemblyName(::by_ref<::Mono::MonoAssemblyName> name, bool freeStruct);
 
-  /// @brief Method MarshalString, addr 0x5f029a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method MarshalString, addr 0x5ee9c0c, size 0x8, virtual false, abstract: false, final false
   static inline ::Mono::SafeStringMarshal MarshalString(::StringW str);
 
-  /// @brief Method PtrToUtf8String, addr 0x5f02934, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method PtrToUtf8String, addr 0x5ee9ba0, size 0x6c, virtual false, abstract: false, final false
   static inline ::StringW PtrToUtf8String(::System::IntPtr ptr);
 
 protected:

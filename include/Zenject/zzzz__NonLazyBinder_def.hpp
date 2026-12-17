@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Zenject/NonLazyBinder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__IfNotBoundBinder_def.hpp"
@@ -26,15 +26,15 @@ namespace Zenject {
 class CORDL_TYPE NonLazyBinder : public ::Zenject::IfNotBoundBinder {
 public:
   // Declarations
-  /// @brief Method Lazy, addr 0x733899c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Lazy, addr 0x731fc24, size 0x18, virtual false, abstract: false, final false
   inline ::Zenject::IfNotBoundBinder* Lazy();
 
   static inline ::Zenject::NonLazyBinder* New_ctor(::Zenject::BindInfo* bindInfo);
 
-  /// @brief Method NonLazy, addr 0x7338980, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method NonLazy, addr 0x731fc08, size 0x1c, virtual false, abstract: false, final false
   inline ::Zenject::IfNotBoundBinder* NonLazy();
 
-  /// @brief Method .ctor, addr 0x7338978, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x731fc00, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Zenject::BindInfo* bindInfo);
 
 protected:
@@ -52,7 +52,7 @@ public:
   NonLazyBinder(NonLazyBinder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15312 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15310 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

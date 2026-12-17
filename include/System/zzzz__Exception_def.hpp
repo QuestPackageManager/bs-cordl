@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "System/Exception.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Diagnostics/zzzz__StackTrace_def.hpp"
 #include "System/zzzz__IntPtr_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(Exception)
@@ -186,25 +186,25 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*() noexcept;
 
-  /// @brief Method FixRemotingException, addr 0x60d64b4, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method FixRemotingException, addr 0x60bd720, size 0x108, virtual false, abstract: false, final false
   inline ::System::Exception* FixRemotingException();
 
-  /// @brief Method GetClassName, addr 0x60d5a30, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetClassName, addr 0x60bcc9c, size 0x3c, virtual false, abstract: false, final false
   inline ::StringW GetClassName();
 
-  /// @brief Method GetMessageFromNativeResources, addr 0x60d6410, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method GetMessageFromNativeResources, addr 0x60bd67c, size 0xa4, virtual false, abstract: false, final false
   static inline ::StringW GetMessageFromNativeResources(::System::Exception_ExceptionMessageKind kind);
 
-  /// @brief Method GetObjectData, addr 0x60d5e44, size 0x4ac, virtual true, abstract: false, final false
+  /// @brief Method GetObjectData, addr 0x60bd0b0, size 0x4ac, virtual true, abstract: false, final false
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method GetStackTrace, addr 0x60d5ae0, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method GetStackTrace, addr 0x60bcd4c, size 0x4c, virtual false, abstract: false, final false
   inline ::StringW GetStackTrace(bool needFileInfo);
 
-  /// @brief Method GetType, addr 0x60d5ac4, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method GetType, addr 0x60bcd30, size 0xc, virtual true, abstract: false, final true
   inline ::System::Type* GetType();
 
-  /// @brief Method Init, addr 0x60d541c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x60bc688, size 0x68, virtual false, abstract: false, final false
   inline void Init();
 
   static inline ::System::Exception* New_ctor();
@@ -216,25 +216,25 @@ public:
   static inline ::System::Exception* New_ctor(::StringW message, ::System::Exception* innerException);
 
   /// [OnDeserialized]
-  /// @brief Method OnDeserialized, addr 0x60d62f0, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method OnDeserialized, addr 0x60bd55c, size 0x70, virtual false, abstract: false, final false
   inline void OnDeserialized(::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method ReportUnhandledException, addr 0x60d65bc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method ReportUnhandledException, addr 0x60bd828, size 0x4, virtual false, abstract: false, final false
   static inline void ReportUnhandledException(::System::Exception* exception);
 
-  /// @brief Method RestoreExceptionDispatchInfo, addr 0x60d6360, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method RestoreExceptionDispatchInfo, addr 0x60bd5cc, size 0xa0, virtual false, abstract: false, final false
   inline void RestoreExceptionDispatchInfo(::System::Runtime::ExceptionServices::ExceptionDispatchInfo* exceptionDispatchInfo);
 
-  /// @brief Method SetErrorCode, addr 0x60d5b34, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetErrorCode, addr 0x60bcda0, size 0x8, virtual false, abstract: false, final false
   inline void SetErrorCode(int32_t hr);
 
-  /// @brief Method StripFileInfo, addr 0x60d5b2c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method StripFileInfo, addr 0x60bcd98, size 0x8, virtual false, abstract: false, final false
   inline ::StringW StripFileInfo(::StringW stackTrace, bool isRemoteStackTrace);
 
-  /// @brief Method ToString, addr 0x60d5c48, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x60bceb4, size 0xc, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method ToString, addr 0x60d5c54, size 0x1f0, virtual false, abstract: false, final false
+  /// @brief Method ToString, addr 0x60bcec0, size 0x1f0, virtual false, abstract: false, final false
   inline ::StringW ToString(bool needFileLineInfo, bool needMessage);
 
   constexpr int32_t const& __cordl_internal_get__HResult() const;
@@ -333,36 +333,36 @@ public:
 
   constexpr void __cordl_internal_set_native_trace_ips(::ArrayW<::System::IntPtr> value);
 
-  /// @brief Method .ctor, addr 0x60d5484, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60bc6f0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x60d54d8, size 0x478, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60bc744, size 0x478, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x60d5488, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60bc6f4, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::StringW message);
 
-  /// @brief Method .ctor, addr 0x60d54ac, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60bc718, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor(::StringW message, ::System::Exception* innerException);
 
   static inline ::System::Object* getStaticF_s_EDILock();
 
-  /// @brief Method get_Data, addr 0x60d5a6c, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method get_Data, addr 0x60bccd8, size 0x58, virtual true, abstract: false, final false
   inline ::System::Collections::IDictionary* get_Data();
 
-  /// @brief Method get_HResult, addr 0x60d6400, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_HResult, addr 0x60bd66c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_HResult();
 
-  /// @brief Method get_InnerException, addr 0x60d5ad0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_InnerException, addr 0x60bcd3c, size 0x8, virtual true, abstract: false, final true
   inline ::System::Exception* get_InnerException();
 
-  /// @brief Method get_Message, addr 0x60d5950, size 0xe0, virtual true, abstract: false, final false
+  /// @brief Method get_Message, addr 0x60bcbbc, size 0xe0, virtual true, abstract: false, final false
   inline ::StringW get_Message();
 
-  /// @brief Method get_Source, addr 0x60d5b3c, size 0x10c, virtual true, abstract: false, final false
+  /// @brief Method get_Source, addr 0x60bcda8, size 0x10c, virtual true, abstract: false, final false
   inline ::StringW get_Source();
 
-  /// @brief Method get_StackTrace, addr 0x60d5ad8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_StackTrace, addr 0x60bcd44, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_StackTrace();
 
   /// @brief Convert to "::System::Runtime::Serialization::ISerializable"
@@ -370,7 +370,7 @@ public:
 
   static inline void setStaticF_s_EDILock(::System::Object* value);
 
-  /// @brief Method set_HResult, addr 0x60d6408, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_HResult, addr 0x60bd674, size 0x8, virtual false, abstract: false, final false
   inline void set_HResult(int32_t value);
 
 protected:

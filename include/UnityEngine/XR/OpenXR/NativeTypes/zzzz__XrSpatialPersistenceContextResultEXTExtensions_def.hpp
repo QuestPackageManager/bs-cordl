@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/NativeTypes/XrSpatialPersistenceContextResultEXTExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -24,11 +24,11 @@ class CORDL_TYPE XrSpatialPersistenceContextResultEXTExtensions : public ::Syste
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method IsError, addr 0x6e82378, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method IsError, addr 0x6e695f0, size 0x8, virtual false, abstract: false, final false
   static inline bool IsError(::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialPersistenceContextResultEXT result);
 
   /// [Extension]
-  /// @brief Method IsSuccess, addr 0x6e8236c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method IsSuccess, addr 0x6e695e4, size 0xc, virtual false, abstract: false, final false
   static inline bool IsSuccess(::UnityEngine::XR::OpenXR::NativeTypes::XrSpatialPersistenceContextResultEXT result);
 
 protected:
@@ -46,7 +46,7 @@ public:
   XrSpatialPersistenceContextResultEXTExtensions(XrSpatialPersistenceContextResultEXTExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17617 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17615 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

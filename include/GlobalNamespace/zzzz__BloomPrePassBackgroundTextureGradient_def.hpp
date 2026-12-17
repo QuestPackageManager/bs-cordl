@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BloomPrePassBackgroundTextureGradient.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BloomPrePassNonLightPass_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BloomPrePassBackgroundTextureGradient)
 namespace Unity::Collections {
@@ -70,24 +70,24 @@ public:
 
   __declspec(property(get = get_tintColor, put = set_tintColor)) ::UnityEngine::Color tintColor;
 
-  /// @brief Method InitIfNeeded, addr 0x5cad9a8, size 0x23c, virtual false, abstract: false, final false
+  /// @brief Method InitIfNeeded, addr 0x5c955c8, size 0x23c, virtual false, abstract: false, final false
   inline void InitIfNeeded();
 
   static inline ::GlobalNamespace::BloomPrePassBackgroundTextureGradient* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5cadc7c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5c9589c, size 0x24, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method OnValidate, addr 0x5cadca0, size 0xac, virtual true, abstract: false, final false
+  /// @brief Method OnValidate, addr 0x5c958c0, size 0xac, virtual true, abstract: false, final false
   inline void OnValidate();
 
-  /// @brief Method Render, addr 0x5cadd78, size 0x244, virtual true, abstract: false, final false
+  /// @brief Method Render, addr 0x5c95998, size 0x244, virtual true, abstract: false, final false
   inline void Render(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::RTHandle* dest, ::UnityEngine::Matrix4x4 viewMatrix, ::UnityEngine::Matrix4x4 projectionMatrix);
 
-  /// @brief Method Start, addr 0x5cadbe4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5c95804, size 0x4, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method UpdateGradientTexture, addr 0x5cadbe8, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method UpdateGradientTexture, addr 0x5c95808, size 0x94, virtual false, abstract: false, final false
   inline void UpdateGradientTexture();
 
   /// @brief Method UpdatePixels, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -111,7 +111,7 @@ public:
 
   constexpr void __cordl_internal_set__tintColor(::UnityEngine::Color value);
 
-  /// @brief Method .ctor, addr 0x5cabf2c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5c93b4c, size 0x60, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline int32_t getStaticF__cameraToWorldMatrixID();
@@ -122,7 +122,7 @@ public:
 
   static inline int32_t getStaticF__inverseProjectionMatrixID();
 
-  /// @brief Method get_tintColor, addr 0x5cad990, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_tintColor, addr 0x5c955b0, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_tintColor();
 
   static inline void setStaticF__cameraToWorldMatrixID(int32_t value);
@@ -133,7 +133,7 @@ public:
 
   static inline void setStaticF__inverseProjectionMatrixID(int32_t value);
 
-  /// @brief Method set_tintColor, addr 0x5cad99c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_tintColor, addr 0x5c955bc, size 0xc, virtual false, abstract: false, final false
   inline void set_tintColor(::UnityEngine::Color value);
 
 protected:
@@ -151,7 +151,7 @@ public:
   BloomPrePassBackgroundTextureGradient(BloomPrePassBackgroundTextureGradient const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19848 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19846 };
 
   /// @brief Field kSkyGradientShaderName offset 0xffffffff size 0x8
   static constexpr ::ConstString kSkyGradientShaderName{ u"Hidden/SkyGradient" };

@@ -12,7 +12,7 @@ inline void UnityEngine::Rendering::RenderPipelineGraphicsSettingsExtensions::Se
                           { "SetValueAndNotify",
                             { ::i2c::class_of<T>() },
                             { ::i2c::type_of<::UnityEngine::Rendering::IRenderPipelineGraphicsSettings*>(), ::i2c::type_of<::by_ref<T>>(), ::i2c::type_of<T>(), ::i2c::type_of<::StringW>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, settings, currentPropertyValue, newValue, propertyName);
 }
 // Ctor Parameters []

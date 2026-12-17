@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UxmlImageAttributeDescription.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__Background_def.hpp"
@@ -42,7 +42,7 @@ public:
   /// @brief Field m_AssetType, offset 0x40, size 0x8
   __declspec(property(get = __cordl_internal_get_m_AssetType, put = __cordl_internal_set_m_AssetType)) ::System::Type* m_AssetType;
 
-  /// @brief Method GetValueFromBag, addr 0x7184954, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method GetValueFromBag, addr 0x716bbd8, size 0x150, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::Background GetValueFromBag(::UnityEngine::UIElements::IUxmlAttributes* bag, ::UnityEngine::UIElements::CreationContext cc);
 
   static inline ::UnityEngine::UIElements::UxmlImageAttributeDescription* New_ctor();
@@ -59,11 +59,11 @@ public:
 
   constexpr void __cordl_internal_set_m_AssetType(::System::Type* value);
 
-  /// @brief Method .ctor, addr 0x71848c4, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x716bb48, size 0x80, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method set_defaultValue, addr 0x7184944, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_defaultValue, addr 0x716bbc8, size 0x10, virtual false, abstract: false, final false
   inline void set_defaultValue(::UnityEngine::UIElements::Background value);
 
 protected:

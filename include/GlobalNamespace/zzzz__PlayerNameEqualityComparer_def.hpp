@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PlayerNameEqualityComparer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -29,15 +29,15 @@ public:
   /// @brief Convert operator to "::System::Collections::Generic::IEqualityComparer_1<::GlobalNamespace::PlatformLeaderboardsModel_LeaderboardScore*>"
   constexpr operator ::System::Collections::Generic::IEqualityComparer_1<::GlobalNamespace::PlatformLeaderboardsModel_LeaderboardScore*>*() noexcept;
 
-  /// @brief Method Equals, addr 0x3a0e958, size 0x1c, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x39f9170, size 0x1c, virtual true, abstract: false, final true
   inline bool Equals(::GlobalNamespace::PlatformLeaderboardsModel_LeaderboardScore* x, ::GlobalNamespace::PlatformLeaderboardsModel_LeaderboardScore* y);
 
-  /// @brief Method GetHashCode, addr 0x3a0e974, size 0x24, virtual true, abstract: false, final true
+  /// @brief Method GetHashCode, addr 0x39f918c, size 0x24, virtual true, abstract: false, final true
   inline int32_t GetHashCode(::GlobalNamespace::PlatformLeaderboardsModel_LeaderboardScore* obj);
 
   static inline ::GlobalNamespace::PlayerNameEqualityComparer* New_ctor();
 
-  /// @brief Method .ctor, addr 0x3a0e998, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39f91b0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::System::Collections::Generic::IEqualityComparer_1<::GlobalNamespace::PlatformLeaderboardsModel_LeaderboardScore*>"
@@ -59,7 +59,7 @@ public:
   PlayerNameEqualityComparer(PlayerNameEqualityComparer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14761 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14759 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

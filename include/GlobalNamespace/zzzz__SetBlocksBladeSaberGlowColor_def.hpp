@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SetBlocksBladeSaberGlowColor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -40,7 +40,7 @@ public:
 
   static inline ::GlobalNamespace::SetBlocksBladeSaberGlowColor* New_ctor();
 
-  /// @brief Method Start, addr 0x5e49fa0, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e31110, size 0x40, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::UnityW<::GlobalNamespace::BlocksBlade> const& __cordl_internal_get__blocksBlade() const;
@@ -61,7 +61,7 @@ public:
 
   constexpr void __cordl_internal_set__saber(::UnityW<::GlobalNamespace::SaberTypeObject> value);
 
-  /// @brief Method .ctor, addr 0x5e49fe0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e31150, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

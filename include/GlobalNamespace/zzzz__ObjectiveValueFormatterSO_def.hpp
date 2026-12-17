@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ObjectiveValueFormatterSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__PersistentScriptableObject_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ObjectiveValueFormatterSO)
 // Forward declare root types
@@ -21,12 +21,12 @@ namespace GlobalNamespace {
 class CORDL_TYPE ObjectiveValueFormatterSO : public ::GlobalNamespace::PersistentScriptableObject {
 public:
   // Declarations
-  /// @brief Method FormatValue, addr 0x3a0e7dc, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method FormatValue, addr 0x39f8ff4, size 0x1c, virtual true, abstract: false, final false
   inline ::StringW FormatValue(int32_t value);
 
   static inline ::GlobalNamespace::ObjectiveValueFormatterSO* New_ctor();
 
-  /// @brief Method .ctor, addr 0x3a0e0c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39f88d8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -44,7 +44,7 @@ public:
   ObjectiveValueFormatterSO(ObjectiveValueFormatterSO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14756 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14754 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

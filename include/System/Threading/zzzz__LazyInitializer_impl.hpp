@@ -9,7 +9,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Object* (*)(::by_ref<::System::Object*>)>(&::System::Threading::LazyInitializer::EnsureLockInitialized)> {
   constexpr static std::size_t size = 0x74;
-  constexpr static std::size_t addrs = 0x60ff404;
+  constexpr static std::size_t addrs = 0x60e6670;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -22,7 +22,7 @@ template <typename T>
 inline T System::Threading::LazyInitializer::EnsureInitialized(::by_ref<T> target) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Threading::LazyInitializer*>(), { "EnsureInitialized", { ::i2c::class_of<T>() }, { ::i2c::type_of<::by_ref<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(nullptr, ___internal_method, target);
 }
 template <typename T>
@@ -30,7 +30,7 @@ template <typename T>
 inline T System::Threading::LazyInitializer::EnsureInitializedCore(::by_ref<T> target) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Threading::LazyInitializer*>(), { "EnsureInitializedCore", { ::i2c::class_of<T>() }, { ::i2c::type_of<::by_ref<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(nullptr, ___internal_method, target);
 }
 template <typename T>
@@ -39,7 +39,7 @@ inline T System::Threading::LazyInitializer::EnsureInitialized(::by_ref<T> targe
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Threading::LazyInitializer*>(),
                                                            { "EnsureInitialized", { ::i2c::class_of<T>() }, { ::i2c::type_of<::by_ref<T>>(), ::i2c::type_of<::System::Func_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(nullptr, ___internal_method, target, valueFactory);
 }
 template <typename T>
@@ -48,7 +48,7 @@ inline T System::Threading::LazyInitializer::EnsureInitializedCore(::by_ref<T> t
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Threading::LazyInitializer*>(),
                                                            { "EnsureInitializedCore", { ::i2c::class_of<T>() }, { ::i2c::type_of<::by_ref<T>>(), ::i2c::type_of<::System::Func_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(nullptr, ___internal_method, target, valueFactory);
 }
 template <typename T>
@@ -59,7 +59,7 @@ inline T System::Threading::LazyInitializer::EnsureInitialized(::by_ref<T> targe
                           { "EnsureInitialized",
                             { ::i2c::class_of<T>() },
                             { ::i2c::type_of<::by_ref<T>>(), ::i2c::type_of<::by_ref<bool>>(), ::i2c::type_of<::by_ref<::System::Object*>>(), ::i2c::type_of<::System::Func_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(nullptr, ___internal_method, target, initialized, syncLock, valueFactory);
 }
 template <typename T>
@@ -70,7 +70,7 @@ inline T System::Threading::LazyInitializer::EnsureInitializedCore(::by_ref<T> t
                           { "EnsureInitializedCore",
                             { ::i2c::class_of<T>() },
                             { ::i2c::type_of<::by_ref<T>>(), ::i2c::type_of<::by_ref<bool>>(), ::i2c::type_of<::by_ref<::System::Object*>>(), ::i2c::type_of<::System::Func_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(nullptr, ___internal_method, target, initialized, syncLock, valueFactory);
 }
 template <typename T>
@@ -81,7 +81,7 @@ inline T System::Threading::LazyInitializer::EnsureInitialized(::by_ref<T> targe
                    (::i2c::find_method(
                        ::i2c::class_of<::System::Threading::LazyInitializer*>(),
                        { "EnsureInitialized", { ::i2c::class_of<T>() }, { ::i2c::type_of<::by_ref<T>>(), ::i2c::type_of<::by_ref<::System::Object*>>(), ::i2c::type_of<::System::Func_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(nullptr, ___internal_method, target, syncLock, valueFactory);
 }
 template <typename T>
@@ -92,7 +92,7 @@ inline T System::Threading::LazyInitializer::EnsureInitializedCore(::by_ref<T> t
       (::i2c::find_method(
           ::i2c::class_of<::System::Threading::LazyInitializer*>(),
           { "EnsureInitializedCore", { ::i2c::class_of<T>() }, { ::i2c::type_of<::by_ref<T>>(), ::i2c::type_of<::by_ref<::System::Object*>>(), ::i2c::type_of<::System::Func_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(nullptr, ___internal_method, target, syncLock, valueFactory);
 }
 inline ::System::Object* System::Threading::LazyInitializer::EnsureLockInitialized(::by_ref<::System::Object*> syncLock) {

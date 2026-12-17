@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Security/AccessControl/FileSystemSecurity.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/AccessControl/zzzz__NativeObjectSecurity_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(FileSystemSecurity)
 namespace System::Security::AccessControl {
@@ -39,7 +39,7 @@ namespace System::Security::AccessControl {
 class CORDL_TYPE FileSystemSecurity : public ::System::Security::AccessControl::NativeObjectSecurity {
 public:
   // Declarations
-  /// @brief Method AccessRuleFactory, addr 0x5f7410c, size 0x9c, virtual true, abstract: false, final true
+  /// @brief Method AccessRuleFactory, addr 0x5f5b378, size 0x9c, virtual true, abstract: false, final true
   inline ::System::Security::AccessControl::AccessRule* AccessRuleFactory(::System::Security::Principal::IdentityReference* identityReference, int32_t accessMask, bool isInherited,
                                                                           ::System::Security::AccessControl::InheritanceFlags inheritanceFlags,
                                                                           ::System::Security::AccessControl::PropagationFlags propagationFlags,
@@ -47,7 +47,7 @@ public:
 
   static inline ::System::Security::AccessControl::FileSystemSecurity* New_ctor(bool isContainer, ::StringW name, ::System::Security::AccessControl::AccessControlSections includeSections);
 
-  /// @brief Method .ctor, addr 0x5f73f00, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f5b16c, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(bool isContainer, ::StringW name, ::System::Security::AccessControl::AccessControlSections includeSections);
 
 protected:

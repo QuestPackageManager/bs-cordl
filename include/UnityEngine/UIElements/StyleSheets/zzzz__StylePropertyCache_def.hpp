@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/StyleSheets/StylePropertyCache.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(StylePropertyCache)
 namespace System::Collections::Generic {
 template <typename TKey, typename TValue> class Dictionary_2;
@@ -30,10 +30,10 @@ public:
   /// @brief Field s_PropertySyntaxCache, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_PropertySyntaxCache, put = setStaticF_s_PropertySyntaxCache)) ::System::Collections::Generic::Dictionary_2<::StringW, ::StringW>* s_PropertySyntaxCache;
 
-  /// @brief Method TryGetNonTerminalValue, addr 0x71df2bc, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method TryGetNonTerminalValue, addr 0x71c6540, size 0x98, virtual false, abstract: false, final false
   static inline bool TryGetNonTerminalValue(::StringW name, ::by_ref<::StringW> syntax);
 
-  /// @brief Method TryGetSyntax, addr 0x71df224, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method TryGetSyntax, addr 0x71c64a8, size 0x98, virtual false, abstract: false, final false
   static inline bool TryGetSyntax(::StringW name, ::by_ref<::StringW> syntax);
 
   static inline ::System::Collections::Generic::Dictionary_2<::StringW, ::StringW>* getStaticF_s_NonTerminalValues();

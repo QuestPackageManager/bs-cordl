@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/FormattableString.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(FormattableString)
 namespace System {
@@ -46,16 +46,16 @@ public:
 
   static inline ::System::FormattableString* New_ctor();
 
-  /// @brief Method System.IFormattable.ToString, addr 0x60860a8, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method System.IFormattable.ToString, addr 0x606d314, size 0x10, virtual true, abstract: false, final true
   inline ::StringW System_IFormattable_ToString(::StringW ignored, ::System::IFormatProvider* formatProvider);
 
-  /// @brief Method ToString, addr 0x60860b8, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x606d324, size 0x6c, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   /// @brief Method ToString, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::StringW ToString(::System::IFormatProvider* formatProvider);
 
-  /// @brief Method .ctor, addr 0x6086124, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x606d390, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Method get_ArgumentCount, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false

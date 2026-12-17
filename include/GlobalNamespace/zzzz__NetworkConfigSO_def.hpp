@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/NetworkConfigSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__PersistentScriptableObject_def.hpp"
 #include "GlobalNamespace/zzzz__ServiceEnvironment_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(NetworkConfigSO)
 namespace GlobalNamespace {
@@ -182,55 +182,55 @@ public:
 
   constexpr void __cordl_internal_set__useLocalServer(bool value);
 
-  /// @brief Method .ctor, addr 0x61249b4, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x610bc20, size 0xb4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_customLocation, addr 0x612499c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_customLocation, addr 0x610bc08, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_customLocation();
 
-  /// @brief Method get_discoveryPort, addr 0x6124800, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_discoveryPort, addr 0x610ba6c, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_discoveryPort();
 
-  /// @brief Method get_graphAccessToken, addr 0x61248f4, size 0x98, virtual true, abstract: false, final true
+  /// @brief Method get_graphAccessToken, addr 0x610bb60, size 0x98, virtual true, abstract: false, final true
   inline ::StringW get_graphAccessToken();
 
-  /// @brief Method get_graphApiBaseUrl, addr 0x6124828, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_graphApiBaseUrl, addr 0x610ba94, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_graphApiBaseUrl();
 
-  /// @brief Method get_graphAppId, addr 0x612498c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_graphAppId, addr 0x610bbf8, size 0x8, virtual true, abstract: false, final true
   inline uint64_t get_graphAppId();
 
-  /// @brief Method get_graphQLUrl, addr 0x6124830, size 0x50, virtual true, abstract: false, final true
+  /// @brief Method get_graphQLUrl, addr 0x610ba9c, size 0x50, virtual true, abstract: false, final true
   inline ::StringW get_graphQLUrl();
 
-  /// @brief Method get_isDevServer, addr 0x6124888, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method get_isDevServer, addr 0x610baf4, size 0x6c, virtual true, abstract: false, final true
   inline bool get_isDevServer();
 
-  /// @brief Method get_localServerPort, addr 0x61249a4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_localServerPort, addr 0x610bc10, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_localServerPort();
 
-  /// @brief Method get_masterServerPort, addr 0x6124818, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_masterServerPort, addr 0x610ba84, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_masterServerPort();
 
-  /// @brief Method get_maxPartySize, addr 0x61247f8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_maxPartySize, addr 0x610ba64, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_maxPartySize();
 
-  /// @brief Method get_multiplayerPort, addr 0x6124810, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_multiplayerPort, addr 0x610ba7c, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_multiplayerPort();
 
-  /// @brief Method get_partyPort, addr 0x6124808, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_partyPort, addr 0x610ba74, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_partyPort();
 
-  /// @brief Method get_quickPlaySetupUrl, addr 0x6124820, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_quickPlaySetupUrl, addr 0x610ba8c, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_quickPlaySetupUrl();
 
-  /// @brief Method get_remoteAssetsBaseUrl, addr 0x6124880, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_remoteAssetsBaseUrl, addr 0x610baec, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_remoteAssetsBaseUrl();
 
-  /// @brief Method get_serviceEnvironment, addr 0x6124994, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_serviceEnvironment, addr 0x610bc00, size 0x8, virtual true, abstract: false, final true
   inline ::GlobalNamespace::ServiceEnvironment get_serviceEnvironment();
 
-  /// @brief Method get_useLocalServer, addr 0x61249ac, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_useLocalServer, addr 0x610bc18, size 0x8, virtual true, abstract: false, final true
   inline bool get_useLocalServer();
 
   /// @brief Convert to "::GlobalNamespace::INetworkConfig"
@@ -251,7 +251,7 @@ public:
   NetworkConfigSO(NetworkConfigSO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22372 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22288 };
 
   /// [SerializeField]
   /// @brief Field _maxPartySize, offset: 0x18, size: 0x4, def value: None

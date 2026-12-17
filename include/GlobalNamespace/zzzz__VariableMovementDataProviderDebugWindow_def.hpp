@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/VariableMovementDataProviderDebugWindow.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -28,7 +28,7 @@ public:
 
   static inline ::GlobalNamespace::VariableMovementDataProviderDebugWindow* New_ctor();
 
-  /// @brief Method OnGUI, addr 0x5d1db6c, size 0xbf8, virtual false, abstract: false, final false
+  /// @brief Method OnGUI, addr 0x5d0578c, size 0xbf8, virtual false, abstract: false, final false
   inline void OnGUI();
 
   constexpr ::GlobalNamespace::VariableMovementDataProvider* const& __cordl_internal_get__variableMovementDataProvider() const;
@@ -37,7 +37,7 @@ public:
 
   constexpr void __cordl_internal_set__variableMovementDataProvider(::GlobalNamespace::VariableMovementDataProvider* value);
 
-  /// @brief Method .ctor, addr 0x5d1e764, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d06384, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/NoInterpMaxFloatParameter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__VolumeParameter_1_def.hpp"
@@ -34,13 +34,13 @@ public:
 
   constexpr void __cordl_internal_set_max(float_t value);
 
-  /// @brief Method .ctor, addr 0x6c28ba0, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c0fe18, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(float_t value, float_t max, bool overrideState);
 
-  /// @brief Method get_value, addr 0x6c28b84, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_value, addr 0x6c0fdfc, size 0x8, virtual true, abstract: false, final false
   inline float_t get_value();
 
-  /// @brief Method set_value, addr 0x6c28b8c, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method set_value, addr 0x6c0fe04, size 0x14, virtual true, abstract: false, final false
   inline void set_value(float_t value);
 
 protected:
@@ -58,7 +58,7 @@ public:
   NoInterpMaxFloatParameter(NoInterpMaxFloatParameter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9238 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9236 };
 
   /// @brief Field max, offset: 0x18, size: 0x4, def value: None
   float_t ___max;

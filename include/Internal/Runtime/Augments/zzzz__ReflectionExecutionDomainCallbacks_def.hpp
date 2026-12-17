@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Internal/Runtime/Augments/ReflectionExecutionDomainCallbacks.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -25,12 +25,12 @@ namespace Internal::Runtime::Augments {
 class CORDL_TYPE ReflectionExecutionDomainCallbacks : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method CreateMissingMetadataException, addr 0x5f1c320, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method CreateMissingMetadataException, addr 0x5f0358c, size 0x58, virtual false, abstract: false, final false
   inline ::System::Exception* CreateMissingMetadataException(::System::Type* attributeType);
 
   static inline ::Internal::Runtime::Augments::ReflectionExecutionDomainCallbacks* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5f1c31c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f03588, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

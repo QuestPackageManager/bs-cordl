@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/AudioTimeSyncController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__IAudioTimeSource_def.hpp"
@@ -93,7 +93,7 @@ public:
 
   constexpr void __cordl_internal_set_timeScale(float_t value);
 
-  /// @brief Method .ctor, addr 0x5d05554, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ced174, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::AudioClip* audioClip, float_t startSongTime, float_t songTimeOffset, float_t timeScale);
 
 protected:
@@ -274,39 +274,39 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IAudioTimeSource"
   constexpr operator ::GlobalNamespace::IAudioTimeSource*() noexcept;
 
-  /// @brief Method Awake, addr 0x5d045b8, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5cec1d8, size 0x48, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method HandleAudioConfigurationChanged, addr 0x5d04824, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method HandleAudioConfigurationChanged, addr 0x5cec444, size 0x44, virtual false, abstract: false, final false
   inline void HandleAudioConfigurationChanged(bool deviceWasChanged);
 
   static inline ::GlobalNamespace::AudioTimeSyncController* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5d047a4, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5cec3c4, size 0x80, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method Pause, addr 0x5d05470, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method Pause, addr 0x5ced090, size 0x58, virtual false, abstract: false, final false
   inline void Pause();
 
-  /// @brief Method Resume, addr 0x5d054c8, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method Resume, addr 0x5ced0e8, size 0x50, virtual false, abstract: false, final false
   inline void Resume();
 
-  /// @brief Method SeekTo, addr 0x5d0527c, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method SeekTo, addr 0x5cece9c, size 0x1ac, virtual false, abstract: false, final false
   inline void SeekTo(float_t startTimeOffset);
 
-  /// @brief Method SetTimeScale, addr 0x5d05518, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method SetTimeScale, addr 0x5ced138, size 0x28, virtual false, abstract: false, final false
   inline void SetTimeScale(float_t timeScale);
 
-  /// @brief Method Start, addr 0x5d04600, size 0x1a4, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5cec220, size 0x1a4, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method StartSong, addr 0x5d05238, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method StartSong, addr 0x5cece58, size 0x44, virtual false, abstract: false, final false
   inline void StartSong(float_t startTimeOffset);
 
-  /// @brief Method StopSong, addr 0x5d05428, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method StopSong, addr 0x5ced048, size 0x48, virtual false, abstract: false, final false
   inline void StopSong();
 
-  /// @brief Method Update, addr 0x5d04868, size 0x9d0, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5cec488, size 0x9d0, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr float_t const& __cordl_internal_get__audioLatency() const;
@@ -489,73 +489,73 @@ public:
 
   constexpr void __cordl_internal_set_stateChangedEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5d05540, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ced160, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method <get_waitUntilAudioIsLoaded>b__31_0, addr 0x5d05550, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method <get_waitUntilAudioIsLoaded>b__31_0, addr 0x5ced170, size 0x4, virtual false, abstract: false, final false
   inline bool _get_waitUntilAudioIsLoaded_b__31_0();
 
   /// [CompilerGenerated]
-  /// @brief Method add_stateChangedEvent, addr 0x5d0441c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_stateChangedEvent, addr 0x5cec03c, size 0xac, virtual false, abstract: false, final false
   inline void add_stateChangedEvent(::System::Action* value);
 
-  /// @brief Method get_audioLatency, addr 0x5d04404, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_audioLatency, addr 0x5cec024, size 0x8, virtual false, abstract: false, final false
   inline float_t get_audioLatency();
 
-  /// @brief Method get_dspTimeOffset, addr 0x5d04348, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_dspTimeOffset, addr 0x5cebf68, size 0x8, virtual false, abstract: false, final false
   inline double_t get_dspTimeOffset();
 
-  /// @brief Method get_forceNoAudioSyncOrAudioSyncErrorFixing, addr 0x5d0440c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_forceNoAudioSyncOrAudioSyncErrorFixing, addr 0x5cec02c, size 0x8, virtual false, abstract: false, final false
   inline bool get_forceNoAudioSyncOrAudioSyncErrorFixing();
 
-  /// @brief Method get_isAudioLoaded, addr 0x5d04234, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method get_isAudioLoaded, addr 0x5cebe54, size 0xe0, virtual false, abstract: false, final false
   inline bool get_isAudioLoaded();
 
-  /// @brief Method get_isReady, addr 0x5d043f4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_isReady, addr 0x5cec014, size 0x8, virtual true, abstract: false, final true
   inline bool get_isReady();
 
-  /// @brief Method get_lastFrameDeltaSongTime, addr 0x5d040b4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_lastFrameDeltaSongTime, addr 0x5cebcd4, size 0x8, virtual true, abstract: false, final true
   inline float_t get_lastFrameDeltaSongTime();
 
-  /// @brief Method get_songEndTime, addr 0x5d0431c, size 0x24, virtual true, abstract: false, final true
+  /// @brief Method get_songEndTime, addr 0x5cebf3c, size 0x24, virtual true, abstract: false, final true
   inline float_t get_songEndTime();
 
-  /// @brief Method get_songFailedToLoad, addr 0x5d04158, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method get_songFailedToLoad, addr 0x5cebd78, size 0xdc, virtual false, abstract: false, final false
   inline bool get_songFailedToLoad();
 
-  /// @brief Method get_songLength, addr 0x5d040bc, size 0x9c, virtual true, abstract: false, final true
+  /// @brief Method get_songLength, addr 0x5cebcdc, size 0x9c, virtual true, abstract: false, final true
   inline float_t get_songLength();
 
-  /// @brief Method get_songTime, addr 0x5d040ac, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_songTime, addr 0x5cebccc, size 0x8, virtual true, abstract: false, final true
   inline float_t get_songTime();
 
-  /// @brief Method get_songTimeOffset, addr 0x5d043fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_songTimeOffset, addr 0x5cec01c, size 0x8, virtual false, abstract: false, final false
   inline float_t get_songTimeOffset();
 
-  /// @brief Method get_startSongTime, addr 0x5d04314, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_startSongTime, addr 0x5cebf34, size 0x8, virtual false, abstract: false, final false
   inline float_t get_startSongTime();
 
-  /// @brief Method get_state, addr 0x5d040a4, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_state, addr 0x5cebcc4, size 0x8, virtual true, abstract: false, final true
   inline ::GlobalNamespace::IAudioTimeSource_State get_state();
 
-  /// @brief Method get_timeScale, addr 0x5d04340, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_timeScale, addr 0x5cebf60, size 0x8, virtual true, abstract: false, final true
   inline float_t get_timeScale();
 
-  /// @brief Method get_timeSinceStart, addr 0x5d04574, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_timeSinceStart, addr 0x5cec194, size 0x44, virtual false, abstract: false, final false
   inline float_t get_timeSinceStart();
 
-  /// @brief Method get_waitUntilAudioIsLoaded, addr 0x5d04350, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_waitUntilAudioIsLoaded, addr 0x5cebf70, size 0xa4, virtual false, abstract: false, final false
   inline ::UnityEngine::WaitUntil* get_waitUntilAudioIsLoaded();
 
   /// @brief Convert to "::GlobalNamespace::IAudioTimeSource"
   constexpr ::GlobalNamespace::IAudioTimeSource* i___GlobalNamespace__IAudioTimeSource() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_stateChangedEvent, addr 0x5d044c8, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_stateChangedEvent, addr 0x5cec0e8, size 0xac, virtual false, abstract: false, final false
   inline void remove_stateChangedEvent(::System::Action* value);
 
-  /// @brief Method set_forceNoAudioSyncOrAudioSyncErrorFixing, addr 0x5d04414, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_forceNoAudioSyncOrAudioSyncErrorFixing, addr 0x5cec034, size 0x8, virtual false, abstract: false, final false
   inline void set_forceNoAudioSyncOrAudioSyncErrorFixing(bool value);
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/GetPackIdsConsoleCommand.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ConsoleCommandBase_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(GetPackIdsConsoleCommand)
 namespace GlobalNamespace {
 class BeatmapLevelsModel;
@@ -40,7 +40,7 @@ public:
 
   __declspec(property(get = get_description)) ::StringW description;
 
-  /// @brief Method ExecuteAsync, addr 0x3588408, size 0x45c, virtual true, abstract: false, final false
+  /// @brief Method ExecuteAsync, addr 0x3572c20, size 0x45c, virtual true, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<bool>* ExecuteAsync(::System::Collections::Generic::List_1<::GlobalNamespace::ConsoleMessage>* messages);
 
   static inline ::GlobalNamespace::GetPackIdsConsoleCommand* New_ctor();
@@ -51,13 +51,13 @@ public:
 
   constexpr void __cordl_internal_set__beatmapLevelsModel(::GlobalNamespace::BeatmapLevelsModel* value);
 
-  /// @brief Method .ctor, addr 0x3588864, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x357307c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_commandName, addr 0x3588380, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_commandName, addr 0x3572b98, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_commandName();
 
-  /// @brief Method get_description, addr 0x35883c4, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_description, addr 0x3572bdc, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_description();
 
 protected:
@@ -75,7 +75,7 @@ public:
   GetPackIdsConsoleCommand(GetPackIdsConsoleCommand const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19784 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19782 };
 
   /// [Inject]
   /// @brief Field _beatmapLevelsModel, offset: 0x38, size: 0x8, def value: None

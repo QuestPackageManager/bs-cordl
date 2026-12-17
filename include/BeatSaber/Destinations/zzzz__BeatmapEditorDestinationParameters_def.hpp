@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Destinations/BeatmapEditorDestinationParameters.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapCharacteristic_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "System/zzzz__Nullable_1_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "System/zzzz__ValueTuple_2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(BeatmapEditorDestinationParameters)
 namespace GlobalNamespace {
 struct BeatmapCharacteristic;
@@ -71,10 +71,10 @@ public:
 
   constexpr void __cordl_internal_set_startLevel(::System::Nullable_1<::System::ValueTuple_2<::GlobalNamespace::BeatmapCharacteristic, ::GlobalNamespace::BeatmapDifficulty>> value);
 
-  /// @brief Method .ctor, addr 0x352ac94, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x351e49c, size 0x24, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x352acb8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x351e4c0, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(/* [Nullable(1)] */ ::StringW projectPath, bool ignoreTempFolder, /* [TupleElementNames(new[] { "characteristic", "difficulty" })] */
                     ::System::Nullable_1<::System::ValueTuple_2<::GlobalNamespace::BeatmapCharacteristic, ::GlobalNamespace::BeatmapDifficulty>> startLevel);
 
@@ -93,7 +93,7 @@ public:
   BeatmapEditorDestinationParameters(BeatmapEditorDestinationParameters const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23926 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23842 };
 
   /// [Nullable(1)]
   /// @brief Field projectPath, offset: 0x10, size: 0x8, def value: None

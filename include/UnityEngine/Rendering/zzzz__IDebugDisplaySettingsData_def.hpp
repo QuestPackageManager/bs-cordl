@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/IDebugDisplaySettingsData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 CORDL_MODULE_EXPORT(IDebugDisplaySettingsData)
@@ -30,7 +30,7 @@ public:
   /// @brief Method CreatePanel, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::UnityEngine::Rendering::IDebugDisplaySettingsPanelDisposable* CreatePanel();
 
-  /// @brief Method Reset, addr 0x6bc3634, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x6baa8ac, size 0x4, virtual true, abstract: false, final false
   inline void Reset();
 
   /// @brief Convert to "::UnityEngine::Rendering::IDebugDisplaySettingsQuery"
@@ -41,7 +41,7 @@ public:
   IDebugDisplaySettingsData(IDebugDisplaySettingsData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8919 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 8917 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

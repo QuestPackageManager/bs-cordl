@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/Input/Pose.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/XR/zzzz__InputTrackingState_def.hpp"
@@ -45,56 +45,56 @@ public:
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_angularVelocity, addr 0x6e7a180, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_angularVelocity, addr 0x6e613f8, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_angularVelocity();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_isTracked, addr 0x6e7a118, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isTracked, addr 0x6e61390, size 0x8, virtual false, abstract: false, final false
   inline bool get_isTracked();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_position, addr 0x6e7a138, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_position, addr 0x6e613b0, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_position();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_rotation, addr 0x6e7a150, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_rotation, addr 0x6e613c8, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Quaternion get_rotation();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_trackingState, addr 0x6e7a128, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_trackingState, addr 0x6e613a0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::XR::InputTrackingState get_trackingState();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_velocity, addr 0x6e7a168, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_velocity, addr 0x6e613e0, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_velocity();
 
   /// [CompilerGenerated]
-  /// @brief Method set_angularVelocity, addr 0x6e7a18c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_angularVelocity, addr 0x6e61404, size 0xc, virtual false, abstract: false, final false
   inline void set_angularVelocity(::UnityEngine::Vector3 value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_isTracked, addr 0x6e7a120, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isTracked, addr 0x6e61398, size 0x8, virtual false, abstract: false, final false
   inline void set_isTracked(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_position, addr 0x6e7a144, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_position, addr 0x6e613bc, size 0xc, virtual false, abstract: false, final false
   inline void set_position(::UnityEngine::Vector3 value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_rotation, addr 0x6e7a15c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_rotation, addr 0x6e613d4, size 0xc, virtual false, abstract: false, final false
   inline void set_rotation(::UnityEngine::Quaternion value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_trackingState, addr 0x6e7a130, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_trackingState, addr 0x6e613a8, size 0x8, virtual false, abstract: false, final false
   inline void set_trackingState(::UnityEngine::XR::InputTrackingState value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_velocity, addr 0x6e7a174, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_velocity, addr 0x6e613ec, size 0xc, virtual false, abstract: false, final false
   inline void set_velocity(::UnityEngine::Vector3 value);
 
   // Ctor Parameters []
@@ -110,7 +110,7 @@ public:
                  ::UnityEngine::Quaternion _rotation_k__BackingField, ::UnityEngine::Vector3 _velocity_k__BackingField, ::UnityEngine::Vector3 _angularVelocity_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17537 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17535 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x3c };

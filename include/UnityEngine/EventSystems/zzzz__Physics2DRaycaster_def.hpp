@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/EventSystems/Physics2DRaycaster.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/EventSystems/zzzz__PhysicsRaycaster_def.hpp"
 #include "UnityEngine/zzzz__RaycastHit2D_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(Physics2DRaycaster)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -37,7 +37,7 @@ public:
 
   static inline ::UnityEngine::EventSystems::Physics2DRaycaster* New_ctor();
 
-  /// @brief Method Raycast, addr 0x72fc82c, size 0x694, virtual true, abstract: false, final false
+  /// @brief Method Raycast, addr 0x72e3ab0, size 0x694, virtual true, abstract: false, final false
   inline void Raycast(::UnityEngine::EventSystems::PointerEventData* eventData, ::System::Collections::Generic::List_1<::UnityEngine::EventSystems::RaycastResult>* resultAppendList);
 
   constexpr ::ArrayW<::UnityEngine::RaycastHit2D> const& __cordl_internal_get_m_Hits() const;
@@ -46,7 +46,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Hits(::ArrayW<::UnityEngine::RaycastHit2D> value);
 
-  /// @brief Method .ctor, addr 0x72fc814, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72e3a98, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -64,7 +64,7 @@ public:
   Physics2DRaycaster(Physics2DRaycaster const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18132 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18130 };
 
   /// @brief Field m_Hits, offset: 0x48, size: 0x8, def value: None
   ::ArrayW<::UnityEngine::RaycastHit2D> ___m_Hits;

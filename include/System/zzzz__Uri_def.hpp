@@ -1,14 +1,14 @@
 #pragma once
 // IWYU pragma private; include "System/Uri.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "System/zzzz__UriFormat_def.hpp"
 #include "System/zzzz__UriIdnScope_def.hpp"
 #include "System/zzzz__UriKind_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(Uri)
@@ -344,7 +344,7 @@ public:
   static ::System::Uri_Flags const Zero;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12002 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12000 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };
@@ -379,7 +379,7 @@ public:
   constexpr Uri_Offset(uint16_t Scheme, uint16_t User, uint16_t Host, uint16_t PortValue, uint16_t Path, uint16_t Query, uint16_t Fragment, uint16_t End) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12004 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12002 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -494,7 +494,7 @@ public:
 
   constexpr void __cordl_internal_set_String(::StringW value);
 
-  /// @brief Method .ctor, addr 0x67dbcd8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67c2f50, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -512,7 +512,7 @@ public:
   Uri_UriInfo(Uri_UriInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12003 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12001 };
 
   /// @brief Field Host, offset: 0x10, size: 0x8, def value: None
   ::StringW ___Host;
@@ -613,7 +613,7 @@ public:
 
   constexpr void __cordl_internal_set_RemoteUrl(::StringW value);
 
-  /// @brief Method .ctor, addr 0x67dbcdc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67c2f54, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -631,7 +631,7 @@ public:
   Uri_MoreInfo(Uri_MoreInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12005 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12003 };
 
   /// @brief Field Path, offset: 0x10, size: 0x8, def value: None
   ::StringW ___Path;
@@ -737,7 +737,7 @@ public:
   static ::System::Uri_Check const ReservedFound;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12006 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12004 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -929,200 +929,200 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*() noexcept;
 
-  /// @brief Method AllowIdnStatic, addr 0x678755c, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method AllowIdnStatic, addr 0x676e7d4, size 0xd4, virtual false, abstract: false, final false
   inline bool AllowIdnStatic(::System::UriParser* syntax, ::System::Uri_Flags flags);
 
-  /// @brief Method CalculateCaseInsensitiveHashCode, addr 0x678ca3c, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method CalculateCaseInsensitiveHashCode, addr 0x6773cb4, size 0xb4, virtual false, abstract: false, final false
   static inline int32_t CalculateCaseInsensitiveHashCode(::StringW text);
 
-  /// @brief Method CheckAuthorityHelper, addr 0x678e0ec, size 0xca0, virtual false, abstract: false, final false
+  /// @brief Method CheckAuthorityHelper, addr 0x6775364, size 0xca0, virtual false, abstract: false, final false
   inline uint16_t CheckAuthorityHelper(char16_t* pString, uint16_t idx, uint16_t length, ::by_ref<::System::ParsingError> err, ::by_ref<::System::Uri_Flags> flags, ::System::UriParser* syntax,
                                        ::by_ref<::StringW> newHost);
 
-  /// @brief Method CheckAuthorityHelperHandleAnyHostIri, addr 0x6791bf4, size 0x2ac, virtual false, abstract: false, final false
+  /// @brief Method CheckAuthorityHelperHandleAnyHostIri, addr 0x6778e6c, size 0x2ac, virtual false, abstract: false, final false
   inline void CheckAuthorityHelperHandleAnyHostIri(char16_t* pString, int32_t startInput, int32_t end, bool iriParsing, bool hasUnicode, ::System::UriParser* syntax,
                                                    ::by_ref<::System::Uri_Flags> flags, ::by_ref<::StringW> newHost, ::by_ref<::System::ParsingError> err);
 
-  /// @brief Method CheckAuthorityHelperHandleDnsIri, addr 0x67918ac, size 0x348, virtual false, abstract: false, final false
+  /// @brief Method CheckAuthorityHelperHandleDnsIri, addr 0x6778b24, size 0x348, virtual false, abstract: false, final false
   inline void CheckAuthorityHelperHandleDnsIri(char16_t* pString, uint16_t start, int32_t end, int32_t startInput, bool iriParsing, bool hasUnicode, ::System::UriParser* syntax,
                                                ::StringW userInfoString, ::by_ref<::System::Uri_Flags> flags, ::by_ref<bool> justNormalized, ::by_ref<::StringW> newHost,
                                                ::by_ref<::System::ParsingError> err);
 
-  /// @brief Method CheckCanonical, addr 0x678f428, size 0x424, virtual false, abstract: false, final false
+  /// @brief Method CheckCanonical, addr 0x67766a0, size 0x424, virtual false, abstract: false, final false
   inline ::System::Uri_Check CheckCanonical(char16_t* str, ::by_ref<uint16_t> idx, uint16_t end, char16_t delim);
 
-  /// @brief Method CheckForColonInFirstPathSegment, addr 0x678d3c0, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method CheckForColonInFirstPathSegment, addr 0x6774638, size 0xc4, virtual false, abstract: false, final false
   static inline bool CheckForColonInFirstPathSegment(::StringW uriString);
 
-  /// @brief Method CheckForConfigLoad, addr 0x6792758, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method CheckForConfigLoad, addr 0x67799d0, size 0xc0, virtual false, abstract: false, final false
   inline bool CheckForConfigLoad(::StringW data);
 
-  /// @brief Method CheckForEscapedUnreserved, addr 0x679293c, size 0x1d0, virtual false, abstract: false, final false
+  /// @brief Method CheckForEscapedUnreserved, addr 0x6779bb4, size 0x1d0, virtual false, abstract: false, final false
   inline bool CheckForEscapedUnreserved(::StringW data);
 
-  /// @brief Method CheckForUnicode, addr 0x6792818, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method CheckForUnicode, addr 0x6779a90, size 0x124, virtual false, abstract: false, final false
   inline bool CheckForUnicode(::StringW data);
 
-  /// @brief Method CheckKnownSchemes, addr 0x679139c, size 0x510, virtual false, abstract: false, final false
+  /// @brief Method CheckKnownSchemes, addr 0x6778614, size 0x510, virtual false, abstract: false, final false
   static inline bool CheckKnownSchemes(int64_t* lptr, uint16_t nChars, ::by_ref<::System::UriParser*> syntax);
 
-  /// @brief Method CheckSchemeName, addr 0x678c6ac, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method CheckSchemeName, addr 0x6773924, size 0x118, virtual false, abstract: false, final false
   static inline bool CheckSchemeName(::StringW schemeName);
 
-  /// @brief Method CheckSchemeSyntax, addr 0x6789ad0, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method CheckSchemeSyntax, addr 0x6770d48, size 0x144, virtual false, abstract: false, final false
   static inline ::System::ParsingError CheckSchemeSyntax(char16_t* ptr, uint16_t length, ::by_ref<::System::UriParser*> syntax);
 
-  /// @brief Method CombineUri, addr 0x6789c3c, size 0x8b0, virtual false, abstract: false, final false
+  /// @brief Method CombineUri, addr 0x6770eb4, size 0x8b0, virtual false, abstract: false, final false
   static inline ::StringW CombineUri(::System::Uri* basePart, ::StringW relativePart, ::System::UriFormat uriFormat);
 
-  /// @brief Method Compress, addr 0x678ba78, size 0x46c, virtual false, abstract: false, final false
+  /// @brief Method Compress, addr 0x6772cf0, size 0x46c, virtual false, abstract: false, final false
   static inline ::ArrayW<char16_t> Compress(::ArrayW<char16_t> dest, uint16_t start, ::by_ref<int32_t> destLength, ::System::UriParser* syntax);
 
-  /// @brief Method CreateHelper, addr 0x6792b0c, size 0x24c, virtual false, abstract: false, final false
+  /// @brief Method CreateHelper, addr 0x6779d84, size 0x24c, virtual false, abstract: false, final false
   static inline ::System::Uri* CreateHelper(::StringW uriString, bool dontEscape, ::System::UriKind uriKind, ::by_ref<::System::UriFormatException*> e);
 
-  /// @brief Method CreateHostString, addr 0x6788920, size 0x3c8, virtual false, abstract: false, final false
+  /// @brief Method CreateHostString, addr 0x676fb98, size 0x3c8, virtual false, abstract: false, final false
   inline void CreateHostString();
 
-  /// @brief Method CreateHostStringHelper, addr 0x678f25c, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method CreateHostStringHelper, addr 0x67764d4, size 0x1cc, virtual false, abstract: false, final false
   static inline ::StringW CreateHostStringHelper(::StringW str, uint16_t idx, uint16_t end, ::by_ref<::System::Uri_Flags> flags, ::by_ref<::StringW> scopeId);
 
-  /// @brief Method CreateThis, addr 0x6788d44, size 0x1ac, virtual false, abstract: false, final false
+  /// @brief Method CreateThis, addr 0x676ffbc, size 0x1ac, virtual false, abstract: false, final false
   inline void CreateThis(::StringW uri, bool dontEscape, ::System::UriKind uriKind);
 
-  /// @brief Method CreateThisFromUri, addr 0x67895dc, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method CreateThisFromUri, addr 0x6770854, size 0x11c, virtual false, abstract: false, final false
   inline void CreateThisFromUri(::System::Uri* otherUri);
 
-  /// @brief Method CreateUri, addr 0x6788ff4, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method CreateUri, addr 0x677026c, size 0x190, virtual false, abstract: false, final false
   inline void CreateUri(::System::Uri* baseUri, ::StringW relativeUri, bool dontEscape);
 
-  /// @brief Method CreateUriInfo, addr 0x6787708, size 0x574, virtual false, abstract: false, final false
+  /// @brief Method CreateUriInfo, addr 0x676e980, size 0x574, virtual false, abstract: false, final false
   inline void CreateUriInfo(::System::Uri_Flags cF);
 
-  /// @brief Method EnsureHostString, addr 0x67888c0, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method EnsureHostString, addr 0x676fb38, size 0x60, virtual false, abstract: false, final false
   inline void EnsureHostString(bool allowDnsOptimization);
 
-  /// @brief Method EnsureParseRemaining, addr 0x6787c7c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method EnsureParseRemaining, addr 0x676eef4, size 0x10, virtual false, abstract: false, final false
   inline void EnsureParseRemaining();
 
-  /// @brief Method EnsureUriInfo, addr 0x67876e4, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method EnsureUriInfo, addr 0x676e95c, size 0x24, virtual false, abstract: false, final false
   inline ::System::Uri_UriInfo* EnsureUriInfo();
 
-  /// @brief Method Equals, addr 0x678cdfc, size 0x504, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6774074, size 0x504, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* comparand);
 
-  /// @brief Method EscapeDataString, addr 0x679396c, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method EscapeDataString, addr 0x677abe4, size 0x110, virtual false, abstract: false, final false
   static inline ::StringW EscapeDataString(::StringW stringToEscape);
 
-  /// @brief Method EscapeUnescapeIri, addr 0x679137c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method EscapeUnescapeIri, addr 0x67785f4, size 0x20, virtual false, abstract: false, final false
   inline ::StringW EscapeUnescapeIri(::StringW input, int32_t start, int32_t end, ::System::UriComponents component);
 
-  /// @brief Method EscapeUriString, addr 0x679385c, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method EscapeUriString, addr 0x677aad4, size 0x110, virtual false, abstract: false, final false
   static inline ::StringW EscapeUriString(::StringW stringToEscape);
 
-  /// @brief Method FindEndOfComponent, addr 0x679136c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method FindEndOfComponent, addr 0x67785e4, size 0x10, virtual false, abstract: false, final false
   inline void FindEndOfComponent(::StringW input, ::by_ref<uint16_t> idx, uint16_t end, char16_t delim);
 
-  /// @brief Method FindEndOfComponent, addr 0x6792008, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method FindEndOfComponent, addr 0x6779280, size 0x68, virtual false, abstract: false, final false
   inline void FindEndOfComponent(char16_t* str, ::by_ref<uint16_t> idx, uint16_t end, char16_t delim);
 
-  /// @brief Method FromHex, addr 0x678c87c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method FromHex, addr 0x6773af4, size 0x8c, virtual false, abstract: false, final false
   static inline int32_t FromHex(char16_t digit);
 
-  /// @brief Method GetCanonicalPath, addr 0x6790d04, size 0x668, virtual false, abstract: false, final false
+  /// @brief Method GetCanonicalPath, addr 0x6777f7c, size 0x668, virtual false, abstract: false, final false
   inline ::ArrayW<char16_t> GetCanonicalPath(::ArrayW<char16_t> dest, ::by_ref<int32_t> pos, ::System::UriFormat formatAs);
 
-  /// @brief Method GetCombinedString, addr 0x6789900, size 0x1d0, virtual false, abstract: false, final false
+  /// @brief Method GetCombinedString, addr 0x6770b78, size 0x1d0, virtual false, abstract: false, final false
   static inline ::System::ParsingError GetCombinedString(::System::Uri* baseUri, ::StringW relativeStr, bool dontEscape, ::by_ref<::StringW> result);
 
-  /// @brief Method GetComponents, addr 0x678f84c, size 0x1a0, virtual false, abstract: false, final false
+  /// @brief Method GetComponents, addr 0x6776ac4, size 0x1a0, virtual false, abstract: false, final false
   inline ::StringW GetComponents(::System::UriComponents components, ::System::UriFormat format);
 
-  /// @brief Method GetComponentsHelper, addr 0x678cbb4, size 0x214, virtual false, abstract: false, final false
+  /// @brief Method GetComponentsHelper, addr 0x6773e2c, size 0x214, virtual false, abstract: false, final false
   inline ::StringW GetComponentsHelper(::System::UriComponents uriComponents, ::System::UriFormat uriFormat);
 
-  /// @brief Method GetEscapedParts, addr 0x678f9ec, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method GetEscapedParts, addr 0x6776c64, size 0xd4, virtual false, abstract: false, final false
   inline ::StringW GetEscapedParts(::System::UriComponents uriParts);
 
-  /// @brief Method GetException, addr 0x678a4ec, size 0x218, virtual false, abstract: false, final false
+  /// @brief Method GetException, addr 0x6771764, size 0x218, virtual false, abstract: false, final false
   static inline ::System::UriFormatException* GetException(::System::ParsingError err);
 
-  /// @brief Method GetHashCode, addr 0x678c908, size 0x134, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6773b80, size 0x134, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetHostViaCustomSyntax, addr 0x678ee60, size 0x3fc, virtual false, abstract: false, final false
+  /// @brief Method GetHostViaCustomSyntax, addr 0x67760d8, size 0x3fc, virtual false, abstract: false, final false
   inline void GetHostViaCustomSyntax();
 
-  /// @brief Method GetLocalPath, addr 0x678ab90, size 0x5e0, virtual false, abstract: false, final false
+  /// @brief Method GetLocalPath, addr 0x6771e08, size 0x5e0, virtual false, abstract: false, final false
   inline ::StringW GetLocalPath();
 
-  /// @brief Method GetObjectData, addr 0x678a814, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method GetObjectData, addr 0x6771a8c, size 0xe0, virtual false, abstract: false, final false
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* serializationInfo, ::System::Runtime::Serialization::StreamingContext streamingContext);
 
-  /// @brief Method GetParts, addr 0x678a8f4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetParts, addr 0x6771b6c, size 0x4, virtual false, abstract: false, final false
   inline ::StringW GetParts(::System::UriComponents uriParts, ::System::UriFormat formatAs);
 
-  /// @brief Method GetRelativeSerializationString, addr 0x6792fac, size 0x22c, virtual false, abstract: false, final false
+  /// @brief Method GetRelativeSerializationString, addr 0x677a224, size 0x22c, virtual false, abstract: false, final false
   inline ::StringW GetRelativeSerializationString(::System::UriFormat format);
 
-  /// @brief Method GetUnescapedParts, addr 0x678bee4, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method GetUnescapedParts, addr 0x677315c, size 0xdc, virtual false, abstract: false, final false
   inline ::StringW GetUnescapedParts(::System::UriComponents uriParts, ::System::UriFormat formatAs);
 
-  /// @brief Method GetUriPartsFromUserString, addr 0x678fac0, size 0x5e0, virtual false, abstract: false, final false
+  /// @brief Method GetUriPartsFromUserString, addr 0x6776d38, size 0x5e0, virtual false, abstract: false, final false
   inline ::StringW GetUriPartsFromUserString(::System::UriComponents uriParts);
 
-  /// @brief Method HexEscape, addr 0x678c590, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method HexEscape, addr 0x6773808, size 0xf4, virtual false, abstract: false, final false
   static inline ::StringW HexEscape(char16_t character);
 
-  /// @brief Method InFact, addr 0x67876c8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method InFact, addr 0x676e940, size 0x10, virtual false, abstract: false, final false
   inline bool InFact(::System::Uri_Flags flags);
 
-  /// @brief Method InitializeUri, addr 0x679229c, size 0x4bc, virtual false, abstract: false, final false
+  /// @brief Method InitializeUri, addr 0x6779514, size 0x4bc, virtual false, abstract: false, final false
   inline void InitializeUri(::System::ParsingError err, ::System::UriKind uriKind, ::by_ref<::System::UriFormatException*> e);
 
-  /// @brief Method InitializeUriConfig, addr 0x678b8dc, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method InitializeUriConfig, addr 0x6772b54, size 0x19c, virtual false, abstract: false, final false
   static inline void InitializeUriConfig();
 
-  /// @brief Method InternalEscapeString, addr 0x678d484, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method InternalEscapeString, addr 0x67746fc, size 0xc4, virtual false, abstract: false, final false
   static inline ::StringW InternalEscapeString(::StringW rawString);
 
-  /// @brief Method InternalIsWellFormedOriginalString, addr 0x6793200, size 0x434, virtual false, abstract: false, final false
+  /// @brief Method InternalIsWellFormedOriginalString, addr 0x677a478, size 0x434, virtual false, abstract: false, final false
   inline bool InternalIsWellFormedOriginalString();
 
-  /// @brief Method IriParsingStatic, addr 0x6787404, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method IriParsingStatic, addr 0x676e67c, size 0x88, virtual false, abstract: false, final false
   static inline bool IriParsingStatic(::System::UriParser* syntax);
 
-  /// @brief Method IsAsciiLetter, addr 0x678c7c4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method IsAsciiLetter, addr 0x6773a3c, size 0x18, virtual false, abstract: false, final false
   static inline bool IsAsciiLetter(char16_t character);
 
-  /// @brief Method IsAsciiLetterOrDigit, addr 0x678c7dc, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method IsAsciiLetterOrDigit, addr 0x6773a54, size 0x70, virtual false, abstract: false, final false
   static inline bool IsAsciiLetterOrDigit(char16_t character);
 
-  /// @brief Method IsBaseOf, addr 0x6793a8c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method IsBaseOf, addr 0x677ad04, size 0x84, virtual false, abstract: false, final false
   inline bool IsBaseOf(::System::Uri* uri);
 
-  /// @brief Method IsBaseOfHelper, addr 0x6793b10, size 0x1c8, virtual false, abstract: false, final false
+  /// @brief Method IsBaseOfHelper, addr 0x677ad88, size 0x1c8, virtual false, abstract: false, final false
   inline bool IsBaseOfHelper(::System::Uri* uriLink);
 
-  /// @brief Method IsBidiControlCharacter, addr 0x6792274, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method IsBidiControlCharacter, addr 0x67794ec, size 0x28, virtual false, abstract: false, final false
   static inline bool IsBidiControlCharacter(char16_t ch);
 
-  /// @brief Method IsGenDelim, addr 0x678c684, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method IsGenDelim, addr 0x67738fc, size 0x28, virtual false, abstract: false, final false
   static inline bool IsGenDelim(char16_t ch);
 
-  /// @brief Method IsHexDigit, addr 0x678c84c, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method IsHexDigit, addr 0x6773ac4, size 0x30, virtual false, abstract: false, final false
   static inline bool IsHexDigit(char16_t character);
 
-  /// @brief Method IsIntranet, addr 0x678763c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method IsIntranet, addr 0x676e8b4, size 0x8, virtual false, abstract: false, final false
   inline bool IsIntranet(::StringW schemeHost);
 
-  /// @brief Method IsLWS, addr 0x678e0cc, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method IsLWS, addr 0x6775344, size 0x20, virtual false, abstract: false, final false
   static inline bool IsLWS(char16_t ch);
 
-  /// @brief Method IsWellFormedOriginalString, addr 0x67931d8, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method IsWellFormedOriginalString, addr 0x677a450, size 0x28, virtual false, abstract: false, final false
   inline bool IsWellFormedOriginalString();
 
-  /// @brief Method IsWellFormedUriString, addr 0x6793634, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method IsWellFormedUriString, addr 0x677a8ac, size 0xa4, virtual false, abstract: false, final false
   static inline bool IsWellFormedUriString(::StringW uriString, ::System::UriKind uriKind);
 
   static inline ::System::Uri* New_ctor(::System::Uri* baseUri, ::StringW relativeUri);
@@ -1137,70 +1137,70 @@ public:
 
   static inline ::System::Uri* New_ctor(::StringW uriString, ::System::UriKind uriKind);
 
-  /// @brief Method NotAny, addr 0x678754c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method NotAny, addr 0x676e7c4, size 0x10, virtual false, abstract: false, final false
   inline bool NotAny(::System::Uri_Flags flags);
 
-  /// @brief Method ParseMinimal, addr 0x678da8c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method ParseMinimal, addr 0x6774d04, size 0x84, virtual false, abstract: false, final false
   inline ::System::UriFormatException* ParseMinimal();
 
-  /// @brief Method ParseRemaining, addr 0x6787c8c, size 0xc34, virtual false, abstract: false, final false
+  /// @brief Method ParseRemaining, addr 0x676ef04, size 0xc34, virtual false, abstract: false, final false
   inline void ParseRemaining();
 
-  /// @brief Method ParseScheme, addr 0x678d548, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method ParseScheme, addr 0x67747c0, size 0xd0, virtual false, abstract: false, final false
   static inline ::System::ParsingError ParseScheme(::StringW uriString, ::by_ref<::System::Uri_Flags> flags, ::by_ref<::System::UriParser*> syntax);
 
-  /// @brief Method ParseSchemeCheckImplicitFile, addr 0x678d618, size 0x474, virtual false, abstract: false, final false
+  /// @brief Method ParseSchemeCheckImplicitFile, addr 0x6774890, size 0x474, virtual false, abstract: false, final false
   static inline uint16_t ParseSchemeCheckImplicitFile(char16_t* uriString, uint16_t length, ::by_ref<::System::ParsingError> err, ::by_ref<::System::Uri_Flags> flags,
                                                       ::by_ref<::System::UriParser*> syntax);
 
-  /// @brief Method PrivateParseMinimal, addr 0x678db10, size 0x5bc, virtual false, abstract: false, final false
+  /// @brief Method PrivateParseMinimal, addr 0x6774d88, size 0x5bc, virtual false, abstract: false, final false
   inline ::System::ParsingError PrivateParseMinimal();
 
-  /// @brief Method PrivateParseMinimalIri, addr 0x678ed8c, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method PrivateParseMinimalIri, addr 0x6776004, size 0xd4, virtual false, abstract: false, final false
   inline void PrivateParseMinimalIri(::StringW newHost, uint16_t idx);
 
-  /// @brief Method ReCreateParts, addr 0x67900a0, size 0xc64, virtual false, abstract: false, final false
+  /// @brief Method ReCreateParts, addr 0x6777318, size 0xc64, virtual false, abstract: false, final false
   inline ::StringW ReCreateParts(::System::UriComponents parts, uint16_t nonCanonical, ::System::UriFormat formatAs);
 
-  /// @brief Method ResolveHelper, addr 0x6789184, size 0x410, virtual false, abstract: false, final false
+  /// @brief Method ResolveHelper, addr 0x67703fc, size 0x410, virtual false, abstract: false, final false
   static inline ::System::Uri* ResolveHelper(::System::Uri* baseUri, ::System::Uri* relativeUri, ::by_ref<::StringW> newUriString, ::by_ref<bool> userEscaped,
                                              ::by_ref<::System::UriFormatException*> e);
 
-  /// @brief Method SetUserDrivenParsing, addr 0x6787650, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method SetUserDrivenParsing, addr 0x676e8c8, size 0x14, virtual false, abstract: false, final false
   inline void SetUserDrivenParsing();
 
-  /// @brief Method StaticInFact, addr 0x67876d8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method StaticInFact, addr 0x676e950, size 0xc, virtual false, abstract: false, final false
   static inline bool StaticInFact(::System::Uri_Flags allFlags, ::System::Uri_Flags checkFlags);
 
-  /// @brief Method StaticIsFile, addr 0x678b7f4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method StaticIsFile, addr 0x6772a6c, size 0x18, virtual false, abstract: false, final false
   static inline bool StaticIsFile(::System::UriParser* syntax);
 
-  /// @brief Method StaticNotAny, addr 0x6787630, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method StaticNotAny, addr 0x676e8a8, size 0xc, virtual false, abstract: false, final false
   static inline bool StaticNotAny(::System::Uri_Flags allFlags, ::System::Uri_Flags checkFlags);
 
-  /// @brief Method StripBidiControlCharacter, addr 0x6791ea0, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method StripBidiControlCharacter, addr 0x6779118, size 0x168, virtual false, abstract: false, final false
   static inline ::StringW StripBidiControlCharacter(char16_t* strToClean, int32_t start, int32_t length);
 
-  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x678a810, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x6771a88, size 0x4, virtual true, abstract: false, final true
   inline void System_Runtime_Serialization_ISerializable_GetObjectData(::System::Runtime::Serialization::SerializationInfo* serializationInfo,
                                                                        ::System::Runtime::Serialization::StreamingContext streamingContext);
 
-  /// @brief Method ToString, addr 0x678caf0, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6773d68, size 0xc4, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method TryCreate, addr 0x6792d58, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method TryCreate, addr 0x6779fd0, size 0xdc, virtual false, abstract: false, final false
   static inline bool TryCreate(::System::Uri* baseUri, ::StringW relativeUri, ::by_ref<::System::Uri*> result);
 
-  /// @brief Method TryCreate, addr 0x6792e34, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method TryCreate, addr 0x677a0ac, size 0x178, virtual false, abstract: false, final false
   static inline bool TryCreate(::System::Uri* baseUri, ::System::Uri* relativeUri, ::by_ref<::System::Uri*> result);
 
-  /// @brief Method TryCreate, addr 0x678d300, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method TryCreate, addr 0x6774578, size 0xc0, virtual false, abstract: false, final false
   static inline bool TryCreate(::StringW uriString, ::System::UriKind uriKind, ::by_ref<::System::Uri*> result);
 
-  /// @brief Method UnescapeDataString, addr 0x67936d8, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method UnescapeDataString, addr 0x677a950, size 0x184, virtual false, abstract: false, final false
   static inline ::StringW UnescapeDataString(::StringW stringToUnescape);
 
-  /// @brief Method UnescapeOnly, addr 0x6792070, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method UnescapeOnly, addr 0x67792e8, size 0x1f8, virtual false, abstract: false, final false
   static inline void UnescapeOnly(char16_t* pch, int32_t start, ::by_ref<int32_t> end, char16_t ch1, char16_t ch2, char16_t ch3);
 
   constexpr ::StringW const& __cordl_internal_get_m_DnsSafeHost() const;
@@ -1245,22 +1245,22 @@ public:
 
   constexpr void __cordl_internal_set_m_originalUnicodeString(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6788f4c, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67701c4, size 0x98, virtual false, abstract: false, final false
   inline void _ctor(::System::Uri* baseUri, ::StringW relativeUri);
 
-  /// @brief Method .ctor, addr 0x67896f8, size 0x208, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6770970, size 0x208, virtual false, abstract: false, final false
   inline void _ctor(::System::Uri* baseUri, ::System::Uri* relativeUri);
 
-  /// @brief Method .ctor, addr 0x6793a7c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x677acf4, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::System::Uri_Flags flags, ::System::UriParser* uriParser, ::StringW uri);
 
-  /// @brief Method .ctor, addr 0x678a704, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x677197c, size 0x10c, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* serializationInfo, ::System::Runtime::Serialization::StreamingContext streamingContext);
 
-  /// @brief Method .ctor, addr 0x6788ce8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x676ff60, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor(::StringW uriString);
 
-  /// @brief Method .ctor, addr 0x6788ef0, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6770168, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor(::StringW uriString, ::System::UriKind uriKind);
 
   static inline ::ArrayW<char16_t> getStaticF_HexLowerChars();
@@ -1307,118 +1307,118 @@ public:
 
   static inline bool getStaticF_useDotNetRelativeOrAbsolute();
 
-  /// @brief Method get_AbsolutePath, addr 0x678a8f8, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method get_AbsolutePath, addr 0x6771b70, size 0xb0, virtual false, abstract: false, final false
   inline ::StringW get_AbsolutePath();
 
-  /// @brief Method get_AbsoluteUri, addr 0x678aa48, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method get_AbsoluteUri, addr 0x6771cc0, size 0xec, virtual false, abstract: false, final false
   inline ::StringW get_AbsoluteUri();
 
-  /// @brief Method get_AllowIdn, addr 0x678748c, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method get_AllowIdn, addr 0x676e704, size 0xc0, virtual false, abstract: false, final false
   inline bool get_AllowIdn();
 
-  /// @brief Method get_Authority, addr 0x678b170, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_Authority, addr 0x67723e8, size 0x64, virtual false, abstract: false, final false
   inline ::StringW get_Authority();
 
-  /// @brief Method get_DnsSafeHost, addr 0x678c300, size 0x220, virtual false, abstract: false, final false
+  /// @brief Method get_DnsSafeHost, addr 0x6773578, size 0x220, virtual false, abstract: false, final false
   inline ::StringW get_DnsSafeHost();
 
-  /// @brief Method get_Fragment, addr 0x678c168, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method get_Fragment, addr 0x67733e0, size 0xf0, virtual false, abstract: false, final false
   inline ::StringW get_Fragment();
 
-  /// @brief Method get_HasAuthority, addr 0x6792268, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_HasAuthority, addr 0x67794e0, size 0xc, virtual false, abstract: false, final false
   inline bool get_HasAuthority();
 
-  /// @brief Method get_Host, addr 0x678b790, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_Host, addr 0x6772a08, size 0x64, virtual false, abstract: false, final false
   inline ::StringW get_Host();
 
-  /// @brief Method get_HostNameType, addr 0x678b1d4, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method get_HostNameType, addr 0x677244c, size 0xec, virtual false, abstract: false, final false
   inline ::System::UriHostNameType get_HostNameType();
 
-  /// @brief Method get_HostType, addr 0x67873e0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_HostType, addr 0x676e658, size 0xc, virtual false, abstract: false, final false
   inline ::System::Uri_Flags get_HostType();
 
-  /// @brief Method get_InitializeLock, addr 0x678b80c, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method get_InitializeLock, addr 0x6772a84, size 0xd0, virtual false, abstract: false, final false
   static inline ::System::Object* get_InitializeLock();
 
-  /// @brief Method get_IsAbsoluteUri, addr 0x6788fe4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_IsAbsoluteUri, addr 0x677025c, size 0x10, virtual false, abstract: false, final false
   inline bool get_IsAbsoluteUri();
 
-  /// @brief Method get_IsDefaultPort, addr 0x678b2c0, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method get_IsDefaultPort, addr 0x6772538, size 0x9c, virtual false, abstract: false, final false
   inline bool get_IsDefaultPort();
 
-  /// @brief Method get_IsDosPath, addr 0x67873c8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_IsDosPath, addr 0x676e640, size 0xc, virtual false, abstract: false, final false
   inline bool get_IsDosPath();
 
-  /// @brief Method get_IsFile, addr 0x678b35c, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method get_IsFile, addr 0x67725d4, size 0xbc, virtual false, abstract: false, final false
   inline bool get_IsFile();
 
-  /// @brief Method get_IsImplicitFile, addr 0x67873ac, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_IsImplicitFile, addr 0x676e624, size 0xc, virtual false, abstract: false, final false
   inline bool get_IsImplicitFile();
 
-  /// @brief Method get_IsLoopback, addr 0x678b418, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method get_IsLoopback, addr 0x6772690, size 0x78, virtual false, abstract: false, final false
   inline bool get_IsLoopback();
 
-  /// @brief Method get_IsNotAbsoluteUri, addr 0x67873f4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_IsNotAbsoluteUri, addr 0x676e66c, size 0x10, virtual false, abstract: false, final false
   inline bool get_IsNotAbsoluteUri();
 
-  /// @brief Method get_IsUnc, addr 0x678b72c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_IsUnc, addr 0x67729a4, size 0x64, virtual false, abstract: false, final false
   inline bool get_IsUnc();
 
-  /// @brief Method get_IsUncOrDosPath, addr 0x67873b8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_IsUncOrDosPath, addr 0x676e630, size 0x10, virtual false, abstract: false, final false
   inline bool get_IsUncOrDosPath();
 
-  /// @brief Method get_IsUncPath, addr 0x67873d4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_IsUncPath, addr 0x676e64c, size 0xc, virtual false, abstract: false, final false
   inline bool get_IsUncPath();
 
-  /// @brief Method get_LocalPath, addr 0x678ab34, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_LocalPath, addr 0x6771dac, size 0x5c, virtual false, abstract: false, final false
   inline ::StringW get_LocalPath();
 
-  /// @brief Method get_OriginalString, addr 0x6789c14, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_OriginalString, addr 0x6770e8c, size 0x28, virtual false, abstract: false, final false
   inline ::StringW get_OriginalString();
 
-  /// @brief Method get_OriginalStringSwitched, addr 0x678c2b8, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method get_OriginalStringSwitched, addr 0x6773530, size 0x48, virtual false, abstract: false, final false
   inline bool get_OriginalStringSwitched();
 
-  /// @brief Method get_PathAndQuery, addr 0x678b490, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method get_PathAndQuery, addr 0x6772708, size 0xb8, virtual false, abstract: false, final false
   inline ::StringW get_PathAndQuery();
 
-  /// @brief Method get_Port, addr 0x678bfc0, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method get_Port, addr 0x6773238, size 0xb8, virtual false, abstract: false, final false
   inline int32_t get_Port();
 
-  /// @brief Method get_PrivateAbsolutePath, addr 0x678a9a8, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method get_PrivateAbsolutePath, addr 0x6771c20, size 0xa0, virtual false, abstract: false, final false
   inline ::StringW get_PrivateAbsolutePath();
 
-  /// @brief Method get_Query, addr 0x678c078, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method get_Query, addr 0x67732f0, size 0xf0, virtual false, abstract: false, final false
   inline ::StringW get_Query();
 
-  /// @brief Method get_Scheme, addr 0x678c258, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_Scheme, addr 0x67734d0, size 0x60, virtual false, abstract: false, final false
   inline ::StringW get_Scheme();
 
-  /// @brief Method get_SecuredPathIndex, addr 0x6787664, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_SecuredPathIndex, addr 0x676e8dc, size 0x64, virtual false, abstract: false, final false
   inline uint16_t get_SecuredPathIndex();
 
-  /// @brief Method get_Segments, addr 0x678b548, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method get_Segments, addr 0x67727c0, size 0x1e4, virtual false, abstract: false, final false
   inline ::ArrayW<::StringW> get_Segments();
 
-  /// @brief Method get_Syntax, addr 0x67873ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Syntax, addr 0x676e664, size 0x8, virtual false, abstract: false, final false
   inline ::System::UriParser* get_Syntax();
 
-  /// @brief Method get_UserDrivenParsing, addr 0x6787644, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_UserDrivenParsing, addr 0x676e8bc, size 0xc, virtual false, abstract: false, final false
   inline bool get_UserDrivenParsing();
 
-  /// @brief Method get_UserEscaped, addr 0x678c520, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_UserEscaped, addr 0x6773798, size 0xc, virtual false, abstract: false, final false
   inline bool get_UserEscaped();
 
-  /// @brief Method get_UserInfo, addr 0x678c52c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_UserInfo, addr 0x67737a4, size 0x64, virtual false, abstract: false, final false
   inline ::StringW get_UserInfo();
 
   /// @brief Convert to "::System::Runtime::Serialization::ISerializable"
   constexpr ::System::Runtime::Serialization::ISerializable* i___System__Runtime__Serialization__ISerializable() noexcept;
 
-  /// @brief Method op_Equality, addr 0x678cdc8, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x6774040, size 0x34, virtual false, abstract: false, final false
   static inline bool op_Equality(::System::Uri* uri1, ::System::Uri* uri2);
 
-  /// @brief Method op_Inequality, addr 0x6789594, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x677080c, size 0x48, virtual false, abstract: false, final false
   static inline bool op_Inequality(::System::Uri* uri1, ::System::Uri* uri2);
 
   static inline void setStaticF_HexLowerChars(::ArrayW<char16_t> value);
@@ -1486,7 +1486,7 @@ public:
   static ::System::UriFormat const V1ToStringUnescape;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12007 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12005 };
 
   /// @brief Field c_DummyChar offset 0xffffffff size 0x2
   static constexpr char16_t c_DummyChar{ u'\u{ffff}' };

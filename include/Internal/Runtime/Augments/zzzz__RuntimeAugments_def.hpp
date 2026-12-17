@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Internal/Runtime/Augments/RuntimeAugments.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -29,12 +29,12 @@ public:
   __declspec(property(get = getStaticF_s_reflectionExecutionDomainCallbacks,
                       put = setStaticF_s_reflectionExecutionDomainCallbacks)) ::Internal::Runtime::Augments::ReflectionExecutionDomainCallbacks* s_reflectionExecutionDomainCallbacks;
 
-  /// @brief Method ReportUnhandledException, addr 0x5f1c238, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method ReportUnhandledException, addr 0x5f034a4, size 0x1c, virtual false, abstract: false, final false
   static inline void ReportUnhandledException(::System::Exception* exception);
 
   static inline ::Internal::Runtime::Augments::ReflectionExecutionDomainCallbacks* getStaticF_s_reflectionExecutionDomainCallbacks();
 
-  /// @brief Method get_Callbacks, addr 0x5f1c254, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_Callbacks, addr 0x5f034c0, size 0x5c, virtual false, abstract: false, final false
   static inline ::Internal::Runtime::Augments::ReflectionExecutionDomainCallbacks* get_Callbacks();
 
   static inline void setStaticF_s_reflectionExecutionDomainCallbacks(::Internal::Runtime::Augments::ReflectionExecutionDomainCallbacks* value);

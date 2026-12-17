@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SimpleValueMissionObjectiveChecker.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__MissionObjectiveChecker_def.hpp"
@@ -19,12 +19,12 @@ namespace GlobalNamespace {
 class CORDL_TYPE SimpleValueMissionObjectiveChecker : public ::GlobalNamespace::MissionObjectiveChecker {
 public:
   // Declarations
-  /// @brief Method CheckAndUpdateStatus, addr 0x5d6e770, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method CheckAndUpdateStatus, addr 0x5d56030, size 0xfc, virtual false, abstract: false, final false
   inline void CheckAndUpdateStatus();
 
   static inline ::GlobalNamespace::SimpleValueMissionObjectiveChecker* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5d6e870, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d56130, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

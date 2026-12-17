@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/TextureGradientParameter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__VolumeParameter_1_def.hpp"
@@ -24,10 +24,10 @@ public:
   // Declarations
   static inline ::UnityEngine::Rendering::TextureGradientParameter* New_ctor(::UnityEngine::Rendering::TextureGradient* value, bool overrideState);
 
-  /// @brief Method Release, addr 0x6c2513c, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Release, addr 0x6c0c3b4, size 0x14, virtual true, abstract: false, final false
   inline void Release();
 
-  /// @brief Method .ctor, addr 0x6c250d8, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c0c350, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::TextureGradient* value, bool overrideState);
 
 protected:
@@ -45,7 +45,7 @@ public:
   TextureGradientParameter(TextureGradientParameter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9205 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9203 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

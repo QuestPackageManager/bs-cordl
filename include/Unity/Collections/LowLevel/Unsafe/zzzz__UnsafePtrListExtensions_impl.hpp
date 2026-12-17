@@ -12,7 +12,7 @@ Unity::Collections::LowLevel::Unsafe::UnsafePtrListExtensions::ListData(::by_ref
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::UnsafePtrListExtensions*>(),
                                                            { "ListData", { ::i2c::class_of<T>() }, { ::i2c::type_of<::by_ref<::Unity::Collections::LowLevel::Unsafe::UnsafePtrList_1<T>>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::by_ref<::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<::System::IntPtr>>>(nullptr, ___internal_method, from);
 }
 template <typename T>
@@ -22,7 +22,7 @@ Unity::Collections::LowLevel::Unsafe::UnsafePtrListExtensions::ListDataRO(::Unit
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::UnsafePtrListExtensions*>(),
                                                            { "ListDataRO", { ::i2c::class_of<T>() }, { ::i2c::type_of<::Unity::Collections::LowLevel::Unsafe::UnsafePtrList_1<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<::System::IntPtr>>(nullptr, ___internal_method, from);
 }
 // Ctor Parameters []

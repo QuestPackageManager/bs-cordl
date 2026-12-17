@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/AvatarCore/AvatarsAsyncInstaller.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BGLib/AppFlow/Initialization/zzzz__AddressablesAsyncInstaller_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(AvatarsAsyncInstaller)
 namespace BGLib::AppFlow::Initialization {
 class IInstallerRegistry;
@@ -31,19 +31,19 @@ public:
   // Declarations
   __declspec(property(get = get_assetLabelRuntimeKey)) ::StringW assetLabelRuntimeKey;
 
-  /// @brief Method InstallBindings, addr 0x35178a4, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method InstallBindings, addr 0x350b0ac, size 0xfc, virtual true, abstract: false, final false
   inline void InstallBindings();
 
-  /// @brief Method LoadResourcesBeforeInstall, addr 0x35179a0, size 0x3d4, virtual true, abstract: false, final false
+  /// @brief Method LoadResourcesBeforeInstall, addr 0x350b1a8, size 0x3d4, virtual true, abstract: false, final false
   inline void LoadResourcesBeforeInstall(::System::Collections::Generic::IList_1<::UnityW<::BeatSaber::AvatarCore::AbstractAdapterInstallerSO>>* adaptersInstallers,
                                          ::BGLib::AppFlow::Initialization::IInstallerRegistry* registry);
 
   static inline ::BeatSaber::AvatarCore::AvatarsAsyncInstaller* New_ctor();
 
-  /// @brief Method .ctor, addr 0x3517d74, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x350b57c, size 0x44, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_assetLabelRuntimeKey, addr 0x3517860, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_assetLabelRuntimeKey, addr 0x350b068, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_assetLabelRuntimeKey();
 
 protected:
@@ -61,7 +61,7 @@ public:
   AvatarsAsyncInstaller(AvatarsAsyncInstaller const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22434 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22350 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

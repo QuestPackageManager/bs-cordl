@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BGLib/UnityExtension/SerializableDictionary.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BGLib/UnityExtension/zzzz__SerializableDictionaryBase_def.hpp"
@@ -59,7 +59,7 @@ public:
   SerializableDictionary_Storage_1(SerializableDictionary_Storage_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21442 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21440 };
 
   /// @brief Field data, offset: 0x10, size: 0x8, def value: None
   T ___data;
@@ -92,7 +92,7 @@ public:
   SerializableDictionary(SerializableDictionary const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21443 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21441 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -112,7 +112,7 @@ template <typename T>
 inline void Unity::Jobs::IJobFilterExtensions::EarlyJobInit() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Jobs::IJobFilterExtensions*>(), { "EarlyJobInit", { ::i2c::class_of<T>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method);
 }
 template <typename T>
@@ -120,7 +120,7 @@ template <typename T>
 inline ::System::IntPtr Unity::Jobs::IJobFilterExtensions::GetReflectionData() {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Jobs::IJobFilterExtensions*>(), { "GetReflectionData", { ::i2c::class_of<T>() }, {} })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::System::IntPtr>(nullptr, ___internal_method);
 }
 template <typename T>
@@ -132,7 +132,7 @@ inline ::Unity::Jobs::JobHandle Unity::Jobs::IJobFilterExtensions::ScheduleAppen
                                                                                                          { ::i2c::class_of<T>() },
                                                                                                          { ::i2c::type_of<T>(), ::i2c::type_of<::Unity::Collections::NativeList_1<int32_t>>(),
                                                                                                            ::i2c::type_of<int32_t>(), ::i2c::type_of<::Unity::Jobs::JobHandle>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::Unity::Jobs::JobHandle>(nullptr, ___internal_method, jobData, indices, arrayLength, dependsOn);
 }
 template <typename T>
@@ -143,7 +143,7 @@ inline ::Unity::Jobs::JobHandle Unity::Jobs::IJobFilterExtensions::ScheduleFilte
       (::i2c::find_method(
           ::i2c::class_of<::Unity::Jobs::IJobFilterExtensions*>(),
           { "ScheduleFilter", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>(), ::i2c::type_of<::Unity::Collections::NativeList_1<int32_t>>(), ::i2c::type_of<::Unity::Jobs::JobHandle>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::Unity::Jobs::JobHandle>(nullptr, ___internal_method, jobData, indices, dependsOn);
 }
 template <typename T>
@@ -153,7 +153,7 @@ inline void Unity::Jobs::IJobFilterExtensions::RunAppend(T jobData, ::Unity::Col
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::Unity::Jobs::IJobFilterExtensions*>(),
                                        { "RunAppend", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>(), ::i2c::type_of<::Unity::Collections::NativeList_1<int32_t>>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, jobData, indices, arrayLength);
 }
 template <typename T>
@@ -162,7 +162,7 @@ inline void Unity::Jobs::IJobFilterExtensions::RunFilter(T jobData, ::Unity::Col
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Jobs::IJobFilterExtensions*>(),
                                                            { "RunFilter", { ::i2c::class_of<T>() }, { ::i2c::type_of<T>(), ::i2c::type_of<::Unity::Collections::NativeList_1<int32_t>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, jobData, indices);
 }
 template <typename T>
@@ -174,7 +174,7 @@ inline ::Unity::Jobs::JobHandle Unity::Jobs::IJobFilterExtensions::ScheduleAppen
                                                                                                          { ::i2c::class_of<T>() },
                                                                                                          { ::i2c::type_of<::by_ref<T>>(), ::i2c::type_of<::Unity::Collections::NativeList_1<int32_t>>(),
                                                                                                            ::i2c::type_of<int32_t>(), ::i2c::type_of<::Unity::Jobs::JobHandle>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::Unity::Jobs::JobHandle>(nullptr, ___internal_method, jobData, indices, arrayLength, dependsOn);
 }
 template <typename T>
@@ -185,7 +185,7 @@ inline ::Unity::Jobs::JobHandle Unity::Jobs::IJobFilterExtensions::ScheduleFilte
                                               { "ScheduleFilterByRef",
                                                 { ::i2c::class_of<T>() },
                                                 { ::i2c::type_of<::by_ref<T>>(), ::i2c::type_of<::Unity::Collections::NativeList_1<int32_t>>(), ::i2c::type_of<::Unity::Jobs::JobHandle>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::Unity::Jobs::JobHandle>(nullptr, ___internal_method, jobData, indices, dependsOn);
 }
 template <typename T>
@@ -196,7 +196,7 @@ inline void Unity::Jobs::IJobFilterExtensions::RunAppendByRef(::by_ref<T> jobDat
                    (::i2c::find_method(
                        ::i2c::class_of<::Unity::Jobs::IJobFilterExtensions*>(),
                        { "RunAppendByRef", { ::i2c::class_of<T>() }, { ::i2c::type_of<::by_ref<T>>(), ::i2c::type_of<::Unity::Collections::NativeList_1<int32_t>>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, jobData, indices, arrayLength);
 }
 template <typename T>
@@ -205,7 +205,7 @@ inline void Unity::Jobs::IJobFilterExtensions::RunFilterByRef(::by_ref<T> jobDat
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Jobs::IJobFilterExtensions*>(),
                                               { "RunFilterByRef", { ::i2c::class_of<T>() }, { ::i2c::type_of<::by_ref<T>>(), ::i2c::type_of<::Unity::Collections::NativeList_1<int32_t>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, jobData, indices);
 }
 // Ctor Parameters []

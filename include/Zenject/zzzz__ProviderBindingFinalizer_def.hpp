@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Zenject/ProviderBindingFinalizer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ProviderBindingFinalizer)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -80,23 +80,23 @@ public:
 
   static inline ::Zenject::ProviderBindingFinalizer___c* New_ctor();
 
-  /// @brief Method <FinalizeBinding>b__9_0, addr 0x7341e88, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method <FinalizeBinding>b__9_0, addr 0x7329110, size 0x5c, virtual false, abstract: false, final false
   inline ::StringW _FinalizeBinding_b__9_0(::System::Type* x);
 
-  /// @brief Method <FinalizeBinding>b__9_1, addr 0x7341ee4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method <FinalizeBinding>b__9_1, addr 0x732916c, size 0x5c, virtual false, abstract: false, final false
   inline ::StringW _FinalizeBinding_b__9_1(::System::Type* x);
 
-  /// @brief Method <GetScope>b__8_0, addr 0x7341e2c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method <GetScope>b__8_0, addr 0x73290b4, size 0x5c, virtual false, abstract: false, final false
   inline ::StringW _GetScope_b__8_0(::System::Type* x);
 
-  /// @brief Method __zenCreate, addr 0x7341f40, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method __zenCreate, addr 0x73291c8, size 0x44, virtual false, abstract: false, final false
   static inline ::System::Object* __zenCreate(::ArrayW<::System::Object*> P_0);
 
   /// [Preserve]
-  /// @brief Method __zenCreateInjectTypeInfo, addr 0x7341f84, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method __zenCreateInjectTypeInfo, addr 0x732920c, size 0x194, virtual false, abstract: false, final false
   static inline ::Zenject::InjectTypeInfo* __zenCreateInjectTypeInfo();
 
-  /// @brief Method .ctor, addr 0x7341e28, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x73290b0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Zenject::ProviderBindingFinalizer___c* getStaticF___9();
@@ -130,7 +130,7 @@ public:
   ProviderBindingFinalizer___c(ProviderBindingFinalizer___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15342 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15340 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -161,10 +161,10 @@ public:
   /// @brief Convert operator to "::Zenject::IBindingFinalizer"
   constexpr operator ::Zenject::IBindingFinalizer*() noexcept;
 
-  /// @brief Method FinalizeBinding, addr 0x7340c1c, size 0x5b0, virtual true, abstract: false, final true
+  /// @brief Method FinalizeBinding, addr 0x7327ea4, size 0x5b0, virtual true, abstract: false, final true
   inline void FinalizeBinding(::Zenject::DiContainer* container);
 
-  /// @brief Method GetScope, addr 0x733e838, size 0x26c, virtual false, abstract: false, final false
+  /// @brief Method GetScope, addr 0x7325ac0, size 0x26c, virtual false, abstract: false, final false
   inline ::Zenject::ScopeTypes GetScope();
 
   static inline ::Zenject::ProviderBindingFinalizer* New_ctor(::Zenject::BindInfo* bindInfo);
@@ -172,30 +172,30 @@ public:
   /// @brief Method OnFinalizeBinding, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void OnFinalizeBinding(::Zenject::DiContainer* container);
 
-  /// @brief Method RegisterProvider, addr 0x73413a0, size 0x2b4, virtual false, abstract: false, final false
+  /// @brief Method RegisterProvider, addr 0x7328628, size 0x2b4, virtual false, abstract: false, final false
   inline void RegisterProvider(::Zenject::DiContainer* container, ::System::Type* contractType, ::Zenject::IProvider* provider);
 
   /// @brief Method RegisterProvider, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename TContract> inline void RegisterProvider(::Zenject::DiContainer* container, ::Zenject::IProvider* provider);
 
-  /// @brief Method RegisterProviderForAllContracts, addr 0x734183c, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method RegisterProviderForAllContracts, addr 0x7328ac4, size 0x19c, virtual false, abstract: false, final false
   inline void RegisterProviderForAllContracts(::Zenject::DiContainer* container, ::Zenject::IProvider* provider);
 
-  /// @brief Method RegisterProviderPerContract, addr 0x733ef2c, size 0x1d0, virtual false, abstract: false, final false
+  /// @brief Method RegisterProviderPerContract, addr 0x73261b4, size 0x1d0, virtual false, abstract: false, final false
   inline void RegisterProviderPerContract(::Zenject::DiContainer* container, ::System::Func_3<::Zenject::DiContainer*, ::System::Type*, ::Zenject::IProvider*>* providerFunc);
 
-  /// @brief Method RegisterProvidersForAllContractsPerConcreteType, addr 0x733eaa4, size 0x480, virtual false, abstract: false, final false
+  /// @brief Method RegisterProvidersForAllContractsPerConcreteType, addr 0x7325d2c, size 0x480, virtual false, abstract: false, final false
   inline void RegisterProvidersForAllContractsPerConcreteType(::Zenject::DiContainer* container, ::System::Collections::Generic::List_1<::System::Type*>* concreteTypes,
                                                               ::System::Func_3<::Zenject::DiContainer*, ::System::Type*, ::Zenject::IProvider*>* providerFunc);
 
-  /// @brief Method RegisterProvidersPerContractAndConcreteType, addr 0x73419d8, size 0x21c, virtual false, abstract: false, final false
+  /// @brief Method RegisterProvidersPerContractAndConcreteType, addr 0x7328c60, size 0x21c, virtual false, abstract: false, final false
   inline void RegisterProvidersPerContractAndConcreteType(::Zenject::DiContainer* container, ::System::Collections::Generic::List_1<::System::Type*>* concreteTypes,
                                                           ::System::Func_3<::System::Type*, ::System::Type*, ::Zenject::IProvider*>* providerFunc);
 
-  /// @brief Method ShouldSkipDisposableForIfNotBound, addr 0x73411cc, size 0x1cc, virtual false, abstract: false, final false
+  /// @brief Method ShouldSkipDisposableForIfNotBound, addr 0x7328454, size 0x1cc, virtual false, abstract: false, final false
   inline bool ShouldSkipDisposableForIfNotBound(::Zenject::DiContainer* container);
 
-  /// @brief Method ValidateBindTypes, addr 0x7341bf4, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method ValidateBindTypes, addr 0x7328e7c, size 0x1e0, virtual false, abstract: false, final false
   inline bool ValidateBindTypes(::System::Type* concreteType, ::System::Type* contractType);
 
   constexpr ::Zenject::BindInfo* const& __cordl_internal_get__BindInfo_k__BackingField() const;
@@ -210,21 +210,21 @@ public:
 
   constexpr void __cordl_internal_set__skipDisposableForIfNotBound(bool value);
 
-  /// @brief Method .ctor, addr 0x733e16c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x73253f4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Zenject::BindInfo* bindInfo);
 
   /// [CompilerGenerated]
-  /// @brief Method get_BindInfo, addr 0x7340c0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BindInfo, addr 0x7327e94, size 0x8, virtual false, abstract: false, final false
   inline ::Zenject::BindInfo* get_BindInfo();
 
-  /// @brief Method get_BindingInheritanceMethod, addr 0x7340bf4, size 0x18, virtual true, abstract: false, final true
+  /// @brief Method get_BindingInheritanceMethod, addr 0x7327e7c, size 0x18, virtual true, abstract: false, final true
   inline ::Zenject::BindingInheritanceMethods get_BindingInheritanceMethod();
 
   /// @brief Convert to "::Zenject::IBindingFinalizer"
   constexpr ::Zenject::IBindingFinalizer* i___Zenject__IBindingFinalizer() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_BindInfo, addr 0x7340c14, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_BindInfo, addr 0x7327e9c, size 0x8, virtual false, abstract: false, final false
   inline void set_BindInfo(::Zenject::BindInfo* value);
 
 protected:
@@ -242,7 +242,7 @@ public:
   ProviderBindingFinalizer(ProviderBindingFinalizer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15343 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15341 };
 
   /// @brief Field _skipDisposableForIfNotBound, offset: 0x10, size: 0x1, def value: None
   bool ____skipDisposableForIfNotBound;

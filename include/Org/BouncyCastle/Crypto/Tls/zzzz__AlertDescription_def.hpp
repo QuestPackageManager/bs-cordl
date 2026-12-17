@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Tls/AlertDescription.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(AlertDescription)
 // Forward declare root types
@@ -21,15 +21,15 @@ namespace Org::BouncyCastle::Crypto::Tls {
 class CORDL_TYPE AlertDescription : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method GetName, addr 0x36e78f8, size 0x524, virtual false, abstract: false, final false
+  /// @brief Method GetName, addr 0x36d2110, size 0x524, virtual false, abstract: false, final false
   static inline ::StringW GetName(uint8_t alertDescription);
 
-  /// @brief Method GetText, addr 0x36e7e1c, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method GetText, addr 0x36d2634, size 0x174, virtual false, abstract: false, final false
   static inline ::StringW GetText(uint8_t alertDescription);
 
   static inline ::Org::BouncyCastle::Crypto::Tls::AlertDescription* New_ctor();
 
-  /// @brief Method .ctor, addr 0x36e7f90, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36d27a8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

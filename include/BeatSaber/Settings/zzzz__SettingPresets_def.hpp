@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Settings/SettingPresets.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatSaber/Settings/zzzz__Settings_def.hpp"
@@ -60,22 +60,22 @@ public:
   /// @brief Field kStandaloneMobileGPU, offset 0xffffffff, size 0xf0
   __declspec(property(get = getStaticF_kStandaloneMobileGPU, put = setStaticF_kStandaloneMobileGPU)) ::BeatSaber::Settings::Settings kStandaloneMobileGPU;
 
-  /// @brief Method DefaultAudioSettingsWithLatency, addr 0x3571500, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method DefaultAudioSettingsWithLatency, addr 0x355bd18, size 0x14, virtual false, abstract: false, final false
   static inline ::BeatSaber::Settings::AudioSettings DefaultAudioSettingsWithLatency(float_t latency);
 
-  /// @brief Method DefaultControllerSettings, addr 0x357157c, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method DefaultControllerSettings, addr 0x355bd94, size 0x90, virtual false, abstract: false, final false
   static inline ::BeatSaber::Settings::ControllerSettings DefaultControllerSettings();
 
-  /// @brief Method DefaultMiscSettings, addr 0x3571514, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method DefaultMiscSettings, addr 0x355bd2c, size 0x50, virtual false, abstract: false, final false
   static inline ::BeatSaber::Settings::MiscSettings DefaultMiscSettings();
 
-  /// @brief Method DefaultQuestSettings, addr 0x3571564, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method DefaultQuestSettings, addr 0x355bd7c, size 0xc, virtual false, abstract: false, final false
   static inline ::BeatSaber::Settings::QuestSettings DefaultQuestSettings();
 
-  /// @brief Method DefaultSmoothCameraSettings, addr 0x357147c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method DefaultSmoothCameraSettings, addr 0x355bc94, size 0x84, virtual false, abstract: false, final false
   static inline ::BeatSaber::Settings::SmoothCameraSettings DefaultSmoothCameraSettings();
 
-  /// @brief Method DefaultWindowSettings, addr 0x3571570, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method DefaultWindowSettings, addr 0x355bd88, size 0xc, virtual false, abstract: false, final false
   static inline ::BeatSaber::Settings::WindowSettings DefaultWindowSettings();
 
   static inline ::BeatSaber::Settings::Settings getStaticF_kLightBaking();
@@ -121,7 +121,7 @@ public:
   SettingPresets(SettingPresets const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22938 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22854 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

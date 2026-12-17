@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Globalization/Punycode.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Globalization/zzzz__Bootstring_def.hpp"
@@ -21,7 +21,7 @@ public:
   // Declarations
   static inline ::System::Globalization::Punycode* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6033ca0, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x601af0c, size 0x2c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

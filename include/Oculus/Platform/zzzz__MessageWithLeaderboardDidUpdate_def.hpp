@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Oculus/Platform/MessageWithLeaderboardDidUpdate.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Oculus/Platform/zzzz__Message_1_def.hpp"
@@ -22,15 +22,15 @@ namespace Oculus::Platform {
 class CORDL_TYPE MessageWithLeaderboardDidUpdate : public ::Oculus::Platform::Message_1<bool> {
 public:
   // Declarations
-  /// @brief Method GetDataFromMessage, addr 0x6233ffc, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method GetDataFromMessage, addr 0x621b268, size 0x60, virtual true, abstract: false, final false
   inline bool GetDataFromMessage(::System::IntPtr c_message);
 
-  /// @brief Method GetLeaderboardDidUpdate, addr 0x6233fb8, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method GetLeaderboardDidUpdate, addr 0x621b224, size 0x44, virtual true, abstract: false, final false
   inline bool GetLeaderboardDidUpdate();
 
   static inline ::Oculus::Platform::MessageWithLeaderboardDidUpdate* New_ctor(::System::IntPtr c_message);
 
-  /// @brief Method .ctor, addr 0x622e260, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x62154cc, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr c_message);
 
 protected:
@@ -48,7 +48,7 @@ public:
   MessageWithLeaderboardDidUpdate(MessageWithLeaderboardDidUpdate const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18502 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18500 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

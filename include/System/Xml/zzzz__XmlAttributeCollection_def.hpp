@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/XmlAttributeCollection.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/zzzz__XmlNamedNodeMap_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(XmlAttributeCollection)
 namespace System::Collections {
@@ -58,78 +58,78 @@ public:
   /// @brief Convert operator to "::System::Collections::IEnumerable"
   constexpr operator ::System::Collections::IEnumerable*() noexcept;
 
-  /// @brief Method AddNode, addr 0x671e790, size 0xe0, virtual true, abstract: false, final false
+  /// @brief Method AddNode, addr 0x6705a08, size 0xe0, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNode* AddNode(::System::Xml::XmlNode* node);
 
-  /// @brief Method Append, addr 0x671e238, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method Append, addr 0x67054b0, size 0x108, virtual false, abstract: false, final false
   inline ::System::Xml::XmlAttribute* Append(::System::Xml::XmlAttribute* node);
 
-  /// @brief Method Detach, addr 0x671e340, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method Detach, addr 0x67055b8, size 0x48, virtual false, abstract: false, final false
   inline void Detach(::System::Xml::XmlAttribute* attr);
 
-  /// @brief Method FindNodeOffsetNS, addr 0x671dc24, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method FindNodeOffsetNS, addr 0x6704e9c, size 0x16c, virtual false, abstract: false, final false
   inline int32_t FindNodeOffsetNS(::System::Xml::XmlAttribute* node);
 
-  /// @brief Method InsertNodeAt, addr 0x671eb10, size 0xac, virtual true, abstract: false, final false
+  /// @brief Method InsertNodeAt, addr 0x6705d88, size 0xac, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNode* InsertNodeAt(int32_t i, ::System::Xml::XmlNode* node);
 
-  /// @brief Method InsertParentIntoElementIdAttrMap, addr 0x671e42c, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method InsertParentIntoElementIdAttrMap, addr 0x67056a4, size 0x150, virtual false, abstract: false, final false
   inline void InsertParentIntoElementIdAttrMap(::System::Xml::XmlAttribute* attr);
 
-  /// @brief Method InternalAppendAttribute, addr 0x671e030, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method InternalAppendAttribute, addr 0x67052a8, size 0xa4, virtual false, abstract: false, final false
   inline ::System::Xml::XmlAttribute* InternalAppendAttribute(::System::Xml::XmlAttribute* node);
 
   static inline ::System::Xml::XmlAttributeCollection* New_ctor(::System::Xml::XmlNode* parent);
 
-  /// @brief Method PrepareParentInElementIdAttrMap, addr 0x671ba98, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method PrepareParentInElementIdAttrMap, addr 0x6702d10, size 0xec, virtual false, abstract: false, final false
   inline bool PrepareParentInElementIdAttrMap(::StringW attrPrefix, ::StringW attrLocalName);
 
-  /// @brief Method Remove, addr 0x671e57c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method Remove, addr 0x67057f4, size 0x7c, virtual false, abstract: false, final false
   inline ::System::Xml::XmlAttribute* Remove(::System::Xml::XmlAttribute* node);
 
-  /// @brief Method RemoveAll, addr 0x671e6b0, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method RemoveAll, addr 0x6705928, size 0x48, virtual false, abstract: false, final false
   inline void RemoveAll();
 
-  /// @brief Method RemoveAt, addr 0x671e5f8, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method RemoveAt, addr 0x6705870, size 0xb8, virtual false, abstract: false, final false
   inline ::System::Xml::XmlAttribute* RemoveAt(int32_t i);
 
-  /// @brief Method RemoveDuplicateAttribute, addr 0x671e870, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method RemoveDuplicateAttribute, addr 0x6705ae8, size 0x104, virtual false, abstract: false, final false
   inline int32_t RemoveDuplicateAttribute(::System::Xml::XmlAttribute* attr);
 
-  /// @brief Method RemoveNodeAt, addr 0x671ed64, size 0x19c, virtual true, abstract: false, final false
+  /// @brief Method RemoveNodeAt, addr 0x6705fdc, size 0x19c, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNode* RemoveNodeAt(int32_t i);
 
-  /// @brief Method RemoveParentFromElementIdAttrMap, addr 0x671ef00, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method RemoveParentFromElementIdAttrMap, addr 0x6706178, size 0x150, virtual false, abstract: false, final false
   inline void RemoveParentFromElementIdAttrMap(::System::Xml::XmlAttribute* attr);
 
-  /// @brief Method ResetParentInElementIdAttrMap, addr 0x671bb84, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method ResetParentInElementIdAttrMap, addr 0x6702dfc, size 0xc0, virtual false, abstract: false, final false
   inline void ResetParentInElementIdAttrMap(::StringW oldVal, ::StringW newVal);
 
-  /// @brief Method SetNamedItem, addr 0x671dd90, size 0x188, virtual true, abstract: false, final false
+  /// @brief Method SetNamedItem, addr 0x6705008, size 0x188, virtual true, abstract: false, final false
   inline ::System::Xml::XmlNode* SetNamedItem(::System::Xml::XmlNode* node);
 
-  /// @brief Method System.Collections.ICollection.CopyTo, addr 0x671e6f8, size 0x7c, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.ICollection.CopyTo, addr 0x6705970, size 0x7c, virtual true, abstract: false, final true
   inline void System_Collections_ICollection_CopyTo(::System::Array* array, int32_t index);
 
-  /// @brief Method System.Collections.ICollection.get_Count, addr 0x671e780, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.ICollection.get_Count, addr 0x67059f8, size 0x8, virtual true, abstract: false, final true
   inline int32_t System_Collections_ICollection_get_Count();
 
-  /// @brief Method System.Collections.ICollection.get_IsSynchronized, addr 0x671e774, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.ICollection.get_IsSynchronized, addr 0x67059ec, size 0x8, virtual true, abstract: false, final true
   inline bool System_Collections_ICollection_get_IsSynchronized();
 
-  /// @brief Method System.Collections.ICollection.get_SyncRoot, addr 0x671e77c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.ICollection.get_SyncRoot, addr 0x67059f4, size 0x4, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_ICollection_get_SyncRoot();
 
-  /// @brief Method .ctor, addr 0x671d84c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6704ac4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::XmlNode* parent);
 
-  /// @brief Method get_ItemOf, addr 0x6719bcc, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method get_ItemOf, addr 0x6700e44, size 0x148, virtual false, abstract: false, final false
   inline ::System::Xml::XmlAttribute* get_ItemOf(int32_t i);
 
-  /// @brief Method get_ItemOf, addr 0x671dae8, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method get_ItemOf, addr 0x6704d60, size 0x13c, virtual false, abstract: false, final false
   inline ::System::Xml::XmlAttribute* get_ItemOf(::StringW localName, ::StringW namespaceURI);
 
-  /// @brief Method get_ItemOf, addr 0x671d948, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method get_ItemOf, addr 0x6704bc0, size 0x110, virtual false, abstract: false, final false
   inline ::System::Xml::XmlAttribute* get_ItemOf(::StringW name);
 
   /// @brief Convert to "::System::Collections::ICollection"
@@ -153,7 +153,7 @@ public:
   XmlAttributeCollection(XmlAttributeCollection const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11350 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11348 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

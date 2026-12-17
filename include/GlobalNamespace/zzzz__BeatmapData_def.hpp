@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatmapData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapDataItem_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(BeatmapData)
@@ -94,7 +94,7 @@ public:
   /// @brief Convert operator to "::System::IComparable_1<::GlobalNamespace::BeatmapData_BeatmapDataBinaryHeapItem*>"
   constexpr operator ::System::IComparable_1<::GlobalNamespace::BeatmapData_BeatmapDataBinaryHeapItem*>*() noexcept;
 
-  /// @brief Method CompareTo, addr 0x39c2ea4, size 0xb0, virtual true, abstract: false, final true
+  /// @brief Method CompareTo, addr 0x39ad6bc, size 0xb0, virtual true, abstract: false, final true
   inline int32_t CompareTo(::GlobalNamespace::BeatmapData_BeatmapDataBinaryHeapItem* other);
 
   static inline ::GlobalNamespace::BeatmapData_BeatmapDataBinaryHeapItem* New_ctor(::System::Collections::Generic::LinkedListNode_1<::GlobalNamespace::BeatmapDataItem*>* node);
@@ -105,7 +105,7 @@ public:
 
   constexpr void __cordl_internal_set_node(::System::Collections::Generic::LinkedListNode_1<::GlobalNamespace::BeatmapDataItem*>* value);
 
-  /// @brief Method .ctor, addr 0x39c2e9c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39ad6b4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::Generic::LinkedListNode_1<::GlobalNamespace::BeatmapDataItem*>* node);
 
   /// @brief Convert to "::System::IComparable_1<::GlobalNamespace::BeatmapData_BeatmapDataBinaryHeapItem*>"
@@ -126,7 +126,7 @@ public:
   BeatmapData_BeatmapDataBinaryHeapItem(BeatmapData_BeatmapDataBinaryHeapItem const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14338 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14336 };
 
   /// @brief Field node, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::LinkedListNode_1<::GlobalNamespace::BeatmapDataItem*>* ___node;
@@ -181,7 +181,7 @@ public:
   BeatmapData___c__DisplayClass50_0_1(BeatmapData___c__DisplayClass50_0_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14339 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14337 };
 
   /// @brief Field subtypeGroupIdentifiers, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<int32_t> ___subtypeGroupIdentifiers;
@@ -280,13 +280,13 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IReadonlyBeatmapData"
   constexpr operator ::GlobalNamespace::IReadonlyBeatmapData*() noexcept;
 
-  /// @brief Method AddBeatmapObjectData, addr 0x39b6f84, size 0x1dc, virtual false, abstract: false, final false
+  /// @brief Method AddBeatmapObjectData, addr 0x39a179c, size 0x1dc, virtual false, abstract: false, final false
   inline void AddBeatmapObjectData(::GlobalNamespace::BeatmapObjectData* beatmapObjectData);
 
-  /// @brief Method AddBeatmapObjectDataInOrder, addr 0x39b8c88, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method AddBeatmapObjectDataInOrder, addr 0x39a34a0, size 0x2c, virtual false, abstract: false, final false
   inline void AddBeatmapObjectDataInOrder(::GlobalNamespace::BeatmapObjectData* beatmapObjectData);
 
-  /// @brief Method AddSpecialBasicBeatmapEventKeyword, addr 0x39b8dcc, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method AddSpecialBasicBeatmapEventKeyword, addr 0x39a35e4, size 0x70, virtual false, abstract: false, final false
   inline void AddSpecialBasicBeatmapEventKeyword(::StringW specialBasicBeatmapEventKeyword);
 
   /// @brief Method GetBeatmapDataItems, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: false, final true
@@ -309,34 +309,34 @@ public:
     requires(::cordl_internals::type_constraint<T, ::GlobalNamespace::BeatmapDataItem*>)
   inline int32_t GetBeatmapDataItemsMergedCount(/* [ParamArray] */ ::ArrayW<int32_t> subtypeGroupIdentifiers);
 
-  /// @brief Method GetCopy, addr 0x39c2878, size 0x2f8, virtual true, abstract: false, final true
+  /// @brief Method GetCopy, addr 0x39ad090, size 0x2f8, virtual true, abstract: false, final true
   inline ::GlobalNamespace::BeatmapData* GetCopy();
 
-  /// @brief Method GetFilteredCopy, addr 0x39c2b70, size 0x32c, virtual true, abstract: false, final true
+  /// @brief Method GetFilteredCopy, addr 0x39ad388, size 0x32c, virtual true, abstract: false, final true
   inline ::GlobalNamespace::BeatmapData* GetFilteredCopy(::System::Func_2<::GlobalNamespace::BeatmapDataItem*, ::GlobalNamespace::BeatmapDataItem*>* processDataItem);
 
-  /// @brief Method InsertBeatmapEventData, addr 0x39b6ed8, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method InsertBeatmapEventData, addr 0x39a16f0, size 0xac, virtual false, abstract: false, final false
   inline void InsertBeatmapEventData(::GlobalNamespace::BeatmapEventData* beatmapEventData);
 
-  /// @brief Method InsertBeatmapEventDataInOrder, addr 0x39b8c30, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method InsertBeatmapEventDataInOrder, addr 0x39a3448, size 0x58, virtual false, abstract: false, final false
   inline void InsertBeatmapEventDataInOrder(::GlobalNamespace::BeatmapEventData* beatmapEventData);
 
-  /// @brief Method InsertToAllBeatmapData, addr 0x39c2178, size 0x1ec, virtual false, abstract: false, final false
+  /// @brief Method InsertToAllBeatmapData, addr 0x39ac990, size 0x1ec, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::LinkedListNode_1<::GlobalNamespace::BeatmapDataItem*>*
   InsertToAllBeatmapData(::GlobalNamespace::BeatmapDataItem* beatmapDataItem, ::System::Collections::Generic::LinkedListNode_1<::GlobalNamespace::BeatmapDataItem*>* node);
 
-  /// @brief Method IsBasicEventSpecialKeywordEnabled, addr 0x39c2114, size 0x64, virtual true, abstract: false, final true
+  /// @brief Method IsBasicEventSpecialKeywordEnabled, addr 0x39ac92c, size 0x64, virtual true, abstract: false, final true
   inline bool IsBasicEventSpecialKeywordEnabled(::StringW keyword);
 
   static inline ::GlobalNamespace::BeatmapData* New_ctor(int32_t numberOfLines);
 
-  /// @brief Method ProcessAndSortBeatmapData, addr 0x39c2508, size 0x370, virtual false, abstract: false, final false
+  /// @brief Method ProcessAndSortBeatmapData, addr 0x39acd20, size 0x370, virtual false, abstract: false, final false
   inline void ProcessAndSortBeatmapData();
 
-  /// @brief Method ProcessRemainingData, addr 0x39c24f0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method ProcessRemainingData, addr 0x39acd08, size 0x18, virtual false, abstract: false, final false
   inline void ProcessRemainingData();
 
-  /// @brief Method RemoveBeatmapEventData, addr 0x39c2364, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method RemoveBeatmapEventData, addr 0x39acb7c, size 0x18c, virtual false, abstract: false, final false
   inline void RemoveBeatmapEventData(::GlobalNamespace::BeatmapEventData* beatmapEventData);
 
   constexpr ::GlobalNamespace::ISortedList_1<::GlobalNamespace::BeatmapDataItem*>* const& __cordl_internal_get__allBeatmapData() const;
@@ -444,90 +444,90 @@ public:
   constexpr void __cordl_internal_set_beatmapEventDataWillBeRemovedEvent(
       ::System::Action_2<::GlobalNamespace::BeatmapEventData*, ::System::Collections::Generic::LinkedListNode_1<::GlobalNamespace::BeatmapDataItem*>*>* value);
 
-  /// @brief Method .ctor, addr 0x39b6d14, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39a152c, size 0x1c4, virtual false, abstract: false, final false
   inline void _ctor(int32_t numberOfLines);
 
   /// [CompilerGenerated]
-  /// @brief Method add_beatmapEventDataWasInsertedEvent, addr 0x39c1c94, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_beatmapEventDataWasInsertedEvent, addr 0x39ac4ac, size 0xc0, virtual true, abstract: false, final true
   inline void
   add_beatmapEventDataWasInsertedEvent(::System::Action_2<::GlobalNamespace::BeatmapEventData*, ::System::Collections::Generic::LinkedListNode_1<::GlobalNamespace::BeatmapDataItem*>*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_beatmapEventDataWasRemovedEvent, addr 0x39c1f94, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_beatmapEventDataWasRemovedEvent, addr 0x39ac7ac, size 0xc0, virtual true, abstract: false, final true
   inline void add_beatmapEventDataWasRemovedEvent(::System::Action_1<::GlobalNamespace::BeatmapEventData*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_beatmapEventDataWillBeRemovedEvent, addr 0x39c1e14, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method add_beatmapEventDataWillBeRemovedEvent, addr 0x39ac62c, size 0xc0, virtual true, abstract: false, final true
   inline void
   add_beatmapEventDataWillBeRemovedEvent(::System::Action_2<::GlobalNamespace::BeatmapEventData*, ::System::Collections::Generic::LinkedListNode_1<::GlobalNamespace::BeatmapDataItem*>*>* value);
 
-  /// @brief Method get_allBeatmapDataItems, addr 0x39c1b8c, size 0xa8, virtual true, abstract: false, final true
+  /// @brief Method get_allBeatmapDataItems, addr 0x39ac3a4, size 0xa8, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::LinkedList_1<::GlobalNamespace::BeatmapDataItem*>* get_allBeatmapDataItems();
 
-  /// @brief Method get_areValid, addr 0x39c1c34, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method get_areValid, addr 0x39ac44c, size 0x10, virtual true, abstract: false, final true
   inline bool get_areValid();
 
   /// [CompilerGenerated]
-  /// @brief Method get_bombsCount, addr 0x39c1c7c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_bombsCount, addr 0x39ac494, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_bombsCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_cuttableNotesCount, addr 0x39c1c4c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_cuttableNotesCount, addr 0x39ac464, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_cuttableNotesCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_cuttableScoringObjectsCount, addr 0x39c1c5c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_cuttableScoringObjectsCount, addr 0x39ac474, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_cuttableScoringObjectsCount();
 
-  /// @brief Method get_numberOfLines, addr 0x39c1c44, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_numberOfLines, addr 0x39ac45c, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_numberOfLines();
 
   /// [CompilerGenerated]
-  /// @brief Method get_obstaclesCount, addr 0x39c1c6c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_obstaclesCount, addr 0x39ac484, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_obstaclesCount();
 
-  /// @brief Method get_specialBasicBeatmapEventKeywords, addr 0x39c1c8c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_specialBasicBeatmapEventKeywords, addr 0x39ac4a4, size 0x8, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerable_1<::StringW>* get_specialBasicBeatmapEventKeywords();
 
   /// [CompilerGenerated]
-  /// @brief Method get_updateAllBeatmapDataOnInsert, addr 0x39c1b7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_updateAllBeatmapDataOnInsert, addr 0x39ac394, size 0x8, virtual false, abstract: false, final false
   inline bool get_updateAllBeatmapDataOnInsert();
 
   /// @brief Convert to "::GlobalNamespace::IReadonlyBeatmapData"
   constexpr ::GlobalNamespace::IReadonlyBeatmapData* i___GlobalNamespace__IReadonlyBeatmapData() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_beatmapEventDataWasInsertedEvent, addr 0x39c1d54, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_beatmapEventDataWasInsertedEvent, addr 0x39ac56c, size 0xc0, virtual true, abstract: false, final true
   inline void
   remove_beatmapEventDataWasInsertedEvent(::System::Action_2<::GlobalNamespace::BeatmapEventData*, ::System::Collections::Generic::LinkedListNode_1<::GlobalNamespace::BeatmapDataItem*>*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_beatmapEventDataWasRemovedEvent, addr 0x39c2054, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_beatmapEventDataWasRemovedEvent, addr 0x39ac86c, size 0xc0, virtual true, abstract: false, final true
   inline void remove_beatmapEventDataWasRemovedEvent(::System::Action_1<::GlobalNamespace::BeatmapEventData*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_beatmapEventDataWillBeRemovedEvent, addr 0x39c1ed4, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method remove_beatmapEventDataWillBeRemovedEvent, addr 0x39ac6ec, size 0xc0, virtual true, abstract: false, final true
   inline void
   remove_beatmapEventDataWillBeRemovedEvent(::System::Action_2<::GlobalNamespace::BeatmapEventData*, ::System::Collections::Generic::LinkedListNode_1<::GlobalNamespace::BeatmapDataItem*>*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_bombsCount, addr 0x39c1c84, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_bombsCount, addr 0x39ac49c, size 0x8, virtual false, abstract: false, final false
   inline void set_bombsCount(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_cuttableNotesCount, addr 0x39c1c54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_cuttableNotesCount, addr 0x39ac46c, size 0x8, virtual false, abstract: false, final false
   inline void set_cuttableNotesCount(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_cuttableScoringObjectsCount, addr 0x39c1c64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_cuttableScoringObjectsCount, addr 0x39ac47c, size 0x8, virtual false, abstract: false, final false
   inline void set_cuttableScoringObjectsCount(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_obstaclesCount, addr 0x39c1c74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_obstaclesCount, addr 0x39ac48c, size 0x8, virtual false, abstract: false, final false
   inline void set_obstaclesCount(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_updateAllBeatmapDataOnInsert, addr 0x39c1b84, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_updateAllBeatmapDataOnInsert, addr 0x39ac39c, size 0x8, virtual false, abstract: false, final false
   inline void set_updateAllBeatmapDataOnInsert(bool value);
 
 protected:
@@ -545,7 +545,7 @@ public:
   BeatmapData(BeatmapData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14340 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14338 };
 
   /// @brief Field kDefaultNumberOfLines offset 0xffffffff size 0x4
   static constexpr int32_t kDefaultNumberOfLines{ static_cast<int32_t>(0x4) };

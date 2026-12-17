@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ColorArrayLightWithIdsGroupEntry.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__LightGroupSO_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ColorArrayLightWithIdsGroupEntry)
 namespace GlobalNamespace {
@@ -60,10 +60,10 @@ public:
 
   constexpr void __cordl_internal_set__lightGroups(::ArrayW<::UnityW<::GlobalNamespace::LightGroupSO>> value);
 
-  /// @brief Method .ctor, addr 0x5cb9a40, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ca1660, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_lightGroups, addr 0x5cb9a38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lightGroups, addr 0x5ca1658, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::GlobalNamespace::LightGroupSO>> get_lightGroups();
 
 protected:
@@ -81,7 +81,7 @@ public:
   ColorArrayLightWithIdsGroupEntry(ColorArrayLightWithIdsGroupEntry const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19914 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19912 };
 
   /// [SerializeField]
   /// @brief Field _colorArrayLightWithIds, offset: 0x20, size: 0x8, def value: None

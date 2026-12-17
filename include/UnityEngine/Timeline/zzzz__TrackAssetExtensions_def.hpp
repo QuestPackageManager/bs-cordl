@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Timeline/TrackAssetExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -27,15 +27,15 @@ class CORDL_TYPE TrackAssetExtensions : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method ComputeBlendsFromOverlaps, addr 0x6e1e7fc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method ComputeBlendsFromOverlaps, addr 0x6e05a74, size 0x3c, virtual false, abstract: false, final false
   static inline void ComputeBlendsFromOverlaps(::UnityEngine::Timeline::TrackAsset* asset, bool force);
 
   /// [Extension]
-  /// @brief Method GetGroup, addr 0x6e2d534, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method GetGroup, addr 0x6e147ac, size 0xcc, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::Timeline::GroupTrack> GetGroup(::UnityEngine::Timeline::TrackAsset* asset);
 
   /// [Extension]
-  /// @brief Method SetGroup, addr 0x6e2d600, size 0x32c, virtual false, abstract: false, final false
+  /// @brief Method SetGroup, addr 0x6e14878, size 0x32c, virtual false, abstract: false, final false
   static inline void SetGroup(::UnityEngine::Timeline::TrackAsset* asset, ::UnityEngine::Timeline::GroupTrack* group);
 
 protected:
@@ -53,7 +53,7 @@ public:
   TrackAssetExtensions(TrackAssetExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19371 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19369 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "VRUIControls/VRLaserPointer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -41,13 +41,13 @@ public:
 
   static inline ::VRUIControls::VRLaserPointer* New_ctor();
 
-  /// @brief Method SetFadeDistance, addr 0x7317280, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method SetFadeDistance, addr 0x72fe508, size 0x12c, virtual false, abstract: false, final false
   inline void SetFadeDistance(float_t distance);
 
-  /// @brief Method SetLocalPosition, addr 0x73171f0, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method SetLocalPosition, addr 0x72fe478, size 0x48, virtual false, abstract: false, final false
   inline void SetLocalPosition(::UnityEngine::Vector3 position);
 
-  /// @brief Method SetLocalScale, addr 0x7317238, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method SetLocalScale, addr 0x72fe4c0, size 0x48, virtual false, abstract: false, final false
   inline void SetLocalScale(::UnityEngine::Vector3 scale);
 
   constexpr ::UnityW<::UnityEngine::MeshRenderer> const& __cordl_internal_get__renderer() const;
@@ -56,7 +56,7 @@ public:
 
   constexpr void __cordl_internal_set__renderer(::UnityW<::UnityEngine::MeshRenderer> value);
 
-  /// @brief Method .ctor, addr 0x73173ac, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72fe634, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline int32_t getStaticF__fadeStartNormalizedDistanceId();
@@ -82,7 +82,7 @@ public:
   VRLaserPointer(VRLaserPointer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23714 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23630 };
 
   /// [SerializeField]
   /// @brief Field _renderer, offset: 0x20, size: 0x8, def value: None

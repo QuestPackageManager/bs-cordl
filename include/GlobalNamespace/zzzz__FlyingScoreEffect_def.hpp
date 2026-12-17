@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/FlyingScoreEffect.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__FlyingObjectEffect_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
 #include "UnityEngine/zzzz__Mesh_def.hpp"
 #include "Zenject/zzzz__MonoMemoryPool_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(FlyingScoreEffect)
@@ -65,10 +65,10 @@ public:
   // Declarations
   static inline ::GlobalNamespace::FlyingScoreEffect_Pool* New_ctor();
 
-  /// @brief Method OnDespawned, addr 0x5ddfd28, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method OnDespawned, addr 0x5dc6e98, size 0x6c, virtual true, abstract: false, final false
   inline void OnDespawned(::GlobalNamespace::FlyingScoreEffect* item);
 
-  /// @brief Method .ctor, addr 0x5ddfd94, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dc6f04, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -140,28 +140,28 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::ICutScoreBufferDidFinishReceiver"
   constexpr operator ::GlobalNamespace::ICutScoreBufferDidFinishReceiver*() noexcept;
 
-  /// @brief Method HandleCutScoreBufferDidChange, addr 0x5ddfb0c, size 0x48, virtual true, abstract: false, final true
+  /// @brief Method HandleCutScoreBufferDidChange, addr 0x5dc6c7c, size 0x48, virtual true, abstract: false, final true
   inline void HandleCutScoreBufferDidChange(::GlobalNamespace::CutScoreBuffer* cutScoreBuffer);
 
-  /// @brief Method HandleCutScoreBufferDidFinish, addr 0x5ddfb54, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method HandleCutScoreBufferDidFinish, addr 0x5dc6cc4, size 0x4, virtual true, abstract: false, final true
   inline void HandleCutScoreBufferDidFinish(::GlobalNamespace::CutScoreBuffer* cutScoreBuffer);
 
-  /// @brief Method InitAndPresent, addr 0x5dd861c, size 0x4e8, virtual false, abstract: false, final false
+  /// @brief Method InitAndPresent, addr 0x5dbf78c, size 0x4e8, virtual false, abstract: false, final false
   inline void InitAndPresent(::GlobalNamespace::IReadonlyCutScoreBuffer* cutScoreBuffer, float_t duration, ::UnityEngine::Vector3 targetPos, ::UnityEngine::Color color);
 
   /// [RuntimeInitializeOnLoadMethod]
-  /// @brief Method Initialize, addr 0x5ddf50c, size 0x224, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x5dc667c, size 0x224, virtual false, abstract: false, final false
   static inline void Initialize();
 
-  /// @brief Method ManualUpdate, addr 0x5ddf9f0, size 0x11c, virtual true, abstract: false, final false
+  /// @brief Method ManualUpdate, addr 0x5dc6b60, size 0x11c, virtual true, abstract: false, final false
   inline void ManualUpdate(float_t t);
 
   static inline ::GlobalNamespace::FlyingScoreEffect* New_ctor();
 
-  /// @brief Method RefreshScore, addr 0x5ddf730, size 0x2c0, virtual false, abstract: false, final false
+  /// @brief Method RefreshScore, addr 0x5dc68a0, size 0x2c0, virtual false, abstract: false, final false
   inline void RefreshScore(int32_t score, int32_t maxPossibleCutScore);
 
-  /// @brief Method UnregisterCallbacksIfNeeded, addr 0x5ddfb58, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method UnregisterCallbacksIfNeeded, addr 0x5dc6cc8, size 0x12c, virtual false, abstract: false, final false
   inline void UnregisterCallbacksIfNeeded();
 
   constexpr ::UnityEngine::Color const& __cordl_internal_get__color() const;
@@ -206,7 +206,7 @@ public:
 
   constexpr void __cordl_internal_set__text(::UnityW<::TMPro::TextMeshPro> value);
 
-  /// @brief Method .ctor, addr 0x5ddfc84, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dc6df4, size 0x34, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<::UnityW<::UnityEngine::Mesh>> getStaticF__cachedMeshes();

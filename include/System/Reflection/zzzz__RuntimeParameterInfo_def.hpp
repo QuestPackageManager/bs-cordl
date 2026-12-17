@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Reflection/RuntimeParameterInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Reflection/zzzz__ParameterInfo_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RuntimeParameterInfo)
 namespace System::Reflection {
@@ -54,32 +54,32 @@ public:
   /// @brief Field marshalAs, offset 0x40, size 0x8
   __declspec(property(get = __cordl_internal_get_marshalAs, put = __cordl_internal_set_marshalAs)) ::System::Runtime::InteropServices::MarshalAsAttribute* marshalAs;
 
-  /// @brief Method FormatParameters, addr 0x5fe1ca8, size 0x224, virtual false, abstract: false, final false
+  /// @brief Method FormatParameters, addr 0x5fc8f14, size 0x224, virtual false, abstract: false, final false
   static inline void FormatParameters(::System::Text::StringBuilder* sb, ::ArrayW<::System::Reflection::ParameterInfo*> p, ::System::Reflection::CallingConventions callingConvention,
                                       bool serialization);
 
-  /// @brief Method GetCustomAttributes, addr 0x5fe4c54, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method GetCustomAttributes, addr 0x5fcbec0, size 0x70, virtual true, abstract: false, final false
   inline ::ArrayW<::System::Object*> GetCustomAttributes(::System::Type* attributeType, bool inherit);
 
-  /// @brief Method GetCustomAttributes, addr 0x5fe4bf4, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method GetCustomAttributes, addr 0x5fcbe60, size 0x60, virtual true, abstract: false, final false
   inline ::ArrayW<::System::Object*> GetCustomAttributes(bool inherit);
 
-  /// @brief Method GetDefaultValueImpl, addr 0x5fe47dc, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method GetDefaultValueImpl, addr 0x5fcba48, size 0xb4, virtual false, abstract: false, final false
   inline ::System::Object* GetDefaultValueImpl(::System::Reflection::ParameterInfo* pinfo);
 
-  /// @brief Method GetPseudoCustomAttributes, addr 0x5fe4d38, size 0x268, virtual false, abstract: false, final false
+  /// @brief Method GetPseudoCustomAttributes, addr 0x5fcbfa4, size 0x268, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Object*> GetPseudoCustomAttributes();
 
-  /// @brief Method GetPseudoCustomAttributesData, addr 0x5fe4fa0, size 0x544, virtual false, abstract: false, final false
+  /// @brief Method GetPseudoCustomAttributesData, addr 0x5fcc20c, size 0x544, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Reflection::CustomAttributeData*> GetPseudoCustomAttributesData();
 
-  /// @brief Method IsDefined, addr 0x5fe4cc4, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method IsDefined, addr 0x5fcbf30, size 0x74, virtual true, abstract: false, final false
   inline bool IsDefined(::System::Type* attributeType, bool inherit);
 
-  /// @brief Method New, addr 0x5fe54e4, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method New, addr 0x5fcc750, size 0x6c, virtual false, abstract: false, final false
   static inline ::System::Reflection::ParameterInfo* New(::System::Reflection::ParameterInfo* pinfo, ::System::Reflection::MemberInfo* member);
 
-  /// @brief Method New, addr 0x5fe1980, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method New, addr 0x5fc8bec, size 0x78, virtual false, abstract: false, final false
   static inline ::System::Reflection::ParameterInfo* New(::System::Type* type, ::System::Reflection::MemberInfo* member, ::System::Runtime::InteropServices::MarshalAsAttribute* marshalAs);
 
   static inline ::System::Reflection::RuntimeParameterInfo* New_ctor(::StringW name, ::System::Type* type, int32_t position, int32_t attrs, ::System::Object* defaultValue,
@@ -95,17 +95,17 @@ public:
 
   constexpr void __cordl_internal_set_marshalAs(::System::Runtime::InteropServices::MarshalAsAttribute* value);
 
-  /// @brief Method .ctor, addr 0x5fe473c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fcb9a8, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(::StringW name, ::System::Type* type, int32_t position, int32_t attrs, ::System::Object* defaultValue, ::System::Reflection::MemberInfo* member,
                     ::System::Runtime::InteropServices::MarshalAsAttribute* marshalAs);
 
-  /// @brief Method .ctor, addr 0x5fe4754, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fcb9c0, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(::System::Reflection::ParameterInfo* pinfo, ::System::Reflection::MemberInfo* member);
 
-  /// @brief Method .ctor, addr 0x5fe4890, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fcbafc, size 0x20, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* type, ::System::Reflection::MemberInfo* member, ::System::Runtime::InteropServices::MarshalAsAttribute* marshalAs);
 
-  /// @brief Method get_DefaultValue, addr 0x5fe48b0, size 0x344, virtual true, abstract: false, final false
+  /// @brief Method get_DefaultValue, addr 0x5fcbb1c, size 0x344, virtual true, abstract: false, final false
   inline ::System::Object* get_DefaultValue();
 
 protected:

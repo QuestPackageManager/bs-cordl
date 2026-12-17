@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/MulticastDelegate.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Delegate_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(MulticastDelegate)
 namespace System::Reflection {
@@ -40,31 +40,31 @@ public:
   /// @brief Field delegates, offset 0x78, size 0x8
   __declspec(property(get = __cordl_internal_get_delegates, put = __cordl_internal_set_delegates)) ::ArrayW<::System::Delegate*> delegates;
 
-  /// @brief Method CombineImpl, addr 0x60ed8b4, size 0x264, virtual true, abstract: false, final true
+  /// @brief Method CombineImpl, addr 0x60d4b20, size 0x264, virtual true, abstract: false, final true
   inline ::System::Delegate* CombineImpl(::System::Delegate* follow);
 
-  /// @brief Method DynamicInvokeImpl, addr 0x60ed5e0, size 0x98, virtual true, abstract: false, final true
+  /// @brief Method DynamicInvokeImpl, addr 0x60d484c, size 0x98, virtual true, abstract: false, final true
   inline ::System::Object* DynamicInvokeImpl(::ArrayW<::System::Object*> args);
 
-  /// @brief Method Equals, addr 0x60ed678, size 0x120, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x60d48e4, size 0x120, virtual true, abstract: false, final true
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetHashCode, addr 0x60ed798, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method GetHashCode, addr 0x60d4a04, size 0x4, virtual true, abstract: false, final true
   inline int32_t GetHashCode();
 
-  /// @brief Method GetInvocationList, addr 0x60ed7e4, size 0xd0, virtual true, abstract: false, final true
+  /// @brief Method GetInvocationList, addr 0x60d4a50, size 0xd0, virtual true, abstract: false, final true
   inline ::ArrayW<::System::Delegate*> GetInvocationList();
 
-  /// @brief Method GetMethodImpl, addr 0x60ed79c, size 0x48, virtual true, abstract: false, final false
+  /// @brief Method GetMethodImpl, addr 0x60d4a08, size 0x48, virtual true, abstract: false, final false
   inline ::System::Reflection::MethodInfo* GetMethodImpl();
 
-  /// @brief Method GetObjectData, addr 0x60ed5dc, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method GetObjectData, addr 0x60d4848, size 0x4, virtual true, abstract: false, final false
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method LastIndexOf, addr 0x60edb18, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method LastIndexOf, addr 0x60d4d84, size 0x130, virtual false, abstract: false, final false
   inline int32_t LastIndexOf(::ArrayW<::System::Delegate*> haystack, ::ArrayW<::System::Delegate*> needle);
 
-  /// @brief Method RemoveImpl, addr 0x60edc48, size 0x2f4, virtual true, abstract: false, final true
+  /// @brief Method RemoveImpl, addr 0x60d4eb4, size 0x2f4, virtual true, abstract: false, final true
   inline ::System::Delegate* RemoveImpl(::System::Delegate* value);
 
   constexpr ::ArrayW<::System::Delegate*> const& __cordl_internal_get_delegates() const;

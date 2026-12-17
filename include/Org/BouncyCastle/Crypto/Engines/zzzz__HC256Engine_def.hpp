@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Engines/HC256Engine.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(HC256Engine)
 namespace Org::BouncyCastle::Crypto {
@@ -57,30 +57,30 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::IStreamCipher"
   constexpr operator ::Org::BouncyCastle::Crypto::IStreamCipher*() noexcept;
 
-  /// @brief Method GetByte, addr 0x3663284, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method GetByte, addr 0x364da9c, size 0x60, virtual false, abstract: false, final false
   inline uint8_t GetByte();
 
-  /// @brief Method Init, addr 0x3662cd8, size 0x380, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x364d4f0, size 0x380, virtual false, abstract: false, final false
   inline void Init();
 
-  /// @brief Method Init, addr 0x366309c, size 0x1e8, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x364d8b4, size 0x1e8, virtual true, abstract: false, final false
   inline void Init(bool forEncryption, ::Org::BouncyCastle::Crypto::ICipherParameters* parameters);
 
   static inline ::Org::BouncyCastle::Crypto::Engines::HC256Engine* New_ctor();
 
-  /// @brief Method ProcessBytes, addr 0x36632e4, size 0x1b0, virtual true, abstract: false, final false
+  /// @brief Method ProcessBytes, addr 0x364dafc, size 0x1b0, virtual true, abstract: false, final false
   inline void ProcessBytes(::ArrayW<uint8_t> input, int32_t inOff, int32_t len, ::ArrayW<uint8_t> output, int32_t outOff);
 
-  /// @brief Method Reset, addr 0x3663494, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x364dcac, size 0x4, virtual true, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method ReturnByte, addr 0x3663498, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method ReturnByte, addr 0x364dcb0, size 0x18, virtual true, abstract: false, final false
   inline uint8_t ReturnByte(uint8_t input);
 
-  /// @brief Method RotateRight, addr 0x3662cd0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method RotateRight, addr 0x364d4e8, size 0x8, virtual false, abstract: false, final false
   static inline uint32_t RotateRight(uint32_t x, int32_t bits);
 
-  /// @brief Method Step, addr 0x3662ab8, size 0x218, virtual false, abstract: false, final false
+  /// @brief Method Step, addr 0x364d2d0, size 0x218, virtual false, abstract: false, final false
   inline uint32_t Step();
 
   constexpr ::ArrayW<uint8_t> const& __cordl_internal_get_buf() const;
@@ -131,10 +131,10 @@ public:
 
   constexpr void __cordl_internal_set_q(::ArrayW<uint32_t> value);
 
-  /// @brief Method .ctor, addr 0x36634b0, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x364dcc8, size 0x98, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_AlgorithmName, addr 0x3663058, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_AlgorithmName, addr 0x364d870, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_AlgorithmName();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::IStreamCipher"

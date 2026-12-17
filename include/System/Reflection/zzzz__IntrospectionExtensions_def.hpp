@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Reflection/IntrospectionExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -27,7 +27,7 @@ class CORDL_TYPE IntrospectionExtensions : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method GetTypeInfo, addr 0x5fd36b4, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method GetTypeInfo, addr 0x5fba920, size 0x148, virtual false, abstract: false, final false
   static inline ::System::Reflection::TypeInfo* GetTypeInfo(::System::Type* type);
 
 protected:

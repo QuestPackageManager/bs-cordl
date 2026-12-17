@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Data/ExpressionNode.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ExpressionNode)
 namespace System::Collections::Generic {
@@ -57,10 +57,10 @@ public:
   /// @brief Method Bind, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void Bind(::System::Data::DataTable* table, ::System::Collections::Generic::List_1<::System::Data::DataColumn*>* list);
 
-  /// @brief Method BindTable, addr 0x649a554, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method BindTable, addr 0x64817cc, size 0x8, virtual false, abstract: false, final false
   inline void BindTable(::System::Data::DataTable* table);
 
-  /// @brief Method DependsOn, addr 0x649a55c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method DependsOn, addr 0x64817d4, size 0x8, virtual true, abstract: false, final false
   inline bool DependsOn(::System::Data::DataColumn* column);
 
   /// @brief Method Eval, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -81,37 +81,37 @@ public:
   /// @brief Method IsConstant, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline bool IsConstant();
 
-  /// @brief Method IsFloat, addr 0x649a564, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method IsFloat, addr 0x64817dc, size 0x10, virtual false, abstract: false, final false
   static inline bool IsFloat(::System::Data::Common::StorageType type);
 
-  /// @brief Method IsFloatSql, addr 0x649a574, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method IsFloatSql, addr 0x64817ec, size 0x1c, virtual false, abstract: false, final false
   static inline bool IsFloatSql(::System::Data::Common::StorageType type);
 
-  /// @brief Method IsInteger, addr 0x6497be0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method IsInteger, addr 0x647ee58, size 0x10, virtual false, abstract: false, final false
   static inline bool IsInteger(::System::Data::Common::StorageType type);
 
-  /// @brief Method IsIntegerSql, addr 0x64978ac, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method IsIntegerSql, addr 0x647eb24, size 0x20, virtual false, abstract: false, final false
   static inline bool IsIntegerSql(::System::Data::Common::StorageType type);
 
-  /// @brief Method IsNumeric, addr 0x6497bd0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method IsNumeric, addr 0x647ee48, size 0x10, virtual false, abstract: false, final false
   static inline bool IsNumeric(::System::Data::Common::StorageType type);
 
-  /// @brief Method IsNumericSql, addr 0x6497cf8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method IsNumericSql, addr 0x647ef70, size 0x20, virtual false, abstract: false, final false
   static inline bool IsNumericSql(::System::Data::Common::StorageType type);
 
-  /// @brief Method IsSigned, addr 0x6497ad0, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method IsSigned, addr 0x647ed48, size 0x30, virtual false, abstract: false, final false
   static inline bool IsSigned(::System::Data::Common::StorageType type);
 
-  /// @brief Method IsSignedSql, addr 0x6497b94, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method IsSignedSql, addr 0x647ee0c, size 0x1c, virtual false, abstract: false, final false
   static inline bool IsSignedSql(::System::Data::Common::StorageType type);
 
   /// @brief Method IsTableConstant, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline bool IsTableConstant();
 
-  /// @brief Method IsUnsigned, addr 0x6497b00, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method IsUnsigned, addr 0x647ed78, size 0x10, virtual false, abstract: false, final false
   static inline bool IsUnsigned(::System::Data::Common::StorageType type);
 
-  /// @brief Method IsUnsignedSql, addr 0x6497bb0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method IsUnsignedSql, addr 0x647ee28, size 0x20, virtual false, abstract: false, final false
   static inline bool IsUnsignedSql(::System::Data::Common::StorageType type);
 
   static inline ::System::Data::ExpressionNode* New_ctor(::System::Data::DataTable* table);
@@ -125,16 +125,16 @@ public:
 
   constexpr void __cordl_internal_set__table(::System::Data::DataTable* value);
 
-  /// @brief Method .ctor, addr 0x648f534, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64767ac, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Data::DataTable* table);
 
-  /// @brief Method get_FormatProvider, addr 0x6496eac, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method get_FormatProvider, addr 0x647e124, size 0x70, virtual false, abstract: false, final false
   inline ::System::IFormatProvider* get_FormatProvider();
 
-  /// @brief Method get_IsSqlColumn, addr 0x649a544, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsSqlColumn, addr 0x64817bc, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsSqlColumn();
 
-  /// @brief Method get_table, addr 0x649a54c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_table, addr 0x64817c4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Data::DataTable* get_table();
 
 protected:
@@ -152,7 +152,7 @@ public:
   ExpressionNode(ExpressionNode const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14060 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14058 };
 
   /// @brief Field _table, offset: 0x10, size: 0x8, def value: None
   ::System::Data::DataTable* ____table;

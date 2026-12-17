@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/Analytics/Gameplay/EventsBuilder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(EventsBuilder)
@@ -73,47 +73,47 @@ public:
   /// @brief Field _segmentType, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get__segmentType, put = __cordl_internal_set__segmentType)) ::BeatSaber::Analytics::Gameplay::Events::SpaceshipSegmentType* _segmentType;
 
-  /// @brief Method AbortSegment, addr 0x3502678, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method AbortSegment, addr 0x34f5e80, size 0x1b0, virtual false, abstract: false, final false
   inline ::BeatSaber::Analytics::Gameplay::EventsBuilder* AbortSegment(uint32_t durationInSeconds);
 
-  /// @brief Method Build, addr 0x3502be0, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method Build, addr 0x34f63e8, size 0x190, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IReadOnlyList_1<::BeatSaber::Analytics::Gameplay::Events::SpaceshipUserEventBase*>* Build();
 
-  /// @brief Method EndSegment, addr 0x350246c, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method EndSegment, addr 0x34f5c74, size 0x1b0, virtual false, abstract: false, final false
   inline ::BeatSaber::Analytics::Gameplay::EventsBuilder* EndSegment(uint32_t durationInSeconds);
 
-  /// @brief Method ForSegment, addr 0x350227c, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method ForSegment, addr 0x34f5a84, size 0x17c, virtual false, abstract: false, final false
   inline ::BeatSaber::Analytics::Gameplay::EventsBuilder* ForSegment(::StringW segmentName);
 
-  /// @brief Method HasOngoingSegment, addr 0x3502828, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method HasOngoingSegment, addr 0x34f6030, size 0x54, virtual false, abstract: false, final false
   inline bool HasOngoingSegment(::StringW segmentName);
 
-  /// @brief Method IsEndEvent, addr 0x3501b78, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method IsEndEvent, addr 0x34f5380, size 0x108, virtual false, abstract: false, final false
   inline bool IsEndEvent(::BeatSaber::Analytics::Gameplay::Events::SpaceshipUserEventBase* evt);
 
   static inline ::BeatSaber::Analytics::Gameplay::EventsBuilder* New_ctor(::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache* cache);
 
-  /// @brief Method SetMatchId, addr 0x3501c80, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method SetMatchId, addr 0x34f5488, size 0x3c, virtual false, abstract: false, final false
   inline void SetMatchId(::StringW matchId);
 
-  /// @brief Method SetupSegmentFields, addr 0x3501cd8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method SetupSegmentFields, addr 0x34f54e0, size 0xc, virtual false, abstract: false, final false
   inline void SetupSegmentFields(::StringW segmentName, ::StringW segmentId, ::BeatSaber::Analytics::Gameplay::Events::SpaceshipSegmentType* currentSegmentType,
                                  /* [Nullable(2)] */ ::BeatSaber::Analytics::Gameplay::Events::SpaceshipSegmentEventSettingsField* currentSegmentSettings);
 
-  /// @brief Method StartSegment, addr 0x3501d6c, size 0x300, virtual false, abstract: false, final false
+  /// @brief Method StartSegment, addr 0x34f5574, size 0x300, virtual false, abstract: false, final false
   inline ::BeatSaber::Analytics::Gameplay::EventsBuilder* StartSegment(::StringW segmentName, ::BeatSaber::Analytics::Gameplay::Events::SpaceshipSegmentType* type,
                                                                        /* [Nullable(2)] */ ::BeatSaber::Analytics::Gameplay::Events::SpaceshipSegmentEventSettingsField* settings);
 
-  /// @brief Method ThrowIfAlreadyContainsEndEvent, addr 0x350261c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method ThrowIfAlreadyContainsEndEvent, addr 0x34f5e24, size 0x5c, virtual false, abstract: false, final false
   inline void ThrowIfAlreadyContainsEndEvent();
 
-  /// @brief Method TryFlushSegmentData, addr 0x3502f14, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method TryFlushSegmentData, addr 0x34f671c, size 0x14, virtual false, abstract: false, final false
   inline bool TryFlushSegmentData(::StringW segmentName);
 
-  /// @brief Method WithCustomEvent, addr 0x3502a34, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method WithCustomEvent, addr 0x34f623c, size 0x160, virtual false, abstract: false, final false
   inline ::BeatSaber::Analytics::Gameplay::EventsBuilder* WithCustomEvent(::StringW payload, /* [Nullable(2)] */ ::BeatSaber::Analytics::Gameplay::Events::SpaceshipEventType* eventType);
 
-  /// @brief Method WithMetric, addr 0x350287c, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method WithMetric, addr 0x34f6084, size 0x16c, virtual false, abstract: false, final false
   inline ::BeatSaber::Analytics::Gameplay::EventsBuilder* WithMetric(::StringW metricName, ::BeatSaber::Analytics::Gameplay::Events::SpaceshipMetricType* spaceshipMetricType, float_t value);
 
   constexpr ::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache* const& __cordl_internal_get__cache() const;
@@ -158,10 +158,10 @@ public:
 
   constexpr void __cordl_internal_set__segmentType(::BeatSaber::Analytics::Gameplay::Events::SpaceshipSegmentType* value);
 
-  /// @brief Method .ctor, addr 0x3501ce4, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x34f54ec, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(::BeatSaber::Analytics::Gameplay::EventsBuilderSharedCache* cache);
 
-  /// @brief Method get_HasEndEvent, addr 0x3501a78, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method get_HasEndEvent, addr 0x34f5280, size 0x100, virtual false, abstract: false, final false
   inline bool get_HasEndEvent();
 
 protected:
@@ -179,7 +179,7 @@ public:
   EventsBuilder(EventsBuilder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22892 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22808 };
 
   /// @brief Field _currentSeqNum, offset: 0x10, size: 0x4, def value: None
   int32_t ____currentSeqNum;

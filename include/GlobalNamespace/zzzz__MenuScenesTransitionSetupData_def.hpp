@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MenuScenesTransitionSetupData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ScenesTransitionSetupData_def.hpp"
@@ -19,12 +19,12 @@ namespace GlobalNamespace {
 class CORDL_TYPE MenuScenesTransitionSetupData : public ::GlobalNamespace::ScenesTransitionSetupData {
 public:
   // Declarations
-  /// @brief Method Init, addr 0x5d63554, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5d4ae14, size 0xc0, virtual false, abstract: false, final false
   inline void Init();
 
   static inline ::GlobalNamespace::MenuScenesTransitionSetupData* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5d63614, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d4aed4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "Unity/IO/LowLevel/Unsafe/AsyncReadManagerRequestMetric.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/IO/LowLevel/Unsafe/zzzz__AssetLoadingSubsystem_def.hpp"
 #include "Unity/IO/LowLevel/Unsafe/zzzz__FileReadType_def.hpp"
 #include "Unity/IO/LowLevel/Unsafe/zzzz__Priority_def.hpp"
 #include "Unity/IO/LowLevel/Unsafe/zzzz__ProcessingState_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -51,7 +51,7 @@ public:
                                           double_t _TimeInQueueMicroseconds_k__BackingField, double_t _TotalTimeMicroseconds_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9556 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9554 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x60 };

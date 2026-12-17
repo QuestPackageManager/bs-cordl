@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LobbyPlayerData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__LevelGameplaySetupData_def.hpp"
@@ -77,23 +77,23 @@ public:
 
   constexpr void __cordl_internal_set__isReady_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x39ec488, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39d6ca0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_isActive, addr 0x39ec458, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_isActive, addr 0x39d6c70, size 0x8, virtual true, abstract: false, final true
   inline bool get_isActive();
 
   /// [CompilerGenerated]
-  /// @brief Method get_isInLobby, addr 0x39ec478, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_isInLobby, addr 0x39d6c90, size 0x8, virtual true, abstract: false, final true
   inline bool get_isInLobby();
 
   /// [CompilerGenerated]
-  /// @brief Method get_isPartyOwner, addr 0x39ec448, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_isPartyOwner, addr 0x39d6c60, size 0x8, virtual true, abstract: false, final true
   inline bool get_isPartyOwner();
 
   /// [CompilerGenerated]
-  /// @brief Method get_isReady, addr 0x39ec468, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_isReady, addr 0x39d6c80, size 0x8, virtual true, abstract: false, final true
   inline bool get_isReady();
 
   /// @brief Convert to "::GlobalNamespace::ILevelGameplaySetupData"
@@ -103,19 +103,19 @@ public:
   constexpr ::GlobalNamespace::ILobbyPlayerData* i___GlobalNamespace__ILobbyPlayerData() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method set_isActive, addr 0x39ec460, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method set_isActive, addr 0x39d6c78, size 0x8, virtual true, abstract: false, final true
   inline void set_isActive(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_isInLobby, addr 0x39ec480, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method set_isInLobby, addr 0x39d6c98, size 0x8, virtual true, abstract: false, final true
   inline void set_isInLobby(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_isPartyOwner, addr 0x39ec450, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method set_isPartyOwner, addr 0x39d6c68, size 0x8, virtual true, abstract: false, final true
   inline void set_isPartyOwner(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_isReady, addr 0x39ec470, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method set_isReady, addr 0x39d6c88, size 0x8, virtual true, abstract: false, final true
   inline void set_isReady(bool value);
 
 protected:
@@ -133,7 +133,7 @@ public:
   LobbyPlayerData(LobbyPlayerData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14571 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14569 };
 
   /// [CompilerGenerated]
   /// @brief Field <isPartyOwner>k__BackingField, offset: 0x30, size: 0x1, def value: None

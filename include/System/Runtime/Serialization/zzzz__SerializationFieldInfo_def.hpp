@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/SerializationFieldInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Reflection/zzzz__FieldInfo_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SerializationFieldInfo)
 namespace System::Globalization {
@@ -73,28 +73,28 @@ public:
   /// @brief Field m_serializationName, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_m_serializationName, put = __cordl_internal_set_m_serializationName)) ::StringW m_serializationName;
 
-  /// @brief Method GetCustomAttributes, addr 0x5fa9ae8, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method GetCustomAttributes, addr 0x5f90d54, size 0x24, virtual true, abstract: false, final false
   inline ::ArrayW<::System::Object*> GetCustomAttributes(::System::Type* attributeType, bool inherit);
 
-  /// @brief Method GetCustomAttributes, addr 0x5fa9ac4, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method GetCustomAttributes, addr 0x5f90d30, size 0x24, virtual true, abstract: false, final false
   inline ::ArrayW<::System::Object*> GetCustomAttributes(bool inherit);
 
-  /// @brief Method GetValue, addr 0x5fa9b4c, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x5f90db8, size 0x20, virtual true, abstract: false, final false
   inline ::System::Object* GetValue(::System::Object* obj);
 
-  /// @brief Method InternalGetValue, addr 0x5fa3908, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method InternalGetValue, addr 0x5f8ab74, size 0x4c, virtual false, abstract: false, final false
   inline ::System::Object* InternalGetValue(::System::Object* obj);
 
-  /// @brief Method InternalSetValue, addr 0x5fa3278, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method InternalSetValue, addr 0x5f8a4e4, size 0x7c, virtual false, abstract: false, final false
   inline void InternalSetValue(::System::Object* obj, ::System::Object* value, ::System::Reflection::BindingFlags invokeAttr, ::System::Reflection::Binder* binder,
                                ::System::Globalization::CultureInfo* culture);
 
-  /// @brief Method IsDefined, addr 0x5fa9b0c, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method IsDefined, addr 0x5f90d78, size 0x20, virtual true, abstract: false, final false
   inline bool IsDefined(::System::Type* attributeType, bool inherit);
 
   static inline ::System::Runtime::Serialization::SerializationFieldInfo* New_ctor(::System::Reflection::RuntimeFieldInfo* field, ::StringW namePrefix);
 
-  /// @brief Method SetValue, addr 0x5fa9b6c, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x5f90dd8, size 0x20, virtual true, abstract: false, final false
   inline void SetValue(::System::Object* obj, ::System::Object* value, ::System::Reflection::BindingFlags invokeAttr, ::System::Reflection::Binder* binder,
                        ::System::Globalization::CultureInfo* culture);
 
@@ -110,34 +110,34 @@ public:
 
   constexpr void __cordl_internal_set_m_serializationName(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5fa2b50, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f89dbc, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(::System::Reflection::RuntimeFieldInfo* field, ::StringW namePrefix);
 
-  /// @brief Method get_Attributes, addr 0x5fa9bb4, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_Attributes, addr 0x5f90e20, size 0x20, virtual true, abstract: false, final false
   inline ::System::Reflection::FieldAttributes get_Attributes();
 
-  /// @brief Method get_DeclaringType, addr 0x5fa9a8c, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_DeclaringType, addr 0x5f90cf8, size 0x1c, virtual true, abstract: false, final false
   inline ::System::Type* get_DeclaringType();
 
-  /// @brief Method get_FieldHandle, addr 0x5fa9b94, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_FieldHandle, addr 0x5f90e00, size 0x20, virtual true, abstract: false, final false
   inline ::System::RuntimeFieldHandle get_FieldHandle();
 
-  /// @brief Method get_FieldInfo, addr 0x5fa9b8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FieldInfo, addr 0x5f90df8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Reflection::RuntimeFieldInfo* get_FieldInfo();
 
-  /// @brief Method get_FieldType, addr 0x5fa9b2c, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_FieldType, addr 0x5f90d98, size 0x20, virtual true, abstract: false, final false
   inline ::System::Type* get_FieldType();
 
-  /// @brief Method get_MetadataToken, addr 0x5fa9a64, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_MetadataToken, addr 0x5f90cd0, size 0x20, virtual true, abstract: false, final false
   inline int32_t get_MetadataToken();
 
-  /// @brief Method get_Module, addr 0x5fa9a48, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_Module, addr 0x5f90cb4, size 0x1c, virtual true, abstract: false, final false
   inline ::System::Reflection::Module* get_Module();
 
-  /// @brief Method get_Name, addr 0x5fa9a84, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x5f90cf0, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ReflectedType, addr 0x5fa9aa8, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_ReflectedType, addr 0x5f90d14, size 0x1c, virtual true, abstract: false, final false
   inline ::System::Type* get_ReflectedType();
 
 protected:

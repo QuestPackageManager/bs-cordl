@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Security/AccessControl/QualifiedAce.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/AccessControl/zzzz__KnownAce_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(QualifiedAce)
 namespace System::Security::AccessControl {
@@ -39,14 +39,14 @@ public:
   /// @brief Field opaque, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get_opaque, put = __cordl_internal_set_opaque)) ::ArrayW<uint8_t> opaque;
 
-  /// @brief Method GetOpaque, addr 0x5f71d18, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method GetOpaque, addr 0x5f58f84, size 0x74, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetOpaque();
 
   static inline ::System::Security::AccessControl::QualifiedAce* New_ctor(::ArrayW<uint8_t> binaryForm, int32_t offset);
 
   static inline ::System::Security::AccessControl::QualifiedAce* New_ctor(::System::Security::AccessControl::AceType type, ::System::Security::AccessControl::AceFlags flags, ::ArrayW<uint8_t> opaque);
 
-  /// @brief Method SetOpaque, addr 0x5f71a80, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method SetOpaque, addr 0x5f58cec, size 0x9c, virtual false, abstract: false, final false
   inline void SetOpaque(::ArrayW<uint8_t> opaque);
 
   constexpr ::ArrayW<uint8_t> const& __cordl_internal_get_opaque() const;
@@ -55,19 +55,19 @@ public:
 
   constexpr void __cordl_internal_set_opaque(::ArrayW<uint8_t> value);
 
-  /// @brief Method .ctor, addr 0x5f719cc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f58c38, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> binaryForm, int32_t offset);
 
-  /// @brief Method .ctor, addr 0x5f717b0, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f58a1c, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::System::Security::AccessControl::AceType type, ::System::Security::AccessControl::AceFlags flags, ::ArrayW<uint8_t> opaque);
 
-  /// @brief Method get_AceQualifier, addr 0x5f727bc, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method get_AceQualifier, addr 0x5f59a28, size 0xb0, virtual false, abstract: false, final false
   inline ::System::Security::AccessControl::AceQualifier get_AceQualifier();
 
-  /// @brief Method get_IsCallback, addr 0x5f73008, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_IsCallback, addr 0x5f5a274, size 0x14, virtual false, abstract: false, final false
   inline bool get_IsCallback();
 
-  /// @brief Method get_OpaqueLength, addr 0x5f71b54, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_OpaqueLength, addr 0x5f58dc0, size 0x18, virtual false, abstract: false, final false
   inline int32_t get_OpaqueLength();
 
 protected:

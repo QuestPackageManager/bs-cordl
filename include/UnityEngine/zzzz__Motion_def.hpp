@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Motion.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Object_def.hpp"
@@ -36,14 +36,14 @@ public:
 
   constexpr void __cordl_internal_set__isAnimatorMotion_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x6ec615c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ead3d4, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [NativeMethod("IsLooping")]
-  /// @brief Method get_isLooping, addr 0x6ed37c4, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_isLooping, addr 0x6ebaa3c, size 0x80, virtual false, abstract: false, final false
   inline bool get_isLooping();
 
-  /// @brief Method get_isLooping_Injected, addr 0x6ed3844, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_isLooping_Injected, addr 0x6ebaabc, size 0x3c, virtual false, abstract: false, final false
   static inline bool get_isLooping_Injected(::System::IntPtr _unity_self);
 
 protected:
@@ -61,7 +61,7 @@ public:
   Motion(Motion const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20956 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20954 };
 
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]
   /// [CompilerGenerated]

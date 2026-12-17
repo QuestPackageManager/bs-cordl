@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ChangeGlobalValue.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Color_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 CORDL_MODULE_EXPORT(ChangeGlobalValue)
@@ -76,7 +76,7 @@ public:
 
   static inline ::GlobalNamespace::ChangeGlobalValue* New_ctor();
 
-  /// @brief Method OnValidate, addr 0x5d6b77c, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method OnValidate, addr 0x5d5303c, size 0xe0, virtual false, abstract: false, final false
   inline void OnValidate();
 
   constexpr ::ArrayW<::GlobalNamespace::ChangeGlobalValue_ShaderValue_1<::UnityEngine::Color>> const& __cordl_internal_get__colorValues() const;
@@ -91,7 +91,7 @@ public:
 
   constexpr void __cordl_internal_set__floatValues(::ArrayW<::GlobalNamespace::ChangeGlobalValue_ShaderValue_1<float_t>> value);
 
-  /// @brief Method .ctor, addr 0x5d6b85c, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d5311c, size 0x118, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

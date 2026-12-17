@@ -8,7 +8,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (*)(int32_t, bool, bool, bool, bool)>(&::Meta::XR::BuildingBlocks::RunTimeUtils::GenerateRandomString)> {
   constexpr static std::size_t size = 0x200;
-  constexpr static std::size_t addrs = 0x5e899e4;
+  constexpr static std::size_t addrs = 0x5e70c50;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -24,7 +24,7 @@ inline T Meta::XR::BuildingBlocks::RunTimeUtils::GetInterfaceComponent(::UnityEn
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::Meta::XR::BuildingBlocks::RunTimeUtils*>(), { "GetInterfaceComponent", { ::i2c::class_of<T>() }, { ::i2c::type_of<::UnityEngine::MonoBehaviour*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(nullptr, ___internal_method, monoBehaviour);
 }
 inline ::StringW Meta::XR::BuildingBlocks::RunTimeUtils::GenerateRandomString(int32_t size, bool includeLowercase, bool includeUppercase, bool includeNumeric, bool includeSpecial) {

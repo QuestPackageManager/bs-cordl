@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Zenject/BindInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "Zenject/zzzz__InvalidBindResponses_def.hpp"
 #include "Zenject/zzzz__ScopeTypes_def.hpp"
 #include "Zenject/zzzz__ToChoices_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(BindInfo)
 namespace System::Collections::Generic {
 template <typename T> class List_1;
@@ -107,16 +107,16 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Dispose, addr 0x73253fc, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x730c684, size 0x5c, virtual true, abstract: false, final true
   inline void Dispose();
 
   static inline ::Zenject::BindInfo* New_ctor();
 
-  /// @brief Method Reset, addr 0x73252f0, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x730c578, size 0x10c, virtual false, abstract: false, final false
   inline void Reset();
 
   /// [Conditional("UNITY_EDITOR")]
-  /// @brief Method SetContextInfo, addr 0x7325458, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetContextInfo, addr 0x730c6e0, size 0x8, virtual false, abstract: false, final false
   inline void SetContextInfo(::StringW contextInfo);
 
   constexpr ::System::Collections::Generic::List_1<::Zenject::TypeValuePair>* const& __cordl_internal_get_Arguments() const;
@@ -227,7 +227,7 @@ public:
 
   constexpr void __cordl_internal_set_ToTypes(::System::Collections::Generic::List_1<::System::Type*>* value);
 
-  /// @brief Method .ctor, addr 0x7325210, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x730c498, size 0xe0, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::System::IDisposable"
@@ -248,7 +248,7 @@ public:
   BindInfo(BindInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15049 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15047 };
 
   /// @brief Field MarkAsCreationBinding, offset: 0x10, size: 0x1, def value: None
   bool ___MarkAsCreationBinding;

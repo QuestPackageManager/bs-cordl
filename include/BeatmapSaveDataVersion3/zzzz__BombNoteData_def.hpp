@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BeatmapSaveDataVersion3/BombNoteData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatmapSaveDataVersion3/zzzz__BeatmapSaveDataItem_def.hpp"
@@ -45,13 +45,13 @@ public:
 
   constexpr void __cordl_internal_set_y(int32_t value);
 
-  /// @brief Method .ctor, addr 0x3a175ac, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3a01dc4, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(float_t beat, int32_t line, int32_t layer);
 
-  /// @brief Method get_layer, addr 0x3a175a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_layer, addr 0x3a01dbc, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_layer();
 
-  /// @brief Method get_line, addr 0x3a1759c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_line, addr 0x3a01db4, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_line();
 
 protected:
@@ -69,7 +69,7 @@ public:
   BombNoteData(BombNoteData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14858 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14856 };
 
   /// [SerializeField]
   /// @brief Field x, offset: 0x14, size: 0x4, def value: None

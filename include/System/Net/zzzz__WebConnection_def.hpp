@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Net/WebConnection.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Net/zzzz__IPAddress_def.hpp"
@@ -11,8 +11,8 @@ CORDL_MODULE_INIT
 #include "System/Threading/zzzz__CancellationToken_def.hpp"
 #include "System/zzzz__DateTime_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(WebConnection)
@@ -150,13 +150,13 @@ public:
 
   static inline ::System::Net::WebConnection___c* New_ctor();
 
-  /// @brief Method <Connect>b__16_0, addr 0x67a8220, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method <Connect>b__16_0, addr 0x678f498, size 0xa4, virtual false, abstract: false, final false
   inline ::System::IAsyncResult* _Connect_b__16_0(::System::Net::IPEndPoint* targetEndPoint, ::System::AsyncCallback* callback, ::System::Object* state);
 
-  /// @brief Method <Connect>b__16_1, addr 0x67a82c4, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method <Connect>b__16_1, addr 0x678f53c, size 0xfc, virtual false, abstract: false, final false
   inline void _Connect_b__16_1(::System::IAsyncResult* asyncResult);
 
-  /// @brief Method .ctor, addr 0x67a821c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x678f494, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Net::WebConnection___c* getStaticF___9();
@@ -186,7 +186,7 @@ public:
   WebConnection___c(WebConnection___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12580 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12578 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -206,11 +206,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x67a83c0, size 0x914, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x678f638, size 0x914, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x67a8cd4, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x678ff4c, size 0x6c, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -233,7 +233,7 @@ public:
                                          ::System::Runtime::CompilerServices::ConfiguredTaskAwaitable_ConfiguredTaskAwaiter __u__1) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12581 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12579 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x60 };
@@ -301,11 +301,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x67a8d40, size 0x6ec, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x678ffb8, size 0x6ec, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x67a942c, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x67906a4, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -328,7 +328,7 @@ public:
                                               ::System::Runtime::CompilerServices::ConfiguredTaskAwaitable_1_ConfiguredTaskAwaiter<::System::IO::Stream*> __u__2) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12582 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12580 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x68 };
@@ -396,11 +396,11 @@ public:
   /// @brief Convert operator to "::System::Runtime::CompilerServices::IAsyncStateMachine"
   constexpr operator ::System::Runtime::CompilerServices::IAsyncStateMachine*();
 
-  /// @brief Method MoveNext, addr 0x67a94ac, size 0x5b8, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x6790724, size 0x5b8, virtual true, abstract: false, final true
   inline void MoveNext();
 
   /// [DebuggerHidden]
-  /// @brief Method SetStateMachine, addr 0x67a9c68, size 0x80, virtual true, abstract: false, final true
+  /// @brief Method SetStateMachine, addr 0x6790ee0, size 0x80, virtual true, abstract: false, final true
   inline void SetStateMachine(::System::Runtime::CompilerServices::IAsyncStateMachine* stateMachine);
 
   /// @brief Convert to "::System::Runtime::CompilerServices::IAsyncStateMachine"
@@ -422,7 +422,7 @@ public:
                                                 ::System::Runtime::CompilerServices::ConfiguredTaskAwaitable_1_ConfiguredTaskAwaiter<bool> __u__2) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12583 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12581 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x60 };
@@ -536,60 +536,60 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method CanReuse, addr 0x67a7338, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method CanReuse, addr 0x678e5b0, size 0x30, virtual false, abstract: false, final false
   inline bool CanReuse();
 
-  /// @brief Method CanReuseConnection, addr 0x67a59c0, size 0x3f0, virtual false, abstract: false, final false
+  /// @brief Method CanReuseConnection, addr 0x678cc38, size 0x3f0, virtual false, abstract: false, final false
   inline bool CanReuseConnection(::System::Net::WebOperation* operation);
 
-  /// @brief Method CheckReusable, addr 0x67a7368, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method CheckReusable, addr 0x678e5e0, size 0x98, virtual false, abstract: false, final false
   inline bool CheckReusable();
 
-  /// @brief Method Close, addr 0x67a7df8, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method Close, addr 0x678f070, size 0xc4, virtual false, abstract: false, final false
   inline void Close(bool reset);
 
-  /// @brief Method CloseSocket, addr 0x67a7ebc, size 0x298, virtual false, abstract: false, final false
+  /// @brief Method CloseSocket, addr 0x678f134, size 0x298, virtual false, abstract: false, final false
   inline void CloseSocket();
 
   /// [AsyncStateMachine(typeof(System.Net.WebConnection::<Connect>d__16))]
-  /// @brief Method Connect, addr 0x67a7400, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method Connect, addr 0x678e678, size 0xcc, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task* Connect(::System::Net::WebOperation* operation, ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method Continue, addr 0x67a47a8, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method Continue, addr 0x678ba20, size 0x164, virtual false, abstract: false, final false
   inline bool Continue(::System::Net::WebOperation* next);
 
   /// [AsyncStateMachine(typeof(System.Net.WebConnection::<CreateStream>d__18))]
-  /// @brief Method CreateStream, addr 0x67a74cc, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method CreateStream, addr 0x678e744, size 0x110, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<bool>* CreateStream(::System::Net::WebOperation* operation, bool reused, ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method Dispose, addr 0x67a56ec, size 0x3c, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x678c964, size 0x3c, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x67a815c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x678f3d4, size 0x3c, virtual false, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method GetException, addr 0x67a76d4, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method GetException, addr 0x678e94c, size 0x1e0, virtual false, abstract: false, final false
   static inline ::System::Net::WebException* GetException(::System::Net::WebExceptionStatus status, ::System::Exception* error);
 
   /// [AsyncStateMachine(typeof(System.Net.WebConnection::<InitConnection>d__19))]
-  /// @brief Method InitConnection, addr 0x67a75dc, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method InitConnection, addr 0x678e854, size 0xf8, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<::System::Net::WebRequestStream*>* InitConnection(::System::Net::WebOperation* operation, ::System::Threading::CancellationToken cancellationToken);
 
   static inline ::System::Net::WebConnection* New_ctor(::System::Net::ServicePoint* sPoint);
 
-  /// @brief Method PrepareSharingNtlm, addr 0x67a7a5c, size 0x2dc, virtual false, abstract: false, final false
+  /// @brief Method PrepareSharingNtlm, addr 0x678ecd4, size 0x2dc, virtual false, abstract: false, final false
   inline bool PrepareSharingNtlm(::System::Net::WebOperation* operation);
 
-  /// @brief Method ReadLine, addr 0x67a78b4, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method ReadLine, addr 0x678eb2c, size 0x1a8, virtual false, abstract: false, final false
   static inline bool ReadLine(::ArrayW<uint8_t> buffer, ::by_ref<int32_t> start, int32_t max, ::by_ref<::StringW> output);
 
-  /// @brief Method Reset, addr 0x67a7d38, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x678efb0, size 0xb4, virtual false, abstract: false, final false
   inline void Reset();
 
-  /// @brief Method ResetNtlm, addr 0x67a7dec, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method ResetNtlm, addr 0x678f064, size 0xc, virtual false, abstract: false, final false
   inline void ResetNtlm();
 
-  /// @brief Method StartOperation, addr 0x67a5db0, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method StartOperation, addr 0x678d028, size 0x210, virtual false, abstract: false, final false
   inline bool StartOperation(::System::Net::WebOperation* operation, bool reused);
 
   constexpr ::System::Net::ServicePoint* const& __cordl_internal_get__ServicePoint_k__BackingField() const;
@@ -658,38 +658,38 @@ public:
 
   constexpr void __cordl_internal_set_unsafe_sharing(bool value);
 
-  /// @brief Method .ctor, addr 0x67a5fc0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x678d238, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Net::ServicePoint* sPoint);
 
-  /// @brief Method get_Closed, addr 0x67a5728, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_Closed, addr 0x678c9a0, size 0x10, virtual false, abstract: false, final false
   inline bool get_Closed();
 
-  /// @brief Method get_IdleSince, addr 0x67a8154, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IdleSince, addr 0x678f3cc, size 0x8, virtual false, abstract: false, final false
   inline ::System::DateTime get_IdleSince();
 
-  /// @brief Method get_NtlmAuthenticated, addr 0x67a8198, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_NtlmAuthenticated, addr 0x678f410, size 0x8, virtual false, abstract: false, final false
   inline bool get_NtlmAuthenticated();
 
-  /// @brief Method get_NtlmCredential, addr 0x67a81a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_NtlmCredential, addr 0x678f420, size 0x8, virtual false, abstract: false, final false
   inline ::System::Net::NetworkCredential* get_NtlmCredential();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ServicePoint, addr 0x67a7330, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ServicePoint, addr 0x678e5a8, size 0x8, virtual false, abstract: false, final false
   inline ::System::Net::ServicePoint* get_ServicePoint();
 
-  /// @brief Method get_UnsafeAuthenticatedConnectionSharing, addr 0x67a81b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_UnsafeAuthenticatedConnectionSharing, addr 0x678f430, size 0x8, virtual false, abstract: false, final false
   inline bool get_UnsafeAuthenticatedConnectionSharing();
 
   /// @brief Convert to "::System::IDisposable"
   constexpr ::System::IDisposable* i___System__IDisposable() noexcept;
 
-  /// @brief Method set_NtlmAuthenticated, addr 0x67a81a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_NtlmAuthenticated, addr 0x678f418, size 0x8, virtual false, abstract: false, final false
   inline void set_NtlmAuthenticated(bool value);
 
-  /// @brief Method set_NtlmCredential, addr 0x67a81b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_NtlmCredential, addr 0x678f428, size 0x8, virtual false, abstract: false, final false
   inline void set_NtlmCredential(::System::Net::NetworkCredential* value);
 
-  /// @brief Method set_UnsafeAuthenticatedConnectionSharing, addr 0x67a81c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_UnsafeAuthenticatedConnectionSharing, addr 0x678f438, size 0x8, virtual false, abstract: false, final false
   inline void set_UnsafeAuthenticatedConnectionSharing(bool value);
 
 protected:
@@ -707,7 +707,7 @@ public:
   WebConnection(WebConnection const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12584 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12582 };
 
   /// @brief Field ntlm_credentials, offset: 0x10, size: 0x8, def value: None
   ::System::Net::NetworkCredential* ___ntlm_credentials;

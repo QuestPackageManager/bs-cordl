@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "TMPro/TMP_Glyph.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "TMPro/zzzz__TMP_TextElement_Legacy_def.hpp"
@@ -19,12 +19,12 @@ namespace TMPro {
 class CORDL_TYPE TMP_Glyph : public ::TMPro::TMP_TextElement_Legacy {
 public:
   // Declarations
-  /// @brief Method Clone, addr 0x6da1400, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method Clone, addr 0x6d88678, size 0x70, virtual false, abstract: false, final false
   static inline ::TMPro::TMP_Glyph* Clone(::TMPro::TMP_Glyph* source);
 
   static inline ::TMPro::TMP_Glyph* New_ctor();
 
-  /// @brief Method .ctor, addr 0x6da1470, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d886e8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -42,7 +42,7 @@ public:
   TMP_Glyph(TMP_Glyph const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16175 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16173 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

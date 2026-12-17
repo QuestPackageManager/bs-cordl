@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/CryptoConfig.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CryptoConfig)
 namespace System::Collections::Generic {
@@ -38,26 +38,26 @@ public:
   /// @brief Field lockObject, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_lockObject, put = setStaticF_lockObject)) ::System::Object* lockObject;
 
-  /// @brief Method CreateFromName, addr 0x5f5c370, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method CreateFromName, addr 0x5f435dc, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::Object* CreateFromName(::StringW name);
 
-  /// @brief Method CreateFromName, addr 0x5f5d5a0, size 0x20b4, virtual false, abstract: false, final false
+  /// @brief Method CreateFromName, addr 0x5f4480c, size 0x20b4, virtual false, abstract: false, final false
   static inline ::System::Object* CreateFromName(::StringW name, /* [ParamArray] */ ::ArrayW<::System::Object*> args);
 
-  /// @brief Method EncodeLongNumber, addr 0x5f603b4, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method EncodeLongNumber, addr 0x5f47620, size 0x15c, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> EncodeLongNumber(int64_t x);
 
-  /// @brief Method EncodeOID, addr 0x5f5ffb4, size 0x400, virtual false, abstract: false, final false
+  /// @brief Method EncodeOID, addr 0x5f47220, size 0x400, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> EncodeOID(::StringW str);
 
-  /// @brief Method MapNameToOID, addr 0x5f5f718, size 0x89c, virtual false, abstract: false, final false
+  /// @brief Method MapNameToOID, addr 0x5f46984, size 0x89c, virtual false, abstract: false, final false
   static inline ::StringW MapNameToOID(::StringW name);
 
   static inline ::System::Collections::Generic::Dictionary_2<::StringW, ::System::Type*>* getStaticF_algorithms();
 
   static inline ::System::Object* getStaticF_lockObject();
 
-  /// @brief Method get_AllowOnlyFipsAlgorithms, addr 0x5f581fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AllowOnlyFipsAlgorithms, addr 0x5f3f468, size 0x8, virtual false, abstract: false, final false
   static inline bool get_AllowOnlyFipsAlgorithms();
 
   static inline void setStaticF_algorithms(::System::Collections::Generic::Dictionary_2<::StringW, ::System::Type*>* value);

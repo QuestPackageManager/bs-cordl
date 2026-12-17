@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Threading/ExecutionContext.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -169,31 +169,31 @@ public:
 
   __declspec(property(get = get_SynchronizationContextNoFlow)) ::System::Threading::SynchronizationContext* SynchronizationContextNoFlow;
 
-  /// @brief Method DangerousGetRawExecutionContext, addr 0x6108410, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method DangerousGetRawExecutionContext, addr 0x60ef67c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Threading::ExecutionContext* DangerousGetRawExecutionContext();
 
-  /// @brief Method HasSameLocalValues, addr 0x6107ad0, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method HasSameLocalValues, addr 0x60eed3c, size 0x28, virtual false, abstract: false, final false
   inline bool HasSameLocalValues(::System::Threading::ExecutionContext* other);
 
-  /// @brief Method IsDefaultFTContext, addr 0x6107a54, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method IsDefaultFTContext, addr 0x60eecc0, size 0x18, virtual false, abstract: false, final false
   inline bool IsDefaultFTContext(bool ignoreSyncCtx);
 
-  /// @brief Method .ctor, addr 0x6108408, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60ef674, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Threading::ExecutionContext* ec);
 
-  /// @brief Method get_IsFlowSuppressed, addr 0x6108418, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_IsFlowSuppressed, addr 0x60ef684, size 0x1c, virtual false, abstract: false, final false
   inline bool get_IsFlowSuppressed();
 
-  /// @brief Method get_IsNull, addr 0x6107a44, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_IsNull, addr 0x60eecb0, size 0x10, virtual false, abstract: false, final false
   inline bool get_IsNull();
 
-  /// @brief Method get_LogicalCallContext, addr 0x610816c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_LogicalCallContext, addr 0x60ef3d8, size 0x18, virtual false, abstract: false, final false
   inline ::System::Runtime::Remoting::Messaging::LogicalCallContext_Reader get_LogicalCallContext();
 
-  /// @brief Method get_SynchronizationContext, addr 0x6107d20, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_SynchronizationContext, addr 0x60eef8c, size 0x18, virtual false, abstract: false, final false
   inline ::System::Threading::SynchronizationContext* get_SynchronizationContext();
 
-  /// @brief Method get_SynchronizationContextNoFlow, addr 0x6107d38, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_SynchronizationContextNoFlow, addr 0x60eefa4, size 0x18, virtual false, abstract: false, final false
   inline ::System::Threading::SynchronizationContext* get_SynchronizationContextNoFlow();
 
   // Ctor Parameters []
@@ -343,38 +343,38 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*() noexcept;
 
-  /// @brief Method Capture, addr 0x60fffe8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Capture, addr 0x60e7254, size 0x54, virtual false, abstract: false, final false
   static inline ::System::Threading::ExecutionContext* Capture();
 
-  /// @brief Method Capture, addr 0x6107fa4, size 0x174, virtual false, abstract: false, final false
+  /// @brief Method Capture, addr 0x60ef210, size 0x174, virtual false, abstract: false, final false
   static inline ::System::Threading::ExecutionContext* Capture(::by_ref<::System::Threading::StackCrawlMark> stackMark, ::System::Threading::ExecutionContext_CaptureOptions options);
 
-  /// @brief Method CreateCopy, addr 0x6107d50, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method CreateCopy, addr 0x60eefbc, size 0x130, virtual false, abstract: false, final false
   inline ::System::Threading::ExecutionContext* CreateCopy();
 
-  /// @brief Method CreateMutableCopy, addr 0x6107e80, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method CreateMutableCopy, addr 0x60ef0ec, size 0xf0, virtual false, abstract: false, final false
   inline ::System::Threading::ExecutionContext* CreateMutableCopy();
 
-  /// @brief Method Dispose, addr 0x6107760, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x60ee9cc, size 0x4, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method EstablishCopyOnWriteScope, addr 0x6107af8, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method EstablishCopyOnWriteScope, addr 0x60eed64, size 0x30, virtual false, abstract: false, final false
   static inline void EstablishCopyOnWriteScope(::System::Threading::Thread* currentThread, bool knownNullWindowsIdentity, ::by_ref<::System::Threading::ExecutionContextSwitcher> ecsw);
 
-  /// @brief Method EstablishCopyOnWriteScope, addr 0x6107c94, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method EstablishCopyOnWriteScope, addr 0x60eef00, size 0x8c, virtual false, abstract: false, final false
   static inline void EstablishCopyOnWriteScope(::by_ref<::System::Threading::ExecutionContextSwitcher> ecsw);
 
   /// [FriendAccessAllowed]
-  /// @brief Method FastCapture, addr 0x6108118, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method FastCapture, addr 0x60ef384, size 0x54, virtual false, abstract: false, final false
   static inline ::System::Threading::ExecutionContext* FastCapture();
 
-  /// @brief Method GetObjectData, addr 0x6108184, size 0x104, virtual true, abstract: false, final true
+  /// @brief Method GetObjectData, addr 0x60ef3f0, size 0x104, virtual true, abstract: false, final true
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method IsDefaultFTContext, addr 0x6107a6c, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method IsDefaultFTContext, addr 0x60eecd8, size 0x64, virtual false, abstract: false, final false
   inline bool IsDefaultFTContext(bool ignoreSyncCtx);
 
-  /// @brief Method IsFlowSuppressed, addr 0x6107f70, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method IsFlowSuppressed, addr 0x60ef1dc, size 0x34, virtual false, abstract: false, final false
   static inline bool IsFlowSuppressed();
 
   /// @brief [ReliabilityContract((System.Runtime.ConstrainedExecution.Consistency)3, (System.Runtime.ConstrainedExecution.Cer)2)]
@@ -386,21 +386,21 @@ public:
   static inline ::System::Threading::ExecutionContext* New_ctor(bool isPreAllocatedDefault);
 
   /// [HandleProcessCorruptedStateExceptions]
-  /// @brief Method OnAsyncLocalContextChanged, addr 0x6106ebc, size 0x41c, virtual false, abstract: false, final false
+  /// @brief Method OnAsyncLocalContextChanged, addr 0x60ee128, size 0x41c, virtual false, abstract: false, final false
   static inline void OnAsyncLocalContextChanged(::System::Threading::ExecutionContext* previous, ::System::Threading::ExecutionContext* current);
 
-  /// @brief Method Run, addr 0x6103fbc, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method Run, addr 0x60eb228, size 0xdc, virtual false, abstract: false, final false
   static inline void Run(::System::Threading::ExecutionContext* executionContext, ::System::Threading::ContextCallback* callback, ::System::Object* state);
 
   /// [FriendAccessAllowed]
-  /// @brief Method Run, addr 0x6107764, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method Run, addr 0x60ee9d0, size 0x80, virtual false, abstract: false, final false
   static inline void Run(::System::Threading::ExecutionContext* executionContext, ::System::Threading::ContextCallback* callback, ::System::Object* state, bool preserveSyncCtx);
 
-  /// @brief Method RunInternal, addr 0x61079d0, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method RunInternal, addr 0x60eec3c, size 0x74, virtual false, abstract: false, final false
   static inline void RunInternal(::System::Threading::ExecutionContext* executionContext, ::System::Threading::ContextCallback* callback, ::System::Object* state);
 
   /// [HandleProcessCorruptedStateExceptions]
-  /// @brief Method RunInternal, addr 0x61077e4, size 0x1ec, virtual false, abstract: false, final false
+  /// @brief Method RunInternal, addr 0x60eea50, size 0x1ec, virtual false, abstract: false, final false
   static inline void RunInternal(::System::Threading::ExecutionContext* executionContext, ::System::Threading::ContextCallback* callback, ::System::Object* state, bool preserveSyncCtx);
 
   /// @brief Method RunInternal, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -412,10 +412,10 @@ public:
   static inline void RunInternal(::System::Threading::ExecutionContext* executionContext, ::System::Threading::ContextCallback_1<TState>* callback, ::by_ref<TState> state, bool preserveSyncCtx);
 
   /// [HandleProcessCorruptedStateExceptions]
-  /// @brief Method SetExecutionContext, addr 0x6107b28, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method SetExecutionContext, addr 0x60eed94, size 0x16c, virtual false, abstract: false, final false
   static inline ::System::Threading::ExecutionContextSwitcher SetExecutionContext(::System::Threading::ExecutionContext* executionContext, bool preserveSyncCtx);
 
-  /// @brief Method SetLocalValue, addr 0x6107348, size 0x338, virtual false, abstract: false, final false
+  /// @brief Method SetLocalValue, addr 0x60ee5b4, size 0x338, virtual false, abstract: false, final false
   static inline void SetLocalValue(::System::Threading::IAsyncLocal* local, ::System::Object* newValue, bool needChangeNotifications);
 
   constexpr ::System::Threading::ExecutionContext_Flags const& __cordl_internal_get__flags() const;
@@ -461,41 +461,41 @@ public:
   constexpr void __cordl_internal_set__syncContextNoFlow(::System::Threading::SynchronizationContext* value);
 
   /// [ReliabilityContract((System.Runtime.ConstrainedExecution.Consistency)3, (System.Runtime.ConstrainedExecution.Cer)2)]
-  /// @brief Method .ctor, addr 0x6107334, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60ee5a0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x6108288, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60ef4f4, size 0x10c, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
   /// [ReliabilityContract((System.Runtime.ConstrainedExecution.Consistency)3, (System.Runtime.ConstrainedExecution.Cer)2)]
-  /// @brief Method .ctor, addr 0x6107338, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60ee5a4, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(bool isPreAllocatedDefault);
 
   static inline ::System::Threading::ExecutionContext* getStaticF_Default();
 
   static inline ::System::Threading::ExecutionContext* getStaticF_s_dummyDefaultEC();
 
-  /// @brief Method get_IllogicalCallContext, addr 0x61076e0, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method get_IllogicalCallContext, addr 0x60ee94c, size 0x58, virtual false, abstract: false, final false
   inline ::System::Runtime::Remoting::Messaging::IllogicalCallContext* get_IllogicalCallContext();
 
-  /// @brief Method get_IsPreAllocatedDefault, addr 0x6107328, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_IsPreAllocatedDefault, addr 0x60ee594, size 0xc, virtual false, abstract: false, final false
   inline bool get_IsPreAllocatedDefault();
 
-  /// @brief Method get_LogicalCallContext, addr 0x6107680, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method get_LogicalCallContext, addr 0x60ee8ec, size 0x58, virtual false, abstract: false, final false
   inline ::System::Runtime::Remoting::Messaging::LogicalCallContext* get_LogicalCallContext();
 
   /// [ReliabilityContract((System.Runtime.ConstrainedExecution.Consistency)3, (System.Runtime.ConstrainedExecution.Cer)2)]
-  /// @brief Method get_SynchronizationContext, addr 0x6107740, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SynchronizationContext, addr 0x60ee9ac, size 0x8, virtual false, abstract: false, final false
   inline ::System::Threading::SynchronizationContext* get_SynchronizationContext();
 
   /// [ReliabilityContract((System.Runtime.ConstrainedExecution.Consistency)3, (System.Runtime.ConstrainedExecution.Cer)2)]
-  /// @brief Method get_SynchronizationContextNoFlow, addr 0x6107750, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SynchronizationContextNoFlow, addr 0x60ee9bc, size 0x8, virtual false, abstract: false, final false
   inline ::System::Threading::SynchronizationContext* get_SynchronizationContextNoFlow();
 
-  /// @brief Method get_isFlowSuppressed, addr 0x61072fc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_isFlowSuppressed, addr 0x60ee568, size 0xc, virtual false, abstract: false, final false
   inline bool get_isFlowSuppressed();
 
-  /// @brief Method get_isNewCapture, addr 0x61072d8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_isNewCapture, addr 0x60ee544, size 0x14, virtual false, abstract: false, final false
   inline bool get_isNewCapture();
 
   /// @brief Convert to "::System::IDisposable"
@@ -508,24 +508,24 @@ public:
 
   static inline void setStaticF_s_dummyDefaultEC(::System::Threading::ExecutionContext* value);
 
-  /// @brief Method set_IllogicalCallContext, addr 0x6107738, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_IllogicalCallContext, addr 0x60ee9a4, size 0x8, virtual false, abstract: false, final false
   inline void set_IllogicalCallContext(::System::Runtime::Remoting::Messaging::IllogicalCallContext* value);
 
-  /// @brief Method set_LogicalCallContext, addr 0x61076d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_LogicalCallContext, addr 0x60ee944, size 0x8, virtual false, abstract: false, final false
   inline void set_LogicalCallContext(::System::Runtime::Remoting::Messaging::LogicalCallContext* value);
 
   /// [ReliabilityContract((System.Runtime.ConstrainedExecution.Consistency)3, (System.Runtime.ConstrainedExecution.Cer)2)]
-  /// @brief Method set_SynchronizationContext, addr 0x6107748, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_SynchronizationContext, addr 0x60ee9b4, size 0x8, virtual false, abstract: false, final false
   inline void set_SynchronizationContext(::System::Threading::SynchronizationContext* value);
 
   /// [ReliabilityContract((System.Runtime.ConstrainedExecution.Consistency)3, (System.Runtime.ConstrainedExecution.Cer)2)]
-  /// @brief Method set_SynchronizationContextNoFlow, addr 0x6107758, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_SynchronizationContextNoFlow, addr 0x60ee9c4, size 0x8, virtual false, abstract: false, final false
   inline void set_SynchronizationContextNoFlow(::System::Threading::SynchronizationContext* value);
 
-  /// @brief Method set_isFlowSuppressed, addr 0x6107308, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_isFlowSuppressed, addr 0x60ee574, size 0x20, virtual false, abstract: false, final false
   inline void set_isFlowSuppressed(bool value);
 
-  /// @brief Method set_isNewCapture, addr 0x61072ec, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_isNewCapture, addr 0x60ee558, size 0x10, virtual false, abstract: false, final false
   inline void set_isNewCapture(bool value);
 
 protected:

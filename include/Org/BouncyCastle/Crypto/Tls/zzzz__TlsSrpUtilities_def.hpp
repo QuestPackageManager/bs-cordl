@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Tls/TlsSrpUtilities.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(TlsSrpUtilities)
 namespace Org::BouncyCastle::Math {
@@ -30,30 +30,30 @@ namespace Org::BouncyCastle::Crypto::Tls {
 class CORDL_TYPE TlsSrpUtilities : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method AddSrpExtension, addr 0x3742234, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method AddSrpExtension, addr 0x372ca4c, size 0xe0, virtual false, abstract: false, final false
   static inline void AddSrpExtension(::System::Collections::IDictionary* extensions, ::ArrayW<uint8_t> identity);
 
-  /// @brief Method CreateSrpExtension, addr 0x3742314, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method CreateSrpExtension, addr 0x372cb2c, size 0x90, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> CreateSrpExtension(::ArrayW<uint8_t> identity);
 
-  /// @brief Method GetSrpExtension, addr 0x37423a4, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method GetSrpExtension, addr 0x372cbbc, size 0x70, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> GetSrpExtension(::System::Collections::IDictionary* extensions);
 
-  /// @brief Method IsSrpCipherSuite, addr 0x374259c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method IsSrpCipherSuite, addr 0x372cdb4, size 0x14, virtual false, abstract: false, final false
   static inline bool IsSrpCipherSuite(int32_t cipherSuite);
 
   static inline ::Org::BouncyCastle::Crypto::Tls::TlsSrpUtilities* New_ctor();
 
-  /// @brief Method ReadSrpExtension, addr 0x3742414, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method ReadSrpExtension, addr 0x372cc2c, size 0xf0, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> ReadSrpExtension(::ArrayW<uint8_t> extensionData);
 
-  /// @brief Method ReadSrpParameter, addr 0x3741e78, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method ReadSrpParameter, addr 0x372c690, size 0x9c, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Math::BigInteger* ReadSrpParameter(::System::IO::Stream* input);
 
-  /// @brief Method WriteSrpParameter, addr 0x3741c14, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method WriteSrpParameter, addr 0x372c42c, size 0x84, virtual false, abstract: false, final false
   static inline void WriteSrpParameter(::Org::BouncyCastle::Math::BigInteger* x, ::System::IO::Stream* output);
 
-  /// @brief Method .ctor, addr 0x37425b0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x372cdc8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIR/RenderTree.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -189,39 +189,39 @@ public:
 
   __declspec(property(get = get_rootRenderData)) ::UnityEngine::UIElements::UIR::RenderData* rootRenderData;
 
-  /// @brief Method ChildWillBeRemoved, addr 0x71b8970, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method ChildWillBeRemoved, addr 0x719fbf4, size 0xc4, virtual false, abstract: false, final false
   inline void ChildWillBeRemoved(::UnityEngine::UIElements::UIR::RenderData* renderData);
 
-  /// @brief Method DepthFirstResetTextures, addr 0x71ba15c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method DepthFirstResetTextures, addr 0x71a13e0, size 0x60, virtual false, abstract: false, final false
   inline void DepthFirstResetTextures(::UnityEngine::UIElements::UIR::RenderData* renderData);
 
-  /// @brief Method Dispose, addr 0x71ba14c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x71a13d0, size 0x10, virtual false, abstract: false, final false
   inline void Dispose();
 
-  /// @brief Method Init, addr 0x71ba008, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x71a128c, size 0x130, virtual false, abstract: false, final false
   inline void Init(::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager, ::UnityEngine::UIElements::UIR::RenderData* rootRenderData);
 
   static inline ::UnityEngine::UIElements::UIR::RenderTree* New_ctor();
 
-  /// @brief Method OnRenderCommandAdded, addr 0x71ba938, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method OnRenderCommandAdded, addr 0x71a1bbc, size 0x20, virtual false, abstract: false, final false
   inline void OnRenderCommandAdded(::UnityEngine::UIElements::UIR::RenderChainCommand* command);
 
-  /// @brief Method OnRenderCommandsRemoved, addr 0x71ba958, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method OnRenderCommandsRemoved, addr 0x71a1bdc, size 0x28, virtual false, abstract: false, final false
   inline void OnRenderCommandsRemoved(::UnityEngine::UIElements::UIR::RenderChainCommand* firstCommand, ::UnityEngine::UIElements::UIR::RenderChainCommand* lastCommand);
 
-  /// @brief Method OnRenderDataOpacityIdChanged, addr 0x71ba258, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method OnRenderDataOpacityIdChanged, addr 0x71a14dc, size 0x80, virtual false, abstract: false, final false
   inline void OnRenderDataOpacityIdChanged(::UnityEngine::UIElements::UIR::RenderData* renderData);
 
-  /// @brief Method OnRenderDataTransformOrSizeChanged, addr 0x71ba1bc, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method OnRenderDataTransformOrSizeChanged, addr 0x71a1440, size 0x9c, virtual false, abstract: false, final false
   inline void OnRenderDataTransformOrSizeChanged(::UnityEngine::UIElements::UIR::RenderData* renderData, bool transformChanged, bool clipRectSizeChanged);
 
-  /// @brief Method OnRenderDataVisualsChanged, addr 0x71ba2d8, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method OnRenderDataVisualsChanged, addr 0x71a155c, size 0x90, virtual false, abstract: false, final false
   inline void OnRenderDataVisualsChanged(::UnityEngine::UIElements::UIR::RenderData* renderData, bool hierarchical);
 
-  /// @brief Method ProcessChanges, addr 0x71ba368, size 0x5d0, virtual false, abstract: false, final false
+  /// @brief Method ProcessChanges, addr 0x71a15ec, size 0x5d0, virtual false, abstract: false, final false
   inline void ProcessChanges(::by_ref<::UnityEngine::UIElements::UIR::ChainBuilderStats> stats);
 
-  /// @brief Method Reset, addr 0x71ba138, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x71a13bc, size 0x14, virtual false, abstract: false, final false
   inline void Reset();
 
   constexpr ::UnityEngine::UIElements::UIR::RenderTree* const& __cordl_internal_get_firstChild() const;
@@ -296,7 +296,7 @@ public:
 
   constexpr void __cordl_internal_set_quadUVRect(::UnityEngine::Rect value);
 
-  /// @brief Method .ctor, addr 0x71ba980, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71a1c04, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Unity::Profiling::ProfilerMarker getStaticF_k_MarkerClipProcessing();
@@ -309,19 +309,19 @@ public:
 
   static inline ::Unity::Profiling::ProfilerMarker getStaticF_k_MarkerVisualsProcessing();
 
-  /// @brief Method get_dirtyTracker, addr 0x71b741c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_dirtyTracker, addr 0x719e6a0, size 0x8, virtual false, abstract: false, final false
   inline ::by_ref<::UnityEngine::UIElements::UIR::DepthOrderedDirtyTracking> get_dirtyTracker();
 
-  /// @brief Method get_firstCommand, addr 0x71b9fc4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_firstCommand, addr 0x71a1248, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::RenderChainCommand* get_firstCommand();
 
-  /// @brief Method get_isRootRenderTree, addr 0x71b9fcc, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_isRootRenderTree, addr 0x71a1250, size 0x3c, virtual false, abstract: false, final false
   inline bool get_isRootRenderTree();
 
-  /// @brief Method get_renderTreeManager, addr 0x71b9fb4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_renderTreeManager, addr 0x71a1238, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::RenderTreeManager* get_renderTreeManager();
 
-  /// @brief Method get_rootRenderData, addr 0x71b9fbc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rootRenderData, addr 0x71a1240, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::RenderData* get_rootRenderData();
 
   static inline void setStaticF_k_MarkerClipProcessing(::Unity::Profiling::ProfilerMarker value);

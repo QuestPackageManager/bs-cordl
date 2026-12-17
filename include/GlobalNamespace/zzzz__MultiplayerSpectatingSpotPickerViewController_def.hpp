@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerSpectatingSpotPickerViewController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -36,24 +36,24 @@ public:
   /// @brief Field _stepValuePicker, offset 0x20, size 0x8
   __declspec(property(get = __cordl_internal_get__stepValuePicker, put = __cordl_internal_set__stepValuePicker)) ::UnityW<::GlobalNamespace::StepValuePicker> _stepValuePicker;
 
-  /// @brief Method HandleDecButtonWasPressed, addr 0x5e0b248, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method HandleDecButtonWasPressed, addr 0x5df23b8, size 0x18, virtual false, abstract: false, final false
   inline void HandleDecButtonWasPressed();
 
-  /// @brief Method HandleIncButtonWasPressed, addr 0x5e0b230, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method HandleIncButtonWasPressed, addr 0x5df23a0, size 0x18, virtual false, abstract: false, final false
   inline void HandleIncButtonWasPressed();
 
-  /// @brief Method HandleSpectatingSpotDidChangeEvent, addr 0x5e0b22c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method HandleSpectatingSpotDidChangeEvent, addr 0x5df239c, size 0x4, virtual false, abstract: false, final false
   inline void HandleSpectatingSpotDidChangeEvent(::GlobalNamespace::IMultiplayerSpectatingSpot* spectatingSpot);
 
   static inline ::GlobalNamespace::MultiplayerSpectatingSpotPickerViewController* New_ctor();
 
-  /// @brief Method OnDestroy, addr 0x5e0b00c, size 0x220, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x5df217c, size 0x220, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method RefreshSpectatingSpotName, addr 0x5e0aefc, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method RefreshSpectatingSpotName, addr 0x5df206c, size 0x110, virtual false, abstract: false, final false
   inline void RefreshSpectatingSpotName();
 
-  /// @brief Method Start, addr 0x5e0ad4c, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5df1ebc, size 0x1b0, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::UnityW<::GlobalNamespace::MultiplayerSpectatorController> const& __cordl_internal_get__spectatorController() const;
@@ -68,7 +68,7 @@ public:
 
   constexpr void __cordl_internal_set__stepValuePicker(::UnityW<::GlobalNamespace::StepValuePicker> value);
 
-  /// @brief Method .ctor, addr 0x5e0b260, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5df23d0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

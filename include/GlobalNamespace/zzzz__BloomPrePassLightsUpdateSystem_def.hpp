@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BloomPrePassLightsUpdateSystem.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -22,12 +22,12 @@ public:
   /// @brief Field disableUpdateAlways, offset 0xffffffff, size 0x1
   __declspec(property(get = getStaticF_disableUpdateAlways, put = setStaticF_disableUpdateAlways)) bool disableUpdateAlways;
 
-  /// @brief Method LateUpdate, addr 0x5cae6f0, size 0x2f8, virtual false, abstract: false, final false
+  /// @brief Method LateUpdate, addr 0x5c96310, size 0x2f8, virtual false, abstract: false, final false
   inline void LateUpdate();
 
   static inline ::GlobalNamespace::BloomPrePassLightsUpdateSystem* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5cae9e8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5c96608, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline bool getStaticF_disableUpdateAlways();
@@ -49,7 +49,7 @@ public:
   BloomPrePassLightsUpdateSystem(BloomPrePassLightsUpdateSystem const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19854 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19852 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

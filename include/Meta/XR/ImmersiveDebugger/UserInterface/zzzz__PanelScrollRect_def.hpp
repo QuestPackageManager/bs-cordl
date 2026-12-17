@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/UserInterface/PanelScrollRect.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UI/zzzz__ScrollRect_def.hpp"
@@ -24,22 +24,22 @@ public:
   // Declarations
   static inline ::Meta::XR::ImmersiveDebugger::UserInterface::PanelScrollRect* New_ctor();
 
-  /// @brief Method OnBeginDrag, addr 0x5eab4a0, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method OnBeginDrag, addr 0x5e9270c, size 0x8c, virtual true, abstract: false, final false
   inline void OnBeginDrag(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method OnDrag, addr 0x5eab5b0, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method OnDrag, addr 0x5e9281c, size 0x8c, virtual true, abstract: false, final false
   inline void OnDrag(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method OnEndDrag, addr 0x5eab52c, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method OnEndDrag, addr 0x5e92798, size 0x84, virtual true, abstract: false, final false
   inline void OnEndDrag(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method OnInitializePotentialDrag, addr 0x5eab414, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method OnInitializePotentialDrag, addr 0x5e92680, size 0x8c, virtual true, abstract: false, final false
   inline void OnInitializePotentialDrag(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method OnScroll, addr 0x5eab388, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method OnScroll, addr 0x5e925f4, size 0x8c, virtual true, abstract: false, final false
   inline void OnScroll(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method .ctor, addr 0x5eab63c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e928a8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -57,7 +57,7 @@ public:
   PanelScrollRect(PanelScrollRect const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18957 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18955 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

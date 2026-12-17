@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Authentication/ExtendedProtection/ExtendedProtectionPolicy.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ExtendedProtectionPolicy)
 namespace System::Runtime::Serialization {
 class ISerializable;
@@ -43,18 +43,18 @@ public:
   /// @brief [MonoTODO("Not implemented.")]
   static inline ::System::Security::Authentication::ExtendedProtection::ExtendedProtectionPolicy* New_ctor(::System::Security::Authentication::ExtendedProtection::PolicyEnforcement policyEnforcement);
 
-  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x6805e08, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x67ed080, size 0x38, virtual true, abstract: false, final true
   inline void System_Runtime_Serialization_ISerializable_GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
   /// [MonoTODO]
-  /// @brief Method ToString, addr 0x6805e00, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x67ed078, size 0x8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x6805dc8, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67ed040, size 0x38, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
   /// [MonoTODO("Not implemented.")]
-  /// @brief Method .ctor, addr 0x6805dc4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67ed03c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::System::Security::Authentication::ExtendedProtection::PolicyEnforcement policyEnforcement);
 
   /// @brief Convert to "::System::Runtime::Serialization::ISerializable"
@@ -75,7 +75,7 @@ public:
   ExtendedProtectionPolicy(ExtendedProtectionPolicy const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12105 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12103 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

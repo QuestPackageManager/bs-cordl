@@ -66,7 +66,7 @@ template <typename TValue> inline ::ArrayW<TValue> UnityEngine::InputSystem::Uti
 template <typename TValue> template <typename TOther> inline ::ArrayW<TOther> UnityEngine::InputSystem::Utilities::InlinedArray_1<TValue>::ToArray(::System::Func_2<TValue, TOther>* mapFunction) {
   static auto* ___internal_method_base = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::InlinedArray_1<TValue>>(),
                                                                                               { "ToArray", { ::i2c::class_of<TOther>() }, { ::i2c::type_of<::System::Func_2<TValue, TOther>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TOther>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TOther>() }));
   return ::cordl_internals::RunMethodRethrow<::ArrayW<TOther>>(*this, ___internal_method, mapFunction);
 }
 template <typename TValue> inline int32_t UnityEngine::InputSystem::Utilities::InlinedArray_1<TValue>::IndexOf(TValue value) {

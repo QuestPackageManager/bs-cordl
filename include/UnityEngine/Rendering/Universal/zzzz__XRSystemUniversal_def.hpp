@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/XRSystemUniversal.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__Matrix4x4_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(XRSystemUniversal)
 namespace UnityEngine::Rendering::Universal {
 class XRPassUniversal;
@@ -39,19 +39,19 @@ public:
   /// @brief Field s_projMatrix, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_projMatrix, put = setStaticF_s_projMatrix)) ::ArrayW<::UnityEngine::Matrix4x4> s_projMatrix;
 
-  /// @brief Method BeginLateLatching, addr 0x6d50050, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method BeginLateLatching, addr 0x6d372c8, size 0xdc, virtual false, abstract: false, final false
   static inline void BeginLateLatching(::UnityEngine::Camera* camera, ::UnityEngine::Rendering::Universal::XRPassUniversal* xrPass);
 
-  /// @brief Method EndLateLatching, addr 0x6d5012c, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method EndLateLatching, addr 0x6d373a4, size 0xc8, virtual false, abstract: false, final false
   static inline void EndLateLatching(::UnityEngine::Camera* camera, ::UnityEngine::Rendering::Universal::XRPassUniversal* xrPass);
 
-  /// @brief Method GetMaterialPropertyBlock, addr 0x6d4fff4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method GetMaterialPropertyBlock, addr 0x6d3726c, size 0x5c, virtual false, abstract: false, final false
   static inline ::UnityEngine::MaterialPropertyBlock* GetMaterialPropertyBlock();
 
-  /// @brief Method MarkShaderProperties, addr 0x6d50280, size 0x240, virtual false, abstract: false, final false
+  /// @brief Method MarkShaderProperties, addr 0x6d374f8, size 0x240, virtual false, abstract: false, final false
   static inline void MarkShaderProperties(::UnityEngine::Rendering::RasterCommandBuffer* cmd, ::UnityEngine::Rendering::Universal::XRPassUniversal* xrPass, bool renderIntoTexture);
 
-  /// @brief Method UnmarkShaderProperties, addr 0x6d501f4, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method UnmarkShaderProperties, addr 0x6d3746c, size 0x8c, virtual false, abstract: false, final false
   static inline void UnmarkShaderProperties(::UnityEngine::Rendering::RasterCommandBuffer* cmd, ::UnityEngine::Rendering::Universal::XRPassUniversal* xrPass);
 
   static inline ::UnityEngine::MaterialPropertyBlock* getStaticF_s_XRSharedPropertyBlock();
@@ -77,7 +77,7 @@ public:
   XRSystemUniversal(XRSystemUniversal const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13296 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13294 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

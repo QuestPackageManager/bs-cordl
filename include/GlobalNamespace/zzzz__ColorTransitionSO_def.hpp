@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/ColorTransitionSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BaseTransitionSO_def.hpp"
@@ -94,25 +94,25 @@ public:
 
   constexpr void __cordl_internal_set__selectedColor(::UnityW<::GlobalNamespace::ColorSO> value);
 
-  /// @brief Method .ctor, addr 0x68aaa3c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6891cb4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_disabledColor, addr 0x68aaa18, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_disabledColor, addr 0x6891c90, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_disabledColor();
 
-  /// @brief Method get_highlightedColor, addr 0x68aaa00, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_highlightedColor, addr 0x6891c78, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_highlightedColor();
 
-  /// @brief Method get_normalColor, addr 0x68aa9f4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_normalColor, addr 0x6891c6c, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_normalColor();
 
-  /// @brief Method get_pressedColor, addr 0x68aaa0c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_pressedColor, addr 0x6891c84, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_pressedColor();
 
-  /// @brief Method get_selectedAndHighlightedColor, addr 0x68aaa30, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_selectedAndHighlightedColor, addr 0x6891ca8, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_selectedAndHighlightedColor();
 
-  /// @brief Method get_selectedColor, addr 0x68aaa24, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_selectedColor, addr 0x6891c9c, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_selectedColor();
 
 protected:
@@ -130,7 +130,7 @@ public:
   ColorTransitionSO(ColorTransitionSO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23192 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23108 };
 
   /// [SerializeField]
   /// @brief Field _normalColor, offset: 0x20, size: 0x8, def value: None

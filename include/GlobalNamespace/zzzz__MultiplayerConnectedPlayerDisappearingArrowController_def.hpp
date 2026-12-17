@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerConnectedPlayerDisappearingArrowController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__DisappearingArrowControllerBase_1_def.hpp"
@@ -37,10 +37,10 @@ public:
 
   constexpr void __cordl_internal_set__gameNoteController(::UnityW<::GlobalNamespace::MultiplayerConnectedPlayerGameNoteController> value);
 
-  /// @brief Method .ctor, addr 0x5e1612c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dfd29c, size 0x78, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_gameNoteController, addr 0x5e16124, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_gameNoteController, addr 0x5dfd294, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::MultiplayerConnectedPlayerGameNoteController> get_gameNoteController();
 
 protected:

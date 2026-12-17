@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Environment.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(Environment)
@@ -366,147 +366,147 @@ public:
   /// @brief Field os, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_os, put = setStaticF_os)) ::System::OperatingSystem* os;
 
-  /// @brief Method CreateVersionFromString, addr 0x60e44a4, size 0x214, virtual false, abstract: false, final false
+  /// @brief Method CreateVersionFromString, addr 0x60cb710, size 0x214, virtual false, abstract: false, final false
   static inline ::System::Version* CreateVersionFromString(::StringW info);
 
-  /// @brief Method Exit, addr 0x60e4734, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method Exit, addr 0x60cb9a0, size 0x1c, virtual false, abstract: false, final false
   static inline void Exit(int32_t exitCode);
 
-  /// @brief Method FailFast, addr 0x60e5358, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method FailFast, addr 0x60cc5c4, size 0x10, virtual false, abstract: false, final false
   static inline void FailFast(::StringW message);
 
-  /// @brief Method FailFast, addr 0x60e5370, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method FailFast, addr 0x60cc5dc, size 0xc, virtual false, abstract: false, final false
   static inline void FailFast(::StringW message, ::System::Exception* exception);
 
-  /// @brief Method FailFast, addr 0x60e5368, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method FailFast, addr 0x60cc5d4, size 0x8, virtual false, abstract: false, final false
   static inline void FailFast(::StringW message, ::System::Exception* exception, ::StringW errorSource);
 
-  /// @brief Method GetCommandLineArgs, addr 0x60e4750, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetCommandLineArgs, addr 0x60cb9bc, size 0x4, virtual false, abstract: false, final false
   static inline ::ArrayW<::StringW> GetCommandLineArgs();
 
-  /// @brief Method GetEnvironmentVariable, addr 0x60e4820, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetEnvironmentVariable, addr 0x60cba8c, size 0x4, virtual false, abstract: false, final false
   static inline ::StringW GetEnvironmentVariable(::StringW variable);
 
-  /// @brief Method GetEnvironmentVariableNames, addr 0x60e48f8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetEnvironmentVariableNames, addr 0x60cbb64, size 0x4, virtual false, abstract: false, final false
   static inline ::ArrayW<::StringW> GetEnvironmentVariableNames();
 
-  /// @brief Method GetEnvironmentVariables, addr 0x60e4824, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method GetEnvironmentVariables, addr 0x60cba90, size 0xd4, virtual false, abstract: false, final false
   static inline ::System::Collections::IDictionary* GetEnvironmentVariables();
 
-  /// @brief Method GetFolderPath, addr 0x60e48fc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetFolderPath, addr 0x60cbb68, size 0x4, virtual false, abstract: false, final false
   static inline ::StringW GetFolderPath(::System::Environment_SpecialFolder folder);
 
-  /// @brief Method GetFolderPath, addr 0x60e4900, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetFolderPath, addr 0x60cbb6c, size 0x4, virtual false, abstract: false, final false
   static inline ::StringW GetFolderPath(::System::Environment_SpecialFolder folder, ::System::Environment_SpecialFolderOption option);
 
-  /// @brief Method GetIs64BitOperatingSystem, addr 0x60e537c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetIs64BitOperatingSystem, addr 0x60cc5e8, size 0x8, virtual false, abstract: false, final false
   static inline bool GetIs64BitOperatingSystem();
 
-  /// @brief Method GetLogicalDrivesInternal, addr 0x60e53b0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetLogicalDrivesInternal, addr 0x60cc61c, size 0x4, virtual false, abstract: false, final false
   static inline ::ArrayW<::StringW> GetLogicalDrivesInternal();
 
-  /// @brief Method GetMachineConfigPath, addr 0x60e53b4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetMachineConfigPath, addr 0x60cc620, size 0x4, virtual false, abstract: false, final false
   static inline ::StringW GetMachineConfigPath();
 
-  /// @brief Method GetNewLine, addr 0x60e4360, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method GetNewLine, addr 0x60cb5cc, size 0x1c, virtual false, abstract: false, final false
   static inline ::StringW GetNewLine();
 
-  /// @brief Method GetOSVersionString, addr 0x60e43fc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetOSVersionString, addr 0x60cb668, size 0x4, virtual false, abstract: false, final false
   static inline ::StringW GetOSVersionString();
 
-  /// @brief Method GetPageSize, addr 0x60e53b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetPageSize, addr 0x60cc624, size 0x8, virtual false, abstract: false, final false
   static inline int32_t GetPageSize();
 
-  /// @brief Method GetResourceString, addr 0x60e0724, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetResourceString, addr 0x60c7990, size 0x4, virtual false, abstract: false, final false
   static inline ::StringW GetResourceString(::StringW key);
 
-  /// @brief Method GetResourceString, addr 0x60e24a4, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method GetResourceString, addr 0x60c9710, size 0x74, virtual false, abstract: false, final false
   static inline ::StringW GetResourceString(::StringW key, /* [ParamArray] */ ::ArrayW<::System::Object*> values);
 
-  /// @brief Method GetResourceStringEncodingName, addr 0x60e4170, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method GetResourceStringEncodingName, addr 0x60cb3dc, size 0x1b8, virtual false, abstract: false, final false
   static inline ::StringW GetResourceStringEncodingName(int32_t codePage);
 
-  /// @brief Method GetStackTrace, addr 0x60e53c8, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method GetStackTrace, addr 0x60cc634, size 0x9c, virtual false, abstract: false, final false
   static inline ::StringW GetStackTrace(::System::Exception* e, bool needFileInfo);
 
-  /// @brief Method GetWindowsFolderPath, addr 0x60e4904, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method GetWindowsFolderPath, addr 0x60cbb70, size 0x4, virtual false, abstract: false, final false
   static inline ::StringW GetWindowsFolderPath(int32_t folder);
 
-  /// @brief Method InternalSetEnvironmentVariable, addr 0x60e5318, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method InternalSetEnvironmentVariable, addr 0x60cc584, size 0x3c, virtual false, abstract: false, final false
   static inline void InternalSetEnvironmentVariable(::StringW variable, ::StringW value);
 
-  /// @brief Method InternalSetEnvironmentVariable, addr 0x60e5354, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method InternalSetEnvironmentVariable, addr 0x60cc5c0, size 0x4, virtual false, abstract: false, final false
   static inline void InternalSetEnvironmentVariable(char16_t* variable, int32_t variable_length, char16_t* value, int32_t value_length);
 
-  /// @brief Method ReadXdgUserDir, addr 0x60e4d3c, size 0x47c, virtual false, abstract: false, final false
+  /// @brief Method ReadXdgUserDir, addr 0x60cbfa8, size 0x47c, virtual false, abstract: false, final false
   static inline ::StringW ReadXdgUserDir(::StringW config_dir, ::StringW home_dir, ::StringW key, ::StringW fallback);
 
-  /// @brief Method SetEnvironmentVariable, addr 0x60e51bc, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method SetEnvironmentVariable, addr 0x60cc428, size 0x15c, virtual false, abstract: false, final false
   static inline void SetEnvironmentVariable(::StringW variable, ::StringW value);
 
-  /// @brief Method UnixGetFolderPath, addr 0x60e4910, size 0x42c, virtual false, abstract: false, final false
+  /// @brief Method UnixGetFolderPath, addr 0x60cbb7c, size 0x42c, virtual false, abstract: false, final false
   static inline ::StringW UnixGetFolderPath(::System::Environment_SpecialFolder folder, ::System::Environment_SpecialFolderOption option);
 
   static inline ::StringW getStaticF_nl();
 
   static inline ::System::OperatingSystem* getStaticF_os();
 
-  /// @brief Method get_CurrentDirectory, addr 0x60e4328, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CurrentDirectory, addr 0x60cb594, size 0x8, virtual false, abstract: false, final false
   static inline ::StringW get_CurrentDirectory();
 
-  /// @brief Method get_CurrentManagedThreadId, addr 0x60e4330, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_CurrentManagedThreadId, addr 0x60cb59c, size 0x20, virtual false, abstract: false, final false
   static inline int32_t get_CurrentManagedThreadId();
 
-  /// @brief Method get_HasShutdownStarted, addr 0x60e4350, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_HasShutdownStarted, addr 0x60cb5bc, size 0xc, virtual false, abstract: false, final false
   static inline bool get_HasShutdownStarted();
 
-  /// @brief Method get_Is64BitOperatingSystem, addr 0x60e5384, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Is64BitOperatingSystem, addr 0x60cc5f0, size 0x8, virtual false, abstract: false, final false
   static inline bool get_Is64BitOperatingSystem();
 
-  /// @brief Method get_Is64BitProcess, addr 0x60e538c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Is64BitProcess, addr 0x60cc5f8, size 0x8, virtual false, abstract: false, final false
   static inline bool get_Is64BitProcess();
 
-  /// @brief Method get_IsRunningOnWindows, addr 0x60e4908, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsRunningOnWindows, addr 0x60cbb74, size 0x8, virtual false, abstract: false, final false
   static inline bool get_IsRunningOnWindows();
 
-  /// @brief Method get_IsUnix, addr 0x60e53c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_IsUnix, addr 0x60cc62c, size 0x8, virtual false, abstract: false, final false
   static inline bool get_IsUnix();
 
-  /// @brief Method get_MachineName, addr 0x60e435c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method get_MachineName, addr 0x60cb5c8, size 0x4, virtual false, abstract: false, final false
   static inline ::StringW get_MachineName();
 
-  /// @brief Method get_NewLine, addr 0x60e437c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method get_NewLine, addr 0x60cb5e8, size 0x78, virtual false, abstract: false, final false
   static inline ::StringW get_NewLine();
 
-  /// @brief Method get_OSVersion, addr 0x60e4400, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_OSVersion, addr 0x60cb66c, size 0xa4, virtual false, abstract: false, final false
   static inline ::System::OperatingSystem* get_OSVersion();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Platform, addr 0x60e43f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Platform, addr 0x60cb660, size 0x8, virtual false, abstract: false, final false
   static inline ::System::PlatformID get_Platform();
 
-  /// @brief Method get_ProcessorCount, addr 0x60e539c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_ProcessorCount, addr 0x60cc608, size 0x14, virtual false, abstract: false, final false
   static inline int32_t get_ProcessorCount();
 
-  /// @brief Method get_StackTrace, addr 0x60e46b8, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method get_StackTrace, addr 0x60cb924, size 0x70, virtual false, abstract: false, final false
   static inline ::StringW get_StackTrace();
 
-  /// @brief Method get_TickCount, addr 0x60e4728, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method get_TickCount, addr 0x60cb994, size 0x4, virtual false, abstract: false, final false
   static inline int32_t get_TickCount();
 
-  /// @brief Method get_UserDomainName, addr 0x60e472c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method get_UserDomainName, addr 0x60cb998, size 0x4, virtual false, abstract: false, final false
   static inline ::StringW get_UserDomainName();
 
-  /// @brief Method get_UserName, addr 0x60e4730, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method get_UserName, addr 0x60cb99c, size 0x4, virtual false, abstract: false, final false
   static inline ::StringW get_UserName();
 
-  /// @brief Method internalGetEnvironmentVariable, addr 0x60e4758, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method internalGetEnvironmentVariable, addr 0x60cb9c4, size 0xc8, virtual false, abstract: false, final false
   static inline ::StringW internalGetEnvironmentVariable(::StringW variable);
 
-  /// @brief Method internalGetEnvironmentVariable_native, addr 0x60e4754, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method internalGetEnvironmentVariable_native, addr 0x60cb9c0, size 0x4, virtual false, abstract: false, final false
   static inline ::StringW internalGetEnvironmentVariable_native(::System::IntPtr variable);
 
-  /// @brief Method internalGetHome, addr 0x60e51b8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method internalGetHome, addr 0x60cc424, size 0x4, virtual false, abstract: false, final false
   static inline ::StringW internalGetHome();
 
   static inline void setStaticF_nl(::StringW value);

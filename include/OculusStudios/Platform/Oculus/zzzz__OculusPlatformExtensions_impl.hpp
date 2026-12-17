@@ -172,7 +172,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Runtime::CompilerServices::TaskAwaiter_1<::Oculus::Platform::Message*> (*)(::Oculus::Platform::Request*)>(
     &::OculusStudios::Platform::Oculus::OculusPlatformExtensions::GetAwaiter)> {
   constexpr static std::size_t size = 0x108;
-  constexpr static std::size_t addrs = 0x638b110;
+  constexpr static std::size_t addrs = 0x6372380;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -188,7 +188,7 @@ OculusStudios::Platform::Oculus::OculusPlatformExtensions::WaitAsync(::Oculus::P
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::OculusStudios::Platform::Oculus::OculusPlatformExtensions*>(),
                                        { "WaitAsync", { ::i2c::class_of<T>() }, { ::i2c::type_of<::Oculus::Platform::Request_1<T>*>(), ::i2c::type_of<::System::Threading::CancellationToken>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<::Oculus::Platform::Message_1<T>*>*>(nullptr, ___internal_method, oculusRequest, cancellationToken);
 }
 template <typename T>
@@ -201,7 +201,7 @@ OculusStudios::Platform::Oculus::OculusPlatformExtensions::WaitWithTimeoutAsync(
                                        { "WaitWithTimeoutAsync",
                                          { ::i2c::class_of<T>() },
                                          { ::i2c::type_of<::Oculus::Platform::Request_1<T>*>(), ::i2c::type_of<::System::TimeSpan>(), ::i2c::type_of<::System::Threading::CancellationToken>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<::Oculus::Platform::Message_1<T>*>*>(nullptr, ___internal_method, oculusRequest, timeout, cancellationToken);
 }
 template <typename T>
@@ -209,7 +209,7 @@ inline ::System::Runtime::CompilerServices::TaskAwaiter_1<::Oculus::Platform::Me
 OculusStudios::Platform::Oculus::OculusPlatformExtensions::GetAwaiter(::Oculus::Platform::Request_1<T>* oculusRequest) {
   static auto* ___internal_method_base = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::OculusStudios::Platform::Oculus::OculusPlatformExtensions*>(),
                                                                                               { "GetAwaiter", { ::i2c::class_of<T>() }, { ::i2c::type_of<::Oculus::Platform::Request_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Runtime::CompilerServices::TaskAwaiter_1<::Oculus::Platform::Message_1<T>*>>(nullptr, ___internal_method, oculusRequest);
 }
 inline ::System::Runtime::CompilerServices::TaskAwaiter_1<::Oculus::Platform::Message*>

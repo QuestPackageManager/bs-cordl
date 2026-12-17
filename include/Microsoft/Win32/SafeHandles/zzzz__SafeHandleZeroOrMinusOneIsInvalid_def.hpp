@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Microsoft/Win32/SafeHandles/SafeHandleZeroOrMinusOneIsInvalid.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/InteropServices/zzzz__SafeHandle_def.hpp"
@@ -25,10 +25,10 @@ public:
   static inline ::Microsoft::Win32::SafeHandles::SafeHandleZeroOrMinusOneIsInvalid* New_ctor(bool ownsHandle);
 
   /// [ReliabilityContract((System.Runtime.ConstrainedExecution.Consistency)3, (System.Runtime.ConstrainedExecution.Cer)1)]
-  /// @brief Method .ctor, addr 0x5f1be88, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f030f4, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(bool ownsHandle);
 
-  /// @brief Method get_IsInvalid, addr 0x5f1bf64, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method get_IsInvalid, addr 0x5f031d0, size 0x14, virtual true, abstract: false, final false
   inline bool get_IsInvalid();
 
 protected:

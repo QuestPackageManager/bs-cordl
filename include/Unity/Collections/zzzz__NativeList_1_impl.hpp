@@ -72,7 +72,7 @@ inline void Unity::Collections::NativeList_1<T>::Initialize(int32_t initialCapac
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::Unity::Collections::NativeList_1<T>>(), { "Initialize", { ::i2c::class_of<U>() }, { ::i2c::type_of<int32_t>(), ::i2c::type_of<::by_ref<U>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method, initialCapacity, allocator);
 }
 template <typename T>
@@ -83,7 +83,7 @@ inline ::Unity::Collections::NativeList_1<T> Unity::Collections::NativeList_1<T>
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::Unity::Collections::NativeList_1<T>>(), { "New", { ::i2c::class_of<U>() }, { ::i2c::type_of<int32_t>(), ::i2c::type_of<::by_ref<U>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<::Unity::Collections::NativeList_1<T>>(nullptr, ___internal_method, initialCapacity, allocator);
 }
 template <typename T> inline T Unity::Collections::NativeList_1<T>::get_Item(int32_t index) {
@@ -204,7 +204,7 @@ template <typename U>
 inline void Unity::Collections::NativeList_1<T>::Dispose(::by_ref<U> allocator) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::NativeList_1<T>>(), { "Dispose", { ::i2c::class_of<U>() }, { ::i2c::type_of<::by_ref<U>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<void>(*this, ___internal_method, allocator);
 }
 template <typename T> inline ::Unity::Jobs::JobHandle Unity::Collections::NativeList_1<T>::Dispose(::Unity::Jobs::JobHandle inputDeps) {

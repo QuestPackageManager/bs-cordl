@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Zenject/ConventionAssemblySelectionBinder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(ConventionAssemblySelectionBinder)
 namespace System::Collections::Generic {
 template <typename T> class IEnumerable_1;
@@ -66,17 +66,17 @@ public:
 
   static inline ::Zenject::ConventionAssemblySelectionBinder___c* New_ctor();
 
-  /// @brief Method <FromAssembliesContaining>b__8_0, addr 0x7327a28, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method <FromAssembliesContaining>b__8_0, addr 0x730ecb0, size 0x24, virtual false, abstract: false, final false
   inline ::System::Reflection::Assembly* _FromAssembliesContaining_b__8_0(::System::Type* t);
 
-  /// @brief Method __zenCreate, addr 0x7327a4c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method __zenCreate, addr 0x730ecd4, size 0x44, virtual false, abstract: false, final false
   static inline ::System::Object* __zenCreate(::ArrayW<::System::Object*> P_0);
 
   /// [Preserve]
-  /// @brief Method __zenCreateInjectTypeInfo, addr 0x7327a90, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method __zenCreateInjectTypeInfo, addr 0x730ed18, size 0x194, virtual false, abstract: false, final false
   static inline ::Zenject::InjectTypeInfo* __zenCreateInjectTypeInfo();
 
-  /// @brief Method .ctor, addr 0x7327a24, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x730ecac, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Zenject::ConventionAssemblySelectionBinder___c* getStaticF___9();
@@ -102,7 +102,7 @@ public:
   ConventionAssemblySelectionBinder___c(ConventionAssemblySelectionBinder___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15068 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15066 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -123,7 +123,7 @@ public:
 
   static inline ::Zenject::ConventionAssemblySelectionBinder___c__DisplayClass12_0* New_ctor();
 
-  /// @brief Method <FromAssemblies>b__0, addr 0x7327c24, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method <FromAssemblies>b__0, addr 0x730eeac, size 0x5c, virtual false, abstract: false, final false
   inline bool _FromAssemblies_b__0(::System::Reflection::Assembly* assembly);
 
   constexpr ::System::Collections::Generic::IEnumerable_1<::System::Reflection::Assembly*>* const& __cordl_internal_get_assemblies() const;
@@ -132,14 +132,14 @@ public:
 
   constexpr void __cordl_internal_set_assemblies(::System::Collections::Generic::IEnumerable_1<::System::Reflection::Assembly*>* value);
 
-  /// @brief Method __zenCreate, addr 0x7327c80, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method __zenCreate, addr 0x730ef08, size 0x44, virtual false, abstract: false, final false
   static inline ::System::Object* __zenCreate(::ArrayW<::System::Object*> P_0);
 
   /// [Preserve]
-  /// @brief Method __zenCreateInjectTypeInfo, addr 0x7327cc4, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method __zenCreateInjectTypeInfo, addr 0x730ef4c, size 0x194, virtual false, abstract: false, final false
   static inline ::Zenject::InjectTypeInfo* __zenCreateInjectTypeInfo();
 
-  /// @brief Method .ctor, addr 0x7327904, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x730eb8c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -157,7 +157,7 @@ public:
   ConventionAssemblySelectionBinder___c__DisplayClass12_0(ConventionAssemblySelectionBinder___c__DisplayClass12_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15069 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15067 };
 
   /// @brief Field assemblies, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::IEnumerable_1<::System::Reflection::Assembly*>* ___assemblies;
@@ -187,31 +187,31 @@ public:
   /// @brief Field <BindInfo>k__BackingField, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get__BindInfo_k__BackingField, put = __cordl_internal_set__BindInfo_k__BackingField)) ::Zenject::ConventionBindInfo* _BindInfo_k__BackingField;
 
-  /// @brief Method FromAllAssemblies, addr 0x73275b0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method FromAllAssemblies, addr 0x730e838, size 0x4, virtual false, abstract: false, final false
   inline void FromAllAssemblies();
 
-  /// @brief Method FromAssemblies, addr 0x732785c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method FromAssemblies, addr 0x730eae4, size 0x4, virtual false, abstract: false, final false
   inline void FromAssemblies(/* [ParamArray] */ ::ArrayW<::System::Reflection::Assembly*> assemblies);
 
-  /// @brief Method FromAssemblies, addr 0x73276f0, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method FromAssemblies, addr 0x730e978, size 0xc4, virtual false, abstract: false, final false
   inline void FromAssemblies(::System::Collections::Generic::IEnumerable_1<::System::Reflection::Assembly*>* assemblies);
 
-  /// @brief Method FromAssembliesContaining, addr 0x73275b4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method FromAssembliesContaining, addr 0x730e83c, size 0x4, virtual false, abstract: false, final false
   inline void FromAssembliesContaining(/* [ParamArray] */ ::ArrayW<::System::Type*> types);
 
-  /// @brief Method FromAssembliesContaining, addr 0x73275b8, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method FromAssembliesContaining, addr 0x730e840, size 0x138, virtual false, abstract: false, final false
   inline void FromAssembliesContaining(::System::Collections::Generic::IEnumerable_1<::System::Type*>* types);
 
-  /// @brief Method FromAssembliesWhere, addr 0x73279bc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method FromAssembliesWhere, addr 0x730ec44, size 0x14, virtual false, abstract: false, final false
   inline void FromAssembliesWhere(::System::Func_2<::System::Reflection::Assembly*, bool>* predicate);
 
-  /// @brief Method FromAssembly, addr 0x7327860, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method FromAssembly, addr 0x730eae8, size 0xa4, virtual false, abstract: false, final false
   inline void FromAssembly(::System::Reflection::Assembly* assembly);
 
   /// @brief Method FromAssemblyContaining, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> inline void FromAssemblyContaining();
 
-  /// @brief Method FromThisAssembly, addr 0x73277b4, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method FromThisAssembly, addr 0x730ea3c, size 0xa8, virtual false, abstract: false, final false
   inline void FromThisAssembly();
 
   static inline ::Zenject::ConventionAssemblySelectionBinder* New_ctor(::Zenject::ConventionBindInfo* bindInfo);
@@ -222,15 +222,15 @@ public:
 
   constexpr void __cordl_internal_set__BindInfo_k__BackingField(::Zenject::ConventionBindInfo* value);
 
-  /// @brief Method .ctor, addr 0x7327598, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x730e820, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::Zenject::ConventionBindInfo* bindInfo);
 
   /// [CompilerGenerated]
-  /// @brief Method get_BindInfo, addr 0x73275a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_BindInfo, addr 0x730e828, size 0x8, virtual false, abstract: false, final false
   inline ::Zenject::ConventionBindInfo* get_BindInfo();
 
   /// [CompilerGenerated]
-  /// @brief Method set_BindInfo, addr 0x73275a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_BindInfo, addr 0x730e830, size 0x8, virtual false, abstract: false, final false
   inline void set_BindInfo(::Zenject::ConventionBindInfo* value);
 
 protected:
@@ -248,7 +248,7 @@ public:
   ConventionAssemblySelectionBinder(ConventionAssemblySelectionBinder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15070 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15068 };
 
   /// [CompilerGenerated]
   /// @brief Field <BindInfo>k__BackingField, offset: 0x10, size: 0x8, def value: None

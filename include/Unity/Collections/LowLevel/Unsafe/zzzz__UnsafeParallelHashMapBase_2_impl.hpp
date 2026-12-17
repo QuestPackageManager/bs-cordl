@@ -91,7 +91,7 @@ inline void Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashMapBase_2<TK
                                               { "RemoveKeyValue",
                                                 { ::i2c::class_of<TValueEQ>() },
                                                 { ::i2c::type_of<::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashMapData*>(), ::i2c::type_of<TKey>(), ::i2c::type_of<TValueEQ>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValueEQ>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValueEQ>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, data, key, value);
 }
 template <typename TKey, typename TValue>

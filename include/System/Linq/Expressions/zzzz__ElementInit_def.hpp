@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/ElementInit.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -49,7 +49,7 @@ public:
   /// @brief Convert operator to "::System::Linq::Expressions::IArgumentProvider"
   constexpr operator ::System::Linq::Expressions::IArgumentProvider*() noexcept;
 
-  /// @brief Method GetArgument, addr 0x63d3f7c, size 0x64, virtual true, abstract: false, final true
+  /// @brief Method GetArgument, addr 0x63bb1f4, size 0x64, virtual true, abstract: false, final true
   inline ::System::Linq::Expressions::Expression* GetArgument(int32_t index);
 
   constexpr ::System::Reflection::MethodInfo* const& __cordl_internal_get__AddMethod_k__BackingField() const;
@@ -65,14 +65,14 @@ public:
   constexpr void __cordl_internal_set__Arguments_k__BackingField(::System::Collections::ObjectModel::ReadOnlyCollection_1<::System::Linq::Expressions::Expression*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method get_AddMethod, addr 0x63d3f6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AddMethod, addr 0x63bb1e4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Reflection::MethodInfo* get_AddMethod();
 
-  /// @brief Method get_ArgumentCount, addr 0x63d3fe0, size 0x54, virtual true, abstract: false, final true
+  /// @brief Method get_ArgumentCount, addr 0x63bb258, size 0x54, virtual true, abstract: false, final true
   inline int32_t get_ArgumentCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Arguments, addr 0x63d3f74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Arguments, addr 0x63bb1ec, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::ObjectModel::ReadOnlyCollection_1<::System::Linq::Expressions::Expression*>* get_Arguments();
 
   /// @brief Convert to "::System::Linq::Expressions::IArgumentProvider"
@@ -93,7 +93,7 @@ public:
   ElementInit(ElementInit const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16724 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16722 };
 
   /// [CompilerGenerated]
   /// @brief Field <AddMethod>k__BackingField, offset: 0x10, size: 0x8, def value: None

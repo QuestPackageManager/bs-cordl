@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/SubsystemsImplementation/SubsystemDescriptorWithProvider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(SubsystemDescriptorWithProvider)
 namespace UnityEngine {
 class ISubsystemDescriptor;
@@ -39,7 +39,7 @@ public:
 
   static inline ::UnityEngine::SubsystemsImplementation::SubsystemDescriptorWithProvider* New_ctor();
 
-  /// @brief Method UnityEngine.ISubsystemDescriptor.Create, addr 0x7055ed0, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.ISubsystemDescriptor.Create, addr 0x703d154, size 0xc, virtual true, abstract: false, final true
   inline ::UnityEngine::ISubsystem* UnityEngine_ISubsystemDescriptor_Create();
 
   constexpr ::StringW const& __cordl_internal_get__id_k__BackingField() const;
@@ -48,11 +48,11 @@ public:
 
   constexpr void __cordl_internal_set__id_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x7055edc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x703d160, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_id, addr 0x7055ec8, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_id, addr 0x703d14c, size 0x8, virtual true, abstract: false, final true
   inline ::StringW get_id();
 
   /// @brief Convert to "::UnityEngine::ISubsystemDescriptor"
@@ -73,7 +73,7 @@ public:
   SubsystemDescriptorWithProvider(SubsystemDescriptorWithProvider const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23413 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23329 };
 
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]
   /// [CompilerGenerated]

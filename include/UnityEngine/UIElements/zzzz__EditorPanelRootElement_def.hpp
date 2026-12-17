@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/EditorPanelRootElement.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__PanelRootElement_def.hpp"
@@ -24,10 +24,10 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::EditorPanelRootElement* New_ctor();
 
-  /// @brief Method OnEventCompletedAtAnyTarget, addr 0x72ae33c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method OnEventCompletedAtAnyTarget, addr 0x72955c0, size 0x3c, virtual false, abstract: false, final false
   inline void OnEventCompletedAtAnyTarget(::UnityEngine::UIElements::EventBase* evt);
 
-  /// @brief Method .ctor, addr 0x72ab77c, size 0x238, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7292a00, size 0x238, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

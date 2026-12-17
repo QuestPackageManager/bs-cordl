@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/BinHexEncoder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BinHexEncoder)
 namespace System::Xml {
@@ -25,13 +25,13 @@ namespace System::Xml {
 class CORDL_TYPE BinHexEncoder : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method Encode, addr 0x65f830c, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method Encode, addr 0x65df584, size 0x13c, virtual false, abstract: false, final false
   static inline ::StringW Encode(::ArrayW<uint8_t> inArray, int32_t offsetIn, int32_t count);
 
-  /// @brief Method Encode, addr 0x65f81dc, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method Encode, addr 0x65df454, size 0x130, virtual false, abstract: false, final false
   static inline int32_t Encode(::ArrayW<uint8_t> inArray, int32_t offsetIn, int32_t count, ::ArrayW<char16_t> outArray);
 
-  /// @brief Method Encode, addr 0x65f803c, size 0x1a0, virtual false, abstract: false, final false
+  /// @brief Method Encode, addr 0x65df2b4, size 0x1a0, virtual false, abstract: false, final false
   static inline void Encode(::ArrayW<uint8_t> buffer, int32_t index, int32_t count, ::System::Xml::XmlWriter* writer);
 
 protected:
@@ -49,7 +49,7 @@ public:
   BinHexEncoder(BinHexEncoder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11219 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11217 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

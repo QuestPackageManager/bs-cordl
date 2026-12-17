@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Collections/Specialized/CompatibleComparer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -51,10 +51,10 @@ public:
   /// @brief Convert operator to "::System::Collections::IEqualityComparer"
   constexpr operator ::System::Collections::IEqualityComparer*() noexcept;
 
-  /// @brief Method Equals, addr 0x6859018, size 0x20c, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6840290, size 0x20c, virtual true, abstract: false, final true
   inline bool Equals(::System::Object* a, ::System::Object* b);
 
-  /// @brief Method GetHashCode, addr 0x6859224, size 0x118, virtual true, abstract: false, final true
+  /// @brief Method GetHashCode, addr 0x684049c, size 0x118, virtual true, abstract: false, final true
   inline int32_t GetHashCode(::System::Object* obj);
 
   static inline ::System::Collections::Specialized::CompatibleComparer* New_ctor(::System::Collections::IComparer* comparer, ::System::Collections::IHashCodeProvider* hashCodeProvider);
@@ -71,23 +71,23 @@ public:
 
   constexpr void __cordl_internal_set__hcp(::System::Collections::IHashCodeProvider* value);
 
-  /// @brief Method .ctor, addr 0x685888c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x683fb04, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::IComparer* comparer, ::System::Collections::IHashCodeProvider* hashCodeProvider);
 
   static inline ::System::Collections::IComparer* getStaticF_defaultComparer();
 
   static inline ::System::Collections::IHashCodeProvider* getStaticF_defaultHashProvider();
 
-  /// @brief Method get_Comparer, addr 0x685933c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Comparer, addr 0x68405b4, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::IComparer* get_Comparer();
 
-  /// @brief Method get_DefaultComparer, addr 0x6858068, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method get_DefaultComparer, addr 0x683f2e0, size 0xdc, virtual false, abstract: false, final false
   static inline ::System::Collections::IComparer* get_DefaultComparer();
 
-  /// @brief Method get_DefaultHashCodeProvider, addr 0x6857f84, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method get_DefaultHashCodeProvider, addr 0x683f1fc, size 0xe4, virtual false, abstract: false, final false
   static inline ::System::Collections::IHashCodeProvider* get_DefaultHashCodeProvider();
 
-  /// @brief Method get_HashCodeProvider, addr 0x6859344, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_HashCodeProvider, addr 0x68405bc, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::IHashCodeProvider* get_HashCodeProvider();
 
   /// @brief Convert to "::System::Collections::IEqualityComparer"
@@ -112,7 +112,7 @@ public:
   CompatibleComparer(CompatibleComparer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12325 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12323 };
 
   /// @brief Field _comparer, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::IComparer* ____comparer;

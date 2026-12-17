@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputForUI/EventSanitizer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(EventSanitizer)
 namespace UnityEngine::InputForUI {
@@ -48,7 +48,7 @@ public:
   EventSanitizer_IEventSanitizer(EventSanitizer_IEventSanitizer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22618 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22534 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -63,16 +63,16 @@ public:
   // Declarations
   using IEventSanitizer = ::UnityEngine::InputForUI::EventSanitizer_IEventSanitizer;
 
-  /// @brief Method AfterProviderUpdate, addr 0x6ff9d14, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method AfterProviderUpdate, addr 0x6fe0f98, size 0xfc, virtual false, abstract: false, final false
   inline void AfterProviderUpdate();
 
-  /// @brief Method BeforeProviderUpdate, addr 0x6ff9c18, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method BeforeProviderUpdate, addr 0x6fe0e9c, size 0xfc, virtual false, abstract: false, final false
   inline void BeforeProviderUpdate();
 
-  /// @brief Method Inspect, addr 0x6ff9770, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method Inspect, addr 0x6fe09f4, size 0x104, virtual false, abstract: false, final false
   inline void Inspect(/* [IsReadOnly] */ ::by_ref<::UnityEngine::InputForUI::Event const> ev);
 
-  /// @brief Method Reset, addr 0x6ff9874, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method Reset, addr 0x6fe0af8, size 0x110, virtual false, abstract: false, final false
   inline void Reset();
 
   // Ctor Parameters []
@@ -83,7 +83,7 @@ public:
   constexpr EventSanitizer(::ArrayW<::UnityEngine::InputForUI::EventSanitizer_IEventSanitizer*> _sanitizers) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22619 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22535 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };

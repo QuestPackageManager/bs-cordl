@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ResourceManagement/Util/UnityWebRequestResult.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/Networking/zzzz__UnityWebRequest_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(UnityWebRequestResult)
 namespace UnityEngine::Networking {
@@ -56,10 +56,10 @@ public:
 
   static inline ::UnityEngine::ResourceManagement::Util::UnityWebRequestResult* New_ctor(::UnityEngine::Networking::UnityWebRequest* request);
 
-  /// @brief Method ShouldRetryDownloadError, addr 0x6d7ee88, size 0x2f4, virtual false, abstract: false, final false
+  /// @brief Method ShouldRetryDownloadError, addr 0x6d66100, size 0x2f4, virtual false, abstract: false, final false
   inline bool ShouldRetryDownloadError();
 
-  /// @brief Method ToString, addr 0x6d7eca0, size 0x1b8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6d65f18, size 0x1b8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::StringW const& __cordl_internal_get__Error_k__BackingField() const;
@@ -92,31 +92,31 @@ public:
 
   constexpr void __cordl_internal_set__Url_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6d7ea30, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6d65ca8, size 0xe0, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Networking::UnityWebRequest* request);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Error, addr 0x6d7ee58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Error, addr 0x6d660d0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Error();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Method, addr 0x6d7ee78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Method, addr 0x6d660f0, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Method();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ResponseCode, addr 0x6d7ee68, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ResponseCode, addr 0x6d660e0, size 0x8, virtual false, abstract: false, final false
   inline int64_t get_ResponseCode();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Result, addr 0x6d7ee70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Result, addr 0x6d660e8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Networking::UnityWebRequest_Result get_Result();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Url, addr 0x6d7ee80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Url, addr 0x6d660f8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Url();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Error, addr 0x6d7ee60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Error, addr 0x6d660d8, size 0x8, virtual false, abstract: false, final false
   inline void set_Error(::StringW value);
 
 protected:
@@ -134,7 +134,7 @@ public:
   UnityWebRequestResult(UnityWebRequestResult const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19218 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19216 };
 
   /// [CompilerGenerated]
   /// @brief Field <Error>k__BackingField, offset: 0x10, size: 0x8, def value: None

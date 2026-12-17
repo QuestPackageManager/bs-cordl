@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Modes/Gcm/Tables8kGcmMultiplier.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Tables8kGcmMultiplier)
 namespace Org::BouncyCastle::Crypto::Modes::Gcm {
@@ -33,10 +33,10 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::Modes::Gcm::IGcmMultiplier"
   constexpr operator ::Org::BouncyCastle::Crypto::Modes::Gcm::IGcmMultiplier*() noexcept;
 
-  /// @brief Method Init, addr 0x36a2798, size 0x6b8, virtual true, abstract: false, final true
+  /// @brief Method Init, addr 0x368cfb0, size 0x6b8, virtual true, abstract: false, final true
   inline void Init(::ArrayW<uint8_t> H);
 
-  /// @brief Method MultiplyH, addr 0x36a2e50, size 0x1e8, virtual true, abstract: false, final true
+  /// @brief Method MultiplyH, addr 0x368d668, size 0x1e8, virtual true, abstract: false, final true
   inline void MultiplyH(::ArrayW<uint8_t> x);
 
   static inline ::Org::BouncyCastle::Crypto::Modes::Gcm::Tables8kGcmMultiplier* New_ctor();
@@ -53,7 +53,7 @@ public:
 
   constexpr void __cordl_internal_set_M(::ArrayW<::ArrayW<::ArrayW<uint32_t>>> value);
 
-  /// @brief Method .ctor, addr 0x36a3038, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x368d850, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::Modes::Gcm::IGcmMultiplier"

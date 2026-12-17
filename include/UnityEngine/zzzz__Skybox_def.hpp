@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Skybox.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Behaviour_def.hpp"
@@ -28,10 +28,10 @@ public:
   // Declarations
   __declspec(property(get = get_material)) ::UnityW<::UnityEngine::Material> material;
 
-  /// @brief Method get_material, addr 0x6f380b4, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method get_material, addr 0x6f1f32c, size 0x150, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Material> get_material();
 
-  /// @brief Method get_material_Injected, addr 0x6f38204, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_material_Injected, addr 0x6f1f47c, size 0x3c, virtual false, abstract: false, final false
   static inline ::System::IntPtr get_material_Injected(::System::IntPtr _unity_self);
 
 protected:
@@ -49,7 +49,7 @@ public:
   Skybox(Skybox const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9759 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9757 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

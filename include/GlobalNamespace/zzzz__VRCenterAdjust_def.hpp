@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/VRCenterAdjust.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -33,22 +33,22 @@ public:
 
   static inline ::GlobalNamespace::VRCenterAdjust* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5d5adec, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5d426ac, size 0x10c, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5d5ace0, size 0x10c, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5d425a0, size 0x10c, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method ResetRoom, addr 0x5d5ab18, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method ResetRoom, addr 0x5d423d8, size 0xcc, virtual false, abstract: false, final false
   inline void ResetRoom();
 
-  /// @brief Method SetRoomTransformOffset, addr 0x5d5abe4, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method SetRoomTransformOffset, addr 0x5d424a4, size 0xa8, virtual false, abstract: false, final false
   inline void SetRoomTransformOffset();
 
-  /// @brief Method Start, addr 0x5d5aab8, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5d42378, size 0x60, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x5d5ac8c, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5d4254c, size 0x54, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::UnityW<::GlobalNamespace::SettingsApplicatorSO> const& __cordl_internal_get__settingsApplicator() const;
@@ -63,7 +63,7 @@ public:
 
   constexpr void __cordl_internal_set__settingsManager(::GlobalNamespace::SettingsManager* value);
 
-  /// @brief Method .ctor, addr 0x5d5aef8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d427b8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

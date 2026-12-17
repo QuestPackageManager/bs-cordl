@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/Features/SpaceWarpFeature.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/XR/OpenXR/Features/zzzz__OpenXRFeature_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(SpaceWarpFeature)
@@ -36,30 +36,30 @@ public:
 
   __declspec(property(get = get_useRightHandedNDC, put = set_useRightHandedNDC)) bool useRightHandedNDC;
 
-  /// @brief Method Internal_SetSpaceWarpRightHandedNDC, addr 0x6e8a35c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method Internal_SetSpaceWarpRightHandedNDC, addr 0x6e715d4, size 0x84, virtual false, abstract: false, final false
   static inline bool Internal_SetSpaceWarpRightHandedNDC(bool useRightHandedNDC);
 
-  /// @brief Method MetaSetAppSpacePosition, addr 0x6e8a4f0, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method MetaSetAppSpacePosition, addr 0x6e71768, size 0x90, virtual false, abstract: false, final false
   static inline ::UnityEngine::XR::OpenXR::NativeTypes::XrResult MetaSetAppSpacePosition(float_t x, float_t y, float_t z);
 
-  /// @brief Method MetaSetAppSpaceRotation, addr 0x6e8a598, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method MetaSetAppSpaceRotation, addr 0x6e71810, size 0x98, virtual false, abstract: false, final false
   static inline ::UnityEngine::XR::OpenXR::NativeTypes::XrResult MetaSetAppSpaceRotation(float_t x, float_t y, float_t z, float_t w);
 
-  /// @brief Method MetaSetSpaceWarp, addr 0x6e8a45c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method MetaSetSpaceWarp, addr 0x6e716d4, size 0x7c, virtual false, abstract: false, final false
   static inline ::UnityEngine::XR::OpenXR::NativeTypes::XrResult MetaSetSpaceWarp(bool enabled);
 
   static inline ::UnityEngine::XR::OpenXR::Features::SpaceWarpFeature* New_ctor();
 
-  /// @brief Method OnInstanceCreate, addr 0x6e8a3e0, size 0x64, virtual true, abstract: false, final false
+  /// @brief Method OnInstanceCreate, addr 0x6e71658, size 0x64, virtual true, abstract: false, final false
   inline bool OnInstanceCreate(uint64_t xrInstance);
 
-  /// @brief Method SetAppSpacePosition, addr 0x6e8a4d8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method SetAppSpacePosition, addr 0x6e71750, size 0x18, virtual false, abstract: false, final false
   static inline bool SetAppSpacePosition(::UnityEngine::Vector3 position);
 
-  /// @brief Method SetAppSpaceRotation, addr 0x6e8a580, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method SetAppSpaceRotation, addr 0x6e717f8, size 0x18, virtual false, abstract: false, final false
   static inline bool SetAppSpaceRotation(::UnityEngine::Quaternion rotation);
 
-  /// @brief Method SetSpaceWarp, addr 0x6e8a444, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method SetSpaceWarp, addr 0x6e716bc, size 0x18, virtual false, abstract: false, final false
   static inline bool SetSpaceWarp(bool enabled);
 
   constexpr bool const& __cordl_internal_get_m_UseRightHandedNDC() const;
@@ -68,13 +68,13 @@ public:
 
   constexpr void __cordl_internal_set_m_UseRightHandedNDC(bool value);
 
-  /// @brief Method .ctor, addr 0x6e8a630, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e718a8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_useRightHandedNDC, addr 0x6e8a25c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_useRightHandedNDC, addr 0x6e714d4, size 0x8, virtual false, abstract: false, final false
   inline bool get_useRightHandedNDC();
 
-  /// @brief Method set_useRightHandedNDC, addr 0x6e8a264, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method set_useRightHandedNDC, addr 0x6e714dc, size 0xf8, virtual false, abstract: false, final false
   inline void set_useRightHandedNDC(bool value);
 
 protected:
@@ -92,7 +92,7 @@ public:
   SpaceWarpFeature(SpaceWarpFeature const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17662 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17660 };
 
   /// @brief Field k_Library offset 0xffffffff size 0x8
   static constexpr ::ConstString k_Library{ u"UnityOpenXR" };

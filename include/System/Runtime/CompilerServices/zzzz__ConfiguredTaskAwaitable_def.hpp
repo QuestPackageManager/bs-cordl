@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/CompilerServices/ConfiguredTaskAwaitable.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cstddef>
@@ -49,19 +49,19 @@ public:
   constexpr operator ::System::Runtime::CompilerServices::INotifyCompletion*();
 
   /// [StackTraceHidden]
-  /// @brief Method GetResult, addr 0x5fc6210, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetResult, addr 0x5fad47c, size 0x8, virtual false, abstract: false, final false
   inline void GetResult();
 
-  /// @brief Method OnCompleted, addr 0x5fc4c00, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method OnCompleted, addr 0x5fabe6c, size 0x14, virtual true, abstract: false, final true
   inline void OnCompleted(::System::Action* continuation);
 
-  /// @brief Method UnsafeOnCompleted, addr 0x5fc4db4, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method UnsafeOnCompleted, addr 0x5fac020, size 0x14, virtual true, abstract: false, final true
   inline void UnsafeOnCompleted(::System::Action* continuation);
 
-  /// @brief Method .ctor, addr 0x5fc61e0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fad44c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::System::Threading::Tasks::Task* task, bool continueOnCapturedContext);
 
-  /// @brief Method get_IsCompleted, addr 0x5fc61f8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_IsCompleted, addr 0x5fad464, size 0x18, virtual false, abstract: false, final false
   inline bool get_IsCompleted();
 
   /// @brief Convert to "::System::Runtime::CompilerServices::ICriticalNotifyCompletion"
@@ -110,10 +110,10 @@ public:
   // Declarations
   using ConfiguredTaskAwaiter = ::System::Runtime::CompilerServices::ConfiguredTaskAwaitable_ConfiguredTaskAwaiter;
 
-  /// @brief Method GetAwaiter, addr 0x5fc61ec, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method GetAwaiter, addr 0x5fad458, size 0xc, virtual false, abstract: false, final false
   inline ::System::Runtime::CompilerServices::ConfiguredTaskAwaitable_ConfiguredTaskAwaiter GetAwaiter();
 
-  /// @brief Method .ctor, addr 0x5fc61cc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fad438, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(::System::Threading::Tasks::Task* task, bool continueOnCapturedContext);
 
   // Ctor Parameters []

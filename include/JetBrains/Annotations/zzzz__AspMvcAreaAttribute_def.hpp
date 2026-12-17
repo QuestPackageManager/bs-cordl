@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "JetBrains/Annotations/AspMvcAreaAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(AspMvcAreaAttribute)
 // Forward declare root types
 namespace JetBrains::Annotations {
@@ -37,18 +37,18 @@ public:
 
   constexpr void __cordl_internal_set__AnonymousProperty_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x7318fa8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7300230, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x7318fac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7300234, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(/* [NotNull] */ ::StringW anonymousProperty);
 
   /// [CompilerGenerated]
-  /// @brief Method get_AnonymousProperty, addr 0x7318fb4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AnonymousProperty, addr 0x730023c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_AnonymousProperty();
 
   /// [CompilerGenerated]
-  /// @brief Method set_AnonymousProperty, addr 0x7318fbc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_AnonymousProperty, addr 0x7300244, size 0x8, virtual false, abstract: false, final false
   inline void set_AnonymousProperty(::StringW value);
 
 protected:
@@ -66,7 +66,7 @@ public:
   AspMvcAreaAttribute(AspMvcAreaAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23515 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23431 };
 
   /// [CompilerGenerated]
   /// @brief Field <AnonymousProperty>k__BackingField, offset: 0x10, size: 0x8, def value: None

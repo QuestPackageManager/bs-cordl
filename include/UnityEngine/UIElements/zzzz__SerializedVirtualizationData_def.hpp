@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/SerializedVirtualizationData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -79,7 +79,7 @@ public:
 
   constexpr void __cordl_internal_set_scrollOffset(::UnityEngine::Vector2 value);
 
-  /// @brief Method .ctor, addr 0x70e836c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70cf5f0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

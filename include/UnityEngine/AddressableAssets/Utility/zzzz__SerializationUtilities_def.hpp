@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/AddressableAssets/Utility/SerializationUtilities.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(SerializationUtilities)
@@ -92,7 +92,7 @@ public:
   static ::UnityEngine::AddressableAssets::Utility::SerializationUtilities_ObjectType const UnicodeString;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20162 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20160 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -117,16 +117,16 @@ public:
   // Declarations
   using ObjectType = ::UnityEngine::AddressableAssets::Utility::SerializationUtilities_ObjectType;
 
-  /// @brief Method ReadInt32FromByteArray, addr 0x68ca740, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method ReadInt32FromByteArray, addr 0x68b19b8, size 0x70, virtual false, abstract: false, final false
   static inline int32_t ReadInt32FromByteArray(::ArrayW<uint8_t> data, int32_t offset);
 
-  /// @brief Method ReadObjectFromByteArray, addr 0x68ca834, size 0x510, virtual false, abstract: false, final false
+  /// @brief Method ReadObjectFromByteArray, addr 0x68b1aac, size 0x510, virtual false, abstract: false, final false
   static inline ::System::Object* ReadObjectFromByteArray(::ArrayW<uint8_t> keyData, int32_t dataIndex);
 
-  /// @brief Method WriteInt32ToByteArray, addr 0x68ca7b0, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method WriteInt32ToByteArray, addr 0x68b1a28, size 0x84, virtual false, abstract: false, final false
   static inline int32_t WriteInt32ToByteArray(::ArrayW<uint8_t> data, int32_t val, int32_t offset);
 
-  /// @brief Method WriteObjectToByteList, addr 0x68cad44, size 0x98c, virtual false, abstract: false, final false
+  /// @brief Method WriteObjectToByteList, addr 0x68b1fbc, size 0x98c, virtual false, abstract: false, final false
   static inline int32_t WriteObjectToByteList(::System::Object* obj, ::System::Collections::Generic::List_1<uint8_t>* buffer);
 
 protected:
@@ -144,7 +144,7 @@ public:
   SerializationUtilities(SerializationUtilities const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20163 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20161 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

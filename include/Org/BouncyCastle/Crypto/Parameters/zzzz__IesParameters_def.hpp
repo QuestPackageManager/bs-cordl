@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Parameters/IesParameters.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(IesParameters)
 namespace Org::BouncyCastle::Crypto {
@@ -38,10 +38,10 @@ public:
   /// @brief Convert operator to "::Org::BouncyCastle::Crypto::ICipherParameters"
   constexpr operator ::Org::BouncyCastle::Crypto::ICipherParameters*() noexcept;
 
-  /// @brief Method GetDerivationV, addr 0x36c3f78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetDerivationV, addr 0x36ae790, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetDerivationV();
 
-  /// @brief Method GetEncodingV, addr 0x36c3f80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetEncodingV, addr 0x36ae798, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetEncodingV();
 
   static inline ::Org::BouncyCastle::Crypto::Parameters::IesParameters* New_ctor(::ArrayW<uint8_t> derivation, ::ArrayW<uint8_t> encoding, int32_t macKeySize);
@@ -64,10 +64,10 @@ public:
 
   constexpr void __cordl_internal_set_macKeySize(int32_t value);
 
-  /// @brief Method .ctor, addr 0x36c3f6c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36ae784, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> derivation, ::ArrayW<uint8_t> encoding, int32_t macKeySize);
 
-  /// @brief Method get_MacKeySize, addr 0x36c3f88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_MacKeySize, addr 0x36ae7a0, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_MacKeySize();
 
   /// @brief Convert to "::Org::BouncyCastle::Crypto::ICipherParameters"

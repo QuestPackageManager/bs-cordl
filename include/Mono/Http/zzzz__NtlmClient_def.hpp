@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Mono/Http/NtlmClient.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(NtlmClient)
 namespace Mono::Http {
 class NtlmClient___c;
@@ -62,10 +62,10 @@ public:
 
   static inline ::Mono::Http::NtlmClient___c* New_ctor();
 
-  /// @brief Method <Authenticate>b__1_0, addr 0x64388a8, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method <Authenticate>b__1_0, addr 0x641fb20, size 0x44, virtual false, abstract: false, final false
   inline ::Mono::Http::NtlmSession* _Authenticate_b__1_0(::System::Net::HttpWebRequest* x);
 
-  /// @brief Method .ctor, addr 0x64388a4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x641fb1c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::Mono::Http::NtlmClient___c* getStaticF___9();
@@ -91,7 +91,7 @@ public:
   NtlmClient___c(NtlmClient___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11983 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11981 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -116,20 +116,20 @@ public:
   /// @brief Convert operator to "::System::Net::IAuthenticationModule"
   constexpr operator ::System::Net::IAuthenticationModule*() noexcept;
 
-  /// @brief Method Authenticate, addr 0x64383e0, size 0x390, virtual true, abstract: false, final true
+  /// @brief Method Authenticate, addr 0x641f658, size 0x390, virtual true, abstract: false, final true
   inline ::System::Net::Authorization* Authenticate(::StringW challenge, ::System::Net::WebRequest* webRequest, ::System::Net::ICredentials* credentials);
 
   static inline ::Mono::Http::NtlmClient* New_ctor();
 
-  /// @brief Method PreAuthenticate, addr 0x6438770, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method PreAuthenticate, addr 0x641f9e8, size 0x8, virtual true, abstract: false, final true
   inline ::System::Net::Authorization* PreAuthenticate(::System::Net::WebRequest* webRequest, ::System::Net::ICredentials* credentials);
 
-  /// @brief Method .ctor, addr 0x64387bc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x641fa34, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Runtime::CompilerServices::ConditionalWeakTable_2<::System::Net::HttpWebRequest*, ::Mono::Http::NtlmSession*>* getStaticF_cache();
 
-  /// @brief Method get_AuthenticationType, addr 0x6438778, size 0x44, virtual true, abstract: false, final true
+  /// @brief Method get_AuthenticationType, addr 0x641f9f0, size 0x44, virtual true, abstract: false, final true
   inline ::StringW get_AuthenticationType();
 
   /// @brief Convert to "::System::Net::IAuthenticationModule"
@@ -152,7 +152,7 @@ public:
   NtlmClient(NtlmClient const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11984 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11982 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

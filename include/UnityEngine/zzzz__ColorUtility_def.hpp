@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ColorUtility.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ColorUtility)
 namespace System {
@@ -35,41 +35,41 @@ class CORDL_TYPE ColorUtility : public ::System::Object {
 public:
   // Declarations
   /// [FreeFunction("TryParseHtmlColor", true)]
-  /// @brief Method DoTryParseHtmlColor, addr 0x6f623ac, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method DoTryParseHtmlColor, addr 0x6f49624, size 0x140, virtual false, abstract: false, final false
   static inline bool DoTryParseHtmlColor(::StringW htmlString, ::by_ref<::UnityEngine::Color32> color);
 
-  /// @brief Method DoTryParseHtmlColor_Injected, addr 0x6f624ec, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method DoTryParseHtmlColor_Injected, addr 0x6f49764, size 0x44, virtual false, abstract: false, final false
   static inline bool DoTryParseHtmlColor_Injected(::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> htmlString, ::by_ref<::UnityEngine::Color32> color);
 
-  /// @brief Method HexDigitValue, addr 0x6f63680, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method HexDigitValue, addr 0x6f4a8f8, size 0x38, virtual false, abstract: false, final false
   static inline int32_t HexDigitValue(char16_t c);
 
-  /// @brief Method IsHexString, addr 0x6f632e4, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method IsHexString, addr 0x6f4a55c, size 0xe8, virtual false, abstract: false, final false
   static inline bool IsHexString(::System::ReadOnlySpan_1<char16_t> span);
 
-  /// @brief Method ToHtmlStringRGB, addr 0x6f62c00, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method ToHtmlStringRGB, addr 0x6f49e78, size 0x24, virtual false, abstract: false, final false
   static inline ::StringW ToHtmlStringRGB(::UnityEngine::Color color);
 
-  /// @brief Method ToHtmlStringRGB, addr 0x6f62c24, size 0x348, virtual false, abstract: false, final false
+  /// @brief Method ToHtmlStringRGB, addr 0x6f49e9c, size 0x348, virtual false, abstract: false, final false
   static inline ::StringW ToHtmlStringRGB(/* [IsReadOnly] */ ::by_ref<::UnityEngine::Color const> color);
 
-  /// @brief Method TryHexToByte, addr 0x6f63588, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method TryHexToByte, addr 0x6f4a800, size 0xf8, virtual false, abstract: false, final false
   static inline bool TryHexToByte(::System::ReadOnlySpan_1<char16_t> span, ::by_ref<uint8_t> result);
 
-  /// @brief Method TryParseHexColor, addr 0x6f633cc, size 0x1bc, virtual false, abstract: false, final false
+  /// @brief Method TryParseHexColor, addr 0x6f4a644, size 0x1bc, virtual false, abstract: false, final false
   static inline bool TryParseHexColor(::System::ReadOnlySpan_1<char16_t> hex, ::by_ref<::UnityEngine::Color> color);
 
-  /// @brief Method TryParseHtmlString, addr 0x6f62b94, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method TryParseHtmlString, addr 0x6f49e0c, size 0x6c, virtual false, abstract: false, final false
   static inline bool TryParseHtmlString(::StringW htmlString, ::by_ref<::UnityEngine::Color> color);
 
   /// [VisibleToOtherModules(new[] { "UnityEngine.TextCoreTextEngineModule" })]
-  /// @brief Method TryParseHtmlString, addr 0x6f62f6c, size 0x378, virtual false, abstract: false, final false
+  /// @brief Method TryParseHtmlString, addr 0x6f4a1e4, size 0x378, virtual false, abstract: false, final false
   static inline bool TryParseHtmlString(::System::ReadOnlySpan_1<char16_t> input, ::by_ref<::UnityEngine::Color> color);
 
-  /// @brief Method get_HtmlColorNames, addr 0x6f6275c, size 0x438, virtual false, abstract: false, final false
+  /// @brief Method get_HtmlColorNames, addr 0x6f499d4, size 0x438, virtual false, abstract: false, final false
   static inline ::System::ReadOnlySpan_1<::StringW> get_HtmlColorNames();
 
-  /// @brief Method get_HtmlColorValues, addr 0x6f62530, size 0x22c, virtual false, abstract: false, final false
+  /// @brief Method get_HtmlColorValues, addr 0x6f497a8, size 0x22c, virtual false, abstract: false, final false
   static inline ::System::ReadOnlySpan_1<::UnityEngine::Color32> get_HtmlColorValues();
 
 protected:
@@ -87,7 +87,7 @@ public:
   ColorUtility(ColorUtility const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9841 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9839 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

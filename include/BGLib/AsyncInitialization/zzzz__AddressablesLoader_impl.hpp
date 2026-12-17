@@ -62,7 +62,7 @@ BGLib::AsyncInitialization::AddressablesLoader::InstantiateFromAddressableToCont
                                                            { "InstantiateFromAddressableToContainer",
                                                              { ::i2c::class_of<TInstantiate>(), ::i2c::class_of<TReturn>() },
                                                              { ::i2c::type_of<::UnityEngine::AddressableAssets::AssetReferenceGameObject*>(), ::i2c::type_of<::Zenject::DiContainer*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TInstantiate>(), ::i2c::class_of<TReturn>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TInstantiate>(), ::i2c::class_of<TReturn>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<TReturn>*>(nullptr, ___internal_method, prefab, container);
 }
 // Ctor Parameters []

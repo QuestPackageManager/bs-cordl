@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/UI/DebugUIHandlerFloatField.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/UI/zzzz__DebugUIHandlerWidget_def.hpp"
@@ -41,27 +41,27 @@ public:
   /// @brief Field valueLabel, offset 0x68, size 0x8
   __declspec(property(get = __cordl_internal_get_valueLabel, put = __cordl_internal_set_valueLabel)) ::UnityW<::UnityEngine::UI::Text> valueLabel;
 
-  /// @brief Method ChangeValue, addr 0x6c6fb58, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method ChangeValue, addr 0x6c56dd0, size 0xb4, virtual false, abstract: false, final false
   inline void ChangeValue(bool fast, float_t multiplier);
 
   static inline ::UnityEngine::Rendering::UI::DebugUIHandlerFloatField* New_ctor();
 
-  /// @brief Method OnDecrement, addr 0x6c6fc0c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method OnDecrement, addr 0x6c56e84, size 0x8, virtual true, abstract: false, final false
   inline void OnDecrement(bool fast);
 
-  /// @brief Method OnDeselection, addr 0x6c6fb00, size 0x50, virtual true, abstract: false, final false
+  /// @brief Method OnDeselection, addr 0x6c56d78, size 0x50, virtual true, abstract: false, final false
   inline void OnDeselection();
 
-  /// @brief Method OnIncrement, addr 0x6c6fb50, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method OnIncrement, addr 0x6c56dc8, size 0x8, virtual true, abstract: false, final false
   inline void OnIncrement(bool fast);
 
-  /// @brief Method OnSelection, addr 0x6c6faa8, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method OnSelection, addr 0x6c56d20, size 0x58, virtual true, abstract: false, final false
   inline bool OnSelection(bool fromNext, ::UnityEngine::Rendering::UI::DebugUIHandlerWidget* previous);
 
-  /// @brief Method SetWidget, addr 0x6c6f93c, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method SetWidget, addr 0x6c56bb4, size 0x90, virtual true, abstract: false, final false
   inline void SetWidget(::UnityEngine::Rendering::DebugUI_Widget* widget);
 
-  /// @brief Method UpdateValueLabel, addr 0x6c6f9cc, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method UpdateValueLabel, addr 0x6c56c44, size 0xdc, virtual false, abstract: false, final false
   inline void UpdateValueLabel();
 
   constexpr ::UnityEngine::Rendering::DebugUI_FloatField* const& __cordl_internal_get_m_Field() const;
@@ -82,7 +82,7 @@ public:
 
   constexpr void __cordl_internal_set_valueLabel(::UnityW<::UnityEngine::UI::Text> value);
 
-  /// @brief Method .ctor, addr 0x6c6fc14, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c56e8c, size 0x18, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -100,7 +100,7 @@ public:
   DebugUIHandlerFloatField(DebugUIHandlerFloatField const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9444 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9442 };
 
   /// @brief Field nameLabel, offset: 0x60, size: 0x8, def value: None
   ::UnityW<::UnityEngine::UI::Text> ___nameLabel;

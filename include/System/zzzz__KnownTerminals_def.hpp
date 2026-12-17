@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/KnownTerminals.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(KnownTerminals)
 // Forward declare root types
@@ -21,13 +21,13 @@ namespace System {
 class CORDL_TYPE KnownTerminals : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method get_ansi, addr 0x60e9630, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method get_ansi, addr 0x60d089c, size 0x78, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> get_ansi();
 
-  /// @brief Method get_linux, addr 0x60e9540, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method get_linux, addr 0x60d07ac, size 0x78, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> get_linux();
 
-  /// @brief Method get_xterm, addr 0x60e95b8, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method get_xterm, addr 0x60d0824, size 0x78, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> get_xterm();
 
 protected:

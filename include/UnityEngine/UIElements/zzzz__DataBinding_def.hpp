@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/DataBinding.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Properties/zzzz__PropertyPath_def.hpp"
 #include "UnityEngine/UIElements/zzzz__BindingMode_def.hpp"
 #include "UnityEngine/UIElements/zzzz__Binding_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(DataBinding)
 namespace System::Reflection {
 class MethodInfo;
@@ -98,13 +98,13 @@ public:
   /// @brief Convert operator to "::UnityEngine::UIElements::IDataSourceProvider"
   constexpr operator ::UnityEngine::UIElements::IDataSourceProvider*() noexcept;
 
-  /// @brief Method ApplyConverterGroupToSource, addr 0x70c64dc, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method ApplyConverterGroupToSource, addr 0x70ad760, size 0x40, virtual false, abstract: false, final false
   inline void ApplyConverterGroupToSource(::UnityEngine::UIElements::ConverterGroup* group);
 
-  /// @brief Method ApplyConverterGroupToUI, addr 0x70c651c, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method ApplyConverterGroupToUI, addr 0x70ad7a0, size 0x40, virtual false, abstract: false, final false
   inline void ApplyConverterGroupToUI(::UnityEngine::UIElements::ConverterGroup* group);
 
-  /// @brief Method CacheReflectionInfo, addr 0x70c61e4, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method CacheReflectionInfo, addr 0x70ad468, size 0x190, virtual false, abstract: false, final false
   static inline ::System::Reflection::MethodInfo* CacheReflectionInfo();
 
   /// @brief Method GetSetValueErrorString, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -157,28 +157,28 @@ public:
 
   static inline ::System::Reflection::MethodInfo* getStaticF_s_UpdateUIMethodInfo();
 
-  /// @brief Method get_bindingMode, addr 0x70c63b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bindingMode, addr 0x70ad634, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::BindingMode get_bindingMode();
 
   /// [CompilerGenerated]
-  /// @brief Method get_dataSource, addr 0x70c6374, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_dataSource, addr 0x70ad5f8, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* get_dataSource();
 
   /// [CompilerGenerated]
-  /// @brief Method get_dataSourcePath, addr 0x70c6394, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method get_dataSourcePath, addr 0x70ad618, size 0x10, virtual true, abstract: false, final true
   inline ::Unity::Properties::PropertyPath get_dataSourcePath();
 
   /// [CompilerGenerated]
-  /// @brief Method get_dataSourceType, addr 0x70c6384, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_dataSourceType, addr 0x70ad608, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* get_dataSourceType();
 
-  /// @brief Method get_sourceToUiConverters, addr 0x70c63d4, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method get_sourceToUiConverters, addr 0x70ad658, size 0x84, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::ConverterGroup* get_sourceToUiConverters();
 
-  /// @brief Method get_uiToSourceConverters, addr 0x70c6458, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method get_uiToSourceConverters, addr 0x70ad6dc, size 0x84, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::ConverterGroup* get_uiToSourceConverters();
 
-  /// @brief Method get_updateUIMethod, addr 0x70c5dec, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_updateUIMethod, addr 0x70ad070, size 0x60, virtual false, abstract: false, final false
   static inline ::System::Reflection::MethodInfo* get_updateUIMethod();
 
   /// @brief Convert to "::UnityEngine::UIElements::IDataSourceProvider"
@@ -186,19 +186,19 @@ public:
 
   static inline void setStaticF_s_UpdateUIMethodInfo(::System::Reflection::MethodInfo* value);
 
-  /// @brief Method set_bindingMode, addr 0x70c63b8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_bindingMode, addr 0x70ad63c, size 0x1c, virtual false, abstract: false, final false
   inline void set_bindingMode(::UnityEngine::UIElements::BindingMode value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_dataSource, addr 0x70c637c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_dataSource, addr 0x70ad600, size 0x8, virtual false, abstract: false, final false
   inline void set_dataSource(::System::Object* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_dataSourcePath, addr 0x70c63a4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_dataSourcePath, addr 0x70ad628, size 0xc, virtual false, abstract: false, final false
   inline void set_dataSourcePath(::Unity::Properties::PropertyPath value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_dataSourceType, addr 0x70c638c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_dataSourceType, addr 0x70ad610, size 0x8, virtual false, abstract: false, final false
   inline void set_dataSourceType(::System::Type* value);
 
 protected:

@@ -8,7 +8,7 @@ inline ::System::Threading::Tasks::Task_1<TResult>* System::Threading::Tasks::Ta
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Threading::Tasks::TaskExtensions*>(),
                                               { "Unwrap", { ::i2c::class_of<TResult>() }, { ::i2c::type_of<::System::Threading::Tasks::Task_1<::System::Threading::Tasks::Task_1<TResult>*>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResult>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<TResult>*>(nullptr, ___internal_method, task);
 }
 // Ctor Parameters []

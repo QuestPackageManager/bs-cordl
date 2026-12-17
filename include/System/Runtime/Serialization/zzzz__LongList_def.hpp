@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/LongList.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(LongList)
 // Forward declare root types
@@ -37,23 +37,23 @@ public:
   /// @brief Field m_values, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_m_values, put = __cordl_internal_set_m_values)) ::ArrayW<int64_t> m_values;
 
-  /// @brief Method Add, addr 0x5fa8480, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method Add, addr 0x5f8f6ec, size 0x84, virtual false, abstract: false, final false
   inline void Add(int64_t value);
 
-  /// @brief Method EnlargeArray, addr 0x5fa8760, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method EnlargeArray, addr 0x5f8f9cc, size 0x8c, virtual false, abstract: false, final false
   inline void EnlargeArray();
 
-  /// @brief Method MoveNext, addr 0x5fa67fc, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method MoveNext, addr 0x5f8da68, size 0x80, virtual false, abstract: false, final false
   inline bool MoveNext();
 
   static inline ::System::Runtime::Serialization::LongList* New_ctor();
 
   static inline ::System::Runtime::Serialization::LongList* New_ctor(int32_t startingSize);
 
-  /// @brief Method RemoveElement, addr 0x5fa83c8, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method RemoveElement, addr 0x5f8f634, size 0x90, virtual false, abstract: false, final false
   inline bool RemoveElement(int64_t value);
 
-  /// @brief Method StartEnumeration, addr 0x5fa67b0, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method StartEnumeration, addr 0x5f8da1c, size 0xc, virtual false, abstract: false, final false
   inline void StartEnumeration();
 
   constexpr int32_t const& __cordl_internal_get_m_count() const;
@@ -80,16 +80,16 @@ public:
 
   constexpr void __cordl_internal_set_m_values(::ArrayW<int64_t> value);
 
-  /// @brief Method .ctor, addr 0x5fa8478, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f8f6e4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5fa86fc, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f8f968, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(int32_t startingSize);
 
-  /// @brief Method get_Count, addr 0x5fa87ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Count, addr 0x5f8fa58, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Count();
 
-  /// @brief Method get_Current, addr 0x5fa67bc, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method get_Current, addr 0x5f8da28, size 0x34, virtual false, abstract: false, final false
   inline int64_t get_Current();
 
 protected:

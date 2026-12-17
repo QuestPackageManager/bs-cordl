@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Oculus/Platform/Achievements.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Achievements)
 namespace Oculus::Platform::Models {
@@ -34,32 +34,32 @@ namespace Oculus::Platform {
 class CORDL_TYPE Achievements : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method AddCount, addr 0x623a89c, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method AddCount, addr 0x6221b08, size 0x170, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::AchievementUpdate*>* AddCount(::StringW name, uint64_t count);
 
-  /// @brief Method AddFields, addr 0x623aa0c, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method AddFields, addr 0x6221c78, size 0x170, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::AchievementUpdate*>* AddFields(::StringW name, ::StringW fields);
 
-  /// @brief Method GetAllDefinitions, addr 0x623ab7c, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method GetAllDefinitions, addr 0x6221de8, size 0x158, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::AchievementDefinitionList*>* GetAllDefinitions();
 
-  /// @brief Method GetAllProgress, addr 0x623acd4, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method GetAllProgress, addr 0x6221f40, size 0x158, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::AchievementProgressList*>* GetAllProgress();
 
-  /// @brief Method GetDefinitionsByName, addr 0x623ae2c, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method GetDefinitionsByName, addr 0x6222098, size 0x17c, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::AchievementDefinitionList*>* GetDefinitionsByName(::ArrayW<::StringW> names);
 
-  /// @brief Method GetNextAchievementDefinitionListPage, addr 0x623b28c, size 0x1f0, virtual false, abstract: false, final false
+  /// @brief Method GetNextAchievementDefinitionListPage, addr 0x62224f8, size 0x1f0, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::AchievementDefinitionList*>*
   GetNextAchievementDefinitionListPage(::Oculus::Platform::Models::AchievementDefinitionList* list);
 
-  /// @brief Method GetNextAchievementProgressListPage, addr 0x623b47c, size 0x1f0, virtual false, abstract: false, final false
+  /// @brief Method GetNextAchievementProgressListPage, addr 0x62226e8, size 0x1f0, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::AchievementProgressList*>* GetNextAchievementProgressListPage(::Oculus::Platform::Models::AchievementProgressList* list);
 
-  /// @brief Method GetProgressByName, addr 0x623afa8, size 0x17c, virtual false, abstract: false, final false
+  /// @brief Method GetProgressByName, addr 0x6222214, size 0x17c, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::AchievementProgressList*>* GetProgressByName(::ArrayW<::StringW> names);
 
-  /// @brief Method Unlock, addr 0x623b124, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method Unlock, addr 0x6222390, size 0x168, virtual false, abstract: false, final false
   static inline ::Oculus::Platform::Request_1<::Oculus::Platform::Models::AchievementUpdate*>* Unlock(::StringW name);
 
 protected:
@@ -77,7 +77,7 @@ public:
   Achievements(Achievements const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18526 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18524 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Bcpg/Sig/Exportable.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Bcpg/zzzz__SignatureSubpacket_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(Exportable)
 // Forward declare root types
@@ -21,20 +21,20 @@ namespace Org::BouncyCastle::Bcpg::Sig {
 class CORDL_TYPE Exportable : public ::Org::BouncyCastle::Bcpg::SignatureSubpacket {
 public:
   // Declarations
-  /// @brief Method BooleanToByteArray, addr 0x39445a4, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method BooleanToByteArray, addr 0x392edbc, size 0x70, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> BooleanToByteArray(bool val);
 
-  /// @brief Method IsExportable, addr 0x3944664, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method IsExportable, addr 0x392ee7c, size 0x30, virtual false, abstract: false, final false
   inline bool IsExportable();
 
   static inline ::Org::BouncyCastle::Bcpg::Sig::Exportable* New_ctor(bool critical, bool isExportable);
 
   static inline ::Org::BouncyCastle::Bcpg::Sig::Exportable* New_ctor(bool critical, bool isLongLength, ::ArrayW<uint8_t> data);
 
-  /// @brief Method .ctor, addr 0x394462c, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x392ee44, size 0x38, virtual false, abstract: false, final false
   inline void _ctor(bool critical, bool isExportable);
 
-  /// @brief Method .ctor, addr 0x3944614, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x392ee2c, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(bool critical, bool isLongLength, ::ArrayW<uint8_t> data);
 
 protected:

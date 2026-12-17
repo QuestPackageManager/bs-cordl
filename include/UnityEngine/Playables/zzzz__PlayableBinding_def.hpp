@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Playables/PlayableBinding.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 CORDL_MODULE_EXPORT(PlayableBinding)
@@ -50,12 +50,12 @@ namespace UnityEngine::Playables {
 class CORDL_TYPE PlayableBinding_CreateOutputMethod : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method Invoke, addr 0x6f9db54, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x6f84dd8, size 0x14, virtual true, abstract: false, final false
   inline ::UnityEngine::Playables::PlayableOutput Invoke(::UnityEngine::Playables::PlayableGraph graph, ::StringW name);
 
   static inline ::UnityEngine::Playables::PlayableBinding_CreateOutputMethod* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x6f9dae8, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f84d6c, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -73,7 +73,7 @@ public:
   PlayableBinding_CreateOutputMethod(PlayableBinding_CreateOutputMethod const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10278 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10276 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -101,21 +101,21 @@ public:
   __declspec(property(get = get_streamName)) ::StringW streamName;
 
   /// [VisibleToOtherModules]
-  /// @brief Method CreateInternal, addr 0x6f9da5c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method CreateInternal, addr 0x6f84ce0, size 0xc, virtual false, abstract: false, final false
   static inline ::UnityEngine::Playables::PlayableBinding CreateInternal(::StringW name, ::UnityEngine::Object* sourceObject, ::System::Type* sourceType,
                                                                          ::UnityEngine::Playables::PlayableBinding_CreateOutputMethod* createFunction);
 
-  /// @brief Method CreateOutput, addr 0x6f9d9c4, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method CreateOutput, addr 0x6f84c48, size 0x98, virtual false, abstract: false, final false
   inline ::UnityEngine::Playables::PlayableOutput CreateOutput(::UnityEngine::Playables::PlayableGraph graph);
 
   static inline double_t getStaticF_DefaultDuration();
 
   static inline ::ArrayW<::UnityEngine::Playables::PlayableBinding> getStaticF_None();
 
-  /// @brief Method get_sourceObject, addr 0x6f9d9bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_sourceObject, addr 0x6f84c40, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Object> get_sourceObject();
 
-  /// @brief Method get_streamName, addr 0x6f9d9b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_streamName, addr 0x6f84c38, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_streamName();
 
   static inline void setStaticF_DefaultDuration(double_t value);
@@ -133,7 +133,7 @@ public:
                             ::UnityEngine::Playables::PlayableBinding_CreateOutputMethod* m_CreateOutputMethod) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10279 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10277 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x20 };

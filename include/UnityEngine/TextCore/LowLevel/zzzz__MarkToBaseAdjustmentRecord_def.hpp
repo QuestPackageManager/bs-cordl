@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/TextCore/LowLevel/MarkToBaseAdjustmentRecord.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/TextCore/LowLevel/zzzz__GlyphAnchorPoint_def.hpp"
@@ -38,28 +38,28 @@ public:
 
   __declspec(property(get = get_markPositionAdjustment, put = set_markPositionAdjustment)) ::UnityEngine::TextCore::LowLevel::MarkPositionAdjustment markPositionAdjustment;
 
-  /// @brief Method get_baseGlyphAnchorPoint, addr 0x705e1e8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_baseGlyphAnchorPoint, addr 0x704546c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::TextCore::LowLevel::GlyphAnchorPoint get_baseGlyphAnchorPoint();
 
-  /// @brief Method get_baseGlyphID, addr 0x705e1d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_baseGlyphID, addr 0x704545c, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_baseGlyphID();
 
-  /// @brief Method get_markGlyphID, addr 0x705e1f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_markGlyphID, addr 0x704547c, size 0x8, virtual false, abstract: false, final false
   inline uint32_t get_markGlyphID();
 
-  /// @brief Method get_markPositionAdjustment, addr 0x705e208, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_markPositionAdjustment, addr 0x704548c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::TextCore::LowLevel::MarkPositionAdjustment get_markPositionAdjustment();
 
-  /// @brief Method set_baseGlyphAnchorPoint, addr 0x705e1f0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_baseGlyphAnchorPoint, addr 0x7045474, size 0x8, virtual false, abstract: false, final false
   inline void set_baseGlyphAnchorPoint(::UnityEngine::TextCore::LowLevel::GlyphAnchorPoint value);
 
-  /// @brief Method set_baseGlyphID, addr 0x705e1e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_baseGlyphID, addr 0x7045464, size 0x8, virtual false, abstract: false, final false
   inline void set_baseGlyphID(uint32_t value);
 
-  /// @brief Method set_markGlyphID, addr 0x705e200, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_markGlyphID, addr 0x7045484, size 0x8, virtual false, abstract: false, final false
   inline void set_markGlyphID(uint32_t value);
 
-  /// @brief Method set_markPositionAdjustment, addr 0x705e210, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_markPositionAdjustment, addr 0x7045494, size 0x8, virtual false, abstract: false, final false
   inline void set_markPositionAdjustment(::UnityEngine::TextCore::LowLevel::MarkPositionAdjustment value);
 
   // Ctor Parameters []
@@ -73,7 +73,7 @@ public:
                                        ::UnityEngine::TextCore::LowLevel::MarkPositionAdjustment m_MarkPositionAdjustment) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23066 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22982 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };

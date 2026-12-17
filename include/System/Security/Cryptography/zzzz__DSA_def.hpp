@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/DSA.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/zzzz__AsymmetricAlgorithm_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DSA)
 namespace System::Security::Cryptography {
@@ -26,13 +26,13 @@ namespace System::Security::Cryptography {
 class CORDL_TYPE DSA : public ::System::Security::Cryptography::AsymmetricAlgorithm {
 public:
   // Declarations
-  /// @brief Method Create, addr 0x5f4ecc8, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method Create, addr 0x5f35f34, size 0x64, virtual false, abstract: false, final false
   static inline ::System::Security::Cryptography::DSA* Create();
 
   /// @brief Method ExportParameters, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::System::Security::Cryptography::DSAParameters ExportParameters(bool includePrivateParameters);
 
-  /// @brief Method FromXmlString, addr 0x5f4ed2c, size 0x6ac, virtual true, abstract: false, final false
+  /// @brief Method FromXmlString, addr 0x5f35f98, size 0x6ac, virtual true, abstract: false, final false
   inline void FromXmlString(::StringW xmlString);
 
   /// @brief Method ImportParameters, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -40,13 +40,13 @@ public:
 
   static inline ::System::Security::Cryptography::DSA* New_ctor();
 
-  /// @brief Method ToXmlString, addr 0x5f4f3d8, size 0x49c, virtual true, abstract: false, final false
+  /// @brief Method ToXmlString, addr 0x5f36644, size 0x49c, virtual true, abstract: false, final false
   inline ::StringW ToXmlString(bool includePrivateParameters);
 
   /// @brief Method VerifySignature, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline bool VerifySignature(::ArrayW<uint8_t> rgbHash, ::ArrayW<uint8_t> rgbSignature);
 
-  /// @brief Method .ctor, addr 0x5f4ecc4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f35f30, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/FirstPersonFlyingControllerEnableHandler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BGLib/DotnetExtension/CommandLine/zzzz__CommandLineParserResult_def.hpp"
@@ -38,7 +38,7 @@ public:
 
   /// [Inject]
   /// [UsedImplicitly]
-  /// @brief Method InstallDependencies, addr 0x5d71c58, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method InstallDependencies, addr 0x5d59518, size 0xb0, virtual false, abstract: false, final false
   inline void InstallDependencies(::BGLib::DotnetExtension::CommandLine::CommandLineParserResult commandLineParserResult);
 
   static inline ::GlobalNamespace::FirstPersonFlyingControllerEnableHandler* New_ctor();
@@ -55,13 +55,13 @@ public:
 
   constexpr void __cordl_internal_set__flyingController(::UnityW<::GlobalNamespace::FirstPersonFlyingController> value);
 
-  /// @brief Method .ctor, addr 0x5d71d08, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d595c8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_flyingControllerEnabled, addr 0x5d71c24, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_flyingControllerEnabled, addr 0x5d594e4, size 0x18, virtual false, abstract: false, final false
   inline bool get_flyingControllerEnabled();
 
-  /// @brief Method set_flyingControllerEnabled, addr 0x5d71c3c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_flyingControllerEnabled, addr 0x5d594fc, size 0x1c, virtual false, abstract: false, final false
   inline void set_flyingControllerEnabled(bool value);
 
 protected:

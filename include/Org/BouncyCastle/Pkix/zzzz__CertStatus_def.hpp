@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Pkix/CertStatus.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -47,19 +47,19 @@ public:
 
   constexpr void __cordl_internal_set_status(int32_t value);
 
-  /// @brief Method .ctor, addr 0x386c7ec, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3857004, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_RevocationDate, addr 0x386c7cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RevocationDate, addr 0x3856fe4, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Utilities::Date::DateTimeObject* get_RevocationDate();
 
-  /// @brief Method get_Status, addr 0x386c7dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Status, addr 0x3856ff4, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Status();
 
-  /// @brief Method set_RevocationDate, addr 0x386c7d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_RevocationDate, addr 0x3856fec, size 0x8, virtual false, abstract: false, final false
   inline void set_RevocationDate(::Org::BouncyCastle::Utilities::Date::DateTimeObject* value);
 
-  /// @brief Method set_Status, addr 0x386c7e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Status, addr 0x3856ffc, size 0x8, virtual false, abstract: false, final false
   inline void set_Status(int32_t value);
 
 protected:

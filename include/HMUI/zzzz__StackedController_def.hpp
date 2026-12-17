@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "HMUI/StackedController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__ContainerViewController_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(StackedController)
@@ -49,7 +49,7 @@ public:
 
   static inline ::HMUI::StackedController___c__DisplayClass5_0* New_ctor();
 
-  /// @brief Method <PopViewControllers>g__AnimationLayouter|0, addr 0x35a4554, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method <PopViewControllers>g__AnimationLayouter|0, addr 0x358ed6c, size 0x70, virtual false, abstract: false, final false
   inline void _PopViewControllers_g__AnimationLayouter_0(float_t t, ::ArrayW<::HMUI::ViewController*> viewControllers,
                                                          ::System::Collections::Generic::HashSet_1<::UnityW<::HMUI::ViewController>>* removingViewControllers);
 
@@ -59,7 +59,7 @@ public:
 
   constexpr void __cordl_internal_set_numberOfViewControllersToPop(int32_t value);
 
-  /// @brief Method .ctor, addr 0x35a44bc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x358ecd4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -77,7 +77,7 @@ public:
   StackedController___c__DisplayClass5_0(StackedController___c__DisplayClass5_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21786 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21700 };
 
   /// @brief Field numberOfViewControllersToPop, offset: 0x10, size: 0x4, def value: None
   int32_t ___numberOfViewControllersToPop;
@@ -101,31 +101,31 @@ public:
 
   __declspec(property(get = get_topStackedViewController)) ::UnityW<::HMUI::ViewController> topStackedViewController;
 
-  /// @brief Method LayoutViewControllers, addr 0x35a40cc, size 0xf4, virtual true, abstract: false, final false
+  /// @brief Method LayoutViewControllers, addr 0x358e8e4, size 0xf4, virtual true, abstract: false, final false
   inline void LayoutViewControllers(::System::Collections::Generic::List_1<::UnityW<::HMUI::ViewController>>* viewControllers);
 
   static inline ::HMUI::StackedController* New_ctor();
 
-  /// @brief Method PopViewController, addr 0x35a42b4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method PopViewController, addr 0x358eacc, size 0x10, virtual false, abstract: false, final false
   inline void PopViewController(::System::Action* finishedCallback, bool immediately);
 
-  /// @brief Method PopViewControllers, addr 0x35a42c4, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method PopViewControllers, addr 0x358eadc, size 0x1f8, virtual false, abstract: false, final false
   inline void PopViewControllers(int32_t numberOfViewControllersToPop, ::System::Action* finishedCallback, bool immediately);
 
-  /// @brief Method PushViewController, addr 0x35a420c, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method PushViewController, addr 0x358ea24, size 0xa8, virtual false, abstract: false, final false
   inline void PushViewController(::HMUI::ViewController* viewController, ::System::Action* finishedCallback, bool immediately);
 
-  /// @brief Method SetupViewControllerRect, addr 0x35a41c0, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method SetupViewControllerRect, addr 0x358e9d8, size 0x28, virtual false, abstract: false, final false
   static inline void SetupViewControllerRect(::HMUI::ViewController* viewController, int32_t index);
 
   /// [CompilerGenerated]
-  /// @brief Method <PushViewController>g__AnimationLayouter|3_0, addr 0x35a44c4, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method <PushViewController>g__AnimationLayouter|3_0, addr 0x358ecdc, size 0x90, virtual false, abstract: false, final false
   static inline void _PushViewController_g__AnimationLayouter_3_0(float_t t, ::ArrayW<::HMUI::ViewController*> viewControllers);
 
-  /// @brief Method .ctor, addr 0x35a44c0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x358ecd8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_topStackedViewController, addr 0x35a4048, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method get_topStackedViewController, addr 0x358e860, size 0x84, virtual false, abstract: false, final false
   inline ::UnityW<::HMUI::ViewController> get_topStackedViewController();
 
 protected:
@@ -143,7 +143,7 @@ public:
   StackedController(StackedController const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21787 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21701 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

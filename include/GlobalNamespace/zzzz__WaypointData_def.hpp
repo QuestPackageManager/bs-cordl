@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/WaypointData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BeatmapObjectData_def.hpp"
@@ -48,13 +48,13 @@ public:
 
   __declspec(property(get = get_offsetDirection, put = set_offsetDirection)) ::GlobalNamespace::OffsetDirection offsetDirection;
 
-  /// @brief Method GetCopy, addr 0x34fdf7c, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method GetCopy, addr 0x34f1784, size 0x94, virtual true, abstract: false, final false
   inline ::GlobalNamespace::BeatmapDataItem* GetCopy();
 
-  /// @brief Method Mirror, addr 0x34fe04c, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method Mirror, addr 0x34f1854, size 0x20, virtual true, abstract: false, final false
   inline void Mirror(int32_t lineCount);
 
-  /// @brief Method MirrorTransformOffsetDirection, addr 0x34fe06c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method MirrorTransformOffsetDirection, addr 0x34f1874, size 0x24, virtual false, abstract: false, final false
   inline void MirrorTransformOffsetDirection();
 
   static inline ::GlobalNamespace::WaypointData* New_ctor(float_t time, float_t beat, int32_t rotation, int32_t lineIndex, ::GlobalNamespace::NoteLineLayer lineLayer,
@@ -78,31 +78,31 @@ public:
 
   constexpr void __cordl_internal_set__offsetDirection_k__BackingField(::GlobalNamespace::OffsetDirection value);
 
-  /// @brief Method .ctor, addr 0x34fe010, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x34f1818, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor(float_t time, float_t beat, int32_t rotation, int32_t lineIndex, ::GlobalNamespace::NoteLineLayer lineLayer, ::GlobalNamespace::OffsetDirection offsetDirection);
 
   /// [CompilerGenerated]
-  /// @brief Method get_lineIndex, addr 0x34fdf5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lineIndex, addr 0x34f1764, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_lineIndex();
 
   /// [CompilerGenerated]
-  /// @brief Method get_lineLayer, addr 0x34fdf6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lineLayer, addr 0x34f1774, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::NoteLineLayer get_lineLayer();
 
   /// [CompilerGenerated]
-  /// @brief Method get_offsetDirection, addr 0x34fdf4c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_offsetDirection, addr 0x34f1754, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OffsetDirection get_offsetDirection();
 
   /// [CompilerGenerated]
-  /// @brief Method set_lineIndex, addr 0x34fdf64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_lineIndex, addr 0x34f176c, size 0x8, virtual false, abstract: false, final false
   inline void set_lineIndex(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_lineLayer, addr 0x34fdf74, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_lineLayer, addr 0x34f177c, size 0x8, virtual false, abstract: false, final false
   inline void set_lineLayer(::GlobalNamespace::NoteLineLayer value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_offsetDirection, addr 0x34fdf54, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_offsetDirection, addr 0x34f175c, size 0x8, virtual false, abstract: false, final false
   inline void set_offsetDirection(::GlobalNamespace::OffsetDirection value);
 
 protected:
@@ -120,7 +120,7 @@ public:
   WaypointData(WaypointData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21992 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21908 };
 
   /// [CompilerGenerated]
   /// @brief Field <offsetDirection>k__BackingField, offset: 0x30, size: 0x4, def value: None

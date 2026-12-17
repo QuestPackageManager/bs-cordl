@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerLobbyConnectionController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__ConnectionFailedReason_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(MultiplayerLobbyConnectionController)
@@ -242,39 +242,39 @@ public:
 
   __declspec(property(get = get_connectionType, put = set_connectionType)) ::GlobalNamespace::MultiplayerLobbyConnectionController_LobbyConnectionType connectionType;
 
-  /// @brief Method ClearCurrentConnection, addr 0x5e377b0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ClearCurrentConnection, addr 0x5e1e920, size 0x8, virtual false, abstract: false, final false
   inline void ClearCurrentConnection();
 
-  /// @brief Method ConnectToMatchmaking, addr 0x5e37428, size 0x2dc, virtual false, abstract: false, final false
+  /// @brief Method ConnectToMatchmaking, addr 0x5e1e598, size 0x2dc, virtual false, abstract: false, final false
   inline void ConnectToMatchmaking(::GlobalNamespace::BeatmapDifficultyMask beatmapDifficultyMask, ::GlobalNamespace::SongPackMask songPackMask, bool allowSongSelection);
 
-  /// @brief Method ConnectToParty, addr 0x5e36af4, size 0x2b4, virtual false, abstract: false, final false
+  /// @brief Method ConnectToParty, addr 0x5e1dc64, size 0x2b4, virtual false, abstract: false, final false
   inline void ConnectToParty(::StringW serverCode);
 
-  /// @brief Method ConnectToServer, addr 0x5e37140, size 0x2e8, virtual false, abstract: false, final false
+  /// @brief Method ConnectToServer, addr 0x5e1e2b0, size 0x2e8, virtual false, abstract: false, final false
   inline void ConnectToServer(::GlobalNamespace::INetworkPlayer* server, ::StringW password);
 
-  /// @brief Method CreateOrConnectToDestinationParty, addr 0x5e36da8, size 0x398, virtual false, abstract: false, final false
+  /// @brief Method CreateOrConnectToDestinationParty, addr 0x5e1df18, size 0x398, virtual false, abstract: false, final false
   inline void CreateOrConnectToDestinationParty(::GlobalNamespace::SelectMultiplayerLobbyDestination* lobbyDestination);
 
-  /// @brief Method CreateParty, addr 0x5e362e8, size 0x408, virtual false, abstract: false, final false
+  /// @brief Method CreateParty, addr 0x5e1d458, size 0x408, virtual false, abstract: false, final false
   inline void CreateParty(::GlobalNamespace::CreateServerFormData data);
 
-  /// @brief Method HandleMultiplayerSessionManagerConnected, addr 0x5e377b8, size 0x280, virtual false, abstract: false, final false
+  /// @brief Method HandleMultiplayerSessionManagerConnected, addr 0x5e1e928, size 0x280, virtual false, abstract: false, final false
   inline void HandleMultiplayerSessionManagerConnected();
 
-  /// @brief Method HandleMultiplayerSessionManagerConnectionFailed, addr 0x5e36858, size 0x29c, virtual false, abstract: false, final false
+  /// @brief Method HandleMultiplayerSessionManagerConnectionFailed, addr 0x5e1d9c8, size 0x29c, virtual false, abstract: false, final false
   inline void HandleMultiplayerSessionManagerConnectionFailed(::GlobalNamespace::ConnectionFailedReason reason);
 
-  /// @brief Method HandleMultiplayerSessionManagerConnectionFailedWithRetry, addr 0x5e37a38, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method HandleMultiplayerSessionManagerConnectionFailedWithRetry, addr 0x5e1eba8, size 0x84, virtual false, abstract: false, final false
   inline void HandleMultiplayerSessionManagerConnectionFailedWithRetry(::GlobalNamespace::ConnectionFailedReason reason);
 
-  /// @brief Method LeaveLobby, addr 0x5e37704, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method LeaveLobby, addr 0x5e1e874, size 0xac, virtual false, abstract: false, final false
   inline void LeaveLobby();
 
   static inline ::GlobalNamespace::MultiplayerLobbyConnectionController* New_ctor();
 
-  /// @brief Method TryCreatePartyConnection, addr 0x5e366f0, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method TryCreatePartyConnection, addr 0x5e1d860, size 0x168, virtual false, abstract: false, final false
   inline bool TryCreatePartyConnection(::GlobalNamespace::UnifiedNetworkPlayerModel_JoinMatchmakingPartyConfig* config);
 
   constexpr ::GlobalNamespace::ConnectionFailedReason const& __cordl_internal_get__connectionFailedReason_k__BackingField() const;
@@ -333,47 +333,47 @@ public:
 
   constexpr void __cordl_internal_set_connectionSuccessEvent(::System::Action* value);
 
-  /// @brief Method .ctor, addr 0x5e37abc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e1ec2c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_connectionFailedEvent, addr 0x5e36138, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_connectionFailedEvent, addr 0x5e1d2a8, size 0xc0, virtual false, abstract: false, final false
   inline void add_connectionFailedEvent(::System::Action_2<::GlobalNamespace::MultiplayerLobbyConnectionController_LobbyConnectionType, ::GlobalNamespace::ConnectionFailedReason>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_connectionSuccessEvent, addr 0x5e35fe0, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_connectionSuccessEvent, addr 0x5e1d150, size 0xac, virtual false, abstract: false, final false
   inline void add_connectionSuccessEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method get_connectionFailedReason, addr 0x5e362d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_connectionFailedReason, addr 0x5e1d448, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::ConnectionFailedReason get_connectionFailedReason();
 
   /// [CompilerGenerated]
-  /// @brief Method get_connectionState, addr 0x5e362b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_connectionState, addr 0x5e1d428, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::MultiplayerLobbyConnectionController_LobbyConnectionState get_connectionState();
 
   /// [CompilerGenerated]
-  /// @brief Method get_connectionType, addr 0x5e362c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_connectionType, addr 0x5e1d438, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::MultiplayerLobbyConnectionController_LobbyConnectionType get_connectionType();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_connectionFailedEvent, addr 0x5e361f8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_connectionFailedEvent, addr 0x5e1d368, size 0xc0, virtual false, abstract: false, final false
   inline void remove_connectionFailedEvent(::System::Action_2<::GlobalNamespace::MultiplayerLobbyConnectionController_LobbyConnectionType, ::GlobalNamespace::ConnectionFailedReason>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_connectionSuccessEvent, addr 0x5e3608c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_connectionSuccessEvent, addr 0x5e1d1fc, size 0xac, virtual false, abstract: false, final false
   inline void remove_connectionSuccessEvent(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_connectionFailedReason, addr 0x5e362e0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_connectionFailedReason, addr 0x5e1d450, size 0x8, virtual false, abstract: false, final false
   inline void set_connectionFailedReason(::GlobalNamespace::ConnectionFailedReason value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_connectionState, addr 0x5e362c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_connectionState, addr 0x5e1d430, size 0x8, virtual false, abstract: false, final false
   inline void set_connectionState(::GlobalNamespace::MultiplayerLobbyConnectionController_LobbyConnectionState value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_connectionType, addr 0x5e362d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_connectionType, addr 0x5e1d440, size 0x8, virtual false, abstract: false, final false
   inline void set_connectionType(::GlobalNamespace::MultiplayerLobbyConnectionController_LobbyConnectionType value);
 
 protected:

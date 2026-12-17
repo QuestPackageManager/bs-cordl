@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OptionalArgument_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__RequiredArgument_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(OptionalArgument_1)
 // Forward declare root types
 namespace GlobalNamespace {
@@ -60,7 +60,7 @@ public:
   OptionalArgument_1(OptionalArgument_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19756 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19754 };
 
   /// @brief Field _defaultValue, offset: 0x48, size: 0x8, def value: None
   T ____defaultValue;

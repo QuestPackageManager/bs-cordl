@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Text/RegularExpressions/RegexFC.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(RegexFC)
 namespace System::Globalization {
 class CultureInfo;
@@ -37,10 +37,10 @@ public:
   /// @brief Field _nullable, offset 0x18, size 0x1
   __declspec(property(get = __cordl_internal_get__nullable, put = __cordl_internal_set__nullable)) bool _nullable;
 
-  /// @brief Method AddFC, addr 0x67f0520, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method AddFC, addr 0x67d7798, size 0x9c, virtual false, abstract: false, final false
   inline bool AddFC(::System::Text::RegularExpressions::RegexFC* fc, bool concatenate);
 
-  /// @brief Method GetFirstChars, addr 0x67ef77c, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method GetFirstChars, addr 0x67d69f4, size 0x38, virtual false, abstract: false, final false
   inline ::StringW GetFirstChars(::System::Globalization::CultureInfo* culture);
 
   static inline ::System::Text::RegularExpressions::RegexFC* New_ctor(char16_t ch, bool _cordl_not, bool nullable, bool caseInsensitive);
@@ -67,21 +67,21 @@ public:
 
   constexpr void __cordl_internal_set__nullable(bool value);
 
-  /// @brief Method .ctor, addr 0x67f05bc, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67d7834, size 0xf0, virtual false, abstract: false, final false
   inline void _ctor(char16_t ch, bool _cordl_not, bool nullable, bool caseInsensitive);
 
-  /// @brief Method .ctor, addr 0x67f06ac, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67d7924, size 0x90, virtual false, abstract: false, final false
   inline void _ctor(::StringW charClass, bool nullable, bool caseInsensitive);
 
-  /// @brief Method .ctor, addr 0x67f04b0, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67d7728, size 0x70, virtual false, abstract: false, final false
   inline void _ctor(bool nullable);
 
   /// [CompilerGenerated]
-  /// @brief Method get_CaseInsensitive, addr 0x67f073c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CaseInsensitive, addr 0x67d79b4, size 0x8, virtual false, abstract: false, final false
   inline bool get_CaseInsensitive();
 
   /// [CompilerGenerated]
-  /// @brief Method set_CaseInsensitive, addr 0x67f0744, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_CaseInsensitive, addr 0x67d79bc, size 0x8, virtual false, abstract: false, final false
   inline void set_CaseInsensitive(bool value);
 
 protected:
@@ -99,7 +99,7 @@ public:
   RegexFC(RegexFC const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12056 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12054 };
 
   /// @brief Field _cc, offset: 0x10, size: 0x8, def value: None
   ::System::Text::RegularExpressions::RegexCharClass* ____cc;

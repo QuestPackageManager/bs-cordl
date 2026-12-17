@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SpawnRotationChevron.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__LightWithIdMonoBehaviour_def.hpp"
 #include "GlobalNamespace/zzzz__TubeBloomPrePassLight_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
 #include "Zenject/zzzz__MonoMemoryPool_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(SpawnRotationChevron)
 namespace GlobalNamespace {
@@ -37,7 +37,7 @@ public:
   // Declarations
   static inline ::GlobalNamespace::SpawnRotationChevron_Pool* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5dfeb28, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5de5c98, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -81,15 +81,15 @@ public:
   /// @brief Field _lights, offset 0x40, size 0x8
   __declspec(property(get = __cordl_internal_get__lights, put = __cordl_internal_set__lights)) ::ArrayW<::UnityW<::GlobalNamespace::TubeBloomPrePassLight>> _lights;
 
-  /// @brief Method ColorWasSet, addr 0x5dfea94, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method ColorWasSet, addr 0x5de5c04, size 0xc, virtual true, abstract: false, final false
   inline void ColorWasSet(::UnityEngine::Color color);
 
   static inline ::GlobalNamespace::SpawnRotationChevron* New_ctor();
 
-  /// @brief Method SetLightAmount, addr 0x5dfeb0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetLightAmount, addr 0x5de5c7c, size 0x8, virtual false, abstract: false, final false
   inline void SetLightAmount(float_t amount);
 
-  /// @brief Method UpdateLights, addr 0x5dfeaa0, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method UpdateLights, addr 0x5de5c10, size 0x6c, virtual false, abstract: false, final false
   inline void UpdateLights();
 
   constexpr ::UnityEngine::Color const& __cordl_internal_get__color() const;
@@ -110,7 +110,7 @@ public:
 
   constexpr void __cordl_internal_set__lights(::ArrayW<::UnityW<::GlobalNamespace::TubeBloomPrePassLight>> value);
 
-  /// @brief Method .ctor, addr 0x5dfeb14, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5de5c84, size 0x14, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

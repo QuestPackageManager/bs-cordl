@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/UserInterface/PanelRaycaster.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__OVRRaycaster_def.hpp"
@@ -25,24 +25,24 @@ public:
   // Declarations
   __declspec(property(get = get_IsValid)) bool IsValid;
 
-  /// @brief Method IsFocussed, addr 0x5eab274, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method IsFocussed, addr 0x5e924e0, size 0x8, virtual true, abstract: false, final false
   inline bool IsFocussed();
 
   static inline ::Meta::XR::ImmersiveDebugger::UserInterface::PanelRaycaster* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5eab2d4, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5e92540, size 0x58, virtual true, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5eab27c, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5e924e8, size 0x58, virtual true, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnPointerEnter, addr 0x5eab270, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method OnPointerEnter, addr 0x5e924dc, size 0x4, virtual true, abstract: false, final false
   inline void OnPointerEnter(::UnityEngine::EventSystems::PointerEventData* e);
 
-  /// @brief Method .ctor, addr 0x5eab32c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e92598, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_IsValid, addr 0x5eaa460, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method get_IsValid, addr 0x5e916cc, size 0x7c, virtual false, abstract: false, final false
   inline bool get_IsValid();
 
 protected:
@@ -60,7 +60,7 @@ public:
   PanelRaycaster(PanelRaycaster const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18956 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18954 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

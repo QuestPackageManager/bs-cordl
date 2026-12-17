@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Properties/CreatePropertyAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Scripting/zzzz__RequiredMemberAttribute_def.hpp"
@@ -33,15 +33,15 @@ public:
 
   constexpr void __cordl_internal_set__ReadOnly_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x7047e80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x702f104, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_ReadOnly, addr 0x7047e70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ReadOnly, addr 0x702f0f4, size 0x8, virtual false, abstract: false, final false
   inline bool get_ReadOnly();
 
   /// [CompilerGenerated]
-  /// @brief Method set_ReadOnly, addr 0x7047e78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_ReadOnly, addr 0x702f0fc, size 0x8, virtual false, abstract: false, final false
   inline void set_ReadOnly(bool value);
 
 protected:
@@ -59,7 +59,7 @@ public:
   CreatePropertyAttribute(CreatePropertyAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20756 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20754 };
 
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]
   /// [CompilerGenerated]

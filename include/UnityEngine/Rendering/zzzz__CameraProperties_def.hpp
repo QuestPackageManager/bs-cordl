@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/CameraProperties.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__CoreCameraValues_def.hpp"
@@ -69,7 +69,7 @@ public:
   constexpr CameraProperties__layerCullDistances_e__FixedBuffer(float_t FixedElementField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10405 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10403 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x80 };
@@ -107,7 +107,7 @@ public:
   constexpr CameraProperties__m_CameraCullPlanes_e__FixedBuffer(uint8_t FixedElementField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10406 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10404 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x60 };
@@ -145,7 +145,7 @@ public:
   constexpr CameraProperties__m_ShadowCullPlanes_e__FixedBuffer(uint8_t FixedElementField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10407 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10405 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x60 };
@@ -184,19 +184,19 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::Rendering::CameraProperties>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::Rendering::CameraProperties>*();
 
-  /// @brief Method Equals, addr 0x6fbb024, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6fa22a8, size 0xbc, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x6fba880, size 0x7a4, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6fa1b04, size 0x7a4, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::Rendering::CameraProperties other);
 
-  /// @brief Method GetCameraCullingPlane, addr 0x6fba7b4, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method GetCameraCullingPlane, addr 0x6fa1a38, size 0xcc, virtual false, abstract: false, final false
   inline ::UnityEngine::Plane GetCameraCullingPlane(int32_t index);
 
-  /// @brief Method GetHashCode, addr 0x6fbb0e0, size 0x618, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6fa2364, size 0x618, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetShadowCullingPlane, addr 0x6fba6e8, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method GetShadowCullingPlane, addr 0x6fa196c, size 0xcc, virtual false, abstract: false, final false
   inline ::UnityEngine::Plane GetShadowCullingPlane(int32_t index);
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::Rendering::CameraProperties>"
@@ -239,7 +239,7 @@ public:
                              bool useInteractiveLightBakingData) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10408 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10406 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x3e4 };

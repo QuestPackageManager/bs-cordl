@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/X509Certificates/X509CertificateImpl.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(X509CertificateImpl)
 namespace System::Security::Cryptography {
@@ -70,22 +70,22 @@ public:
   /// @brief Method CopyWithPrivateKey, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::System::Security::Cryptography::X509Certificates::X509CertificateImpl* CopyWithPrivateKey(::System::Security::Cryptography::RSA* privateKey);
 
-  /// @brief Method Dispose, addr 0x5f66160, size 0x74, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x5f4d3cc, size 0x74, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x5f678a0, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x5f4eb0c, size 0x4, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method Equals, addr 0x5f6772c, size 0x174, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x5f4e998, size 0x174, virtual true, abstract: false, final true
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Finalize, addr 0x5f678a4, size 0x54, virtual true, abstract: false, final false
+  /// @brief Method Finalize, addr 0x5f4eb10, size 0x54, virtual true, abstract: false, final false
   inline void Finalize();
 
   /// @brief Method GetDSAPrivateKey, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline ::System::Security::Cryptography::DSA* GetDSAPrivateKey();
 
-  /// @brief Method GetHashCode, addr 0x5f676b4, size 0x78, virtual true, abstract: false, final true
+  /// @brief Method GetHashCode, addr 0x5f4e920, size 0x78, virtual true, abstract: false, final true
   inline int32_t GetHashCode();
 
   /// @brief Method GetRSAPrivateKey, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -93,10 +93,10 @@ public:
 
   static inline ::System::Security::Cryptography::X509Certificates::X509CertificateImpl* New_ctor();
 
-  /// @brief Method ThrowIfContextInvalid, addr 0x5f675f4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method ThrowIfContextInvalid, addr 0x5f4e860, size 0x3c, virtual false, abstract: false, final false
   inline void ThrowIfContextInvalid();
 
-  /// @brief Method .ctor, addr 0x5f678f8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f4eb64, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Method get_HasPrivateKey, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false

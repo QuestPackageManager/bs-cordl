@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/XRSystemStateEventsDebugger.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(XRSystemStateEventsDebugger)
 namespace GlobalNamespace {
 class IVerboseLogger;
@@ -49,13 +49,13 @@ public:
   /// @brief Convert operator to "::Zenject::IInitializable"
   constexpr operator ::Zenject::IInitializable*() noexcept;
 
-  /// @brief Method Dispose, addr 0x5ca99cc, size 0xf8, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x5c915ec, size 0xf8, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method HandleSystemStateChange, addr 0x5ca9ac4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method HandleSystemStateChange, addr 0x5c916e4, size 0x4, virtual false, abstract: false, final false
   inline void HandleSystemStateChange(::GlobalNamespace::XRSystemEventType eventType);
 
-  /// @brief Method Initialize, addr 0x5ca9864, size 0x168, virtual true, abstract: false, final true
+  /// @brief Method Initialize, addr 0x5c91484, size 0x168, virtual true, abstract: false, final true
   inline void Initialize();
 
   static inline ::GlobalNamespace::XRSystemStateEventsDebugger* New_ctor();
@@ -66,10 +66,10 @@ public:
 
   constexpr void __cordl_internal_set__xrSystemState(::GlobalNamespace::IXRSystemState* value);
 
-  /// @brief Method .ctor, addr 0x5ca9ac8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5c916e8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_loggerPrefix, addr 0x5ca9820, size 0x44, virtual true, abstract: false, final true
+  /// @brief Method get_loggerPrefix, addr 0x5c91440, size 0x44, virtual true, abstract: false, final true
   inline ::StringW get_loggerPrefix();
 
   /// @brief Convert to "::GlobalNamespace::IVerboseLogger"
@@ -96,7 +96,7 @@ public:
   XRSystemStateEventsDebugger(XRSystemStateEventsDebugger const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22238 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22154 };
 
   /// [Inject]
   /// @brief Field _xrSystemState, offset: 0x10, size: 0x8, def value: None

@@ -7,7 +7,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(void*, void*, int64_t)>(&::Unity::Collections::LowLevel::Unsafe::UnsafeUtilityExtensions::MemSwap)> {
   constexpr static std::size_t size = 0x118;
-  constexpr static std::size_t addrs = 0x6936760;
+  constexpr static std::size_t addrs = 0x691d9d8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::UnsafeUtilityExtensions*>(),
@@ -20,7 +20,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(uint8_t*, uint8_t*, int64_t)>(&::Unity::Collections::LowLevel::Unsafe::UnsafeUtilityExtensions::CheckMemSwapOverlap)> {
   constexpr static std::size_t size = 0x68;
-  constexpr static std::size_t addrs = 0x6936878;
+  constexpr static std::size_t addrs = 0x691daf0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -34,7 +34,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(int32_t, int32_t)>(&::Unity::Collections::LowLevel::Unsafe::UnsafeUtilityExtensions::CheckIndexRange)> {
   constexpr static std::size_t size = 0xcc;
-  constexpr static std::size_t addrs = 0x69368e0;
+  constexpr static std::size_t addrs = 0x691db58;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::UnsafeUtilityExtensions*>(),
@@ -53,7 +53,7 @@ inline T Unity::Collections::LowLevel::Unsafe::UnsafeUtilityExtensions::ReadArra
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::UnsafeUtilityExtensions*>(),
                                               { "ReadArrayElementBoundsChecked", { ::i2c::class_of<T>() }, { ::i2c::type_of<void*>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<T>(nullptr, ___internal_method, source, index, capacity);
 }
 template <typename T>
@@ -63,7 +63,7 @@ inline void Unity::Collections::LowLevel::Unsafe::UnsafeUtilityExtensions::Write
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::UnsafeUtilityExtensions*>(),
                           { "WriteArrayElementBoundsChecked", { ::i2c::class_of<T>() }, { ::i2c::type_of<void*>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<T>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, destination, index, value, capacity);
 }
 template <typename T>
@@ -71,7 +71,7 @@ template <typename T>
 inline void* Unity::Collections::LowLevel::Unsafe::UnsafeUtilityExtensions::AddressOf(/* [IsReadOnly] */ ::by_ref<T const> value) {
   static auto* ___internal_method_base = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::UnsafeUtilityExtensions*>(),
                                                                                               { "AddressOf", { ::i2c::class_of<T>() }, { ::i2c::type_of<::by_ref<T const>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void*>(nullptr, ___internal_method, value);
 }
 template <typename T>
@@ -79,7 +79,7 @@ template <typename T>
 inline ::by_ref<T> Unity::Collections::LowLevel::Unsafe::UnsafeUtilityExtensions::AsRef(/* [IsReadOnly] */ ::by_ref<T const> value) {
   static auto* ___internal_method_base = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Unity::Collections::LowLevel::Unsafe::UnsafeUtilityExtensions*>(),
                                                                                               { "AsRef", { ::i2c::class_of<T>() }, { ::i2c::type_of<::by_ref<T const>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<::by_ref<T>>(nullptr, ___internal_method, value);
 }
 inline void Unity::Collections::LowLevel::Unsafe::UnsafeUtilityExtensions::CheckMemSwapOverlap(uint8_t* dst, uint8_t* src, int64_t size) {

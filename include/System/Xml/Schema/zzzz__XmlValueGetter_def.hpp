@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/Schema/XmlValueGetter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
@@ -25,12 +25,12 @@ namespace System::Xml::Schema {
 class CORDL_TYPE XmlValueGetter : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method Invoke, addr 0x66a1d30, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x6688fa8, size 0x14, virtual true, abstract: false, final false
   inline ::System::Object* Invoke();
 
   static inline ::System::Xml::Schema::XmlValueGetter* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x66a1cc8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6688f40, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -48,7 +48,7 @@ public:
   XmlValueGetter(XmlValueGetter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11796 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11794 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

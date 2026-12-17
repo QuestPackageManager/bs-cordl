@@ -7,7 +7,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Mono::Net::Security::BufferOffsetSize2::*)(int32_t)>(&::Mono::Net::Security::BufferOffsetSize2::_ctor)> {
   constexpr static std::size_t size = 0x74;
-  constexpr static std::size_t addrs = 0x642f92c;
+  constexpr static std::size_t addrs = 0x6416ba4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -20,7 +20,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Mono::Net::Security::BufferOffsetSize2::*)()>(&::Mono::Net::Security::BufferOffsetSize2::Reset)> {
   constexpr static std::size_t size = 0x60;
-  constexpr static std::size_t addrs = 0x642f9a0;
+  constexpr static std::size_t addrs = 0x6416c18;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::Mono::Net::Security::BufferOffsetSize2*>(), { "Reset", {}, {} })));
@@ -32,7 +32,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Mono::Net::Security::BufferOffsetSize2::*)(int32_t)>(&::Mono::Net::Security::BufferOffsetSize2::MakeRoom)> {
   constexpr static std::size_t size = 0xc0;
-  constexpr static std::size_t addrs = 0x642fa00;
+  constexpr static std::size_t addrs = 0x6416c78;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -46,7 +46,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::Mono::Net::Security::BufferOffsetSize2::*)(::ArrayW<uint8_t>, int32_t, int32_t)>(
     &::Mono::Net::Security::BufferOffsetSize2::AppendData)> {
   constexpr static std::size_t size = 0x60;
-  constexpr static std::size_t addrs = 0x642fac0;
+  constexpr static std::size_t addrs = 0x6416d38;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

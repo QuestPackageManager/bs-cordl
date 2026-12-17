@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/GraphicsBuffer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__IntPtr_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(GraphicsBuffer)
@@ -138,7 +138,7 @@ public:
   static ::UnityEngine::GraphicsBuffer_Target const Vertex;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9752 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9750 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -194,7 +194,7 @@ public:
   static ::UnityEngine::GraphicsBuffer_UsageFlags const None;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9753 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9751 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -222,11 +222,11 @@ public:
   __declspec(property(put = set_instanceCount)) uint32_t instanceCount;
 
   /// [CompilerGenerated]
-  /// @brief Method set_indexCountPerInstance, addr 0x6f36c14, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_indexCountPerInstance, addr 0x6f1de8c, size 0x8, virtual false, abstract: false, final false
   inline void set_indexCountPerInstance(uint32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_instanceCount, addr 0x6f36c1c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_instanceCount, addr 0x6f1de94, size 0x8, virtual false, abstract: false, final false
   inline void set_instanceCount(uint32_t value);
 
   // Ctor Parameters []
@@ -241,7 +241,7 @@ public:
                                                    uint32_t _baseVertexIndex_k__BackingField, uint32_t _startInstance_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9754 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9752 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x14 };
@@ -294,10 +294,10 @@ namespace UnityEngine {
 class CORDL_TYPE GraphicsBuffer_BindingsMarshaller : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method ConvertToManaged, addr 0x6f36c24, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method ConvertToManaged, addr 0x6f1de9c, size 0x50, virtual false, abstract: false, final false
   static inline ::UnityEngine::GraphicsBuffer* ConvertToManaged(::System::IntPtr ptr);
 
-  /// @brief Method ConvertToNative, addr 0x6f36c74, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method ConvertToNative, addr 0x6f1deec, size 0x14, virtual false, abstract: false, final false
   static inline ::System::IntPtr ConvertToNative(::UnityEngine::GraphicsBuffer* graphicsBuffer);
 
 protected:
@@ -315,7 +315,7 @@ public:
   GraphicsBuffer_BindingsMarshaller(GraphicsBuffer_BindingsMarshaller const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9755 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9753 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -357,84 +357,84 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method BeginBufferWrite, addr 0x6f36920, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method BeginBufferWrite, addr 0x6f1db98, size 0x68, virtual false, abstract: false, final false
   inline void* BeginBufferWrite(int32_t offset, int32_t size);
 
-  /// @brief Method BeginBufferWrite_Injected, addr 0x6f36988, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method BeginBufferWrite_Injected, addr 0x6f1dc00, size 0x54, virtual false, abstract: false, final false
   static inline void* BeginBufferWrite_Injected(::System::IntPtr _unity_self, int32_t offset, int32_t size);
 
   /// [FreeFunction("GraphicsBuffer_Bindings::DestroyBuffer")]
-  /// @brief Method DestroyBuffer, addr 0x6f35908, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method DestroyBuffer, addr 0x6f1cb80, size 0x48, virtual false, abstract: false, final false
   static inline void DestroyBuffer(::UnityEngine::GraphicsBuffer* buf);
 
-  /// @brief Method DestroyBuffer_Injected, addr 0x6f359c4, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method DestroyBuffer_Injected, addr 0x6f1cc3c, size 0x3c, virtual false, abstract: false, final false
   static inline void DestroyBuffer_Injected(::System::IntPtr buf);
 
-  /// @brief Method Dispose, addr 0x6f358a0, size 0x68, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6f1cb18, size 0x68, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x6f357d0, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x6f1ca48, size 0xd0, virtual false, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method EndBufferWrite, addr 0x6f369dc, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method EndBufferWrite, addr 0x6f1dc54, size 0x58, virtual false, abstract: false, final false
   inline void EndBufferWrite(int32_t bytesWritten);
 
-  /// @brief Method EndBufferWrite_Injected, addr 0x6f36a34, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method EndBufferWrite_Injected, addr 0x6f1dcac, size 0x44, virtual false, abstract: false, final false
   static inline void EndBufferWrite_Injected(::System::IntPtr _unity_self, int32_t bytesWritten);
 
-  /// @brief Method Finalize, addr 0x6f35788, size 0x48, virtual true, abstract: false, final false
+  /// @brief Method Finalize, addr 0x6f1ca00, size 0x48, virtual true, abstract: false, final false
   inline void Finalize();
 
-  /// @brief Method GetData, addr 0x6f365f0, size 0x234, virtual false, abstract: false, final false
+  /// @brief Method GetData, addr 0x6f1d868, size 0x234, virtual false, abstract: false, final false
   inline void GetData(::System::Array* data, int32_t managedBufferStartIndex, int32_t computeBufferStartIndex, int32_t count);
 
   /// [FreeFunction(Name = "GraphicsBuffer_Bindings::GetUsageFlags", HasExplicitThis = true)]
-  /// @brief Method GetUsageFlags, addr 0x6f35f34, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method GetUsageFlags, addr 0x6f1d1ac, size 0x50, virtual false, abstract: false, final false
   inline ::UnityEngine::GraphicsBuffer_UsageFlags GetUsageFlags();
 
-  /// @brief Method GetUsageFlags_Injected, addr 0x6f35f84, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method GetUsageFlags_Injected, addr 0x6f1d1fc, size 0x3c, virtual false, abstract: false, final false
   static inline ::UnityEngine::GraphicsBuffer_UsageFlags GetUsageFlags_Injected(::System::IntPtr _unity_self);
 
   /// [FreeFunction("GraphicsBuffer_Bindings::InitBuffer")]
-  /// @brief Method InitBuffer, addr 0x6f35968, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method InitBuffer, addr 0x6f1cbe0, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::IntPtr InitBuffer(::UnityEngine::GraphicsBuffer_Target target, ::UnityEngine::GraphicsBuffer_UsageFlags usageFlags, int32_t count, int32_t stride);
 
   /// [FreeFunction(Name = "GraphicsBuffer_Bindings::InternalGetData", HasExplicitThis = true, ThrowsException = true)]
-  /// @brief Method InternalGetData, addr 0x6f36824, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method InternalGetData, addr 0x6f1da9c, size 0x88, virtual false, abstract: false, final false
   inline void InternalGetData(::System::Array* data, int32_t managedBufferStartIndex, int32_t computeBufferStartIndex, int32_t count, int32_t elemSize);
 
-  /// @brief Method InternalGetData_Injected, addr 0x6f368ac, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method InternalGetData_Injected, addr 0x6f1db24, size 0x74, virtual false, abstract: false, final false
   static inline void InternalGetData_Injected(::System::IntPtr _unity_self, ::System::Array* data, int32_t managedBufferStartIndex, int32_t computeBufferStartIndex, int32_t count, int32_t elemSize);
 
-  /// @brief Method InternalInitialization, addr 0x6f35a1c, size 0x324, virtual false, abstract: false, final false
+  /// @brief Method InternalInitialization, addr 0x6f1cc94, size 0x324, virtual false, abstract: false, final false
   inline void InternalInitialization(::UnityEngine::GraphicsBuffer_Target target, ::UnityEngine::GraphicsBuffer_UsageFlags usageFlags, int32_t count, int32_t stride);
 
   /// [FreeFunction(Name = "GraphicsBuffer_Bindings::InternalSetData", HasExplicitThis = true, ThrowsException = true)]
-  /// @brief Method InternalSetData, addr 0x6f361c4, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method InternalSetData, addr 0x6f1d43c, size 0x88, virtual false, abstract: false, final false
   inline void InternalSetData(::System::Array* data, int32_t managedBufferStartIndex, int32_t graphicsBufferStartIndex, int32_t count, int32_t elemSize);
 
-  /// @brief Method InternalSetData_Injected, addr 0x6f3657c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method InternalSetData_Injected, addr 0x6f1d7f4, size 0x74, virtual false, abstract: false, final false
   static inline void InternalSetData_Injected(::System::IntPtr _unity_self, ::System::Array* data, int32_t managedBufferStartIndex, int32_t graphicsBufferStartIndex, int32_t count, int32_t elemSize);
 
   /// [FreeFunction(Name = "GraphicsBuffer_Bindings::InternalSetNativeData", HasExplicitThis = true, ThrowsException = true)]
-  /// @brief Method InternalSetNativeData, addr 0x6f36480, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method InternalSetNativeData, addr 0x6f1d6f8, size 0x88, virtual false, abstract: false, final false
   inline void InternalSetNativeData(::System::IntPtr data, int32_t nativeBufferStartIndex, int32_t graphicsBufferStartIndex, int32_t count, int32_t elemSize);
 
-  /// @brief Method InternalSetNativeData_Injected, addr 0x6f36508, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method InternalSetNativeData_Injected, addr 0x6f1d780, size 0x74, virtual false, abstract: false, final false
   static inline void InternalSetNativeData_Injected(::System::IntPtr _unity_self, ::System::IntPtr data, int32_t nativeBufferStartIndex, int32_t graphicsBufferStartIndex, int32_t count,
                                                     int32_t elemSize);
 
-  /// @brief Method IsValid, addr 0x6f35dcc, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method IsValid, addr 0x6f1d044, size 0x50, virtual false, abstract: false, final false
   inline bool IsValid();
 
   /// [FreeFunction("GraphicsBuffer_Bindings::IsValidBuffer")]
-  /// @brief Method IsValidBuffer, addr 0x6f35d48, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method IsValidBuffer, addr 0x6f1cfc0, size 0x48, virtual false, abstract: false, final false
   static inline bool IsValidBuffer(::UnityEngine::GraphicsBuffer* buf);
 
-  /// @brief Method IsValidBuffer_Injected, addr 0x6f35d90, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method IsValidBuffer_Injected, addr 0x6f1d008, size 0x3c, virtual false, abstract: false, final false
   static inline bool IsValidBuffer_Injected(::System::IntPtr buf);
 
-  /// @brief Method IsVertexIndexOrCopyOnly, addr 0x6f3595c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method IsVertexIndexOrCopyOnly, addr 0x6f1cbd4, size 0xc, virtual false, abstract: false, final false
   static inline bool IsVertexIndexOrCopyOnly(::UnityEngine::GraphicsBuffer_Target target);
 
   /// @brief Method LockBufferForWrite, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -448,16 +448,16 @@ public:
 
   static inline ::UnityEngine::GraphicsBuffer* New_ctor(::UnityEngine::GraphicsBuffer_Target target, ::UnityEngine::GraphicsBuffer_UsageFlags usageFlags, int32_t count, int32_t stride);
 
-  /// @brief Method Release, addr 0x6f35d44, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Release, addr 0x6f1cfbc, size 0x4, virtual false, abstract: false, final false
   inline void Release();
 
-  /// @brief Method RequiresCompute, addr 0x6f35950, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method RequiresCompute, addr 0x6f1cbc8, size 0xc, virtual false, abstract: false, final false
   static inline bool RequiresCompute(::UnityEngine::GraphicsBuffer_Target target);
 
-  /// @brief Method SetData, addr 0x6f36068, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method SetData, addr 0x6f1d2e0, size 0x15c, virtual false, abstract: false, final false
   inline void SetData(::System::Array* data);
 
-  /// @brief Method SetData, addr 0x6f3624c, size 0x234, virtual false, abstract: false, final false
+  /// @brief Method SetData, addr 0x6f1d4c4, size 0x234, virtual false, abstract: false, final false
   inline void SetData(::System::Array* data, int32_t managedBufferStartIndex, int32_t graphicsBufferStartIndex, int32_t count);
 
   /// @brief Method SetData, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -471,10 +471,10 @@ public:
   inline void SetData(::Unity::Collections::NativeArray_1<T> data, int32_t nativeBufferStartIndex, int32_t graphicsBufferStartIndex, int32_t count);
 
   /// [FreeFunction(Name = "GraphicsBuffer_Bindings::SetName", HasExplicitThis = true)]
-  /// @brief Method SetName, addr 0x6f36a7c, size 0x154, virtual false, abstract: false, final false
+  /// @brief Method SetName, addr 0x6f1dcf4, size 0x154, virtual false, abstract: false, final false
   inline void SetName(::StringW name);
 
-  /// @brief Method SetName_Injected, addr 0x6f36bd0, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method SetName_Injected, addr 0x6f1de48, size 0x44, virtual false, abstract: false, final false
   static inline void SetName_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> name);
 
   /// @brief Method UnlockBufferAfterWrite, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -488,40 +488,40 @@ public:
 
   constexpr void __cordl_internal_set_m_Ptr(::System::IntPtr value);
 
-  /// @brief Method .ctor, addr 0x6f35a00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f1cc78, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::System::IntPtr ptr);
 
-  /// @brief Method .ctor, addr 0x6f35a08, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f1cc80, size 0x14, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::GraphicsBuffer_Target target, int32_t count, int32_t stride);
 
-  /// @brief Method .ctor, addr 0x6f35d40, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f1cfb8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::GraphicsBuffer_Target target, ::UnityEngine::GraphicsBuffer_UsageFlags usageFlags, int32_t count, int32_t stride);
 
-  /// @brief Method get_bufferHandle, addr 0x6f35fc4, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method get_bufferHandle, addr 0x6f1d23c, size 0x60, virtual false, abstract: false, final false
   inline ::UnityEngine::GraphicsBufferHandle get_bufferHandle();
 
-  /// @brief Method get_bufferHandle_Injected, addr 0x6f36024, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_bufferHandle_Injected, addr 0x6f1d29c, size 0x44, virtual false, abstract: false, final false
   static inline void get_bufferHandle_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::GraphicsBufferHandle> ret);
 
-  /// @brief Method get_count, addr 0x6f35e1c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_count, addr 0x6f1d094, size 0x50, virtual false, abstract: false, final false
   inline int32_t get_count();
 
-  /// @brief Method get_count_Injected, addr 0x6f35e6c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_count_Injected, addr 0x6f1d0e4, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_count_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_stride, addr 0x6f35ea8, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_stride, addr 0x6f1d120, size 0x50, virtual false, abstract: false, final false
   inline int32_t get_stride();
 
-  /// @brief Method get_stride_Injected, addr 0x6f35ef8, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_stride_Injected, addr 0x6f1d170, size 0x3c, virtual false, abstract: false, final false
   static inline int32_t get_stride_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method get_usageFlags, addr 0x6f35fc0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method get_usageFlags, addr 0x6f1d238, size 0x4, virtual false, abstract: false, final false
   inline ::UnityEngine::GraphicsBuffer_UsageFlags get_usageFlags();
 
   /// @brief Convert to "::System::IDisposable"
   constexpr ::System::IDisposable* i___System__IDisposable() noexcept;
 
-  /// @brief Method set_name, addr 0x6f36a78, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method set_name, addr 0x6f1dcf0, size 0x4, virtual false, abstract: false, final false
   inline void set_name(::StringW value);
 
 protected:
@@ -539,7 +539,7 @@ public:
   GraphicsBuffer(GraphicsBuffer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9756 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9754 };
 
   /// @brief Field m_Ptr, offset: 0x10, size: 0x8, def value: None
   ::System::IntPtr ___m_Ptr;

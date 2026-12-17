@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/NavigateFocusRing.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -68,7 +68,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UIElements::NavigateFocusRing_ChangeDirection* New_ctor(int32_t i);
 
-  /// @brief Method .ctor, addr 0x72824cc, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7269750, size 0x64, virtual false, abstract: false, final false
   inline void _ctor(int32_t i);
 
 protected:
@@ -101,25 +101,25 @@ namespace UnityEngine::UIElements {
 struct CORDL_TYPE NavigateFocusRing_FocusableHierarchyTraversal {
 public:
   // Declarations
-  /// @brief Method GetBestOverall, addr 0x7282104, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method GetBestOverall, addr 0x7269388, size 0xf4, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::VisualElement* GetBestOverall(::UnityEngine::UIElements::VisualElement* candidate, ::UnityEngine::UIElements::VisualElement* bestSoFar);
 
-  /// @brief Method Order, addr 0x72828d4, size 0x1c0, virtual false, abstract: false, final false
+  /// @brief Method Order, addr 0x7269b58, size 0x1c0, virtual false, abstract: false, final false
   inline int32_t Order(::UnityEngine::UIElements::VisualElement* a, ::UnityEngine::UIElements::VisualElement* b);
 
-  /// @brief Method StrictOrder, addr 0x7282e84, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method StrictOrder, addr 0x726a108, size 0x16c, virtual false, abstract: false, final false
   inline int32_t StrictOrder(::UnityEngine::UIElements::VisualElement* a, ::UnityEngine::UIElements::VisualElement* b);
 
-  /// @brief Method StrictOrder, addr 0x7282a94, size 0x220, virtual false, abstract: false, final false
+  /// @brief Method StrictOrder, addr 0x7269d18, size 0x220, virtual false, abstract: false, final false
   inline int32_t StrictOrder(::UnityEngine::Rect ra, ::UnityEngine::Rect rb);
 
-  /// @brief Method TieBreaker, addr 0x7282cb4, size 0x1d0, virtual false, abstract: false, final false
+  /// @brief Method TieBreaker, addr 0x7269f38, size 0x1d0, virtual false, abstract: false, final false
   inline int32_t TieBreaker(::UnityEngine::Rect ra, ::UnityEngine::Rect rb);
 
-  /// @brief Method ValidateElement, addr 0x72826c4, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method ValidateElement, addr 0x7269948, size 0x210, virtual false, abstract: false, final false
   inline bool ValidateElement(::UnityEngine::UIElements::VisualElement* v);
 
-  /// @brief Method ValidateHierarchyTraversal, addr 0x7282530, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method ValidateHierarchyTraversal, addr 0x72697b4, size 0x194, virtual false, abstract: false, final false
   inline bool ValidateHierarchyTraversal(::UnityEngine::UIElements::VisualElement* v);
 
   // Ctor Parameters []
@@ -210,23 +210,23 @@ public:
   /// @brief Convert operator to "::UnityEngine::UIElements::IFocusRing"
   constexpr operator ::UnityEngine::UIElements::IFocusRing*() noexcept;
 
-  /// @brief Method GetFocusChangeDirection, addr 0x728131c, size 0x360, virtual true, abstract: false, final true
+  /// @brief Method GetFocusChangeDirection, addr 0x72685a0, size 0x360, virtual true, abstract: false, final true
   inline ::UnityEngine::UIElements::FocusChangeDirection* GetFocusChangeDirection(::UnityEngine::UIElements::Focusable* currentFocusable, ::UnityEngine::UIElements::EventBase* e);
 
-  /// @brief Method GetNextFocusable, addr 0x728167c, size 0x370, virtual true, abstract: false, final false
+  /// @brief Method GetNextFocusable, addr 0x7268900, size 0x370, virtual true, abstract: false, final false
   inline ::UnityEngine::UIElements::Focusable* GetNextFocusable(::UnityEngine::UIElements::Focusable* currentFocusable, ::UnityEngine::UIElements::FocusChangeDirection* direction);
 
-  /// @brief Method GetNextFocusable2D, addr 0x7281ae4, size 0x620, virtual false, abstract: false, final false
+  /// @brief Method GetNextFocusable2D, addr 0x7268d68, size 0x620, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::Focusable* GetNextFocusable2D(::UnityEngine::UIElements::Focusable* currentFocusable, ::UnityEngine::UIElements::NavigateFocusRing_ChangeDirection* direction,
                                                                   ::UnityEngine::UIElements::VisualElement* root);
 
-  /// @brief Method IsActive, addr 0x72821f8, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method IsActive, addr 0x726947c, size 0xd8, virtual false, abstract: false, final false
   static inline bool IsActive(::UnityEngine::UIElements::VisualElement* v);
 
-  /// @brief Method IsNavigable, addr 0x72822d0, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method IsNavigable, addr 0x7269554, size 0x50, virtual false, abstract: false, final false
   static inline bool IsNavigable(::UnityEngine::UIElements::Focusable* focusable);
 
-  /// @brief Method IsWorldSpaceNavigationValid, addr 0x72819ec, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method IsWorldSpaceNavigationValid, addr 0x7268c70, size 0xf0, virtual false, abstract: false, final false
   inline bool IsWorldSpaceNavigationValid(::UnityEngine::UIElements::Focusable* currentFocusable, ::by_ref<::UnityEngine::UIElements::UIDocument*> document);
 
   static inline ::UnityEngine::UIElements::NavigateFocusRing* New_ctor(::UnityEngine::UIElements::VisualElement* root);
@@ -243,7 +243,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Root(::UnityEngine::UIElements::VisualElement* value);
 
-  /// @brief Method .ctor, addr 0x72812a8, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x726852c, size 0x74, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::VisualElement* root);
 
   static inline ::UnityEngine::UIElements::NavigateFocusRing_ChangeDirection* getStaticF_Down();
@@ -258,7 +258,7 @@ public:
 
   static inline ::UnityEngine::UIElements::NavigateFocusRing_ChangeDirection* getStaticF_Up();
 
-  /// @brief Method get_focusController, addr 0x7281288, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_focusController, addr 0x726850c, size 0x20, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::FocusController* get_focusController();
 
   /// @brief Convert to "::UnityEngine::UIElements::IFocusRing"

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Utilities/IO/Pem/PemReader.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(PemReader)
 namespace Org::BouncyCastle::Utilities::IO::Pem {
 class PemObject;
@@ -31,12 +31,12 @@ public:
   /// @brief Field reader, offset 0x10, size 0x8
   __declspec(property(get = __cordl_internal_get_reader, put = __cordl_internal_set_reader)) ::System::IO::TextReader* reader;
 
-  /// @brief Method LoadObject, addr 0x385715c, size 0x3e0, virtual false, abstract: false, final false
+  /// @brief Method LoadObject, addr 0x3841974, size 0x3e0, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Utilities::IO::Pem::PemObject* LoadObject(::StringW type);
 
   static inline ::Org::BouncyCastle::Utilities::IO::Pem::PemReader* New_ctor(::System::IO::TextReader* reader);
 
-  /// @brief Method ReadPemObject, addr 0x3856ff0, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method ReadPemObject, addr 0x3841808, size 0x16c, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Utilities::IO::Pem::PemObject* ReadPemObject();
 
   constexpr ::System::IO::TextReader* const& __cordl_internal_get_reader() const;
@@ -45,10 +45,10 @@ public:
 
   constexpr void __cordl_internal_set_reader(::System::IO::TextReader* value);
 
-  /// @brief Method .ctor, addr 0x3856f90, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38417a8, size 0x58, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::TextReader* reader);
 
-  /// @brief Method get_Reader, addr 0x3856fe8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Reader, addr 0x3841800, size 0x8, virtual false, abstract: false, final false
   inline ::System::IO::TextReader* get_Reader();
 
 protected:

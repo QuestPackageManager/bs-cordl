@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/CustomControlPlayableAsset.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Timeline/zzzz__ControlPlayableAsset_def.hpp"
@@ -32,10 +32,10 @@ public:
 
   static inline ::GlobalNamespace::CustomControlPlayableAsset* New_ctor();
 
-  /// @brief Method .ctor, addr 0x5d5b7a8, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d43068, size 0x5c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_clipCaps, addr 0x5d5b7a0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_clipCaps, addr 0x5d43060, size 0x8, virtual true, abstract: false, final true
   inline ::UnityEngine::Timeline::ClipCaps get_clipCaps();
 
   /// @brief Convert to "::UnityEngine::Timeline::ITimelineClipAsset"

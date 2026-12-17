@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Main/GraphQL/Models/FeatureFlagsEnabledModel.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "OculusStudios/GraphQL/Client/zzzz__GraphQLModel_def.hpp"
 #include "System/zzzz__Nullable_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(FeatureFlagsEnabledModel)
 namespace Main::GraphQL::Models {
 class FeatureFlagsEnabledModel_XocBeatGamesFeaturesEnabledForViewerModel;
@@ -67,23 +67,23 @@ public:
 
   constexpr void __cordl_internal_set__Feature_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x3534e2c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3528634, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Enabled, addr 0x3534e24, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Enabled, addr 0x352862c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Nullable_1<bool> get_Enabled();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Feature, addr 0x3534e14, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Feature, addr 0x352861c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Feature();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Enabled, addr 0x3534e1c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Enabled, addr 0x3528624, size 0x8, virtual false, abstract: false, final false
   inline void set_Enabled(::System::Nullable_1<bool> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Feature, addr 0x3534e0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Feature, addr 0x3528614, size 0x8, virtual false, abstract: false, final false
   inline void set_Feature(::StringW value);
 
 protected:
@@ -101,7 +101,7 @@ public:
   FeatureFlagsEnabledModel_XocBeatGamesFeaturesEnabledForViewerModel(FeatureFlagsEnabledModel_XocBeatGamesFeaturesEnabledForViewerModel const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23810 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23726 };
 
   /// [CompilerGenerated]
   /// @brief Field <Feature>k__BackingField, offset: 0x10, size: 0x8, def value: None
@@ -152,15 +152,15 @@ public:
   constexpr void __cordl_internal_set__XocBeatGamesFeaturesEnabledForViewer_k__BackingField(
       ::System::Collections::Generic::List_1<::Main::GraphQL::Models::FeatureFlagsEnabledModel_XocBeatGamesFeaturesEnabledForViewerModel*>* value);
 
-  /// @brief Method .ctor, addr 0x3534e08, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3528610, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_XocBeatGamesFeaturesEnabledForViewer, addr 0x3534e00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_XocBeatGamesFeaturesEnabledForViewer, addr 0x3528608, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::Main::GraphQL::Models::FeatureFlagsEnabledModel_XocBeatGamesFeaturesEnabledForViewerModel*>* get_XocBeatGamesFeaturesEnabledForViewer();
 
   /// [CompilerGenerated]
-  /// @brief Method set_XocBeatGamesFeaturesEnabledForViewer, addr 0x3534df8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_XocBeatGamesFeaturesEnabledForViewer, addr 0x3528600, size 0x8, virtual false, abstract: false, final false
   inline void set_XocBeatGamesFeaturesEnabledForViewer(
       /* [Nullable(new[] { 1, 2 })] */ ::System::Collections::Generic::List_1<::Main::GraphQL::Models::FeatureFlagsEnabledModel_XocBeatGamesFeaturesEnabledForViewerModel*>* value);
 
@@ -179,7 +179,7 @@ public:
   FeatureFlagsEnabledModel(FeatureFlagsEnabledModel const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23811 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23727 };
 
   /// [Nullable(new[] { 1, 2 })]
   /// [CompilerGenerated]

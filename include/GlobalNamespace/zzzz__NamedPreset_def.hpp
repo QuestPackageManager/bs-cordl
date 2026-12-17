@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/NamedPreset.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(NamedPreset)
 // Forward declare root types
 namespace GlobalNamespace {
@@ -33,10 +33,10 @@ public:
 
   constexpr void __cordl_internal_set__presetNameLocalizationKey(::StringW value);
 
-  /// @brief Method .ctor, addr 0x39e62a0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39d0ab8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_presetNameLocalizationKey, addr 0x39e62f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_presetNameLocalizationKey, addr 0x39d0b10, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_presetNameLocalizationKey();
 
 protected:
@@ -54,7 +54,7 @@ public:
   NamedPreset(NamedPreset const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14525 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14523 };
 
   /// [SerializeField]
   /// [LocalizationKey]

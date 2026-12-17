@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Ray2D.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Vector2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 CORDL_MODULE_EXPORT(Ray2D)
@@ -39,26 +39,26 @@ public:
   constexpr operator ::System::IFormattable*();
 
   /// [IsReadOnly]
-  /// @brief Method GetPoint, addr 0x6f11af8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method GetPoint, addr 0x6ef8d70, size 0x14, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 GetPoint(float_t distance);
 
   /// [IsReadOnly]
-  /// @brief Method ToString, addr 0x6f11b0c, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6ef8d84, size 0x10, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   /// [IsReadOnly]
-  /// @brief Method ToString, addr 0x6f11b1c, size 0x14c, virtual true, abstract: false, final true
+  /// @brief Method ToString, addr 0x6ef8d94, size 0x14c, virtual true, abstract: false, final true
   inline ::StringW ToString(::StringW format, ::System::IFormatProvider* formatProvider);
 
-  /// @brief Method .ctor, addr 0x6f11a40, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6ef8cb8, size 0xa8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Vector2 origin, ::UnityEngine::Vector2 direction);
 
   /// [IsReadOnly]
-  /// @brief Method get_direction, addr 0x6f11af0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_direction, addr 0x6ef8d68, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_direction();
 
   /// [IsReadOnly]
-  /// @brief Method get_origin, addr 0x6f11ae8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_origin, addr 0x6ef8d60, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_origin();
 
   /// @brief Convert to "::System::IFormattable"
@@ -73,7 +73,7 @@ public:
   constexpr Ray2D(::UnityEngine::Vector2 m_Origin, ::UnityEngine::Vector2 m_Direction) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9697 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9695 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

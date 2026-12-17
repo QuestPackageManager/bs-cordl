@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Newtonsoft/Json/JsonConverterAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(JsonConverterAttribute)
 namespace System {
 class Object;
@@ -58,17 +58,17 @@ public:
 
   constexpr void __cordl_internal_set__converterType(::System::Type* value);
 
-  /// @brief Method .ctor, addr 0x612d6bc, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6114928, size 0x84, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* converterType);
 
-  /// @brief Method .ctor, addr 0x612d740, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x61149ac, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::System::Type* converterType, /* [ParamArray] */ ::ArrayW<::System::Object*> converterParameters);
 
   /// [CompilerGenerated]
-  /// @brief Method get_ConverterParameters, addr 0x612d6b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ConverterParameters, addr 0x6114920, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Object*> get_ConverterParameters();
 
-  /// @brief Method get_ConverterType, addr 0x612d6ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ConverterType, addr 0x6114918, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* get_ConverterType();
 
 protected:
@@ -86,7 +86,7 @@ public:
   JsonConverterAttribute(JsonConverterAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13497 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 13495 };
 
   /// @brief Field _converterType, offset: 0x10, size: 0x8, def value: None
   ::System::Type* ____converterType;

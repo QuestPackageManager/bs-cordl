@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BeatmapLevelsEntitlementModel.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(BeatmapLevelsEntitlementModel)
 namespace GlobalNamespace {
 struct BeatmapLevelDataVersion;
@@ -61,22 +61,22 @@ public:
   /// @brief Convert operator to "::GlobalNamespace::IEntitlementModel"
   constexpr operator ::GlobalNamespace::IEntitlementModel*() noexcept;
 
-  /// @brief Method AddAlwaysOwnedPack, addr 0x39db290, size 0x334, virtual false, abstract: false, final false
+  /// @brief Method AddAlwaysOwnedPack, addr 0x39c5aa8, size 0x334, virtual false, abstract: false, final false
   inline void AddAlwaysOwnedPack(::GlobalNamespace::PackDefinitionSO* pack);
 
-  /// @brief Method GetDiscontinuedLevelIdsAsync, addr 0x39db9d0, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method GetDiscontinuedLevelIdsAsync, addr 0x39c61e8, size 0xb8, virtual false, abstract: false, final false
   inline ::System::Threading::Tasks::Task_1<::ArrayW<::StringW>>* GetDiscontinuedLevelIdsAsync(::System::Threading::CancellationToken token);
 
-  /// @brief Method GetGameDlcEntitlementStatusAsync, addr 0x39db850, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method GetGameDlcEntitlementStatusAsync, addr 0x39c6068, size 0xc0, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task_1<::GlobalNamespace::EntitlementStatus>* GetGameDlcEntitlementStatusAsync(::StringW gameDlcId, ::System::Threading::CancellationToken token);
 
-  /// @brief Method GetLevelDataVersionAsync, addr 0x39db910, size 0xc0, virtual true, abstract: false, final true
+  /// @brief Method GetLevelDataVersionAsync, addr 0x39c6128, size 0xc0, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task_1<::GlobalNamespace::BeatmapLevelDataVersion>* GetLevelDataVersionAsync(::StringW levelId, ::System::Threading::CancellationToken token);
 
-  /// @brief Method GetLevelEntitlementStatusAsync, addr 0x39db5c4, size 0x144, virtual true, abstract: false, final true
+  /// @brief Method GetLevelEntitlementStatusAsync, addr 0x39c5ddc, size 0x144, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task_1<::GlobalNamespace::EntitlementStatus>* GetLevelEntitlementStatusAsync(::StringW levelId, ::System::Threading::CancellationToken token);
 
-  /// @brief Method GetPackEntitlementStatusAsync, addr 0x39db708, size 0x148, virtual true, abstract: false, final true
+  /// @brief Method GetPackEntitlementStatusAsync, addr 0x39c5f20, size 0x148, virtual true, abstract: false, final true
   inline ::System::Threading::Tasks::Task_1<::GlobalNamespace::EntitlementStatus>* GetPackEntitlementStatusAsync(::StringW levelPackId, ::System::Threading::CancellationToken token);
 
   static inline ::GlobalNamespace::BeatmapLevelsEntitlementModel* New_ctor(::GlobalNamespace::IAdditionalContentEntitlementModel* additionalContentEntitlementModel);
@@ -99,7 +99,7 @@ public:
 
   constexpr void __cordl_internal_set__alwaysOwnedPacksIds(::System::Collections::Generic::HashSet_1<::StringW>* value);
 
-  /// @brief Method .ctor, addr 0x39db1f4, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39c5a0c, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::IAdditionalContentEntitlementModel* additionalContentEntitlementModel);
 
   /// @brief Convert to "::GlobalNamespace::IEntitlementModel"
@@ -120,7 +120,7 @@ public:
   BeatmapLevelsEntitlementModel(BeatmapLevelsEntitlementModel const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14449 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14447 };
 
   /// @brief Field _additionalContentEntitlementModel, offset: 0x10, size: 0x8, def value: None
   ::GlobalNamespace::IAdditionalContentEntitlementModel* ____additionalContentEntitlementModel;

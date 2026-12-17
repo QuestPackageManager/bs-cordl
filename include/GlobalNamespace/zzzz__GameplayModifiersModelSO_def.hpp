@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/GameplayModifiersModelSO.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__PersistentScriptableObject_def.hpp"
@@ -72,18 +72,18 @@ namespace GlobalNamespace {
 class CORDL_TYPE GameplayModifiersModelSO_GameplayModifierBoolGetter : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x39c0120, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x39aa938, size 0x20, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(::GlobalNamespace::GameplayModifiers* gameplayModifiers, ::System::AsyncCallback* callback, ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x39c0140, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x39aa958, size 0x24, virtual true, abstract: false, final false
   inline bool EndInvoke(::System::IAsyncResult* result);
 
-  /// @brief Method Invoke, addr 0x39c010c, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x39aa924, size 0x14, virtual true, abstract: false, final false
   inline bool Invoke(::GlobalNamespace::GameplayModifiers* gameplayModifiers);
 
   static inline ::GlobalNamespace::GameplayModifiersModelSO_GameplayModifierBoolGetter* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x39bf594, size 0x144, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39a9dac, size 0x144, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -101,7 +101,7 @@ public:
   GameplayModifiersModelSO_GameplayModifierBoolGetter(GameplayModifiersModelSO_GameplayModifierBoolGetter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14328 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14326 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -170,55 +170,55 @@ public:
 
   static inline ::GlobalNamespace::GameplayModifiersModelSO___c* New_ctor();
 
-  /// @brief Method <OnEnable>b__21_0, addr 0x39c01bc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <OnEnable>b__21_0, addr 0x39aa9d4, size 0x1c, virtual false, abstract: false, final false
   inline bool _OnEnable_b__21_0(::GlobalNamespace::GameplayModifiers* gameplayModifiers);
 
-  /// @brief Method <OnEnable>b__21_1, addr 0x39c01d8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <OnEnable>b__21_1, addr 0x39aa9f0, size 0x14, virtual false, abstract: false, final false
   inline bool _OnEnable_b__21_1(::GlobalNamespace::GameplayModifiers* gameplayModifiers);
 
-  /// @brief Method <OnEnable>b__21_10, addr 0x39c02a4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <OnEnable>b__21_10, addr 0x39aaabc, size 0x1c, virtual false, abstract: false, final false
   inline bool _OnEnable_b__21_10(::GlobalNamespace::GameplayModifiers* gameplayModifiers);
 
-  /// @brief Method <OnEnable>b__21_11, addr 0x39c02c0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <OnEnable>b__21_11, addr 0x39aaad8, size 0x14, virtual false, abstract: false, final false
   inline bool _OnEnable_b__21_11(::GlobalNamespace::GameplayModifiers* gameplayModifiers);
 
-  /// @brief Method <OnEnable>b__21_12, addr 0x39c02d4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <OnEnable>b__21_12, addr 0x39aaaec, size 0x14, virtual false, abstract: false, final false
   inline bool _OnEnable_b__21_12(::GlobalNamespace::GameplayModifiers* gameplayModifiers);
 
-  /// @brief Method <OnEnable>b__21_13, addr 0x39c02e8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <OnEnable>b__21_13, addr 0x39aab00, size 0x14, virtual false, abstract: false, final false
   inline bool _OnEnable_b__21_13(::GlobalNamespace::GameplayModifiers* gameplayModifiers);
 
-  /// @brief Method <OnEnable>b__21_14, addr 0x39c02fc, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <OnEnable>b__21_14, addr 0x39aab14, size 0x14, virtual false, abstract: false, final false
   inline bool _OnEnable_b__21_14(::GlobalNamespace::GameplayModifiers* gameplayModifiers);
 
-  /// @brief Method <OnEnable>b__21_15, addr 0x39c0310, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <OnEnable>b__21_15, addr 0x39aab28, size 0x14, virtual false, abstract: false, final false
   inline bool _OnEnable_b__21_15(::GlobalNamespace::GameplayModifiers* gameplayModifiers);
 
-  /// @brief Method <OnEnable>b__21_2, addr 0x39c01ec, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <OnEnable>b__21_2, addr 0x39aaa04, size 0x14, virtual false, abstract: false, final false
   inline bool _OnEnable_b__21_2(::GlobalNamespace::GameplayModifiers* gameplayModifiers);
 
-  /// @brief Method <OnEnable>b__21_3, addr 0x39c0200, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <OnEnable>b__21_3, addr 0x39aaa18, size 0x1c, virtual false, abstract: false, final false
   inline bool _OnEnable_b__21_3(::GlobalNamespace::GameplayModifiers* gameplayModifiers);
 
-  /// @brief Method <OnEnable>b__21_4, addr 0x39c021c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <OnEnable>b__21_4, addr 0x39aaa34, size 0x14, virtual false, abstract: false, final false
   inline bool _OnEnable_b__21_4(::GlobalNamespace::GameplayModifiers* gameplayModifiers);
 
-  /// @brief Method <OnEnable>b__21_5, addr 0x39c0230, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <OnEnable>b__21_5, addr 0x39aaa48, size 0x14, virtual false, abstract: false, final false
   inline bool _OnEnable_b__21_5(::GlobalNamespace::GameplayModifiers* gameplayModifiers);
 
-  /// @brief Method <OnEnable>b__21_6, addr 0x39c0244, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <OnEnable>b__21_6, addr 0x39aaa5c, size 0x14, virtual false, abstract: false, final false
   inline bool _OnEnable_b__21_6(::GlobalNamespace::GameplayModifiers* gameplayModifiers);
 
-  /// @brief Method <OnEnable>b__21_7, addr 0x39c0258, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <OnEnable>b__21_7, addr 0x39aaa70, size 0x14, virtual false, abstract: false, final false
   inline bool _OnEnable_b__21_7(::GlobalNamespace::GameplayModifiers* gameplayModifiers);
 
-  /// @brief Method <OnEnable>b__21_8, addr 0x39c026c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <OnEnable>b__21_8, addr 0x39aaa84, size 0x1c, virtual false, abstract: false, final false
   inline bool _OnEnable_b__21_8(::GlobalNamespace::GameplayModifiers* gameplayModifiers);
 
-  /// @brief Method <OnEnable>b__21_9, addr 0x39c0288, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <OnEnable>b__21_9, addr 0x39aaaa0, size 0x1c, virtual false, abstract: false, final false
   inline bool _OnEnable_b__21_9(::GlobalNamespace::GameplayModifiers* gameplayModifiers);
 
-  /// @brief Method .ctor, addr 0x39c01b8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39aa9d0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::GameplayModifiersModelSO___c* getStaticF___9();
@@ -304,7 +304,7 @@ public:
   GameplayModifiersModelSO___c(GameplayModifiersModelSO___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14329 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14327 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -379,39 +379,39 @@ public:
                           get_gameplayModifierGetters)) ::System::Collections::Generic::Dictionary_2<::UnityW<::GlobalNamespace::GameplayModifierParamsSO>,
                                                                                                      ::GlobalNamespace::GameplayModifiersModelSO_GameplayModifierBoolGetter*>* gameplayModifierGetters;
 
-  /// @brief Method CreateGameplayModifiers, addr 0x39bf6d8, size 0x274, virtual false, abstract: false, final false
+  /// @brief Method CreateGameplayModifiers, addr 0x39a9ef0, size 0x274, virtual false, abstract: false, final false
   inline ::GlobalNamespace::GameplayModifiers* CreateGameplayModifiers(::System::Func_2<::UnityW<::GlobalNamespace::GameplayModifierParamsSO>, bool>* valueGetter);
 
-  /// @brief Method CreateModifierParamsList, addr 0x39bfa80, size 0x2fc, virtual false, abstract: false, final false
+  /// @brief Method CreateModifierParamsList, addr 0x39aa298, size 0x2fc, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<::UnityW<::GlobalNamespace::GameplayModifierParamsSO>>* CreateModifierParamsList(::GlobalNamespace::GameplayModifiers* gameplayModifiers);
 
-  /// @brief Method GetGameplayModifierParams, addr 0x39bffac, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method GetGameplayModifierParams, addr 0x39aa7c4, size 0x158, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::GameplayModifierParamsSO> GetGameplayModifierParams(::GlobalNamespace::GameplayModifierMask modifier);
 
-  /// @brief Method GetModifiedScoreForGameplayModifiers, addr 0x39bff18, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method GetModifiedScoreForGameplayModifiers, addr 0x39aa730, size 0x90, virtual false, abstract: false, final false
   inline int32_t GetModifiedScoreForGameplayModifiers(int32_t multipliedScore, ::System::Collections::Generic::List_1<::UnityW<::GlobalNamespace::GameplayModifierParamsSO>>* modifierParams,
                                                       float_t energy);
 
-  /// @brief Method GetModifierBoolValue, addr 0x39bf9d0, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method GetModifierBoolValue, addr 0x39aa1e8, size 0xb0, virtual false, abstract: false, final false
   inline bool GetModifierBoolValue(::GlobalNamespace::GameplayModifiers* gameplayModifiers, ::GlobalNamespace::GameplayModifierParamsSO* gameplayModifierParams);
 
-  /// @brief Method GetSongSpeedFromValueGetter, addr 0x39bf94c, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method GetSongSpeedFromValueGetter, addr 0x39aa164, size 0x84, virtual false, abstract: false, final false
   inline ::GlobalNamespace::GameplayModifiers_SongSpeed GetSongSpeedFromValueGetter(::System::Func_2<::UnityW<::GlobalNamespace::GameplayModifierParamsSO>, bool>* valueGetter);
 
-  /// @brief Method GetTotalMultiplier, addr 0x39bfd7c, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method GetTotalMultiplier, addr 0x39aa594, size 0x198, virtual false, abstract: false, final false
   inline float_t GetTotalMultiplier(::System::Collections::Generic::List_1<::UnityW<::GlobalNamespace::GameplayModifierParamsSO>>* modifierParams, float_t energy);
 
-  /// @brief Method MaxModifiedScoreForMaxMultipliedScore, addr 0x39bff14, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method MaxModifiedScoreForMaxMultipliedScore, addr 0x39aa72c, size 0x4, virtual false, abstract: false, final false
   inline int32_t MaxModifiedScoreForMaxMultipliedScore(int32_t maxMultipliedScore, ::System::Collections::Generic::List_1<::UnityW<::GlobalNamespace::GameplayModifierParamsSO>>* modifierParams,
                                                        float_t energy);
 
-  /// @brief Method MaxModifiedScoreForMaxMultipliedScore, addr 0x39bffa8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method MaxModifiedScoreForMaxMultipliedScore, addr 0x39aa7c0, size 0x4, virtual false, abstract: false, final false
   inline int32_t MaxModifiedScoreForMaxMultipliedScore(int32_t maxMultipliedScore, ::System::Collections::Generic::List_1<::UnityW<::GlobalNamespace::GameplayModifierParamsSO>>* modifierParams,
                                                        ::GlobalNamespace::GameplayModifiersModelSO* gameplayModifiersModel, float_t energy);
 
   static inline ::GlobalNamespace::GameplayModifiersModelSO* New_ctor();
 
-  /// @brief Method OnEnable, addr 0x39bea84, size 0xb10, virtual true, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x39a929c, size 0xb10, virtual true, abstract: false, final false
   inline void OnEnable();
 
   constexpr ::UnityW<::GlobalNamespace::GameplayModifierParamsSO> const& __cordl_internal_get__batteryEnergy() const;
@@ -519,10 +519,10 @@ public:
 
   constexpr void __cordl_internal_set__zenMode(::UnityW<::GlobalNamespace::GameplayModifierParamsSO> value);
 
-  /// @brief Method .ctor, addr 0x39c0104, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39aa91c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_gameplayModifierGetters, addr 0x39bea7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_gameplayModifierGetters, addr 0x39a9294, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::Dictionary_2<::UnityW<::GlobalNamespace::GameplayModifierParamsSO>, ::GlobalNamespace::GameplayModifiersModelSO_GameplayModifierBoolGetter*>*
   get_gameplayModifierGetters();
 
@@ -541,7 +541,7 @@ public:
   GameplayModifiersModelSO(GameplayModifiersModelSO const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14330 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14328 };
 
   /// @brief Field kMaxPossibleMultiplier offset 0xffffffff size 0x4
   static constexpr float_t kMaxPossibleMultiplier{ static_cast<float_t>(1.21f) };

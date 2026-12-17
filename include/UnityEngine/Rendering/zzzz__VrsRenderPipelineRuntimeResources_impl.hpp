@@ -13,7 +13,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources::*)()>(
     &::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources::get_version)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6c2e128;
+  constexpr static std::size_t addrs = 0x6c153a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -27,7 +27,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources::*)()>(
     &::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources::UnityEngine_Rendering_IRenderPipelineGraphicsSettings_get_isAvailableInPlayerBuild)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6c2e130;
+  constexpr static std::size_t addrs = 0x6c153a8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources*>(),
@@ -41,7 +41,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::UnityEngine::ComputeShader> (::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources::*)()>(
     &::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources::get_textureComputeShader)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6c2e138;
+  constexpr static std::size_t addrs = 0x6c153b0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -55,7 +55,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources::*)(::UnityEngine::ComputeShader*)>(
     &::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources::set_textureComputeShader)> {
   constexpr static std::size_t size = 0x70;
-  constexpr static std::size_t addrs = 0x6c2e140;
+  constexpr static std::size_t addrs = 0x6c153b8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources*>(),
@@ -69,7 +69,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityW<::UnityEngine::Shader> (::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources::*)()>(
     &::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources::get_visualizationShader)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6c2e1b0;
+  constexpr static std::size_t addrs = 0x6c15428;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -83,7 +83,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources::*)(::UnityEngine::Shader*)>(
     &::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources::set_visualizationShader)> {
   constexpr static std::size_t size = 0x70;
-  constexpr static std::size_t addrs = 0x6c2e1b8;
+  constexpr static std::size_t addrs = 0x6c15430;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources*>(),
@@ -97,7 +97,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering::VrsLut* (::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources::*)()>(
     &::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources::get_visualizationLookupTable)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6c2e228;
+  constexpr static std::size_t addrs = 0x6c154a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -111,7 +111,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources::*)(::UnityEngine::Rendering::VrsLut*)>(
     &::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources::set_visualizationLookupTable)> {
   constexpr static std::size_t size = 0x70;
-  constexpr static std::size_t addrs = 0x6c2e230;
+  constexpr static std::size_t addrs = 0x6c154a8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources*>(),
@@ -125,7 +125,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering::VrsLut* (::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources::*)()>(
     &::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources::get_conversionLookupTable)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6c2e2a0;
+  constexpr static std::size_t addrs = 0x6c15518;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -139,7 +139,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources::*)(::UnityEngine::Rendering::VrsLut*)>(
     &::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources::set_conversionLookupTable)> {
   constexpr static std::size_t size = 0x70;
-  constexpr static std::size_t addrs = 0x6c2e2a8;
+  constexpr static std::size_t addrs = 0x6c15520;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources*>(),
@@ -152,7 +152,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources::*)()>(&::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources::_ctor)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x6c2e318;
+  constexpr static std::size_t addrs = 0x6c15590;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::VrsRenderPipelineRuntimeResources*>(), { ".ctor", {}, {} })));

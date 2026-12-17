@@ -18,7 +18,7 @@ inline void Unity::Collections::NativeParallelMultiHashMapExtensions::Initialize
                           { "Initialize",
                             { ::i2c::class_of<TKey>(), ::i2c::class_of<TValue>(), ::i2c::class_of<U>() },
                             { ::i2c::type_of<::by_ref<::Unity::Collections::NativeParallelMultiHashMap_2<TKey, TValue>>>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<::by_ref<U>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TKey>(), ::i2c::class_of<TValue>(), ::i2c::class_of<U>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TKey>(), ::i2c::class_of<TValue>(), ::i2c::class_of<U>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, container, capacity, allocator);
 }
 // Ctor Parameters []

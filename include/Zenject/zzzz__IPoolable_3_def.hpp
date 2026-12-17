@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Zenject/IPoolable_3.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 CORDL_MODULE_EXPORT(IPoolable_3)
@@ -31,7 +31,7 @@ public:
   IPoolable_3(IPoolable_3 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23471 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23387 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

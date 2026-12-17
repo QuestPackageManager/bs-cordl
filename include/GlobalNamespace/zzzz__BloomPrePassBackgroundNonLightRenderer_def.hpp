@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BloomPrePassBackgroundNonLightRenderer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__BloomPrePassBackgroundNonLightRendererCore_def.hpp"
@@ -49,21 +49,21 @@ public:
 
   __declspec(property(get = get_renderer)) ::UnityW<::UnityEngine::Renderer> renderer;
 
-  /// @brief Method Awake, addr 0x5cad1dc, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method Awake, addr 0x5c94dfc, size 0x2c, virtual true, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method InitIfNeeded, addr 0x5cad264, size 0xcc, virtual true, abstract: false, final false
+  /// @brief Method InitIfNeeded, addr 0x5c94e84, size 0xcc, virtual true, abstract: false, final false
   inline void InitIfNeeded();
 
   static inline ::GlobalNamespace::BloomPrePassBackgroundNonLightRenderer* New_ctor();
 
-  /// @brief Method OnEnable, addr 0x5cad214, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5c94e34, size 0x10, virtual true, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnValidate, addr 0x5cad228, size 0x34, virtual true, abstract: false, final false
+  /// @brief Method OnValidate, addr 0x5c94e48, size 0x34, virtual true, abstract: false, final false
   inline void OnValidate();
 
-  /// @brief Method SetRenderer, addr 0x5cad25c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetRenderer, addr 0x5c94e7c, size 0x8, virtual false, abstract: false, final false
   inline void SetRenderer(::UnityEngine::Renderer* renderer);
 
   constexpr ::UnityW<::UnityEngine::Transform> const& __cordl_internal_get__cachedTransform() const;
@@ -90,19 +90,19 @@ public:
 
   constexpr void __cordl_internal_set__renderer(::UnityW<::UnityEngine::Renderer> value);
 
-  /// @brief Method .ctor, addr 0x5cad3f4, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5c95014, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_cachedTransform, addr 0x5cad1d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_cachedTransform, addr 0x5c94df4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Transform> get_cachedTransform();
 
-  /// @brief Method get_meshFilter, addr 0x5cad1cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_meshFilter, addr 0x5c94dec, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::MeshFilter> get_meshFilter();
 
-  /// @brief Method get_renderer, addr 0x5cad1c4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_renderer, addr 0x5c94de4, size 0x8, virtual true, abstract: false, final false
   inline ::UnityW<::UnityEngine::Renderer> get_renderer();
 
-  /// @brief Method set_isPartOfInstancedRendering, addr 0x5cac61c, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method set_isPartOfInstancedRendering, addr 0x5c9423c, size 0x34, virtual false, abstract: false, final false
   inline void set_isPartOfInstancedRendering(bool value);
 
 protected:
@@ -120,7 +120,7 @@ public:
   BloomPrePassBackgroundNonLightRenderer(BloomPrePassBackgroundNonLightRenderer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19844 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19842 };
 
   /// [SerializeField]
   /// @brief Field _renderer, offset: 0x50, size: 0x8, def value: None

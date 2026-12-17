@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/PlayerInputManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Events/zzzz__UnityEvent_1_def.hpp"
@@ -10,8 +10,8 @@ CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/zzzz__PlayerNotifications_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__Rect_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(PlayerInputManager)
 namespace System {
@@ -82,7 +82,7 @@ public:
   // Declarations
   static inline ::UnityEngine::InputSystem::PlayerInputManager_PlayerJoinedEvent* New_ctor();
 
-  /// @brief Method .ctor, addr 0x69eef2c, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69d61a4, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -100,7 +100,7 @@ public:
   PlayerInputManager_PlayerJoinedEvent(PlayerInputManager_PlayerJoinedEvent const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10773 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10771 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -117,7 +117,7 @@ public:
   // Declarations
   static inline ::UnityEngine::InputSystem::PlayerInputManager_PlayerLeftEvent* New_ctor();
 
-  /// @brief Method .ctor, addr 0x69eefdc, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69d6254, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -135,7 +135,7 @@ public:
   PlayerInputManager_PlayerLeftEvent(PlayerInputManager_PlayerLeftEvent const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10774 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10772 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -249,55 +249,55 @@ public:
 
   __declspec(property(get = get_splitScreenArea)) ::UnityEngine::Rect splitScreenArea;
 
-  /// @brief Method CheckIfPlayerCanJoin, addr 0x69ef3c4, size 0x320, virtual false, abstract: false, final false
+  /// @brief Method CheckIfPlayerCanJoin, addr 0x69d663c, size 0x320, virtual false, abstract: false, final false
   inline bool CheckIfPlayerCanJoin(int32_t playerIndex);
 
-  /// @brief Method DisableJoining, addr 0x69eeaf4, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method DisableJoining, addr 0x69d5d6c, size 0xe4, virtual false, abstract: false, final false
   inline void DisableJoining();
 
-  /// @brief Method EnableJoining, addr 0x69eebd8, size 0x228, virtual false, abstract: false, final false
+  /// @brief Method EnableJoining, addr 0x69d5e50, size 0x228, virtual false, abstract: false, final false
   inline void EnableJoining();
 
-  /// @brief Method IsDeviceUsableWithPlayerActions, addr 0x69efb30, size 0x3b0, virtual false, abstract: false, final false
+  /// @brief Method IsDeviceUsableWithPlayerActions, addr 0x69d6da8, size 0x3b0, virtual false, abstract: false, final false
   inline bool IsDeviceUsableWithPlayerActions(::UnityEngine::InputSystem::InputDevice* device);
 
-  /// @brief Method JoinPlayer, addr 0x69ef740, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method JoinPlayer, addr 0x69d69b8, size 0xc4, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::InputSystem::PlayerInput> JoinPlayer(int32_t playerIndex, int32_t splitScreenIndex, ::StringW controlScheme, ::UnityEngine::InputSystem::InputDevice* pairWithDevice);
 
-  /// @brief Method JoinPlayer, addr 0x69ef900, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method JoinPlayer, addr 0x69d6b78, size 0xc4, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::InputSystem::PlayerInput> JoinPlayer(int32_t playerIndex, int32_t splitScreenIndex, ::StringW controlScheme,
                                                                       /* [ParamArray] */ ::ArrayW<::UnityEngine::InputSystem::InputDevice*> pairWithDevices);
 
-  /// @brief Method JoinPlayerFromAction, addr 0x69ef6e4, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method JoinPlayerFromAction, addr 0x69d695c, size 0x5c, virtual false, abstract: false, final false
   inline void JoinPlayerFromAction(::UnityEngine::InputSystem::InputAction_CallbackContext context);
 
-  /// @brief Method JoinPlayerFromActionIfNotAlreadyJoined, addr 0x69ef804, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method JoinPlayerFromActionIfNotAlreadyJoined, addr 0x69d6a7c, size 0xfc, virtual false, abstract: false, final false
   inline void JoinPlayerFromActionIfNotAlreadyJoined(::UnityEngine::InputSystem::InputAction_CallbackContext context);
 
-  /// @brief Method JoinPlayerFromUI, addr 0x69ef378, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method JoinPlayerFromUI, addr 0x69d65f0, size 0x4c, virtual false, abstract: false, final false
   inline void JoinPlayerFromUI();
 
   static inline ::UnityEngine::InputSystem::PlayerInputManager* New_ctor();
 
-  /// @brief Method NotifyPlayerJoined, addr 0x69ec488, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method NotifyPlayerJoined, addr 0x69d3700, size 0x158, virtual false, abstract: false, final false
   inline void NotifyPlayerJoined(::UnityEngine::InputSystem::PlayerInput* player);
 
-  /// @brief Method NotifyPlayerLeft, addr 0x69ecf1c, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method NotifyPlayerLeft, addr 0x69d4194, size 0x158, virtual false, abstract: false, final false
   inline void NotifyPlayerLeft(::UnityEngine::InputSystem::PlayerInput* player);
 
-  /// @brief Method OnDisable, addr 0x69f0244, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x69d74bc, size 0xf8, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x69efee0, size 0x364, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x69d7158, size 0x364, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnUnpairedDeviceUsed, addr 0x69efa6c, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method OnUnpairedDeviceUsed, addr 0x69d6ce4, size 0xc4, virtual false, abstract: false, final false
   inline void OnUnpairedDeviceUsed(::UnityEngine::InputSystem::InputControl* control, ::UnityEngine::InputSystem::LowLevel::InputEventPtr eventPtr);
 
-  /// @brief Method UpdateSplitScreen, addr 0x69ee4b4, size 0x560, virtual false, abstract: false, final false
+  /// @brief Method UpdateSplitScreen, addr 0x69d572c, size 0x560, virtual false, abstract: false, final false
   inline void UpdateSplitScreen();
 
-  /// @brief Method ValidateInputActionAsset, addr 0x69ef374, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method ValidateInputActionAsset, addr 0x69d65ec, size 0x4, virtual false, abstract: false, final false
   inline void ValidateInputActionAsset();
 
   constexpr bool const& __cordl_internal_get_m_AllowJoining() const;
@@ -408,88 +408,88 @@ public:
 
   constexpr void __cordl_internal_set_m_UnpairedDeviceUsedDelegateHooked(bool value);
 
-  /// @brief Method .ctor, addr 0x69f033c, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x69d75b4, size 0x24, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method add_onPlayerJoined, addr 0x69ef028, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method add_onPlayerJoined, addr 0x69d62a0, size 0xa8, virtual false, abstract: false, final false
   inline void add_onPlayerJoined(::System::Action_1<::UnityW<::UnityEngine::InputSystem::PlayerInput>>* value);
 
-  /// @brief Method add_onPlayerLeft, addr 0x69ef178, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method add_onPlayerLeft, addr 0x69d63f0, size 0xa8, virtual false, abstract: false, final false
   inline void add_onPlayerLeft(::System::Action_1<::UnityW<::UnityEngine::InputSystem::PlayerInput>>* value);
 
   static inline ::UnityW<::UnityEngine::InputSystem::PlayerInputManager> getStaticF__instance_k__BackingField();
 
-  /// @brief Method get_fixedNumberOfSplitScreens, addr 0x69eea1c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_fixedNumberOfSplitScreens, addr 0x69d5c94, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_fixedNumberOfSplitScreens();
 
   /// [CompilerGenerated]
-  /// @brief Method get_instance, addr 0x69ef2d8, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method get_instance, addr 0x69d6550, size 0x4c, virtual false, abstract: false, final false
   static inline ::UnityW<::UnityEngine::InputSystem::PlayerInputManager> get_instance();
 
-  /// @brief Method get_joinAction, addr 0x69eee00, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_joinAction, addr 0x69d6078, size 0x14, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputActionProperty get_joinAction();
 
-  /// @brief Method get_joinBehavior, addr 0x69eea9c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_joinBehavior, addr 0x69d5d14, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::PlayerJoinBehavior get_joinBehavior();
 
-  /// @brief Method get_joiningEnabled, addr 0x69eea94, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_joiningEnabled, addr 0x69d5d0c, size 0x8, virtual false, abstract: false, final false
   inline bool get_joiningEnabled();
 
-  /// @brief Method get_maintainAspectRatioInSplitScreen, addr 0x69eea14, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_maintainAspectRatioInSplitScreen, addr 0x69d5c8c, size 0x8, virtual false, abstract: false, final false
   inline bool get_maintainAspectRatioInSplitScreen();
 
-  /// @brief Method get_maxPlayerCount, addr 0x69eea8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_maxPlayerCount, addr 0x69d5d04, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_maxPlayerCount();
 
-  /// @brief Method get_messages, addr 0x69ef9c4, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method get_messages, addr 0x69d6c3c, size 0xa8, virtual false, abstract: false, final false
   static inline ::ArrayW<::StringW> get_messages();
 
-  /// @brief Method get_notificationBehavior, addr 0x69eeeb8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_notificationBehavior, addr 0x69d6130, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::PlayerNotifications get_notificationBehavior();
 
-  /// @brief Method get_playerCount, addr 0x69eea30, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_playerCount, addr 0x69d5ca8, size 0x5c, virtual false, abstract: false, final false
   inline int32_t get_playerCount();
 
-  /// @brief Method get_playerJoinedEvent, addr 0x69eeec8, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_playerJoinedEvent, addr 0x69d6140, size 0x64, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::PlayerInputManager_PlayerJoinedEvent* get_playerJoinedEvent();
 
-  /// @brief Method get_playerLeftEvent, addr 0x69eef78, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method get_playerLeftEvent, addr 0x69d61f0, size 0x64, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::PlayerInputManager_PlayerLeftEvent* get_playerLeftEvent();
 
-  /// @brief Method get_playerPrefab, addr 0x69ef2c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_playerPrefab, addr 0x69d6540, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::GameObject> get_playerPrefab();
 
-  /// @brief Method get_splitScreen, addr 0x69ee290, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_splitScreen, addr 0x69d5508, size 0x8, virtual false, abstract: false, final false
   inline bool get_splitScreen();
 
-  /// @brief Method get_splitScreenArea, addr 0x69eea24, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_splitScreenArea, addr 0x69d5c9c, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Rect get_splitScreenArea();
 
-  /// @brief Method remove_onPlayerJoined, addr 0x69ef0d0, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method remove_onPlayerJoined, addr 0x69d6348, size 0xa8, virtual false, abstract: false, final false
   inline void remove_onPlayerJoined(::System::Action_1<::UnityW<::UnityEngine::InputSystem::PlayerInput>>* value);
 
-  /// @brief Method remove_onPlayerLeft, addr 0x69ef220, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method remove_onPlayerLeft, addr 0x69d6498, size 0xa8, virtual false, abstract: false, final false
   inline void remove_onPlayerLeft(::System::Action_1<::UnityW<::UnityEngine::InputSystem::PlayerInput>>* value);
 
   static inline void setStaticF__instance_k__BackingField(::UnityW<::UnityEngine::InputSystem::PlayerInputManager> value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_instance, addr 0x69ef324, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method set_instance, addr 0x69d659c, size 0x50, virtual false, abstract: false, final false
   static inline void set_instance(::UnityEngine::InputSystem::PlayerInputManager* value);
 
-  /// @brief Method set_joinAction, addr 0x69eee14, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method set_joinAction, addr 0x69d608c, size 0xa4, virtual false, abstract: false, final false
   inline void set_joinAction(::UnityEngine::InputSystem::InputActionProperty value);
 
-  /// @brief Method set_joinBehavior, addr 0x69eeaa4, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method set_joinBehavior, addr 0x69d5d1c, size 0x50, virtual false, abstract: false, final false
   inline void set_joinBehavior(::UnityEngine::InputSystem::PlayerJoinBehavior value);
 
-  /// @brief Method set_notificationBehavior, addr 0x69eeec0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_notificationBehavior, addr 0x69d6138, size 0x8, virtual false, abstract: false, final false
   inline void set_notificationBehavior(::UnityEngine::InputSystem::PlayerNotifications value);
 
-  /// @brief Method set_playerPrefab, addr 0x69ef2d0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_playerPrefab, addr 0x69d6548, size 0x8, virtual false, abstract: false, final false
   inline void set_playerPrefab(::UnityEngine::GameObject* value);
 
-  /// @brief Method set_splitScreen, addr 0x69ee298, size 0x21c, virtual false, abstract: false, final false
+  /// @brief Method set_splitScreen, addr 0x69d5510, size 0x21c, virtual false, abstract: false, final false
   inline void set_splitScreen(bool value);
 
 protected:
@@ -513,7 +513,7 @@ public:
   static constexpr ::ConstString PlayerLeftMessage{ u"OnPlayerLeft" };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10775 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10773 };
 
   /// [SerializeField]
   /// @brief Field m_NotificationBehavior, offset: 0x20, size: 0x4, def value: None

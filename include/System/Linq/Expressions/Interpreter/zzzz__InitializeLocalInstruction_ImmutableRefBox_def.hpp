@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/Interpreter/InitializeLocalInstruction_ImmutableRefBox.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Linq/Expressions/Interpreter/zzzz__InitializeLocalInstruction_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(InitializeLocalInstruction_ImmutableRefBox)
 namespace System::Linq::Expressions::Interpreter {
@@ -28,13 +28,13 @@ public:
 
   static inline ::GlobalNamespace::InitializeLocalInstruction_ImmutableRefBox* New_ctor(int32_t index);
 
-  /// @brief Method Run, addr 0x640c388, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method Run, addr 0x63f3600, size 0xc4, virtual true, abstract: false, final false
   inline int32_t Run(::System::Linq::Expressions::Interpreter::InterpretedFrame* frame);
 
-  /// @brief Method .ctor, addr 0x640c380, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63f35f8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t index);
 
-  /// @brief Method get_InstructionName, addr 0x640c44c, size 0x44, virtual true, abstract: false, final false
+  /// @brief Method get_InstructionName, addr 0x63f36c4, size 0x44, virtual true, abstract: false, final false
   inline ::StringW get_InstructionName();
 
 protected:
@@ -52,7 +52,7 @@ public:
   InitializeLocalInstruction_ImmutableRefBox(InitializeLocalInstruction_ImmutableRefBox const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17030 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17028 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/UIR/RenderTreeManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -377,35 +377,35 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method ConvertEntriesToCommands, addr 0x71c1c48, size 0x2b4, virtual false, abstract: false, final false
+  /// @brief Method ConvertEntriesToCommands, addr 0x71a8ecc, size 0x2b4, virtual false, abstract: false, final false
   inline void ConvertEntriesToCommands(::by_ref<::UnityEngine::UIElements::UIR::ChainBuilderStats> stats);
 
-  /// @brief Method DepthFirstOnVisualsChanged, addr 0x71c1630, size 0x4b8, virtual false, abstract: false, final false
+  /// @brief Method DepthFirstOnVisualsChanged, addr 0x71a88b4, size 0x4b8, virtual false, abstract: false, final false
   inline void DepthFirstOnVisualsChanged(::UnityEngine::UIElements::UIR::RenderData* renderData, uint32_t dirtyID, bool hierarchical,
                                          ::by_ref<::UnityEngine::UIElements::UIR::ChainBuilderStats> stats);
 
-  /// @brief Method Dispose, addr 0x71c2328, size 0x68, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x71a95ac, size 0x68, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x71c2390, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x71a9614, size 0x3c, virtual false, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method DoUpdateOpacityId, addr 0x71c1efc, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method DoUpdateOpacityId, addr 0x71a9180, size 0xf0, virtual false, abstract: false, final false
   static inline void DoUpdateOpacityId(::UnityEngine::UIElements::UIR::RenderData* renderData, ::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager,
                                        ::UnityEngine::UIElements::UIR::MeshHandle* mesh);
 
   static inline ::UnityEngine::UIElements::UIR::RenderTreeManager_VisualChangesProcessor* New_ctor(::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager);
 
-  /// @brief Method ProcessOnVisualsChanged, addr 0x71c15ec, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method ProcessOnVisualsChanged, addr 0x71a8870, size 0x44, virtual false, abstract: false, final false
   inline void ProcessOnVisualsChanged(::UnityEngine::UIElements::UIR::RenderData* renderData, uint32_t dirtyID, ::by_ref<::UnityEngine::UIElements::UIR::ChainBuilderStats> stats);
 
-  /// @brief Method ScheduleMeshGenerationJobs, addr 0x71c15c8, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method ScheduleMeshGenerationJobs, addr 0x71a884c, size 0x24, virtual false, abstract: false, final false
   inline void ScheduleMeshGenerationJobs();
 
-  /// @brief Method UpdateOpacityId, addr 0x71c1ae8, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method UpdateOpacityId, addr 0x71a8d6c, size 0xfc, virtual false, abstract: false, final false
   static inline void UpdateOpacityId(::UnityEngine::UIElements::UIR::RenderData* renderData, ::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager);
 
-  /// @brief Method UpdateWorldFlipsWinding, addr 0x71c1be4, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method UpdateWorldFlipsWinding, addr 0x71a8e68, size 0x2c, virtual false, abstract: false, final false
   static inline void UpdateWorldFlipsWinding(::UnityEngine::UIElements::UIR::RenderData* renderData);
 
   constexpr bool const& __cordl_internal_get__disposed_k__BackingField() const;
@@ -446,7 +446,7 @@ public:
 
   constexpr void __cordl_internal_set_m_RenderTreeManager(::UnityEngine::UIElements::UIR::RenderTreeManager* value);
 
-  /// @brief Method .ctor, addr 0x71c1468, size 0x160, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71a86ec, size 0x160, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager);
 
   static inline ::Unity::Profiling::ProfilerMarker getStaticF_k_ConvertEntriesToCommandsMarker();
@@ -456,13 +456,13 @@ public:
   static inline ::Unity::Profiling::ProfilerMarker getStaticF_k_UpdateOpacityIdMarker();
 
   /// [CompilerGenerated]
-  /// @brief Method get_disposed, addr 0x71c2318, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_disposed, addr 0x71a959c, size 0x8, virtual false, abstract: false, final false
   inline bool get_disposed();
 
-  /// @brief Method get_elementBuilder, addr 0x71c1458, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_elementBuilder, addr 0x71a86dc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::BaseElementBuilder* get_elementBuilder();
 
-  /// @brief Method get_meshGenerationContext, addr 0x71c1460, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_meshGenerationContext, addr 0x71a86e4, size 0x8, virtual false, abstract: false, final false
   inline Il2CppObject* get_meshGenerationContext();
 
   /// @brief Convert to "::System::IDisposable"
@@ -475,7 +475,7 @@ public:
   static inline void setStaticF_k_UpdateOpacityIdMarker(::Unity::Profiling::ProfilerMarker value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_disposed, addr 0x71c2320, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_disposed, addr 0x71a95a4, size 0x8, virtual false, abstract: false, final false
   inline void set_disposed(bool value);
 
 protected:
@@ -561,22 +561,22 @@ public:
 
   static inline ::UnityEngine::UIElements::UIR::RenderTreeManager___c* New_ctor();
 
-  /// @brief Method <.ctor>b__40_0, addr 0x71c2520, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method <.ctor>b__40_0, addr 0x71a97a4, size 0x54, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::RenderChainCommand* __ctor_b__40_0();
 
-  /// @brief Method <.ctor>b__40_1, addr 0x71c25b8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method <.ctor>b__40_1, addr 0x71a983c, size 0x14, virtual false, abstract: false, final false
   inline void __ctor_b__40_1(::UnityEngine::UIElements::UIR::RenderChainCommand* cmd);
 
-  /// @brief Method <.ctor>b__40_2, addr 0x71c2650, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method <.ctor>b__40_2, addr 0x71a98d4, size 0x78, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::ExtraRenderData* __ctor_b__40_2();
 
-  /// @brief Method <.ctor>b__40_3, addr 0x71c26c8, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method <.ctor>b__40_3, addr 0x71a994c, size 0x44, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::RenderData* __ctor_b__40_3();
 
-  /// @brief Method <.ctor>b__40_4, addr 0x71c270c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method <.ctor>b__40_4, addr 0x71a9990, size 0x58, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::RenderTree* __ctor_b__40_4();
 
-  /// @brief Method .ctor, addr 0x71c251c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71a97a0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::UIR::RenderTreeManager___c* getStaticF___9();
@@ -822,126 +822,126 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method AllocCommand, addr 0x71c0ac0, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method AllocCommand, addr 0x71a7d44, size 0x54, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::RenderChainCommand* AllocCommand();
 
-  /// @brief Method CancelInsertion, addr 0x71b71a4, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method CancelInsertion, addr 0x719e428, size 0x118, virtual false, abstract: false, final false
   inline void CancelInsertion(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method DepthFirstProcessChanges, addr 0x71bf024, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method DepthFirstProcessChanges, addr 0x71a62a8, size 0x4c, virtual false, abstract: false, final false
   inline void DepthFirstProcessChanges(::UnityEngine::UIElements::UIR::RenderTree* renderTree);
 
-  /// @brief Method DepthFirstRepaintTextured, addr 0x71c0c00, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method DepthFirstRepaintTextured, addr 0x71a7e84, size 0x64, virtual false, abstract: false, final false
   inline void DepthFirstRepaintTextured(::UnityEngine::UIElements::UIR::RenderData* renderData);
 
-  /// @brief Method DepthFirstRepaintTextured, addr 0x71c0bb0, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method DepthFirstRepaintTextured, addr 0x71a7e34, size 0x50, virtual false, abstract: false, final false
   inline void DepthFirstRepaintTextured(::UnityEngine::UIElements::UIR::RenderTree* renderTree);
 
-  /// @brief Method Dispose, addr 0x71bec68, size 0x68, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x71a5eec, size 0x68, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x71becd0, size 0x2c4, virtual false, abstract: false, final false
+  /// @brief Method Dispose, addr 0x71a5f54, size 0x2c4, virtual false, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method DrawStats, addr 0x71bf834, size 0xbe0, virtual false, abstract: false, final false
+  /// @brief Method DrawStats, addr 0x71a6ab8, size 0xbe0, virtual false, abstract: false, final false
   inline void DrawStats();
 
-  /// @brief Method FreeCommand, addr 0x71c0b14, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method FreeCommand, addr 0x71a7d98, size 0x8c, virtual false, abstract: false, final false
   inline void FreeCommand(::UnityEngine::UIElements::UIR::RenderChainCommand* cmd);
 
-  /// @brief Method FreeExtraData, addr 0x71b8cfc, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method FreeExtraData, addr 0x719ff80, size 0x114, virtual false, abstract: false, final false
   inline void FreeExtraData(::UnityEngine::UIElements::UIR::RenderData* renderData);
 
-  /// @brief Method FreeExtraMeshes, addr 0x71b8c08, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method FreeExtraMeshes, addr 0x719fe8c, size 0xf4, virtual false, abstract: false, final false
   inline void FreeExtraMeshes(::UnityEngine::UIElements::UIR::RenderData* renderData);
 
-  /// @brief Method GetOrAddExtraData, addr 0x71b9a1c, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method GetOrAddExtraData, addr 0x71a0ca0, size 0x100, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::ExtraRenderData* GetOrAddExtraData(::UnityEngine::UIElements::UIR::RenderData* renderData);
 
-  /// @brief Method GetPooledRenderData, addr 0x71b72bc, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method GetPooledRenderData, addr 0x719e540, size 0x68, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::RenderData* GetPooledRenderData();
 
-  /// @brief Method GetPooledRenderTree, addr 0x71b7324, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method GetPooledRenderTree, addr 0x719e5a8, size 0x80, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::RenderTree* GetPooledRenderTree(::UnityEngine::UIElements::UIR::RenderTreeManager* renderTreeManager,
                                                                          ::UnityEngine::UIElements::UIR::RenderData* rootRenderData);
 
-  /// @brief Method InsertExtraMesh, addr 0x71c0c64, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method InsertExtraMesh, addr 0x71a7ee8, size 0xcc, virtual false, abstract: false, final false
   inline void InsertExtraMesh(::UnityEngine::UIElements::UIR::RenderData* renderData, ::UnityEngine::UIElements::UIR::MeshHandle* mesh);
 
-  /// @brief Method InsertTexture, addr 0x71c0d30, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method InsertTexture, addr 0x71a7fb4, size 0xc8, virtual false, abstract: false, final false
   inline void InsertTexture(::UnityEngine::UIElements::UIR::RenderData* renderData, ::UnityEngine::Texture* src, ::UnityEngine::UIElements::TextureId id, bool isAtlas);
 
-  /// @brief Method InsertVectorImage, addr 0x71c0df8, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method InsertVectorImage, addr 0x71a807c, size 0x13c, virtual false, abstract: false, final false
   inline void InsertVectorImage(::UnityEngine::UIElements::UIR::RenderData* renderData, ::UnityEngine::UIElements::VectorImage* vi);
 
   static inline ::UnityEngine::UIElements::UIR::RenderTreeManager* New_ctor(::UnityEngine::UIElements::BaseVisualElementPanel* panel);
 
-  /// @brief Method ProcessChanges, addr 0x71bf070, size 0x260, virtual false, abstract: false, final false
+  /// @brief Method ProcessChanges, addr 0x71a62f4, size 0x260, virtual false, abstract: false, final false
   inline void ProcessChanges();
 
-  /// @brief Method ProcessChildAdded, addr 0x71bf2d0, size 0x1e4, virtual false, abstract: false, final false
+  /// @brief Method ProcessChildAdded, addr 0x71a6554, size 0x1e4, virtual false, abstract: false, final false
   inline void ProcessChildAdded(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method RegisterDirty, addr 0x71c0874, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method RegisterDirty, addr 0x71a7af8, size 0xb8, virtual false, abstract: false, final false
   inline void RegisterDirty(::UnityEngine::UIElements::VisualElement* ve, ::UnityEngine::UIElements::UIR::RenderDataDirtyTypes dirtyTypes,
                             ::UnityEngine::UIElements::UIR::RenderDataDirtyTypeClasses dirtyClasses);
 
-  /// @brief Method RenderNestedTrees, addr 0x71bf4b4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method RenderNestedTrees, addr 0x71a6738, size 0x18, virtual false, abstract: false, final false
   inline void RenderNestedTrees();
 
-  /// @brief Method RenderRootTree, addr 0x71bf65c, size 0x1d8, virtual false, abstract: false, final false
+  /// @brief Method RenderRootTree, addr 0x71a68e0, size 0x1d8, virtual false, abstract: false, final false
   inline void RenderRootTree();
 
-  /// @brief Method RenderSingleTree, addr 0x71bd4cc, size 0x670, virtual false, abstract: false, final false
+  /// @brief Method RenderSingleTree, addr 0x71a4750, size 0x670, virtual false, abstract: false, final false
   inline void RenderSingleTree(::UnityEngine::UIElements::UIR::RenderTree* renderTree, ::UnityEngine::RenderTexture* nestedTreeRT, ::UnityEngine::RectInt nestedTreeViewport,
                                ::UnityEngine::Rect bounds);
 
-  /// @brief Method RepaintTexturedElements, addr 0x71c0ba0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method RepaintTexturedElements, addr 0x71a7e24, size 0x10, virtual false, abstract: false, final false
   inline void RepaintTexturedElements();
 
-  /// @brief Method ResetGraphicEntries, addr 0x71b8abc, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method ResetGraphicEntries, addr 0x719fd40, size 0x14c, virtual false, abstract: false, final false
   inline void ResetGraphicEntries(::UnityEngine::UIElements::UIR::RenderData* renderData);
 
-  /// @brief Method ReturnPoolRenderData, addr 0x71b8e10, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method ReturnPoolRenderData, addr 0x71a0094, size 0x9c, virtual false, abstract: false, final false
   inline void ReturnPoolRenderData(::UnityEngine::UIElements::UIR::RenderData* data);
 
-  /// @brief Method ReturnPoolRenderTree, addr 0x71b8a34, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method ReturnPoolRenderTree, addr 0x719fcb8, size 0x88, virtual false, abstract: false, final false
   inline void ReturnPoolRenderTree(::UnityEngine::UIElements::UIR::RenderTree* tree);
 
-  /// @brief Method ReverseDepthFirstDisposeRenderTrees, addr 0x71bef94, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method ReverseDepthFirstDisposeRenderTrees, addr 0x71a6218, size 0x88, virtual false, abstract: false, final false
   static inline void ReverseDepthFirstDisposeRenderTrees(::UnityEngine::UIElements::UIR::RenderTree* renderTree);
 
-  /// @brief Method SerializeRootTreeCommands, addr 0x71bf4cc, size 0x190, virtual false, abstract: false, final false
+  /// @brief Method SerializeRootTreeCommands, addr 0x71a6750, size 0x190, virtual false, abstract: false, final false
   inline void SerializeRootTreeCommands();
 
-  /// @brief Method UIEOnChildAdded, addr 0x71c0414, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method UIEOnChildAdded, addr 0x71a7698, size 0xd4, virtual false, abstract: false, final false
   inline void UIEOnChildAdded(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method UIEOnChildRemoving, addr 0x71c06a0, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method UIEOnChildRemoving, addr 0x71a7924, size 0x108, virtual false, abstract: false, final false
   inline void UIEOnChildRemoving(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method UIEOnChildrenReordered, addr 0x71c0508, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method UIEOnChildrenReordered, addr 0x71a778c, size 0x198, virtual false, abstract: false, final false
   inline void UIEOnChildrenReordered(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method UIEOnClippingChanged, addr 0x71b754c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method UIEOnClippingChanged, addr 0x719e7d0, size 0x28, virtual false, abstract: false, final false
   inline void UIEOnClippingChanged(::UnityEngine::UIElements::VisualElement* ve, bool hierarchical);
 
-  /// @brief Method UIEOnColorChanged, addr 0x71c092c, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method UIEOnColorChanged, addr 0x71a7bb0, size 0x10, virtual false, abstract: false, final false
   inline void UIEOnColorChanged(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method UIEOnDisableRenderingChanged, addr 0x71c093c, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method UIEOnDisableRenderingChanged, addr 0x71a7bc0, size 0x80, virtual false, abstract: false, final false
   inline void UIEOnDisableRenderingChanged(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method UIEOnOpacityChanged, addr 0x71b7574, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method UIEOnOpacityChanged, addr 0x719e7f8, size 0x28, virtual false, abstract: false, final false
   inline void UIEOnOpacityChanged(::UnityEngine::UIElements::VisualElement* ve, bool hierarchical);
 
-  /// @brief Method UIEOnRenderHintsChanged, addr 0x71c07a8, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method UIEOnRenderHintsChanged, addr 0x71a7a2c, size 0xcc, virtual false, abstract: false, final false
   inline void UIEOnRenderHintsChanged(::UnityEngine::UIElements::VisualElement* ve);
 
-  /// @brief Method UIEOnTransformOrSizeChanged, addr 0x71c04e8, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method UIEOnTransformOrSizeChanged, addr 0x71a776c, size 0x20, virtual false, abstract: false, final false
   inline void UIEOnTransformOrSizeChanged(::UnityEngine::UIElements::VisualElement* ve, bool transformChanged, bool clipRectSizeChanged);
 
-  /// @brief Method UIEOnVisualsChanged, addr 0x71b759c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method UIEOnVisualsChanged, addr 0x719e820, size 0x28, virtual false, abstract: false, final false
   inline void UIEOnVisualsChanged(::UnityEngine::UIElements::VisualElement* ve, bool hierarchical);
 
   constexpr ::UnityEngine::UIElements::AtlasBase* const& __cordl_internal_get__atlas_k__BackingField() const;
@@ -1161,7 +1161,7 @@ public:
 
   constexpr void __cordl_internal_set_shaderInfoAllocator(::UnityEngine::UIElements::UIR::UIRVEShaderInfoAllocator* value);
 
-  /// @brief Method .ctor, addr 0x71be130, size 0xb28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71a53b4, size 0xb28, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::BaseVisualElementPanel* panel);
 
   static inline ::Unity::Profiling::ProfilerMarker getStaticF_k_MarkerProcess();
@@ -1171,81 +1171,81 @@ public:
   static inline ::UnityEngine::UIElements::UIR::EntryPool* getStaticF_s_SharedEntryPool();
 
   /// [CompilerGenerated]
-  /// @brief Method get_atlas, addr 0x71c09dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_atlas, addr 0x71a7c60, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::AtlasBase* get_atlas();
 
   /// [CompilerGenerated]
-  /// @brief Method get_device, addr 0x71c09cc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_device, addr 0x71a7c50, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::UIRenderDevice* get_device();
 
   /// [CompilerGenerated]
-  /// @brief Method get_disposed, addr 0x71bec58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_disposed, addr 0x71a5edc, size 0x8, virtual false, abstract: false, final false
   inline bool get_disposed();
 
   /// [CompilerGenerated]
-  /// @brief Method get_drawInCameras, addr 0x71c0aa8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_drawInCameras, addr 0x71a7d2c, size 0x8, virtual false, abstract: false, final false
   inline bool get_drawInCameras();
 
   /// [CompilerGenerated]
-  /// @brief Method get_drawStats, addr 0x71c0a98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_drawStats, addr 0x71a7d1c, size 0x8, virtual false, abstract: false, final false
   inline bool get_drawStats();
 
-  /// @brief Method get_elementBuilder, addr 0x71b9b1c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_elementBuilder, addr 0x71a0da0, size 0x18, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::BaseElementBuilder* get_elementBuilder();
 
-  /// @brief Method get_entryPool, addr 0x71c0a14, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_entryPool, addr 0x71a7c98, size 0x5c, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::EntryPool* get_entryPool();
 
   /// [CompilerGenerated]
-  /// @brief Method get_forceGammaRendering, addr 0x71c0ab8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_forceGammaRendering, addr 0x71a7d3c, size 0x8, virtual false, abstract: false, final false
   inline bool get_forceGammaRendering();
 
   /// [CompilerGenerated]
-  /// @brief Method get_isFlat, addr 0x71c0ab0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isFlat, addr 0x71a7d34, size 0x8, virtual false, abstract: false, final false
   inline bool get_isFlat();
 
   /// [CompilerGenerated]
-  /// @brief Method get_jobManager, addr 0x71c0a88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_jobManager, addr 0x71a7d0c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::JobManager* get_jobManager();
 
-  /// @brief Method get_meshGenerationDeferrer, addr 0x71c0a70, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_meshGenerationDeferrer, addr 0x71a7cf4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::MeshGenerationDeferrer* get_meshGenerationDeferrer();
 
   /// [CompilerGenerated]
-  /// @brief Method get_meshGenerationNodeManager, addr 0x71c0a78, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_meshGenerationNodeManager, addr 0x71a7cfc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::MeshGenerationNodeManager* get_meshGenerationNodeManager();
 
   /// [CompilerGenerated]
-  /// @brief Method get_meshWriteDataPool, addr 0x71c0a0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_meshWriteDataPool, addr 0x71a7c90, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::MeshWriteDataPool* get_meshWriteDataPool();
 
   /// [CompilerGenerated]
-  /// @brief Method get_opacityIdAccelerator, addr 0x71be110, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_opacityIdAccelerator, addr 0x71a5394, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::OpacityIdAccelerator* get_opacityIdAccelerator();
 
   /// [CompilerGenerated]
-  /// @brief Method get_panel, addr 0x71c09bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_panel, addr 0x71a7c40, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::BaseVisualElementPanel* get_panel();
 
-  /// @brief Method get_statsByRef, addr 0x71bf01c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_statsByRef, addr 0x71a62a0, size 0x8, virtual false, abstract: false, final false
   inline ::by_ref<::UnityEngine::UIElements::UIR::ChainBuilderStats> get_statsByRef();
 
   /// [CompilerGenerated]
-  /// @brief Method get_tempMeshAllocator, addr 0x71c09fc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_tempMeshAllocator, addr 0x71a7c80, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::TempMeshAllocatorImpl* get_tempMeshAllocator();
 
-  /// @brief Method get_textureRegistry, addr 0x71be100, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_textureRegistry, addr 0x71a5384, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::TextureRegistry* get_textureRegistry();
 
   /// [CompilerGenerated]
-  /// @brief Method get_textureSlotCount, addr 0x71be120, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_textureSlotCount, addr 0x71a53a4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::TextureSlotCount get_textureSlotCount();
 
   /// [CompilerGenerated]
-  /// @brief Method get_vectorImageManager, addr 0x71c09ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_vectorImageManager, addr 0x71a7c70, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::VectorImageManager* get_vectorImageManager();
 
-  /// @brief Method get_visualChangesProcessor, addr 0x71be108, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_visualChangesProcessor, addr 0x71a538c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::UIR::RenderTreeManager_VisualChangesProcessor* get_visualChangesProcessor();
 
   /// @brief Convert to "::System::IDisposable"
@@ -1258,50 +1258,50 @@ public:
   static inline void setStaticF_s_SharedEntryPool(::UnityEngine::UIElements::UIR::EntryPool* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_atlas, addr 0x71c09e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_atlas, addr 0x71a7c68, size 0x8, virtual false, abstract: false, final false
   inline void set_atlas(::UnityEngine::UIElements::AtlasBase* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_device, addr 0x71c09d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_device, addr 0x71a7c58, size 0x8, virtual false, abstract: false, final false
   inline void set_device(::UnityEngine::UIElements::UIR::UIRenderDevice* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_disposed, addr 0x71bec60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_disposed, addr 0x71a5ee4, size 0x8, virtual false, abstract: false, final false
   inline void set_disposed(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_drawStats, addr 0x71c0aa0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_drawStats, addr 0x71a7d24, size 0x8, virtual false, abstract: false, final false
   inline void set_drawStats(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_jobManager, addr 0x71c0a90, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_jobManager, addr 0x71a7d14, size 0x8, virtual false, abstract: false, final false
   inline void set_jobManager(::UnityEngine::UIElements::UIR::JobManager* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_meshGenerationNodeManager, addr 0x71c0a80, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_meshGenerationNodeManager, addr 0x71a7d04, size 0x8, virtual false, abstract: false, final false
   inline void set_meshGenerationNodeManager(::UnityEngine::UIElements::MeshGenerationNodeManager* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_opacityIdAccelerator, addr 0x71be118, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_opacityIdAccelerator, addr 0x71a539c, size 0x8, virtual false, abstract: false, final false
   inline void set_opacityIdAccelerator(::UnityEngine::UIElements::UIR::OpacityIdAccelerator* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_panel, addr 0x71c09c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_panel, addr 0x71a7c48, size 0x8, virtual false, abstract: false, final false
   inline void set_panel(::UnityEngine::UIElements::BaseVisualElementPanel* value);
 
-  /// @brief Method set_rootRenderTree, addr 0x71b73a4, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method set_rootRenderTree, addr 0x719e628, size 0x78, virtual false, abstract: false, final false
   inline void set_rootRenderTree(::UnityEngine::UIElements::UIR::RenderTree* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_tempMeshAllocator, addr 0x71c0a04, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_tempMeshAllocator, addr 0x71a7c88, size 0x8, virtual false, abstract: false, final false
   inline void set_tempMeshAllocator(::UnityEngine::UIElements::UIR::TempMeshAllocatorImpl* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_textureSlotCount, addr 0x71be128, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_textureSlotCount, addr 0x71a53ac, size 0x8, virtual false, abstract: false, final false
   inline void set_textureSlotCount(::UnityEngine::UIElements::TextureSlotCount value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_vectorImageManager, addr 0x71c09f4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_vectorImageManager, addr 0x71a7c78, size 0x8, virtual false, abstract: false, final false
   inline void set_vectorImageManager(::UnityEngine::UIElements::UIR::VectorImageManager* value);
 
 protected:

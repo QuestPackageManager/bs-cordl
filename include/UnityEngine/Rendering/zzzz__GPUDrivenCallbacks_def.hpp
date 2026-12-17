@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/GPUDrivenCallbacks.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -48,13 +48,13 @@ class CORDL_TYPE GPUDrivenCallbacks : public ::System::Object {
 public:
   // Declarations
   /// [RequiredByNativeCode(GenerateProxy = true)]
-  /// @brief Method InvokeGPUDrivenLODGroupDataNativeCallback, addr 0x6fc6e74, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method InvokeGPUDrivenLODGroupDataNativeCallback, addr 0x6fae0f8, size 0x20, virtual false, abstract: false, final false
   static inline void InvokeGPUDrivenLODGroupDataNativeCallback(::UnityEngine::Rendering::GPUDrivenLODGroupDataNativeCallback* callback,
                                                                /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::GPUDrivenLODGroupDataNative const> lodGroupDataNative,
                                                                ::UnityEngine::Rendering::GPUDrivenLODGroupDataCallback* target);
 
   /// [RequiredByNativeCode(GenerateProxy = true)]
-  /// @brief Method InvokeGPUDrivenRendererDataNativeCallback, addr 0x6fc6e94, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method InvokeGPUDrivenRendererDataNativeCallback, addr 0x6fae118, size 0x20, virtual false, abstract: false, final false
   static inline void InvokeGPUDrivenRendererDataNativeCallback(::UnityEngine::Rendering::GPUDrivenRendererDataNativeCallback* callback,
                                                                /* [IsReadOnly] */ ::by_ref<::UnityEngine::Rendering::GPUDrivenRendererGroupDataNative const> rendererDataNative,
                                                                ::System::Collections::Generic::List_1<::UnityW<::UnityEngine::Mesh>>* meshes,
@@ -76,7 +76,7 @@ public:
   GPUDrivenCallbacks(GPUDrivenCallbacks const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10491 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10489 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

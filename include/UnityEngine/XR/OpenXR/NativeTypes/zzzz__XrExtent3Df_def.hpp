@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/XR/OpenXR/NativeTypes/XrExtent3Df.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cmath>
@@ -37,28 +37,28 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::XR::OpenXR::NativeTypes::XrExtent3Df>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::XR::OpenXR::NativeTypes::XrExtent3Df>*();
 
-  /// @brief Method Equals, addr 0x6e86c44, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x6e6debc, size 0x84, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x6e86a0c, size 0xbc, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x6e6dc84, size 0xbc, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::XR::OpenXR::NativeTypes::XrExtent3Df other);
 
-  /// @brief Method GetHashCode, addr 0x6e86cc8, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x6e6df40, size 0x94, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method .ctor, addr 0x6e86c38, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e6deb0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(float_t width, float_t height, float_t depth);
 
   /// [CompilerGenerated]
-  /// @brief Method get_depth, addr 0x6e86c30, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_depth, addr 0x6e6dea8, size 0x8, virtual false, abstract: false, final false
   inline float_t get_depth();
 
   /// [CompilerGenerated]
-  /// @brief Method get_height, addr 0x6e86c28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_height, addr 0x6e6dea0, size 0x8, virtual false, abstract: false, final false
   inline float_t get_height();
 
   /// [CompilerGenerated]
-  /// @brief Method get_width, addr 0x6e86c20, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_width, addr 0x6e6de98, size 0x8, virtual false, abstract: false, final false
   inline float_t get_width();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::XR::OpenXR::NativeTypes::XrExtent3Df>"
@@ -73,7 +73,7 @@ public:
   constexpr XrExtent3Df(float_t _width_k__BackingField, float_t _height_k__BackingField, float_t _depth_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17639 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17637 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0xc };

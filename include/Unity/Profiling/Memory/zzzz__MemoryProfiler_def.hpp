@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Unity/Profiling/Memory/MemoryProfiler.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(MemoryProfiler)
 namespace System {
@@ -55,21 +55,21 @@ public:
   __declspec(property(get = getStaticF_m_SnapshotFinished, put = setStaticF_m_SnapshotFinished)) ::System::Action_2<::StringW, bool>* m_SnapshotFinished;
 
   /// [RequiredByNativeCode]
-  /// @brief Method FinalizeSnapshot, addr 0x6eee5b4, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method FinalizeSnapshot, addr 0x6ed582c, size 0x88, virtual false, abstract: false, final false
   static inline void FinalizeSnapshot(::StringW path, bool result);
 
   /// [RequiredByNativeCode]
-  /// @brief Method PrepareMetadata, addr 0x6eee268, size 0x1f8, virtual false, abstract: false, final false
+  /// @brief Method PrepareMetadata, addr 0x6ed54e0, size 0x1f8, virtual false, abstract: false, final false
   static inline ::ArrayW<uint8_t> PrepareMetadata();
 
   /// [RequiredByNativeCode]
-  /// @brief Method SaveScreenshotToDisk, addr 0x6eee63c, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method SaveScreenshotToDisk, addr 0x6ed58b4, size 0xf0, virtual false, abstract: false, final false
   static inline void SaveScreenshotToDisk(::StringW path, bool result, ::System::IntPtr pixelsPtr, int32_t pixelsCount, ::UnityEngine::TextureFormat format, int32_t width, int32_t height);
 
-  /// @brief Method WriteIntToByteArray, addr 0x6eee460, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method WriteIntToByteArray, addr 0x6ed56d8, size 0x88, virtual false, abstract: false, final false
   static inline int32_t WriteIntToByteArray(::ArrayW<uint8_t> array, int32_t offset, int32_t value);
 
-  /// @brief Method WriteStringToByteArray, addr 0x6eee4e8, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method WriteStringToByteArray, addr 0x6ed5760, size 0x78, virtual false, abstract: false, final false
   static inline int32_t WriteStringToByteArray(::ArrayW<uint8_t> array, int32_t offset, ::StringW value);
 
   static inline ::System::Action_1<::Unity::Profiling::Memory::MemorySnapshotMetadata*>* getStaticF_CreatingMetadata();
@@ -99,7 +99,7 @@ public:
   MemoryProfiler(MemoryProfiler const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9543 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9541 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

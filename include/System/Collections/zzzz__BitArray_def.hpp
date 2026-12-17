@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Collections/BitArray.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(BitArray)
 namespace System::Collections {
@@ -67,15 +67,15 @@ public:
   /// @brief Convert operator to "::System::ICloneable"
   constexpr operator ::System::ICloneable*() noexcept;
 
-  /// @brief Method Clone, addr 0x6040268, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Clone, addr 0x60274d4, size 0x4, virtual true, abstract: false, final true
   inline ::System::Object* Clone();
 
-  /// @brief Method MoveNext, addr 0x604026c, size 0x1a8, virtual true, abstract: false, final false
+  /// @brief Method MoveNext, addr 0x60274d8, size 0x1a8, virtual true, abstract: false, final false
   inline bool MoveNext();
 
   static inline ::System::Collections::BitArray_BitArrayEnumeratorSimple* New_ctor(::System::Collections::BitArray* bitarray);
 
-  /// @brief Method Reset, addr 0x604055c, size 0x78, virtual true, abstract: false, final true
+  /// @brief Method Reset, addr 0x60277c8, size 0x78, virtual true, abstract: false, final true
   inline void Reset();
 
   constexpr ::System::Collections::BitArray* const& __cordl_internal_get_bitarray() const;
@@ -102,10 +102,10 @@ public:
 
   constexpr void __cordl_internal_set_version(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6040244, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60274b0, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::BitArray* bitarray);
 
-  /// @brief Method get_Current, addr 0x6040414, size 0x148, virtual true, abstract: false, final false
+  /// @brief Method get_Current, addr 0x6027680, size 0x148, virtual true, abstract: false, final false
   inline ::System::Object* get_Current();
 
   /// @brief Convert to "::System::Collections::IEnumerator"
@@ -198,19 +198,19 @@ public:
   /// @brief Convert operator to "::System::ICloneable"
   constexpr operator ::System::ICloneable*() noexcept;
 
-  /// @brief Method Clone, addr 0x6040180, size 0x5c, virtual true, abstract: false, final true
+  /// @brief Method Clone, addr 0x60273ec, size 0x5c, virtual true, abstract: false, final true
   inline ::System::Object* Clone();
 
-  /// @brief Method CopyTo, addr 0x603fc20, size 0x4e4, virtual true, abstract: false, final true
+  /// @brief Method CopyTo, addr 0x6026e8c, size 0x4e4, virtual true, abstract: false, final true
   inline void CopyTo(::System::Array* array, int32_t index);
 
-  /// @brief Method Get, addr 0x603f728, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method Get, addr 0x6026994, size 0xd4, virtual false, abstract: false, final false
   inline bool Get(int32_t index);
 
-  /// @brief Method GetArrayLength, addr 0x603f624, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method GetArrayLength, addr 0x6026890, size 0x1c, virtual false, abstract: false, final false
   static inline int32_t GetArrayLength(int32_t n, int32_t div);
 
-  /// @brief Method GetEnumerator, addr 0x60401dc, size 0x68, virtual true, abstract: false, final true
+  /// @brief Method GetEnumerator, addr 0x6027448, size 0x68, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* GetEnumerator();
 
   static inline ::System::Collections::BitArray* New_ctor(::System::Collections::BitArray* bits);
@@ -219,13 +219,13 @@ public:
 
   static inline ::System::Collections::BitArray* New_ctor(int32_t length, bool defaultValue);
 
-  /// @brief Method Or, addr 0x603f974, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method Or, addr 0x6026be0, size 0x110, virtual false, abstract: false, final false
   inline ::System::Collections::BitArray* Or(::System::Collections::BitArray* value);
 
-  /// @brief Method Set, addr 0x603f800, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method Set, addr 0x6026a6c, size 0x118, virtual false, abstract: false, final false
   inline void Set(int32_t index, bool value);
 
-  /// @brief Method SetAll, addr 0x603f918, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method SetAll, addr 0x6026b84, size 0x5c, virtual false, abstract: false, final false
   inline void SetAll(bool value);
 
   constexpr ::System::Object* const& __cordl_internal_get__syncRoot() const;
@@ -252,28 +252,28 @@ public:
 
   constexpr void __cordl_internal_set_m_length(int32_t value);
 
-  /// @brief Method .ctor, addr 0x603f640, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60268ac, size 0xe4, virtual false, abstract: false, final false
   inline void _ctor(::System::Collections::BitArray* bits);
 
-  /// @brief Method .ctor, addr 0x603f4e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6026750, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t length);
 
-  /// @brief Method .ctor, addr 0x603f4ec, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6026758, size 0x138, virtual false, abstract: false, final false
   inline void _ctor(int32_t length, bool defaultValue);
 
-  /// @brief Method get_Count, addr 0x6040104, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_Count, addr 0x6027370, size 0x8, virtual true, abstract: false, final true
   inline int32_t get_Count();
 
-  /// @brief Method get_IsSynchronized, addr 0x6040178, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_IsSynchronized, addr 0x60273e4, size 0x8, virtual true, abstract: false, final true
   inline bool get_IsSynchronized();
 
-  /// @brief Method get_Item, addr 0x603f724, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x6026990, size 0x4, virtual false, abstract: false, final false
   inline bool get_Item(int32_t index);
 
-  /// @brief Method get_Length, addr 0x603fa84, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Length, addr 0x6026cf0, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Length();
 
-  /// @brief Method get_SyncRoot, addr 0x604010c, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method get_SyncRoot, addr 0x6027378, size 0x6c, virtual true, abstract: false, final true
   inline ::System::Object* get_SyncRoot();
 
   /// @brief Convert to "::System::Collections::ICollection"
@@ -285,10 +285,10 @@ public:
   /// @brief Convert to "::System::ICloneable"
   constexpr ::System::ICloneable* i___System__ICloneable() noexcept;
 
-  /// @brief Method set_Item, addr 0x603f7fc, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method set_Item, addr 0x6026a68, size 0x4, virtual false, abstract: false, final false
   inline void set_Item(int32_t index, bool value);
 
-  /// @brief Method set_Length, addr 0x603fa8c, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method set_Length, addr 0x6026cf8, size 0x194, virtual false, abstract: false, final false
   inline void set_Length(int32_t value);
 
 protected:

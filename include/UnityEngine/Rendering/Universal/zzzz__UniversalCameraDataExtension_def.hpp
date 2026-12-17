@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/UniversalCameraDataExtension.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -28,7 +28,7 @@ class CORDL_TYPE UniversalCameraDataExtension : public ::System::Object {
 public:
   // Declarations
   /// [Extension]
-  /// @brief Method GetGPUProjectionMatrixRenderGraph, addr 0x6cb3864, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method GetGPUProjectionMatrixRenderGraph, addr 0x6c9aadc, size 0x44, virtual false, abstract: false, final false
   static inline ::UnityEngine::Matrix4x4 GetGPUProjectionMatrixRenderGraph(::UnityEngine::Rendering::Universal::UniversalCameraData* cameraData, int32_t viewIndex);
 
 protected:
@@ -46,7 +46,7 @@ public:
   UniversalCameraDataExtension(UniversalCameraDataExtension const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12798 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12796 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

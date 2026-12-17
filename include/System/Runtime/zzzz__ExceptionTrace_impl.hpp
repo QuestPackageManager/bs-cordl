@@ -14,7 +14,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::ExceptionTrace::*)(::StringW, ::System::Runtime::Diagnostics::EtwDiagnosticTrace*)>(
     &::System::Runtime::ExceptionTrace::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x65ea720;
+  constexpr static std::size_t addrs = 0x65d1998;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -29,7 +29,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::ArgumentOutOfRangeException* (::System::Runtime::ExceptionTrace::*)(::StringW, ::System::Object*, ::StringW)>(
     &::System::Runtime::ExceptionTrace::ArgumentOutOfRange)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x65ea728;
+  constexpr static std::size_t addrs = 0x65d19a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -44,7 +44,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::ExceptionTrace::*)(::System::Exception*, ::System::Diagnostics::TraceEventType)>(
     &::System::Runtime::ExceptionTrace::TraceHandledException)> {
   constexpr static std::size_t size = 0x238;
-  constexpr static std::size_t addrs = 0x65ea7d4;
+  constexpr static std::size_t addrs = 0x65d1a4c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -58,7 +58,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Runtime::ExceptionTrace::*)(::System::Exception*)>(&::System::Runtime::ExceptionTrace::BreakOnException)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x65eb4dc;
+  constexpr static std::size_t addrs = 0x65d2754;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -113,7 +113,7 @@ template <typename TException>
 inline TException System::Runtime::ExceptionTrace::TraceException(TException exception) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::ExceptionTrace*>(), { "TraceException", { ::i2c::class_of<TException>() }, { ::i2c::type_of<TException>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TException>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TException>() }));
   return ::cordl_internals::RunMethodRethrow<TException>(this, ___internal_method, exception);
 }
 template <typename TException>
@@ -122,7 +122,7 @@ inline TException System::Runtime::ExceptionTrace::TraceException(TException exc
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Runtime::ExceptionTrace*>(),
                                                            { "TraceException", { ::i2c::class_of<TException>() }, { ::i2c::type_of<TException>(), ::i2c::type_of<::StringW>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TException>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TException>() }));
   return ::cordl_internals::RunMethodRethrow<TException>(this, ___internal_method, exception, eventSource);
 }
 inline void System::Runtime::ExceptionTrace::BreakOnException(::System::Exception* exception) {

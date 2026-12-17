@@ -66,7 +66,7 @@ Meta::XR::ImmersiveDebugger::Manager::ManagerUtils::RebuildInspectorForType(::Me
                             { ::i2c::type_of<::Meta::XR::ImmersiveDebugger::UserInterface::IDebugUIPanel*>(), ::i2c::type_of<::Meta::XR::ImmersiveDebugger::Utils::InstanceCache*>(),
                               ::i2c::type_of<::System::Type*>(), ::i2c::type_of<::System::Collections::Generic::List_1<::System::ValueTuple_2<T, ::Meta::XR::ImmersiveDebugger::DebugMember*>>*>(),
                               ::i2c::type_of<::Meta::XR::ImmersiveDebugger::Manager::ManagerUtils_RegisterMember_1<T>*>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(nullptr, ___internal_method, panel, cache, type, memberPairs, memberRegistration);
 }
 // Ctor Parameters []

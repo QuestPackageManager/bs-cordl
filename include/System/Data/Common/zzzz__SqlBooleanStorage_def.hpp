@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Data/Common/SqlBooleanStorage.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Data/Common/zzzz__DataStorage_def.hpp"
 #include "System/Data/SqlTypes/zzzz__SqlBoolean_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SqlBooleanStorage)
 namespace System::Collections {
@@ -38,48 +38,48 @@ public:
   /// @brief Field _values, offset 0x50, size 0x8
   __declspec(property(get = __cordl_internal_get__values, put = __cordl_internal_set__values)) ::ArrayW<::System::Data::SqlTypes::SqlBoolean> _values;
 
-  /// @brief Method Aggregate, addr 0x6522cd4, size 0x458, virtual true, abstract: false, final false
+  /// @brief Method Aggregate, addr 0x6509f4c, size 0x458, virtual true, abstract: false, final false
   inline ::System::Object* Aggregate(::ArrayW<int32_t> records, ::System::Data::AggregateType kind);
 
-  /// @brief Method Compare, addr 0x652312c, size 0xa4, virtual true, abstract: false, final false
+  /// @brief Method Compare, addr 0x650a3a4, size 0xa4, virtual true, abstract: false, final false
   inline int32_t Compare(int32_t recordNo1, int32_t recordNo2);
 
-  /// @brief Method CompareValueTo, addr 0x65231d0, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method CompareValueTo, addr 0x650a448, size 0xb4, virtual true, abstract: false, final false
   inline int32_t CompareValueTo(int32_t recordNo, ::System::Object* value);
 
-  /// @brief Method ConvertObjectToXml, addr 0x65237fc, size 0x260, virtual true, abstract: false, final false
+  /// @brief Method ConvertObjectToXml, addr 0x650aa74, size 0x260, virtual true, abstract: false, final false
   inline ::StringW ConvertObjectToXml(::System::Object* value);
 
-  /// @brief Method ConvertValue, addr 0x6523284, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method ConvertValue, addr 0x650a4fc, size 0x7c, virtual true, abstract: false, final false
   inline ::System::Object* ConvertValue(::System::Object* value);
 
-  /// @brief Method ConvertXmlToObject, addr 0x652354c, size 0x2b0, virtual true, abstract: false, final false
+  /// @brief Method ConvertXmlToObject, addr 0x650a7c4, size 0x2b0, virtual true, abstract: false, final false
   inline ::System::Object* ConvertXmlToObject(::StringW s);
 
-  /// @brief Method Copy, addr 0x6523300, size 0x3c, virtual true, abstract: false, final false
+  /// @brief Method Copy, addr 0x650a578, size 0x3c, virtual true, abstract: false, final false
   inline void Copy(int32_t recordNo1, int32_t recordNo2);
 
-  /// @brief Method CopyValue, addr 0x6523aa8, size 0x104, virtual true, abstract: false, final false
+  /// @brief Method CopyValue, addr 0x650ad20, size 0x104, virtual true, abstract: false, final false
   inline void CopyValue(int32_t record, ::System::Object* store, ::System::Collections::BitArray* nullbits, int32_t storeIndex);
 
-  /// @brief Method Get, addr 0x652333c, size 0x84, virtual true, abstract: false, final false
+  /// @brief Method Get, addr 0x650a5b4, size 0x84, virtual true, abstract: false, final false
   inline ::System::Object* Get(int32_t record);
 
-  /// @brief Method GetEmptyStorage, addr 0x6523a5c, size 0x4c, virtual true, abstract: false, final false
+  /// @brief Method GetEmptyStorage, addr 0x650acd4, size 0x4c, virtual true, abstract: false, final false
   inline ::System::Object* GetEmptyStorage(int32_t recordCount);
 
-  /// @brief Method IsNull, addr 0x65233c0, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method IsNull, addr 0x650a638, size 0x8c, virtual true, abstract: false, final false
   inline bool IsNull(int32_t record);
 
   static inline ::System::Data::Common::SqlBooleanStorage* New_ctor(::System::Data::DataColumn* column);
 
-  /// @brief Method Set, addr 0x652344c, size 0x48, virtual true, abstract: false, final false
+  /// @brief Method Set, addr 0x650a6c4, size 0x48, virtual true, abstract: false, final false
   inline void Set(int32_t record, ::System::Object* value);
 
-  /// @brief Method SetCapacity, addr 0x6523494, size 0xb8, virtual true, abstract: false, final false
+  /// @brief Method SetCapacity, addr 0x650a70c, size 0xb8, virtual true, abstract: false, final false
   inline void SetCapacity(int32_t capacity);
 
-  /// @brief Method SetStorage, addr 0x6523bac, size 0x90, virtual true, abstract: false, final false
+  /// @brief Method SetStorage, addr 0x650ae24, size 0x90, virtual true, abstract: false, final false
   inline void SetStorage(::System::Object* store, ::System::Collections::BitArray* nullbits);
 
   constexpr ::ArrayW<::System::Data::SqlTypes::SqlBoolean> const& __cordl_internal_get__values() const;
@@ -88,7 +88,7 @@ public:
 
   constexpr void __cordl_internal_set__values(::ArrayW<::System::Data::SqlTypes::SqlBoolean> value);
 
-  /// @brief Method .ctor, addr 0x6522ba4, size 0x130, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6509e1c, size 0x130, virtual false, abstract: false, final false
   inline void _ctor(::System::Data::DataColumn* column);
 
 protected:
@@ -106,7 +106,7 @@ public:
   SqlBooleanStorage(SqlBooleanStorage const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14189 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14187 };
 
   /// @brief Field _values, offset: 0x50, size: 0x8, def value: None
   ::ArrayW<::System::Data::SqlTypes::SqlBoolean> ____values;

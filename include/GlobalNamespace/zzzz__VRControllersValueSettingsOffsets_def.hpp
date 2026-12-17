@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/VRControllersValueSettingsOffsets.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__VRControllerTransformOffset_def.hpp"
@@ -46,22 +46,22 @@ public:
 
   constexpr void __cordl_internal_set__controllersProfile(::BeatSaber::GameSettings::ControllerProfilesModel* value);
 
-  /// @brief Method .ctor, addr 0x3a0dc70, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x39f8488, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_alternativeHandling, addr 0x3a0db98, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method get_alternativeHandling, addr 0x39f83b0, size 0x28, virtual true, abstract: false, final false
   inline bool get_alternativeHandling();
 
-  /// @brief Method get_leftPositionOffset, addr 0x3a0dbc0, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method get_leftPositionOffset, addr 0x39f83d8, size 0x2c, virtual true, abstract: false, final false
   inline ::UnityEngine::Vector3 get_leftPositionOffset();
 
-  /// @brief Method get_leftRotationOffset, addr 0x3a0dbec, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method get_leftRotationOffset, addr 0x39f8404, size 0x2c, virtual true, abstract: false, final false
   inline ::UnityEngine::Vector3 get_leftRotationOffset();
 
-  /// @brief Method get_rightPositionOffset, addr 0x3a0dc18, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method get_rightPositionOffset, addr 0x39f8430, size 0x2c, virtual true, abstract: false, final false
   inline ::UnityEngine::Vector3 get_rightPositionOffset();
 
-  /// @brief Method get_rightRotationOffset, addr 0x3a0dc44, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method get_rightRotationOffset, addr 0x39f845c, size 0x2c, virtual true, abstract: false, final false
   inline ::UnityEngine::Vector3 get_rightRotationOffset();
 
 protected:
@@ -79,7 +79,7 @@ public:
   VRControllersValueSettingsOffsets(VRControllersValueSettingsOffsets const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14738 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14736 };
 
   /// [Inject]
   /// @brief Field _controllersProfile, offset: 0x20, size: 0x8, def value: None

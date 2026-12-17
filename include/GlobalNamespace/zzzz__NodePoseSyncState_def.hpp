@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/NodePoseSyncState.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__PoseSerializable_def.hpp"
@@ -87,7 +87,7 @@ public:
   static ::GlobalNamespace::NodePoseSyncState_NodePose const RightController;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19573 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19571 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -121,39 +121,39 @@ public:
   /// @brief Convert operator to "::LiteNetLib::Utils::INetSerializable"
   constexpr operator ::LiteNetLib::Utils::INetSerializable*();
 
-  /// @brief Method ApplyDelta, addr 0x3568ed0, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method ApplyDelta, addr 0x35536e8, size 0x124, virtual false, abstract: false, final false
   inline ::GlobalNamespace::NodePoseSyncState ApplyDelta(/* [IsReadOnly] */ ::by_ref<::GlobalNamespace::NodePoseSyncState const> delta);
 
-  /// @brief Method Deserialize, addr 0x3568c40, size 0x58, virtual true, abstract: false, final true
+  /// @brief Method Deserialize, addr 0x3553458, size 0x58, virtual true, abstract: false, final true
   inline void Deserialize(::LiteNetLib::Utils::NetDataReader* reader);
 
-  /// @brief Method Equals, addr 0x3568d18, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method Equals, addr 0x3553530, size 0x94, virtual false, abstract: false, final false
   inline bool Equals(/* [IsReadOnly] */ ::by_ref<::GlobalNamespace::NodePoseSyncState const> other);
 
-  /// @brief Method GetDelta, addr 0x3568dac, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method GetDelta, addr 0x35535c4, size 0x124, virtual false, abstract: false, final false
   inline ::GlobalNamespace::NodePoseSyncState GetDelta(/* [IsReadOnly] */ ::by_ref<::GlobalNamespace::NodePoseSyncState const> latest);
 
-  /// @brief Method GetSize, addr 0x3568ff4, size 0x7c, virtual true, abstract: false, final true
+  /// @brief Method GetSize, addr 0x355380c, size 0x7c, virtual true, abstract: false, final true
   inline int32_t GetSize();
 
-  /// @brief Method GetState, addr 0x3568ccc, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method GetState, addr 0x35534e4, size 0x4c, virtual true, abstract: false, final true
   inline ::GlobalNamespace::PoseSerializable GetState(::GlobalNamespace::NodePoseSyncState_NodePose nodePose);
 
-  /// @brief Method IEquatableByReference<NodePoseSyncState>.Equals, addr 0x35690d0, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method IEquatableByReference<NodePoseSyncState>.Equals, addr 0x35538e8, size 0x4, virtual true, abstract: false, final true
   inline bool IEquatableByReference_NodePoseSyncState__Equals(/* [IsReadOnly] */ ::by_ref<::GlobalNamespace::NodePoseSyncState const> other);
 
-  /// @brief Method IStateTable<NodePoseSyncState,NodePoseSyncState.NodePose,PoseSerializable>.ApplyDelta, addr 0x35690a0, size 0x30, virtual true, abstract: false, final true
+  /// @brief Method IStateTable<NodePoseSyncState,NodePoseSyncState.NodePose,PoseSerializable>.ApplyDelta, addr 0x35538b8, size 0x30, virtual true, abstract: false, final true
   inline ::GlobalNamespace::NodePoseSyncState
   IStateTable_NodePoseSyncState_NodePoseSyncState_NodePose_PoseSerializable__ApplyDelta(/* [IsReadOnly] */ ::by_ref<::GlobalNamespace::NodePoseSyncState const> delta);
 
-  /// @brief Method IStateTable<NodePoseSyncState,NodePoseSyncState.NodePose,PoseSerializable>.GetDelta, addr 0x3569070, size 0x30, virtual true, abstract: false, final true
+  /// @brief Method IStateTable<NodePoseSyncState,NodePoseSyncState.NodePose,PoseSerializable>.GetDelta, addr 0x3553888, size 0x30, virtual true, abstract: false, final true
   inline ::GlobalNamespace::NodePoseSyncState
   IStateTable_NodePoseSyncState_NodePoseSyncState_NodePose_PoseSerializable__GetDelta(/* [IsReadOnly] */ ::by_ref<::GlobalNamespace::NodePoseSyncState const> stateTable);
 
-  /// @brief Method Serialize, addr 0x3568be8, size 0x58, virtual true, abstract: false, final true
+  /// @brief Method Serialize, addr 0x3553400, size 0x58, virtual true, abstract: false, final true
   inline void Serialize(::LiteNetLib::Utils::NetDataWriter* writer);
 
-  /// @brief Method SetState, addr 0x3568c98, size 0x34, virtual true, abstract: false, final true
+  /// @brief Method SetState, addr 0x35534b0, size 0x34, virtual true, abstract: false, final true
   inline void SetState(::GlobalNamespace::NodePoseSyncState_NodePose nodePose, ::GlobalNamespace::PoseSerializable pose);
 
   /// @brief Convert to "::GlobalNamespace::IEquatableByReference_1<::GlobalNamespace::NodePoseSyncState>"
@@ -176,7 +176,7 @@ public:
   constexpr NodePoseSyncState(::GlobalNamespace::PoseSerializable _head, ::GlobalNamespace::PoseSerializable _leftController, ::GlobalNamespace::PoseSerializable _rightController) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19574 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19572 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x48 };

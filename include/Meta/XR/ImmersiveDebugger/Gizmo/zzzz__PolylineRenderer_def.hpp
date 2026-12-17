@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Meta/XR/ImmersiveDebugger/Gizmo/PolylineRenderer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -8,7 +8,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Color_def.hpp"
 #include "UnityEngine/zzzz__Matrix4x4_def.hpp"
 #include "UnityEngine/zzzz__Vector4_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(PolylineRenderer)
@@ -110,36 +110,36 @@ public:
   /// @brief Field _scaleShaderID, offset 0x8c, size 0x4
   __declspec(property(get = __cordl_internal_get__scaleShaderID, put = __cordl_internal_set__scaleShaderID)) int32_t _scaleShaderID;
 
-  /// @brief Method Cleanup, addr 0x5ebfc18, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method Cleanup, addr 0x5ea6e84, size 0xf4, virtual false, abstract: false, final false
   inline void Cleanup();
 
   static inline ::Meta::XR::ImmersiveDebugger::Gizmo::PolylineRenderer* New_ctor(::UnityEngine::Material* material, bool renderSinglePass);
 
-  /// @brief Method PrepareColorBuffer, addr 0x5ec3b78, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method PrepareColorBuffer, addr 0x5eaade4, size 0x110, virtual false, abstract: false, final false
   inline void PrepareColorBuffer(int32_t count);
 
-  /// @brief Method RenderLines, addr 0x5ebfde4, size 0x2a8, virtual false, abstract: false, final false
+  /// @brief Method RenderLines, addr 0x5ea7050, size 0x2a8, virtual false, abstract: false, final false
   inline void RenderLines();
 
-  /// @brief Method SetColor, addr 0x5ec3984, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method SetColor, addr 0x5eaabf0, size 0xd4, virtual false, abstract: false, final false
   inline void SetColor(int32_t count, ::UnityEngine::Color color);
 
-  /// @brief Method SetColors, addr 0x5ec3a58, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method SetColors, addr 0x5eaacc4, size 0x120, virtual false, abstract: false, final false
   inline void SetColors(int32_t count, ::System::Collections::Generic::List_1<::UnityEngine::Color>* colors);
 
-  /// @brief Method SetDrawCount, addr 0x5ec3940, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method SetDrawCount, addr 0x5eaabac, size 0x44, virtual false, abstract: false, final false
   inline void SetDrawCount(int32_t c);
 
-  /// @brief Method SetLines, addr 0x5ec354c, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method SetLines, addr 0x5eaa7b8, size 0xb4, virtual false, abstract: false, final false
   inline void SetLines(::System::Collections::Generic::List_1<::UnityEngine::Vector4>* positions, ::UnityEngine::Color color);
 
-  /// @brief Method SetLines, addr 0x5ebfd48, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method SetLines, addr 0x5ea6fb4, size 0x9c, virtual false, abstract: false, final false
   inline void SetLines(::System::Collections::Generic::List_1<::UnityEngine::Vector4>* positions, ::System::Collections::Generic::List_1<::UnityEngine::Color>* colors, int32_t maxCount);
 
-  /// @brief Method SetPositions, addr 0x5ec3600, size 0x340, virtual false, abstract: false, final false
+  /// @brief Method SetPositions, addr 0x5eaa86c, size 0x340, virtual false, abstract: false, final false
   inline void SetPositions(int32_t count, ::System::Collections::Generic::List_1<::UnityEngine::Vector4>* positions);
 
-  /// @brief Method SetTransform, addr 0x5ec3c88, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method SetTransform, addr 0x5eaaef4, size 0x48, virtual false, abstract: false, final false
   inline void SetTransform(::UnityEngine::Transform* transform);
 
   constexpr ::UnityEngine::ComputeBuffer* const& __cordl_internal_get__argsBuffer() const;
@@ -256,19 +256,19 @@ public:
 
   constexpr void __cordl_internal_set__scaleShaderID(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5ebf738, size 0x460, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ea69a4, size 0x460, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Material* material, bool renderSinglePass);
 
-  /// @brief Method get_BufferSize, addr 0x5ec3528, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_BufferSize, addr 0x5eaa794, size 0x14, virtual false, abstract: false, final false
   inline int32_t get_BufferSize();
 
-  /// @brief Method get_Copies, addr 0x5ec3514, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_Copies, addr 0x5eaa780, size 0x14, virtual false, abstract: false, final false
   inline int32_t get_Copies();
 
-  /// @brief Method get_LineScaleFactor, addr 0x5ec353c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_LineScaleFactor, addr 0x5eaa7a8, size 0x8, virtual false, abstract: false, final false
   inline float_t get_LineScaleFactor();
 
-  /// @brief Method set_LineScaleFactor, addr 0x5ec3544, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_LineScaleFactor, addr 0x5eaa7b0, size 0x8, virtual false, abstract: false, final false
   inline void set_LineScaleFactor(float_t value);
 
 protected:
@@ -286,7 +286,7 @@ public:
   PolylineRenderer(PolylineRenderer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19051 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19049 };
 
   /// @brief Field _positions, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<::UnityEngine::Vector4> ____positions;

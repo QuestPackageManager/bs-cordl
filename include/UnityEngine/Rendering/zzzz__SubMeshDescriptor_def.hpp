@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/SubMeshDescriptor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Bounds_def.hpp"
 #include "UnityEngine/zzzz__MeshTopology_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(SubMeshDescriptor)
@@ -43,73 +43,73 @@ public:
 
   __declspec(property(get = get_vertexCount, put = set_vertexCount)) int32_t vertexCount;
 
-  /// @brief Method ToString, addr 0x6fa239c, size 0x298, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6f89620, size 0x298, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x6fa22fc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f89580, size 0x18, virtual false, abstract: false, final false
   inline void _ctor(int32_t indexStart, int32_t indexCount, ::UnityEngine::MeshTopology topology);
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_baseVertex, addr 0x6fa236c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_baseVertex, addr 0x6f895f0, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_baseVertex();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_bounds, addr 0x6fa2314, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_bounds, addr 0x6f89598, size 0x14, virtual false, abstract: false, final false
   inline ::UnityEngine::Bounds get_bounds();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_firstVertex, addr 0x6fa237c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_firstVertex, addr 0x6f89600, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_firstVertex();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_indexCount, addr 0x6fa235c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_indexCount, addr 0x6f895e0, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_indexCount();
 
   /// [CompilerGenerated]
   /// [IsReadOnly]
-  /// @brief Method get_indexStart, addr 0x6fa234c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_indexStart, addr 0x6f895d0, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_indexStart();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_topology, addr 0x6fa233c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_topology, addr 0x6f895c0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::MeshTopology get_topology();
 
   /// [IsReadOnly]
   /// [CompilerGenerated]
-  /// @brief Method get_vertexCount, addr 0x6fa238c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_vertexCount, addr 0x6f89610, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_vertexCount();
 
   /// [CompilerGenerated]
-  /// @brief Method set_baseVertex, addr 0x6fa2374, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_baseVertex, addr 0x6f895f8, size 0x8, virtual false, abstract: false, final false
   inline void set_baseVertex(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_bounds, addr 0x6fa2328, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method set_bounds, addr 0x6f895ac, size 0x14, virtual false, abstract: false, final false
   inline void set_bounds(::UnityEngine::Bounds value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_firstVertex, addr 0x6fa2384, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_firstVertex, addr 0x6f89608, size 0x8, virtual false, abstract: false, final false
   inline void set_firstVertex(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_indexCount, addr 0x6fa2364, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_indexCount, addr 0x6f895e8, size 0x8, virtual false, abstract: false, final false
   inline void set_indexCount(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_indexStart, addr 0x6fa2354, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_indexStart, addr 0x6f895d8, size 0x8, virtual false, abstract: false, final false
   inline void set_indexStart(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_topology, addr 0x6fa2344, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_topology, addr 0x6f895c8, size 0x8, virtual false, abstract: false, final false
   inline void set_topology(::UnityEngine::MeshTopology value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_vertexCount, addr 0x6fa2394, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_vertexCount, addr 0x6f89618, size 0x8, virtual false, abstract: false, final false
   inline void set_vertexCount(int32_t value);
 
   // Ctor Parameters []
@@ -125,7 +125,7 @@ public:
                               int32_t _indexCount_k__BackingField, int32_t _baseVertex_k__BackingField, int32_t _firstVertex_k__BackingField, int32_t _vertexCount_k__BackingField) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10333 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10331 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };

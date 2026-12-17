@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Diagnostics/CodeAnalysis/MaybeNullWhenAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
@@ -31,7 +31,7 @@ public:
 
   constexpr void __cordl_internal_set__ReturnValue_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x6037e18, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x601f084, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(bool returnValue);
 
 protected:

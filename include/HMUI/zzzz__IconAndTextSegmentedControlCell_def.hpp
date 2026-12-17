@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "HMUI/IconAndTextSegmentedControlCell.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__SegmentedControlCell_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(IconAndTextSegmentedControlCell)
 namespace TMPro {
 class TextMeshProUGUI;
@@ -41,7 +41,7 @@ public:
 
   static inline ::HMUI::IconAndTextSegmentedControlCell* New_ctor();
 
-  /// @brief Method SetTextActive, addr 0x63aefd4, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method SetTextActive, addr 0x639624c, size 0x30, virtual false, abstract: false, final false
   inline void SetTextActive(bool active);
 
   constexpr ::UnityW<::UnityEngine::UI::Image> const& __cordl_internal_get__icon() const;
@@ -56,19 +56,19 @@ public:
 
   constexpr void __cordl_internal_set__text(::UnityW<::TMPro::TextMeshProUGUI> value);
 
-  /// @brief Method .ctor, addr 0x63af288, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6396500, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_sprite, addr 0x63af250, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_sprite, addr 0x63964c8, size 0x18, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Sprite> get_sprite();
 
-  /// @brief Method get_text, addr 0x63af268, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_text, addr 0x63964e0, size 0x20, virtual false, abstract: false, final false
   inline ::StringW get_text();
 
-  /// @brief Method set_sprite, addr 0x63aec98, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method set_sprite, addr 0x6395f10, size 0x18, virtual false, abstract: false, final false
   inline void set_sprite(::UnityEngine::Sprite* value);
 
-  /// @brief Method set_text, addr 0x63aecb0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_text, addr 0x6395f28, size 0x20, virtual false, abstract: false, final false
   inline void set_text(::StringW value);
 
 protected:
@@ -86,7 +86,7 @@ public:
   IconAndTextSegmentedControlCell(IconAndTextSegmentedControlCell const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23954 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23870 };
 
   /// [SerializeField]
   /// @brief Field _icon, offset: 0x70, size: 0x8, def value: None

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/ComponentModel/AmbientValueAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
@@ -35,7 +35,7 @@ public:
   constexpr void __cordl_internal_set__Value_k__BackingField(::System::Object* value);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Value, addr 0x681a654, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x68018cc, size 0x8, virtual false, abstract: false, final false
   inline ::System::Object* get_Value();
 
 protected:
@@ -53,7 +53,7 @@ public:
   AmbientValueAttribute(AmbientValueAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12177 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12175 };
 
   /// [CompilerGenerated]
   /// @brief Field <Value>k__BackingField, offset: 0x10, size: 0x8, def value: None

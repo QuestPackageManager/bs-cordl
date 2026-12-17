@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "JetBrains/Annotations/AspMvcPartialViewLocationFormatAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(AspMvcPartialViewLocationFormatAttribute)
 // Forward declare root types
 namespace JetBrains::Annotations {
@@ -35,15 +35,15 @@ public:
 
   constexpr void __cordl_internal_set__Format_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x7318f5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x73001e4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(/* [NotNull] */ ::StringW format);
 
   /// [CompilerGenerated]
-  /// @brief Method get_Format, addr 0x7318f64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Format, addr 0x73001ec, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_Format();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Format, addr 0x7318f6c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Format, addr 0x73001f4, size 0x8, virtual false, abstract: false, final false
   inline void set_Format(::StringW value);
 
 protected:
@@ -61,7 +61,7 @@ public:
   AspMvcPartialViewLocationFormatAttribute(AspMvcPartialViewLocationFormatAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23512 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23428 };
 
   /// [CompilerGenerated]
   /// @brief Field <Format>k__BackingField, offset: 0x10, size: 0x8, def value: None

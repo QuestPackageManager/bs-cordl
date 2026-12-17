@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Scale.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Unity/Properties/zzzz__ContainerPropertyBag_1_def.hpp"
 #include "Unity/Properties/zzzz__Property_2_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(Scale)
@@ -56,41 +56,41 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::UIElements::Scale>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::UIElements::Scale>*();
 
-  /// @brief Method Equals, addr 0x7145b48, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x712cdcc, size 0xb4, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x7145afc, size 0x4c, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x712cd80, size 0x4c, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::UIElements::Scale other);
 
-  /// @brief Method GetHashCode, addr 0x7145bfc, size 0x54, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x712ce80, size 0x54, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   /// [VisibleToOtherModules(new[] { "UnityEditor.UIBuilderModule" })]
-  /// @brief Method Initial, addr 0x71459d4, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method Initial, addr 0x712cc58, size 0x50, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::Scale Initial();
 
-  /// @brief Method None, addr 0x7145a24, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method None, addr 0x712cca8, size 0x18, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::Scale None();
 
-  /// @brief Method ToString, addr 0x7145c50, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x712ced4, size 0x10, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x71459c4, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x712cc48, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Vector3 scale);
 
-  /// @brief Method get_value, addr 0x7145a3c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_value, addr 0x712ccc0, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector3 get_value();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::UIElements::Scale>"
   constexpr ::System::IEquatable_1<::UnityEngine::UIElements::Scale>* i___System__IEquatable_1___UnityEngine__UIElements__Scale_();
 
-  /// @brief Method op_Equality, addr 0x7145a54, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x712ccd8, size 0x54, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::UIElements::Scale lhs, ::UnityEngine::UIElements::Scale rhs);
 
-  /// @brief Method op_Inequality, addr 0x7145aa8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x712cd2c, size 0x54, virtual false, abstract: false, final false
   static inline bool op_Inequality(::UnityEngine::UIElements::Scale lhs, ::UnityEngine::UIElements::Scale rhs);
 
-  /// @brief Method set_value, addr 0x7145a48, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_value, addr 0x712cccc, size 0xc, virtual false, abstract: false, final false
   inline void set_value(::UnityEngine::Vector3 value);
 
   // Ctor Parameters []
@@ -142,12 +142,12 @@ public:
   /// @brief Field <Name>k__BackingField, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get__Name_k__BackingField, put = __cordl_internal_set__Name_k__BackingField)) ::StringW _Name_k__BackingField;
 
-  /// @brief Method GetValue, addr 0x7145d9c, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method GetValue, addr 0x712d020, size 0xc, virtual true, abstract: false, final false
   inline ::UnityEngine::Vector3 GetValue(::by_ref<::UnityEngine::UIElements::Scale> container);
 
   static inline ::UnityEngine::UIElements::PropertyBag_Scale_ValueProperty* New_ctor();
 
-  /// @brief Method SetValue, addr 0x7145da8, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x712d02c, size 0xc, virtual true, abstract: false, final false
   inline void SetValue(::by_ref<::UnityEngine::UIElements::Scale> container, ::UnityEngine::Vector3 value);
 
   constexpr bool const& __cordl_internal_get__IsReadOnly_k__BackingField() const;
@@ -162,15 +162,15 @@ public:
 
   constexpr void __cordl_internal_set__Name_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x7145d28, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x712cfac, size 0x64, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_IsReadOnly, addr 0x7145d94, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsReadOnly, addr 0x712d018, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsReadOnly();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Name, addr 0x7145d8c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x712d010, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
 protected:
@@ -221,7 +221,7 @@ public:
 
   static inline ::UnityEngine::UIElements::Scale_PropertyBag* New_ctor();
 
-  /// @brief Method .ctor, addr 0x7145c60, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x712cee4, size 0xc8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

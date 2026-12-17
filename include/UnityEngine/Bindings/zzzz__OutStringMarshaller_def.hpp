@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Bindings/OutStringMarshaller.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(OutStringMarshaller)
 namespace UnityEngine::Bindings {
@@ -27,7 +27,7 @@ namespace UnityEngine::Bindings {
 struct CORDL_TYPE OutStringMarshaller {
 public:
   // Declarations
-  /// @brief Method GetStringAndDispose, addr 0x6f980f0, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method GetStringAndDispose, addr 0x6f7f374, size 0x7c, virtual false, abstract: false, final false
   static inline ::StringW GetStringAndDispose(::UnityEngine::Bindings::ManagedSpanWrapper managedSpan);
 
   // Ctor Parameters []
@@ -35,7 +35,7 @@ public:
   constexpr OutStringMarshaller();
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10074 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10072 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x1 };

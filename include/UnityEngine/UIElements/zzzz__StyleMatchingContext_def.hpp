@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/StyleMatchingContext.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -61,16 +61,16 @@ public:
   /// @brief Field variableContext, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_variableContext, put = __cordl_internal_set_variableContext)) ::UnityEngine::UIElements::StyleVariableContext* variableContext;
 
-  /// @brief Method AddStyleSheet, addr 0x719a378, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method AddStyleSheet, addr 0x71815fc, size 0xf0, virtual false, abstract: false, final false
   inline void AddStyleSheet(::UnityEngine::UIElements::StyleSheet* sheet);
 
-  /// @brief Method GetStyleSheetAt, addr 0x719a4d4, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method GetStyleSheetAt, addr 0x7181758, size 0x64, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UIElements::StyleSheet> GetStyleSheetAt(int32_t index);
 
   static inline ::UnityEngine::UIElements::StyleMatchingContext*
   New_ctor(::System::Action_2<::UnityEngine::UIElements::VisualElement*, ::UnityEngine::UIElements::StyleSheets::MatchResultInfo>* processResult);
 
-  /// @brief Method RemoveStyleSheetRange, addr 0x719a468, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method RemoveStyleSheetRange, addr 0x71816ec, size 0x6c, virtual false, abstract: false, final false
   inline void RemoveStyleSheetRange(int32_t index, int32_t count);
 
   constexpr ::UnityEngine::UIElements::AncestorFilter* const& __cordl_internal_get_ancestorFilter() const;
@@ -103,10 +103,10 @@ public:
 
   constexpr void __cordl_internal_set_variableContext(::UnityEngine::UIElements::StyleVariableContext* value);
 
-  /// @brief Method .ctor, addr 0x719a28c, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7181510, size 0xec, virtual false, abstract: false, final false
   inline void _ctor(::System::Action_2<::UnityEngine::UIElements::VisualElement*, ::UnityEngine::UIElements::StyleSheets::MatchResultInfo>* processResult);
 
-  /// @brief Method get_styleSheetCount, addr 0x719a23c, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_styleSheetCount, addr 0x71814c0, size 0x50, virtual false, abstract: false, final false
   inline int32_t get_styleSheetCount();
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/CreateAssetMenuAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CreateAssetMenuAttribute)
 // Forward declare root types
@@ -57,19 +57,19 @@ public:
 
   constexpr void __cordl_internal_set__order_k__BackingField(int32_t value);
 
-  /// @brief Method .ctor, addr 0x6f72ec0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6f5a138, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method set_fileName, addr 0x6f72eb0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_fileName, addr 0x6f5a128, size 0x8, virtual false, abstract: false, final false
   inline void set_fileName(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_menuName, addr 0x6f72ea8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_menuName, addr 0x6f5a120, size 0x8, virtual false, abstract: false, final false
   inline void set_menuName(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_order, addr 0x6f72eb8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_order, addr 0x6f5a130, size 0x8, virtual false, abstract: false, final false
   inline void set_order(int32_t value);
 
 protected:
@@ -87,7 +87,7 @@ public:
   CreateAssetMenuAttribute(CreateAssetMenuAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9898 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9896 };
 
   /// [CompilerGenerated]
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Bindings/VisibleToOtherModulesAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(VisibleToOtherModulesAttribute)
 // Forward declare root types
 namespace UnityEngine::Bindings {
@@ -27,10 +27,10 @@ public:
 
   static inline ::UnityEngine::Bindings::VisibleToOtherModulesAttribute* New_ctor(/* [ParamArray] */ ::ArrayW<::StringW> modules);
 
-  /// @brief Method .ctor, addr 0x7052aa0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7039d24, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x7052aa4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7039d28, size 0x4, virtual false, abstract: false, final false
   inline void _ctor(/* [ParamArray] */ ::ArrayW<::StringW> modules);
 
 protected:
@@ -48,7 +48,7 @@ public:
   VisibleToOtherModulesAttribute(VisibleToOtherModulesAttribute const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23662 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23578 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

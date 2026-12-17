@@ -258,7 +258,7 @@ inline TValue UnityEngine::InputSystem::Utilities::MiscHelpers::GetValueOrDefaul
       (::i2c::find_method(
           ::i2c::class_of<::UnityEngine::InputSystem::Utilities::MiscHelpers*>(),
           { "GetValueOrDefault", { ::i2c::class_of<TKey>(), ::i2c::class_of<TValue>() }, { ::i2c::type_of<::System::Collections::Generic::Dictionary_2<TKey, TValue>*>(), ::i2c::type_of<TKey>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TKey>(), ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TKey>(), ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<TValue>(nullptr, ___internal_method, dictionary, key);
 }
 template <typename TValue>
@@ -269,14 +269,14 @@ inline ::System::Collections::Generic::IEnumerable_1<TValue>* UnityEngine::Input
       (::i2c::find_method(
           ::i2c::class_of<::UnityEngine::InputSystem::Utilities::MiscHelpers*>(),
           { "EveryNth", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TValue>*>(), ::i2c::type_of<int32_t>(), ::i2c::type_of<int32_t>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Collections::Generic::IEnumerable_1<TValue>*>(nullptr, ___internal_method, enumerable, n, start);
 }
 template <typename TValue> inline int32_t UnityEngine::InputSystem::Utilities::MiscHelpers::IndexOf(::System::Collections::Generic::IEnumerable_1<TValue>* enumerable, TValue value) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::InputSystem::Utilities::MiscHelpers*>(),
                                               { "IndexOf", { ::i2c::class_of<TValue>() }, { ::i2c::type_of<::System::Collections::Generic::IEnumerable_1<TValue>*>(), ::i2c::type_of<TValue>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TValue>() }));
   return ::cordl_internals::RunMethodRethrow<int32_t>(nullptr, ___internal_method, enumerable, value);
 }
 // Ctor Parameters []

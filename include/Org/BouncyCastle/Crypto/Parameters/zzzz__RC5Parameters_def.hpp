@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Parameters/RC5Parameters.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Crypto/Parameters/zzzz__KeyParameter_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(RC5Parameters)
 // Forward declare root types
@@ -34,10 +34,10 @@ public:
 
   constexpr void __cordl_internal_set_rounds(int32_t value);
 
-  /// @brief Method .ctor, addr 0x36c5540, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36afd58, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<uint8_t> key, int32_t rounds);
 
-  /// @brief Method get_Rounds, addr 0x36c55c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Rounds, addr 0x36afde0, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_Rounds();
 
 protected:

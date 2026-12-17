@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Zenject/MonoInstaller_5.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__MonoInstallerBase_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(MonoInstaller_5)
 namespace Zenject {
 class DiContainer;
@@ -58,7 +58,7 @@ public:
   MonoInstaller_5(MonoInstaller_5 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15520 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15518 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "Unity/Properties/KeyValueCollectionPropertyBag_3.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/Generic/zzzz__KeyValuePair_2_def.hpp"
 #include "System/zzzz__Object_def.hpp"
 #include "Unity/Properties/zzzz__PropertyBag_1_def.hpp"
 #include "Unity/Properties/zzzz__Property_2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(KeyValueCollectionPropertyBag_3)
@@ -177,7 +177,7 @@ public:
   KeyValueCollectionPropertyBag_3_KeyValuePairProperty(KeyValueCollectionPropertyBag_3_KeyValuePairProperty const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20802 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20800 };
 
   /// [DebuggerBrowsable((System.Diagnostics.DebuggerBrowsableState)0)]
   /// [CompilerGenerated]
@@ -302,7 +302,7 @@ public:
   Enumerable_KeyValueCollectionPropertyBag_3_Enumerator(Enumerable_KeyValueCollectionPropertyBag_3_Enumerator const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20803 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20801 };
 
   /// @brief Field m_Dictionary, offset: 0x10, size: 0x8, def value: None
   TDictionary ___m_Dictionary;
@@ -367,7 +367,7 @@ public:
                                                        ::Unity::Properties::KeyValueCollectionPropertyBag_3_KeyValuePairProperty<TDictionary, TKey, TValue>* m_Property) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20804 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20802 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -484,7 +484,7 @@ public:
   KeyValueCollectionPropertyBag_3(KeyValueCollectionPropertyBag_3 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20805 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20803 };
 
   /// @brief Field m_KeyValuePairProperty, offset: 0x18, size: 0x8, def value: None
   ::Unity::Properties::KeyValueCollectionPropertyBag_3_KeyValuePairProperty<TDictionary, TKey, TValue>* ___m_KeyValuePairProperty;

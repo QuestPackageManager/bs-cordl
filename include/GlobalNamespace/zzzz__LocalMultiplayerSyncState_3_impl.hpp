@@ -73,7 +73,7 @@ inline bool GlobalNamespace::LocalMultiplayerSyncState_3<TStateTable, TType, TSt
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::LocalMultiplayerSyncState_3<TStateTable, TType, TState>*>(),
                                               { "TryGetSerializedState", { ::i2c::class_of<T>() }, { ::i2c::type_of<::GlobalNamespace::IPacketPool_1<T>*>(), ::i2c::type_of<::by_ref<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(this, ___internal_method, pool, serializable);
 }
 template <typename TStateTable, typename TType, typename TState>
@@ -83,7 +83,7 @@ inline bool GlobalNamespace::LocalMultiplayerSyncState_3<TStateTable, TType, TSt
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::LocalMultiplayerSyncState_3<TStateTable, TType, TState>*>(),
                                               { "TryGetSerializedStateDelta", { ::i2c::class_of<T>() }, { ::i2c::type_of<::GlobalNamespace::IPacketPool_1<T>*>(), ::i2c::type_of<::by_ref<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<bool>(this, ___internal_method, pool, serializable);
 }
 template <typename TStateTable, typename TType, typename TState> inline void GlobalNamespace::LocalMultiplayerSyncState_3<TStateTable, TType, TState>::SetDirty() {

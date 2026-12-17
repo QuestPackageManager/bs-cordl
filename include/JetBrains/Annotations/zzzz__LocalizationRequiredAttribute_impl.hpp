@@ -7,7 +7,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::JetBrains::Annotations::LocalizationRequiredAttribute::*)()>(&::JetBrains::Annotations::LocalizationRequiredAttribute::_ctor)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x7318d84;
+  constexpr static std::size_t addrs = 0x730000c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::JetBrains::Annotations::LocalizationRequiredAttribute*>(), { ".ctor", {}, {} })));
@@ -19,7 +19,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::JetBrains::Annotations::LocalizationRequiredAttribute::*)(bool)>(&::JetBrains::Annotations::LocalizationRequiredAttribute::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7318d90;
+  constexpr static std::size_t addrs = 0x7300018;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -32,7 +32,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::JetBrains::Annotations::LocalizationRequiredAttribute::*)()>(&::JetBrains::Annotations::LocalizationRequiredAttribute::get_Required)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7318d98;
+  constexpr static std::size_t addrs = 0x7300020;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::JetBrains::Annotations::LocalizationRequiredAttribute*>(), { "get_Required", {}, {} })));
@@ -45,7 +45,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::JetBrains::Annotations::LocalizationRequiredAttribute::*)(bool)>(
     &::JetBrains::Annotations::LocalizationRequiredAttribute::set_Required)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7318da0;
+  constexpr static std::size_t addrs = 0x7300028;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

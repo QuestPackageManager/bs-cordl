@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/IO/SignerStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__Stream_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SignerStream)
 namespace Org::BouncyCastle::Crypto {
@@ -49,37 +49,37 @@ public:
   /// @brief Field stream, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get_stream, put = __cordl_internal_set_stream)) ::System::IO::Stream* stream;
 
-  /// @brief Method Close, addr 0x369760c, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method Close, addr 0x3681e24, size 0x7c, virtual true, abstract: false, final false
   inline void Close();
 
-  /// @brief Method Flush, addr 0x3697688, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method Flush, addr 0x3681ea0, size 0x20, virtual true, abstract: false, final false
   inline void Flush();
 
   static inline ::Org::BouncyCastle::Crypto::IO::SignerStream* New_ctor(::System::IO::Stream* stream, ::Org::BouncyCastle::Crypto::ISigner* readSigner,
                                                                         ::Org::BouncyCastle::Crypto::ISigner* writeSigner);
 
-  /// @brief Method Read, addr 0x36971b0, size 0x108, virtual true, abstract: false, final false
+  /// @brief Method Read, addr 0x36819c8, size 0x108, virtual true, abstract: false, final false
   inline int32_t Read(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method ReadByte, addr 0x36972b8, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method ReadByte, addr 0x3681ad0, size 0xd4, virtual true, abstract: false, final false
   inline int32_t ReadByte();
 
-  /// @brief Method ReadSigner, addr 0x36971a0, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method ReadSigner, addr 0x36819b8, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::ISigner* ReadSigner();
 
-  /// @brief Method Seek, addr 0x36976a8, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method Seek, addr 0x3681ec0, size 0x20, virtual true, abstract: false, final false
   inline int64_t Seek(int64_t offset, ::System::IO::SeekOrigin origin);
 
-  /// @brief Method SetLength, addr 0x36976c8, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method SetLength, addr 0x3681ee0, size 0x20, virtual true, abstract: false, final false
   inline void SetLength(int64_t length);
 
-  /// @brief Method Write, addr 0x369738c, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method Write, addr 0x3681ba4, size 0xfc, virtual true, abstract: false, final false
   inline void Write(::ArrayW<uint8_t> buffer, int32_t offset, int32_t count);
 
-  /// @brief Method WriteByte, addr 0x3697488, size 0xd4, virtual true, abstract: false, final false
+  /// @brief Method WriteByte, addr 0x3681ca0, size 0xd4, virtual true, abstract: false, final false
   inline void WriteByte(uint8_t b);
 
-  /// @brief Method WriteSigner, addr 0x36971a8, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method WriteSigner, addr 0x36819c0, size 0x8, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Crypto::ISigner* WriteSigner();
 
   constexpr ::Org::BouncyCastle::Crypto::ISigner* const& __cordl_internal_get_inSigner() const;
@@ -100,25 +100,25 @@ public:
 
   constexpr void __cordl_internal_set_stream(::System::IO::Stream* value);
 
-  /// @brief Method .ctor, addr 0x3697128, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3681940, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(::System::IO::Stream* stream, ::Org::BouncyCastle::Crypto::ISigner* readSigner, ::Org::BouncyCastle::Crypto::ISigner* writeSigner);
 
-  /// @brief Method get_CanRead, addr 0x369755c, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_CanRead, addr 0x3681d74, size 0x1c, virtual true, abstract: false, final false
   inline bool get_CanRead();
 
-  /// @brief Method get_CanSeek, addr 0x3697594, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_CanSeek, addr 0x3681dac, size 0x1c, virtual true, abstract: false, final false
   inline bool get_CanSeek();
 
-  /// @brief Method get_CanWrite, addr 0x3697578, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_CanWrite, addr 0x3681d90, size 0x1c, virtual true, abstract: false, final false
   inline bool get_CanWrite();
 
-  /// @brief Method get_Length, addr 0x36975b0, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method get_Length, addr 0x3681dc8, size 0x1c, virtual true, abstract: false, final false
   inline int64_t get_Length();
 
-  /// @brief Method get_Position, addr 0x36975cc, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method get_Position, addr 0x3681de4, size 0x20, virtual true, abstract: false, final false
   inline int64_t get_Position();
 
-  /// @brief Method set_Position, addr 0x36975ec, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method set_Position, addr 0x3681e04, size 0x20, virtual true, abstract: false, final false
   inline void set_Position(int64_t value);
 
 protected:

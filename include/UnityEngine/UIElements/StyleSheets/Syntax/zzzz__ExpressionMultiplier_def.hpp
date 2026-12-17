@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/StyleSheets/Syntax/ExpressionMultiplier.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/StyleSheets/Syntax/zzzz__ExpressionMultiplierType_def.hpp"
@@ -26,16 +26,16 @@ public:
   // Declarations
   __declspec(property(get = get_type, put = set_type)) ::UnityEngine::UIElements::StyleSheets::Syntax::ExpressionMultiplierType type;
 
-  /// @brief Method SetType, addr 0x720af44, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method SetType, addr 0x71f21c8, size 0x60, virtual false, abstract: false, final false
   inline void SetType(::UnityEngine::UIElements::StyleSheets::Syntax::ExpressionMultiplierType value);
 
-  /// @brief Method .ctor, addr 0x720af30, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71f21b4, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::StyleSheets::Syntax::ExpressionMultiplierType type);
 
-  /// @brief Method get_type, addr 0x7209a58, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_type, addr 0x71f0cdc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::StyleSheets::Syntax::ExpressionMultiplierType get_type();
 
-  /// @brief Method set_type, addr 0x720af40, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method set_type, addr 0x71f21c4, size 0x4, virtual false, abstract: false, final false
   inline void set_type(::UnityEngine::UIElements::StyleSheets::Syntax::ExpressionMultiplierType value);
 
   // Ctor Parameters []

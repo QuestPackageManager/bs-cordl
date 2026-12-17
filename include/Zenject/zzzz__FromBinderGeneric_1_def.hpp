@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Zenject/FromBinderGeneric_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Zenject/zzzz__FromBinder_def.hpp"
 #include "Zenject/zzzz__IFactory_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(FromBinderGeneric_1)
 namespace System::Collections::Generic {
 template <typename T> class IEnumerable_1;
@@ -146,7 +146,7 @@ public:
   FromBinderGeneric_1___c__1_1(FromBinderGeneric_1___c__1_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15297 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15295 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -201,7 +201,7 @@ public:
   FromBinderGeneric_1___c__DisplayClass14_0(FromBinderGeneric_1___c__DisplayClass14_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15298 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15296 };
 
   /// @brief Field predicate, offset: 0x10, size: 0x8, def value: None
   ::System::Func_2<TContract, bool>* ___predicate;
@@ -259,7 +259,7 @@ public:
   FromBinderGeneric_1___c__DisplayClass15_0(FromBinderGeneric_1___c__DisplayClass15_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15299 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15297 };
 
   /// @brief Field predicate, offset: 0x10, size: 0x8, def value: None
   ::System::Func_2<TContract, bool>* ___predicate;
@@ -317,7 +317,7 @@ public:
   FromBinderGeneric_1___c__DisplayClass3_0(FromBinderGeneric_1___c__DisplayClass3_0 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15300 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15298 };
 
   /// @brief Field method, offset: 0x10, size: 0x8, def value: None
   ::System::Func_1<TContract>* ___method;
@@ -413,7 +413,7 @@ public:
   FromBinderGeneric_1(FromBinderGeneric_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15301 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15299 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

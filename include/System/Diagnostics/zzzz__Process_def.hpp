@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Diagnostics/Process.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/ComponentModel/zzzz__Component_def.hpp"
 #include "System/zzzz__IntPtr_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(Process)
@@ -123,7 +123,7 @@ public:
   constexpr Process_StreamReadMode(int32_t value__) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12087 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12085 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -211,7 +211,7 @@ public:
   static ::System::Diagnostics::Process_State const IsWin2k;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12088 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12086 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -246,7 +246,7 @@ public:
                              bool LoadUserProfile) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12089 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12087 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x38 };
@@ -459,54 +459,54 @@ public:
   /// @brief Field watchingForExit, offset 0x79, size 0x1
   __declspec(property(get = __cordl_internal_get_watchingForExit, put = __cordl_internal_set_watchingForExit)) bool watchingForExit;
 
-  /// @brief Method Close, addr 0x6802454, size 0x164, virtual false, abstract: false, final false
+  /// @brief Method Close, addr 0x67e96cc, size 0x164, virtual false, abstract: false, final false
   inline void Close();
 
-  /// @brief Method CompletionCallback, addr 0x68022e4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method CompletionCallback, addr 0x67e955c, size 0x18, virtual false, abstract: false, final false
   inline void CompletionCallback(::System::Object* context, bool wasSignaled);
 
-  /// @brief Method CreatePipe, addr 0x680462c, size 0x198, virtual false, abstract: false, final false
+  /// @brief Method CreatePipe, addr 0x67eb8a4, size 0x198, virtual false, abstract: false, final false
   static inline void CreatePipe(::by_ref<::System::IntPtr> read, ::by_ref<::System::IntPtr> write, bool writeDirection);
 
-  /// @brief Method CreateProcess_internal, addr 0x6804530, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method CreateProcess_internal, addr 0x67eb7a8, size 0x8, virtual false, abstract: false, final false
   static inline bool CreateProcess_internal(::System::Diagnostics::ProcessStartInfo* startInfo, ::System::IntPtr stdin, ::System::IntPtr stdout, ::System::IntPtr stderr,
                                             ::by_ref<::System::Diagnostics::Process_ProcInfo> procInfo);
 
-  /// @brief Method Dispose, addr 0x680240c, size 0x48, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x67e9684, size 0x48, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
-  /// @brief Method EnsureState, addr 0x6801380, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method EnsureState, addr 0x67e85f8, size 0x118, virtual false, abstract: false, final false
   inline void EnsureState(::System::Diagnostics::Process_State state);
 
-  /// @brief Method EnsureWatchingForExit, addr 0x68025cc, size 0x1c8, virtual false, abstract: false, final false
+  /// @brief Method EnsureWatchingForExit, addr 0x67e9844, size 0x1c8, virtual false, abstract: false, final false
   inline void EnsureWatchingForExit();
 
-  /// @brief Method FillUserInfo, addr 0x6804558, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method FillUserInfo, addr 0x67eb7d0, size 0xd4, virtual false, abstract: false, final false
   static inline void FillUserInfo(::System::Diagnostics::ProcessStartInfo* startInfo, ::by_ref<::System::Diagnostics::Process_ProcInfo> procInfo);
 
-  /// @brief Method GetCurrentProcess, addr 0x67fda48, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method GetCurrentProcess, addr 0x67e4cc0, size 0x84, virtual false, abstract: false, final false
   static inline ::System::Diagnostics::Process* GetCurrentProcess();
 
-  /// @brief Method GetProcessById, addr 0x6802794, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method GetProcessById, addr 0x67e9a0c, size 0x4c, virtual false, abstract: false, final false
   static inline ::System::Diagnostics::Process* GetProcessById(int32_t processId);
 
   /// [MonoTODO("There is no support for retrieving process information from a remote machine")]
-  /// @brief Method GetProcessById, addr 0x68027e0, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method GetProcessById, addr 0x67e9a58, size 0x1b4, virtual false, abstract: false, final false
   static inline ::System::Diagnostics::Process* GetProcessById(int32_t processId, ::StringW machineName);
 
-  /// @brief Method GetProcessHandle, addr 0x6802bd8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetProcessHandle, addr 0x67e9e50, size 0x8, virtual false, abstract: false, final false
   inline ::Microsoft::Win32::SafeHandles::SafeProcessHandle* GetProcessHandle(int32_t access);
 
-  /// @brief Method GetProcessHandle, addr 0x6801750, size 0x290, virtual false, abstract: false, final false
+  /// @brief Method GetProcessHandle, addr 0x67e89c8, size 0x290, virtual false, abstract: false, final false
   inline ::Microsoft::Win32::SafeHandles::SafeProcessHandle* GetProcessHandle(int32_t access, bool throwIfExited);
 
-  /// @brief Method GetProcessTimes, addr 0x6801b0c, size 0x2a0, virtual false, abstract: false, final false
+  /// @brief Method GetProcessTimes, addr 0x67e8d84, size 0x2a0, virtual false, abstract: false, final false
   inline ::System::Diagnostics::ProcessThreadTimes* GetProcessTimes();
 
-  /// @brief Method GetProcess_internal, addr 0x6804498, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetProcess_internal, addr 0x67eb710, size 0x8, virtual false, abstract: false, final false
   static inline ::System::IntPtr GetProcess_internal(int32_t pid);
 
-  /// @brief Method IsLocalMachine, addr 0x68044a0, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method IsLocalMachine, addr 0x67eb718, size 0x88, virtual false, abstract: false, final false
   static inline bool IsLocalMachine(::StringW machineName);
 
   static inline ::System::Diagnostics::Process* New_ctor();
@@ -515,58 +515,58 @@ public:
 
   static inline ::System::Diagnostics::Process* New_ctor(::StringW machineName, bool isRemoteMachine, int32_t processId, ::System::Diagnostics::ProcessInfo* processInfo);
 
-  /// @brief Method OnExited, addr 0x6802994, size 0x244, virtual false, abstract: false, final false
+  /// @brief Method OnExited, addr 0x67e9c0c, size 0x244, virtual false, abstract: false, final false
   inline void OnExited();
 
-  /// @brief Method OpenProcessHandle, addr 0x6801de0, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method OpenProcessHandle, addr 0x67e9058, size 0xb4, virtual false, abstract: false, final false
   inline ::Microsoft::Win32::SafeHandles::SafeProcessHandle* OpenProcessHandle(int32_t access);
 
-  /// @brief Method ProcessName_icall, addr 0x68043b4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method ProcessName_icall, addr 0x67eb62c, size 0x4, virtual false, abstract: false, final false
   static inline ::StringW ProcessName_icall(::System::IntPtr handle);
 
-  /// @brief Method ProcessName_internal, addr 0x68043b8, size 0xe0, virtual false, abstract: false, final false
+  /// @brief Method ProcessName_internal, addr 0x67eb630, size 0xe0, virtual false, abstract: false, final false
   static inline ::StringW ProcessName_internal(::Microsoft::Win32::SafeHandles::SafeProcessHandle* handle);
 
-  /// @brief Method RaiseOnExited, addr 0x6801a38, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method RaiseOnExited, addr 0x67e8cb0, size 0xd4, virtual false, abstract: false, final false
   inline void RaiseOnExited();
 
-  /// @brief Method Refresh, addr 0x68025b8, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Refresh, addr 0x67e9830, size 0x14, virtual false, abstract: false, final false
   inline void Refresh();
 
-  /// @brief Method ReleaseProcessHandle, addr 0x68022b4, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method ReleaseProcessHandle, addr 0x67e952c, size 0x30, virtual false, abstract: false, final false
   inline void ReleaseProcessHandle(::Microsoft::Win32::SafeHandles::SafeProcessHandle* handle);
 
-  /// @brief Method SetProcessHandle, addr 0x6802be0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method SetProcessHandle, addr 0x67e9e58, size 0x1c, virtual false, abstract: false, final false
   inline void SetProcessHandle(::Microsoft::Win32::SafeHandles::SafeProcessHandle* processHandle);
 
-  /// @brief Method SetProcessId, addr 0x6802bfc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method SetProcessId, addr 0x67e9e74, size 0x10, virtual false, abstract: false, final false
   inline void SetProcessId(int32_t processId);
 
-  /// @brief Method ShellExecuteEx_internal, addr 0x6804528, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method ShellExecuteEx_internal, addr 0x67eb7a0, size 0x8, virtual false, abstract: false, final false
   static inline bool ShellExecuteEx_internal(::System::Diagnostics::ProcessStartInfo* startInfo, ::by_ref<::System::Diagnostics::Process_ProcInfo> procInfo);
 
-  /// @brief Method Start, addr 0x6803f00, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x67eb178, size 0xbc, virtual false, abstract: false, final false
   static inline ::System::Diagnostics::Process* Start(::System::Diagnostics::ProcessStartInfo* startInfo);
 
-  /// @brief Method Start, addr 0x6802c0c, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x67e9e84, size 0xb8, virtual false, abstract: false, final false
   inline bool Start();
 
-  /// @brief Method StartWithCreateProcess, addr 0x6802ee8, size 0x1018, virtual false, abstract: false, final false
+  /// @brief Method StartWithCreateProcess, addr 0x67ea160, size 0x1018, virtual false, abstract: false, final false
   inline bool StartWithCreateProcess(::System::Diagnostics::ProcessStartInfo* startInfo);
 
-  /// @brief Method StartWithShellExecuteEx, addr 0x6802ce4, size 0x204, virtual false, abstract: false, final false
+  /// @brief Method StartWithShellExecuteEx, addr 0x67e9f5c, size 0x204, virtual false, abstract: false, final false
   inline bool StartWithShellExecuteEx(::System::Diagnostics::ProcessStartInfo* startInfo);
 
-  /// @brief Method StopWatchingForExit, addr 0x68022fc, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method StopWatchingForExit, addr 0x67e9574, size 0x110, virtual false, abstract: false, final false
   inline void StopWatchingForExit();
 
-  /// @brief Method ToString, addr 0x6803fbc, size 0x18c, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x67eb234, size 0x18c, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method WaitForExit, addr 0x6804148, size 0x1dc, virtual false, abstract: false, final false
+  /// @brief Method WaitForExit, addr 0x67eb3c0, size 0x1dc, virtual false, abstract: false, final false
   inline bool WaitForExit(int32_t milliseconds);
 
-  /// @brief Method WaitForExit, addr 0x6804324, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method WaitForExit, addr 0x67eb59c, size 0x8, virtual false, abstract: false, final false
   inline void WaitForExit();
 
   constexpr bool const& __cordl_internal_get_disposed() const;
@@ -767,52 +767,52 @@ public:
 
   constexpr void __cordl_internal_set_watchingForExit(bool value);
 
-  /// @brief Method .ctor, addr 0x6801104, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67e837c, size 0x84, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x680432c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67eb5a4, size 0x88, virtual false, abstract: false, final false
   inline void _ctor(::Microsoft::Win32::SafeHandles::SafeProcessHandle* handle, int32_t id);
 
-  /// @brief Method .ctor, addr 0x6801188, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x67e8400, size 0x98, virtual false, abstract: false, final false
   inline void _ctor(::StringW machineName, bool isRemoteMachine, int32_t processId, ::System::Diagnostics::ProcessInfo* processInfo);
 
-  /// @brief Method get_Associated, addr 0x6801220, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_Associated, addr 0x67e8498, size 0x20, virtual false, abstract: false, final false
   inline bool get_Associated();
 
-  /// @brief Method get_ExitCode, addr 0x6801240, size 0x140, virtual false, abstract: false, final false
+  /// @brief Method get_ExitCode, addr 0x67e84b8, size 0x140, virtual false, abstract: false, final false
   inline int32_t get_ExitCode();
 
-  /// @brief Method get_Handle, addr 0x6801db0, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method get_Handle, addr 0x67e9028, size 0x30, virtual false, abstract: false, final false
   inline ::System::IntPtr get_Handle();
 
-  /// @brief Method get_HasExited, addr 0x6801498, size 0x2b8, virtual false, abstract: false, final false
+  /// @brief Method get_HasExited, addr 0x67e8710, size 0x2b8, virtual false, abstract: false, final false
   inline bool get_HasExited();
 
-  /// @brief Method get_Id, addr 0x67fdacc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_Id, addr 0x67e4d44, size 0x1c, virtual false, abstract: false, final false
   inline int32_t get_Id();
 
-  /// @brief Method get_IsWindows, addr 0x68047c4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_IsWindows, addr 0x67eba3c, size 0x28, virtual false, abstract: false, final false
   static inline bool get_IsWindows();
 
-  /// @brief Method get_ProcessName, addr 0x67fdae8, size 0x254, virtual false, abstract: false, final false
+  /// @brief Method get_ProcessName, addr 0x67e4d60, size 0x254, virtual false, abstract: false, final false
   inline ::StringW get_ProcessName();
 
-  /// @brief Method get_StandardError, addr 0x6802228, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method get_StandardError, addr 0x67e94a0, size 0x8c, virtual false, abstract: false, final false
   inline ::System::IO::StreamReader* get_StandardError();
 
-  /// @brief Method get_StandardOutput, addr 0x680219c, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method get_StandardOutput, addr 0x67e9414, size 0x8c, virtual false, abstract: false, final false
   inline ::System::IO::StreamReader* get_StandardOutput();
 
-  /// @brief Method get_StartInfo, addr 0x6801e94, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method get_StartInfo, addr 0x67e910c, size 0x68, virtual false, abstract: false, final false
   inline ::System::Diagnostics::ProcessStartInfo* get_StartInfo();
 
-  /// @brief Method get_SynchronizingObject, addr 0x6801fd4, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method get_SynchronizingObject, addr 0x67e924c, size 0x19c, virtual false, abstract: false, final false
   inline ::System::ComponentModel::ISynchronizeInvoke* get_SynchronizingObject();
 
-  /// @brief Method get_TotalProcessorTime, addr 0x6802170, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_TotalProcessorTime, addr 0x67e93e8, size 0x20, virtual false, abstract: false, final false
   inline ::System::TimeSpan get_TotalProcessorTime();
 
-  /// @brief Method set_StartInfo, addr 0x6801f7c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method set_StartInfo, addr 0x67e91f4, size 0x58, virtual false, abstract: false, final false
   inline void set_StartInfo(::System::Diagnostics::ProcessStartInfo* value);
 
 protected:
@@ -830,7 +830,7 @@ public:
   Process(Process const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12090 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12088 };
 
   /// @brief Field haveProcessId, offset: 0x28, size: 0x1, def value: None
   bool ___haveProcessId;

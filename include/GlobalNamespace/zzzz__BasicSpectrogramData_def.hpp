@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BasicSpectrogramData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(BasicSpectrogramData)
@@ -63,18 +63,18 @@ public:
   /// @brief Field _timeHelper, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get__timeHelper, put = __cordl_internal_set__timeHelper)) ::UnityW<::GlobalNamespace::TimeHelper> _timeHelper;
 
-  /// @brief Method Awake, addr 0x5dffd50, size 0xb0, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x5de6ec0, size 0xb0, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method GetFakeSamples, addr 0x5dffa04, size 0x158, virtual false, abstract: false, final false
+  /// @brief Method GetFakeSamples, addr 0x5de6b74, size 0x158, virtual false, abstract: false, final false
   inline void GetFakeSamples(::ArrayW<float_t> samples);
 
-  /// @brief Method LateUpdate, addr 0x5dffe00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method LateUpdate, addr 0x5de6f70, size 0x8, virtual false, abstract: false, final false
   inline void LateUpdate();
 
   static inline ::GlobalNamespace::BasicSpectrogramData* New_ctor();
 
-  /// @brief Method ProcessSamples, addr 0x5dffb98, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method ProcessSamples, addr 0x5de6d08, size 0x1b8, virtual false, abstract: false, final false
   inline void ProcessSamples(::ArrayW<float_t> sourceSamples, ::System::Collections::Generic::List_1<float_t>* processedSamples);
 
   constexpr ::UnityW<::UnityEngine::AudioSource> const& __cordl_internal_get__audioSource() const;
@@ -125,13 +125,13 @@ public:
 
   constexpr void __cordl_internal_set__timeHelper(::UnityW<::GlobalNamespace::TimeHelper> value);
 
-  /// @brief Method .ctor, addr 0x5dffe08, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5de6f78, size 0xb4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_ProcessedSamples, addr 0x5dffb5c, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_ProcessedSamples, addr 0x5de6ccc, size 0x3c, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::List_1<float_t>* get_ProcessedSamples();
 
-  /// @brief Method get_Samples, addr 0x5dff94c, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method get_Samples, addr 0x5de6abc, size 0xb8, virtual false, abstract: false, final false
   inline ::ArrayW<float_t> get_Samples();
 
 protected:

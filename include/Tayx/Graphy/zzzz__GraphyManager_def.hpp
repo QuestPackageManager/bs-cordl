@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "Tayx/Graphy/GraphyManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Tayx/Graphy/Utils/zzzz__G_Singleton_1_def.hpp"
 #include "UnityEngine/InputSystem/zzzz__Key_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
 #include "UnityEngine/zzzz__FFTWindow_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -139,7 +139,7 @@ public:
   static ::Tayx::Graphy::GraphyManager_Mode const LIGHT;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22259 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22175 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -202,7 +202,7 @@ public:
   static ::Tayx::Graphy::GraphyManager_ModuleType const RAM;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22260 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22176 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -269,7 +269,7 @@ public:
   static ::Tayx::Graphy::GraphyManager_ModuleState const TEXT;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22261 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22177 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -336,7 +336,7 @@ public:
   static ::Tayx::Graphy::GraphyManager_ModulePosition const TOP_RIGHT;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22262 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22178 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -395,7 +395,7 @@ public:
   static ::Tayx::Graphy::GraphyManager_LookForAudioListener const ON_SCENE_LOAD;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22263 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22179 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -490,7 +490,7 @@ public:
   static ::Tayx::Graphy::GraphyManager_ModulePreset const FPS_TEXT_RAM_TEXT_AUDIO_TEXT;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22264 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22180 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -749,60 +749,60 @@ public:
   /// @brief Field m_toggleModeKeyCode, offset 0x3c, size 0x4
   __declspec(property(get = __cordl_internal_get_m_toggleModeKeyCode, put = __cordl_internal_set_m_toggleModeKeyCode)) ::UnityEngine::InputSystem::Key m_toggleModeKeyCode;
 
-  /// @brief Method CheckFor1KeyPress, addr 0x68a284c, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method CheckFor1KeyPress, addr 0x6889ac4, size 0x78, virtual false, abstract: false, final false
   inline bool CheckFor1KeyPress(::UnityEngine::InputSystem::Key key);
 
-  /// @brief Method CheckFor2KeyPress, addr 0x68a26c8, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method CheckFor2KeyPress, addr 0x6889940, size 0x184, virtual false, abstract: false, final false
   inline bool CheckFor2KeyPress(::UnityEngine::InputSystem::Key key1, ::UnityEngine::InputSystem::Key key2);
 
-  /// @brief Method CheckFor3KeyPress, addr 0x68a23a4, size 0x324, virtual false, abstract: false, final false
+  /// @brief Method CheckFor3KeyPress, addr 0x688961c, size 0x324, virtual false, abstract: false, final false
   inline bool CheckFor3KeyPress(::UnityEngine::InputSystem::Key key1, ::UnityEngine::InputSystem::Key key2, ::UnityEngine::InputSystem::Key key3);
 
-  /// @brief Method CheckForHotkeyPresses, addr 0x689fe28, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method CheckForHotkeyPresses, addr 0x68870a0, size 0x168, virtual false, abstract: false, final false
   inline void CheckForHotkeyPresses();
 
-  /// @brief Method Disable, addr 0x68a0550, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method Disable, addr 0x68877c8, size 0x70, virtual false, abstract: false, final false
   inline void Disable();
 
-  /// @brief Method Enable, addr 0x68a04c8, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method Enable, addr 0x6887740, size 0x88, virtual false, abstract: false, final false
   inline void Enable();
 
-  /// @brief Method Init, addr 0x689f6dc, size 0x578, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x6886954, size 0x578, virtual false, abstract: false, final false
   inline void Init();
 
   static inline ::Tayx::Graphy::GraphyManager* New_ctor();
 
-  /// @brief Method OnApplicationFocus, addr 0x689ff90, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method OnApplicationFocus, addr 0x6887208, size 0x18, virtual false, abstract: false, final false
   inline void OnApplicationFocus(bool isFocused);
 
-  /// @brief Method OnDestroy, addr 0x689fc54, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x6886ecc, size 0x7c, virtual false, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method RefreshAllParameters, addr 0x689ffa8, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method RefreshAllParameters, addr 0x6887220, size 0x40, virtual false, abstract: false, final false
   inline void RefreshAllParameters();
 
-  /// @brief Method SetModuleMode, addr 0x68a0068, size 0x94, virtual false, abstract: false, final false
+  /// @brief Method SetModuleMode, addr 0x68872e0, size 0x94, virtual false, abstract: false, final false
   inline void SetModuleMode(::Tayx::Graphy::GraphyManager_ModuleType moduleType, ::Tayx::Graphy::GraphyManager_ModuleState moduleState);
 
-  /// @brief Method SetModulePosition, addr 0x689ffe8, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method SetModulePosition, addr 0x6887260, size 0x80, virtual false, abstract: false, final false
   inline void SetModulePosition(::Tayx::Graphy::GraphyManager_ModuleType moduleType, ::Tayx::Graphy::GraphyManager_ModulePosition modulePosition);
 
-  /// @brief Method SetPreset, addr 0x68a01c0, size 0x2f8, virtual false, abstract: false, final false
+  /// @brief Method SetPreset, addr 0x6887438, size 0x2f8, virtual false, abstract: false, final false
   inline void SetPreset(::Tayx::Graphy::GraphyManager_ModulePreset modulePreset);
 
-  /// @brief Method Start, addr 0x689f6d8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x6886950, size 0x4, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method ToggleActive, addr 0x68a04b8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method ToggleActive, addr 0x6887730, size 0x10, virtual false, abstract: false, final false
   inline void ToggleActive();
 
-  /// @brief Method ToggleModes, addr 0x68a00fc, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method ToggleModes, addr 0x6887374, size 0xc4, virtual false, abstract: false, final false
   inline void ToggleModes();
 
-  /// @brief Method Update, addr 0x689fe10, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x6887088, size 0x18, virtual false, abstract: false, final false
   inline void Update();
 
-  /// @brief Method UpdateAllParameters, addr 0x689d6e4, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method UpdateAllParameters, addr 0x688495c, size 0x40, virtual false, abstract: false, final false
   inline void UpdateAllParameters();
 
   constexpr ::UnityEngine::FFTWindow const& __cordl_internal_get_m_FFTWindow() const;
@@ -1093,208 +1093,208 @@ public:
 
   constexpr void __cordl_internal_set_m_toggleModeKeyCode(::UnityEngine::InputSystem::Key value);
 
-  /// @brief Method .ctor, addr 0x689d5a0, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6884818, size 0x134, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_AdvancedModulePosition, addr 0x689eea0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AdvancedModulePosition, addr 0x6886118, size 0x8, virtual false, abstract: false, final false
   inline ::Tayx::Graphy::GraphyManager_ModulePosition get_AdvancedModulePosition();
 
-  /// @brief Method get_AdvancedModuleState, addr 0x689ee00, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AdvancedModuleState, addr 0x6886078, size 0x8, virtual false, abstract: false, final false
   inline ::Tayx::Graphy::GraphyManager_ModuleState get_AdvancedModuleState();
 
-  /// @brief Method get_AllocatedRam, addr 0x689e99c, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_AllocatedRam, addr 0x6885c14, size 0x18, virtual false, abstract: false, final false
   inline float_t get_AllocatedRam();
 
-  /// @brief Method get_AllocatedRamColor, addr 0x689e77c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_AllocatedRamColor, addr 0x68859f4, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_AllocatedRamColor();
 
-  /// @brief Method get_AudioGraphColor, addr 0x689ed14, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_AudioGraphColor, addr 0x6885f8c, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_AudioGraphColor();
 
-  /// @brief Method get_AudioGraphResolution, addr 0x689ed40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AudioGraphResolution, addr 0x6885fb8, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_AudioGraphResolution();
 
-  /// @brief Method get_AudioListener, addr 0x689eb60, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AudioListener, addr 0x6885dd8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::AudioListener> get_AudioListener();
 
-  /// @brief Method get_AudioModuleState, addr 0x689e9e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AudioModuleState, addr 0x6885c5c, size 0x8, virtual false, abstract: false, final false
   inline ::Tayx::Graphy::GraphyManager_ModuleState get_AudioModuleState();
 
-  /// @brief Method get_AudioTextUpdateRate, addr 0x689ed64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AudioTextUpdateRate, addr 0x6885fdc, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_AudioTextUpdateRate();
 
-  /// @brief Method get_AverageFPS, addr 0x689e5ac, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_AverageFPS, addr 0x6885824, size 0x1c, virtual false, abstract: false, final false
   inline float_t get_AverageFPS();
 
-  /// @brief Method get_Background, addr 0x689d734, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Background, addr 0x68849ac, size 0x8, virtual false, abstract: false, final false
   inline bool get_Background();
 
-  /// @brief Method get_BackgroundColor, addr 0x689d744, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_BackgroundColor, addr 0x68849bc, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_BackgroundColor();
 
-  /// @brief Method get_CautionFPSColor, addr 0x689e4a8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_CautionFPSColor, addr 0x6885720, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_CautionFPSColor();
 
-  /// @brief Method get_CautionFPSThreshold, addr 0x689e524, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CautionFPSThreshold, addr 0x688579c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_CautionFPSThreshold();
 
-  /// @brief Method get_CriticalFPSColor, addr 0x689e4d4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_CriticalFPSColor, addr 0x688574c, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_CriticalFPSColor();
 
-  /// @brief Method get_CurrentFPS, addr 0x689e590, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_CurrentFPS, addr 0x6885808, size 0x1c, virtual false, abstract: false, final false
   inline float_t get_CurrentFPS();
 
-  /// @brief Method get_EnableOnStartup, addr 0x689d724, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_EnableOnStartup, addr 0x688499c, size 0x8, virtual false, abstract: false, final false
   inline bool get_EnableOnStartup();
 
-  /// @brief Method get_FftWindow, addr 0x689ed88, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FftWindow, addr 0x6886000, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::FFTWindow get_FftWindow();
 
-  /// @brief Method get_FindAudioListenerInCameraIfNull, addr 0x689ecf0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FindAudioListenerInCameraIfNull, addr 0x6885f68, size 0x8, virtual false, abstract: false, final false
   inline ::Tayx::Graphy::GraphyManager_LookForAudioListener get_FindAudioListenerInCameraIfNull();
 
-  /// @brief Method get_FpsGraphResolution, addr 0x689e548, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FpsGraphResolution, addr 0x68857c0, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_FpsGraphResolution();
 
-  /// @brief Method get_FpsModuleState, addr 0x689e0f8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FpsModuleState, addr 0x6885370, size 0x8, virtual false, abstract: false, final false
   inline ::Tayx::Graphy::GraphyManager_ModuleState get_FpsModuleState();
 
-  /// @brief Method get_FpsTextUpdateRate, addr 0x689e56c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_FpsTextUpdateRate, addr 0x68857e4, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_FpsTextUpdateRate();
 
-  /// @brief Method get_GoodFPSColor, addr 0x689e2d8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_GoodFPSColor, addr 0x6885550, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_GoodFPSColor();
 
-  /// @brief Method get_GoodFPSThreshold, addr 0x689e500, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_GoodFPSThreshold, addr 0x6885778, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_GoodFPSThreshold();
 
-  /// @brief Method get_GraphModulePosition, addr 0x689d75c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_GraphModulePosition, addr 0x68849d4, size 0x8, virtual false, abstract: false, final false
   inline ::Tayx::Graphy::GraphyManager_ModulePosition get_GraphModulePosition();
 
-  /// @brief Method get_GraphyMode, addr 0x689d6d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_GraphyMode, addr 0x688494c, size 0x8, virtual false, abstract: false, final false
   inline ::Tayx::Graphy::GraphyManager_Mode get_GraphyMode();
 
-  /// @brief Method get_KeepAlive, addr 0x689d72c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_KeepAlive, addr 0x68849a4, size 0x8, virtual false, abstract: false, final false
   inline bool get_KeepAlive();
 
-  /// @brief Method get_MaxDB, addr 0x689ede8, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_MaxDB, addr 0x6886060, size 0x18, virtual false, abstract: false, final false
   inline float_t get_MaxDB();
 
-  /// @brief Method get_MaxFPS, addr 0x689e5e4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_MaxFPS, addr 0x688585c, size 0x1c, virtual false, abstract: false, final false
   inline float_t get_MaxFPS();
 
-  /// @brief Method get_MinFPS, addr 0x689e5c8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_MinFPS, addr 0x6885840, size 0x1c, virtual false, abstract: false, final false
   inline float_t get_MinFPS();
 
-  /// @brief Method get_MonoRam, addr 0x689e9cc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_MonoRam, addr 0x6885c44, size 0x18, virtual false, abstract: false, final false
   inline float_t get_MonoRam();
 
-  /// @brief Method get_MonoRamColor, addr 0x689e928, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_MonoRamColor, addr 0x6885ba0, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_MonoRamColor();
 
-  /// @brief Method get_RamGraphResolution, addr 0x689e954, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RamGraphResolution, addr 0x6885bcc, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_RamGraphResolution();
 
-  /// @brief Method get_RamModuleState, addr 0x689e600, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RamModuleState, addr 0x6885878, size 0x8, virtual false, abstract: false, final false
   inline ::Tayx::Graphy::GraphyManager_ModuleState get_RamModuleState();
 
-  /// @brief Method get_RamTextUpdateRate, addr 0x689e978, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RamTextUpdateRate, addr 0x6885bf0, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_RamTextUpdateRate();
 
-  /// @brief Method get_ReservedRam, addr 0x689e9b4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_ReservedRam, addr 0x6885c2c, size 0x18, virtual false, abstract: false, final false
   inline float_t get_ReservedRam();
 
-  /// @brief Method get_ReservedRamColor, addr 0x689e8fc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_ReservedRamColor, addr 0x6885b74, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_ReservedRamColor();
 
-  /// @brief Method get_Spectrum, addr 0x689edd0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_Spectrum, addr 0x6886048, size 0x18, virtual false, abstract: false, final false
   inline ::ArrayW<float_t> get_Spectrum();
 
-  /// @brief Method get_SpectrumSize, addr 0x689edac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_SpectrumSize, addr 0x6886024, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_SpectrumSize();
 
-  /// @brief Method set_AdvancedModulePosition, addr 0x689eea8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_AdvancedModulePosition, addr 0x6886120, size 0x1c, virtual false, abstract: false, final false
   inline void set_AdvancedModulePosition(::Tayx::Graphy::GraphyManager_ModulePosition value);
 
-  /// @brief Method set_AdvancedModuleState, addr 0x689ee08, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_AdvancedModuleState, addr 0x6886080, size 0x20, virtual false, abstract: false, final false
   inline void set_AdvancedModuleState(::Tayx::Graphy::GraphyManager_ModuleState value);
 
-  /// @brief Method set_AllocatedRamColor, addr 0x689e788, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_AllocatedRamColor, addr 0x6885a00, size 0x20, virtual false, abstract: false, final false
   inline void set_AllocatedRamColor(::UnityEngine::Color value);
 
-  /// @brief Method set_AudioGraphColor, addr 0x689ed20, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_AudioGraphColor, addr 0x6885f98, size 0x20, virtual false, abstract: false, final false
   inline void set_AudioGraphColor(::UnityEngine::Color value);
 
-  /// @brief Method set_AudioGraphResolution, addr 0x689ed48, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_AudioGraphResolution, addr 0x6885fc0, size 0x1c, virtual false, abstract: false, final false
   inline void set_AudioGraphResolution(int32_t value);
 
-  /// @brief Method set_AudioListener, addr 0x689eb68, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_AudioListener, addr 0x6885de0, size 0x1c, virtual false, abstract: false, final false
   inline void set_AudioListener(::UnityEngine::AudioListener* value);
 
-  /// @brief Method set_AudioModuleState, addr 0x689e9ec, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_AudioModuleState, addr 0x6885c64, size 0x20, virtual false, abstract: false, final false
   inline void set_AudioModuleState(::Tayx::Graphy::GraphyManager_ModuleState value);
 
-  /// @brief Method set_AudioTextUpdateRate, addr 0x689ed6c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_AudioTextUpdateRate, addr 0x6885fe4, size 0x1c, virtual false, abstract: false, final false
   inline void set_AudioTextUpdateRate(int32_t value);
 
-  /// @brief Method set_Background, addr 0x689d73c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Background, addr 0x68849b4, size 0x8, virtual false, abstract: false, final false
   inline void set_Background(bool value);
 
-  /// @brief Method set_BackgroundColor, addr 0x689d750, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method set_BackgroundColor, addr 0x68849c8, size 0xc, virtual false, abstract: false, final false
   inline void set_BackgroundColor(::UnityEngine::Color value);
 
-  /// @brief Method set_CautionFPSColor, addr 0x689e4b4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_CautionFPSColor, addr 0x688572c, size 0x20, virtual false, abstract: false, final false
   inline void set_CautionFPSColor(::UnityEngine::Color value);
 
-  /// @brief Method set_CautionFPSThreshold, addr 0x689e52c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_CautionFPSThreshold, addr 0x68857a4, size 0x1c, virtual false, abstract: false, final false
   inline void set_CautionFPSThreshold(int32_t value);
 
-  /// @brief Method set_CriticalFPSColor, addr 0x689e4e0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_CriticalFPSColor, addr 0x6885758, size 0x20, virtual false, abstract: false, final false
   inline void set_CriticalFPSColor(::UnityEngine::Color value);
 
-  /// @brief Method set_FftWindow, addr 0x689ed90, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_FftWindow, addr 0x6886008, size 0x1c, virtual false, abstract: false, final false
   inline void set_FftWindow(::UnityEngine::FFTWindow value);
 
-  /// @brief Method set_FindAudioListenerInCameraIfNull, addr 0x689ecf8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_FindAudioListenerInCameraIfNull, addr 0x6885f70, size 0x1c, virtual false, abstract: false, final false
   inline void set_FindAudioListenerInCameraIfNull(::Tayx::Graphy::GraphyManager_LookForAudioListener value);
 
-  /// @brief Method set_FpsGraphResolution, addr 0x689e550, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_FpsGraphResolution, addr 0x68857c8, size 0x1c, virtual false, abstract: false, final false
   inline void set_FpsGraphResolution(int32_t value);
 
-  /// @brief Method set_FpsModuleState, addr 0x689e100, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_FpsModuleState, addr 0x6885378, size 0x20, virtual false, abstract: false, final false
   inline void set_FpsModuleState(::Tayx::Graphy::GraphyManager_ModuleState value);
 
-  /// @brief Method set_FpsTextUpdateRate, addr 0x689e574, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_FpsTextUpdateRate, addr 0x68857ec, size 0x1c, virtual false, abstract: false, final false
   inline void set_FpsTextUpdateRate(int32_t value);
 
-  /// @brief Method set_GoodFPSColor, addr 0x689e2e4, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_GoodFPSColor, addr 0x688555c, size 0x20, virtual false, abstract: false, final false
   inline void set_GoodFPSColor(::UnityEngine::Color value);
 
-  /// @brief Method set_GoodFPSThreshold, addr 0x689e508, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_GoodFPSThreshold, addr 0x6885780, size 0x1c, virtual false, abstract: false, final false
   inline void set_GoodFPSThreshold(int32_t value);
 
-  /// @brief Method set_GraphModulePosition, addr 0x689d764, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method set_GraphModulePosition, addr 0x68849dc, size 0x40, virtual false, abstract: false, final false
   inline void set_GraphModulePosition(::Tayx::Graphy::GraphyManager_ModulePosition value);
 
-  /// @brief Method set_GraphyMode, addr 0x689d6dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_GraphyMode, addr 0x6884954, size 0x8, virtual false, abstract: false, final false
   inline void set_GraphyMode(::Tayx::Graphy::GraphyManager_Mode value);
 
-  /// @brief Method set_MonoRamColor, addr 0x689e934, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_MonoRamColor, addr 0x6885bac, size 0x20, virtual false, abstract: false, final false
   inline void set_MonoRamColor(::UnityEngine::Color value);
 
-  /// @brief Method set_RamGraphResolution, addr 0x689e95c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_RamGraphResolution, addr 0x6885bd4, size 0x1c, virtual false, abstract: false, final false
   inline void set_RamGraphResolution(int32_t value);
 
-  /// @brief Method set_RamModuleState, addr 0x689e608, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_RamModuleState, addr 0x6885880, size 0x20, virtual false, abstract: false, final false
   inline void set_RamModuleState(::Tayx::Graphy::GraphyManager_ModuleState value);
 
-  /// @brief Method set_RamTextUpdateRate, addr 0x689e980, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_RamTextUpdateRate, addr 0x6885bf8, size 0x1c, virtual false, abstract: false, final false
   inline void set_RamTextUpdateRate(int32_t value);
 
-  /// @brief Method set_ReservedRamColor, addr 0x689e908, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_ReservedRamColor, addr 0x6885b80, size 0x20, virtual false, abstract: false, final false
   inline void set_ReservedRamColor(::UnityEngine::Color value);
 
-  /// @brief Method set_SpectrumSize, addr 0x689edb4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_SpectrumSize, addr 0x688602c, size 0x1c, virtual false, abstract: false, final false
   inline void set_SpectrumSize(int32_t value);
 
 protected:
@@ -1312,7 +1312,7 @@ public:
   GraphyManager(GraphyManager const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22265 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22181 };
 
   /// [SerializeField]
   /// @brief Field m_graphyMode, offset: 0x20, size: 0x4, def value: None

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Experimental/PointerDownLinkTagEvent.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/UIElements/zzzz__PointerEventBase_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(PointerDownLinkTagEvent)
 namespace UnityEngine::UIElements::Experimental {
 class PointerDownLinkTagEvent___c;
@@ -41,10 +41,10 @@ public:
 
   static inline ::UnityEngine::UIElements::Experimental::PointerDownLinkTagEvent___c* New_ctor();
 
-  /// @brief Method <.cctor>b__0_0, addr 0x720edc4, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method <.cctor>b__0_0, addr 0x71f6048, size 0x54, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::Experimental::PointerDownLinkTagEvent* __cctor_b__0_0();
 
-  /// @brief Method .ctor, addr 0x720edc0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71f6044, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::UnityEngine::UIElements::Experimental::PointerDownLinkTagEvent___c* getStaticF___9();
@@ -94,16 +94,16 @@ public:
 
   __declspec(property(put = set_linkText)) ::StringW linkText;
 
-  /// @brief Method Dispatch, addr 0x720ed64, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method Dispatch, addr 0x71f5fe8, size 0x8, virtual true, abstract: false, final false
   inline void Dispatch(::UnityEngine::UIElements::BaseVisualElementPanel* panel);
 
-  /// @brief Method GetPooled, addr 0x720eca0, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method GetPooled, addr 0x71f5f24, size 0x6c, virtual false, abstract: false, final false
   static inline ::UnityEngine::UIElements::Experimental::PointerDownLinkTagEvent* GetPooled(::UnityEngine::UIElements::IPointerEvent* evt, ::StringW linkID, ::StringW linkText);
 
-  /// @brief Method Init, addr 0x720ec3c, size 0x58, virtual true, abstract: false, final false
+  /// @brief Method Init, addr 0x71f5ec0, size 0x58, virtual true, abstract: false, final false
   inline void Init();
 
-  /// @brief Method LocalInit, addr 0x720ec94, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method LocalInit, addr 0x71f5f18, size 0xc, virtual false, abstract: false, final false
   inline void LocalInit();
 
   static inline ::UnityEngine::UIElements::Experimental::PointerDownLinkTagEvent* New_ctor();
@@ -120,15 +120,15 @@ public:
 
   constexpr void __cordl_internal_set__linkText_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x720ed0c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71f5f90, size 0x58, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method set_linkID, addr 0x720ec2c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_linkID, addr 0x71f5eb0, size 0x8, virtual false, abstract: false, final false
   inline void set_linkID(::StringW value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_linkText, addr 0x720ec34, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_linkText, addr 0x71f5eb8, size 0x8, virtual false, abstract: false, final false
   inline void set_linkText(::StringW value);
 
 protected:

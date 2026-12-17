@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/Formatters/Binary/SerStack.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SerStack)
 namespace System {
@@ -34,24 +34,24 @@ public:
   /// @brief Field top, offset 0x20, size 0x4
   __declspec(property(get = __cordl_internal_get_top, put = __cordl_internal_set_top)) int32_t top;
 
-  /// @brief Method IncreaseCapacity, addr 0x5fbf648, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method IncreaseCapacity, addr 0x5fa68b4, size 0x8c, virtual false, abstract: false, final false
   inline void IncreaseCapacity();
 
-  /// @brief Method IsEmpty, addr 0x5fb3dc8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method IsEmpty, addr 0x5f9b034, size 0x10, virtual false, abstract: false, final false
   inline bool IsEmpty();
 
   static inline ::System::Runtime::Serialization::Formatters::Binary::SerStack* New_ctor(::StringW stackId);
 
-  /// @brief Method Peek, addr 0x5fb7774, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method Peek, addr 0x5f9e9e0, size 0x40, virtual false, abstract: false, final false
   inline ::System::Object* Peek();
 
-  /// @brief Method PeekPeek, addr 0x5fbe708, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method PeekPeek, addr 0x5fa5974, size 0x44, virtual false, abstract: false, final false
   inline ::System::Object* PeekPeek();
 
-  /// @brief Method Pop, addr 0x5fb3dd8, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method Pop, addr 0x5f9b044, size 0x50, virtual false, abstract: false, final false
   inline ::System::Object* Pop();
 
-  /// @brief Method Push, addr 0x5fb3e28, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method Push, addr 0x5f9b094, size 0xac, virtual false, abstract: false, final false
   inline void Push(::System::Object* obj);
 
   constexpr ::ArrayW<::System::Object*> const& __cordl_internal_get_objects() const;
@@ -72,7 +72,7 @@ public:
 
   constexpr void __cordl_internal_set_top(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5fb5380, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f9c5ec, size 0x68, virtual false, abstract: false, final false
   inline void _ctor(::StringW stackId);
 
 protected:

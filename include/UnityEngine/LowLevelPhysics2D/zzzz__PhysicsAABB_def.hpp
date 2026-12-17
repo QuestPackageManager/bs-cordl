@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/LowLevelPhysics2D/PhysicsAABB.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Vector2_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 CORDL_MODULE_EXPORT(PhysicsAABB)
 namespace UnityEngine {
@@ -31,25 +31,25 @@ public:
   __declspec(property(get = get_upperBound, put = set_upperBound)) ::UnityEngine::Vector2 upperBound;
 
   /// [IsReadOnly]
-  /// @brief Method ToString, addr 0x70121a0, size 0xf4, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6ff9424, size 0xf4, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   /// [IsReadOnly]
-  /// @brief Method get_isValid, addr 0x7012174, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_isValid, addr 0x6ff93f8, size 0xc, virtual false, abstract: false, final false
   inline bool get_isValid();
 
   /// [IsReadOnly]
-  /// @brief Method get_lowerBound, addr 0x7012180, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lowerBound, addr 0x6ff9404, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_lowerBound();
 
   /// [IsReadOnly]
-  /// @brief Method get_upperBound, addr 0x7012190, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_upperBound, addr 0x6ff9414, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 get_upperBound();
 
-  /// @brief Method set_lowerBound, addr 0x7012188, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_lowerBound, addr 0x6ff940c, size 0x8, virtual false, abstract: false, final false
   inline void set_lowerBound(::UnityEngine::Vector2 value);
 
-  /// @brief Method set_upperBound, addr 0x7012198, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_upperBound, addr 0x6ff941c, size 0x8, virtual false, abstract: false, final false
   inline void set_upperBound(::UnityEngine::Vector2 value);
 
   // Ctor Parameters []
@@ -61,7 +61,7 @@ public:
   constexpr PhysicsAABB(::UnityEngine::Vector2 m_LowerBound, ::UnityEngine::Vector2 m_UpperBound) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21578 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21492 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

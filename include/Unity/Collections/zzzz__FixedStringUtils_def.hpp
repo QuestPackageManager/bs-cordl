@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Collections/FixedStringUtils.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -94,7 +94,7 @@ private:
 
 public:
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15902 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15900 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -115,10 +115,10 @@ public:
   // Declarations
   using UintFloatUnion = ::Unity::Collections::FixedStringUtils_UintFloatUnion;
 
-  /// @brief Method Base10ToBase2, addr 0x6928c80, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method Base10ToBase2, addr 0x690fef8, size 0xe4, virtual false, abstract: false, final false
   static inline ::Unity::Collections::ParseError Base10ToBase2(::by_ref<float_t> output, uint64_t mantissa10, int32_t exponent10);
 
-  /// @brief Method Base2ToBase10, addr 0x6928d64, size 0x170, virtual false, abstract: false, final false
+  /// @brief Method Base2ToBase10, addr 0x690ffdc, size 0x170, virtual false, abstract: false, final false
   static inline void Base2ToBase10(::by_ref<uint64_t> mantissa10, ::by_ref<int32_t> exponent10, float_t input);
 
 protected:
@@ -136,7 +136,7 @@ public:
   FixedStringUtils(FixedStringUtils const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15903 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15901 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

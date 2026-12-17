@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "System/Reflection/ParameterInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Reflection/zzzz__ParameterAttributes_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(ParameterInfo)
 namespace System::Reflection {
@@ -92,21 +92,21 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::IObjectReference"
   constexpr operator ::System::Runtime::Serialization::IObjectReference*() noexcept;
 
-  /// @brief Method GetCustomAttributes, addr 0x5fd5494, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method GetCustomAttributes, addr 0x5fbc700, size 0xfc, virtual true, abstract: false, final false
   inline ::ArrayW<::System::Object*> GetCustomAttributes(::System::Type* attributeType, bool inherit);
 
-  /// @brief Method GetCustomAttributes, addr 0x5fd53fc, size 0x98, virtual true, abstract: false, final false
+  /// @brief Method GetCustomAttributes, addr 0x5fbc668, size 0x98, virtual true, abstract: false, final false
   inline ::ArrayW<::System::Object*> GetCustomAttributes(bool inherit);
 
-  /// @brief Method GetRealObject, addr 0x5fd5590, size 0x26c, virtual true, abstract: false, final true
+  /// @brief Method GetRealObject, addr 0x5fbc7fc, size 0x26c, virtual true, abstract: false, final true
   inline ::System::Object* GetRealObject(::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method IsDefined, addr 0x5fd5388, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method IsDefined, addr 0x5fbc5f4, size 0x74, virtual true, abstract: false, final false
   inline bool IsDefined(::System::Type* attributeType, bool inherit);
 
   static inline ::System::Reflection::ParameterInfo* New_ctor();
 
-  /// @brief Method ToString, addr 0x5fd57fc, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x5fbca68, size 0x94, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::System::Reflection::ParameterAttributes const& __cordl_internal_get_AttrsImpl() const;
@@ -145,34 +145,34 @@ public:
 
   constexpr void __cordl_internal_set_PositionImpl(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5fd52e0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fbc54c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Attributes, addr 0x5fd52e4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Attributes, addr 0x5fbc550, size 0x8, virtual true, abstract: false, final false
   inline ::System::Reflection::ParameterAttributes get_Attributes();
 
-  /// @brief Method get_DefaultValue, addr 0x5fd5360, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method get_DefaultValue, addr 0x5fbc5cc, size 0x28, virtual true, abstract: false, final false
   inline ::System::Object* get_DefaultValue();
 
-  /// @brief Method get_IsIn, addr 0x5fd530c, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_IsIn, addr 0x5fbc578, size 0x1c, virtual false, abstract: false, final false
   inline bool get_IsIn();
 
-  /// @brief Method get_IsOptional, addr 0x5fd5328, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_IsOptional, addr 0x5fbc594, size 0x1c, virtual false, abstract: false, final false
   inline bool get_IsOptional();
 
-  /// @brief Method get_IsOut, addr 0x5fd5344, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method get_IsOut, addr 0x5fbc5b0, size 0x1c, virtual false, abstract: false, final false
   inline bool get_IsOut();
 
-  /// @brief Method get_Member, addr 0x5fd52ec, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Member, addr 0x5fbc558, size 0x8, virtual true, abstract: false, final false
   inline ::System::Reflection::MemberInfo* get_Member();
 
-  /// @brief Method get_Name, addr 0x5fd52f4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Name, addr 0x5fbc560, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Name();
 
-  /// @brief Method get_ParameterType, addr 0x5fd52fc, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ParameterType, addr 0x5fbc568, size 0x8, virtual true, abstract: false, final false
   inline ::System::Type* get_ParameterType();
 
-  /// @brief Method get_Position, addr 0x5fd5304, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Position, addr 0x5fbc570, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_Position();
 
   /// @brief Convert to "::System::Reflection::ICustomAttributeProvider"

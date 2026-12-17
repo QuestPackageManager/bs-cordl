@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SwitchGameObjectEffectTarget.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__FloatFxGroupEffectTarget_def.hpp"
@@ -32,13 +32,13 @@ public:
 
   static inline ::GlobalNamespace::SwitchGameObjectEffectTarget* New_ctor();
 
-  /// @brief Method SetFloat, addr 0x5df0478, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method SetFloat, addr 0x5dd75e8, size 0xd8, virtual false, abstract: false, final false
   inline void SetFloat(float_t value);
 
-  /// @brief Method SetValue, addr 0x5df0474, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method SetValue, addr 0x5dd75e4, size 0x4, virtual true, abstract: false, final false
   inline void SetValue(int32_t groupId, int32_t elementId, float_t value);
 
-  /// @brief Method TriggerValue, addr 0x5df0550, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method TriggerValue, addr 0x5dd76c0, size 0x4, virtual true, abstract: false, final false
   inline void TriggerValue(int32_t groupId, int32_t elementId, float_t value);
 
   constexpr ::UnityW<::UnityEngine::GameObject> const& __cordl_internal_get__gameObject01() const;
@@ -53,7 +53,7 @@ public:
 
   constexpr void __cordl_internal_set__gameObject02(::UnityW<::UnityEngine::GameObject> value);
 
-  /// @brief Method .ctor, addr 0x5df0554, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5dd76c4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

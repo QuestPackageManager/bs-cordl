@@ -36,7 +36,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::_ctor)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x65706ac;
+  constexpr static std::size_t addrs = 0x6557924;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Xml::XmlBinaryReader*>(), { ".ctor", {}, {} })));
@@ -50,7 +50,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlB
                                                                                                 ::System::Xml::XmlBinaryReaderSession*, ::System::Xml::OnXmlDictionaryReaderClose*)>(
     &::System::Xml::XmlBinaryReader::SetInput)> {
   constexpr static std::size_t size = 0x8c;
-  constexpr static std::size_t addrs = 0x6570708;
+  constexpr static std::size_t addrs = 0x6557980;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -69,7 +69,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryReader::*)(::System::Xml::XmlDictionaryReaderQuotas*, ::System::Xml::XmlBinaryReaderSession*,
                                                                                                 ::System::Xml::OnXmlDictionaryReaderClose*)>(&::System::Xml::XmlBinaryReader::MoveToInitial)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x6570794;
+  constexpr static std::size_t addrs = 0x6557a0c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -86,7 +86,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::Close)> {
   constexpr static std::size_t size = 0xec;
-  constexpr static std::size_t addrs = 0x6570874;
+  constexpr static std::size_t addrs = 0x6557aec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -99,7 +99,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::ReadElementContentAsString)> {
   constexpr static std::size_t size = 0x168;
-  constexpr static std::size_t addrs = 0x6570960;
+  constexpr static std::size_t addrs = 0x6557bd8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -112,7 +112,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::ReadElementContentAsBoolean)> {
   constexpr static std::size_t size = 0x134;
-  constexpr static std::size_t addrs = 0x6570cf4;
+  constexpr static std::size_t addrs = 0x6557f6c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -125,7 +125,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::ReadElementContentAsInt)> {
   constexpr static std::size_t size = 0x190;
-  constexpr static std::size_t addrs = 0x6570e4c;
+  constexpr static std::size_t addrs = 0x65580c4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -138,7 +138,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::CanOptimizeReadElementContent)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x6570ac8;
+  constexpr static std::size_t addrs = 0x6557d40;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Xml::XmlBinaryReader*>(), { "CanOptimizeReadElementContent", {}, {} })));
@@ -150,7 +150,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<float_t (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::ReadElementContentAsFloat)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x65710c0;
+  constexpr static std::size_t addrs = 0x6558338;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -163,7 +163,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<double_t (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::ReadElementContentAsDouble)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x6571230;
+  constexpr static std::size_t addrs = 0x65584a8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -176,7 +176,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Decimal (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::ReadElementContentAsDecimal)> {
   constexpr static std::size_t size = 0xb4;
-  constexpr static std::size_t addrs = 0x6571410;
+  constexpr static std::size_t addrs = 0x6558688;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -189,7 +189,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::DateTime (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::ReadElementContentAsDateTime)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x6571658;
+  constexpr static std::size_t addrs = 0x65588d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -202,7 +202,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::TimeSpan (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::ReadElementContentAsTimeSpan)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x65718b8;
+  constexpr static std::size_t addrs = 0x6558b30;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -215,7 +215,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Guid (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::ReadElementContentAsGuid)> {
   constexpr static std::size_t size = 0xb4;
-  constexpr static std::size_t addrs = 0x6571b0c;
+  constexpr static std::size_t addrs = 0x6558d84;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -228,7 +228,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Xml::XmlBinaryReader::*)(::by_ref<int32_t>)>(&::System::Xml::XmlBinaryReader::TryGetBase64ContentLength)> {
   constexpr static std::size_t size = 0x268;
-  constexpr static std::size_t addrs = 0x6571c10;
+  constexpr static std::size_t addrs = 0x6558e88;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -241,7 +241,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::ReadTextWithEndElement)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x6570bdc;
+  constexpr static std::size_t addrs = 0x6557e54;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Xml::XmlBinaryReader*>(), { "ReadTextWithEndElement", {}, {} })));
@@ -254,7 +254,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Xml::XmlBaseReader_XmlAtomicTextNode* (::System::Xml::XmlBinaryReader::*)()>(
     &::System::Xml::XmlBinaryReader::MoveToAtomicTextWithEndElement)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x6572948;
+  constexpr static std::size_t addrs = 0x6559bc0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Xml::XmlBinaryReader*>(), { "MoveToAtomicTextWithEndElement", {}, {} })));
@@ -266,7 +266,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::Read)> {
   constexpr static std::size_t size = 0xd4;
-  constexpr static std::size_t addrs = 0x6572968;
+  constexpr static std::size_t addrs = 0x6559be0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -279,7 +279,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::ReadNode)> {
   constexpr static std::size_t size = 0x9f0;
-  constexpr static std::size_t addrs = 0x6571f58;
+  constexpr static std::size_t addrs = 0x65591d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Xml::XmlBinaryReader*>(), { "ReadNode", {}, {} })));
@@ -291,7 +291,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::VerifyWhitespace)> {
   constexpr static std::size_t size = 0x3c;
-  constexpr static std::size_t addrs = 0x6572d10;
+  constexpr static std::size_t addrs = 0x6559f88;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Xml::XmlBinaryReader*>(), { "VerifyWhitespace", {}, {} })));
@@ -303,7 +303,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::ReadAttributes)> {
   constexpr static std::size_t size = 0x2c;
-  constexpr static std::size_t addrs = 0x6572bb8;
+  constexpr static std::size_t addrs = 0x6559e30;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Xml::XmlBinaryReader*>(), { "ReadAttributes", {}, {} })));
@@ -315,7 +315,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::ReadAttributes2)> {
   constexpr static std::size_t size = 0x454;
-  constexpr static std::size_t addrs = 0x65735d4;
+  constexpr static std::size_t addrs = 0x655a84c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Xml::XmlBinaryReader*>(), { "ReadAttributes2", {}, {} })));
@@ -328,7 +328,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryReader::*)(::System::Xml::XmlBaseReader_XmlTextNode*, ::System::Xml::ValueHandleType, int32_t)>(
     &::System::Xml::XmlBinaryReader::ReadText)> {
   constexpr static std::size_t size = 0xa4;
-  constexpr static std::size_t addrs = 0x6572d4c;
+  constexpr static std::size_t addrs = 0x6559fc4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -343,7 +343,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryReader::*)(::System::Xml::XmlBaseReader_XmlTextNode*, int32_t)>(&::System::Xml::XmlBinaryReader::ReadBinaryText)> {
   constexpr static std::size_t size = 0xc;
-  constexpr static std::size_t addrs = 0x657308c;
+  constexpr static std::size_t addrs = 0x655a304;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -357,7 +357,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryReader::*)(bool, int32_t)>(&::System::Xml::XmlBinaryReader::ReadPartialUTF8Text)> {
   constexpr static std::size_t size = 0x1e0;
-  constexpr static std::size_t addrs = 0x6572df0;
+  constexpr static std::size_t addrs = 0x655a068;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -370,7 +370,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryReader::*)(bool, int32_t)>(&::System::Xml::XmlBinaryReader::ReadUnicodeText)> {
   constexpr static std::size_t size = 0x94;
-  constexpr static std::size_t addrs = 0x6572ff8;
+  constexpr static std::size_t addrs = 0x655a270;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -383,7 +383,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryReader::*)(bool, int32_t)>(&::System::Xml::XmlBinaryReader::ReadPartialUnicodeText)> {
   constexpr static std::size_t size = 0x1d0;
-  constexpr static std::size_t addrs = 0x6573bb4;
+  constexpr static std::size_t addrs = 0x655ae2c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -396,7 +396,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryReader::*)(bool, int32_t)>(&::System::Xml::XmlBinaryReader::ReadPartialBinaryText)> {
   constexpr static std::size_t size = 0x120;
-  constexpr static std::size_t addrs = 0x6573098;
+  constexpr static std::size_t addrs = 0x655a310;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -409,7 +409,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryReader::*)(::System::Xml::XmlBinaryNodeType, int32_t)>(&::System::Xml::XmlBinaryReader::InsertNode)> {
   constexpr static std::size_t size = 0xc4;
-  constexpr static std::size_t addrs = 0x6573af0;
+  constexpr static std::size_t addrs = 0x655ad68;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -424,7 +424,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryReader::*)(::System::Xml::XmlBaseReader_XmlAttributeTextNode*)>(
     &::System::Xml::XmlBinaryReader::ReadAttributeText)> {
   constexpr static std::size_t size = 0x48;
-  constexpr static std::size_t addrs = 0x6573a28;
+  constexpr static std::size_t addrs = 0x655aca0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -438,7 +438,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryReader::*)(::System::Xml::ValueHandle*)>(&::System::Xml::XmlBinaryReader::ReadName)> {
   constexpr static std::size_t size = 0x80;
-  constexpr static std::size_t addrs = 0x6572c90;
+  constexpr static std::size_t addrs = 0x6559f08;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -451,7 +451,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryReader::*)(::System::Xml::StringHandle*)>(&::System::Xml::XmlBinaryReader::ReadName)> {
   constexpr static std::size_t size = 0x80;
-  constexpr static std::size_t addrs = 0x6572b38;
+  constexpr static std::size_t addrs = 0x6559db0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -464,7 +464,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryReader::*)(::System::Xml::PrefixHandle*)>(&::System::Xml::XmlBinaryReader::ReadName)> {
   constexpr static std::size_t size = 0x84;
-  constexpr static std::size_t addrs = 0x6572be4;
+  constexpr static std::size_t addrs = 0x6559e5c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -477,7 +477,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryReader::*)(::System::Xml::StringHandle*)>(&::System::Xml::XmlBinaryReader::ReadDictionaryName)> {
   constexpr static std::size_t size = 0x28;
-  constexpr static std::size_t addrs = 0x6572c68;
+  constexpr static std::size_t addrs = 0x6559ee0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -490,7 +490,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Xml::XmlBinaryNodeType (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::GetNodeType)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x6570ae8;
+  constexpr static std::size_t addrs = 0x6557d60;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Xml::XmlBinaryReader*>(), { "GetNodeType", {}, {} })));
@@ -502,7 +502,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::SkipNodeType)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x6570b08;
+  constexpr static std::size_t addrs = 0x6557d80;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Xml::XmlBinaryReader*>(), { "SkipNodeType", {}, {} })));
@@ -514,7 +514,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::ReadDictionaryKey)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6570bf8;
+  constexpr static std::size_t addrs = 0x6557e70;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Xml::XmlBinaryReader*>(), { "ReadDictionaryKey", {}, {} })));
@@ -526,7 +526,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::ReadMultiByteUInt31)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6573ecc;
+  constexpr static std::size_t addrs = 0x655b144;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Xml::XmlBinaryReader*>(), { "ReadMultiByteUInt31", {}, {} })));
@@ -538,7 +538,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::ReadUInt8)> {
   constexpr static std::size_t size = 0x30;
-  constexpr static std::size_t addrs = 0x6570b28;
+  constexpr static std::size_t addrs = 0x6557da0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Xml::XmlBinaryReader*>(), { "ReadUInt8", {}, {} })));
@@ -550,7 +550,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::ReadUInt16)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6572fd0;
+  constexpr static std::size_t addrs = 0x655a248;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Xml::XmlBinaryReader*>(), { "ReadUInt16", {}, {} })));
@@ -562,7 +562,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::ReadUInt31)> {
   constexpr static std::size_t size = 0x14;
-  constexpr static std::size_t addrs = 0x6572fe4;
+  constexpr static std::size_t addrs = 0x655a25c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Xml::XmlBinaryReader*>(), { "ReadUInt31", {}, {} })));
@@ -574,7 +574,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Xml::XmlBinaryReader::*)(::System::Xml::XmlBinaryNodeType)>(&::System::Xml::XmlBinaryReader::IsValidArrayType)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x65740fc;
+  constexpr static std::size_t addrs = 0x655b374;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -587,7 +587,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xf8;
-  constexpr static std::size_t addrs = 0x6573220;
+  constexpr static std::size_t addrs = 0x655a498;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Xml::XmlBinaryReader*>(), { "ReadArray", {}, {} })));
@@ -599,7 +599,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryReader::*)()>(&::System::Xml::XmlBinaryReader::MoveToArrayElement)> {
   constexpr static std::size_t size = 0x2c;
-  constexpr static std::size_t addrs = 0x6572a3c;
+  constexpr static std::size_t addrs = 0x6559cb4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Xml::XmlBinaryReader*>(), { "MoveToArrayElement", {}, {} })));
@@ -611,7 +611,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryReader::*)(int32_t)>(&::System::Xml::XmlBinaryReader::SkipArrayElements)> {
   constexpr static std::size_t size = 0x34;
-  constexpr static std::size_t addrs = 0x6574140;
+  constexpr static std::size_t addrs = 0x655b3b8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -624,7 +624,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Xml::XmlBinaryReader::*)(::by_ref<::System::Type*>)>(&::System::Xml::XmlBinaryReader::IsStartArray)> {
   constexpr static std::size_t size = 0x224;
-  constexpr static std::size_t addrs = 0x6574174;
+  constexpr static std::size_t addrs = 0x655b3ec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -637,7 +637,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Xml::XmlBinaryReader::*)(::by_ref<int32_t>)>(&::System::Xml::XmlBinaryReader::TryGetArrayLength)> {
   constexpr static std::size_t size = 0x30;
-  constexpr static std::size_t addrs = 0x6574398;
+  constexpr static std::size_t addrs = 0x655b610;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -651,7 +651,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Xml::XmlBinaryReader::*)(::StringW, ::StringW, ::System::Xml::XmlBinaryNodeType)>(
     &::System::Xml::XmlBinaryReader::IsStartArray)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x65743c8;
+  constexpr static std::size_t addrs = 0x655b640;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -666,7 +666,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Xml::XmlBinaryReader::*)(::System::Xml::XmlDictionaryString*, ::System::Xml::XmlDictionaryString*,
                                                                                                 ::System::Xml::XmlBinaryNodeType)>(&::System::Xml::XmlBinaryReader::IsStartArray)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x6574424;
+  constexpr static std::size_t addrs = 0x655b69c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -683,7 +683,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::XmlBinaryReader::*)(::System::Array*, int32_t, int32_t)>(&::System::Xml::XmlBinaryReader::CheckArray)> {
   constexpr static std::size_t size = 0x234;
-  constexpr static std::size_t addrs = 0x6574480;
+  constexpr static std::size_t addrs = 0x655b6f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -697,7 +697,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::ArrayW<bool>, int32_t, int32_t)>(&::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xcc;
-  constexpr static std::size_t addrs = 0x65746b4;
+  constexpr static std::size_t addrs = 0x655b92c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -712,7 +712,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::StringW, ::StringW, ::ArrayW<bool>, int32_t, int32_t)>(
     &::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x6574788;
+  constexpr static std::size_t addrs = 0x655ba00;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -726,7 +726,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::System::Xml::XmlDictionaryString*, ::System::Xml::XmlDictionaryString*, ::ArrayW<bool>, int32_t,
                                                                                                    int32_t)>(&::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x6574838;
+  constexpr static std::size_t addrs = 0x655bab0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -739,7 +739,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::ArrayW<int16_t>, int32_t, int32_t)>(&::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xcc;
-  constexpr static std::size_t addrs = 0x65748e8;
+  constexpr static std::size_t addrs = 0x655bb60;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -754,7 +754,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::StringW, ::StringW, ::ArrayW<int16_t>, int32_t, int32_t)>(
     &::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x65749b4;
+  constexpr static std::size_t addrs = 0x655bc2c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -768,7 +768,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::System::Xml::XmlDictionaryString*, ::System::Xml::XmlDictionaryString*, ::ArrayW<int16_t>, int32_t,
                                                                                                    int32_t)>(&::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x6574a64;
+  constexpr static std::size_t addrs = 0x655bcdc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -781,7 +781,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::ArrayW<int32_t>, int32_t, int32_t)>(&::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xcc;
-  constexpr static std::size_t addrs = 0x6574b14;
+  constexpr static std::size_t addrs = 0x655bd8c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -796,7 +796,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::StringW, ::StringW, ::ArrayW<int32_t>, int32_t, int32_t)>(
     &::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x6574be0;
+  constexpr static std::size_t addrs = 0x655be58;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -810,7 +810,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::System::Xml::XmlDictionaryString*, ::System::Xml::XmlDictionaryString*, ::ArrayW<int32_t>, int32_t,
                                                                                                    int32_t)>(&::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x6574c90;
+  constexpr static std::size_t addrs = 0x655bf08;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -823,7 +823,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::ArrayW<int64_t>, int32_t, int32_t)>(&::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xcc;
-  constexpr static std::size_t addrs = 0x6574d40;
+  constexpr static std::size_t addrs = 0x655bfb8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -838,7 +838,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::StringW, ::StringW, ::ArrayW<int64_t>, int32_t, int32_t)>(
     &::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x6574e0c;
+  constexpr static std::size_t addrs = 0x655c084;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -852,7 +852,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::System::Xml::XmlDictionaryString*, ::System::Xml::XmlDictionaryString*, ::ArrayW<int64_t>, int32_t,
                                                                                                    int32_t)>(&::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x6574ebc;
+  constexpr static std::size_t addrs = 0x655c134;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -865,7 +865,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::ArrayW<float_t>, int32_t, int32_t)>(&::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xcc;
-  constexpr static std::size_t addrs = 0x6574f6c;
+  constexpr static std::size_t addrs = 0x655c1e4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -880,7 +880,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::StringW, ::StringW, ::ArrayW<float_t>, int32_t, int32_t)>(
     &::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x6575038;
+  constexpr static std::size_t addrs = 0x655c2b0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -894,7 +894,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::System::Xml::XmlDictionaryString*, ::System::Xml::XmlDictionaryString*, ::ArrayW<float_t>, int32_t,
                                                                                                    int32_t)>(&::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x65750e8;
+  constexpr static std::size_t addrs = 0x655c360;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -907,7 +907,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::ArrayW<double_t>, int32_t, int32_t)>(&::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xcc;
-  constexpr static std::size_t addrs = 0x6575198;
+  constexpr static std::size_t addrs = 0x655c410;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -922,7 +922,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::StringW, ::StringW, ::ArrayW<double_t>, int32_t, int32_t)>(
     &::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x6575264;
+  constexpr static std::size_t addrs = 0x655c4dc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -936,7 +936,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::System::Xml::XmlDictionaryString*, ::System::Xml::XmlDictionaryString*, ::ArrayW<double_t>,
                                                                                                    int32_t, int32_t)>(&::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x6575314;
+  constexpr static std::size_t addrs = 0x655c58c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -949,7 +949,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::ArrayW<::System::Decimal>, int32_t, int32_t)>(&::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xcc;
-  constexpr static std::size_t addrs = 0x65753c4;
+  constexpr static std::size_t addrs = 0x655c63c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -964,7 +964,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::StringW, ::StringW, ::ArrayW<::System::Decimal>, int32_t, int32_t)>(
     &::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x6575490;
+  constexpr static std::size_t addrs = 0x655c708;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -978,7 +978,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::System::Xml::XmlDictionaryString*, ::System::Xml::XmlDictionaryString*,
                                                                                                    ::ArrayW<::System::Decimal>, int32_t, int32_t)>(&::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x6575540;
+  constexpr static std::size_t addrs = 0x655c7b8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -991,7 +991,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::ArrayW<::System::DateTime>, int32_t, int32_t)>(&::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xf0;
-  constexpr static std::size_t addrs = 0x65755f0;
+  constexpr static std::size_t addrs = 0x655c868;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1006,7 +1006,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::StringW, ::StringW, ::ArrayW<::System::DateTime>, int32_t, int32_t)>(
     &::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x65756e0;
+  constexpr static std::size_t addrs = 0x655c958;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1020,7 +1020,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::System::Xml::XmlDictionaryString*, ::System::Xml::XmlDictionaryString*,
                                                                                                    ::ArrayW<::System::DateTime>, int32_t, int32_t)>(&::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x6575790;
+  constexpr static std::size_t addrs = 0x655ca08;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1033,7 +1033,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::ArrayW<::System::Guid>, int32_t, int32_t)>(&::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xf0;
-  constexpr static std::size_t addrs = 0x6575840;
+  constexpr static std::size_t addrs = 0x655cab8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1048,7 +1048,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::StringW, ::StringW, ::ArrayW<::System::Guid>, int32_t, int32_t)>(
     &::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x6575930;
+  constexpr static std::size_t addrs = 0x655cba8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1062,7 +1062,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::System::Xml::XmlDictionaryString*, ::System::Xml::XmlDictionaryString*, ::ArrayW<::System::Guid>,
                                                                                                    int32_t, int32_t)>(&::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x65759e0;
+  constexpr static std::size_t addrs = 0x655cc58;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1075,7 +1075,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::ArrayW<::System::TimeSpan>, int32_t, int32_t)>(&::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xf0;
-  constexpr static std::size_t addrs = 0x6575a90;
+  constexpr static std::size_t addrs = 0x655cd08;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1090,7 +1090,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::StringW, ::StringW, ::ArrayW<::System::TimeSpan>, int32_t, int32_t)>(
     &::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x6575b80;
+  constexpr static std::size_t addrs = 0x655cdf8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -1104,7 +1104,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::XmlBinaryReader::*)(::System::Xml::XmlDictionaryString*, ::System::Xml::XmlDictionaryString*,
                                                                                                    ::ArrayW<::System::TimeSpan>, int32_t, int32_t)>(&::System::Xml::XmlBinaryReader::ReadArray)> {
   constexpr static std::size_t size = 0xb0;
-  constexpr static std::size_t addrs = 0x6575c30;
+  constexpr static std::size_t addrs = 0x655cea8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

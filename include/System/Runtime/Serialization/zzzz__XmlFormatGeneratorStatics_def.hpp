@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Serialization/XmlFormatGeneratorStatics.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -101,49 +101,49 @@ public:
 
   static inline ::System::Reflection::MethodInfo* getStaticF_writeNullMethod();
 
-  /// @brief Method get_BoxPointer, addr 0x65c7368, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method get_BoxPointer, addr 0x65ae5e0, size 0xd0, virtual false, abstract: false, final false
   static inline ::System::Reflection::MethodInfo* get_BoxPointer();
 
-  /// @brief Method get_EnsureArraySizeMethod, addr 0x65c7854, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method get_EnsureArraySizeMethod, addr 0x65aeacc, size 0xc8, virtual false, abstract: false, final false
   static inline ::System::Reflection::MethodInfo* get_EnsureArraySizeMethod();
 
-  /// @brief Method get_ExtensionDataSetExplicitMethodInfo, addr 0x65c80b8, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method get_ExtensionDataSetExplicitMethodInfo, addr 0x65af330, size 0xc4, virtual false, abstract: false, final false
   static inline ::System::Reflection::MethodInfo* get_ExtensionDataSetExplicitMethodInfo();
 
-  /// @brief Method get_GetCurrentMethod, addr 0x65c74fc, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method get_GetCurrentMethod, addr 0x65ae774, size 0xdc, virtual false, abstract: false, final false
   static inline ::System::Reflection::MethodInfo* get_GetCurrentMethod();
 
-  /// @brief Method get_GetDefaultValueMethod, addr 0x65c7e60, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method get_GetDefaultValueMethod, addr 0x65af0d8, size 0xc8, virtual false, abstract: false, final false
   static inline ::System::Reflection::MethodInfo* get_GetDefaultValueMethod();
 
-  /// @brief Method get_GetHasValueMethod, addr 0x65c7ff0, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method get_GetHasValueMethod, addr 0x65af268, size 0xc8, virtual false, abstract: false, final false
   static inline ::System::Reflection::MethodInfo* get_GetHasValueMethod();
 
-  /// @brief Method get_GetNullableValueMethod, addr 0x65c7f28, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method get_GetNullableValueMethod, addr 0x65af1a0, size 0xc8, virtual false, abstract: false, final false
   static inline ::System::Reflection::MethodInfo* get_GetNullableValueMethod();
 
-  /// @brief Method get_HashtableCtor, addr 0x65c769c, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method get_HashtableCtor, addr 0x65ae914, size 0xf0, virtual false, abstract: false, final false
   static inline ::System::Reflection::ConstructorInfo* get_HashtableCtor();
 
-  /// @brief Method get_IncrementCollectionCountGenericMethod, addr 0x65c7d98, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method get_IncrementCollectionCountGenericMethod, addr 0x65af010, size 0xc8, virtual false, abstract: false, final false
   static inline ::System::Reflection::MethodInfo* get_IncrementCollectionCountGenericMethod();
 
-  /// @brief Method get_IncrementCollectionCountMethod, addr 0x65c7bd4, size 0x1c4, virtual false, abstract: false, final false
+  /// @brief Method get_IncrementCollectionCountMethod, addr 0x65aee4c, size 0x1c4, virtual false, abstract: false, final false
   static inline ::System::Reflection::MethodInfo* get_IncrementCollectionCountMethod();
 
-  /// @brief Method get_IncrementItemCountMethod, addr 0x65c778c, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method get_IncrementItemCountMethod, addr 0x65aea04, size 0xc8, virtual false, abstract: false, final false
   static inline ::System::Reflection::MethodInfo* get_IncrementItemCountMethod();
 
-  /// @brief Method get_MoveNextMethod, addr 0x65c7438, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method get_MoveNextMethod, addr 0x65ae6b0, size 0xc4, virtual false, abstract: false, final false
   static inline ::System::Reflection::MethodInfo* get_MoveNextMethod();
 
-  /// @brief Method get_TrimArraySizeMethod, addr 0x65c791c, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method get_TrimArraySizeMethod, addr 0x65aeb94, size 0xc8, virtual false, abstract: false, final false
   static inline ::System::Reflection::MethodInfo* get_TrimArraySizeMethod();
 
-  /// @brief Method get_UnboxPointer, addr 0x65c75d8, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method get_UnboxPointer, addr 0x65ae850, size 0xc4, virtual false, abstract: false, final false
   static inline ::System::Reflection::MethodInfo* get_UnboxPointer();
 
-  /// @brief Method get_WriteNullMethod, addr 0x65c79e4, size 0x1f0, virtual false, abstract: false, final false
+  /// @brief Method get_WriteNullMethod, addr 0x65aec5c, size 0x1f0, virtual false, abstract: false, final false
   static inline ::System::Reflection::MethodInfo* get_WriteNullMethod();
 
   static inline void setStaticF_boxPointer(::System::Reflection::MethodInfo* value);
@@ -191,7 +191,7 @@ public:
   XmlFormatGeneratorStatics(XmlFormatGeneratorStatics const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16540 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16538 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

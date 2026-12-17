@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "ModestTree/TypeStringFormatter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(TypeStringFormatter)
 namespace ModestTree {
 class TypeStringFormatter___c;
@@ -46,10 +46,10 @@ public:
 
   static inline ::ModestTree::TypeStringFormatter___c* New_ctor();
 
-  /// @brief Method <PrettyNameInternal>b__3_0, addr 0x731d21c, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method <PrettyNameInternal>b__3_0, addr 0x73044a4, size 0x58, virtual false, abstract: false, final false
   inline ::StringW _PrettyNameInternal_b__3_0(::System::Type* t);
 
-  /// @brief Method .ctor, addr 0x731d218, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x73044a0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ModestTree::TypeStringFormatter___c* getStaticF___9();
@@ -75,7 +75,7 @@ public:
   TypeStringFormatter___c(TypeStringFormatter___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14998 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14996 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -96,18 +96,18 @@ public:
   /// @brief Field _prettyNameCache, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF__prettyNameCache, put = setStaticF__prettyNameCache)) ::System::Collections::Generic::Dictionary_2<::System::Type*, ::StringW>* _prettyNameCache;
 
-  /// @brief Method GetCSharpTypeName, addr 0x731cd84, size 0x38c, virtual false, abstract: false, final false
+  /// @brief Method GetCSharpTypeName, addr 0x730400c, size 0x38c, virtual false, abstract: false, final false
   static inline ::StringW GetCSharpTypeName(::StringW typeName);
 
   /// [RuntimeInitializeOnLoadMethod((UnityEngine.RuntimeInitializeLoadType)4)]
-  /// @brief Method NoDomainReloadInit, addr 0x731c824, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method NoDomainReloadInit, addr 0x7303aac, size 0xc4, virtual false, abstract: false, final false
   static inline void NoDomainReloadInit();
 
   /// [Extension]
-  /// @brief Method PrettyName, addr 0x731acb4, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method PrettyName, addr 0x7301f3c, size 0x114, virtual false, abstract: false, final false
   static inline ::StringW PrettyName(::System::Type* type);
 
-  /// @brief Method PrettyNameInternal, addr 0x731c8e8, size 0x49c, virtual false, abstract: false, final false
+  /// @brief Method PrettyNameInternal, addr 0x7303b70, size 0x49c, virtual false, abstract: false, final false
   static inline ::StringW PrettyNameInternal(::System::Type* type);
 
   static inline ::System::Collections::Generic::Dictionary_2<::System::Type*, ::StringW>* getStaticF__prettyNameCache();
@@ -129,7 +129,7 @@ public:
   TypeStringFormatter(TypeStringFormatter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14999 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14997 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

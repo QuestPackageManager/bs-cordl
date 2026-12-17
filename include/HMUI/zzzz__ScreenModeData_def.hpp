@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "HMUI/ScreenModeData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -90,7 +90,7 @@ public:
 
   constexpr void __cordl_internal_set_yOffsetRelativeToHead(float_t value);
 
-  /// @brief Method .ctor, addr 0x35a3cac, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x358e4c4, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Vector3 position, ::UnityEngine::Vector3 rotation, float_t scale, float_t radius, bool offsetHeightByHeadPos, float_t yOffsetRelativeToHead, float_t minYPos);
 
 protected:
@@ -108,7 +108,7 @@ public:
   ScreenModeData(ScreenModeData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21784 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21698 };
 
   /// @brief Field position, offset: 0x10, size: 0xc, def value: None
   ::UnityEngine::Vector3 ___position;

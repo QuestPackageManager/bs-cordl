@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/TreeViewExpansionChangedArgs.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -56,19 +56,19 @@ public:
 
   constexpr void __cordl_internal_set__isExpanded_k__BackingField(bool value);
 
-  /// @brief Method .ctor, addr 0x70e62f4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70cd578, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method set_id, addr 0x70e62dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_id, addr 0x70cd560, size 0x8, virtual false, abstract: false, final false
   inline void set_id(int32_t value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_isAppliedToAllChildren, addr 0x70e62ec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isAppliedToAllChildren, addr 0x70cd570, size 0x8, virtual false, abstract: false, final false
   inline void set_isAppliedToAllChildren(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_isExpanded, addr 0x70e62e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isExpanded, addr 0x70cd568, size 0x8, virtual false, abstract: false, final false
   inline void set_isExpanded(bool value);
 
 protected:

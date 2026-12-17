@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRPose.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Quaternion_def.hpp"
@@ -28,37 +28,37 @@ namespace GlobalNamespace {
 struct CORDL_TYPE OVRPose {
 public:
   // Declarations
-  /// @brief Method Equals, addr 0x6274800, size 0xe0, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x625ba6c, size 0xe0, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetHashCode, addr 0x6274960, size 0xc8, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x625bbcc, size 0xc8, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method Inverse, addr 0x6267570, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method Inverse, addr 0x624e7dc, size 0x90, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRPose Inverse();
 
-  /// @brief Method Rotate180AlongX, addr 0x6274b1c, size 0x110, virtual false, abstract: false, final false
+  /// @brief Method Rotate180AlongX, addr 0x625bd88, size 0x110, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRPose Rotate180AlongX();
 
-  /// @brief Method ToPosef, addr 0x6274af0, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method ToPosef, addr 0x625bd5c, size 0x2c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRPlugin_Posef ToPosef();
 
-  /// @brief Method ToPosef_Legacy, addr 0x6274ad4, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method ToPosef_Legacy, addr 0x625bd40, size 0x1c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRPlugin_Posef ToPosef_Legacy();
 
-  /// @brief Method flipZ, addr 0x6274aa8, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method flipZ, addr 0x625bd14, size 0x2c, virtual false, abstract: false, final false
   inline ::GlobalNamespace::OVRPose flipZ();
 
-  /// @brief Method get_identity, addr 0x6266ff0, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method get_identity, addr 0x624e25c, size 0xa0, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRPose get_identity();
 
-  /// @brief Method op_Equality, addr 0x62748e0, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x625bb4c, size 0x80, virtual false, abstract: false, final false
   static inline bool op_Equality(::GlobalNamespace::OVRPose x, ::GlobalNamespace::OVRPose y);
 
-  /// @brief Method op_Inequality, addr 0x6274a28, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x625bc94, size 0x80, virtual false, abstract: false, final false
   static inline bool op_Inequality(::GlobalNamespace::OVRPose x, ::GlobalNamespace::OVRPose y);
 
-  /// @brief Method op_Multiply, addr 0x6273894, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method op_Multiply, addr 0x625ab00, size 0xfc, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRPose op_Multiply(::GlobalNamespace::OVRPose lhs, ::GlobalNamespace::OVRPose rhs);
 
   // Ctor Parameters []
@@ -70,7 +70,7 @@ public:
   constexpr OVRPose(::UnityEngine::Vector3 position, ::UnityEngine::Quaternion orientation) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7260 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7258 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x1c };

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/GraphQL/MockGraphQLClient_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "OculusStudios/GraphQL/ClientInterface/zzzz__IGraphQLModel_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(MockGraphQLClient_1)
@@ -101,7 +101,7 @@ public:
   MockGraphQLClient_1___c__12_1(MockGraphQLClient_1___c__12_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23368 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23284 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -221,7 +221,7 @@ public:
   MockGraphQLClient_1(MockGraphQLClient_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23369 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23285 };
 
   /// @brief Field QueryResult, offset: 0x10, size: 0x8, def value: None
   T ___QueryResult;

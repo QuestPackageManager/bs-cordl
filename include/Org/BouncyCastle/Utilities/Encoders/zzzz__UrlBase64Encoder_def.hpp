@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Utilities/Encoders/UrlBase64Encoder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Utilities/Encoders/zzzz__Base64Encoder_def.hpp"
@@ -21,7 +21,7 @@ public:
   // Declarations
   static inline ::Org::BouncyCastle::Utilities::Encoders::UrlBase64Encoder* New_ctor();
 
-  /// @brief Method .ctor, addr 0x38df7b4, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38c9fcc, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

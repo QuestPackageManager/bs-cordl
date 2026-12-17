@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/TextCore/Text/TextGenerationSettings.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -12,7 +12,7 @@ CORDL_MODULE_INIT
 #include "UnityEngine/TextCore/Text/zzzz__TextWrappingMode_def.hpp"
 #include "UnityEngine/zzzz__Color_def.hpp"
 #include "UnityEngine/zzzz__Rect_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(TextGenerationSettings)
@@ -144,18 +144,18 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::TextCore::Text::TextGenerationSettings*>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::TextCore::Text::TextGenerationSettings*>*() noexcept;
 
-  /// @brief Method Equals, addr 0x7096df4, size 0xf4, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x707e078, size 0xf4, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x70969d4, size 0x39c, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x707dc58, size 0x39c, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::TextCore::Text::TextGenerationSettings* other);
 
-  /// @brief Method GetHashCode, addr 0x7096ee8, size 0x2b0, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x707e16c, size 0x2b0, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::UnityEngine::TextCore::Text::TextGenerationSettings* New_ctor();
 
-  /// @brief Method ToString, addr 0x70971d4, size 0xd58, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x707e458, size 0xd58, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr float_t const& __cordl_internal_get_characterSpacing() const;
@@ -302,7 +302,7 @@ public:
 
   constexpr void __cordl_internal_set_wordSpacing(float_t value);
 
-  /// @brief Method .ctor, addr 0x7096984, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x707dc08, size 0x50, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::System::Func_1<bool>* getStaticF_IsEditorTextRenderingModeBitmap();
@@ -311,16 +311,16 @@ public:
 
   static inline ::System::Collections::Generic::List_1<::UnityEngine::TextCore::Text::OTL_FeatureTag>* getStaticF_fontFeatures();
 
-  /// @brief Method get_renderedText, addr 0x70967d4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_renderedText, addr 0x707da58, size 0xc, virtual false, abstract: false, final false
   inline ::UnityEngine::TextCore::Text::RenderedText get_renderedText();
 
-  /// @brief Method get_text, addr 0x70967f0, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method get_text, addr 0x707da74, size 0x34, virtual false, abstract: false, final false
   inline ::StringW get_text();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::TextCore::Text::TextGenerationSettings*>"
   constexpr ::System::IEquatable_1<::UnityEngine::TextCore::Text::TextGenerationSettings*>* i___System__IEquatable_1___UnityEngine__TextCore__Text__TextGenerationSettings__() noexcept;
 
-  /// @brief Method op_Inequality, addr 0x7097198, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x707e41c, size 0x3c, virtual false, abstract: false, final false
   static inline bool op_Inequality(::UnityEngine::TextCore::Text::TextGenerationSettings* left, ::UnityEngine::TextCore::Text::TextGenerationSettings* right);
 
   static inline void setStaticF_IsEditorTextRenderingModeBitmap(::System::Func_1<bool>* value);
@@ -329,10 +329,10 @@ public:
 
   static inline void setStaticF_fontFeatures(::System::Collections::Generic::List_1<::UnityEngine::TextCore::Text::OTL_FeatureTag>* value);
 
-  /// @brief Method set_renderedText, addr 0x70967e0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_renderedText, addr 0x707da64, size 0x10, virtual false, abstract: false, final false
   inline void set_renderedText(::UnityEngine::TextCore::Text::RenderedText value);
 
-  /// @brief Method set_text, addr 0x7096900, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method set_text, addr 0x707db84, size 0x40, virtual false, abstract: false, final false
   inline void set_text(::StringW value);
 
 protected:
@@ -350,7 +350,7 @@ public:
   TextGenerationSettings(TextGenerationSettings const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17887 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17885 };
 
   /// @brief Field autoSize offset 0xffffffff size 0x1
   static constexpr bool autoSize{ false };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Crypto/Parameters/Gost3410ValidationParameters.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -43,10 +43,10 @@ public:
   /// @brief Field x0L, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_x0L, put = __cordl_internal_set_x0L)) int64_t x0L;
 
-  /// @brief Method Equals, addr 0x36c3b14, size 0xc8, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x36ae32c, size 0xc8, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method GetHashCode, addr 0x36c3bdc, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x36ae3f4, size 0x24, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   static inline ::Org::BouncyCastle::Crypto::Parameters::Gost3410ValidationParameters* New_ctor(int32_t x0, int32_t c);
@@ -77,22 +77,22 @@ public:
 
   constexpr void __cordl_internal_set_x0L(int64_t value);
 
-  /// @brief Method .ctor, addr 0x36c3ae4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36ae2fc, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t x0, int32_t c);
 
-  /// @brief Method .ctor, addr 0x36c3aec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x36ae304, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int64_t x0L, int64_t cL);
 
-  /// @brief Method get_C, addr 0x36c3af4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_C, addr 0x36ae30c, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_C();
 
-  /// @brief Method get_CL, addr 0x36c3b04, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_CL, addr 0x36ae31c, size 0x8, virtual false, abstract: false, final false
   inline int64_t get_CL();
 
-  /// @brief Method get_X0, addr 0x36c3afc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_X0, addr 0x36ae314, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_X0();
 
-  /// @brief Method get_X0L, addr 0x36c3b0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_X0L, addr 0x36ae324, size 0x8, virtual false, abstract: false, final false
   inline int64_t get_X0L();
 
 protected:

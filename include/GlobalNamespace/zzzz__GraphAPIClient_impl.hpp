@@ -128,7 +128,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::GraphAPIClient::*)(::StringW, ::StringW, ::System::Action_1<::System::Net::Http::Headers::HttpRequestHeaders*>*)>(
     &::GlobalNamespace::GraphAPIClient::_ctor)> {
   constexpr static std::size_t size = 0x7c;
-  constexpr static std::size_t addrs = 0x35e2900;
+  constexpr static std::size_t addrs = 0x35cd118;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -143,7 +143,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (*)(int32_t, ::GlobalNamespace::GraphAPIClient_PostOptions)>(&::GlobalNamespace::GraphAPIClient::CalculateDelayMsBeforeRetry)> {
   constexpr static std::size_t size = 0xb4;
-  constexpr static std::size_t addrs = 0x35e297c;
+  constexpr static std::size_t addrs = 0x35cd194;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -216,7 +216,7 @@ inline ::System::Threading::Tasks::Task_1<TResponse>* GlobalNamespace::GraphAPIC
                                                              { ::i2c::class_of<TRequest>(), ::i2c::class_of<TResponse>() },
                                                              { ::i2c::type_of<::StringW>(), ::i2c::type_of<TRequest>(), ::i2c::type_of<::GlobalNamespace::GraphAPIClient_PostOptions>(),
                                                                ::i2c::type_of<::System::Threading::CancellationToken>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TRequest>(), ::i2c::class_of<TResponse>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TRequest>(), ::i2c::class_of<TResponse>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<TResponse>*>(this, ___internal_method, path, request, postOptions, cancellationToken);
 }
 template <typename TRequest, typename TResponse>
@@ -229,7 +229,7 @@ inline ::System::Threading::Tasks::Task_1<TResponse>* GlobalNamespace::GraphAPIC
                                                              { ::i2c::class_of<TRequest>(), ::i2c::class_of<TResponse>() },
                                                              { ::i2c::type_of<::StringW>(), ::i2c::type_of<::StringW>(), ::i2c::type_of<TRequest>(),
                                                                ::i2c::type_of<::GlobalNamespace::GraphAPIClient_PostOptions>(), ::i2c::type_of<::System::Threading::CancellationToken>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TRequest>(), ::i2c::class_of<TResponse>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TRequest>(), ::i2c::class_of<TResponse>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<TResponse>*>(this, ___internal_method, path, accessToken, request, postOptions, cancellationToken);
 }
 template <typename TResponse>
@@ -241,7 +241,7 @@ inline ::System::Threading::Tasks::Task_1<TResponse>* GlobalNamespace::GraphAPIC
                                                                                    { ::i2c::class_of<TResponse>() },
                                                                                    { ::i2c::type_of<::System::Uri*>(), ::i2c::type_of<::StringW>(), ::i2c::type_of<::System::Net::Http::HttpContent*>(),
                                                                                      ::i2c::type_of<::System::Threading::CancellationToken>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResponse>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<TResponse>() }));
   return ::cordl_internals::RunMethodRethrow<::System::Threading::Tasks::Task_1<TResponse>*>(this, ___internal_method, uri, accessToken, httpContent, cancellationToken);
 }
 inline int32_t GlobalNamespace::GraphAPIClient::CalculateDelayMsBeforeRetry(int32_t numAttempts, ::GlobalNamespace::GraphAPIClient_PostOptions postOptions) {

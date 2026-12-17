@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/CompilerServices/TypeForwardedFromAttribute.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Attribute_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(TypeForwardedFromAttribute)
 // Forward declare root types
 namespace System::Runtime::CompilerServices {
@@ -34,11 +34,11 @@ public:
 
   constexpr void __cordl_internal_set__AssemblyFullName_k__BackingField(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5fc531c, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5fac588, size 0x60, virtual false, abstract: false, final false
   inline void _ctor(::StringW assemblyFullName);
 
   /// [CompilerGenerated]
-  /// @brief Method get_AssemblyFullName, addr 0x5fc537c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_AssemblyFullName, addr 0x5fac5e8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_AssemblyFullName();
 
 protected:

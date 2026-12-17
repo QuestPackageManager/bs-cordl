@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Data/SqlTypes/SqlChars.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Data/SqlTypes/zzzz__SqlBytesCharsState_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(SqlChars)
 namespace System::Data::SqlTypes {
@@ -92,13 +92,13 @@ public:
   /// @brief Convert operator to "::System::Xml::Serialization::IXmlSerializable"
   constexpr operator ::System::Xml::Serialization::IXmlSerializable*() noexcept;
 
-  /// @brief Method CopyStreamToBuffer, addr 0x64e10fc, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method CopyStreamToBuffer, addr 0x64c8374, size 0x148, virtual false, abstract: false, final false
   inline void CopyStreamToBuffer();
 
-  /// @brief Method FStream, addr 0x64e10ec, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method FStream, addr 0x64c8364, size 0x10, virtual false, abstract: false, final false
   inline bool FStream();
 
-  /// @brief Method GetXsdType, addr 0x64e1734, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method GetXsdType, addr 0x64c89ac, size 0x90, virtual false, abstract: false, final false
   static inline ::System::Xml::XmlQualifiedName* GetXsdType(::System::Xml::Schema::XmlSchemaSet* schemaSet);
 
   static inline ::System::Data::SqlTypes::SqlChars* New_ctor();
@@ -107,22 +107,22 @@ public:
 
   static inline ::System::Data::SqlTypes::SqlChars* New_ctor(::System::Data::SqlTypes::SqlString value);
 
-  /// @brief Method SetBuffer, addr 0x64e1488, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method SetBuffer, addr 0x64c8700, size 0x28, virtual false, abstract: false, final false
   inline void SetBuffer(::ArrayW<char16_t> buffer);
 
-  /// @brief Method SetNull, addr 0x64e0f08, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method SetNull, addr 0x64c8180, size 0x10, virtual false, abstract: false, final false
   inline void SetNull();
 
-  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x64e17c4, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x64c8a3c, size 0x38, virtual true, abstract: false, final true
   inline void System_Runtime_Serialization_ISerializable_GetObjectData(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method System.Xml.Serialization.IXmlSerializable.GetSchema, addr 0x64e14b0, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Xml.Serialization.IXmlSerializable.GetSchema, addr 0x64c8728, size 0x8, virtual true, abstract: false, final true
   inline ::System::Xml::Schema::XmlSchema* System_Xml_Serialization_IXmlSerializable_GetSchema();
 
-  /// @brief Method System.Xml.Serialization.IXmlSerializable.ReadXml, addr 0x64e14b8, size 0x138, virtual true, abstract: false, final true
+  /// @brief Method System.Xml.Serialization.IXmlSerializable.ReadXml, addr 0x64c8730, size 0x138, virtual true, abstract: false, final true
   inline void System_Xml_Serialization_IXmlSerializable_ReadXml(::System::Xml::XmlReader* r);
 
-  /// @brief Method System.Xml.Serialization.IXmlSerializable.WriteXml, addr 0x64e15f0, size 0x144, virtual true, abstract: false, final true
+  /// @brief Method System.Xml.Serialization.IXmlSerializable.WriteXml, addr 0x64c8868, size 0x144, virtual true, abstract: false, final true
   inline void System_Xml_Serialization_IXmlSerializable_WriteXml(::System::Xml::XmlWriter* writer);
 
   constexpr int64_t const& __cordl_internal_get__lCurLen() const;
@@ -155,28 +155,28 @@ public:
 
   constexpr void __cordl_internal_set__stream(::System::Data::SqlTypes::SqlStreamChars* value);
 
-  /// @brief Method .ctor, addr 0x64e0ef8, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64c8170, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x64e0f18, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64c8190, size 0x30, virtual false, abstract: false, final false
   inline void _ctor(::ArrayW<char16_t> buffer);
 
-  /// @brief Method .ctor, addr 0x64e0f48, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x64c81c0, size 0xcc, virtual false, abstract: false, final false
   inline void _ctor(::System::Data::SqlTypes::SqlString value);
 
-  /// @brief Method get_Buffer, addr 0x64e10c4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_Buffer, addr 0x64c833c, size 0x28, virtual false, abstract: false, final false
   inline ::ArrayW<char16_t> get_Buffer();
 
-  /// @brief Method get_IsNull, addr 0x64e10b4, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method get_IsNull, addr 0x64c832c, size 0x10, virtual true, abstract: false, final true
   inline bool get_IsNull();
 
-  /// @brief Method get_Length, addr 0x64e1244, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method get_Length, addr 0x64c84bc, size 0x6c, virtual false, abstract: false, final false
   inline int64_t get_Length();
 
-  /// @brief Method get_Null, addr 0x64e17fc, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method get_Null, addr 0x64c8a74, size 0x5c, virtual false, abstract: false, final false
   static inline ::System::Data::SqlTypes::SqlChars* get_Null();
 
-  /// @brief Method get_Value, addr 0x64e12b0, size 0x1d8, virtual false, abstract: false, final false
+  /// @brief Method get_Value, addr 0x64c8528, size 0x1d8, virtual false, abstract: false, final false
   inline ::ArrayW<char16_t> get_Value();
 
   /// @brief Convert to "::System::Data::SqlTypes::INullable"
@@ -203,7 +203,7 @@ public:
   SqlChars(SqlChars const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14137 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 14135 };
 
   /// @brief Field _rgchBuf, offset: 0x10, size: 0x8, def value: None
   ::ArrayW<char16_t> ____rgchBuf;

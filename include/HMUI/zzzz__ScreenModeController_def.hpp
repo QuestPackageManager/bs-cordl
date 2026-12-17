@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "HMUI/ScreenModeController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "HMUI/zzzz__CurvedCanvasSettings_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(ScreenModeController)
 namespace GlobalNamespace {
 class IVRPlatformHelper;
@@ -42,15 +42,15 @@ public:
   /// @brief Field _vrPlatformHelper, offset 0x28, size 0x8
   __declspec(property(get = __cordl_internal_get__vrPlatformHelper, put = __cordl_internal_set__vrPlatformHelper)) ::GlobalNamespace::IVRPlatformHelper* _vrPlatformHelper;
 
-  /// @brief Method Awake, addr 0x35a3b60, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x358e378, size 0x14c, virtual false, abstract: false, final false
   inline void Awake();
 
   static inline ::HMUI::ScreenModeController* New_ctor();
 
-  /// @brief Method SetDefaultMode, addr 0x35a3efc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetDefaultMode, addr 0x358e714, size 0x8, virtual false, abstract: false, final false
   inline void SetDefaultMode();
 
-  /// @brief Method SetMode, addr 0x35a3cd0, size 0x22c, virtual false, abstract: false, final false
+  /// @brief Method SetMode, addr 0x358e4e8, size 0x22c, virtual false, abstract: false, final false
   inline void SetMode(::HMUI::ScreenModeData* screenModeData);
 
   constexpr ::ArrayW<::UnityW<::HMUI::CurvedCanvasSettings>> const& __cordl_internal_get__curvedCanvases() const;
@@ -77,7 +77,7 @@ public:
 
   constexpr void __cordl_internal_set__vrPlatformHelper(::GlobalNamespace::IVRPlatformHelper* value);
 
-  /// @brief Method .ctor, addr 0x35a3f04, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x358e71c, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -95,7 +95,7 @@ public:
   ScreenModeController(ScreenModeController const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21782 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21696 };
 
   /// [SerializeField]
   /// @brief Field _curvedCanvases, offset: 0x20, size: 0x8, def value: None

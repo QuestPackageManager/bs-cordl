@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Runtime/Remoting/ActivatedClientTypeEntry.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Runtime/Remoting/zzzz__TypeEntry_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ActivatedClientTypeEntry)
 namespace System::Runtime::Remoting::Contexts {
 class IContextAttribute;
@@ -42,7 +42,7 @@ public:
 
   static inline ::System::Runtime::Remoting::ActivatedClientTypeEntry* New_ctor(::StringW typeName, ::StringW assemblyName, ::StringW appUrl);
 
-  /// @brief Method ToString, addr 0x5f75918, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x5f5cb84, size 0x14, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::StringW const& __cordl_internal_get_applicationUrl() const;
@@ -57,16 +57,16 @@ public:
 
   constexpr void __cordl_internal_set_obj_type(::System::Type* value);
 
-  /// @brief Method .ctor, addr 0x5f75814, size 0xec, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f5ca80, size 0xec, virtual false, abstract: false, final false
   inline void _ctor(::StringW typeName, ::StringW assemblyName, ::StringW appUrl);
 
-  /// @brief Method get_ApplicationUrl, addr 0x5f75900, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ApplicationUrl, addr 0x5f5cb6c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_ApplicationUrl();
 
-  /// @brief Method get_ContextAttributes, addr 0x5f75908, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ContextAttributes, addr 0x5f5cb74, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::System::Runtime::Remoting::Contexts::IContextAttribute*> get_ContextAttributes();
 
-  /// @brief Method get_ObjectType, addr 0x5f75910, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_ObjectType, addr 0x5f5cb7c, size 0x8, virtual false, abstract: false, final false
   inline ::System::Type* get_ObjectType();
 
 protected:

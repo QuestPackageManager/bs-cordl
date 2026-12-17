@@ -26,7 +26,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::EncodingStreamWrapper::*)(::System::IO::Stream*, ::System::Text::Encoding*)>(
     &::System::Xml::EncodingStreamWrapper::_ctor)> {
   constexpr static std::size_t size = 0x460;
-  constexpr static std::size_t addrs = 0x6558fc8;
+  constexpr static std::size_t addrs = 0x6540240;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Xml::EncodingStreamWrapper*>(),
@@ -40,7 +40,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::EncodingStreamWrapper::*)(::System::Xml::EncodingStreamWrapper_SupportedEncoding)>(
     &::System::Xml::EncodingStreamWrapper::SetReadDocumentEncoding)> {
   constexpr static std::size_t size = 0x78;
-  constexpr static std::size_t addrs = 0x6559fb0;
+  constexpr static std::size_t addrs = 0x6541228;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -54,7 +54,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Text::Encoding* (*)(::System::Xml::EncodingStreamWrapper_SupportedEncoding)>(&::System::Xml::EncodingStreamWrapper::GetEncoding)> {
   constexpr static std::size_t size = 0x108;
-  constexpr static std::size_t addrs = 0x655a1d8;
+  constexpr static std::size_t addrs = 0x6541450;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Xml::EncodingStreamWrapper*>(),
@@ -67,7 +67,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (*)(::System::Xml::EncodingStreamWrapper_SupportedEncoding)>(&::System::Xml::EncodingStreamWrapper::GetEncodingName)> {
   constexpr static std::size_t size = 0xc8;
-  constexpr static std::size_t addrs = 0x655a2e0;
+  constexpr static std::size_t addrs = 0x6541558;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Xml::EncodingStreamWrapper*>(),
@@ -81,7 +81,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Xml::EncodingStreamWrapper_SupportedEncoding (*)(::System::Text::Encoding*)>(
     &::System::Xml::EncodingStreamWrapper::GetSupportedEncoding)> {
   constexpr static std::size_t size = 0x1ac;
-  constexpr static std::size_t addrs = 0x6559428;
+  constexpr static std::size_t addrs = 0x65406a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -95,7 +95,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::EncodingStreamWrapper::*)(::System::IO::Stream*, ::System::Text::Encoding*, bool)>(
     &::System::Xml::EncodingStreamWrapper::_ctor)> {
   constexpr static std::size_t size = 0x1e0;
-  constexpr static std::size_t addrs = 0x655a3a8;
+  constexpr static std::size_t addrs = 0x6541620;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -110,7 +110,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Xml::EncodingStreamWrapper_SupportedEncoding (::System::Xml::EncodingStreamWrapper::*)(bool)>(
     &::System::Xml::EncodingStreamWrapper::ReadBOMEncoding)> {
   constexpr static std::size_t size = 0x234;
-  constexpr static std::size_t addrs = 0x65595d4;
+  constexpr static std::size_t addrs = 0x654084c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -124,7 +124,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::Xml::EncodingStreamWrapper_SupportedEncoding (*)(uint8_t, uint8_t, uint8_t, uint8_t, bool, ::by_ref<int32_t>)>(
     &::System::Xml::EncodingStreamWrapper::ReadBOMEncoding)> {
   constexpr static std::size_t size = 0x170;
-  constexpr static std::size_t addrs = 0x655a588;
+  constexpr static std::size_t addrs = 0x6541800;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -141,7 +141,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::EncodingStreamWrapper::*)(int32_t)>(&::System::Xml::EncodingStreamWrapper::FillBuffer)> {
   constexpr static std::size_t size = 0x70;
-  constexpr static std::size_t addrs = 0x65598ec;
+  constexpr static std::size_t addrs = 0x6540b64;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -154,7 +154,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::EncodingStreamWrapper::*)()>(&::System::Xml::EncodingStreamWrapper::EnsureBuffers)> {
   constexpr static std::size_t size = 0x64;
-  constexpr static std::size_t addrs = 0x6559f4c;
+  constexpr static std::size_t addrs = 0x65411c4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Xml::EncodingStreamWrapper*>(), { "EnsureBuffers", {}, {} })));
@@ -166,7 +166,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::EncodingStreamWrapper::*)()>(&::System::Xml::EncodingStreamWrapper::EnsureByteBuffer)> {
   constexpr static std::size_t size = 0x5c;
-  constexpr static std::size_t addrs = 0x655a6f8;
+  constexpr static std::size_t addrs = 0x6541970;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Xml::EncodingStreamWrapper*>(), { "EnsureByteBuffer", {}, {} })));
@@ -179,7 +179,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::ArrayW<uint8_t>, int32_t, int32_t, ::System::Xml::EncodingStreamWrapper_SupportedEncoding,
                                                                 ::System::Xml::EncodingStreamWrapper_SupportedEncoding)>(&::System::Xml::EncodingStreamWrapper::CheckUTF8DeclarationEncoding)> {
   constexpr static std::size_t size = 0x5f0;
-  constexpr static std::size_t addrs = 0x655995c;
+  constexpr static std::size_t addrs = 0x6540bd4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -197,7 +197,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::ArrayW<uint8_t>, ::ArrayW<uint8_t>, int32_t)>(&::System::Xml::EncodingStreamWrapper::CompareCaseInsensitive)> {
   constexpr static std::size_t size = 0x138;
-  constexpr static std::size_t addrs = 0x655a7fc;
+  constexpr static std::size_t addrs = 0x6541a74;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -211,7 +211,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(::ArrayW<uint8_t>, ::ArrayW<uint8_t>, int32_t)>(&::System::Xml::EncodingStreamWrapper::Compare)> {
   constexpr static std::size_t size = 0x88;
-  constexpr static std::size_t addrs = 0x655a774;
+  constexpr static std::size_t addrs = 0x65419ec;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -225,7 +225,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (*)(uint8_t)>(&::System::Xml::EncodingStreamWrapper::IsWhitespace)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x655a754;
+  constexpr static std::size_t addrs = 0x65419cc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -239,7 +239,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::System::Xml::EncodingStreamWrapper_SupportedEncoding, ::System::Xml::EncodingStreamWrapper_SupportedEncoding)>(
     &::System::Xml::EncodingStreamWrapper::ThrowExpectedEncodingMismatch)> {
   constexpr static std::size_t size = 0xe4;
-  constexpr static std::size_t addrs = 0x6559808;
+  constexpr static std::size_t addrs = 0x6540a80;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -256,7 +256,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::StringW, ::System::Xml::EncodingStreamWrapper_SupportedEncoding)>(&::System::Xml::EncodingStreamWrapper::ThrowEncodingMismatch)> {
   constexpr static std::size_t size = 0x64;
-  constexpr static std::size_t addrs = 0x655a9ec;
+  constexpr static std::size_t addrs = 0x6541c64;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -270,7 +270,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (*)(::StringW, ::StringW)>(&::System::Xml::EncodingStreamWrapper::ThrowEncodingMismatch)> {
   constexpr static std::size_t size = 0xb8;
-  constexpr static std::size_t addrs = 0x655a934;
+  constexpr static std::size_t addrs = 0x6541bac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -284,7 +284,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Xml::EncodingStreamWrapper::*)()>(&::System::Xml::EncodingStreamWrapper::get_CanRead)> {
   constexpr static std::size_t size = 0x2c;
-  constexpr static std::size_t addrs = 0x655aa50;
+  constexpr static std::size_t addrs = 0x6541cc8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -297,7 +297,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Xml::EncodingStreamWrapper::*)()>(&::System::Xml::EncodingStreamWrapper::get_CanSeek)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x655aa7c;
+  constexpr static std::size_t addrs = 0x6541cf4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -310,7 +310,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Xml::EncodingStreamWrapper::*)()>(&::System::Xml::EncodingStreamWrapper::get_CanWrite)> {
   constexpr static std::size_t size = 0x2c;
-  constexpr static std::size_t addrs = 0x655aa84;
+  constexpr static std::size_t addrs = 0x6541cfc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -323,7 +323,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int64_t (::System::Xml::EncodingStreamWrapper::*)()>(&::System::Xml::EncodingStreamWrapper::get_Position)> {
   constexpr static std::size_t size = 0x38;
-  constexpr static std::size_t addrs = 0x655aab0;
+  constexpr static std::size_t addrs = 0x6541d28;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -336,7 +336,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::EncodingStreamWrapper::*)(int64_t)>(&::System::Xml::EncodingStreamWrapper::set_Position)> {
   constexpr static std::size_t size = 0x38;
-  constexpr static std::size_t addrs = 0x655aae8;
+  constexpr static std::size_t addrs = 0x6541d60;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -349,7 +349,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::EncodingStreamWrapper::*)()>(&::System::Xml::EncodingStreamWrapper::Close)> {
   constexpr static std::size_t size = 0x44;
-  constexpr static std::size_t addrs = 0x655ab20;
+  constexpr static std::size_t addrs = 0x6541d98;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -362,7 +362,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::EncodingStreamWrapper::*)()>(&::System::Xml::EncodingStreamWrapper::Flush)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x655ab64;
+  constexpr static std::size_t addrs = 0x6541ddc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -375,7 +375,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::EncodingStreamWrapper::*)()>(&::System::Xml::EncodingStreamWrapper::ReadByte)> {
   constexpr static std::size_t size = 0x84;
-  constexpr static std::size_t addrs = 0x655ab84;
+  constexpr static std::size_t addrs = 0x6541dfc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -388,7 +388,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::EncodingStreamWrapper::*)(::ArrayW<uint8_t>, int32_t, int32_t)>(&::System::Xml::EncodingStreamWrapper::Read)> {
   constexpr static std::size_t size = 0x24c;
-  constexpr static std::size_t addrs = 0x655ac08;
+  constexpr static std::size_t addrs = 0x6541e80;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -401,7 +401,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::EncodingStreamWrapper::*)()>(&::System::Xml::EncodingStreamWrapper::CleanupCharBreak)> {
   constexpr static std::size_t size = 0x1b0;
-  constexpr static std::size_t addrs = 0x655a028;
+  constexpr static std::size_t addrs = 0x65412a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::System::Xml::EncodingStreamWrapper*>(), { "CleanupCharBreak", {}, {} })));
@@ -413,7 +413,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int64_t (::System::Xml::EncodingStreamWrapper::*)(int64_t, ::System::IO::SeekOrigin)>(&::System::Xml::EncodingStreamWrapper::Seek)> {
   constexpr static std::size_t size = 0x38;
-  constexpr static std::size_t addrs = 0x655ae54;
+  constexpr static std::size_t addrs = 0x65420cc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -426,7 +426,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::EncodingStreamWrapper::*)(uint8_t)>(&::System::Xml::EncodingStreamWrapper::WriteByte)> {
   constexpr static std::size_t size = 0x64;
-  constexpr static std::size_t addrs = 0x655ae8c;
+  constexpr static std::size_t addrs = 0x6542104;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -439,7 +439,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::EncodingStreamWrapper::*)(::ArrayW<uint8_t>, int32_t, int32_t)>(&::System::Xml::EncodingStreamWrapper::Write)> {
   constexpr static std::size_t size = 0x114;
-  constexpr static std::size_t addrs = 0x655aef0;
+  constexpr static std::size_t addrs = 0x6542168;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -452,7 +452,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<bool (::System::Xml::EncodingStreamWrapper::*)()>(&::System::Xml::EncodingStreamWrapper::get_CanTimeout)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x655b004;
+  constexpr static std::size_t addrs = 0x654227c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -465,7 +465,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int64_t (::System::Xml::EncodingStreamWrapper::*)()>(&::System::Xml::EncodingStreamWrapper::get_Length)> {
   constexpr static std::size_t size = 0x1c;
-  constexpr static std::size_t addrs = 0x655b020;
+  constexpr static std::size_t addrs = 0x6542298;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -478,7 +478,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::EncodingStreamWrapper::*)()>(&::System::Xml::EncodingStreamWrapper::get_ReadTimeout)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x655b03c;
+  constexpr static std::size_t addrs = 0x65422b4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -491,7 +491,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::EncodingStreamWrapper::*)(int32_t)>(&::System::Xml::EncodingStreamWrapper::set_ReadTimeout)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x655b05c;
+  constexpr static std::size_t addrs = 0x65422d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -504,7 +504,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<int32_t (::System::Xml::EncodingStreamWrapper::*)()>(&::System::Xml::EncodingStreamWrapper::get_WriteTimeout)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x655b07c;
+  constexpr static std::size_t addrs = 0x65422f4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -517,7 +517,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::EncodingStreamWrapper::*)(int32_t)>(&::System::Xml::EncodingStreamWrapper::set_WriteTimeout)> {
   constexpr static std::size_t size = 0x20;
-  constexpr static std::size_t addrs = 0x655b09c;
+  constexpr static std::size_t addrs = 0x6542314;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -530,7 +530,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::System::Xml::EncodingStreamWrapper::*)(int64_t)>(&::System::Xml::EncodingStreamWrapper::SetLength)> {
   constexpr static std::size_t size = 0x38;
-  constexpr static std::size_t addrs = 0x655b0bc;
+  constexpr static std::size_t addrs = 0x6542334;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =

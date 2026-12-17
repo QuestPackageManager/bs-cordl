@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Universal/XRSystemData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -53,7 +53,7 @@ public:
 
   constexpr void __cordl_internal_set_xrOcclusionMeshPS(::UnityW<::UnityEngine::Shader> value);
 
-  /// @brief Method .ctor, addr 0x6ce0218, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cc7490, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -71,7 +71,7 @@ public:
   XRSystemData_ShaderResources(XRSystemData_ShaderResources const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12962 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12960 };
 
   /// [Reload("Shaders/XR/XROcclusionMesh.shader", (UnityEngine.Rendering.ReloadAttribute::Package)1)]
   /// @brief Field xrOcclusionMeshPS, offset: 0x10, size: 0x8, def value: None
@@ -112,7 +112,7 @@ public:
 
   constexpr void __cordl_internal_set_shaders(::UnityEngine::Rendering::Universal::XRSystemData_ShaderResources* value);
 
-  /// @brief Method .ctor, addr 0x6ce0210, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6cc7488, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -130,7 +130,7 @@ public:
   XRSystemData(XRSystemData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12963 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12961 };
 
   /// [Obsolete("Moved to UniversalRenderPipelineRuntimeXRResources on GraphicsSettings. #from(2023.3)")]
   /// @brief Field shaders, offset: 0x18, size: 0x8, def value: None

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Xml/XmlAsyncCheckReaderWithLineInfo.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Xml/zzzz__XmlAsyncCheckReader_def.hpp"
@@ -36,7 +36,7 @@ public:
   /// @brief Convert operator to "::System::Xml::IXmlLineInfo"
   constexpr operator ::System::Xml::IXmlLineInfo*() noexcept;
 
-  /// @brief Method HasLineInfo, addr 0x66199d0, size 0xa4, virtual true, abstract: false, final false
+  /// @brief Method HasLineInfo, addr 0x6600c48, size 0xa4, virtual true, abstract: false, final false
   inline bool HasLineInfo();
 
   static inline ::System::Xml::XmlAsyncCheckReaderWithLineInfo* New_ctor(::System::Xml::XmlReader* reader);
@@ -47,13 +47,13 @@ public:
 
   constexpr void __cordl_internal_set_readerAsIXmlLineInfo(::System::Xml::IXmlLineInfo* value);
 
-  /// @brief Method .ctor, addr 0x66187a8, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x65ffa20, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor(::System::Xml::XmlReader* reader);
 
-  /// @brief Method get_LineNumber, addr 0x6619a74, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method get_LineNumber, addr 0x6600cec, size 0xa8, virtual true, abstract: false, final false
   inline int32_t get_LineNumber();
 
-  /// @brief Method get_LinePosition, addr 0x6619b1c, size 0xa8, virtual true, abstract: false, final false
+  /// @brief Method get_LinePosition, addr 0x6600d94, size 0xa8, virtual true, abstract: false, final false
   inline int32_t get_LinePosition();
 
   /// @brief Convert to "::System::Xml::IXmlLineInfo"
@@ -74,7 +74,7 @@ public:
   XmlAsyncCheckReaderWithLineInfo(XmlAsyncCheckReaderWithLineInfo const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11276 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11274 };
 
   /// @brief Field readerAsIXmlLineInfo, offset: 0x20, size: 0x8, def value: None
   ::System::Xml::IXmlLineInfo* ___readerAsIXmlLineInfo;

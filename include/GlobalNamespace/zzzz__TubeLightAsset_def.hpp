@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/TubeLightAsset.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Playables/zzzz__PlayableAsset_def.hpp"
@@ -45,7 +45,7 @@ public:
   /// @brief Convert operator to "::UnityEngine::Timeline::ITimelineClipAsset"
   constexpr operator ::UnityEngine::Timeline::ITimelineClipAsset*() noexcept;
 
-  /// @brief Method CreatePlayable, addr 0x5d5e8a4, size 0xb4, virtual true, abstract: false, final false
+  /// @brief Method CreatePlayable, addr 0x5d46164, size 0xb4, virtual true, abstract: false, final false
   inline ::UnityEngine::Playables::Playable CreatePlayable(::UnityEngine::Playables::PlayableGraph graph, ::UnityEngine::GameObject* go);
 
   static inline ::GlobalNamespace::TubeLightAsset* New_ctor();
@@ -56,10 +56,10 @@ public:
 
   constexpr void __cordl_internal_set__template(::GlobalNamespace::TubeLightBehaviour* value);
 
-  /// @brief Method .ctor, addr 0x5d5e958, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d46218, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_clipCaps, addr 0x5d5e89c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method get_clipCaps, addr 0x5d4615c, size 0x8, virtual true, abstract: false, final true
   inline ::UnityEngine::Timeline::ClipCaps get_clipCaps();
 
   /// @brief Convert to "::UnityEngine::Timeline::ITimelineClipAsset"

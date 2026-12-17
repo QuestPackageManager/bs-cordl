@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LanguageSettingsController.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BGLib/Polyglot/zzzz__LocalizationLanguage_def.hpp"
 #include "GlobalNamespace/zzzz__DropdownSettingsController_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(LanguageSettingsController)
 namespace BGLib::Polyglot {
@@ -36,15 +36,15 @@ public:
 
   __declspec(property(get = get_language)) ::BGLib::Polyglot::LocalizationLanguage language;
 
-  /// @brief Method ApplyValue, addr 0x5e6f30c, size 0xe4, virtual true, abstract: false, final false
+  /// @brief Method ApplyValue, addr 0x5e56578, size 0xe4, virtual true, abstract: false, final false
   inline void ApplyValue(int32_t idx);
 
-  /// @brief Method GetInitValues, addr 0x5e6f144, size 0x1c8, virtual true, abstract: false, final false
+  /// @brief Method GetInitValues, addr 0x5e563b0, size 0x1c8, virtual true, abstract: false, final false
   inline bool GetInitValues(::by_ref<int32_t> idx, ::by_ref<int32_t> numberOfElements);
 
   static inline ::GlobalNamespace::LanguageSettingsController* New_ctor();
 
-  /// @brief Method TextForValue, addr 0x5e6f3f0, size 0x68, virtual true, abstract: false, final false
+  /// @brief Method TextForValue, addr 0x5e5665c, size 0x68, virtual true, abstract: false, final false
   inline ::StringW TextForValue(int32_t idx);
 
   constexpr ::BGLib::Polyglot::LocalizationLanguage const& __cordl_internal_get__language() const;
@@ -59,10 +59,10 @@ public:
 
   constexpr void __cordl_internal_set__settingsManager(::GlobalNamespace::SettingsManager* value);
 
-  /// @brief Method .ctor, addr 0x5e6f458, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e566c4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_language, addr 0x5e6f13c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_language, addr 0x5e563a8, size 0x8, virtual false, abstract: false, final false
   inline ::BGLib::Polyglot::LocalizationLanguage get_language();
 
 protected:

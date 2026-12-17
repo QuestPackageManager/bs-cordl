@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/InputControlScheme.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Collections/Generic/zzzz__IReadOnlyList_1_def.hpp"
 #include "UnityEngine/InputSystem/zzzz__InputControlList_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -161,7 +161,7 @@ public:
   static ::UnityEngine::InputSystem::MatchResult_InputControlScheme_Result const MissingRequired;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10647 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10645 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -221,7 +221,7 @@ public:
   static ::UnityEngine::InputSystem::DeviceRequirement_InputControlScheme_Flags const Or;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10651 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10649 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -257,49 +257,49 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::InputSystem::InputControlScheme_DeviceRequirement>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::InputSystem::InputControlScheme_DeviceRequirement>*();
 
-  /// @brief Method Equals, addr 0x6977704, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x695e97c, size 0x80, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x6977698, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x695e910, size 0x6c, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::InputSystem::InputControlScheme_DeviceRequirement other);
 
-  /// @brief Method GetHashCode, addr 0x6977784, size 0xac, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x695e9fc, size 0xac, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method ToString, addr 0x69775cc, size 0xcc, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x695e844, size 0xcc, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method get_controlPath, addr 0x6977550, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_controlPath, addr 0x695e7c8, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_controlPath();
 
-  /// @brief Method get_isAND, addr 0x6977570, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_isAND, addr 0x695e7e8, size 0x10, virtual false, abstract: false, final false
   inline bool get_isAND();
 
-  /// @brief Method get_isOR, addr 0x6977580, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_isOR, addr 0x695e7f8, size 0xc, virtual false, abstract: false, final false
   inline bool get_isOR();
 
-  /// @brief Method get_isOptional, addr 0x6977428, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_isOptional, addr 0x695e6a0, size 0xc, virtual false, abstract: false, final false
   inline bool get_isOptional();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::InputSystem::InputControlScheme_DeviceRequirement>"
   constexpr ::System::IEquatable_1<::UnityEngine::InputSystem::InputControlScheme_DeviceRequirement>* i___System__IEquatable_1___UnityEngine__InputSystem__InputControlScheme_DeviceRequirement_();
 
-  /// @brief Method op_Equality, addr 0x6976d48, size 0x2c, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x695dfc0, size 0x2c, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::InputSystem::InputControlScheme_DeviceRequirement left, ::UnityEngine::InputSystem::InputControlScheme_DeviceRequirement right);
 
-  /// @brief Method op_Inequality, addr 0x6977830, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x695eaa8, size 0x30, virtual false, abstract: false, final false
   static inline bool op_Inequality(::UnityEngine::InputSystem::InputControlScheme_DeviceRequirement left, ::UnityEngine::InputSystem::InputControlScheme_DeviceRequirement right);
 
-  /// @brief Method set_controlPath, addr 0x6977558, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_controlPath, addr 0x695e7d0, size 0x8, virtual false, abstract: false, final false
   inline void set_controlPath(::StringW value);
 
-  /// @brief Method set_isAND, addr 0x697758c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_isAND, addr 0x695e804, size 0x20, virtual false, abstract: false, final false
   inline void set_isAND(bool value);
 
-  /// @brief Method set_isOR, addr 0x69775ac, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_isOR, addr 0x695e824, size 0x20, virtual false, abstract: false, final false
   inline void set_isOR(bool value);
 
-  /// @brief Method set_isOptional, addr 0x6977560, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_isOptional, addr 0x695e7d8, size 0x10, virtual false, abstract: false, final false
   inline void set_isOptional(bool value);
 
   // Ctor Parameters []
@@ -311,7 +311,7 @@ public:
   constexpr InputControlScheme_DeviceRequirement(::StringW m_ControlPath, ::UnityEngine::InputSystem::DeviceRequirement_InputControlScheme_Flags m_Flags) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10652 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10650 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -351,19 +351,19 @@ public:
 
   __declspec(property(get = get_requirementIndex)) int32_t requirementIndex;
 
-  /// @brief Method get_control, addr 0x6977370, size 0x50, virtual false, abstract: false, final false
+  /// @brief Method get_control, addr 0x695e5e8, size 0x50, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControl* get_control();
 
-  /// @brief Method get_device, addr 0x69773c0, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_device, addr 0x695e638, size 0x18, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputDevice* get_device();
 
-  /// @brief Method get_isOptional, addr 0x6977414, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_isOptional, addr 0x695e68c, size 0x14, virtual false, abstract: false, final false
   inline bool get_isOptional();
 
-  /// @brief Method get_requirement, addr 0x69773e0, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method get_requirement, addr 0x695e658, size 0x34, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlScheme_DeviceRequirement get_requirement();
 
-  /// @brief Method get_requirementIndex, addr 0x69773d8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_requirementIndex, addr 0x695e650, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_requirementIndex();
 
   // Ctor Parameters []
@@ -377,7 +377,7 @@ public:
                                                  ::UnityEngine::InputSystem::InputControlList_1<::UnityEngine::InputSystem::InputControl*> m_Controls) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10648 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10646 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };
@@ -423,19 +423,19 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*();
 
-  /// @brief Method Dispose, addr 0x697754c, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x695e7c4, size 0x4, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method MoveNext, addr 0x6977434, size 0x2c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x695e6ac, size 0x2c, virtual true, abstract: false, final true
   inline bool MoveNext();
 
-  /// @brief Method Reset, addr 0x6977460, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method Reset, addr 0x695e6d8, size 0xc, virtual true, abstract: false, final true
   inline void Reset();
 
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x69774e8, size 0x64, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x695e760, size 0x64, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
-  /// @brief Method get_Current, addr 0x697746c, size 0x7c, virtual true, abstract: false, final true
+  /// @brief Method get_Current, addr 0x695e6e4, size 0x7c, virtual true, abstract: false, final true
   inline ::UnityEngine::InputSystem::MatchResult_InputControlScheme_Match get_Current();
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::UnityEngine::InputSystem::MatchResult_InputControlScheme_Match>"
@@ -459,7 +459,7 @@ public:
                                                       ::UnityEngine::InputSystem::InputControlList_1<::UnityEngine::InputSystem::InputControl*> m_Controls) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10649 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10647 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };
@@ -520,31 +520,31 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*();
 
-  /// @brief Method Dispose, addr 0x6977300, size 0x70, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x695e578, size 0x70, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method GetEnumerator, addr 0x6977288, size 0x74, virtual true, abstract: false, final true
+  /// @brief Method GetEnumerator, addr 0x695e500, size 0x74, virtual true, abstract: false, final true
   inline ::System::Collections::Generic::IEnumerator_1<::UnityEngine::InputSystem::MatchResult_InputControlScheme_Match>* GetEnumerator();
 
-  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x69772fc, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerable.GetEnumerator, addr 0x695e574, size 0x4, virtual true, abstract: false, final true
   inline ::System::Collections::IEnumerator* System_Collections_IEnumerable_GetEnumerator();
 
-  /// @brief Method get_Item, addr 0x697720c, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method get_Item, addr 0x695e484, size 0x7c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::MatchResult_InputControlScheme_Match get_Item(int32_t index);
 
-  /// @brief Method get_devices, addr 0x69770b0, size 0x15c, virtual false, abstract: false, final false
+  /// @brief Method get_devices, addr 0x695e328, size 0x15c, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlList_1<::UnityEngine::InputSystem::InputDevice*> get_devices();
 
-  /// @brief Method get_hasMissingOptionalDevices, addr 0x69770a0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_hasMissingOptionalDevices, addr 0x695e318, size 0x10, virtual false, abstract: false, final false
   inline bool get_hasMissingOptionalDevices();
 
-  /// @brief Method get_hasMissingRequiredDevices, addr 0x6977090, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_hasMissingRequiredDevices, addr 0x695e308, size 0x10, virtual false, abstract: false, final false
   inline bool get_hasMissingRequiredDevices();
 
-  /// @brief Method get_isSuccessfulMatch, addr 0x6977080, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_isSuccessfulMatch, addr 0x695e2f8, size 0x10, virtual false, abstract: false, final false
   inline bool get_isSuccessfulMatch();
 
-  /// @brief Method get_score, addr 0x6977078, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_score, addr 0x695e2f0, size 0x8, virtual false, abstract: false, final false
   inline float_t get_score();
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerable_1<::UnityEngine::InputSystem::MatchResult_InputControlScheme_Match>"
@@ -572,7 +572,7 @@ public:
                                            ::ArrayW<::UnityEngine::InputSystem::InputControlScheme_DeviceRequirement> m_Requirements) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10650 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10648 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x50 };
@@ -615,10 +615,10 @@ namespace UnityEngine::InputSystem {
 struct CORDL_TYPE SchemeJson_InputControlScheme_DeviceJson {
 public:
   // Declarations
-  /// @brief Method From, addr 0x6977a7c, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method From, addr 0x695ecf4, size 0x14, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::SchemeJson_InputControlScheme_DeviceJson From(::UnityEngine::InputSystem::InputControlScheme_DeviceRequirement requirement);
 
-  /// @brief Method ToDeviceEntry, addr 0x6977974, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method ToDeviceEntry, addr 0x695ebec, size 0x14, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlScheme_DeviceRequirement ToDeviceEntry();
 
   // Ctor Parameters []
@@ -630,7 +630,7 @@ public:
   constexpr SchemeJson_InputControlScheme_DeviceJson(::StringW devicePath, bool isOptional, bool isOR) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10653 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10651 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -665,16 +665,16 @@ public:
   // Declarations
   using DeviceJson = ::UnityEngine::InputSystem::SchemeJson_InputControlScheme_DeviceJson;
 
-  /// @brief Method ToJson, addr 0x6977a90, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method ToJson, addr 0x695ed08, size 0xf8, virtual false, abstract: false, final false
   static inline ::ArrayW<::UnityEngine::InputSystem::InputControlScheme_SchemeJson> ToJson(::ArrayW<::UnityEngine::InputSystem::InputControlScheme> schemes);
 
-  /// @brief Method ToJson, addr 0x6977988, size 0xf4, virtual false, abstract: false, final false
+  /// @brief Method ToJson, addr 0x695ec00, size 0xf4, virtual false, abstract: false, final false
   static inline ::UnityEngine::InputSystem::InputControlScheme_SchemeJson ToJson(::UnityEngine::InputSystem::InputControlScheme scheme);
 
-  /// @brief Method ToScheme, addr 0x6977860, size 0x114, virtual false, abstract: false, final false
+  /// @brief Method ToScheme, addr 0x695ead8, size 0x114, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::InputControlScheme ToScheme();
 
-  /// @brief Method ToSchemes, addr 0x6977b88, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method ToSchemes, addr 0x695ee00, size 0xe4, virtual false, abstract: false, final false
   static inline ::ArrayW<::UnityEngine::InputSystem::InputControlScheme> ToSchemes(::ArrayW<::UnityEngine::InputSystem::InputControlScheme_SchemeJson> schemes);
 
   // Ctor Parameters []
@@ -686,7 +686,7 @@ public:
   constexpr InputControlScheme_SchemeJson(::StringW name, ::StringW bindingGroup, ::ArrayW<::UnityEngine::InputSystem::SchemeJson_InputControlScheme_DeviceJson> devices) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10654 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10652 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };
@@ -734,10 +734,10 @@ public:
   /// @brief Convert operator to "::System::IEquatable_1<::UnityEngine::InputSystem::InputControlScheme>"
   constexpr operator ::System::IEquatable_1<::UnityEngine::InputSystem::InputControlScheme>*();
 
-  /// @brief Method Equals, addr 0x6976d74, size 0x94, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x695dfec, size 0x94, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* obj);
 
-  /// @brief Method Equals, addr 0x6976c08, size 0x140, virtual true, abstract: false, final true
+  /// @brief Method Equals, addr 0x695de80, size 0x140, virtual true, abstract: false, final true
   inline bool Equals(::UnityEngine::InputSystem::InputControlScheme other);
 
   /// @brief Method FindControlSchemeForDevice, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -757,7 +757,7 @@ public:
                                                  ::by_ref<::UnityEngine::InputSystem::InputControlScheme_MatchResult> matchResult, ::UnityEngine::InputSystem::InputDevice* mustIncludeDevice,
                                                  bool allowUnsuccessfulMatch);
 
-  /// @brief Method GetHashCode, addr 0x6976e08, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x695e080, size 0x80, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
   /// @brief Method PickDevicesFrom, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -765,37 +765,37 @@ public:
     requires(::cordl_internals::type_constraint<TDevices, ::System::Collections::Generic::IReadOnlyList_1<::UnityEngine::InputSystem::InputDevice*>*>)
   inline ::UnityEngine::InputSystem::InputControlScheme_MatchResult PickDevicesFrom(TDevices devices, ::UnityEngine::InputSystem::InputDevice* favorDevice);
 
-  /// @brief Method SetNameAndBindingGroup, addr 0x6976a14, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method SetNameAndBindingGroup, addr 0x695dc8c, size 0xc4, virtual false, abstract: false, final false
   inline void SetNameAndBindingGroup(::StringW name, ::StringW bindingGroup);
 
-  /// @brief Method SupportsDevice, addr 0x6976ad8, size 0xcc, virtual false, abstract: false, final false
+  /// @brief Method SupportsDevice, addr 0x695dd50, size 0xcc, virtual false, abstract: false, final false
   inline bool SupportsDevice(::UnityEngine::InputSystem::InputDevice* device);
 
-  /// @brief Method ToString, addr 0x6976e88, size 0x18c, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x695e100, size 0x18c, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method .ctor, addr 0x697691c, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x695db94, size 0xf8, virtual false, abstract: false, final false
   inline void _ctor(::StringW name, ::System::Collections::Generic::IEnumerable_1<::UnityEngine::InputSystem::InputControlScheme_DeviceRequirement>* devices, ::StringW bindingGroup);
 
-  /// @brief Method get_bindingGroup, addr 0x69768b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_bindingGroup, addr 0x695db2c, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_bindingGroup();
 
-  /// @brief Method get_deviceRequirements, addr 0x69768c4, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method get_deviceRequirements, addr 0x695db3c, size 0x58, virtual false, abstract: false, final false
   inline ::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<::UnityEngine::InputSystem::InputControlScheme_DeviceRequirement> get_deviceRequirements();
 
-  /// @brief Method get_name, addr 0x69768ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_name, addr 0x695db24, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_name();
 
   /// @brief Convert to "::System::IEquatable_1<::UnityEngine::InputSystem::InputControlScheme>"
   constexpr ::System::IEquatable_1<::UnityEngine::InputSystem::InputControlScheme>* i___System__IEquatable_1___UnityEngine__InputSystem__InputControlScheme_();
 
-  /// @brief Method op_Equality, addr 0x6977014, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method op_Equality, addr 0x695e28c, size 0x30, virtual false, abstract: false, final false
   static inline bool op_Equality(::UnityEngine::InputSystem::InputControlScheme left, ::UnityEngine::InputSystem::InputControlScheme right);
 
-  /// @brief Method op_Inequality, addr 0x6977044, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method op_Inequality, addr 0x695e2bc, size 0x34, virtual false, abstract: false, final false
   static inline bool op_Inequality(::UnityEngine::InputSystem::InputControlScheme left, ::UnityEngine::InputSystem::InputControlScheme right);
 
-  /// @brief Method set_bindingGroup, addr 0x69768bc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_bindingGroup, addr 0x695db34, size 0x8, virtual false, abstract: false, final false
   inline void set_bindingGroup(::StringW value);
 
   // Ctor Parameters []
@@ -807,7 +807,7 @@ public:
   constexpr InputControlScheme(::StringW m_Name, ::StringW m_BindingGroup, ::ArrayW<::UnityEngine::InputSystem::InputControlScheme_DeviceRequirement> m_DeviceRequirements) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10655 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10653 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x18 };

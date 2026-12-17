@@ -14,7 +14,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::AndroidJavaObject::*)(::StringW, ::ArrayW<::StringW>)>(&::UnityEngine::AndroidJavaObject::_ctor)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x6ebc768;
+  constexpr static std::size_t addrs = 0x6ea39e0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -27,7 +27,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::AndroidJavaObject::*)(::StringW, ::ArrayW<::UnityEngine::AndroidJavaObject*>)>(&::UnityEngine::AndroidJavaObject::_ctor)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x6ebc960;
+  constexpr static std::size_t addrs = 0x6ea3bd8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -41,7 +41,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::AndroidJavaObject::*)(::StringW, ::ArrayW<::UnityEngine::AndroidJavaClass*>)>(&::UnityEngine::AndroidJavaObject::_ctor)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x6ebca0c;
+  constexpr static std::size_t addrs = 0x6ea3c84;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -55,7 +55,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::AndroidJavaObject::*)(::StringW, ::ArrayW<::UnityEngine::AndroidJavaProxy*>)>(&::UnityEngine::AndroidJavaObject::_ctor)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x6ebcab8;
+  constexpr static std::size_t addrs = 0x6ea3d30;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -70,7 +70,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::AndroidJavaObject::*)(::StringW, ::ArrayW<::UnityEngine::AndroidJavaRunnable*>)>(
     &::UnityEngine::AndroidJavaObject::_ctor)> {
   constexpr static std::size_t size = 0xac;
-  constexpr static std::size_t addrs = 0x6ebcb64;
+  constexpr static std::size_t addrs = 0x6ea3ddc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -84,7 +84,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::AndroidJavaObject::*)(::StringW, ::ArrayW<::System::Object*>)>(&::UnityEngine::AndroidJavaObject::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6ebcc10;
+  constexpr static std::size_t addrs = 0x6ea3e88;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -98,7 +98,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::AndroidJavaObject::*)(::System::IntPtr)>(&::UnityEngine::AndroidJavaObject::_ctor)> {
   constexpr static std::size_t size = 0x178;
-  constexpr static std::size_t addrs = 0x6ebb4e8;
+  constexpr static std::size_t addrs = 0x6ea2760;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -112,7 +112,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::AndroidJavaObject::*)(::System::IntPtr, ::System::IntPtr, ::ArrayW<::System::Object*>)>(
     &::UnityEngine::AndroidJavaObject::_ctor)> {
   constexpr static std::size_t size = 0xb8;
-  constexpr static std::size_t addrs = 0x6ebcc14;
+  constexpr static std::size_t addrs = 0x6ea3e8c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -126,7 +126,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::AndroidJavaObject::*)()>(&::UnityEngine::AndroidJavaObject::Dispose)> {
   constexpr static std::size_t size = 0x70;
-  constexpr static std::size_t addrs = 0x6ebc21c;
+  constexpr static std::size_t addrs = 0x6ea3494;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "Dispose", {}, {} })));
@@ -138,7 +138,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::AndroidJavaObject::*)(::StringW, ::ArrayW<::System::Object*>)>(&::UnityEngine::AndroidJavaObject::Call)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6ebcf58;
+  constexpr static std::size_t addrs = 0x6ea41d0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -151,7 +151,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::AndroidJavaObject::*)(::System::IntPtr, ::ArrayW<::System::Object*>)>(&::UnityEngine::AndroidJavaObject::Call)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6ebcf9c;
+  constexpr static std::size_t addrs = 0x6ea4214;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -165,7 +165,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::AndroidJavaObject::*)(::StringW, ::ArrayW<::System::Object*>)>(&::UnityEngine::AndroidJavaObject::CallStatic)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6ebd1e0;
+  constexpr static std::size_t addrs = 0x6ea4458;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -179,7 +179,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::AndroidJavaObject::*)(::System::IntPtr, ::ArrayW<::System::Object*>)>(&::UnityEngine::AndroidJavaObject::CallStatic)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6ebd224;
+  constexpr static std::size_t addrs = 0x6ea449c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -193,7 +193,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::IntPtr (::UnityEngine::AndroidJavaObject::*)()>(&::UnityEngine::AndroidJavaObject::GetRawObject)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x6ebc388;
+  constexpr static std::size_t addrs = 0x6ea3600;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "GetRawObject", {}, {} })));
@@ -205,7 +205,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::IntPtr (::UnityEngine::AndroidJavaObject::*)()>(&::UnityEngine::AndroidJavaObject::GetRawClass)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x6ebd480;
+  constexpr static std::size_t addrs = 0x6ea46f8;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "GetRawClass", {}, {} })));
@@ -217,7 +217,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::AndroidJavaObject* (::UnityEngine::AndroidJavaObject::*)()>(&::UnityEngine::AndroidJavaObject::CloneReference)> {
   constexpr static std::size_t size = 0x1bc;
-  constexpr static std::size_t addrs = 0x6ebd4b0;
+  constexpr static std::size_t addrs = 0x6ea4728;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "CloneReference", {}, {} })));
@@ -229,7 +229,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::AndroidJavaObject::*)(::StringW)>(&::UnityEngine::AndroidJavaObject::DebugPrint)> {
   constexpr static std::size_t size = 0x90;
-  constexpr static std::size_t addrs = 0x6ebd74c;
+  constexpr static std::size_t addrs = 0x6ea49c4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -243,7 +243,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::AndroidJavaObject::*)(::StringW, ::StringW, ::StringW, ::ArrayW<::System::Object*>)>(
     &::UnityEngine::AndroidJavaObject::DebugPrint)> {
   constexpr static std::size_t size = 0x2bc;
-  constexpr static std::size_t addrs = 0x6ebd7dc;
+  constexpr static std::size_t addrs = 0x6ea4a54;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -258,7 +258,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::AndroidJavaObject::*)(::StringW, ::ArrayW<::System::Object*>)>(&::UnityEngine::AndroidJavaObject::_AndroidJavaObject)> {
   constexpr static std::size_t size = 0x148;
-  constexpr static std::size_t addrs = 0x6ebc818;
+  constexpr static std::size_t addrs = 0x6ea3a90;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -273,7 +273,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::AndroidJavaObject::*)(::System::IntPtr, ::ArrayW<::System::Object*>)>(
     &::UnityEngine::AndroidJavaObject::_AndroidJavaObject)> {
   constexpr static std::size_t size = 0x28c;
-  constexpr static std::size_t addrs = 0x6ebcccc;
+  constexpr static std::size_t addrs = 0x6ea3f44;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -287,7 +287,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::AndroidJavaObject::*)()>(&::UnityEngine::AndroidJavaObject::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x6ebc814;
+  constexpr static std::size_t addrs = 0x6ea3a8c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { ".ctor", {}, {} })));
@@ -299,7 +299,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::AndroidJavaObject::*)()>(&::UnityEngine::AndroidJavaObject::Finalize)> {
   constexpr static std::size_t size = 0x50;
-  constexpr static std::size_t addrs = 0x6ebda98;
+  constexpr static std::size_t addrs = 0x6ea4d10;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -312,7 +312,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::AndroidJavaObject::*)(bool)>(&::UnityEngine::AndroidJavaObject::Dispose)> {
   constexpr static std::size_t size = 0x30;
-  constexpr static std::size_t addrs = 0x6ebdae8;
+  constexpr static std::size_t addrs = 0x6ea4d60;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -325,7 +325,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::AndroidJavaObject::*)(::StringW, ::ArrayW<::System::Object*>)>(&::UnityEngine::AndroidJavaObject::_Call)> {
   constexpr static std::size_t size = 0x40;
-  constexpr static std::size_t addrs = 0x6ebcf5c;
+  constexpr static std::size_t addrs = 0x6ea41d4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -339,7 +339,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::AndroidJavaObject::*)(::System::IntPtr, ::ArrayW<::System::Object*>)>(&::UnityEngine::AndroidJavaObject::_Call)> {
   constexpr static std::size_t size = 0x240;
-  constexpr static std::size_t addrs = 0x6ebcfa0;
+  constexpr static std::size_t addrs = 0x6ea4218;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(),
@@ -352,7 +352,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::AndroidJavaObject::*)(::StringW, ::ArrayW<::System::Object*>)>(&::UnityEngine::AndroidJavaObject::_CallStatic)> {
   constexpr static std::size_t size = 0x40;
-  constexpr static std::size_t addrs = 0x6ebd1e4;
+  constexpr static std::size_t addrs = 0x6ea445c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -366,7 +366,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::AndroidJavaObject::*)(::System::IntPtr, ::ArrayW<::System::Object*>)>(&::UnityEngine::AndroidJavaObject::_CallStatic)> {
   constexpr static std::size_t size = 0x240;
-  constexpr static std::size_t addrs = 0x6ebd228;
+  constexpr static std::size_t addrs = 0x6ea44a0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -380,7 +380,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::AndroidJavaObject* (*)(::System::IntPtr)>(&::UnityEngine::AndroidJavaObject::AndroidJavaObjectDeleteLocalRef)> {
   constexpr static std::size_t size = 0xfc;
-  constexpr static std::size_t addrs = 0x6ebc28c;
+  constexpr static std::size_t addrs = 0x6ea3504;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -393,7 +393,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::AndroidJavaClass* (*)(::System::IntPtr)>(&::UnityEngine::AndroidJavaObject::AndroidJavaClassDeleteLocalRef)> {
   constexpr static std::size_t size = 0xfc;
-  constexpr static std::size_t addrs = 0x6ebdb18;
+  constexpr static std::size_t addrs = 0x6ea4d90;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -406,7 +406,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::IntPtr (::UnityEngine::AndroidJavaObject::*)()>(&::UnityEngine::AndroidJavaObject::_GetRawObject)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x6ebd468;
+  constexpr static std::size_t addrs = 0x6ea46e0;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "_GetRawObject", {}, {} })));
@@ -418,7 +418,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::System::IntPtr (::UnityEngine::AndroidJavaObject::*)()>(&::UnityEngine::AndroidJavaObject::_GetRawClass)> {
   constexpr static std::size_t size = 0x18;
-  constexpr static std::size_t addrs = 0x6ebd498;
+  constexpr static std::size_t addrs = 0x6ea4710;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "_GetRawClass", {}, {} })));
@@ -508,14 +508,14 @@ template <typename T> inline void UnityEngine::AndroidJavaObject::Call(::StringW
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{},
                    (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "Call", { ::i2c::class_of<T>() }, { ::i2c::type_of<::StringW>(), ::i2c::type_of<::ArrayW<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, methodName, args);
 }
 template <typename T> inline void UnityEngine::AndroidJavaObject::Call(::System::IntPtr methodID, ::ArrayW<T> args) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "Call", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::IntPtr>(), ::i2c::type_of<::ArrayW<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, methodID, args);
 }
 inline void UnityEngine::AndroidJavaObject::Call(::StringW methodName, /* [ParamArray] */ ::ArrayW<::System::Object*> args) {
@@ -533,14 +533,14 @@ template <typename T> inline void UnityEngine::AndroidJavaObject::CallStatic(::S
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "CallStatic", { ::i2c::class_of<T>() }, { ::i2c::type_of<::StringW>(), ::i2c::type_of<::ArrayW<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, methodName, args);
 }
 template <typename T> inline void UnityEngine::AndroidJavaObject::CallStatic(::System::IntPtr methodID, ::ArrayW<T> args) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "CallStatic", { ::i2c::class_of<T>() }, { ::i2c::type_of<::System::IntPtr>(), ::i2c::type_of<::ArrayW<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, methodID, args);
 }
 inline void UnityEngine::AndroidJavaObject::CallStatic(::StringW methodName, /* [ParamArray] */ ::ArrayW<::System::Object*> args) {
@@ -557,53 +557,53 @@ inline void UnityEngine::AndroidJavaObject::CallStatic(::System::IntPtr methodID
 template <typename FieldType> inline FieldType UnityEngine::AndroidJavaObject::Get(::StringW fieldName) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "Get", { ::i2c::class_of<FieldType>() }, { ::i2c::type_of<::StringW>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() }));
   return ::cordl_internals::RunMethodRethrow<FieldType>(this, ___internal_method, fieldName);
 }
 template <typename FieldType> inline FieldType UnityEngine::AndroidJavaObject::Get(::System::IntPtr fieldID) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "Get", { ::i2c::class_of<FieldType>() }, { ::i2c::type_of<::System::IntPtr>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() }));
   return ::cordl_internals::RunMethodRethrow<FieldType>(this, ___internal_method, fieldID);
 }
 template <typename FieldType> inline void UnityEngine::AndroidJavaObject::Set(::StringW fieldName, FieldType val) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "Set", { ::i2c::class_of<FieldType>() }, { ::i2c::type_of<::StringW>(), ::i2c::type_of<FieldType>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, fieldName, val);
 }
 template <typename FieldType> inline void UnityEngine::AndroidJavaObject::Set(::System::IntPtr fieldID, FieldType val) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "Set", { ::i2c::class_of<FieldType>() }, { ::i2c::type_of<::System::IntPtr>(), ::i2c::type_of<FieldType>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, fieldID, val);
 }
 template <typename FieldType> inline FieldType UnityEngine::AndroidJavaObject::GetStatic(::StringW fieldName) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "GetStatic", { ::i2c::class_of<FieldType>() }, { ::i2c::type_of<::StringW>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() }));
   return ::cordl_internals::RunMethodRethrow<FieldType>(this, ___internal_method, fieldName);
 }
 template <typename FieldType> inline FieldType UnityEngine::AndroidJavaObject::GetStatic(::System::IntPtr fieldID) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "GetStatic", { ::i2c::class_of<FieldType>() }, { ::i2c::type_of<::System::IntPtr>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() }));
   return ::cordl_internals::RunMethodRethrow<FieldType>(this, ___internal_method, fieldID);
 }
 template <typename FieldType> inline void UnityEngine::AndroidJavaObject::SetStatic(::StringW fieldName, FieldType val) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "SetStatic", { ::i2c::class_of<FieldType>() }, { ::i2c::type_of<::StringW>(), ::i2c::type_of<FieldType>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, fieldName, val);
 }
 template <typename FieldType> inline void UnityEngine::AndroidJavaObject::SetStatic(::System::IntPtr fieldID, FieldType val) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(),
                                                            { "SetStatic", { ::i2c::class_of<FieldType>() }, { ::i2c::type_of<::System::IntPtr>(), ::i2c::type_of<FieldType>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, fieldID, val);
 }
 inline ::System::IntPtr UnityEngine::AndroidJavaObject::GetRawObject() {
@@ -622,56 +622,56 @@ template <typename ReturnType, typename T> inline ReturnType UnityEngine::Androi
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(),
                                                            { "Call", { ::i2c::class_of<ReturnType>(), ::i2c::class_of<T>() }, { ::i2c::type_of<::StringW>(), ::i2c::type_of<::ArrayW<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>(), ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>(), ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<ReturnType>(this, ___internal_method, methodName, args);
 }
 template <typename ReturnType, typename T> inline ReturnType UnityEngine::AndroidJavaObject::Call(::System::IntPtr methodID, ::ArrayW<T> args) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(),
                                               { "Call", { ::i2c::class_of<ReturnType>(), ::i2c::class_of<T>() }, { ::i2c::type_of<::System::IntPtr>(), ::i2c::type_of<::ArrayW<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>(), ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>(), ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<ReturnType>(this, ___internal_method, methodID, args);
 }
 template <typename ReturnType> inline ReturnType UnityEngine::AndroidJavaObject::Call(::StringW methodName, /* [ParamArray] */ ::ArrayW<::System::Object*> args) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(),
                                                            { "Call", { ::i2c::class_of<ReturnType>() }, { ::i2c::type_of<::StringW>(), ::i2c::type_of<::ArrayW<::System::Object*>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>() }));
   return ::cordl_internals::RunMethodRethrow<ReturnType>(this, ___internal_method, methodName, args);
 }
 template <typename ReturnType> inline ReturnType UnityEngine::AndroidJavaObject::Call(::System::IntPtr methodID, /* [ParamArray] */ ::ArrayW<::System::Object*> args) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(),
                                                            { "Call", { ::i2c::class_of<ReturnType>() }, { ::i2c::type_of<::System::IntPtr>(), ::i2c::type_of<::ArrayW<::System::Object*>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>() }));
   return ::cordl_internals::RunMethodRethrow<ReturnType>(this, ___internal_method, methodID, args);
 }
 template <typename ReturnType, typename T> inline ReturnType UnityEngine::AndroidJavaObject::CallStatic(::StringW methodName, ::ArrayW<T> args) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(),
                                                            { "CallStatic", { ::i2c::class_of<ReturnType>(), ::i2c::class_of<T>() }, { ::i2c::type_of<::StringW>(), ::i2c::type_of<::ArrayW<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>(), ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>(), ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<ReturnType>(this, ___internal_method, methodName, args);
 }
 template <typename ReturnType, typename T> inline ReturnType UnityEngine::AndroidJavaObject::CallStatic(::System::IntPtr methodID, ::ArrayW<T> args) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(),
                                               { "CallStatic", { ::i2c::class_of<ReturnType>(), ::i2c::class_of<T>() }, { ::i2c::type_of<::System::IntPtr>(), ::i2c::type_of<::ArrayW<T>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>(), ::i2c::class_of<T>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>(), ::i2c::class_of<T>() }));
   return ::cordl_internals::RunMethodRethrow<ReturnType>(this, ___internal_method, methodID, args);
 }
 template <typename ReturnType> inline ReturnType UnityEngine::AndroidJavaObject::CallStatic(::StringW methodName, /* [ParamArray] */ ::ArrayW<::System::Object*> args) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(),
                                                            { "CallStatic", { ::i2c::class_of<ReturnType>() }, { ::i2c::type_of<::StringW>(), ::i2c::type_of<::ArrayW<::System::Object*>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>() }));
   return ::cordl_internals::RunMethodRethrow<ReturnType>(this, ___internal_method, methodName, args);
 }
 template <typename ReturnType> inline ReturnType UnityEngine::AndroidJavaObject::CallStatic(::System::IntPtr methodID, /* [ParamArray] */ ::ArrayW<::System::Object*> args) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(),
                                               { "CallStatic", { ::i2c::class_of<ReturnType>() }, { ::i2c::type_of<::System::IntPtr>(), ::i2c::type_of<::ArrayW<::System::Object*>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>() }));
   return ::cordl_internals::RunMethodRethrow<ReturnType>(this, ___internal_method, methodID, args);
 }
 inline void UnityEngine::AndroidJavaObject::DebugPrint(::StringW msg) {
@@ -724,40 +724,40 @@ template <typename ReturnType> inline ReturnType UnityEngine::AndroidJavaObject:
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(),
                                                            { "_Call", { ::i2c::class_of<ReturnType>() }, { ::i2c::type_of<::StringW>(), ::i2c::type_of<::ArrayW<::System::Object*>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>() }));
   return ::cordl_internals::RunMethodRethrow<ReturnType>(this, ___internal_method, methodName, args);
 }
 template <typename ReturnType> inline ReturnType UnityEngine::AndroidJavaObject::_Call(::System::IntPtr methodID, /* [ParamArray] */ ::ArrayW<::System::Object*> args) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(),
                                                            { "_Call", { ::i2c::class_of<ReturnType>() }, { ::i2c::type_of<::System::IntPtr>(), ::i2c::type_of<::ArrayW<::System::Object*>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>() }));
   return ::cordl_internals::RunMethodRethrow<ReturnType>(this, ___internal_method, methodID, args);
 }
 template <typename FieldType> inline FieldType UnityEngine::AndroidJavaObject::_Get(::StringW fieldName) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "_Get", { ::i2c::class_of<FieldType>() }, { ::i2c::type_of<::StringW>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() }));
   return ::cordl_internals::RunMethodRethrow<FieldType>(this, ___internal_method, fieldName);
 }
 template <typename FieldType> inline FieldType UnityEngine::AndroidJavaObject::_Get(::System::IntPtr fieldID) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "_Get", { ::i2c::class_of<FieldType>() }, { ::i2c::type_of<::System::IntPtr>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() }));
   return ::cordl_internals::RunMethodRethrow<FieldType>(this, ___internal_method, fieldID);
 }
 template <typename FieldType> inline void UnityEngine::AndroidJavaObject::_Set(::StringW fieldName, FieldType val) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "_Set", { ::i2c::class_of<FieldType>() }, { ::i2c::type_of<::StringW>(), ::i2c::type_of<FieldType>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, fieldName, val);
 }
 template <typename FieldType> inline void UnityEngine::AndroidJavaObject::_Set(::System::IntPtr fieldID, FieldType val) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "_Set", { ::i2c::class_of<FieldType>() }, { ::i2c::type_of<::System::IntPtr>(), ::i2c::type_of<FieldType>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, fieldID, val);
 }
 inline void UnityEngine::AndroidJavaObject::_CallStatic(::StringW methodName, /* [ParamArray] */ ::ArrayW<::System::Object*> args) {
@@ -776,40 +776,40 @@ template <typename ReturnType> inline ReturnType UnityEngine::AndroidJavaObject:
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(),
                                                            { "_CallStatic", { ::i2c::class_of<ReturnType>() }, { ::i2c::type_of<::StringW>(), ::i2c::type_of<::ArrayW<::System::Object*>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>() }));
   return ::cordl_internals::RunMethodRethrow<ReturnType>(this, ___internal_method, methodName, args);
 }
 template <typename ReturnType> inline ReturnType UnityEngine::AndroidJavaObject::_CallStatic(::System::IntPtr methodID, /* [ParamArray] */ ::ArrayW<::System::Object*> args) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(),
                                               { "_CallStatic", { ::i2c::class_of<ReturnType>() }, { ::i2c::type_of<::System::IntPtr>(), ::i2c::type_of<::ArrayW<::System::Object*>>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>() }));
   return ::cordl_internals::RunMethodRethrow<ReturnType>(this, ___internal_method, methodID, args);
 }
 template <typename FieldType> inline FieldType UnityEngine::AndroidJavaObject::_GetStatic(::StringW fieldName) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "_GetStatic", { ::i2c::class_of<FieldType>() }, { ::i2c::type_of<::StringW>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() }));
   return ::cordl_internals::RunMethodRethrow<FieldType>(this, ___internal_method, fieldName);
 }
 template <typename FieldType> inline FieldType UnityEngine::AndroidJavaObject::_GetStatic(::System::IntPtr fieldID) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "_GetStatic", { ::i2c::class_of<FieldType>() }, { ::i2c::type_of<::System::IntPtr>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() }));
   return ::cordl_internals::RunMethodRethrow<FieldType>(this, ___internal_method, fieldID);
 }
 template <typename FieldType> inline void UnityEngine::AndroidJavaObject::_SetStatic(::StringW fieldName, FieldType val) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "_SetStatic", { ::i2c::class_of<FieldType>() }, { ::i2c::type_of<::StringW>(), ::i2c::type_of<FieldType>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, fieldName, val);
 }
 template <typename FieldType> inline void UnityEngine::AndroidJavaObject::_SetStatic(::System::IntPtr fieldID, FieldType val) {
   static auto* ___internal_method_base =
       THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(),
                                                            { "_SetStatic", { ::i2c::class_of<FieldType>() }, { ::i2c::type_of<::System::IntPtr>(), ::i2c::type_of<FieldType>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<FieldType>() }));
   return ::cordl_internals::RunMethodRethrow<void>(this, ___internal_method, fieldID, val);
 }
 inline ::UnityEngine::AndroidJavaObject* UnityEngine::AndroidJavaObject::AndroidJavaObjectDeleteLocalRef(::System::IntPtr jobject) {
@@ -826,13 +826,13 @@ template <typename ReturnType> inline ReturnType UnityEngine::AndroidJavaObject:
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{},
       (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "FromJavaArrayDeleteLocalRef", { ::i2c::class_of<ReturnType>() }, { ::i2c::type_of<::System::IntPtr>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>() }));
   return ::cordl_internals::RunMethodRethrow<ReturnType>(nullptr, ___internal_method, jobject);
 }
 template <typename ReturnType> inline ReturnType UnityEngine::AndroidJavaObject::FromJavaArray(::System::IntPtr jobject) {
   static auto* ___internal_method_base = THROW_UNLESS(
       ::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::AndroidJavaObject*>(), { "FromJavaArray", { ::i2c::class_of<ReturnType>() }, { ::i2c::type_of<::System::IntPtr>() } })));
-  static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>() })));
+  static auto* ___internal_method = ::cordl_internals::unwrap_result(::i2c::make_generic(___internal_method_base, { ::i2c::class_of<ReturnType>() }));
   return ::cordl_internals::RunMethodRethrow<ReturnType>(nullptr, ___internal_method, jobject);
 }
 inline ::System::IntPtr UnityEngine::AndroidJavaObject::_GetRawObject() {

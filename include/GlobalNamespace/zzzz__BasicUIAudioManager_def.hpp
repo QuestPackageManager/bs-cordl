@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/BasicUIAudioManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__Signal_def.hpp"
 #include "UnityEngine/zzzz__AudioClip_def.hpp"
 #include "UnityEngine/zzzz__AudioSource_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(BasicUIAudioManager)
@@ -53,18 +53,18 @@ public:
   __declspec(property(get = __cordl_internal_get__randomSoundPicker,
                       put = __cordl_internal_set__randomSoundPicker)) ::GlobalNamespace::RandomObjectPicker_1<::UnityW<::UnityEngine::AudioClip>>* _randomSoundPicker;
 
-  /// @brief Method HandleButtonClickEvent, addr 0x5e599f0, size 0x1c8, virtual false, abstract: false, final false
+  /// @brief Method HandleButtonClickEvent, addr 0x5e40c5c, size 0x1c8, virtual false, abstract: false, final false
   inline void HandleButtonClickEvent();
 
   static inline ::GlobalNamespace::BasicUIAudioManager* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5e598ec, size 0x104, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5e40b58, size 0x104, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5e597d0, size 0x11c, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5e40a3c, size 0x11c, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method Start, addr 0x5e59700, size 0xd0, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e4096c, size 0xd0, virtual false, abstract: false, final false
   inline void Start();
 
   constexpr ::ArrayW<::UnityW<::UnityEngine::AudioSource>> const& __cordl_internal_get__audioSources() const;
@@ -109,7 +109,7 @@ public:
 
   constexpr void __cordl_internal_set__randomSoundPicker(::GlobalNamespace::RandomObjectPicker_1<::UnityW<::UnityEngine::AudioClip>>* value);
 
-  /// @brief Method .ctor, addr 0x5e59bb8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e40e24, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

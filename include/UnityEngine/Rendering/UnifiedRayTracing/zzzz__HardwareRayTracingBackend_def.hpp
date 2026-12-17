@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/UnifiedRayTracing/HardwareRayTracingBackend.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(HardwareRayTracingBackend)
 namespace UnityEngine::Rendering::UnifiedRayTracing {
@@ -51,14 +51,14 @@ public:
   /// @brief Convert operator to "::UnityEngine::Rendering::UnifiedRayTracing::IRayTracingBackend"
   constexpr operator ::UnityEngine::Rendering::UnifiedRayTracing::IRayTracingBackend*() noexcept;
 
-  /// @brief Method CreateAccelerationStructure, addr 0x6e4a9a4, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method CreateAccelerationStructure, addr 0x6e31c1c, size 0x6c, virtual true, abstract: false, final true
   inline ::UnityEngine::Rendering::UnifiedRayTracing::IRayTracingAccelStruct* CreateAccelerationStructure(::UnityEngine::Rendering::UnifiedRayTracing::AccelerationStructureOptions* options,
                                                                                                           ::UnityEngine::Rendering::UnifiedRayTracing::ReferenceCounter* counter);
 
-  /// @brief Method CreateRayTracingShader, addr 0x6e4a90c, size 0x90, virtual true, abstract: false, final true
+  /// @brief Method CreateRayTracingShader, addr 0x6e31b84, size 0x90, virtual true, abstract: false, final true
   inline ::UnityEngine::Rendering::UnifiedRayTracing::IRayTracingShader* CreateRayTracingShader(::UnityEngine::Object* shader, ::StringW kernelName, ::UnityEngine::GraphicsBuffer* dispatchBuffer);
 
-  /// @brief Method GetRequiredTraceScratchBufferSizeInBytes, addr 0x6e4aa10, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method GetRequiredTraceScratchBufferSizeInBytes, addr 0x6e31c88, size 0x8, virtual true, abstract: false, final true
   inline uint64_t GetRequiredTraceScratchBufferSizeInBytes(uint32_t width, uint32_t height, uint32_t depth);
 
   static inline ::UnityEngine::Rendering::UnifiedRayTracing::HardwareRayTracingBackend* New_ctor(::UnityEngine::Rendering::UnifiedRayTracing::RayTracingResources* resources);
@@ -69,7 +69,7 @@ public:
 
   constexpr void __cordl_internal_set_m_Resources(::UnityEngine::Rendering::UnifiedRayTracing::RayTracingResources* value);
 
-  /// @brief Method .ctor, addr 0x6e4a904, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e31b7c, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::Rendering::UnifiedRayTracing::RayTracingResources* resources);
 
   /// @brief Convert to "::UnityEngine::Rendering::UnifiedRayTracing::IRayTracingBackend"
@@ -90,7 +90,7 @@ public:
   HardwareRayTracingBackend(HardwareRayTracingBackend const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20551 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20549 };
 
   /// @brief Field m_Resources, offset: 0x10, size: 0x8, def value: None
   ::UnityEngine::Rendering::UnifiedRayTracing::RayTracingResources* ___m_Resources;

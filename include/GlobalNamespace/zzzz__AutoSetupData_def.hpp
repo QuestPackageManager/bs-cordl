@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/AutoSetupData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -57,7 +57,7 @@ public:
 
   constexpr void __cordl_internal_set_selectBasedOnSuggestions(bool value);
 
-  /// @brief Method .ctor, addr 0x5d93870, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d7aeac, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -75,7 +75,7 @@ public:
   AutoSetupData(AutoSetupData const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7010 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7008 };
 
   /// @brief Field selectBasedOnSuggestions, offset: 0x10, size: 0x1, def value: None
   bool ___selectBasedOnSuggestions;

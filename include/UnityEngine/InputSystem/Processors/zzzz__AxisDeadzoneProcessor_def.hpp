@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Processors/AxisDeadzoneProcessor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/zzzz__InputProcessor_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(AxisDeadzoneProcessor)
 namespace UnityEngine::InputSystem {
@@ -36,10 +36,10 @@ public:
 
   static inline ::UnityEngine::InputSystem::Processors::AxisDeadzoneProcessor* New_ctor();
 
-  /// @brief Method Process, addr 0x6a27e94, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method Process, addr 0x6a0f10c, size 0x70, virtual true, abstract: false, final false
   inline float_t Process(float_t value, ::UnityEngine::InputSystem::InputControl* control);
 
-  /// @brief Method ToString, addr 0x6a27f04, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6a0f17c, size 0xbc, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr float_t const& __cordl_internal_get_max() const;
@@ -54,13 +54,13 @@ public:
 
   constexpr void __cordl_internal_set_min(float_t value);
 
-  /// @brief Method .ctor, addr 0x6a27fc0, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a0f238, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_maxOrDefault, addr 0x6a27e20, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method get_maxOrDefault, addr 0x6a0f098, size 0x74, virtual false, abstract: false, final false
   inline float_t get_maxOrDefault();
 
-  /// @brief Method get_minOrDefault, addr 0x6a27dac, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method get_minOrDefault, addr 0x6a0f024, size 0x74, virtual false, abstract: false, final false
   inline float_t get_minOrDefault();
 
 protected:
@@ -78,7 +78,7 @@ public:
   AxisDeadzoneProcessor(AxisDeadzoneProcessor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11046 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11044 };
 
   /// @brief Field min, offset: 0x10, size: 0x4, def value: None
   float_t ___min;

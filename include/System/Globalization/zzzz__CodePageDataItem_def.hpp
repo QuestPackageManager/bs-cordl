@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Globalization/CodePageDataItem.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(CodePageDataItem)
 // Forward declare root types
@@ -39,7 +39,7 @@ public:
   /// @brief Field sep, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_sep, put = setStaticF_sep)) ::ArrayW<char16_t> sep;
 
-  /// @brief Method CreateString, addr 0x6027e24, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method CreateString, addr 0x600f090, size 0xc4, virtual false, abstract: false, final false
   static inline ::StringW CreateString(::StringW pStrings, uint32_t index);
 
   static inline ::System::Globalization::CodePageDataItem* New_ctor(int32_t dataIndex);
@@ -68,12 +68,12 @@ public:
 
   constexpr void __cordl_internal_set_m_webName(::StringW value);
 
-  /// @brief Method .ctor, addr 0x6027d88, size 0x9c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x600eff4, size 0x9c, virtual false, abstract: false, final false
   inline void _ctor(int32_t dataIndex);
 
   static inline ::ArrayW<char16_t> getStaticF_sep();
 
-  /// @brief Method get_WebName, addr 0x6027ee8, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method get_WebName, addr 0x600f154, size 0xc4, virtual false, abstract: false, final false
   inline ::StringW get_WebName();
 
   static inline void setStaticF_sep(::ArrayW<char16_t> value);

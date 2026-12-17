@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/AudioPlayerBase.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
@@ -36,7 +36,7 @@ public:
   /// @brief Method UnPauseCurrentChannel, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
   inline void UnPauseCurrentChannel();
 
-  /// @brief Method .ctor, addr 0x5d040a0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5cebcc0, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// @brief Method get_activeAudioClip, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false

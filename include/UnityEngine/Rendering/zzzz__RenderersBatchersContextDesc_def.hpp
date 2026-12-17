@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/RenderersBatchersContextDesc.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/Rendering/zzzz__InstanceNumInfo_def.hpp"
@@ -21,7 +21,7 @@ namespace UnityEngine::Rendering {
 struct CORDL_TYPE RenderersBatchersContextDesc {
 public:
   // Declarations
-  /// @brief Method NewDefault, addr 0x6cab730, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method NewDefault, addr 0x6c929a8, size 0x1c, virtual false, abstract: false, final false
   static inline ::UnityEngine::Rendering::RenderersBatchersContextDesc NewDefault();
 
   // Ctor Parameters []
@@ -36,7 +36,7 @@ public:
                                          float_t smallMeshScreenPercentage, bool enableCullerDebugStats) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18365 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18363 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x14 };

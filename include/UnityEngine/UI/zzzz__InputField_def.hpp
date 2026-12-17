@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UI/InputField.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__MulticastDelegate_def.hpp"
@@ -10,8 +10,8 @@ CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Color_def.hpp"
 #include "UnityEngine/zzzz__TouchScreenKeyboardType_def.hpp"
 #include "UnityEngine/zzzz__UIVertex_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -293,7 +293,7 @@ public:
   static ::UnityEngine::UI::InputField_ContentType const Standard;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17976 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17974 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -352,7 +352,7 @@ public:
   static ::UnityEngine::UI::InputField_InputType const Standard;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17977 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17975 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -423,7 +423,7 @@ public:
   static ::UnityEngine::UI::InputField_CharacterValidation const None;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17978 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17976 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -482,7 +482,7 @@ public:
   static ::UnityEngine::UI::InputField_LineType const SingleLine;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17979 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17977 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -505,18 +505,18 @@ namespace UnityEngine::UI {
 class CORDL_TYPE InputField_OnValidateInput : public ::System::MulticastDelegate {
 public:
   // Declarations
-  /// @brief Method BeginInvoke, addr 0x72cdc48, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method BeginInvoke, addr 0x72b4ecc, size 0x7c, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginInvoke(::StringW text, int32_t charIndex, char16_t addedChar, ::System::AsyncCallback* callback, ::System::Object* object);
 
-  /// @brief Method EndInvoke, addr 0x72cdcc4, size 0x24, virtual true, abstract: false, final false
+  /// @brief Method EndInvoke, addr 0x72b4f48, size 0x24, virtual true, abstract: false, final false
   inline char16_t EndInvoke(::System::IAsyncResult* result);
 
-  /// @brief Method Invoke, addr 0x72cdc34, size 0x14, virtual true, abstract: false, final false
+  /// @brief Method Invoke, addr 0x72b4eb8, size 0x14, virtual true, abstract: false, final false
   inline char16_t Invoke(::StringW text, int32_t charIndex, char16_t addedChar);
 
   static inline ::UnityEngine::UI::InputField_OnValidateInput* New_ctor(::System::Object* object, ::System::IntPtr method);
 
-  /// @brief Method .ctor, addr 0x72c47ec, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72aba70, size 0x80, virtual false, abstract: false, final false
   inline void _ctor(::System::Object* object, ::System::IntPtr method);
 
 protected:
@@ -534,7 +534,7 @@ public:
   InputField_OnValidateInput(InputField_OnValidateInput const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17980 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17978 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -551,7 +551,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UI::InputField_SubmitEvent* New_ctor();
 
-  /// @brief Method .ctor, addr 0x72c4070, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72ab2f4, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -569,7 +569,7 @@ public:
   InputField_SubmitEvent(InputField_SubmitEvent const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17981 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17979 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -586,7 +586,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UI::InputField_EndEditEvent* New_ctor();
 
-  /// @brief Method .ctor, addr 0x72c40bc, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72ab340, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -604,7 +604,7 @@ public:
   InputField_EndEditEvent(InputField_EndEditEvent const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17982 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17980 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -621,7 +621,7 @@ public:
   // Declarations
   static inline ::UnityEngine::UI::InputField_OnChangeEvent* New_ctor();
 
-  /// @brief Method .ctor, addr 0x72c4108, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72ab38c, size 0x4c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -639,7 +639,7 @@ public:
   InputField_OnChangeEvent(InputField_OnChangeEvent const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17983 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17981 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -686,7 +686,7 @@ public:
   static ::UnityEngine::UI::InputField_EditState const Finish;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17984 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17982 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -732,26 +732,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x72cdcec, size 0x11c, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x72b4f70, size 0x11c, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::UnityEngine::UI::InputField__CaretBlink_d__172* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x72cde08, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x72b508c, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x72cde10, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x72b5094, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x72cde48, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x72b50cc, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x72cdce8, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x72b4f6c, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -773,7 +773,7 @@ public:
   constexpr void __cordl_internal_set___4__this(::UnityW<::UnityEngine::UI::InputField> value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x72c6740, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72ad9c4, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -800,7 +800,7 @@ public:
   InputField__CaretBlink_d__172(InputField__CaretBlink_d__172 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17985 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17983 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -856,26 +856,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x72cde54, size 0x2e4, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x72b50d8, size 0x2e4, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::UnityEngine::UI::InputField__MouseDragOutsideRect_d__196* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x72ce138, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x72b53bc, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x72ce140, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x72b53c4, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x72ce178, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x72b53fc, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x72cde50, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x72b50d4, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -903,7 +903,7 @@ public:
   constexpr void __cordl_internal_set_eventData(::UnityEngine::EventSystems::PointerEventData* value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x72c9184, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72b0408, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -930,7 +930,7 @@ public:
   InputField__MouseDragOutsideRect_d__196(InputField__MouseDragOutsideRect_d__196 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17986 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17984 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -1258,279 +1258,279 @@ public:
   /// @brief Convert operator to "::UnityEngine::UI::ILayoutElement"
   constexpr operator ::UnityEngine::UI::ILayoutElement*() noexcept;
 
-  /// @brief Method ActivateInputField, addr 0x72cd668, size 0x120, virtual false, abstract: false, final false
+  /// @brief Method ActivateInputField, addr 0x72b48ec, size 0x120, virtual false, abstract: false, final false
   inline void ActivateInputField();
 
-  /// @brief Method ActivateInputFieldInternal, addr 0x72c74e8, size 0x360, virtual false, abstract: false, final false
+  /// @brief Method ActivateInputFieldInternal, addr 0x72ae76c, size 0x360, virtual false, abstract: false, final false
   inline void ActivateInputFieldInternal();
 
-  /// @brief Method Append, addr 0x72cae54, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method Append, addr 0x72b20d8, size 0xc4, virtual true, abstract: false, final false
   inline void Append(::StringW input);
 
-  /// @brief Method Append, addr 0x72caf18, size 0x254, virtual true, abstract: false, final false
+  /// @brief Method Append, addr 0x72b219c, size 0x254, virtual true, abstract: false, final false
   inline void Append(char16_t input);
 
-  /// @brief Method AssignPositioningIfNeeded, addr 0x72c7848, size 0x504, virtual false, abstract: false, final false
+  /// @brief Method AssignPositioningIfNeeded, addr 0x72aeacc, size 0x504, virtual false, abstract: false, final false
   inline void AssignPositioningIfNeeded();
 
-  /// @brief Method Awake, addr 0x72c5e88, size 0xc0, virtual true, abstract: false, final false
+  /// @brief Method Awake, addr 0x72ad10c, size 0xc0, virtual true, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method Backspace, addr 0x72c97e4, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method Backspace, addr 0x72b0a68, size 0x108, virtual false, abstract: false, final false
   inline void Backspace();
 
-  /// @brief Method CalculateLayoutInputHorizontal, addr 0x72cd8ac, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method CalculateLayoutInputHorizontal, addr 0x72b4b30, size 0x4, virtual true, abstract: false, final false
   inline void CalculateLayoutInputHorizontal();
 
-  /// @brief Method CalculateLayoutInputVertical, addr 0x72cd8b0, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method CalculateLayoutInputVertical, addr 0x72b4b34, size 0x4, virtual true, abstract: false, final false
   inline void CalculateLayoutInputVertical();
 
   /// [IteratorStateMachine(typeof(UnityEngine.UI.InputField::<CaretBlink>d__172))]
-  /// @brief Method CaretBlink, addr 0x72c66ec, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method CaretBlink, addr 0x72ad970, size 0x54, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* CaretBlink();
 
-  /// @brief Method ClampPos, addr 0x72c5c30, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method ClampPos, addr 0x72aceb4, size 0x34, virtual false, abstract: false, final false
   inline void ClampPos(::by_ref<int32_t> pos);
 
-  /// @brief Method CreateCursorVerts, addr 0x72cd51c, size 0x14c, virtual false, abstract: false, final false
+  /// @brief Method CreateCursorVerts, addr 0x72b47a0, size 0x14c, virtual false, abstract: false, final false
   inline void CreateCursorVerts();
 
-  /// @brief Method DeactivateInputField, addr 0x72c6508, size 0x188, virtual false, abstract: false, final false
+  /// @brief Method DeactivateInputField, addr 0x72ad78c, size 0x188, virtual false, abstract: false, final false
   inline void DeactivateInputField();
 
-  /// @brief Method Delete, addr 0x72c9a38, size 0x1b0, virtual false, abstract: false, final false
+  /// @brief Method Delete, addr 0x72b0cbc, size 0x1b0, virtual false, abstract: false, final false
   inline void Delete();
 
-  /// @brief Method DetermineCharacterLine, addr 0x72ca204, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method DetermineCharacterLine, addr 0x72b1488, size 0x124, virtual false, abstract: false, final false
   inline int32_t DetermineCharacterLine(int32_t charPos, ::UnityEngine::TextGenerator* generator);
 
-  /// @brief Method DoStateTransition, addr 0x72cd880, size 0x2c, virtual true, abstract: false, final false
+  /// @brief Method DoStateTransition, addr 0x72b4b04, size 0x2c, virtual true, abstract: false, final false
   inline void DoStateTransition(::UnityEngine::UI::Selectable_SelectionState state, bool instant);
 
-  /// @brief Method EnforceContentType, addr 0x72c5780, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method EnforceContentType, addr 0x72aca04, size 0x108, virtual false, abstract: false, final false
   inline void EnforceContentType();
 
-  /// @brief Method EnforceTextHOverflow, addr 0x72c4154, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method EnforceTextHOverflow, addr 0x72ab3d8, size 0xa8, virtual false, abstract: false, final false
   inline void EnforceTextHOverflow();
 
-  /// @brief Method FindtNextWordBegin, addr 0x72ca09c, size 0xc4, virtual false, abstract: false, final false
+  /// @brief Method FindtNextWordBegin, addr 0x72b1320, size 0xc4, virtual false, abstract: false, final false
   inline int32_t FindtNextWordBegin();
 
-  /// @brief Method FindtPrevWordBegin, addr 0x72ca160, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method FindtPrevWordBegin, addr 0x72b13e4, size 0xa4, virtual false, abstract: false, final false
   inline int32_t FindtPrevWordBegin();
 
-  /// @brief Method ForceLabelUpdate, addr 0x72cbef0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method ForceLabelUpdate, addr 0x72b3174, size 0x4, virtual false, abstract: false, final false
   inline void ForceLabelUpdate();
 
-  /// @brief Method ForwardSpace, addr 0x72c98ec, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method ForwardSpace, addr 0x72b0b70, size 0xa4, virtual false, abstract: false, final false
   inline void ForwardSpace();
 
-  /// @brief Method GenerateCaret, addr 0x72cc56c, size 0x7e0, virtual false, abstract: false, final false
+  /// @brief Method GenerateCaret, addr 0x72b37f0, size 0x7e0, virtual false, abstract: false, final false
   inline void GenerateCaret(::UnityEngine::UI::VertexHelper* vbo, ::UnityEngine::Vector2 roundingOffset);
 
-  /// @brief Method GenerateHighlight, addr 0x72ccd4c, size 0x7d0, virtual false, abstract: false, final false
+  /// @brief Method GenerateHighlight, addr 0x72b3fd0, size 0x7d0, virtual false, abstract: false, final false
   inline void GenerateHighlight(::UnityEngine::UI::VertexHelper* vbo, ::UnityEngine::Vector2 roundingOffset);
 
-  /// @brief Method GetCharacterIndexFromPosition, addr 0x72c89d8, size 0x2ac, virtual false, abstract: false, final false
+  /// @brief Method GetCharacterIndexFromPosition, addr 0x72afc5c, size 0x2ac, virtual false, abstract: false, final false
   inline int32_t GetCharacterIndexFromPosition(::UnityEngine::Vector2 pos);
 
-  /// @brief Method GetInternalSelection, addr 0x72c6c08, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method GetInternalSelection, addr 0x72ade8c, size 0xa8, virtual false, abstract: false, final false
   inline ::UnityEngine::RangeInt GetInternalSelection();
 
-  /// @brief Method GetLineEndPosition, addr 0x72c8c84, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method GetLineEndPosition, addr 0x72aff08, size 0x18c, virtual false, abstract: false, final false
   static inline int32_t GetLineEndPosition(::UnityEngine::TextGenerator* gen, int32_t line);
 
-  /// @brief Method GetLineStartPosition, addr 0x72cbd70, size 0x180, virtual false, abstract: false, final false
+  /// @brief Method GetLineStartPosition, addr 0x72b2ff4, size 0x180, virtual false, abstract: false, final false
   static inline int32_t GetLineStartPosition(::UnityEngine::TextGenerator* gen, int32_t line);
 
-  /// @brief Method GetSelectedString, addr 0x72c9990, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method GetSelectedString, addr 0x72b0c14, size 0xa8, virtual false, abstract: false, final false
   inline ::StringW GetSelectedString();
 
-  /// @brief Method GetUnclampedCharacterLineFromPosition, addr 0x72c879c, size 0x23c, virtual false, abstract: false, final false
+  /// @brief Method GetUnclampedCharacterLineFromPosition, addr 0x72afa20, size 0x23c, virtual false, abstract: false, final false
   inline int32_t GetUnclampedCharacterLineFromPosition(::UnityEngine::Vector2 pos, ::UnityEngine::TextGenerator* generator);
 
-  /// @brief Method GraphicUpdateComplete, addr 0x72cc338, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method GraphicUpdateComplete, addr 0x72b35bc, size 0x4, virtual true, abstract: false, final false
   inline void GraphicUpdateComplete();
 
-  /// @brief Method InPlaceEditing, addr 0x72c6b54, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method InPlaceEditing, addr 0x72addd8, size 0x30, virtual false, abstract: false, final false
   inline bool InPlaceEditing();
 
-  /// @brief Method InPlaceEditingChanged, addr 0x72c6b84, size 0x84, virtual false, abstract: false, final false
+  /// @brief Method InPlaceEditingChanged, addr 0x72ade08, size 0x84, virtual false, abstract: false, final false
   inline bool InPlaceEditingChanged();
 
-  /// @brief Method Insert, addr 0x72caccc, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method Insert, addr 0x72b1f50, size 0x100, virtual false, abstract: false, final false
   inline void Insert(char16_t c);
 
-  /// @brief Method IsSelectionVisible, addr 0x72cbd04, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method IsSelectionVisible, addr 0x72b2f88, size 0x6c, virtual false, abstract: false, final false
   inline bool IsSelectionVisible();
 
-  /// @brief Method IsValidChar, addr 0x72c9ea8, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method IsValidChar, addr 0x72b112c, size 0x6c, virtual false, abstract: false, final false
   inline bool IsValidChar(char16_t c);
 
-  /// @brief Method KeyPressed, addr 0x72c93c4, size 0x420, virtual false, abstract: false, final false
+  /// @brief Method KeyPressed, addr 0x72b0648, size 0x420, virtual false, abstract: false, final false
   inline ::UnityEngine::UI::InputField_EditState KeyPressed(::UnityEngine::Event* evt);
 
-  /// @brief Method LateUpdate, addr 0x72c6ec0, size 0x628, virtual true, abstract: false, final false
+  /// @brief Method LateUpdate, addr 0x72ae144, size 0x628, virtual true, abstract: false, final false
   inline void LateUpdate();
 
-  /// @brief Method LayoutComplete, addr 0x72cc334, size 0x4, virtual true, abstract: false, final false
+  /// @brief Method LayoutComplete, addr 0x72b35b8, size 0x4, virtual true, abstract: false, final false
   inline void LayoutComplete();
 
-  /// @brief Method LineDownCharacterPosition, addr 0x72ca704, size 0x310, virtual false, abstract: false, final false
+  /// @brief Method LineDownCharacterPosition, addr 0x72b1988, size 0x310, virtual false, abstract: false, final false
   inline int32_t LineDownCharacterPosition(int32_t originalPos, bool goToLastChar);
 
-  /// @brief Method LineUpCharacterPosition, addr 0x72ca328, size 0x3dc, virtual false, abstract: false, final false
+  /// @brief Method LineUpCharacterPosition, addr 0x72b15ac, size 0x3dc, virtual false, abstract: false, final false
   inline int32_t LineUpCharacterPosition(int32_t originalPos, bool goToFirstChar);
 
-  /// @brief Method MarkGeometryAsDirty, addr 0x72c4e9c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method MarkGeometryAsDirty, addr 0x72ac120, size 0x5c, virtual false, abstract: false, final false
   inline void MarkGeometryAsDirty();
 
-  /// @brief Method MayDrag, addr 0x72c8e10, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method MayDrag, addr 0x72b0094, size 0xe4, virtual false, abstract: false, final false
   inline bool MayDrag(::UnityEngine::EventSystems::PointerEventData* eventData);
 
   /// [IteratorStateMachine(typeof(UnityEngine.UI.InputField::<MouseDragOutsideRect>d__196))]
-  /// @brief Method MouseDragOutsideRect, addr 0x72c9124, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method MouseDragOutsideRect, addr 0x72b03a8, size 0x60, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* MouseDragOutsideRect(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method MoveDown, addr 0x72c9ea0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method MoveDown, addr 0x72b1124, size 0x8, virtual false, abstract: false, final false
   inline void MoveDown(bool shift);
 
-  /// @brief Method MoveDown, addr 0x72caa14, size 0x150, virtual false, abstract: false, final false
+  /// @brief Method MoveDown, addr 0x72b1c98, size 0x150, virtual false, abstract: false, final false
   inline void MoveDown(bool shift, bool goToLastChar);
 
-  /// @brief Method MoveLeft, addr 0x72c9c30, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method MoveLeft, addr 0x72b0eb4, size 0x134, virtual false, abstract: false, final false
   inline void MoveLeft(bool shift, bool ctrl);
 
-  /// @brief Method MoveRight, addr 0x72c9d64, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method MoveRight, addr 0x72b0fe8, size 0x134, virtual false, abstract: false, final false
   inline void MoveRight(bool shift, bool ctrl);
 
-  /// @brief Method MoveTextEnd, addr 0x72c68f0, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method MoveTextEnd, addr 0x72adb74, size 0x60, virtual false, abstract: false, final false
   inline void MoveTextEnd(bool shift);
 
-  /// @brief Method MoveTextStart, addr 0x72c6950, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method MoveTextStart, addr 0x72adbd4, size 0x7c, virtual false, abstract: false, final false
   inline void MoveTextStart(bool shift);
 
-  /// @brief Method MoveUp, addr 0x72c9e98, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method MoveUp, addr 0x72b111c, size 0x8, virtual false, abstract: false, final false
   inline void MoveUp(bool shift);
 
-  /// @brief Method MoveUp, addr 0x72cab64, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method MoveUp, addr 0x72b1de8, size 0x168, virtual false, abstract: false, final false
   inline void MoveUp(bool shift, bool goToFirstChar);
 
   static inline ::UnityEngine::UI::InputField* New_ctor();
 
-  /// @brief Method OnBeginDrag, addr 0x72c8ef4, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method OnBeginDrag, addr 0x72b0178, size 0x20, virtual true, abstract: false, final false
   inline void OnBeginDrag(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method OnDeselect, addr 0x72cd7e4, size 0x54, virtual true, abstract: false, final false
+  /// @brief Method OnDeselect, addr 0x72b4a68, size 0x54, virtual true, abstract: false, final false
   inline void OnDeselect(::UnityEngine::EventSystems::BaseEventData* eventData);
 
-  /// @brief Method OnDestroy, addr 0x72c6690, size 0x5c, virtual true, abstract: false, final false
+  /// @brief Method OnDestroy, addr 0x72ad914, size 0x5c, virtual true, abstract: false, final false
   inline void OnDestroy();
 
-  /// @brief Method OnDisable, addr 0x72c623c, size 0x2cc, virtual true, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x72ad4c0, size 0x2cc, virtual true, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnDrag, addr 0x72c8f14, size 0x210, virtual true, abstract: false, final false
+  /// @brief Method OnDrag, addr 0x72b0198, size 0x210, virtual true, abstract: false, final false
   inline void OnDrag(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method OnEnable, addr 0x72c5f48, size 0x2f4, virtual true, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x72ad1cc, size 0x2f4, virtual true, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnEndDrag, addr 0x72c918c, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method OnEndDrag, addr 0x72b0410, size 0x1c, virtual true, abstract: false, final false
   inline void OnEndDrag(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method OnFillVBO, addr 0x72cc33c, size 0x230, virtual false, abstract: false, final false
+  /// @brief Method OnFillVBO, addr 0x72b35c0, size 0x230, virtual false, abstract: false, final false
   inline void OnFillVBO(::UnityEngine::Mesh* vbo);
 
-  /// @brief Method OnFocus, addr 0x72c68b4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnFocus, addr 0x72adb38, size 0x4, virtual false, abstract: false, final false
   inline void OnFocus();
 
-  /// @brief Method OnPointerClick, addr 0x72cd7c8, size 0x1c, virtual true, abstract: false, final false
+  /// @brief Method OnPointerClick, addr 0x72b4a4c, size 0x1c, virtual true, abstract: false, final false
   inline void OnPointerClick(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method OnPointerDown, addr 0x72c91a8, size 0x21c, virtual true, abstract: false, final false
+  /// @brief Method OnPointerDown, addr 0x72b042c, size 0x21c, virtual true, abstract: false, final false
   inline void OnPointerDown(::UnityEngine::EventSystems::PointerEventData* eventData);
 
-  /// @brief Method OnSelect, addr 0x72cd788, size 0x40, virtual true, abstract: false, final false
+  /// @brief Method OnSelect, addr 0x72b4a0c, size 0x40, virtual true, abstract: false, final false
   inline void OnSelect(::UnityEngine::EventSystems::BaseEventData* eventData);
 
-  /// @brief Method OnSubmit, addr 0x72cd838, size 0x48, virtual true, abstract: false, final false
+  /// @brief Method OnSubmit, addr 0x72b4abc, size 0x48, virtual true, abstract: false, final false
   inline void OnSubmit(::UnityEngine::EventSystems::BaseEventData* eventData);
 
-  /// @brief Method OnUpdateSelected, addr 0x72c9f18, size 0x184, virtual true, abstract: false, final false
+  /// @brief Method OnUpdateSelected, addr 0x72b119c, size 0x184, virtual true, abstract: false, final false
   inline void OnUpdateSelected(::UnityEngine::EventSystems::BaseEventData* eventData);
 
-  /// @brief Method ProcessEvent, addr 0x72c9f14, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method ProcessEvent, addr 0x72b1198, size 0x4, virtual false, abstract: false, final false
   inline void ProcessEvent(::UnityEngine::Event* e);
 
-  /// @brief Method Rebuild, addr 0x72cbef4, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method Rebuild, addr 0x72b3178, size 0x10, virtual true, abstract: false, final false
   inline void Rebuild(::UnityEngine::UI::CanvasUpdate update);
 
   /// [Obsolete("This function is no longer used. Please use RectTransformUtility.ScreenPointToLocalPointInRectangle() instead.")]
-  /// @brief Method ScreenToLocal, addr 0x72c8428, size 0x374, virtual false, abstract: false, final false
+  /// @brief Method ScreenToLocal, addr 0x72af6ac, size 0x374, virtual false, abstract: false, final false
   inline ::UnityEngine::Vector2 ScreenToLocal(::UnityEngine::Vector2 screen);
 
-  /// @brief Method SelectAll, addr 0x72c68b8, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method SelectAll, addr 0x72adb3c, size 0x38, virtual false, abstract: false, final false
   inline void SelectAll();
 
-  /// @brief Method SendOnEndEdit, addr 0x72cadcc, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method SendOnEndEdit, addr 0x72b2050, size 0x88, virtual false, abstract: false, final false
   inline void SendOnEndEdit();
 
-  /// @brief Method SendOnSubmit, addr 0x72c7d4c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method SendOnSubmit, addr 0x72aefd0, size 0x88, virtual false, abstract: false, final false
   inline void SendOnSubmit();
 
-  /// @brief Method SendOnValueChanged, addr 0x72c486c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method SendOnValueChanged, addr 0x72abaf0, size 0x88, virtual false, abstract: false, final false
   inline void SendOnValueChanged();
 
-  /// @brief Method SendOnValueChangedAndUpdateLabel, addr 0x72c8410, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method SendOnValueChangedAndUpdateLabel, addr 0x72af694, size 0x18, virtual false, abstract: false, final false
   inline void SendOnValueChangedAndUpdateLabel();
 
-  /// @brief Method SetCaretActive, addr 0x72c4dc8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method SetCaretActive, addr 0x72ac04c, size 0x54, virtual false, abstract: false, final false
   inline void SetCaretActive();
 
-  /// @brief Method SetCaretVisible, addr 0x72c6748, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method SetCaretVisible, addr 0x72ad9cc, size 0x54, virtual false, abstract: false, final false
   inline void SetCaretVisible();
 
-  /// @brief Method SetDrawRangeToContainCaretPosition, addr 0x72cb16c, size 0xb98, virtual false, abstract: false, final false
+  /// @brief Method SetDrawRangeToContainCaretPosition, addr 0x72b23f0, size 0xb98, virtual false, abstract: false, final false
   inline void SetDrawRangeToContainCaretPosition(int32_t caretPos);
 
-  /// @brief Method SetText, addr 0x72c44b0, size 0x334, virtual false, abstract: false, final false
+  /// @brief Method SetText, addr 0x72ab734, size 0x334, virtual false, abstract: false, final false
   inline void SetText(::StringW value, bool sendCallback);
 
-  /// @brief Method SetTextWithoutNotify, addr 0x72c47e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method SetTextWithoutNotify, addr 0x72aba68, size 0x8, virtual false, abstract: false, final false
   inline void SetTextWithoutNotify(::StringW input);
 
-  /// @brief Method SetToCustom, addr 0x72c5a44, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method SetToCustom, addr 0x72accc8, size 0x18, virtual false, abstract: false, final false
   inline void SetToCustom();
 
-  /// @brief Method SetToCustomIfContentTypeIsNot, addr 0x72c5958, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method SetToCustomIfContentTypeIsNot, addr 0x72acbdc, size 0x5c, virtual false, abstract: false, final false
   inline void SetToCustomIfContentTypeIsNot(/* [ParamArray] */ ::ArrayW<::UnityEngine::UI::InputField_ContentType> allowedContentTypes);
 
-  /// @brief Method TouchScreenKeyboardShouldBeUsed, addr 0x72c6a7c, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method TouchScreenKeyboardShouldBeUsed, addr 0x72add00, size 0xd8, virtual false, abstract: false, final false
   inline bool TouchScreenKeyboardShouldBeUsed();
 
-  /// @brief Method UnityEngine.UI.ICanvasElement.get_transform, addr 0x72cdc2c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method UnityEngine.UI.ICanvasElement.get_transform, addr 0x72b4eb0, size 0x8, virtual true, abstract: false, final true
   inline ::UnityW<::UnityEngine::Transform> UnityEngine_UI_ICanvasElement_get_transform();
 
-  /// @brief Method UpdateCaretFromKeyboard, addr 0x72c6da8, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method UpdateCaretFromKeyboard, addr 0x72ae02c, size 0x118, virtual false, abstract: false, final false
   inline void UpdateCaretFromKeyboard();
 
-  /// @brief Method UpdateCaretMaterial, addr 0x72c679c, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method UpdateCaretMaterial, addr 0x72ada20, size 0x118, virtual false, abstract: false, final false
   inline void UpdateCaretMaterial();
 
-  /// @brief Method UpdateGeometry, addr 0x72cbf04, size 0x430, virtual false, abstract: false, final false
+  /// @brief Method UpdateGeometry, addr 0x72b3188, size 0x430, virtual false, abstract: false, final false
   inline void UpdateGeometry();
 
-  /// @brief Method UpdateKeyboardCaret, addr 0x72c6cb0, size 0xf8, virtual false, abstract: false, final false
+  /// @brief Method UpdateKeyboardCaret, addr 0x72adf34, size 0xf8, virtual false, abstract: false, final false
   inline void UpdateKeyboardCaret();
 
-  /// @brief Method UpdateLabel, addr 0x72c48f4, size 0x444, virtual false, abstract: false, final false
+  /// @brief Method UpdateLabel, addr 0x72abb78, size 0x444, virtual false, abstract: false, final false
   inline void UpdateLabel();
 
-  /// @brief Method UpdateTouchKeyboardFromEditChanges, addr 0x72c9be8, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method UpdateTouchKeyboardFromEditChanges, addr 0x72b0e6c, size 0x48, virtual false, abstract: false, final false
   inline void UpdateTouchKeyboardFromEditChanges();
 
-  /// @brief Method Validate, addr 0x72c7dd4, size 0x63c, virtual false, abstract: false, final false
+  /// @brief Method Validate, addr 0x72af058, size 0x63c, virtual false, abstract: false, final false
   inline char16_t Validate(::StringW text, int32_t pos, char16_t ch);
 
   constexpr ::UnityW<::UnityEngine::RectTransform> const& __cordl_internal_get_caretRectTrans() const;
@@ -1821,7 +1821,7 @@ public:
 
   constexpr void __cordl_internal_set_m_WasCanceled(bool value);
 
-  /// @brief Method .ctor, addr 0x72c3ebc, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x72ab140, size 0x1b4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<char16_t> getStaticF_kSeparators();
@@ -1830,139 +1830,139 @@ public:
 
   static inline bool getStaticF_s_IsQuestDeviceEvaluated();
 
-  /// @brief Method get_asteriskChar, addr 0x72c5ba8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_asteriskChar, addr 0x72ace2c, size 0x8, virtual false, abstract: false, final false
   inline char16_t get_asteriskChar();
 
-  /// @brief Method get_cachedInputTextGenerator, addr 0x72c42a4, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method get_cachedInputTextGenerator, addr 0x72ab528, size 0x68, virtual false, abstract: false, final false
   inline ::UnityEngine::TextGenerator* get_cachedInputTextGenerator();
 
-  /// @brief Method get_caretBlinkRate, addr 0x72c4d40, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_caretBlinkRate, addr 0x72abfc4, size 0x8, virtual false, abstract: false, final false
   inline float_t get_caretBlinkRate();
 
-  /// @brief Method get_caretColor, addr 0x72c533c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method get_caretColor, addr 0x72ac5c0, size 0x44, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_caretColor();
 
-  /// @brief Method get_caretPosition, addr 0x72c5d44, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_caretPosition, addr 0x72acfc8, size 0x24, virtual false, abstract: false, final false
   inline int32_t get_caretPosition();
 
-  /// @brief Method get_caretPositionInternal, addr 0x72c5c64, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_caretPositionInternal, addr 0x72acee8, size 0x24, virtual false, abstract: false, final false
   inline int32_t get_caretPositionInternal();
 
-  /// @brief Method get_caretSelectPositionInternal, addr 0x72c5cbc, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_caretSelectPositionInternal, addr 0x72acf40, size 0x24, virtual false, abstract: false, final false
   inline int32_t get_caretSelectPositionInternal();
 
-  /// @brief Method get_caretWidth, addr 0x72c4e1c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_caretWidth, addr 0x72ac0a0, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_caretWidth();
 
-  /// @brief Method get_characterLimit, addr 0x72c5644, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_characterLimit, addr 0x72ac8c8, size 0x8, virtual false, abstract: false, final false
   inline int32_t get_characterLimit();
 
-  /// @brief Method get_characterValidation, addr 0x72c5af4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_characterValidation, addr 0x72acd78, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UI::InputField_CharacterValidation get_characterValidation();
 
-  /// @brief Method get_clipboard, addr 0x72c69cc, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_clipboard, addr 0x72adc50, size 0x54, virtual false, abstract: false, final false
   static inline ::StringW get_clipboard();
 
-  /// @brief Method get_compositionString, addr 0x72c3e24, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method get_compositionString, addr 0x72ab0a8, size 0x98, virtual false, abstract: false, final false
   inline ::StringW get_compositionString();
 
-  /// @brief Method get_contentType, addr 0x72c5700, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_contentType, addr 0x72ac984, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UI::InputField_ContentType get_contentType();
 
-  /// @brief Method get_customCaretColor, addr 0x72c53c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_customCaretColor, addr 0x72ac64c, size 0x8, virtual false, abstract: false, final false
   inline bool get_customCaretColor();
 
-  /// @brief Method get_flexibleHeight, addr 0x72cdb78, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_flexibleHeight, addr 0x72b4dfc, size 0x8, virtual true, abstract: false, final false
   inline float_t get_flexibleHeight();
 
-  /// @brief Method get_flexibleWidth, addr 0x72cda10, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_flexibleWidth, addr 0x72b4c94, size 0x8, virtual true, abstract: false, final false
   inline float_t get_flexibleWidth();
 
-  /// @brief Method get_hasSelection, addr 0x72c5d14, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method get_hasSelection, addr 0x72acf98, size 0x30, virtual false, abstract: false, final false
   inline bool get_hasSelection();
 
-  /// @brief Method get_input, addr 0x72c3d0c, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method get_input, addr 0x72aaf90, size 0x118, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::EventSystems::BaseInput> get_input();
 
-  /// @brief Method get_inputType, addr 0x72c59b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_inputType, addr 0x72acc38, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UI::InputField_InputType get_inputType();
 
-  /// @brief Method get_isFocused, addr 0x72c4d38, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isFocused, addr 0x72abfbc, size 0x8, virtual false, abstract: false, final false
   inline bool get_isFocused();
 
-  /// @brief Method get_keyboardType, addr 0x72c5a64, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_keyboardType, addr 0x72acce8, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::TouchScreenKeyboardType get_keyboardType();
 
-  /// @brief Method get_layoutPriority, addr 0x72cdb80, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_layoutPriority, addr 0x72b4e04, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_layoutPriority();
 
-  /// @brief Method get_lineType, addr 0x72c5888, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_lineType, addr 0x72acb0c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UI::InputField_LineType get_lineType();
 
-  /// @brief Method get_mesh, addr 0x72c41fc, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method get_mesh, addr 0x72ab480, size 0xa8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::Mesh> get_mesh();
 
-  /// @brief Method get_minHeight, addr 0x72cda18, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_minHeight, addr 0x72b4c9c, size 0x8, virtual true, abstract: false, final false
   inline float_t get_minHeight();
 
-  /// @brief Method get_minWidth, addr 0x72cd8b4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_minWidth, addr 0x72b4b38, size 0x8, virtual true, abstract: false, final false
   inline float_t get_minWidth();
 
-  /// @brief Method get_multiLine, addr 0x72c5b94, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_multiLine, addr 0x72ace18, size 0x14, virtual false, abstract: false, final false
   inline bool get_multiLine();
 
-  /// @brief Method get_onEndEdit, addr 0x72c5448, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_onEndEdit, addr 0x72ac6cc, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UI::InputField_EndEditEvent* get_onEndEdit();
 
-  /// @brief Method get_onSubmit, addr 0x72c54c4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_onSubmit, addr 0x72ac748, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UI::InputField_SubmitEvent* get_onSubmit();
 
-  /// @brief Method get_onValidateInput, addr 0x72c55c8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_onValidateInput, addr 0x72ac84c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UI::InputField_OnValidateInput* get_onValidateInput();
 
-  /// @brief Method get_onValueChange, addr 0x72c5540, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_onValueChange, addr 0x72ac7c4, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UI::InputField_OnChangeEvent* get_onValueChange();
 
-  /// @brief Method get_onValueChanged, addr 0x72c55c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_onValueChanged, addr 0x72ac844, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UI::InputField_OnChangeEvent* get_onValueChanged();
 
-  /// @brief Method get_placeholder, addr 0x72c52c0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_placeholder, addr 0x72ac544, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UI::Graphic> get_placeholder();
 
-  /// @brief Method get_preferredHeight, addr 0x72cda20, size 0x158, virtual true, abstract: false, final false
+  /// @brief Method get_preferredHeight, addr 0x72b4ca4, size 0x158, virtual true, abstract: false, final false
   inline float_t get_preferredHeight();
 
-  /// @brief Method get_preferredWidth, addr 0x72cd8bc, size 0x154, virtual true, abstract: false, final false
+  /// @brief Method get_preferredWidth, addr 0x72b4b40, size 0x154, virtual true, abstract: false, final false
   inline float_t get_preferredWidth();
 
-  /// @brief Method get_readOnly, addr 0x72c5b84, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_readOnly, addr 0x72ace08, size 0x8, virtual false, abstract: false, final false
   inline bool get_readOnly();
 
-  /// @brief Method get_selectionAnchorPosition, addr 0x72c5e40, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_selectionAnchorPosition, addr 0x72ad0c4, size 0x24, virtual false, abstract: false, final false
   inline int32_t get_selectionAnchorPosition();
 
-  /// @brief Method get_selectionColor, addr 0x72c53ec, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method get_selectionColor, addr 0x72ac670, size 0x14, virtual false, abstract: false, final false
   inline ::UnityEngine::Color get_selectionColor();
 
-  /// @brief Method get_selectionFocusPosition, addr 0x72c5e64, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method get_selectionFocusPosition, addr 0x72ad0e8, size 0x24, virtual false, abstract: false, final false
   inline int32_t get_selectionFocusPosition();
 
-  /// @brief Method get_shouldActivateOnSelect, addr 0x72c4414, size 0x8c, virtual true, abstract: false, final false
+  /// @brief Method get_shouldActivateOnSelect, addr 0x72ab698, size 0x8c, virtual true, abstract: false, final false
   inline bool get_shouldActivateOnSelect();
 
-  /// @brief Method get_shouldHideMobileInput, addr 0x72c4368, size 0xa4, virtual false, abstract: false, final false
+  /// @brief Method get_shouldHideMobileInput, addr 0x72ab5ec, size 0xa4, virtual false, abstract: false, final false
   inline bool get_shouldHideMobileInput();
 
-  /// @brief Method get_text, addr 0x72c44a0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_text, addr 0x72ab724, size 0x8, virtual false, abstract: false, final false
   inline ::StringW get_text();
 
-  /// @brief Method get_textComponent, addr 0x72c4ef8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_textComponent, addr 0x72ac17c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::UnityEngine::UI::Text> get_textComponent();
 
-  /// @brief Method get_touchScreenKeyboard, addr 0x72c5a5c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_touchScreenKeyboard, addr 0x72acce0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::TouchScreenKeyboard* get_touchScreenKeyboard();
 
-  /// @brief Method get_wasCanceled, addr 0x72c5c28, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_wasCanceled, addr 0x72aceac, size 0x8, virtual false, abstract: false, final false
   inline bool get_wasCanceled();
 
   /// @brief Convert to "::UnityEngine::EventSystems::IBeginDragHandler"
@@ -1998,91 +1998,91 @@ public:
 
   static inline void setStaticF_s_IsQuestDeviceEvaluated(bool value);
 
-  /// @brief Method set_asteriskChar, addr 0x72c5bb0, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method set_asteriskChar, addr 0x72ace34, size 0x78, virtual false, abstract: false, final false
   inline void set_asteriskChar(char16_t value);
 
-  /// @brief Method set_caretBlinkRate, addr 0x72c4d48, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method set_caretBlinkRate, addr 0x72abfcc, size 0x80, virtual false, abstract: false, final false
   inline void set_caretBlinkRate(float_t value);
 
-  /// @brief Method set_caretColor, addr 0x72c5380, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method set_caretColor, addr 0x72ac604, size 0x48, virtual false, abstract: false, final false
   inline void set_caretColor(::UnityEngine::Color value);
 
-  /// @brief Method set_caretPosition, addr 0x72c5d68, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method set_caretPosition, addr 0x72acfec, size 0x28, virtual false, abstract: false, final false
   inline void set_caretPosition(int32_t value);
 
-  /// @brief Method set_caretPositionInternal, addr 0x72c5c88, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method set_caretPositionInternal, addr 0x72acf0c, size 0x34, virtual false, abstract: false, final false
   inline void set_caretPositionInternal(int32_t value);
 
-  /// @brief Method set_caretSelectPositionInternal, addr 0x72c5ce0, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method set_caretSelectPositionInternal, addr 0x72acf64, size 0x34, virtual false, abstract: false, final false
   inline void set_caretSelectPositionInternal(int32_t value);
 
-  /// @brief Method set_caretWidth, addr 0x72c4e24, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method set_caretWidth, addr 0x72ac0a8, size 0x78, virtual false, abstract: false, final false
   inline void set_caretWidth(int32_t value);
 
-  /// @brief Method set_characterLimit, addr 0x72c564c, size 0xb4, virtual false, abstract: false, final false
+  /// @brief Method set_characterLimit, addr 0x72ac8d0, size 0xb4, virtual false, abstract: false, final false
   inline void set_characterLimit(int32_t value);
 
-  /// @brief Method set_characterValidation, addr 0x72c5afc, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method set_characterValidation, addr 0x72acd80, size 0x88, virtual false, abstract: false, final false
   inline void set_characterValidation(::UnityEngine::UI::InputField_CharacterValidation value);
 
-  /// @brief Method set_clipboard, addr 0x72c6a20, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method set_clipboard, addr 0x72adca4, size 0x5c, virtual false, abstract: false, final false
   static inline void set_clipboard(::StringW value);
 
-  /// @brief Method set_contentType, addr 0x72c5708, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method set_contentType, addr 0x72ac98c, size 0x78, virtual false, abstract: false, final false
   inline void set_contentType(::UnityEngine::UI::InputField_ContentType value);
 
-  /// @brief Method set_customCaretColor, addr 0x72c53d0, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method set_customCaretColor, addr 0x72ac654, size 0x1c, virtual false, abstract: false, final false
   inline void set_customCaretColor(bool value);
 
-  /// @brief Method set_inputType, addr 0x72c59bc, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method set_inputType, addr 0x72acc40, size 0x88, virtual false, abstract: false, final false
   inline void set_inputType(::UnityEngine::UI::InputField_InputType value);
 
-  /// @brief Method set_keyboardType, addr 0x72c5a6c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method set_keyboardType, addr 0x72accf0, size 0x88, virtual false, abstract: false, final false
   inline void set_keyboardType(::UnityEngine::TouchScreenKeyboardType value);
 
-  /// @brief Method set_lineType, addr 0x72c5890, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method set_lineType, addr 0x72acb14, size 0xc8, virtual false, abstract: false, final false
   inline void set_lineType(::UnityEngine::UI::InputField_LineType value);
 
-  /// @brief Method set_onEndEdit, addr 0x72c5450, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method set_onEndEdit, addr 0x72ac6d4, size 0x74, virtual false, abstract: false, final false
   inline void set_onEndEdit(::UnityEngine::UI::InputField_EndEditEvent* value);
 
-  /// @brief Method set_onSubmit, addr 0x72c54cc, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method set_onSubmit, addr 0x72ac750, size 0x74, virtual false, abstract: false, final false
   inline void set_onSubmit(::UnityEngine::UI::InputField_SubmitEvent* value);
 
-  /// @brief Method set_onValidateInput, addr 0x72c55d0, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method set_onValidateInput, addr 0x72ac854, size 0x74, virtual false, abstract: false, final false
   inline void set_onValidateInput(::UnityEngine::UI::InputField_OnValidateInput* value);
 
-  /// @brief Method set_onValueChange, addr 0x72c5548, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method set_onValueChange, addr 0x72ac7cc, size 0x4, virtual false, abstract: false, final false
   inline void set_onValueChange(::UnityEngine::UI::InputField_OnChangeEvent* value);
 
-  /// @brief Method set_onValueChanged, addr 0x72c554c, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method set_onValueChanged, addr 0x72ac7d0, size 0x74, virtual false, abstract: false, final false
   inline void set_onValueChanged(::UnityEngine::UI::InputField_OnChangeEvent* value);
 
-  /// @brief Method set_placeholder, addr 0x72c52c8, size 0x74, virtual false, abstract: false, final false
+  /// @brief Method set_placeholder, addr 0x72ac54c, size 0x74, virtual false, abstract: false, final false
   inline void set_placeholder(::UnityEngine::UI::Graphic* value);
 
-  /// @brief Method set_readOnly, addr 0x72c5b8c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_readOnly, addr 0x72ace10, size 0x8, virtual false, abstract: false, final false
   inline void set_readOnly(bool value);
 
-  /// @brief Method set_selectionAnchorPosition, addr 0x72c5d90, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method set_selectionAnchorPosition, addr 0x72ad014, size 0x58, virtual false, abstract: false, final false
   inline void set_selectionAnchorPosition(int32_t value);
 
-  /// @brief Method set_selectionColor, addr 0x72c5400, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method set_selectionColor, addr 0x72ac684, size 0x48, virtual false, abstract: false, final false
   inline void set_selectionColor(::UnityEngine::Color value);
 
-  /// @brief Method set_selectionFocusPosition, addr 0x72c5de8, size 0x58, virtual false, abstract: false, final false
+  /// @brief Method set_selectionFocusPosition, addr 0x72ad06c, size 0x58, virtual false, abstract: false, final false
   inline void set_selectionFocusPosition(int32_t value);
 
-  /// @brief Method set_shouldActivateOnSelect, addr 0x72c440c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_shouldActivateOnSelect, addr 0x72ab690, size 0x8, virtual true, abstract: false, final false
   inline void set_shouldActivateOnSelect(bool value);
 
-  /// @brief Method set_shouldHideMobileInput, addr 0x72c430c, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method set_shouldHideMobileInput, addr 0x72ab590, size 0x5c, virtual false, abstract: false, final false
   inline void set_shouldHideMobileInput(bool value);
 
-  /// @brief Method set_text, addr 0x72c44a8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_text, addr 0x72ab72c, size 0x8, virtual false, abstract: false, final false
   inline void set_text(::StringW value);
 
-  /// @brief Method set_textComponent, addr 0x72c4f00, size 0x3c0, virtual false, abstract: false, final false
+  /// @brief Method set_textComponent, addr 0x72ac184, size 0x3c0, virtual false, abstract: false, final false
   inline void set_textComponent(::UnityEngine::UI::Text* value);
 
 protected:
@@ -2100,7 +2100,7 @@ public:
   InputField(InputField const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17987 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 17985 };
 
   /// @brief Field kEmailSpecialCharacters offset 0xffffffff size 0x8
   static constexpr ::ConstString kEmailSpecialCharacters{ u"!#$%&\'*+-/=?^_`{|}~" };

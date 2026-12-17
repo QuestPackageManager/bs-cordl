@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/MultiplayerScoreProvider.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(MultiplayerScoreProvider)
 namespace GlobalNamespace {
@@ -107,7 +107,7 @@ public:
   /// @brief Convert operator to "::System::IComparable_1<::GlobalNamespace::MultiplayerScoreProvider_RankedPlayer*>"
   constexpr operator ::System::IComparable_1<::GlobalNamespace::MultiplayerScoreProvider_RankedPlayer*>*() noexcept;
 
-  /// @brief Method CompareTo, addr 0x5e3eaa4, size 0x84, virtual true, abstract: false, final true
+  /// @brief Method CompareTo, addr 0x5e25c14, size 0x84, virtual true, abstract: false, final true
   inline int32_t CompareTo(::GlobalNamespace::MultiplayerScoreProvider_RankedPlayer* other);
 
   static inline ::GlobalNamespace::MultiplayerScoreProvider_RankedPlayer*
@@ -129,38 +129,38 @@ public:
 
   constexpr void __cordl_internal_set__scoreSyncManager(::UnityW<::GlobalNamespace::MultiplayerScoreProvider> value);
 
-  /// @brief Method .ctor, addr 0x5e3e4b8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e25628, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(::GlobalNamespace::MultiplayerSyncState_3<::GlobalNamespace::StandardScoreSyncState, ::GlobalNamespace::StandardScoreSyncState_Score, int32_t>* multiplayerSyncState,
                     ::GlobalNamespace::MultiplayerScoreProvider* scoreSyncManager);
 
-  /// @brief Method get_isActiveOrFinished, addr 0x5e3e80c, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method get_isActiveOrFinished, addr 0x5e2597c, size 0x40, virtual false, abstract: false, final false
   inline bool get_isActiveOrFinished();
 
-  /// @brief Method get_isConnected, addr 0x5e3e3d4, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method get_isConnected, addr 0x5e25544, size 0xbc, virtual false, abstract: false, final false
   inline bool get_isConnected();
 
-  /// @brief Method get_isFailed, addr 0x5e3e84c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_isFailed, addr 0x5e259bc, size 0x28, virtual false, abstract: false, final false
   inline bool get_isFailed();
 
-  /// @brief Method get_isMe, addr 0x5e3e874, size 0xb8, virtual false, abstract: false, final false
+  /// @brief Method get_isMe, addr 0x5e259e4, size 0xb8, virtual false, abstract: false, final false
   inline bool get_isMe();
 
-  /// @brief Method get_lastScoreTime, addr 0x5e3e7b8, size 0x54, virtual false, abstract: false, final false
+  /// @brief Method get_lastScoreTime, addr 0x5e25928, size 0x54, virtual false, abstract: false, final false
   inline int64_t get_lastScoreTime();
 
-  /// @brief Method get_offsetSyncTime, addr 0x5e3e4c0, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method get_offsetSyncTime, addr 0x5e25630, size 0xbc, virtual false, abstract: false, final false
   inline int64_t get_offsetSyncTime();
 
-  /// @brief Method get_score, addr 0x5e3dabc, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method get_score, addr 0x5e24c2c, size 0x30, virtual false, abstract: false, final false
   inline int32_t get_score();
 
-  /// @brief Method get_userId, addr 0x5e3e92c, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method get_userId, addr 0x5e25a9c, size 0xbc, virtual false, abstract: false, final false
   inline ::StringW get_userId();
 
-  /// @brief Method get_userName, addr 0x5e3e9e8, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method get_userName, addr 0x5e25b58, size 0xbc, virtual false, abstract: false, final false
   inline ::StringW get_userName();
 
-  /// @brief Method get_wasActiveAtLevelStart, addr 0x5e3e490, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_wasActiveAtLevelStart, addr 0x5e25600, size 0x28, virtual false, abstract: false, final false
   inline bool get_wasActiveAtLevelStart();
 
   /// @brief Convert to "::System::IComparable_1<::GlobalNamespace::MultiplayerScoreProvider_RankedPlayer*>"
@@ -215,10 +215,10 @@ public:
 
   static inline ::GlobalNamespace::MultiplayerScoreProvider___c* New_ctor();
 
-  /// @brief Method <Update>b__16_0, addr 0x5e3eb80, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method <Update>b__16_0, addr 0x5e25cf0, size 0x24, virtual false, abstract: false, final false
   inline bool _Update_b__16_0(::GlobalNamespace::MultiplayerScoreProvider_RankedPlayer* p);
 
-  /// @brief Method .ctor, addr 0x5e3eb7c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e25cec, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::MultiplayerScoreProvider___c* getStaticF___9();
@@ -265,7 +265,7 @@ public:
 
   static inline ::GlobalNamespace::MultiplayerScoreProvider___c__DisplayClass18_0* New_ctor();
 
-  /// @brief Method <GetPositionOfPlayer>b__0, addr 0x5e3eba4, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method <GetPositionOfPlayer>b__0, addr 0x5e25d14, size 0x24, virtual false, abstract: false, final false
   inline bool _GetPositionOfPlayer_b__0(::GlobalNamespace::MultiplayerScoreProvider_RankedPlayer* p);
 
   constexpr ::StringW const& __cordl_internal_get_userId() const;
@@ -274,7 +274,7 @@ public:
 
   constexpr void __cordl_internal_set_userId(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5e3e6d0, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e25840, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -346,15 +346,15 @@ public:
 
   __declspec(property(get = get_scoresAvailable)) bool scoresAvailable;
 
-  /// @brief Method GetPositionOfPlayer, addr 0x5e3e5e8, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method GetPositionOfPlayer, addr 0x5e25758, size 0xe8, virtual false, abstract: false, final false
   inline int32_t GetPositionOfPlayer(::StringW userId);
 
   static inline ::GlobalNamespace::MultiplayerScoreProvider* New_ctor();
 
-  /// @brief Method TryGetScore, addr 0x5e3e57c, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method TryGetScore, addr 0x5e256ec, size 0x6c, virtual false, abstract: false, final false
   inline bool TryGetScore(::StringW userId, ::by_ref<::GlobalNamespace::MultiplayerScoreProvider_RankedPlayer*> data);
 
-  /// @brief Method Update, addr 0x5e3dc84, size 0x750, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5e24df4, size 0x750, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::GlobalNamespace::MultiplayerScoreProvider_RankedPlayer* const& __cordl_internal_get__firstPlayer_k__BackingField() const;
@@ -393,29 +393,29 @@ public:
 
   constexpr void __cordl_internal_set_firstPlayerDidChangeEvent(::System::Action_1<::GlobalNamespace::MultiplayerScoreProvider_RankedPlayer*>* value);
 
-  /// @brief Method .ctor, addr 0x5e3e6d4, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e25844, size 0xe4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_firstPlayerDidChangeEvent, addr 0x5e3dafc, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_firstPlayerDidChangeEvent, addr 0x5e24c6c, size 0xc0, virtual false, abstract: false, final false
   inline void add_firstPlayerDidChangeEvent(::System::Action_1<::GlobalNamespace::MultiplayerScoreProvider_RankedPlayer*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method get_firstPlayer, addr 0x5e3daec, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_firstPlayer, addr 0x5e24c5c, size 0x8, virtual false, abstract: false, final false
   inline ::GlobalNamespace::MultiplayerScoreProvider_RankedPlayer* get_firstPlayer();
 
-  /// @brief Method get_rankedPlayers, addr 0x5e3dc7c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rankedPlayers, addr 0x5e24dec, size 0x8, virtual false, abstract: false, final false
   inline ::System::Collections::Generic::IReadOnlyList_1<::GlobalNamespace::MultiplayerScoreProvider_RankedPlayer*>* get_rankedPlayers();
 
-  /// @brief Method get_scoresAvailable, addr 0x5e3da9c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method get_scoresAvailable, addr 0x5e24c0c, size 0x20, virtual false, abstract: false, final false
   inline bool get_scoresAvailable();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_firstPlayerDidChangeEvent, addr 0x5e3dbbc, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_firstPlayerDidChangeEvent, addr 0x5e24d2c, size 0xc0, virtual false, abstract: false, final false
   inline void remove_firstPlayerDidChangeEvent(::System::Action_1<::GlobalNamespace::MultiplayerScoreProvider_RankedPlayer*>* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_firstPlayer, addr 0x5e3daf4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_firstPlayer, addr 0x5e24c64, size 0x8, virtual false, abstract: false, final false
   inline void set_firstPlayer(::GlobalNamespace::MultiplayerScoreProvider_RankedPlayer* value);
 
 protected:

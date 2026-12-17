@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Experimental/GlobalIllumination/LinearColor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include <cmath>
@@ -29,28 +29,28 @@ public:
 
   __declspec(property(get = get_red, put = set_red)) float_t red;
 
-  /// @brief Method Black, addr 0x6fcabd0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Black, addr 0x6fb1e54, size 0x14, virtual false, abstract: false, final false
   static inline ::UnityEngine::Experimental::GlobalIllumination::LinearColor Black();
 
-  /// @brief Method Convert, addr 0x6fca898, size 0x338, virtual false, abstract: false, final false
+  /// @brief Method Convert, addr 0x6fb1b1c, size 0x338, virtual false, abstract: false, final false
   static inline ::UnityEngine::Experimental::GlobalIllumination::LinearColor Convert(::UnityEngine::Color color, float_t intensity);
 
-  /// @brief Method get_blue, addr 0x6fca7e4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_blue, addr 0x6fb1a68, size 0x8, virtual false, abstract: false, final false
   inline float_t get_blue();
 
-  /// @brief Method get_green, addr 0x6fca730, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_green, addr 0x6fb19b4, size 0x8, virtual false, abstract: false, final false
   inline float_t get_green();
 
-  /// @brief Method get_red, addr 0x6fca67c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_red, addr 0x6fb1900, size 0x8, virtual false, abstract: false, final false
   inline float_t get_red();
 
-  /// @brief Method set_blue, addr 0x6fca7ec, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method set_blue, addr 0x6fb1a70, size 0xac, virtual false, abstract: false, final false
   inline void set_blue(float_t value);
 
-  /// @brief Method set_green, addr 0x6fca738, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method set_green, addr 0x6fb19bc, size 0xac, virtual false, abstract: false, final false
   inline void set_green(float_t value);
 
-  /// @brief Method set_red, addr 0x6fca684, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method set_red, addr 0x6fb1908, size 0xac, virtual false, abstract: false, final false
   inline void set_red(float_t value);
 
   // Ctor Parameters []
@@ -62,7 +62,7 @@ public:
   constexpr LinearColor(float_t m_red, float_t m_green, float_t m_blue, float_t m_intensity) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10518 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 10516 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };

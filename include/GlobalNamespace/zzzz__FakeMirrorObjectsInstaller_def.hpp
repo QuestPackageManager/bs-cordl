@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/FakeMirrorObjectsInstaller.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -61,10 +61,10 @@ public:
 
   static inline ::GlobalNamespace::FakeMirrorObjectsInstaller___c* New_ctor();
 
-  /// @brief Method <InstallBindings>b__10_0, addr 0x5e54cc8, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method <InstallBindings>b__10_0, addr 0x5e3bf34, size 0x80, virtual false, abstract: false, final false
   inline bool _InstallBindings_b__10_0(::Zenject::BindingId t);
 
-  /// @brief Method .ctor, addr 0x5e54cc4, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e3bf30, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::GlobalNamespace::FakeMirrorObjectsInstaller___c* getStaticF___9();
@@ -146,7 +146,7 @@ public:
 
   __declspec(property(get = get_mirroredGameNoteControllerPrefab)) ::UnityW<::GlobalNamespace::MirroredGameNoteController> mirroredGameNoteControllerPrefab;
 
-  /// @brief Method InstallBindings, addr 0x5e54734, size 0x538, virtual true, abstract: false, final false
+  /// @brief Method InstallBindings, addr 0x5e3b9a0, size 0x538, virtual true, abstract: false, final false
   inline void InstallBindings();
 
   static inline ::GlobalNamespace::FakeMirrorObjectsInstaller* New_ctor();
@@ -199,10 +199,10 @@ public:
 
   constexpr void __cordl_internal_set__settingsManager(::GlobalNamespace::SettingsManager* value);
 
-  /// @brief Method .ctor, addr 0x5e54c6c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e3bed8, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_mirroredGameNoteControllerPrefab, addr 0x5e5472c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_mirroredGameNoteControllerPrefab, addr 0x5e3b998, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::MirroredGameNoteController> get_mirroredGameNoteControllerPrefab();
 
 protected:

@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "Zenject/FromBinderNonGeneric.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Zenject/zzzz__FromBinder_def.hpp"
 #include "Zenject/zzzz__IFactory_1_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 CORDL_MODULE_EXPORT(FromBinderNonGeneric)
 namespace System::Collections::Generic {
 template <typename T> class IEnumerable_1;
@@ -119,7 +119,7 @@ public:
   FromBinderNonGeneric___c__1_2(FromBinderNonGeneric___c__1_2 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15302 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15300 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -135,14 +135,14 @@ public:
   // Declarations
   template <typename TConcrete, typename TFactory> using __c__1_2 = ::Zenject::FromBinderNonGeneric___c__1_2<TConcrete, TFactory>;
 
-  /// @brief Method FromComponentsInChildren, addr 0x7338844, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method FromComponentsInChildren, addr 0x731facc, size 0x8, virtual false, abstract: false, final false
   inline ::Zenject::ScopeConcreteIdArgConditionCopyNonLazyBinder* FromComponentsInChildren(bool excludeSelf, ::System::Func_2<::UnityW<::UnityEngine::Component>, bool>* predicate,
                                                                                            bool includeInactive);
 
-  /// @brief Method FromComponentsInChildren, addr 0x7338830, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method FromComponentsInChildren, addr 0x731fab8, size 0x14, virtual false, abstract: false, final false
   inline ::Zenject::ScopeConcreteIdArgConditionCopyNonLazyBinder* FromComponentsInChildren(::System::Func_2<::UnityW<::UnityEngine::Component>, bool>* predicate, bool includeInactive);
 
-  /// @brief Method FromComponentsInHierarchy, addr 0x733884c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method FromComponentsInHierarchy, addr 0x731fad4, size 0x8, virtual false, abstract: false, final false
   inline ::Zenject::ScopeConcreteIdArgConditionCopyNonLazyBinder* FromComponentsInHierarchy(::System::Func_2<::UnityW<::UnityEngine::Component>, bool>* predicate, bool includeInactive);
 
   /// @brief Method FromFactory, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -154,7 +154,7 @@ public:
   template <typename TContract>
   inline ::Zenject::ScopeConcreteIdArgConditionCopyNonLazyBinder* FromIFactory(::System::Action_1<::Zenject::ConcreteBinderGeneric_1<::Zenject::IFactory_1<TContract>*>*>* factoryBindGenerator);
 
-  /// @brief Method FromInstance, addr 0x7338828, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method FromInstance, addr 0x731fab0, size 0x8, virtual false, abstract: false, final false
   inline ::Zenject::ScopeConcreteIdArgConditionCopyNonLazyBinder* FromInstance(::System::Object* instance);
 
   /// @brief Method FromMethod, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
@@ -188,7 +188,7 @@ public:
 
   static inline ::Zenject::FromBinderNonGeneric* New_ctor(::Zenject::DiContainer* bindContainer, ::Zenject::BindInfo* bindInfo, ::Zenject::BindStatement* bindStatement);
 
-  /// @brief Method .ctor, addr 0x733881c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x731faa4, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::Zenject::DiContainer* bindContainer, ::Zenject::BindInfo* bindInfo, ::Zenject::BindStatement* bindStatement);
 
 protected:
@@ -206,7 +206,7 @@ public:
   FromBinderNonGeneric(FromBinderNonGeneric const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15303 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15301 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

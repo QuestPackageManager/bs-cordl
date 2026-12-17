@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/SaberManager.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__SaberType_def.hpp"
@@ -58,7 +58,7 @@ public:
 
   constexpr void __cordl_internal_set_oneSaberType(::GlobalNamespace::SaberType value);
 
-  /// @brief Method .ctor, addr 0x5e4981c, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e3098c, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(bool oneSaberMode, ::GlobalNamespace::SaberType oneSaberType);
 
 protected:
@@ -129,22 +129,22 @@ public:
 
   static inline ::GlobalNamespace::SaberManager* New_ctor();
 
-  /// @brief Method OnDisable, addr 0x5e49720, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnDisable, addr 0x5e30890, size 0x4, virtual false, abstract: false, final false
   inline void OnDisable();
 
-  /// @brief Method OnEnable, addr 0x5e49724, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x5e30894, size 0x10, virtual false, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method RefreshSabers, addr 0x5e495e8, size 0x138, virtual false, abstract: false, final false
+  /// @brief Method RefreshSabers, addr 0x5e30758, size 0x138, virtual false, abstract: false, final false
   inline void RefreshSabers();
 
-  /// @brief Method SaberForType, addr 0x5e497cc, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method SaberForType, addr 0x5e3093c, size 0x4c, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::Saber> SaberForType(::GlobalNamespace::SaberType saberType);
 
-  /// @brief Method Start, addr 0x5e495cc, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method Start, addr 0x5e3073c, size 0x1c, virtual false, abstract: false, final false
   inline void Start();
 
-  /// @brief Method Update, addr 0x5e49734, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5e308a4, size 0x98, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::GlobalNamespace::SaberManager_InitData* const& __cordl_internal_get__initData() const;
@@ -177,24 +177,24 @@ public:
 
   constexpr void __cordl_internal_set_didUpdateSaberPositionsEvent(::System::Action_2<::UnityW<::GlobalNamespace::Saber>, ::UnityW<::GlobalNamespace::Saber>>* value);
 
-  /// @brief Method .ctor, addr 0x5e49818, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5e30988, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_didUpdateSaberPositionsEvent, addr 0x5e47acc, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method add_didUpdateSaberPositionsEvent, addr 0x5e2ec3c, size 0xc0, virtual false, abstract: false, final false
   inline void add_didUpdateSaberPositionsEvent(::System::Action_2<::UnityW<::GlobalNamespace::Saber>, ::UnityW<::GlobalNamespace::Saber>>* value);
 
-  /// @brief Method get_leftSaber, addr 0x5e495ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_leftSaber, addr 0x5e3071c, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::Saber> get_leftSaber();
 
-  /// @brief Method get_rightSaber, addr 0x5e495b4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_rightSaber, addr 0x5e30724, size 0x8, virtual false, abstract: false, final false
   inline ::UnityW<::GlobalNamespace::Saber> get_rightSaber();
 
   /// [CompilerGenerated]
-  /// @brief Method remove_didUpdateSaberPositionsEvent, addr 0x5e47c18, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method remove_didUpdateSaberPositionsEvent, addr 0x5e2ed88, size 0xc0, virtual false, abstract: false, final false
   inline void remove_didUpdateSaberPositionsEvent(::System::Action_2<::UnityW<::GlobalNamespace::Saber>, ::UnityW<::GlobalNamespace::Saber>>* value);
 
-  /// @brief Method set_disableSabers, addr 0x5e495bc, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_disableSabers, addr 0x5e3072c, size 0x10, virtual false, abstract: false, final false
   inline void set_disableSabers(bool value);
 
 protected:

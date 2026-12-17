@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "System/Text/UTF8Encoding.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Text/zzzz__DecoderNLS_def.hpp"
 #include "System/Text/zzzz__EncoderNLS_def.hpp"
 #include "System/Text/zzzz__Encoding_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(UTF8Encoding)
 namespace GlobalNamespace {
@@ -71,7 +71,7 @@ public:
 
   static inline ::System::Text::UTF8Encoding_UTF8Encoder* New_ctor(::System::Text::UTF8Encoding* encoding);
 
-  /// @brief Method Reset, addr 0x5f38374, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x5f1f5e0, size 0x20, virtual true, abstract: false, final false
   inline void Reset();
 
   constexpr int32_t const& __cordl_internal_get_surrogateChar() const;
@@ -80,10 +80,10 @@ public:
 
   constexpr void __cordl_internal_set_surrogateChar(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5f3834c, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f1f5b8, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::System::Text::UTF8Encoding* encoding);
 
-  /// @brief Method get_HasState, addr 0x5f38394, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method get_HasState, addr 0x5f1f600, size 0x10, virtual true, abstract: false, final false
   inline bool get_HasState();
 
 protected:
@@ -128,7 +128,7 @@ public:
 
   static inline ::System::Text::UTF8Encoding_UTF8Decoder* New_ctor(::System::Text::UTF8Encoding* encoding);
 
-  /// @brief Method Reset, addr 0x5f383cc, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method Reset, addr 0x5f1f638, size 0x20, virtual true, abstract: false, final false
   inline void Reset();
 
   constexpr int32_t const& __cordl_internal_get_bits() const;
@@ -137,10 +137,10 @@ public:
 
   constexpr void __cordl_internal_set_bits(int32_t value);
 
-  /// @brief Method .ctor, addr 0x5f383a4, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f1f610, size 0x28, virtual false, abstract: false, final false
   inline void _ctor(::System::Text::UTF8Encoding* encoding);
 
-  /// @brief Method get_HasState, addr 0x5f383ec, size 0x10, virtual true, abstract: false, final false
+  /// @brief Method get_HasState, addr 0x5f1f658, size 0x10, virtual true, abstract: false, final false
   inline bool get_HasState();
 
 protected:
@@ -198,86 +198,86 @@ public:
   /// @brief Field s_preamble, offset 0xffffffff, size 0x8
   __declspec(property(get = getStaticF_s_preamble, put = setStaticF_s_preamble)) ::ArrayW<uint8_t> s_preamble;
 
-  /// @brief Method Equals, addr 0x5f37fbc, size 0xd8, virtual true, abstract: false, final false
+  /// @brief Method Equals, addr 0x5f1f228, size 0xd8, virtual true, abstract: false, final false
   inline bool Equals(::System::Object* value);
 
-  /// @brief Method FallbackInvalidByteSequence, addr 0x5f37804, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method FallbackInvalidByteSequence, addr 0x5f1ea70, size 0x6c, virtual false, abstract: false, final false
   inline bool FallbackInvalidByteSequence(::by_ref<uint8_t*> pSrc, int32_t ch, ::System::Text::DecoderFallbackBuffer* fallback, ::by_ref<char16_t*> pTarget);
 
-  /// @brief Method FallbackInvalidByteSequence, addr 0x5f3719c, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method FallbackInvalidByteSequence, addr 0x5f1e408, size 0x40, virtual false, abstract: false, final false
   inline int32_t FallbackInvalidByteSequence(uint8_t* pSrc, int32_t ch, ::System::Text::DecoderFallbackBuffer* fallback);
 
-  /// @brief Method GetByteCount, addr 0x5f34fac, size 0x188, virtual true, abstract: false, final false
+  /// @brief Method GetByteCount, addr 0x5f1c218, size 0x188, virtual true, abstract: false, final false
   inline int32_t GetByteCount(::ArrayW<char16_t> chars, int32_t index, int32_t count);
 
-  /// @brief Method GetByteCount, addr 0x5f35134, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method GetByteCount, addr 0x5f1c3a0, size 0x6c, virtual true, abstract: false, final false
   inline int32_t GetByteCount(::StringW chars);
 
   /// [CLSCompliant(false)]
-  /// @brief Method GetByteCount, addr 0x5f351a0, size 0xd0, virtual true, abstract: false, final false
+  /// @brief Method GetByteCount, addr 0x5f1c40c, size 0xd0, virtual true, abstract: false, final false
   inline int32_t GetByteCount(char16_t* chars, int32_t count);
 
-  /// @brief Method GetByteCount, addr 0x5f35f94, size 0x5e0, virtual true, abstract: false, final false
+  /// @brief Method GetByteCount, addr 0x5f1d200, size 0x5e0, virtual true, abstract: false, final false
   inline int32_t GetByteCount(char16_t* chars, int32_t count, ::System::Text::EncoderNLS* baseEncoder);
 
-  /// @brief Method GetBytes, addr 0x5f354b8, size 0x280, virtual true, abstract: false, final false
+  /// @brief Method GetBytes, addr 0x5f1c724, size 0x280, virtual true, abstract: false, final false
   inline int32_t GetBytes(::ArrayW<char16_t> chars, int32_t charIndex, int32_t charCount, ::ArrayW<uint8_t> bytes, int32_t byteIndex);
 
   /// [CLSCompliant(false)]
-  /// @brief Method GetBytes, addr 0x5f35738, size 0xf8, virtual true, abstract: false, final false
+  /// @brief Method GetBytes, addr 0x5f1c9a4, size 0xf8, virtual true, abstract: false, final false
   inline int32_t GetBytes(char16_t* chars, int32_t charCount, uint8_t* bytes, int32_t byteCount);
 
-  /// @brief Method GetBytes, addr 0x5f3659c, size 0x738, virtual true, abstract: false, final false
+  /// @brief Method GetBytes, addr 0x5f1d808, size 0x738, virtual true, abstract: false, final false
   inline int32_t GetBytes(char16_t* chars, int32_t charCount, uint8_t* bytes, int32_t byteCount, ::System::Text::EncoderNLS* baseEncoder);
 
-  /// @brief Method GetBytes, addr 0x5f35270, size 0x248, virtual true, abstract: false, final false
+  /// @brief Method GetBytes, addr 0x5f1c4dc, size 0x248, virtual true, abstract: false, final false
   inline int32_t GetBytes(::StringW s, int32_t charIndex, int32_t charCount, ::ArrayW<uint8_t> bytes, int32_t byteIndex);
 
-  /// @brief Method GetBytesUnknown, addr 0x5f37870, size 0x210, virtual false, abstract: false, final false
+  /// @brief Method GetBytesUnknown, addr 0x5f1eadc, size 0x210, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> GetBytesUnknown(::by_ref<uint8_t*> pSrc, int32_t ch);
 
-  /// @brief Method GetCharCount, addr 0x5f35830, size 0x188, virtual true, abstract: false, final false
+  /// @brief Method GetCharCount, addr 0x5f1ca9c, size 0x188, virtual true, abstract: false, final false
   inline int32_t GetCharCount(::ArrayW<uint8_t> bytes, int32_t index, int32_t count);
 
   /// [CLSCompliant(false)]
-  /// @brief Method GetCharCount, addr 0x5f359b8, size 0xd0, virtual true, abstract: false, final false
+  /// @brief Method GetCharCount, addr 0x5f1cc24, size 0xd0, virtual true, abstract: false, final false
   inline int32_t GetCharCount(uint8_t* bytes, int32_t count);
 
-  /// @brief Method GetCharCount, addr 0x5f36cd4, size 0x4c8, virtual true, abstract: false, final false
+  /// @brief Method GetCharCount, addr 0x5f1df40, size 0x4c8, virtual true, abstract: false, final false
   inline int32_t GetCharCount(uint8_t* bytes, int32_t count, ::System::Text::DecoderNLS* baseDecoder);
 
-  /// @brief Method GetChars, addr 0x5f35a88, size 0x284, virtual true, abstract: false, final false
+  /// @brief Method GetChars, addr 0x5f1ccf4, size 0x284, virtual true, abstract: false, final false
   inline int32_t GetChars(::ArrayW<uint8_t> bytes, int32_t byteIndex, int32_t byteCount, ::ArrayW<char16_t> chars, int32_t charIndex);
 
   /// [CLSCompliant(false)]
-  /// @brief Method GetChars, addr 0x5f35d0c, size 0xf8, virtual true, abstract: false, final false
+  /// @brief Method GetChars, addr 0x5f1cf78, size 0xf8, virtual true, abstract: false, final false
   inline int32_t GetChars(uint8_t* bytes, int32_t byteCount, char16_t* chars, int32_t charCount);
 
-  /// @brief Method GetChars, addr 0x5f371dc, size 0x628, virtual true, abstract: false, final false
+  /// @brief Method GetChars, addr 0x5f1e448, size 0x628, virtual true, abstract: false, final false
   inline int32_t GetChars(uint8_t* bytes, int32_t byteCount, char16_t* chars, int32_t charCount, ::System::Text::DecoderNLS* baseDecoder);
 
-  /// @brief Method GetDecoder, addr 0x5f37a80, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method GetDecoder, addr 0x5f1ecec, size 0x74, virtual true, abstract: false, final false
   inline ::System::Text::Decoder* GetDecoder();
 
-  /// @brief Method GetEncoder, addr 0x5f37af4, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method GetEncoder, addr 0x5f1ed60, size 0x74, virtual true, abstract: false, final false
   inline ::System::Text::Encoder* GetEncoder();
 
-  /// @brief Method GetHashCode, addr 0x5f38094, size 0x60, virtual true, abstract: false, final false
+  /// @brief Method GetHashCode, addr 0x5f1f300, size 0x60, virtual true, abstract: false, final false
   inline int32_t GetHashCode();
 
-  /// @brief Method GetMaxByteCount, addr 0x5f37b68, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method GetMaxByteCount, addr 0x5f1edd4, size 0xfc, virtual true, abstract: false, final false
   inline int32_t GetMaxByteCount(int32_t charCount);
 
-  /// @brief Method GetMaxCharCount, addr 0x5f37c64, size 0xfc, virtual true, abstract: false, final false
+  /// @brief Method GetMaxCharCount, addr 0x5f1eed0, size 0xfc, virtual true, abstract: false, final false
   inline int32_t GetMaxCharCount(int32_t byteCount);
 
-  /// @brief Method GetPreamble, addr 0x5f37d60, size 0xf8, virtual true, abstract: false, final false
+  /// @brief Method GetPreamble, addr 0x5f1efcc, size 0xf8, virtual true, abstract: false, final false
   inline ::ArrayW<uint8_t> GetPreamble();
 
-  /// @brief Method GetString, addr 0x5f35e04, size 0x190, virtual true, abstract: false, final false
+  /// @brief Method GetString, addr 0x5f1d070, size 0x190, virtual true, abstract: false, final false
   inline ::StringW GetString(::ArrayW<uint8_t> bytes, int32_t index, int32_t count);
 
-  /// @brief Method InRange, addr 0x5f36574, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method InRange, addr 0x5f1d7e0, size 0x14, virtual false, abstract: false, final false
   static inline bool InRange(int32_t ch, int32_t start, int32_t end);
 
   static inline ::System::Text::UTF8Encoding* New_ctor();
@@ -286,13 +286,13 @@ public:
 
   static inline ::System::Text::UTF8Encoding* New_ctor(bool encoderShouldEmitUTF8Identifier, bool throwOnInvalidBytes);
 
-  /// @brief Method PtrDiff, addr 0x5f36588, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method PtrDiff, addr 0x5f1d7f4, size 0xc, virtual false, abstract: false, final false
   static inline int32_t PtrDiff(char16_t* a, char16_t* b);
 
-  /// @brief Method PtrDiff, addr 0x5f36594, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method PtrDiff, addr 0x5f1d800, size 0x8, virtual false, abstract: false, final false
   static inline int32_t PtrDiff(uint8_t* a, uint8_t* b);
 
-  /// @brief Method SetDefaultFallbacks, addr 0x5f34ee8, size 0xc4, virtual true, abstract: false, final false
+  /// @brief Method SetDefaultFallbacks, addr 0x5f1c154, size 0xc4, virtual true, abstract: false, final false
   inline void SetDefaultFallbacks();
 
   constexpr bool const& __cordl_internal_get__emitUTF8Identifier() const;
@@ -307,20 +307,20 @@ public:
 
   constexpr void __cordl_internal_set__isThrowException(bool value);
 
-  /// @brief Method .ctor, addr 0x5f34e18, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f1c084, size 0x30, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5f34e48, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f1c0b4, size 0x40, virtual false, abstract: false, final false
   inline void _ctor(bool encoderShouldEmitUTF8Identifier);
 
-  /// @brief Method .ctor, addr 0x5f34e88, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f1c0f4, size 0x60, virtual false, abstract: false, final false
   inline void _ctor(bool encoderShouldEmitUTF8Identifier, bool throwOnInvalidBytes);
 
   static inline ::GlobalNamespace::UTF8Encoding_UTF8EncodingSealed* getStaticF_s_default();
 
   static inline ::ArrayW<uint8_t> getStaticF_s_preamble();
 
-  /// @brief Method get_Preamble, addr 0x5f37e58, size 0x164, virtual true, abstract: false, final false
+  /// @brief Method get_Preamble, addr 0x5f1f0c4, size 0x164, virtual true, abstract: false, final false
   inline ::System::ReadOnlySpan_1<uint8_t> get_Preamble();
 
   static inline void setStaticF_s_default(::GlobalNamespace::UTF8Encoding_UTF8EncodingSealed* value);

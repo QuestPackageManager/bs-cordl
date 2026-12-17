@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/ProBuilder/Poly2Tri/DTSweepContext.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/ProBuilder/Poly2Tri/zzzz__TriangulationContext_def.hpp"
@@ -81,43 +81,43 @@ public:
   /// @brief Field _comparator, offset 0x70, size 0x8
   __declspec(property(get = __cordl_internal_get__comparator, put = __cordl_internal_set__comparator)) ::UnityEngine::ProBuilder::Poly2Tri::DTSweepPointComparator* _comparator;
 
-  /// @brief Method AddNode, addr 0x6b18fe0, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method AddNode, addr 0x6b00258, size 0x14, virtual false, abstract: false, final false
   inline void AddNode(::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode* node);
 
-  /// @brief Method Clear, addr 0x6b1b2c4, size 0x80, virtual true, abstract: false, final false
+  /// @brief Method Clear, addr 0x6b0253c, size 0x80, virtual true, abstract: false, final false
   inline void Clear();
 
-  /// @brief Method CreateAdvancingFront, addr 0x6b17830, size 0x21c, virtual false, abstract: false, final false
+  /// @brief Method CreateAdvancingFront, addr 0x6afeaa8, size 0x21c, virtual false, abstract: false, final false
   inline void CreateAdvancingFront();
 
-  /// @brief Method FinalizeTriangulation, addr 0x6b18a04, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method FinalizeTriangulation, addr 0x6affc7c, size 0xfc, virtual false, abstract: false, final false
   inline void FinalizeTriangulation();
 
-  /// @brief Method LocateNode, addr 0x6b18df0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method LocateNode, addr 0x6b00068, size 0x20, virtual false, abstract: false, final false
   inline ::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode* LocateNode(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* point);
 
-  /// @brief Method MapTriangleToNodes, addr 0x6b188cc, size 0xd4, virtual false, abstract: false, final false
+  /// @brief Method MapTriangleToNodes, addr 0x6affb44, size 0xd4, virtual false, abstract: false, final false
   inline void MapTriangleToNodes(::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle* t);
 
-  /// @brief Method MeshClean, addr 0x6b18dec, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method MeshClean, addr 0x6b00064, size 0x4, virtual false, abstract: false, final false
   inline void MeshClean(::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle* triangle);
 
-  /// @brief Method MeshCleanReq, addr 0x6b1b1a0, size 0x124, virtual false, abstract: false, final false
+  /// @brief Method MeshCleanReq, addr 0x6b02418, size 0x124, virtual false, abstract: false, final false
   inline void MeshCleanReq(::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle* triangle);
 
-  /// @brief Method NewConstraint, addr 0x6b1b740, size 0x6c, virtual true, abstract: false, final false
+  /// @brief Method NewConstraint, addr 0x6b029b8, size 0x6c, virtual true, abstract: false, final false
   inline ::UnityEngine::ProBuilder::Poly2Tri::TriangulationConstraint* NewConstraint(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* a,
                                                                                      ::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* b);
 
   static inline ::UnityEngine::ProBuilder::Poly2Tri::DTSweepContext* New_ctor();
 
-  /// @brief Method PrepareTriangulation, addr 0x6b1b3cc, size 0x260, virtual true, abstract: false, final false
+  /// @brief Method PrepareTriangulation, addr 0x6b02644, size 0x260, virtual true, abstract: false, final false
   inline void PrepareTriangulation(::UnityEngine::ProBuilder::Poly2Tri::Triangulatable* t);
 
-  /// @brief Method RemoveFromList, addr 0x6b189a0, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method RemoveFromList, addr 0x6affc18, size 0x64, virtual false, abstract: false, final false
   inline void RemoveFromList(::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle* triangle);
 
-  /// @brief Method RemoveNode, addr 0x6b1ae20, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method RemoveNode, addr 0x6b02098, size 0x14, virtual false, abstract: false, final false
   inline void RemoveNode(::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode* node);
 
   constexpr float_t const& __cordl_internal_get_ALPHA() const;
@@ -162,32 +162,32 @@ public:
 
   constexpr void __cordl_internal_set__comparator(::UnityEngine::ProBuilder::Poly2Tri::DTSweepPointComparator* value);
 
-  /// @brief Method .ctor, addr 0x6b14af8, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6afbd70, size 0xc0, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_Algorithm, addr 0x6b1b7ac, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Algorithm, addr 0x6b02a24, size 0x8, virtual true, abstract: false, final false
   inline ::UnityEngine::ProBuilder::Poly2Tri::TriangulationAlgorithm get_Algorithm();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Head, addr 0x6b1b038, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Head, addr 0x6b022b0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* get_Head();
 
-  /// @brief Method get_IsDebugEnabled, addr 0x6b1b11c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_IsDebugEnabled, addr 0x6b02394, size 0x8, virtual true, abstract: false, final false
   inline bool get_IsDebugEnabled();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Tail, addr 0x6b1b048, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Tail, addr 0x6b022c0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* get_Tail();
 
   /// [CompilerGenerated]
-  /// @brief Method set_Head, addr 0x6b1b040, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Head, addr 0x6b022b8, size 0x8, virtual false, abstract: false, final false
   inline void set_Head(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* value);
 
-  /// @brief Method set_IsDebugEnabled, addr 0x6b1b124, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method set_IsDebugEnabled, addr 0x6b0239c, size 0x74, virtual true, abstract: false, final false
   inline void set_IsDebugEnabled(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Tail, addr 0x6b1b050, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Tail, addr 0x6b022c8, size 0x8, virtual false, abstract: false, final false
   inline void set_Tail(::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* value);
 
 protected:
@@ -205,7 +205,7 @@ public:
   DTSweepContext(DTSweepContext const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22636 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 22552 };
 
   /// @brief Field ALPHA, offset: 0x40, size: 0x4, def value: None
   float_t ___ALPHA;

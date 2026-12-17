@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Zenject/RunnableContext.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Zenject/zzzz__Context_def.hpp"
@@ -39,16 +39,16 @@ public:
   /// @brief Method CreateComponent, addr 0x0, size 0xffffffffffffffff, virtual false, abstract: false, final false
   template <typename T> static inline T CreateComponent(::UnityEngine::GameObject* gameObject);
 
-  /// @brief Method Initialize, addr 0x734a2e0, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method Initialize, addr 0x7331568, size 0xa0, virtual false, abstract: false, final false
   inline void Initialize();
 
   static inline ::Zenject::RunnableContext* New_ctor();
 
   /// [RuntimeInitializeOnLoadMethod((UnityEngine.RuntimeInitializeLoadType)4)]
-  /// @brief Method NoDomainReloadInit, addr 0x734d1a4, size 0x60, virtual false, abstract: false, final false
+  /// @brief Method NoDomainReloadInit, addr 0x733442c, size 0x60, virtual false, abstract: false, final false
   static inline void NoDomainReloadInit();
 
-  /// @brief Method Run, addr 0x734d214, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method Run, addr 0x733449c, size 0x74, virtual true, abstract: false, final false
   inline void Run();
 
   /// @brief Method RunInternal, addr 0x0, size 0xffffffffffffffff, virtual true, abstract: true, final false
@@ -67,22 +67,22 @@ public:
   constexpr void __cordl_internal_set__autoRun(bool value);
 
   /// [Preserve]
-  /// @brief Method __zenCreateInjectTypeInfo, addr 0x734d2d8, size 0x148, virtual false, abstract: false, final false
+  /// @brief Method __zenCreateInjectTypeInfo, addr 0x7334560, size 0x148, virtual false, abstract: false, final false
   static inline ::Zenject::InjectTypeInfo* __zenCreateInjectTypeInfo();
 
-  /// @brief Method .ctor, addr 0x734ac80, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x7331f08, size 0xc, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline bool getStaticF__staticAutoRun();
 
   /// [CompilerGenerated]
-  /// @brief Method get_Initialized, addr 0x734d204, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_Initialized, addr 0x733448c, size 0x8, virtual false, abstract: false, final false
   inline bool get_Initialized();
 
   static inline void setStaticF__staticAutoRun(bool value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_Initialized, addr 0x734d20c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_Initialized, addr 0x7334494, size 0x8, virtual false, abstract: false, final false
   inline void set_Initialized(bool value);
 
 protected:
@@ -100,7 +100,7 @@ public:
   RunnableContext(RunnableContext const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15499 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 15497 };
 
   /// [Tooltip("When false, wait until run method is explicitly called. Otherwise run on initialize")]
   /// [SerializeField]

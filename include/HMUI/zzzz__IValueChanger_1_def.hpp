@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "HMUI/IValueChanger_1.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 CORDL_MODULE_EXPORT(IValueChanger_1)
@@ -36,7 +36,7 @@ public:
   IValueChanger_1(IValueChanger_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19631 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 19629 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

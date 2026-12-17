@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/VFX/Utility/VFXRaycastBinder.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/VFX/Utility/zzzz__VFXBinderBase_def.hpp"
 #include "UnityEngine/zzzz__LayerMask_def.hpp"
 #include "UnityEngine/zzzz__RaycastHit_def.hpp"
 #include "UnityEngine/zzzz__Vector3_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -75,7 +75,7 @@ public:
   static ::UnityEngine::VFX::Utility::VFXRaycastBinder_Space const World;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20329 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20327 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -142,24 +142,24 @@ public:
   __declspec(property(get = __cordl_internal_get_m_TargetPosition_position,
                       put = __cordl_internal_set_m_TargetPosition_position)) ::UnityEngine::VFX::Utility::ExposedProperty* m_TargetPosition_position;
 
-  /// @brief Method IsValid, addr 0x6e62178, size 0xec, virtual true, abstract: false, final false
+  /// @brief Method IsValid, addr 0x6e493f0, size 0xec, virtual true, abstract: false, final false
   inline bool IsValid(::UnityEngine::VFX::VisualEffect* component);
 
   static inline ::UnityEngine::VFX::Utility::VFXRaycastBinder* New_ctor();
 
-  /// @brief Method OnEnable, addr 0x6e6215c, size 0x18, virtual true, abstract: false, final false
+  /// @brief Method OnEnable, addr 0x6e493d4, size 0x18, virtual true, abstract: false, final false
   inline void OnEnable();
 
-  /// @brief Method OnValidate, addr 0x6e62174, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method OnValidate, addr 0x6e493ec, size 0x4, virtual false, abstract: false, final false
   inline void OnValidate();
 
-  /// @brief Method ToString, addr 0x6e6247c, size 0x1e8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6e496f4, size 0x1e8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
-  /// @brief Method UpdateBinding, addr 0x6e62264, size 0x218, virtual true, abstract: false, final false
+  /// @brief Method UpdateBinding, addr 0x6e494dc, size 0x218, virtual true, abstract: false, final false
   inline void UpdateBinding(::UnityEngine::VFX::VisualEffect* component);
 
-  /// @brief Method UpdateSubProperties, addr 0x6e6203c, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method UpdateSubProperties, addr 0x6e492b4, size 0xa8, virtual false, abstract: false, final false
   inline void UpdateSubProperties();
 
   constexpr ::UnityEngine::LayerMask const& __cordl_internal_get_Layers() const;
@@ -228,25 +228,25 @@ public:
 
   constexpr void __cordl_internal_set_m_TargetPosition_position(::UnityEngine::VFX::Utility::ExposedProperty* value);
 
-  /// @brief Method .ctor, addr 0x6e62664, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6e498dc, size 0x100, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_TargetHit, addr 0x6e62124, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_TargetHit, addr 0x6e4939c, size 0x18, virtual false, abstract: false, final false
   inline ::StringW get_TargetHit();
 
-  /// @brief Method get_TargetNormal, addr 0x6e620e4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_TargetNormal, addr 0x6e4935c, size 0x18, virtual false, abstract: false, final false
   inline ::StringW get_TargetNormal();
 
-  /// @brief Method get_TargetPosition, addr 0x6e61ffc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method get_TargetPosition, addr 0x6e49274, size 0x18, virtual false, abstract: false, final false
   inline ::StringW get_TargetPosition();
 
-  /// @brief Method set_TargetHit, addr 0x6e6213c, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_TargetHit, addr 0x6e493b4, size 0x20, virtual false, abstract: false, final false
   inline void set_TargetHit(::StringW value);
 
-  /// @brief Method set_TargetNormal, addr 0x6e620fc, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method set_TargetNormal, addr 0x6e49374, size 0x28, virtual false, abstract: false, final false
   inline void set_TargetNormal(::StringW value);
 
-  /// @brief Method set_TargetPosition, addr 0x6e62014, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method set_TargetPosition, addr 0x6e4928c, size 0x28, virtual false, abstract: false, final false
   inline void set_TargetPosition(::StringW value);
 
 protected:
@@ -264,7 +264,7 @@ public:
   VFXRaycastBinder(VFXRaycastBinder const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20330 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20328 };
 
   /// [VFXPropertyBinding(new[] { "UnityEditor.VFX.Position" })]
   /// [SerializeField]

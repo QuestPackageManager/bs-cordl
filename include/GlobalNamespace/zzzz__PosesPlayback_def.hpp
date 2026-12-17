@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/PosesPlayback.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__MonoBehaviour_def.hpp"
 #include "UnityEngine/zzzz__Transform_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cmath>
 #include <cstdint>
 CORDL_MODULE_EXPORT(PosesPlayback)
@@ -52,21 +52,21 @@ public:
   /// @brief Field _transforms, offset 0x30, size 0x8
   __declspec(property(get = __cordl_internal_get__transforms, put = __cordl_internal_set__transforms)) ::ArrayW<::UnityW<::UnityEngine::Transform>> _transforms;
 
-  /// @brief Method Init, addr 0x5d3b0a4, size 0x268, virtual false, abstract: false, final false
+  /// @brief Method Init, addr 0x5d22964, size 0x268, virtual false, abstract: false, final false
   inline void Init(::ArrayW<::GlobalNamespace::PoseObject*> poseObjects, ::GlobalNamespace::PosesRecordingData* data, ::GlobalNamespace::IBeatSaberLogger* logger);
 
   static inline ::GlobalNamespace::PosesPlayback* New_ctor();
 
-  /// @brief Method PlaybackTick, addr 0x5d3d014, size 0x394, virtual false, abstract: false, final false
+  /// @brief Method PlaybackTick, addr 0x5d248d4, size 0x394, virtual false, abstract: false, final false
   inline void PlaybackTick(float_t time);
 
-  /// @brief Method StartPlayback, addr 0x5d3b7c4, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method StartPlayback, addr 0x5d23084, size 0xf0, virtual false, abstract: false, final false
   inline void StartPlayback();
 
-  /// @brief Method StopPlayback, addr 0x5d3b738, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method StopPlayback, addr 0x5d22ff8, size 0xc, virtual false, abstract: false, final false
   inline void StopPlayback();
 
-  /// @brief Method Update, addr 0x5d3cffc, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method Update, addr 0x5d248bc, size 0x18, virtual false, abstract: false, final false
   inline void Update();
 
   constexpr ::UnityW<::GlobalNamespace::AudioTimeSyncController> const& __cordl_internal_get__audioTimeSyncController() const;
@@ -99,7 +99,7 @@ public:
 
   constexpr void __cordl_internal_set__transforms(::ArrayW<::UnityW<::UnityEngine::Transform>> value);
 
-  /// @brief Method .ctor, addr 0x5d3d3a8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5d24c68, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:

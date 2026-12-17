@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "TMPro/WordWrapState.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "TMPro/zzzz__Extents_def.hpp"
@@ -116,7 +116,7 @@ public:
                           bool tagNoParsing, bool isNonBreakingSpace, ::UnityEngine::Quaternion fxRotation, ::UnityEngine::Vector3 fxScale) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16298 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16296 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x3b8 };

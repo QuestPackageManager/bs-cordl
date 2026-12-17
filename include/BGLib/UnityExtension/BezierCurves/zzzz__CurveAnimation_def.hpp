@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "BGLib/UnityExtension/BezierCurves/CurveAnimation.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -71,7 +71,7 @@ public:
   // Declarations
   static inline ::BGLib::UnityExtension::BezierCurves::CurveAnimation_CurveEvent* New_ctor();
 
-  /// @brief Method .ctor, addr 0x35db990, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35c61a8, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -89,7 +89,7 @@ public:
   CurveAnimation_CurveEvent(CurveAnimation_CurveEvent const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21462 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21460 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -126,7 +126,7 @@ public:
   CurveAnimation_CurveEvent_1(CurveAnimation_CurveEvent_1 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21463 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21461 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -168,26 +168,26 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method MoveNext, addr 0x35db99c, size 0x180, virtual true, abstract: false, final true
+  /// @brief Method MoveNext, addr 0x35c61b4, size 0x180, virtual true, abstract: false, final true
   inline bool MoveNext();
 
   /// @brief [DebuggerHidden]
   static inline ::BGLib::UnityExtension::BezierCurves::CurveAnimation__Animate_d__20* New_ctor(int32_t __1__state);
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x35dbb1c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.Generic.IEnumerator<System.Object>.get_Current, addr 0x35c6334, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_Generic_IEnumerator_System_Object__get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x35dbb24, size 0x38, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.Reset, addr 0x35c633c, size 0x38, virtual true, abstract: false, final true
   inline void System_Collections_IEnumerator_Reset();
 
   /// [DebuggerHidden]
-  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x35dbb5c, size 0x8, virtual true, abstract: false, final true
+  /// @brief Method System.Collections.IEnumerator.get_Current, addr 0x35c6374, size 0x8, virtual true, abstract: false, final true
   inline ::System::Object* System_Collections_IEnumerator_get_Current();
 
   /// [DebuggerHidden]
-  /// @brief Method System.IDisposable.Dispose, addr 0x35db998, size 0x4, virtual true, abstract: false, final true
+  /// @brief Method System.IDisposable.Dispose, addr 0x35c61b0, size 0x4, virtual true, abstract: false, final true
   inline void System_IDisposable_Dispose();
 
   constexpr int32_t const& __cordl_internal_get___1__state() const;
@@ -221,7 +221,7 @@ public:
   constexpr void __cordl_internal_set_withDelay(bool value);
 
   /// [DebuggerHidden]
-  /// @brief Method .ctor, addr 0x35db950, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35c6168, size 0x8, virtual false, abstract: false, final false
   inline void _ctor(int32_t __1__state);
 
   /// @brief Convert to "::System::Collections::Generic::IEnumerator_1<::System::Object*>"
@@ -248,7 +248,7 @@ public:
   CurveAnimation__Animate_d__20(CurveAnimation__Animate_d__20 const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21464 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21462 };
 
   /// @brief Field <>1__state, offset: 0x10, size: 0x4, def value: None
   int32_t _____1__state;
@@ -335,21 +335,21 @@ public:
   __declspec(property(get = __cordl_internal_get_onStart, put = __cordl_internal_set_onStart)) ::BGLib::UnityExtension::BezierCurves::CurveAnimation_CurveEvent* onStart;
 
   /// [IteratorStateMachine(typeof(BGLib.UnityExtension.BezierCurves.CurveAnimation::<Animate>d__20))]
-  /// @brief Method Animate, addr 0x35db8e8, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method Animate, addr 0x35c6100, size 0x68, virtual false, abstract: false, final false
   inline ::System::Collections::IEnumerator* Animate(bool withDelay);
 
-  /// @brief Method Animate, addr 0x35db7fc, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method Animate, addr 0x35c6014, size 0xa8, virtual false, abstract: false, final false
   inline void Animate(float_t t);
 
-  /// @brief Method Awake, addr 0x35db8a4, size 0x14, virtual false, abstract: false, final false
+  /// @brief Method Awake, addr 0x35c60bc, size 0x14, virtual false, abstract: false, final false
   inline void Awake();
 
-  /// @brief Method LateUpdate, addr 0x35db7e4, size 0x18, virtual false, abstract: false, final false
+  /// @brief Method LateUpdate, addr 0x35c5ffc, size 0x18, virtual false, abstract: false, final false
   inline void LateUpdate();
 
   static inline ::BGLib::UnityExtension::BezierCurves::CurveAnimation* New_ctor();
 
-  /// @brief Method StartAnimation, addr 0x35db8b8, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method StartAnimation, addr 0x35c60d0, size 0x30, virtual false, abstract: false, final false
   inline void StartAnimation(bool withDelay);
 
   constexpr ::UnityW<::BGLib::UnityExtension::BezierCurves::BaseBezierCurve> const& __cordl_internal_get__bezierCurve() const;
@@ -424,15 +424,15 @@ public:
 
   constexpr void __cordl_internal_set_onStart(::BGLib::UnityExtension::BezierCurves::CurveAnimation_CurveEvent* value);
 
-  /// @brief Method .ctor, addr 0x35db958, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x35c6170, size 0x38, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method get_isPlaying, addr 0x35db7d4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_isPlaying, addr 0x35c5fec, size 0x8, virtual false, abstract: false, final false
   inline bool get_isPlaying();
 
   /// [CompilerGenerated]
-  /// @brief Method set_isPlaying, addr 0x35db7dc, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_isPlaying, addr 0x35c5ff4, size 0x8, virtual false, abstract: false, final false
   inline void set_isPlaying(bool value);
 
 protected:
@@ -450,7 +450,7 @@ public:
   CurveAnimation(CurveAnimation const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21465 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21463 };
 
   /// [SerializeField]
   /// @brief Field _bezierCurve, offset: 0x20, size: 0x8, def value: None

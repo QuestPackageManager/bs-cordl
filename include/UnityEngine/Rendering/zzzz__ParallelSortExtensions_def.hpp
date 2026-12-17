@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/ParallelSortExtensions.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -67,7 +67,7 @@ public:
   /// @brief Convert operator to "::Unity::Jobs::IJobFor"
   constexpr operator ::Unity::Jobs::IJobFor*();
 
-  /// @brief Method Execute, addr 0x6cadf5c, size 0x68, virtual true, abstract: false, final true
+  /// @brief Method Execute, addr 0x6c951d4, size 0x68, virtual true, abstract: false, final true
   inline void Execute(int32_t index);
 
   /// @brief Convert to "::Unity::Jobs::IJobFor"
@@ -84,7 +84,7 @@ public:
                                                            ::Unity::Collections::NativeArray_1<int32_t> buckets) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18374 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18372 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x30 };
@@ -139,13 +139,13 @@ public:
   /// @brief Convert operator to "::Unity::Jobs::IJobFor"
   constexpr operator ::Unity::Jobs::IJobFor*();
 
-  /// @brief Method AtomicIncrement, addr 0x6cadfc4, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method AtomicIncrement, addr 0x6c9523c, size 0x68, virtual false, abstract: false, final false
   static inline int32_t AtomicIncrement(::Unity::Collections::NativeArray_1<int32_t> counter);
 
-  /// @brief Method Execute, addr 0x6cae074, size 0xec, virtual true, abstract: false, final true
+  /// @brief Method Execute, addr 0x6c952ec, size 0xec, virtual true, abstract: false, final true
   inline void Execute(int32_t index);
 
-  /// @brief Method JobIndexPrefixSum, addr 0x6cae02c, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method JobIndexPrefixSum, addr 0x6c952a4, size 0x48, virtual false, abstract: false, final false
   inline int32_t JobIndexPrefixSum(int32_t sum, int32_t i);
 
   /// @brief Convert to "::Unity::Jobs::IJobFor"
@@ -165,7 +165,7 @@ public:
                                                               ::Unity::Collections::NativeArray_1<int32_t> buckets, ::Unity::Collections::NativeArray_1<int32_t> indices) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18375 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18373 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x58 };
@@ -235,7 +235,7 @@ public:
   /// @brief Convert operator to "::Unity::Jobs::IJobFor"
   constexpr operator ::Unity::Jobs::IJobFor*();
 
-  /// @brief Method Execute, addr 0x6cae160, size 0x78, virtual true, abstract: false, final true
+  /// @brief Method Execute, addr 0x6c953d8, size 0x78, virtual true, abstract: false, final true
   inline void Execute(int32_t index);
 
   /// @brief Convert to "::Unity::Jobs::IJobFor"
@@ -250,7 +250,7 @@ public:
   constexpr ParallelSortExtensions_RadixSortPrefixSumJob(int32_t jobsCount, ::Unity::Collections::NativeArray_1<int32_t> indicesSum, ::Unity::Collections::NativeArray_1<int32_t> indices) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18376 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18374 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x28 };
@@ -292,7 +292,7 @@ public:
   /// @brief Convert operator to "::Unity::Jobs::IJobFor"
   constexpr operator ::Unity::Jobs::IJobFor*();
 
-  /// @brief Method Execute, addr 0x6cae1d8, size 0x70, virtual true, abstract: false, final true
+  /// @brief Method Execute, addr 0x6c95450, size 0x70, virtual true, abstract: false, final true
   inline void Execute(int32_t index);
 
   /// @brief Convert to "::Unity::Jobs::IJobFor"
@@ -310,7 +310,7 @@ public:
                                                           ::Unity::Collections::NativeArray_1<int32_t> arraySorted) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18377 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18375 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x38 };
@@ -372,11 +372,11 @@ public:
   using RadixSortPrefixSumJob = ::UnityEngine::Rendering::ParallelSortExtensions_RadixSortPrefixSumJob;
 
   /// [Extension]
-  /// @brief Method ParallelSort, addr 0x6cada60, size 0x4e0, virtual false, abstract: false, final false
+  /// @brief Method ParallelSort, addr 0x6c94cd8, size 0x4e0, virtual false, abstract: false, final false
   static inline ::Unity::Jobs::JobHandle ParallelSort(::Unity::Collections::NativeArray_1<int32_t> array);
 
   /// [CompilerGenerated]
-  /// @brief Method <ParallelSort>g__Swap|2_0, addr 0x6cadf40, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method <ParallelSort>g__Swap|2_0, addr 0x6c951b8, size 0x1c, virtual false, abstract: false, final false
   static inline void _ParallelSort_g__Swap_2_0(::by_ref<::Unity::Collections::NativeArray_1<int32_t>> a, ::by_ref<::Unity::Collections::NativeArray_1<int32_t>> b);
 
 protected:
@@ -394,7 +394,7 @@ public:
   ParallelSortExtensions(ParallelSortExtensions const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18378 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 18376 };
 
   /// @brief Field kMinRadixSortArraySize offset 0xffffffff size 0x4
   static constexpr int32_t kMinRadixSortArraySize{ static_cast<int32_t>(0x800) };

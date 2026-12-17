@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/ConverterGroup.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
 #include "Unity/Properties/zzzz__ConversionRegistry_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(ConverterGroup)
 namespace Unity::Properties {
 struct ConversionRegistry;
@@ -80,13 +80,13 @@ public:
 
   constexpr void __cordl_internal_set_m_Registry(::Unity::Properties::ConversionRegistry value);
 
-  /// @brief Method .ctor, addr 0x70c5ff0, size 0x24, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x70ad274, size 0x24, virtual false, abstract: false, final false
   inline void _ctor(::StringW id, ::StringW displayName, ::StringW description);
 
-  /// @brief Method get_registerRef, addr 0x70c5fe8, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_registerRef, addr 0x70ad26c, size 0x8, virtual false, abstract: false, final false
   inline ::by_ref<::Unity::Properties::ConversionRegistry> get_registerRef();
 
-  /// @brief Method get_registry, addr 0x70c5fdc, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_registry, addr 0x70ad260, size 0xc, virtual false, abstract: false, final false
   inline ::Unity::Properties::ConversionRegistry get_registry();
 
 protected:

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Globalization/HebrewNumberParsingContext.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Globalization/zzzz__HebrewNumber_def.hpp"
@@ -21,7 +21,7 @@ namespace System::Globalization {
 struct CORDL_TYPE HebrewNumberParsingContext {
 public:
   // Declarations
-  /// @brief Method .ctor, addr 0x6011c94, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5ff8f00, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(int32_t result);
 
   // Ctor Parameters []

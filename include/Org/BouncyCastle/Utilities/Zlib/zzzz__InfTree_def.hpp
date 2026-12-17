@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Utilities/Zlib/InfTree.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(InfTree)
 namespace Org::BouncyCastle::Utilities::Zlib {
@@ -98,7 +98,7 @@ public:
 
   constexpr void __cordl_internal_set_x(::ArrayW<int32_t> value);
 
-  /// @brief Method .ctor, addr 0x38e4614, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38cee2c, size 0x10, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<int32_t> getStaticF_cpdext();
@@ -113,22 +113,22 @@ public:
 
   static inline ::ArrayW<int32_t> getStaticF_fixed_tl();
 
-  /// @brief Method huft_build, addr 0x38e7ea8, size 0x79c, virtual false, abstract: false, final false
+  /// @brief Method huft_build, addr 0x38d26c0, size 0x79c, virtual false, abstract: false, final false
   inline int32_t huft_build(::ArrayW<int32_t> b, int32_t bindex, int32_t n, int32_t s, ::ArrayW<int32_t> d, ::ArrayW<int32_t> e, ::ArrayW<int32_t> t, ::ArrayW<int32_t> m, ::ArrayW<int32_t> hp,
                             ::ArrayW<int32_t> hn, ::ArrayW<int32_t> v);
 
-  /// @brief Method inflate_trees_bits, addr 0x38e5a40, size 0x12c, virtual false, abstract: false, final false
+  /// @brief Method inflate_trees_bits, addr 0x38d0258, size 0x12c, virtual false, abstract: false, final false
   inline int32_t inflate_trees_bits(::ArrayW<int32_t> c, ::ArrayW<int32_t> bb, ::ArrayW<int32_t> tb, ::ArrayW<int32_t> hp, ::Org::BouncyCastle::Utilities::Zlib::ZStream* z);
 
-  /// @brief Method inflate_trees_dynamic, addr 0x38e5b6c, size 0x27c, virtual false, abstract: false, final false
+  /// @brief Method inflate_trees_dynamic, addr 0x38d0384, size 0x27c, virtual false, abstract: false, final false
   inline int32_t inflate_trees_dynamic(int32_t nl, int32_t nd, ::ArrayW<int32_t> c, ::ArrayW<int32_t> bl, ::ArrayW<int32_t> bd, ::ArrayW<int32_t> tl, ::ArrayW<int32_t> td, ::ArrayW<int32_t> hp,
                                        ::Org::BouncyCastle::Utilities::Zlib::ZStream* z);
 
-  /// @brief Method inflate_trees_fixed, addr 0x38e5940, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method inflate_trees_fixed, addr 0x38d0158, size 0xdc, virtual false, abstract: false, final false
   static inline int32_t inflate_trees_fixed(::ArrayW<int32_t> bl, ::ArrayW<int32_t> bd, ::ArrayW<::ArrayW<int32_t>> tl, ::ArrayW<::ArrayW<int32_t>> td,
                                             ::Org::BouncyCastle::Utilities::Zlib::ZStream* z);
 
-  /// @brief Method initWorkArea, addr 0x38e8644, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method initWorkArea, addr 0x38d2e5c, size 0x1b8, virtual false, abstract: false, final false
   inline void initWorkArea(int32_t vsize);
 
   static inline void setStaticF_cpdext(::ArrayW<int32_t> value);

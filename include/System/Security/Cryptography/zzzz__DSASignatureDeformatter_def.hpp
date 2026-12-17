@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Security/Cryptography/DSASignatureDeformatter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/Security/Cryptography/zzzz__AsymmetricSignatureDeformatter_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(DSASignatureDeformatter)
 namespace System::Security::Cryptography {
@@ -39,13 +39,13 @@ public:
 
   static inline ::System::Security::Cryptography::DSASignatureDeformatter* New_ctor(::System::Security::Cryptography::AsymmetricAlgorithm* key);
 
-  /// @brief Method SetHashAlgorithm, addr 0x5f4fae8, size 0xbc, virtual true, abstract: false, final false
+  /// @brief Method SetHashAlgorithm, addr 0x5f36d54, size 0xbc, virtual true, abstract: false, final false
   inline void SetHashAlgorithm(::StringW strName);
 
-  /// @brief Method SetKey, addr 0x5f4f9f0, size 0xf8, virtual true, abstract: false, final false
+  /// @brief Method SetKey, addr 0x5f36c5c, size 0xf8, virtual true, abstract: false, final false
   inline void SetKey(::System::Security::Cryptography::AsymmetricAlgorithm* key);
 
-  /// @brief Method VerifySignature, addr 0x5f4fba4, size 0xd8, virtual true, abstract: false, final false
+  /// @brief Method VerifySignature, addr 0x5f36e10, size 0xd8, virtual true, abstract: false, final false
   inline bool VerifySignature(::ArrayW<uint8_t> rgbHash, ::ArrayW<uint8_t> rgbSignature);
 
   constexpr ::System::Security::Cryptography::DSA* const& __cordl_internal_get__dsaKey() const;
@@ -60,10 +60,10 @@ public:
 
   constexpr void __cordl_internal_set__oid(::StringW value);
 
-  /// @brief Method .ctor, addr 0x5f4f874, size 0x7c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f36ae0, size 0x7c, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x5f4f8f0, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x5f36b5c, size 0x100, virtual false, abstract: false, final false
   inline void _ctor(::System::Security::Cryptography::AsymmetricAlgorithm* key);
 
 protected:

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/TextMesh.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/zzzz__Component_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(TextMesh)
 namespace System {
 struct IntPtr;
@@ -38,25 +38,25 @@ public:
 
   static inline ::UnityEngine::TextMesh* New_ctor();
 
-  /// @brief Method .ctor, addr 0x70a7fa0, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x708f224, size 0x8, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method get_alignment, addr 0x70a7e10, size 0x80, virtual false, abstract: false, final false
+  /// @brief Method get_alignment, addr 0x708f094, size 0x80, virtual false, abstract: false, final false
   inline ::UnityEngine::TextAlignment get_alignment();
 
-  /// @brief Method get_alignment_Injected, addr 0x70a7e90, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method get_alignment_Injected, addr 0x708f114, size 0x3c, virtual false, abstract: false, final false
   static inline ::UnityEngine::TextAlignment get_alignment_Injected(::System::IntPtr _unity_self);
 
-  /// @brief Method set_alignment, addr 0x70a7ecc, size 0x90, virtual false, abstract: false, final false
+  /// @brief Method set_alignment, addr 0x708f150, size 0x90, virtual false, abstract: false, final false
   inline void set_alignment(::UnityEngine::TextAlignment value);
 
-  /// @brief Method set_alignment_Injected, addr 0x70a7f5c, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_alignment_Injected, addr 0x708f1e0, size 0x44, virtual false, abstract: false, final false
   static inline void set_alignment_Injected(::System::IntPtr _unity_self, ::UnityEngine::TextAlignment value);
 
-  /// @brief Method set_text, addr 0x70a7c64, size 0x168, virtual false, abstract: false, final false
+  /// @brief Method set_text, addr 0x708eee8, size 0x168, virtual false, abstract: false, final false
   inline void set_text(::StringW value);
 
-  /// @brief Method set_text_Injected, addr 0x70a7dcc, size 0x44, virtual false, abstract: false, final false
+  /// @brief Method set_text_Injected, addr 0x708f050, size 0x44, virtual false, abstract: false, final false
   static inline void set_text_Injected(::System::IntPtr _unity_self, ::by_ref<::UnityEngine::Bindings::ManagedSpanWrapper> value);
 
 protected:
@@ -74,7 +74,7 @@ public:
   TextMesh(TextMesh const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23695 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23611 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

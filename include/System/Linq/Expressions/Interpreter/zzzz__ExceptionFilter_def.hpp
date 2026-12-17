@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Linq/Expressions/Interpreter/ExceptionFilter.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -49,7 +49,7 @@ public:
 
   constexpr void __cordl_internal_set_StartIndex(int32_t value);
 
-  /// @brief Method .ctor, addr 0x63f9f08, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63e1180, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(int32_t labelIndex, int32_t start, int32_t end);
 
 protected:
@@ -67,7 +67,7 @@ public:
   ExceptionFilter(ExceptionFilter const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16994 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 16992 };
 
   /// @brief Field LabelIndex, offset: 0x10, size: 0x4, def value: None
   int32_t ___LabelIndex;

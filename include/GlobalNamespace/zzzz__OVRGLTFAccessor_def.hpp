@@ -1,13 +1,13 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRGLTFAccessor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "GlobalNamespace/zzzz__OVRGLTFComponentType_def.hpp"
 #include "GlobalNamespace/zzzz__OVRGLTFType_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
@@ -105,7 +105,7 @@ public:
                                          int32_t ByteOffset, int32_t Count, ::OVRSimpleJSON::JSONNode* Min, ::OVRSimpleJSON::JSONNode* Max) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7277 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7275 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x28 };
@@ -173,7 +173,7 @@ public:
   constexpr OVRGLTFAccessor_GLTFBufferView(int32_t BufferIndex, int32_t ByteOffset, int32_t ByteLength, int32_t ByteStride) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7278 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7276 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x10 };
@@ -219,7 +219,7 @@ public:
   constexpr OVRGLTFAccessor_GLTFBuffer(int32_t ByteLength) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7279 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7277 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -289,70 +289,70 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Dispose, addr 0x627afe8, size 0x20, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6262254, size 0x20, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method GetDataCount, addr 0x627b008, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method GetDataCount, addr 0x6262274, size 0x8, virtual false, abstract: false, final false
   inline int32_t GetDataCount();
 
-  /// @brief Method GetMaxValueForType, addr 0x627a034, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method GetMaxValueForType, addr 0x62612a0, size 0x100, virtual false, abstract: false, final false
   inline float_t GetMaxValueForType(::GlobalNamespace::OVRGLTFComponentType type);
 
-  /// @brief Method GetStrideForType, addr 0x6278aec, size 0x100, virtual false, abstract: false, final false
+  /// @brief Method GetStrideForType, addr 0x625fd58, size 0x100, virtual false, abstract: false, final false
   inline int32_t GetStrideForType(::GlobalNamespace::OVRGLTFComponentType type);
 
   static inline ::GlobalNamespace::OVRGLTFAccessor* New_ctor(::OVRSimpleJSON::JSONNode* accessorsRoot, ::OVRSimpleJSON::JSONNode* bufferViewsRoot, ::OVRSimpleJSON::JSONNode* buffersRoot,
                                                              ::System::IO::BinaryReader* binaryChunkReader, int32_t binaryChinkStart, int32_t binaryChunkLength);
 
-  /// @brief Method ReadAsFloat, addr 0x62791a0, size 0x194, virtual false, abstract: false, final false
+  /// @brief Method ReadAsFloat, addr 0x626040c, size 0x194, virtual false, abstract: false, final false
   static inline float_t ReadAsFloat(::System::IO::BinaryReader* reader, ::GlobalNamespace::OVRGLTFComponentType type);
 
-  /// @brief Method ReadAsInt, addr 0x62793dc, size 0x19c, virtual false, abstract: false, final false
+  /// @brief Method ReadAsInt, addr 0x6260648, size 0x19c, virtual false, abstract: false, final false
   static inline int32_t ReadAsInt(::System::IO::BinaryReader* reader, ::GlobalNamespace::OVRGLTFComponentType type);
 
-  /// @brief Method ReadBuffer, addr 0x627aeec, size 0xfc, virtual false, abstract: false, final false
+  /// @brief Method ReadBuffer, addr 0x6262158, size 0xfc, virtual false, abstract: false, final false
   inline ::ArrayW<uint8_t> ReadBuffer(int32_t bufferViewIndex);
 
-  /// @brief Method ReadColor, addr 0x6279c24, size 0x410, virtual false, abstract: false, final false
+  /// @brief Method ReadColor, addr 0x6260e90, size 0x410, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Color> ReadColor();
 
-  /// @brief Method ReadFloat, addr 0x627901c, size 0x184, virtual false, abstract: false, final false
+  /// @brief Method ReadFloat, addr 0x6260288, size 0x184, virtual false, abstract: false, final false
   inline ::ArrayW<float_t> ReadFloat();
 
-  /// @brief Method ReadInt, addr 0x6279334, size 0xa8, virtual false, abstract: false, final false
+  /// @brief Method ReadInt, addr 0x62605a0, size 0xa8, virtual false, abstract: false, final false
   inline ::ArrayW<int32_t> ReadInt();
 
-  /// @brief Method ReadJoints, addr 0x627a41c, size 0x1b8, virtual false, abstract: false, final false
+  /// @brief Method ReadJoints, addr 0x6261688, size 0x1b8, virtual false, abstract: false, final false
   inline void ReadJoints(::by_ref<::ArrayW<::UnityEngine::BoneWeight>> resultsBoneWeights);
 
-  /// @brief Method ReadMatrix4x4, addr 0x627a914, size 0x5d8, virtual false, abstract: false, final false
+  /// @brief Method ReadMatrix4x4, addr 0x6261b80, size 0x5d8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Matrix4x4> ReadMatrix4x4(::UnityEngine::Vector3 conversionScale);
 
-  /// @brief Method ReadQuaterion, addr 0x627a5d4, size 0x340, virtual false, abstract: false, final false
+  /// @brief Method ReadQuaterion, addr 0x6261840, size 0x340, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Quaternion> ReadQuaterion(::UnityEngine::Vector4 gltfToUnitySpaceRotation);
 
-  /// @brief Method ReadVector2, addr 0x6279578, size 0x1b4, virtual false, abstract: false, final false
+  /// @brief Method ReadVector2, addr 0x62607e4, size 0x1b4, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Vector2> ReadVector2();
 
-  /// @brief Method ReadVector3, addr 0x627972c, size 0x274, virtual false, abstract: false, final false
+  /// @brief Method ReadVector3, addr 0x6260998, size 0x274, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Vector3> ReadVector3(::UnityEngine::Vector3 conversionScale);
 
-  /// @brief Method ReadVector4, addr 0x62799a0, size 0x284, virtual false, abstract: false, final false
+  /// @brief Method ReadVector4, addr 0x6260c0c, size 0x284, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityEngine::Vector4> ReadVector4(::UnityEngine::Vector4 conversionScale);
 
-  /// @brief Method ReadWeights, addr 0x627a134, size 0x2e8, virtual false, abstract: false, final false
+  /// @brief Method ReadWeights, addr 0x62613a0, size 0x2e8, virtual false, abstract: false, final false
   inline void ReadWeights(::by_ref<::ArrayW<::UnityEngine::BoneWeight>> resultsBoneWeights);
 
-  /// @brief Method Seek, addr 0x6278d58, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method Seek, addr 0x625ffc4, size 0x1e0, virtual false, abstract: false, final false
   inline void Seek(int32_t accessorIndex, bool onlyBufferView);
 
-  /// @brief Method SeekStride, addr 0x6278f38, size 0xe4, virtual false, abstract: false, final false
+  /// @brief Method SeekStride, addr 0x62601a4, size 0xe4, virtual false, abstract: false, final false
   inline void SeekStride(int32_t strideIndex);
 
-  /// @brief Method ToOVRType, addr 0x6278bec, size 0x16c, virtual false, abstract: false, final false
+  /// @brief Method ToOVRType, addr 0x625fe58, size 0x16c, virtual false, abstract: false, final false
   static inline ::GlobalNamespace::OVRGLTFType ToOVRType(::StringW type);
 
-  /// @brief Method TryCreate, addr 0x62778b8, size 0x1a8, virtual false, abstract: false, final false
+  /// @brief Method TryCreate, addr 0x625eb24, size 0x1a8, virtual false, abstract: false, final false
   static inline bool TryCreate(::OVRSimpleJSON::JSONNode* accessorsRoot, ::OVRSimpleJSON::JSONNode* bufferViewsRoot, ::OVRSimpleJSON::JSONNode* buffersRoot, ::System::IO::Stream* binaryChunk,
                                ::by_ref<::GlobalNamespace::OVRGLTFAccessor*> dataAccessor);
 
@@ -428,7 +428,7 @@ public:
 
   constexpr void __cordl_internal_set__requireStrideSeek(bool value);
 
-  /// @brief Method .ctor, addr 0x6277a60, size 0x108c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x625eccc, size 0x108c, virtual false, abstract: false, final false
   inline void _ctor(::OVRSimpleJSON::JSONNode* accessorsRoot, ::OVRSimpleJSON::JSONNode* bufferViewsRoot, ::OVRSimpleJSON::JSONNode* buffersRoot, ::System::IO::BinaryReader* binaryChunkReader,
                     int32_t binaryChinkStart, int32_t binaryChunkLength);
 
@@ -450,7 +450,7 @@ public:
   OVRGLTFAccessor(OVRGLTFAccessor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7280 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7278 };
 
   /// @brief Field _accessors, offset: 0x10, size: 0x8, def value: None
   ::System::Collections::Generic::List_1<::GlobalNamespace::OVRGLTFAccessor_GLTFAccessor>* ____accessors;

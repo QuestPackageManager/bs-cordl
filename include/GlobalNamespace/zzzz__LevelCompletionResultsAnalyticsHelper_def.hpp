@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/LevelCompletionResultsAnalyticsHelper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(LevelCompletionResultsAnalyticsHelper)
 namespace BeatSaber::Analytics::Gameplay::EventSenders {
@@ -45,26 +45,26 @@ namespace GlobalNamespace {
 class CORDL_TYPE LevelCompletionResultsAnalyticsHelper : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method FillEventData, addr 0x5cff2c8, size 0xa2c, virtual false, abstract: false, final false
+  /// @brief Method FillEventData, addr 0x5ce6ee8, size 0xa2c, virtual false, abstract: false, final false
   static inline void FillEventData(::GlobalNamespace::LevelCompletionResults* levelCompletionResults, ::System::Collections::Generic::Dictionary_2<::StringW, ::StringW>* eventData);
 
-  /// @brief Method GetAnalyticsGameplayModifiers, addr 0x5cffd64, size 0x13c, virtual false, abstract: false, final false
+  /// @brief Method GetAnalyticsGameplayModifiers, addr 0x5ce7984, size 0x13c, virtual false, abstract: false, final false
   static inline ::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsGameplayModifiers* GetAnalyticsGameplayModifiers(::GlobalNamespace::GameplayModifiers* gameplayModifiers);
 
-  /// @brief Method GetAnalyticsPracticeSettings, addr 0x5cffcf4, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method GetAnalyticsPracticeSettings, addr 0x5ce7914, size 0x70, virtual false, abstract: false, final false
   static inline ::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapPracticeSettings* GetAnalyticsPracticeSettings(::GlobalNamespace::PracticeSettings* practiceSettings);
 
-  /// @brief Method GetBeatmapAttemptFinishGameplayEventDataForCampaign, addr 0x5d0005c, size 0x38, virtual false, abstract: false, final false
+  /// @brief Method GetBeatmapAttemptFinishGameplayEventDataForCampaign, addr 0x5ce7c7c, size 0x38, virtual false, abstract: false, final false
   static inline ::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapAttemptEventData*
   GetBeatmapAttemptFinishGameplayEventDataForCampaign(::GlobalNamespace::LevelCompletionResults* results, ::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapLevelData* levelData,
                                                       bool isMissionComplete, uint8_t missionObjectivesResultMask);
 
-  /// @brief Method GetBeatmapAttemptFinishGameplayEventDataForMultiplayer, addr 0x5d00094, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method GetBeatmapAttemptFinishGameplayEventDataForMultiplayer, addr 0x5ce7cb4, size 0x20, virtual false, abstract: false, final false
   static inline ::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapAttemptEventData*
   GetBeatmapAttemptFinishGameplayEventDataForMultiplayer(::GlobalNamespace::LevelCompletionResults* results, ::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapLevelData* levelData,
                                                          ::StringW matchId);
 
-  /// @brief Method GetStandardBeatmapAttemptFinishGameplayEventData, addr 0x5cffea0, size 0x1bc, virtual false, abstract: false, final false
+  /// @brief Method GetStandardBeatmapAttemptFinishGameplayEventData, addr 0x5ce7ac0, size 0x1bc, virtual false, abstract: false, final false
   static inline ::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapAttemptEventData*
   GetStandardBeatmapAttemptFinishGameplayEventData(::GlobalNamespace::LevelCompletionResults* results, ::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapLevelData* levelData);
 

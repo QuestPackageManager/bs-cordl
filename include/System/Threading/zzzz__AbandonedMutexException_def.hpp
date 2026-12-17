@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "System/Threading/AbandonedMutexException.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__SystemException_def.hpp"
@@ -44,7 +44,7 @@ public:
 
   static inline ::System::Threading::AbandonedMutexException* New_ctor(int32_t location, ::System::Threading::WaitHandle* handle);
 
-  /// @brief Method SetupException, addr 0x60ff370, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method SetupException, addr 0x60e65dc, size 0x70, virtual false, abstract: false, final false
   inline void SetupException(int32_t location, ::System::Threading::WaitHandle* handle);
 
   constexpr ::System::Threading::Mutex* const& __cordl_internal_get__mutex() const;
@@ -59,13 +59,13 @@ public:
 
   constexpr void __cordl_internal_set__mutexIndex(int32_t value);
 
-  /// @brief Method .ctor, addr 0x60ff248, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60e64b4, size 0x68, virtual false, abstract: false, final false
   inline void _ctor();
 
-  /// @brief Method .ctor, addr 0x60ff3e0, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60e664c, size 0x10, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* info, ::System::Runtime::Serialization::StreamingContext context);
 
-  /// @brief Method .ctor, addr 0x60ff2b0, size 0xc0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x60e651c, size 0xc0, virtual false, abstract: false, final false
   inline void _ctor(int32_t location, ::System::Threading::WaitHandle* handle);
 
 protected:

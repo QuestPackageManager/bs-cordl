@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Layout/LayoutNodeData.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/Layout/zzzz__FixedBuffer2_1_def.hpp"
@@ -124,25 +124,25 @@ public:
 
   __declspec(property(get = get_UsesMeasure, put = set_UsesMeasure)) bool UsesMeasure;
 
-  /// @brief Method get_HasNewLayout, addr 0x71d4fe4, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_HasNewLayout, addr 0x71bc268, size 0xc, virtual false, abstract: false, final false
   inline bool get_HasNewLayout();
 
-  /// @brief Method get_IsDirty, addr 0x71d4ee8, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_IsDirty, addr 0x71bc16c, size 0xc, virtual false, abstract: false, final false
   inline bool get_IsDirty();
 
-  /// @brief Method get_UsesMeasure, addr 0x71d5100, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method get_UsesMeasure, addr 0x71bc384, size 0xc, virtual false, abstract: false, final false
   inline bool get_UsesMeasure();
 
-  /// @brief Method set_HasNewLayout, addr 0x71d5074, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_HasNewLayout, addr 0x71bc2f8, size 0x20, virtual false, abstract: false, final false
   inline void set_HasNewLayout(bool value);
 
-  /// @brief Method set_IsDirty, addr 0x71d4f68, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method set_IsDirty, addr 0x71bc1ec, size 0x10, virtual false, abstract: false, final false
   inline void set_IsDirty(bool value);
 
-  /// @brief Method set_UsesBaseline, addr 0x71d7ef0, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_UsesBaseline, addr 0x71bf174, size 0x20, virtual false, abstract: false, final false
   inline void set_UsesBaseline(bool value);
 
-  /// @brief Method set_UsesMeasure, addr 0x71d5190, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method set_UsesMeasure, addr 0x71bc414, size 0x20, virtual false, abstract: false, final false
   inline void set_UsesMeasure(bool value);
 
   // Ctor Parameters []

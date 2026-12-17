@@ -1,12 +1,12 @@
 #pragma once
 // IWYU pragma private; include "BeatSaber/BeatAvatarSDK/AvatarPartsModel.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "BeatSaber/BeatAvatarSDK/zzzz__SkinColorSO_def.hpp"
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(AvatarPartsModel)
 namespace BeatSaber::BeatAvatarSDK {
@@ -102,13 +102,13 @@ public:
 
   __declspec(property(get = get_skinColors)) ::ArrayW<::UnityW<::BeatSaber::BeatAvatarSDK::SkinColorSO>> skinColors;
 
-  /// @brief Method GetColorIndexById, addr 0x3525a2c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method GetColorIndexById, addr 0x3519234, size 0x88, virtual false, abstract: false, final false
   inline int32_t GetColorIndexById(::StringW id);
 
-  /// @brief Method GetRandomColor, addr 0x3524b54, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method GetRandomColor, addr 0x351835c, size 0x68, virtual false, abstract: false, final false
   inline ::UnityW<::BeatSaber::BeatAvatarSDK::SkinColorSO> GetRandomColor();
 
-  /// @brief Method GetSkinColorById, addr 0x3525ab4, size 0x34, virtual false, abstract: false, final false
+  /// @brief Method GetSkinColorById, addr 0x35192bc, size 0x34, virtual false, abstract: false, final false
   inline ::UnityW<::BeatSaber::BeatAvatarSDK::SkinColorSO> GetSkinColorById(::StringW id);
 
   static inline ::BeatSaber::BeatAvatarSDK::AvatarPartsModel* New_ctor(::BeatSaber::BeatAvatarSDK::AvatarPartsModelSO* avatarPartData, ::BeatSaber::BeatAvatarSDK::SkinColorSetSO* skinColorSet);
@@ -167,39 +167,39 @@ public:
 
   constexpr void __cordl_internal_set__skinColors_k__BackingField(::ArrayW<::UnityW<::BeatSaber::BeatAvatarSDK::SkinColorSO>> value);
 
-  /// @brief Method .ctor, addr 0x35257b4, size 0x278, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x3518fbc, size 0x278, virtual false, abstract: false, final false
   inline void _ctor(::BeatSaber::BeatAvatarSDK::AvatarPartsModelSO* avatarPartData, ::BeatSaber::BeatAvatarSDK::SkinColorSetSO* skinColorSet);
 
   /// [CompilerGenerated]
-  /// @brief Method get_clothesCollection, addr 0x35257a4, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_clothesCollection, addr 0x3518fac, size 0x8, virtual false, abstract: false, final false
   inline ::BeatSaber::BeatAvatarSDK::AvatarPartCollection_1<::UnityW<::BeatSaber::BeatAvatarSDK::AvatarMeshPartSO>>* get_clothesCollection();
 
   /// [CompilerGenerated]
-  /// @brief Method get_eyesCollection, addr 0x352577c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_eyesCollection, addr 0x3518f84, size 0x8, virtual false, abstract: false, final false
   inline ::BeatSaber::BeatAvatarSDK::AvatarPartCollection_1<::UnityW<::BeatSaber::BeatAvatarSDK::AvatarSpritePartSO>>* get_eyesCollection();
 
   /// [CompilerGenerated]
-  /// @brief Method get_facialHairCollection, addr 0x3525794, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_facialHairCollection, addr 0x3518f9c, size 0x8, virtual false, abstract: false, final false
   inline ::BeatSaber::BeatAvatarSDK::AvatarPartCollection_1<::UnityW<::BeatSaber::BeatAvatarSDK::AvatarMeshPartSO>>* get_facialHairCollection();
 
   /// [CompilerGenerated]
-  /// @brief Method get_glassesCollection, addr 0x352578c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_glassesCollection, addr 0x3518f94, size 0x8, virtual false, abstract: false, final false
   inline ::BeatSaber::BeatAvatarSDK::AvatarPartCollection_1<::UnityW<::BeatSaber::BeatAvatarSDK::AvatarMeshPartSO>>* get_glassesCollection();
 
   /// [CompilerGenerated]
-  /// @brief Method get_handsCollection, addr 0x352579c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_handsCollection, addr 0x3518fa4, size 0x8, virtual false, abstract: false, final false
   inline ::BeatSaber::BeatAvatarSDK::AvatarPartCollection_1<::UnityW<::BeatSaber::BeatAvatarSDK::AvatarMeshPartSO>>* get_handsCollection();
 
   /// [CompilerGenerated]
-  /// @brief Method get_headTopCollection, addr 0x3525774, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_headTopCollection, addr 0x3518f7c, size 0x8, virtual false, abstract: false, final false
   inline ::BeatSaber::BeatAvatarSDK::AvatarPartCollection_1<::UnityW<::BeatSaber::BeatAvatarSDK::AvatarMeshPartSO>>* get_headTopCollection();
 
   /// [CompilerGenerated]
-  /// @brief Method get_mouthCollection, addr 0x3525784, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_mouthCollection, addr 0x3518f8c, size 0x8, virtual false, abstract: false, final false
   inline ::BeatSaber::BeatAvatarSDK::AvatarPartCollection_1<::UnityW<::BeatSaber::BeatAvatarSDK::AvatarSpritePartSO>>* get_mouthCollection();
 
   /// [CompilerGenerated]
-  /// @brief Method get_skinColors, addr 0x35257ac, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_skinColors, addr 0x3518fb4, size 0x8, virtual false, abstract: false, final false
   inline ::ArrayW<::UnityW<::BeatSaber::BeatAvatarSDK::SkinColorSO>> get_skinColors();
 
 protected:
@@ -217,7 +217,7 @@ public:
   AvatarPartsModel(AvatarPartsModel const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23157 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 23073 };
 
   /// [CompilerGenerated]
   /// @brief Field <headTopCollection>k__BackingField, offset: 0x10, size: 0x8, def value: None

@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "System/Net/FileWebRequest.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/IO/zzzz__FileAccess_def.hpp"
 #include "System/Net/zzzz__WebRequest_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstdint>
 CORDL_MODULE_EXPORT(FileWebRequest)
 namespace System::IO {
@@ -158,34 +158,34 @@ public:
   /// @brief Convert operator to "::System::Runtime::Serialization::ISerializable"
   constexpr operator ::System::Runtime::Serialization::ISerializable*() noexcept;
 
-  /// @brief Method Abort, addr 0x688901c, size 0x380, virtual true, abstract: false, final false
+  /// @brief Method Abort, addr 0x6870294, size 0x380, virtual true, abstract: false, final false
   inline void Abort();
 
-  /// @brief Method BeginGetRequestStream, addr 0x6887520, size 0x408, virtual true, abstract: false, final false
+  /// @brief Method BeginGetRequestStream, addr 0x686e798, size 0x408, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginGetRequestStream(::System::AsyncCallback* callback, ::System::Object* state);
 
-  /// @brief Method BeginGetResponse, addr 0x68879a8, size 0x30c, virtual true, abstract: false, final false
+  /// @brief Method BeginGetResponse, addr 0x686ec20, size 0x30c, virtual true, abstract: false, final false
   inline ::System::IAsyncResult* BeginGetResponse(::System::AsyncCallback* callback, ::System::Object* state);
 
-  /// @brief Method CanGetRequestStream, addr 0x6887928, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method CanGetRequestStream, addr 0x686eba0, size 0x78, virtual false, abstract: false, final false
   inline bool CanGetRequestStream();
 
-  /// @brief Method EndGetRequestStream, addr 0x6887cb4, size 0x300, virtual true, abstract: false, final false
+  /// @brief Method EndGetRequestStream, addr 0x686ef2c, size 0x300, virtual true, abstract: false, final false
   inline ::System::IO::Stream* EndGetRequestStream(::System::IAsyncResult* asyncResult);
 
-  /// @brief Method EndGetResponse, addr 0x6887fb4, size 0x300, virtual true, abstract: false, final false
+  /// @brief Method EndGetResponse, addr 0x686f22c, size 0x300, virtual true, abstract: false, final false
   inline ::System::Net::WebResponse* EndGetResponse(::System::IAsyncResult* asyncResult);
 
-  /// @brief Method GetObjectData, addr 0x6887074, size 0x290, virtual true, abstract: false, final false
+  /// @brief Method GetObjectData, addr 0x686e2ec, size 0x290, virtual true, abstract: false, final false
   inline void GetObjectData(::System::Runtime::Serialization::SerializationInfo* serializationInfo, ::System::Runtime::Serialization::StreamingContext streamingContext);
 
-  /// @brief Method GetRequestStreamCallback, addr 0x6888620, size 0x234, virtual false, abstract: false, final false
+  /// @brief Method GetRequestStreamCallback, addr 0x686f898, size 0x234, virtual false, abstract: false, final false
   static inline void GetRequestStreamCallback(::System::Object* state);
 
-  /// @brief Method GetResponse, addr 0x68882b4, size 0x36c, virtual true, abstract: false, final false
+  /// @brief Method GetResponse, addr 0x686f52c, size 0x36c, virtual true, abstract: false, final false
   inline ::System::Net::WebResponse* GetResponse();
 
-  /// @brief Method GetResponseCallback, addr 0x6888904, size 0x338, virtual false, abstract: false, final false
+  /// @brief Method GetResponseCallback, addr 0x686fb7c, size 0x338, virtual false, abstract: false, final false
   static inline void GetResponseCallback(::System::Object* state);
 
   /// @brief [Obsolete("Serialization is obsoleted for this type. http://go.microsoft.com/fwlink/?linkid=14202")]
@@ -193,11 +193,11 @@ public:
 
   static inline ::System::Net::FileWebRequest* New_ctor(::System::Uri* uri);
 
-  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x6887068, size 0xc, virtual true, abstract: false, final true
+  /// @brief Method System.Runtime.Serialization.ISerializable.GetObjectData, addr 0x686e2e0, size 0xc, virtual true, abstract: false, final true
   inline void System_Runtime_Serialization_ISerializable_GetObjectData(::System::Runtime::Serialization::SerializationInfo* serializationInfo,
                                                                        ::System::Runtime::Serialization::StreamingContext streamingContext);
 
-  /// @brief Method UnblockReader, addr 0x6888f1c, size 0xd8, virtual false, abstract: false, final false
+  /// @brief Method UnblockReader, addr 0x6870194, size 0xd8, virtual false, abstract: false, final false
   inline void UnblockReader();
 
   constexpr int32_t const& __cordl_internal_get_m_Aborted() const;
@@ -321,41 +321,41 @@ public:
   constexpr void __cordl_internal_set_m_writing(bool value);
 
   /// [Obsolete("Serialization is obsoleted for this type. http://go.microsoft.com/fwlink/?linkid=14202")]
-  /// @brief Method .ctor, addr 0x6886ca8, size 0x3c0, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x686df20, size 0x3c0, virtual false, abstract: false, final false
   inline void _ctor(::System::Runtime::Serialization::SerializationInfo* serializationInfo, ::System::Runtime::Serialization::StreamingContext streamingContext);
 
-  /// @brief Method .ctor, addr 0x6886b30, size 0x178, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x686dda8, size 0x178, virtual false, abstract: false, final false
   inline void _ctor(::System::Uri* uri);
 
   static inline ::System::Threading::WaitCallback* getStaticF_s_GetRequestStreamCallback();
 
   static inline ::System::Threading::WaitCallback* getStaticF_s_GetResponseCallback();
 
-  /// @brief Method get_Aborted, addr 0x6887304, size 0x10, virtual false, abstract: false, final false
+  /// @brief Method get_Aborted, addr 0x686e57c, size 0x10, virtual false, abstract: false, final false
   inline bool get_Aborted();
 
-  /// @brief Method get_ContentLength, addr 0x688731c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_ContentLength, addr 0x686e594, size 0x8, virtual true, abstract: false, final false
   inline int64_t get_ContentLength();
 
-  /// @brief Method get_Credentials, addr 0x6887394, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Credentials, addr 0x686e60c, size 0x8, virtual true, abstract: false, final false
   inline ::System::Net::ICredentials* get_Credentials();
 
-  /// @brief Method get_Headers, addr 0x68873a4, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Headers, addr 0x686e61c, size 0x8, virtual true, abstract: false, final false
   inline ::System::Net::WebHeaderCollection* get_Headers();
 
-  /// @brief Method get_Method, addr 0x68873ac, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Method, addr 0x686e624, size 0x8, virtual true, abstract: false, final false
   inline ::StringW get_Method();
 
-  /// @brief Method get_Proxy, addr 0x688748c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Proxy, addr 0x686e704, size 0x8, virtual true, abstract: false, final false
   inline ::System::Net::IWebProxy* get_Proxy();
 
-  /// @brief Method get_RequestUri, addr 0x6887518, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_RequestUri, addr 0x686e790, size 0x8, virtual true, abstract: false, final false
   inline ::System::Uri* get_RequestUri();
 
-  /// @brief Method get_Timeout, addr 0x688749c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method get_Timeout, addr 0x686e714, size 0x8, virtual true, abstract: false, final false
   inline int32_t get_Timeout();
 
-  /// @brief Method get_UseDefaultCredentials, addr 0x6888ff4, size 0x28, virtual true, abstract: false, final false
+  /// @brief Method get_UseDefaultCredentials, addr 0x687026c, size 0x28, virtual true, abstract: false, final false
   inline bool get_UseDefaultCredentials();
 
   /// @brief Convert to "::System::Runtime::Serialization::ISerializable"
@@ -365,25 +365,25 @@ public:
 
   static inline void setStaticF_s_GetResponseCallback(::System::Threading::WaitCallback* value);
 
-  /// @brief Method set_ConnectionGroupName, addr 0x6887314, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_ConnectionGroupName, addr 0x686e58c, size 0x8, virtual true, abstract: false, final false
   inline void set_ConnectionGroupName(::StringW value);
 
-  /// @brief Method set_ContentLength, addr 0x6887324, size 0x70, virtual true, abstract: false, final false
+  /// @brief Method set_ContentLength, addr 0x686e59c, size 0x70, virtual true, abstract: false, final false
   inline void set_ContentLength(int64_t value);
 
-  /// @brief Method set_Credentials, addr 0x688739c, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_Credentials, addr 0x686e614, size 0x8, virtual true, abstract: false, final false
   inline void set_Credentials(::System::Net::ICredentials* value);
 
-  /// @brief Method set_Method, addr 0x68873b4, size 0xcc, virtual true, abstract: false, final false
+  /// @brief Method set_Method, addr 0x686e62c, size 0xcc, virtual true, abstract: false, final false
   inline void set_Method(::StringW value);
 
-  /// @brief Method set_PreAuthenticate, addr 0x6887480, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method set_PreAuthenticate, addr 0x686e6f8, size 0xc, virtual true, abstract: false, final false
   inline void set_PreAuthenticate(bool value);
 
-  /// @brief Method set_Proxy, addr 0x6887494, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method set_Proxy, addr 0x686e70c, size 0x8, virtual true, abstract: false, final false
   inline void set_Proxy(::System::Net::IWebProxy* value);
 
-  /// @brief Method set_Timeout, addr 0x68874a4, size 0x74, virtual true, abstract: false, final false
+  /// @brief Method set_Timeout, addr 0x686e71c, size 0x74, virtual true, abstract: false, final false
   inline void set_Timeout(int32_t value);
 
 protected:
@@ -401,7 +401,7 @@ public:
   FileWebRequest(FileWebRequest const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12499 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 12497 };
 
   /// @brief Field m_connectionGroupName, offset: 0x38, size: 0x8, def value: None
   ::StringW ___m_connectionGroupName;

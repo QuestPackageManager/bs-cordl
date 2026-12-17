@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/Rendering/Sampling/SamplingResources.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(SamplingResources)
@@ -78,7 +78,7 @@ public:
   static ::UnityEngine::Rendering::Sampling::SamplingResources_ResourceType const SobolMatrices;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9278 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9276 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x4 };
@@ -122,10 +122,10 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Bind, addr 0x6c2fc40, size 0x228, virtual false, abstract: false, final false
+  /// @brief Method Bind, addr 0x6c16eb8, size 0x228, virtual false, abstract: false, final false
   static inline void Bind(::UnityEngine::Rendering::CommandBuffer* cmd, ::UnityEngine::Rendering::Sampling::SamplingResources* resources);
 
-  /// @brief Method Dispose, addr 0x6c2fe68, size 0x14, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x6c170e0, size 0x14, virtual true, abstract: false, final true
   inline void Dispose();
 
   static inline ::UnityEngine::Rendering::Sampling::SamplingResources* New_ctor();
@@ -154,7 +154,7 @@ public:
 
   constexpr void __cordl_internal_set_m_SobolScramblingTile(::UnityW<::UnityEngine::Texture2D> value);
 
-  /// @brief Method .ctor, addr 0x6c2fe7c, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6c170f4, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::ArrayW<uint32_t> getStaticF_sobolMatrices();
@@ -179,7 +179,7 @@ public:
   SamplingResources(SamplingResources const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9279 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 9277 };
 
   /// @brief Field m_SobolScramblingTile, offset: 0x10, size: 0x8, def value: None
   ::UnityW<::UnityEngine::Texture2D> ___m_SobolScramblingTile;

@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "System/Net/Http/PlatformHelper.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(PlatformHelper)
 namespace System::Collections::Generic {
 template <typename T> class IEnumerable_1;
@@ -32,13 +32,13 @@ namespace System::Net::Http {
 class CORDL_TYPE PlatformHelper : public ::System::Object {
 public:
   // Declarations
-  /// @brief Method CreateStreamContent, addr 0x65319b4, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method CreateStreamContent, addr 0x6518c2c, size 0x70, virtual false, abstract: false, final false
   static inline ::System::Net::Http::StreamContent* CreateStreamContent(::System::IO::Stream* stream, ::System::Threading::CancellationToken cancellationToken);
 
-  /// @brief Method GetSingleHeaderString, addr 0x653178c, size 0x68, virtual false, abstract: false, final false
+  /// @brief Method GetSingleHeaderString, addr 0x6518a04, size 0x68, virtual false, abstract: false, final false
   static inline ::StringW GetSingleHeaderString(::StringW name, ::System::Collections::Generic::IEnumerable_1<::StringW>* values);
 
-  /// @brief Method IsContentHeader, addr 0x6531a24, size 0x64, virtual false, abstract: false, final false
+  /// @brief Method IsContentHeader, addr 0x6518c9c, size 0x64, virtual false, abstract: false, final false
   static inline bool IsContentHeader(::StringW name);
 
 protected:
@@ -56,7 +56,7 @@ public:
   PlatformHelper(PlatformHelper const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20984 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20982 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

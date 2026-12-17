@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/AddressableAssets/AssetReferenceAtlasedSprite.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/AddressableAssets/zzzz__AssetReferenceT_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(AssetReferenceAtlasedSprite)
 namespace UnityEngine {
 class Object;
@@ -28,13 +28,13 @@ public:
   // Declarations
   static inline ::UnityEngine::AddressableAssets::AssetReferenceAtlasedSprite* New_ctor(::StringW guid);
 
-  /// @brief Method ValidateAsset, addr 0x68c5ae8, size 0x7c, virtual true, abstract: false, final false
+  /// @brief Method ValidateAsset, addr 0x68acd60, size 0x7c, virtual true, abstract: false, final false
   inline bool ValidateAsset(::UnityEngine::Object* obj);
 
-  /// @brief Method ValidateAsset, addr 0x68c5b64, size 0x8, virtual true, abstract: false, final false
+  /// @brief Method ValidateAsset, addr 0x68acddc, size 0x8, virtual true, abstract: false, final false
   inline bool ValidateAsset(::StringW path);
 
-  /// @brief Method .ctor, addr 0x68c5a70, size 0x78, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x68acce8, size 0x78, virtual false, abstract: false, final false
   inline void _ctor(::StringW guid);
 
 protected:
@@ -52,7 +52,7 @@ public:
   AssetReferenceAtlasedSprite(AssetReferenceAtlasedSprite const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20148 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 20146 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,9 +1,9 @@
 #pragma once
 // IWYU pragma private; include "GlobalNamespace/OVRSpaceUser.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cstddef>
 #include <cstdint>
 CORDL_MODULE_EXPORT(OVRSpaceUser)
@@ -31,23 +31,23 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*();
 
-  /// @brief Method Dispose, addr 0x632a5f0, size 0x6c, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x631185c, size 0x6c, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method TryCreate, addr 0x632a488, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method TryCreate, addr 0x63116f4, size 0x48, virtual false, abstract: false, final false
   static inline bool TryCreate(::StringW platformUserId, ::by_ref<::GlobalNamespace::OVRSpaceUser> spaceUser);
 
-  /// @brief Method TryCreate, addr 0x632a418, size 0x70, virtual false, abstract: false, final false
+  /// @brief Method TryCreate, addr 0x6311684, size 0x70, virtual false, abstract: false, final false
   static inline bool TryCreate(uint64_t platformUserId, ::by_ref<::GlobalNamespace::OVRSpaceUser> spaceUser);
 
   /// [Obsolete("Constructor ignores validation. Use TryCreate(*) methods instead.", false)]
-  /// @brief Method .ctor, addr 0x632a584, size 0x6c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x63117f0, size 0x6c, virtual false, abstract: false, final false
   inline void _ctor(uint64_t spaceUserId);
 
-  /// @brief Method get_Id, addr 0x632a4f8, size 0x8c, virtual false, abstract: false, final false
+  /// @brief Method get_Id, addr 0x6311764, size 0x8c, virtual false, abstract: false, final false
   inline uint64_t get_Id();
 
-  /// @brief Method get_Valid, addr 0x632a4d0, size 0x28, virtual false, abstract: false, final false
+  /// @brief Method get_Valid, addr 0x631173c, size 0x28, virtual false, abstract: false, final false
   inline bool get_Valid();
 
   /// @brief Convert to "::System::IDisposable"
@@ -61,7 +61,7 @@ public:
   constexpr OVRSpaceUser(uint64_t _handle) noexcept;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7834 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 7832 };
 
   /// @brief The size of the true value type
   static constexpr auto __IL2CPP_VALUE_TYPE_SIZE{ 0x8 };

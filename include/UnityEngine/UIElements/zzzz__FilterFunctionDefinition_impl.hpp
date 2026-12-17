@@ -11,7 +11,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::StringW (::UnityEngine::UIElements::FilterFunctionDefinition::*)()>(&::UnityEngine::UIElements::FilterFunctionDefinition::get_filterName)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7273ef8;
+  constexpr static std::size_t addrs = 0x725b17c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::FilterFunctionDefinition*>(), { "get_filterName", {}, {} })));
@@ -24,7 +24,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::FilterFunctionDefinition::*)(::StringW)>(
     &::UnityEngine::UIElements::FilterFunctionDefinition::set_filterName)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7273f00;
+  constexpr static std::size_t addrs = 0x725b184;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -38,7 +38,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::ArrayW<::UnityEngine::UIElements::FilterParameterDeclaration> (::UnityEngine::UIElements::FilterFunctionDefinition::*)()>(
     &::UnityEngine::UIElements::FilterFunctionDefinition::get_parameters)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7273f08;
+  constexpr static std::size_t addrs = 0x725b18c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::FilterFunctionDefinition*>(), { "get_parameters", {}, {} })));
@@ -51,7 +51,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::FilterFunctionDefinition::*)(::ArrayW<::UnityEngine::UIElements::FilterParameterDeclaration>)>(
     &::UnityEngine::UIElements::FilterFunctionDefinition::set_parameters)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7273f10;
+  constexpr static std::size_t addrs = 0x725b194;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method =
@@ -66,7 +66,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::ArrayW<::UnityEngine::UIElements::PostProcessingPass> (::UnityEngine::UIElements::FilterFunctionDefinition::*)()>(
     &::UnityEngine::UIElements::FilterFunctionDefinition::get_passes)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7273f18;
+  constexpr static std::size_t addrs = 0x725b19c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::FilterFunctionDefinition*>(), { "get_passes", {}, {} })));
@@ -79,7 +79,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::FilterFunctionDefinition::*)(::ArrayW<::UnityEngine::UIElements::PostProcessingPass>)>(
     &::UnityEngine::UIElements::FilterFunctionDefinition::set_passes)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7273f20;
+  constexpr static std::size_t addrs = 0x725b1a4;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::FilterFunctionDefinition*>(),
@@ -92,7 +92,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::UIElements::FilterFunctionDefinition::*)()>(&::UnityEngine::UIElements::FilterFunctionDefinition::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x7273f28;
+  constexpr static std::size_t addrs = 0x725b1ac;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::UIElements::FilterFunctionDefinition*>(), { ".ctor", {}, {} })));

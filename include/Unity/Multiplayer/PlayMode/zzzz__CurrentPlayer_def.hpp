@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "Unity/Multiplayer/PlayMode/CurrentPlayer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
@@ -27,7 +27,7 @@ public:
   __declspec(property(get = getStaticF_s_CurrentPlayerApi, put = setStaticF_s_CurrentPlayerApi)) ::Unity::Multiplayer::PlayMode::CurrentPlayerApi* s_CurrentPlayerApi;
 
   /// [RuntimeInitializeOnLoadMethod((UnityEngine.RuntimeInitializeLoadType)4)]
-  /// @brief Method ReloadLatestTagsOnEnterPlaymode, addr 0x7002704, size 0x4c, virtual false, abstract: false, final false
+  /// @brief Method ReloadLatestTagsOnEnterPlaymode, addr 0x6fe9988, size 0x4c, virtual false, abstract: false, final false
   static inline void ReloadLatestTagsOnEnterPlaymode();
 
   static inline ::Unity::Multiplayer::PlayMode::CurrentPlayerApi* getStaticF_s_CurrentPlayerApi();
@@ -49,7 +49,7 @@ public:
   CurrentPlayer(CurrentPlayer const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24624 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 24540 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };

@@ -1,6 +1,6 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/UIElements/Internal/ColumnResizer.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/UIElements/zzzz__PointerManipulator_def.hpp"
@@ -74,36 +74,36 @@ public:
 
   __declspec(property(get = get_preview, put = set_preview)) bool preview;
 
-  /// @brief Method BeginDragResize, addr 0x7213074, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method BeginDragResize, addr 0x71fa2f8, size 0x48, virtual false, abstract: false, final false
   inline void BeginDragResize(float_t pos);
 
-  /// @brief Method DragResize, addr 0x72131c4, size 0x40, virtual false, abstract: false, final false
+  /// @brief Method DragResize, addr 0x71fa448, size 0x40, virtual false, abstract: false, final false
   inline void DragResize(float_t pos);
 
-  /// @brief Method EndDragResize, addr 0x7212e14, size 0x5c, virtual false, abstract: false, final false
+  /// @brief Method EndDragResize, addr 0x71fa098, size 0x5c, virtual false, abstract: false, final false
   inline void EndDragResize(float_t pos, bool cancelled);
 
   static inline ::UnityEngine::UIElements::Internal::ColumnResizer* New_ctor(::UnityEngine::UIElements::Column* column);
 
-  /// @brief Method OnKeyDown, addr 0x7212d8c, size 0x88, virtual false, abstract: false, final false
+  /// @brief Method OnKeyDown, addr 0x71fa010, size 0x88, virtual false, abstract: false, final false
   inline void OnKeyDown(::UnityEngine::UIElements::KeyDownEvent* e);
 
-  /// @brief Method OnPointerDown, addr 0x7212e70, size 0x204, virtual false, abstract: false, final false
+  /// @brief Method OnPointerDown, addr 0x71fa0f4, size 0x204, virtual false, abstract: false, final false
   inline void OnPointerDown(::UnityEngine::UIElements::PointerDownEvent* e);
 
-  /// @brief Method OnPointerMove, addr 0x72130bc, size 0x108, virtual false, abstract: false, final false
+  /// @brief Method OnPointerMove, addr 0x71fa340, size 0x108, virtual false, abstract: false, final false
   inline void OnPointerMove(::UnityEngine::UIElements::PointerMoveEvent* e);
 
-  /// @brief Method OnPointerUp, addr 0x7213204, size 0x134, virtual false, abstract: false, final false
+  /// @brief Method OnPointerUp, addr 0x71fa488, size 0x134, virtual false, abstract: false, final false
   inline void OnPointerUp(::UnityEngine::UIElements::PointerUpEvent* e);
 
-  /// @brief Method RegisterCallbacksOnTarget, addr 0x7212934, size 0x22c, virtual true, abstract: false, final false
+  /// @brief Method RegisterCallbacksOnTarget, addr 0x71f9bb8, size 0x22c, virtual true, abstract: false, final false
   inline void RegisterCallbacksOnTarget();
 
-  /// @brief Method UnregisterCallbacksFromTarget, addr 0x7212b60, size 0x22c, virtual true, abstract: false, final false
+  /// @brief Method UnregisterCallbacksFromTarget, addr 0x71f9de4, size 0x22c, virtual true, abstract: false, final false
   inline void UnregisterCallbacksFromTarget();
 
-  /// @brief Method UpdatePreviewPosition, addr 0x7213338, size 0x118, virtual false, abstract: false, final false
+  /// @brief Method UpdatePreviewPosition, addr 0x71fa5bc, size 0x118, virtual false, abstract: false, final false
   inline void UpdatePreviewPosition();
 
   constexpr ::UnityEngine::UIElements::ColumnLayout* const& __cordl_internal_get__columnLayout_k__BackingField() const;
@@ -154,23 +154,23 @@ public:
 
   constexpr void __cordl_internal_set_m_Start(::UnityEngine::Vector2 value);
 
-  /// @brief Method .ctor, addr 0x721286c, size 0xc8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x71f9af0, size 0xc8, virtual false, abstract: false, final false
   inline void _ctor(::UnityEngine::UIElements::Column* column);
 
   /// [CompilerGenerated]
-  /// @brief Method get_columnLayout, addr 0x721284c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_columnLayout, addr 0x71f9ad0, size 0x8, virtual false, abstract: false, final false
   inline ::UnityEngine::UIElements::ColumnLayout* get_columnLayout();
 
   /// [CompilerGenerated]
-  /// @brief Method get_preview, addr 0x721285c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_preview, addr 0x71f9ae0, size 0x8, virtual false, abstract: false, final false
   inline bool get_preview();
 
   /// [CompilerGenerated]
-  /// @brief Method set_columnLayout, addr 0x7212854, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_columnLayout, addr 0x71f9ad8, size 0x8, virtual false, abstract: false, final false
   inline void set_columnLayout(::UnityEngine::UIElements::ColumnLayout* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_preview, addr 0x7212864, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_preview, addr 0x71f9ae8, size 0x8, virtual false, abstract: false, final false
   inline void set_preview(bool value);
 
 protected:

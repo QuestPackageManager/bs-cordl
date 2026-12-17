@@ -1,11 +1,11 @@
 #pragma once
 // IWYU pragma private; include "Org/BouncyCastle/Asn1/X509/RoleSyntax.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "Org/BouncyCastle/Asn1/zzzz__Asn1Encodable_def.hpp"
-#include "beatsaber-hook/shared/arrayw.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/arrayw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(RoleSyntax)
 namespace Org::BouncyCastle::Asn1::X509 {
 class GeneralName;
@@ -46,13 +46,13 @@ public:
   /// @brief Field roleName, offset 0x18, size 0x8
   __declspec(property(get = __cordl_internal_get_roleName, put = __cordl_internal_set_roleName)) ::Org::BouncyCastle::Asn1::X509::GeneralName* roleName;
 
-  /// @brief Method GetInstance, addr 0x391445c, size 0xa0, virtual false, abstract: false, final false
+  /// @brief Method GetInstance, addr 0x38fec74, size 0xa0, virtual false, abstract: false, final false
   static inline ::Org::BouncyCastle::Asn1::X509::RoleSyntax* GetInstance(::System::Object* obj);
 
-  /// @brief Method GetRoleAuthorityAsString, addr 0x3914a2c, size 0x1e0, virtual false, abstract: false, final false
+  /// @brief Method GetRoleAuthorityAsString, addr 0x38ff244, size 0x1e0, virtual false, abstract: false, final false
   inline ::ArrayW<::StringW> GetRoleAuthorityAsString();
 
-  /// @brief Method GetRoleNameAsString, addr 0x391493c, size 0xf0, virtual false, abstract: false, final false
+  /// @brief Method GetRoleNameAsString, addr 0x38ff154, size 0xf0, virtual false, abstract: false, final false
   inline ::StringW GetRoleNameAsString();
 
   static inline ::Org::BouncyCastle::Asn1::X509::RoleSyntax* New_ctor(::Org::BouncyCastle::Asn1::X509::GeneralNames* roleAuthority, ::Org::BouncyCastle::Asn1::X509::GeneralName* roleName);
@@ -63,10 +63,10 @@ public:
 
   static inline ::Org::BouncyCastle::Asn1::X509::RoleSyntax* New_ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method ToAsn1Object, addr 0x3914c0c, size 0x120, virtual true, abstract: false, final false
+  /// @brief Method ToAsn1Object, addr 0x38ff424, size 0x120, virtual true, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::Asn1Object* ToAsn1Object();
 
-  /// @brief Method ToString, addr 0x3914d2c, size 0x1e8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x38ff544, size 0x1e8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr ::Org::BouncyCastle::Asn1::X509::GeneralNames* const& __cordl_internal_get_roleAuthority() const;
@@ -81,22 +81,22 @@ public:
 
   constexpr void __cordl_internal_set_roleName(::Org::BouncyCastle::Asn1::X509::GeneralName* value);
 
-  /// @brief Method .ctor, addr 0x39146fc, size 0x18c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38fef14, size 0x18c, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::X509::GeneralNames* roleAuthority, ::Org::BouncyCastle::Asn1::X509::GeneralName* roleName);
 
-  /// @brief Method .ctor, addr 0x3914888, size 0xc, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38ff0a0, size 0xc, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::X509::GeneralName* roleName);
 
-  /// @brief Method .ctor, addr 0x3914894, size 0x98, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38ff0ac, size 0x98, virtual false, abstract: false, final false
   inline void _ctor(::StringW roleName);
 
-  /// @brief Method .ctor, addr 0x39144fc, size 0x200, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x38fed14, size 0x200, virtual false, abstract: false, final false
   inline void _ctor(::Org::BouncyCastle::Asn1::Asn1Sequence* seq);
 
-  /// @brief Method get_RoleAuthority, addr 0x391492c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RoleAuthority, addr 0x38ff144, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::GeneralNames* get_RoleAuthority();
 
-  /// @brief Method get_RoleName, addr 0x3914934, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_RoleName, addr 0x38ff14c, size 0x8, virtual false, abstract: false, final false
   inline ::Org::BouncyCastle::Asn1::X509::GeneralName* get_RoleName();
 
 protected:

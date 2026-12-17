@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "OculusStudios/GraphQL/Client/GraphQLResponseStream.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "System/zzzz__Object_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 CORDL_MODULE_EXPORT(GraphQLResponseStream)
 namespace OculusStudios::GraphQL::Client {
 class GraphQLResponseStream___c;
@@ -55,10 +55,10 @@ public:
 
   static inline ::OculusStudios::GraphQL::Client::GraphQLResponseStream___c* New_ctor();
 
-  /// @brief Method <.ctor>b__21_0, addr 0x6383cec, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method <.ctor>b__21_0, addr 0x636af58, size 0x4, virtual false, abstract: false, final false
   inline void __ctor_b__21_0();
 
-  /// @brief Method .ctor, addr 0x6383ce8, size 0x4, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x636af54, size 0x4, virtual false, abstract: false, final false
   inline void _ctor();
 
   static inline ::OculusStudios::GraphQL::Client::GraphQLResponseStream___c* getStaticF___9();
@@ -84,7 +84,7 @@ public:
   GraphQLResponseStream___c(GraphQLResponseStream___c const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21160 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21158 };
 
   static constexpr bool __IL2CPP_IS_VALUE_TYPE = false;
 };
@@ -124,27 +124,27 @@ public:
   /// @brief Convert operator to "::System::IDisposable"
   constexpr operator ::System::IDisposable*() noexcept;
 
-  /// @brief Method Cancel, addr 0x6383be8, size 0x1c, virtual false, abstract: false, final false
+  /// @brief Method Cancel, addr 0x636ae54, size 0x1c, virtual false, abstract: false, final false
   inline void Cancel();
 
-  /// @brief Method Dispose, addr 0x6383bb8, size 0x10, virtual true, abstract: false, final true
+  /// @brief Method Dispose, addr 0x636ae24, size 0x10, virtual true, abstract: false, final true
   inline void Dispose();
 
-  /// @brief Method Dispose, addr 0x6383bc8, size 0x20, virtual true, abstract: false, final false
+  /// @brief Method Dispose, addr 0x636ae34, size 0x20, virtual true, abstract: false, final false
   inline void Dispose(bool disposing);
 
   static inline ::OculusStudios::GraphQL::Client::GraphQLResponseStream* New_ctor();
 
-  /// @brief Method NoteConnectionClosed, addr 0x6383c74, size 0x20, virtual false, abstract: false, final false
+  /// @brief Method NoteConnectionClosed, addr 0x636aee0, size 0x20, virtual false, abstract: false, final false
   inline void NoteConnectionClosed();
 
-  /// @brief Method PostResponse, addr 0x637c640, size 0xbc, virtual false, abstract: false, final false
+  /// @brief Method PostResponse, addr 0x63638ac, size 0xbc, virtual false, abstract: false, final false
   inline void PostResponse(::OculusStudios::GraphQL::Client::GraphQLResponse* response);
 
-  /// @brief Method SetResponseCallback, addr 0x6383c14, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method SetResponseCallback, addr 0x636ae80, size 0x30, virtual false, abstract: false, final false
   inline void SetResponseCallback(::System::Action_1<::OculusStudios::GraphQL::Client::GraphQLResponse*>* callback);
 
-  /// @brief Method SetResponseCallback, addr 0x6383c44, size 0x30, virtual false, abstract: false, final false
+  /// @brief Method SetResponseCallback, addr 0x636aeb0, size 0x30, virtual false, abstract: false, final false
   inline void SetResponseCallback(::System::Func_2<::OculusStudios::GraphQL::Client::GraphQLResponse*, ::System::Threading::Tasks::Task*>* callback);
 
   constexpr ::System::Action* const& __cordl_internal_get_OnCancelled() const;
@@ -177,34 +177,34 @@ public:
 
   constexpr void __cordl_internal_set__responseCallbackSync(::System::Action_1<::OculusStudios::GraphQL::Client::GraphQLResponse*>* value);
 
-  /// @brief Method .ctor, addr 0x637ca80, size 0xe8, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6363cec, size 0xe8, virtual false, abstract: false, final false
   inline void _ctor();
 
   /// [CompilerGenerated]
-  /// @brief Method add_OnCancelled, addr 0x637e854, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_OnCancelled, addr 0x6365ac0, size 0xac, virtual false, abstract: false, final false
   inline void add_OnCancelled(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method add_OnConnectionClosed, addr 0x6383a60, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method add_OnConnectionClosed, addr 0x636accc, size 0xac, virtual false, abstract: false, final false
   inline void add_OnConnectionClosed(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method get_InitialResponse, addr 0x6383c04, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method get_InitialResponse, addr 0x636ae70, size 0x8, virtual false, abstract: false, final false
   inline ::OculusStudios::GraphQL::Client::GraphQLResponse* get_InitialResponse();
 
   /// @brief Convert to "::System::IDisposable"
   constexpr ::System::IDisposable* i___System__IDisposable() noexcept;
 
   /// [CompilerGenerated]
-  /// @brief Method remove_OnCancelled, addr 0x63839b4, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_OnCancelled, addr 0x636ac20, size 0xac, virtual false, abstract: false, final false
   inline void remove_OnCancelled(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method remove_OnConnectionClosed, addr 0x6383b0c, size 0xac, virtual false, abstract: false, final false
+  /// @brief Method remove_OnConnectionClosed, addr 0x636ad78, size 0xac, virtual false, abstract: false, final false
   inline void remove_OnConnectionClosed(::System::Action* value);
 
   /// [CompilerGenerated]
-  /// @brief Method set_InitialResponse, addr 0x6383c0c, size 0x8, virtual false, abstract: false, final false
+  /// @brief Method set_InitialResponse, addr 0x636ae78, size 0x8, virtual false, abstract: false, final false
   inline void set_InitialResponse(::OculusStudios::GraphQL::Client::GraphQLResponse* value);
 
 protected:
@@ -228,7 +228,7 @@ public:
   static constexpr ::ConstString UPDATED{ u"Updated" };
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21161 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 21159 };
 
   /// [CompilerGenerated]
   /// @brief Field OnCancelled, offset: 0x10, size: 0x8, def value: None

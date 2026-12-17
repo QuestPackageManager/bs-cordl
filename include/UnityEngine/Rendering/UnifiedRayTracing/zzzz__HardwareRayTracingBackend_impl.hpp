@@ -16,7 +16,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::UnityEngine::Rendering::UnifiedRayTracing::HardwareRayTracingBackend::*)(
     ::UnityEngine::Rendering::UnifiedRayTracing::RayTracingResources*)>(&::UnityEngine::Rendering::UnifiedRayTracing::HardwareRayTracingBackend::_ctor)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e4a904;
+  constexpr static std::size_t addrs = 0x6e31b7c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::UnifiedRayTracing::HardwareRayTracingBackend*>(),
@@ -31,7 +31,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering:
     ::UnityEngine::Rendering::UnifiedRayTracing::HardwareRayTracingBackend::*)(::UnityEngine::Object*, ::StringW, ::UnityEngine::GraphicsBuffer*)>(
     &::UnityEngine::Rendering::UnifiedRayTracing::HardwareRayTracingBackend::CreateRayTracingShader)> {
   constexpr static std::size_t size = 0x90;
-  constexpr static std::size_t addrs = 0x6e4a90c;
+  constexpr static std::size_t addrs = 0x6e31b84;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(
@@ -49,7 +49,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<::UnityEngine::Rendering:
                                                                                ::UnityEngine::Rendering::UnifiedRayTracing::ReferenceCounter*)>(
     &::UnityEngine::Rendering::UnifiedRayTracing::HardwareRayTracingBackend::CreateAccelerationStructure)> {
   constexpr static std::size_t size = 0x6c;
-  constexpr static std::size_t addrs = 0x6e4a9a4;
+  constexpr static std::size_t addrs = 0x6e31c1c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::UnityEngine::Rendering::UnifiedRayTracing::HardwareRayTracingBackend*>(),
@@ -66,7 +66,7 @@ template <>
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<uint64_t (::UnityEngine::Rendering::UnifiedRayTracing::HardwareRayTracingBackend::*)(uint32_t, uint32_t, uint32_t)>(
     &::UnityEngine::Rendering::UnifiedRayTracing::HardwareRayTracingBackend::GetRequiredTraceScratchBufferSizeInBytes)> {
   constexpr static std::size_t size = 0x8;
-  constexpr static std::size_t addrs = 0x6e4aa10;
+  constexpr static std::size_t addrs = 0x6e31c88;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(

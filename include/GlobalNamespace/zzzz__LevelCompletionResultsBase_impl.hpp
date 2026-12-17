@@ -30,7 +30,7 @@ template <>
 
 struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::LevelCompletionResultsBase::*)()>(&::GlobalNamespace::LevelCompletionResultsBase::_ctor)> {
   constexpr static std::size_t size = 0x4;
-  constexpr static std::size_t addrs = 0x3a36314;
+  constexpr static std::size_t addrs = 0x3a20d8c;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(::i2c::no_logger{}, (::i2c::find_method(::i2c::class_of<::GlobalNamespace::LevelCompletionResultsBase*>(), { ".ctor", {}, {} })));
@@ -44,7 +44,7 @@ struct CORDL_HIDDEN ::i2c::metadata_getter<static_cast<void (::GlobalNamespace::
     ::GlobalNamespace::LevelCompletionResultsBase_LevelEndStateType, ::GlobalNamespace::LevelCompletionResultsBase_LevelEndAction, float_t, float_t, float_t, int32_t,
     ::GlobalNamespace::RankModel_Rank, bool, ::GlobalNamespace::LevelScore, int32_t, int32_t, int32_t, int32_t, int32_t, int32_t)>(&::GlobalNamespace::LevelCompletionResultsBase::_ctor)> {
   constexpr static std::size_t size = 0x4c;
-  constexpr static std::size_t addrs = 0x3a36464;
+  constexpr static std::size_t addrs = 0x3a20edc;
 
   inline static ::MethodInfo const* method_info() {
     static auto* ___internal_method = THROW_UNLESS(

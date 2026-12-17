@@ -1,10 +1,10 @@
 #pragma once
 // IWYU pragma private; include "UnityEngine/InputSystem/Processors/NormalizeProcessor.hpp"
-#include "beatsaber-hook/shared/types.hpp"
+#include "beatsaber-hook/types.hpp"
 #include "../../../cordl_internals/cordl_internals.hpp"
 CORDL_MODULE_INIT
 #include "UnityEngine/InputSystem/zzzz__InputProcessor_1_def.hpp"
-#include "beatsaber-hook/shared/stringw.hpp"
+#include "beatsaber-hook/stringw.hpp"
 #include <cmath>
 CORDL_MODULE_EXPORT(NormalizeProcessor)
 namespace UnityEngine::InputSystem {
@@ -33,18 +33,18 @@ public:
   /// @brief Field zero, offset 0x18, size 0x4
   __declspec(property(get = __cordl_internal_get_zero, put = __cordl_internal_set_zero)) float_t zero;
 
-  /// @brief Method Denormalize, addr 0x6a28a34, size 0x48, virtual false, abstract: false, final false
+  /// @brief Method Denormalize, addr 0x6a0fcac, size 0x48, virtual false, abstract: false, final false
   static inline float_t Denormalize(float_t value, float_t min, float_t max, float_t zero);
 
   static inline ::UnityEngine::InputSystem::Processors::NormalizeProcessor* New_ctor();
 
-  /// @brief Method Normalize, addr 0x6a28958, size 0xdc, virtual false, abstract: false, final false
+  /// @brief Method Normalize, addr 0x6a0fbd0, size 0xdc, virtual false, abstract: false, final false
   static inline float_t Normalize(float_t value, float_t min, float_t max, float_t zero);
 
-  /// @brief Method Process, addr 0x6a2894c, size 0xc, virtual true, abstract: false, final false
+  /// @brief Method Process, addr 0x6a0fbc4, size 0xc, virtual true, abstract: false, final false
   inline float_t Process(float_t value, ::UnityEngine::InputSystem::InputControl* control);
 
-  /// @brief Method ToString, addr 0x6a28a7c, size 0xd8, virtual true, abstract: false, final false
+  /// @brief Method ToString, addr 0x6a0fcf4, size 0xd8, virtual true, abstract: false, final false
   inline ::StringW ToString();
 
   constexpr float_t const& __cordl_internal_get_max() const;
@@ -65,7 +65,7 @@ public:
 
   constexpr void __cordl_internal_set_zero(float_t value);
 
-  /// @brief Method .ctor, addr 0x6a28b54, size 0x3c, virtual false, abstract: false, final false
+  /// @brief Method .ctor, addr 0x6a0fdcc, size 0x3c, virtual false, abstract: false, final false
   inline void _ctor();
 
 protected:
@@ -83,7 +83,7 @@ public:
   NormalizeProcessor(NormalizeProcessor const&) = delete;
 
   /// @brief IL2CPP Metadata Type Index
-  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11053 };
+  static constexpr uint32_t __IL2CPP_TYPE_DEFINITION_INDEX{ 11051 };
 
   /// @brief Field min, offset: 0x10, size: 0x4, def value: None
   float_t ___min;
