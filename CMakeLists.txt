@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.25)
 
 include(${CMAKE_CURRENT_LIST_DIR}/cmake/quest.cmake)
-include(${CMAKE_CURRENT_LIST_DIR}/qpm_defines.cmake)
+include(${CMAKE_CURRENT_LIST_DIR}/cmake/qpm-toolchain.cmake)
 
 project(bs-cordl VERSION ${PACKAGE_VERSION})
 
@@ -59,10 +59,8 @@ add_compile_options(
     # endif()
 
     target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE ${CMAKE_CURRENT_LIST_DIR}/include)
-    target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE ${CMAKE_CURRENT_LIST_DIR}/extern/includes)
-    target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE SYSTEM ${CMAKE_CURRENT_LIST_DIR}/extern/includes/libil2cpp/il2cpp/libil2cpp)
 
     # Include `test/` so test headers are visible to the target
     # target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE ${CMAKE_CURRENT_LIST_DIR}/test)
 
-include(${CMAKE_CURRENT_LIST_DIR}/extern.cmake)
+qpm_apply_toolchain(${CMAKE_PROJECT_NAME})

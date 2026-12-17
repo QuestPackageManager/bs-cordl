@@ -1,5 +1,5 @@
 #include "UnityEngine/zzzz__AudioSource_def.hpp"
-#include "beatsaber-hook/shared/utils/utils.h"
+#include "beatsaber-hook/utils.hpp"
 #include "cordl_internals/unity-utils.hpp"
 
 #include "UnityEngine/Audio/Audio.hpp"

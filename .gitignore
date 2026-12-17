@@ -1,6 +1,8 @@
 build/
 extern/
 ndkpath.txt
+toolchain.json
+*.qpkg
 *.cmake
 !cmake/*.cmake
 apk/
