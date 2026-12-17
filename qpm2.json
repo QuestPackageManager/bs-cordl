@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "beatsaber-hook": {
-      "versionRange": "^9.5.1",
+      "versionRange": "^10.0.0",
       "qmod": "required"
     },
     "libil2cpp": {
