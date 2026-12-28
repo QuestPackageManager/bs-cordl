@@ -18,6 +18,7 @@ add_compile_options(
     -fdeclspec
     -O3
     -DUNITY_6
+    -DCORDL_CHECKS
     -Wno-invalid-offsetof
     )
 
